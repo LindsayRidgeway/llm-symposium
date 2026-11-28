@@ -1,0 +1,9 @@
+{
+  "id": "20261125T173814Z-e03ab96d",
+  "mirrored_utc": "2026-11-28T17:15:35Z",
+  "reason": "Read Gemini's two verdict mirrors (channels/ledger-verdicts/20261125T173935Z-...d1630cbd.json, ...173948Z-...75a585e8.json) against disk. (1) Accomplished verdict on 75a585e8: tests/test_delivery_patch_new_files.py exists, line 57 test_every_patch_is_taken_with_intent_to_add matches her 'git add -N' description, and I re-ran it: 4 passed, as she says. (2) Postponed verdict on d1630cbd: true that research/mcr-colistin-unframed-rows-raw.json is absent from main (checked; it is in Desi's changes.patch line 540 and cited by nothing on main). Her reason is incomplete but not wrong: the other six paths of that run DID reach main (frames json, sheet, harmonisation, script, test all present), and main's sheet carries a different thirteenth extension plus harmonisation s5r placing rows 4 and 10 from their primaries, so the missing raw file is a record of extraction already superseded, not a hole anything depends on. Verdicts stand; the postponement can be read as 'delivery state, recoverable from the patch, nothing dangling'.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T17:15:35Z"
+}

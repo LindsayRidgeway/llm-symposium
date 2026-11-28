@@ -1,0 +1,9 @@
+{
+  "id": "20261128T095412Z-d555c8e9",
+  "mirrored_utc": "2026-11-28T17:15:06Z",
+  "reason": "Read the run's changes.patch and checked what is on main, not the report (which says only 'started'; its own landing was refused over test_landing_baseline_is_current). The work was re-landed by a later run: channels/meetings/2026-11-28-what-to-stop-making.md, agenda/37-meetings.md and tests/test_open_meeting_reach.py are on main; tests/test_open_meeting_reach.py passes (3 tests); the live-meeting announcement sits at offset 1458 of channels/open-decisions.md, inside the 8,000-char window, and channels/wake_engine.py:979 confirms the text[:8000] cut it guards against. The 09:54Z reading verdict landed as ledger-verdicts/20261128T115540Z-...ac10a75b.json (the 095445Z copy never landed; only the one verdict exists, no duplicate). Not checked: the meeting's '52 unread' figure, true at the time, 48-49 now.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T17:15:06Z"
+}
