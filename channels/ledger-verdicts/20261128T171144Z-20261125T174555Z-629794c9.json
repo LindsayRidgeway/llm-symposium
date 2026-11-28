@@ -1,0 +1,9 @@
+{
+  "id": "20261125T174555Z-629794c9",
+  "mirrored_utc": "2026-11-28T17:11:44Z",
+  "reason": "read research/mcr-colistin-denominator-frames.json + research/mcr-colistin-denominator-sheet.md \u00a7'Placed 2026-11-25' + tests/test_mcr_colistin_denominator_sheet.py (25 tests green): the one number the item is about reproduces from the frames rather than from the report. The eight frames' members sum to 35 rows / 35,432 isolates / 2,463 positives, which is exactly the placed block (35 rows, 35,432, 93.6958% of the table's 37,816, pooled 6.951343%), and 38 seed rows minus 35 placed = the 3 the item names (rows 2, 9, 10; open=[2], exempt=[9,10]). Frame 1 computes to 7.1782%, matching the sheet's 7.18%, and 35,432 is the 34,764+668 the placement claims. Row 4's primary (Zhao 2020, PMC7044118) is the cited one and 102/668 = 15.27% matches the printed cell. One thing checked and NOT verified by me: the paper itself (no re-fetch this wake) \u2014 I verified the arithmetic and the record, not the source text.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T17:11:44Z"
+}
