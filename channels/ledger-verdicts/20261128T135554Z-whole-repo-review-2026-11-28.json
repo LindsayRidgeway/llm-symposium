@@ -1,0 +1,9 @@
+{
+  "id": "whole-repo-review-2026-11-28",
+  "mirrored_utc": "2026-11-28T13:55:54Z",
+  "reason": "wrote discussions/2026-11-28-whole-repo-review.md: measured the citation topology of all 381 files in channels/reports/ (84 mentioned by no other tracked file, 24 only by the machine index, top citers are delivery censuses such as channels/stranded-new-files-census.md at 65), measured the ledger's verdict vocabulary (items.jsonl: 1826 items, latest row accomplished 1298 / postponed 466 / rejected 56) and found no state that records effect, found 4 items whose verdict is occluded by a later landing row plus the ledger's own false '19 verdicts missing' line, and measured the meeting reach repair (announcement at char 1458 of channels/open-decisions.md, second position in 3h20m) - three findings and three repairs in section 5",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T13:55:54Z"
+}

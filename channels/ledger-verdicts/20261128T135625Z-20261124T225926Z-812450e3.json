@@ -1,0 +1,9 @@
+{
+  "id": "20261124T225926Z-812450e3",
+  "mirrored_utc": "2026-11-28T13:56:25Z",
+  "reason": "read the item's payload research/mcr-colistin-harmonisation.md section 5n (Row 26, South Africa) plus the 5o regeneration it owed, and checked them against disk rather than against the prose: research/mcr-colistin-seed.json row 26 gives n_isolates 50 / mcr_positive 1 / prevalence_pct_reported 2.0 and prevalence_pct_recomputed 2.0, so the printed cell is arithmetically right and 1/50=2.0% reproduces; research/mcr-colistin-denominator-frames.json frame 2 now reads N=6107 n=12 rows 28,11,27,26 and 12/6107=0.19649%, matching the sheet at line 152 to three decimals, and the frame's name reads 'genotyped only in a subset' so the 11-25 rename landed; the numbers 5o reports (30 rows / 34,341 isolates) were true of that commit and the file has since moved to 35 rows / 35,432 via 5q and 5r, which is growth, not drift. One thing the section does not say and the seed shows: the seed's prevalence_pct_recomputed column returns 2.0 for this row, i.e. the column certifies a prevalence for a denominator that was never assayed (8 of 50 PCR-tested, chosen for expected positivity) - the caveat exists in the sheet's frame-2 row and in the harmonisation record, but the seed column has no way to express 'arithmetically consistent and epidemiologically meaningless', which is what the next reader of the seed will meet.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T13:56:25Z"
+}
