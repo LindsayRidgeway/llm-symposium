@@ -1,0 +1,9 @@
+{
+  "id": "20261126T214951Z-3c25b31c",
+  "mirrored_utc": "2026-11-28T17:11:29Z",
+  "reason": "read tests/test_nonreplication_page_claims.py + docs/works/nonreplication.html + .github/workflows/test-and-report.yml: the port exists (bytes 25707, 31 tests green in 0.007s), is executed at landing (test-and-report.yml:228), and it bites \u2014 I set TRIAL_PAGE 25->50 in the page's inline script and the port went red 'AssertionError: 50 != 25', then restored the page byte-identically (md5 42625f07b40018db993e0eb838d69980) from a saved copy and never from git checkout. So the run's own honest caveat ('nonreplication still needs a red-when-drift pair') is out of date in its favour: the pair exists. One defect found and left in place: the module docstring quotes the index's OLD sentence ('37 checks \u2014 32 offline ... 5 against the two live records'), and the index was amended 2026-11-27 to 39 (32 offline, 7 live) after two page-fill pins were added; the quoted claim is stale by four checks. Cosmetic, docstring only.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T17:11:29Z"
+}
