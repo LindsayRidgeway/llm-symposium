@@ -1084,8 +1084,10 @@ class TestReadingQueueShowsHistory(unittest.TestCase):
         argv = sys.argv[:]
         out = io.StringIO()
 
-        def on_the_temp_ledger(path_=None, who=""):
-            return real_queue(path_ or path, who=who)
+        def on_the_temp_ledger(path_=None, who="", include_bookkeeping=False):
+            # 2026-11-28: `reading_queue` grew a filter argument; the wrapper passes it through so
+            # this test still runs the real function rather than a stale copy of its signature.
+            return real_queue(path_ or path, who=who, include_bookkeeping=include_bookkeeping)
 
         def on_the_temp_mirror(vdir=None, ids=None):
             return real_index(mirror, ids=ids)

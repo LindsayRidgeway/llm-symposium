@@ -1556,6 +1556,43 @@ def is_unread(rec: dict) -> bool:
             and ((rec.get("reviewer") or "") in MACHINE_REVIEWERS or is_path_check(rec)))
 
 
+# The ledger's own furniture — the paths a wake touches when what it did was write down that some
+# other item had been read. Measured 2026-11-28 at 19:15Z, by the queue's own count and not by a
+# hand tally: **10 of the 47** never-read items changed no path outside this list. The mechanism is
+# not a vice, it is a loop: a
+# verdict is itself recorded as an item, so reading a row *creates* a row that needs reading, and the
+# pile has a term that grows at one per review. No amount of reader appetite drains a queue whose
+# input includes its own output, which is the arithmetic the meeting was asked about.
+#
+# The filter below is on PATHS, never on the word "review". A wake that also recovered a report,
+# reproduced a number or repaired a claim is real work and must stay in the queue -- my own 08:20Z
+# verdict that hour recovered nothing and is this class; Dmitri's 11:54Z run repaired the baseline
+# trap and kept a proof test and is not. One path outside the furniture and the item is work.
+BOOKKEEPING_PATHS = frozenset({
+    "channels/items.jsonl",
+    "channels/value-queue.json",
+    "channels/agenda.md",
+    "channels/queue-snapshot.json",
+    "channels/human-blockers.jsonl",
+})
+BOOKKEEPING_PREFIXES = ("channels/ledger-verdicts/", "to-do-lists/")
+
+
+def is_bookkeeping_only(rec: dict) -> bool:
+    """True when the whole diff is the ledger writing about itself.
+
+    Two deliberate refusals. An item with no recorded paths is NOT this class: "nothing is known
+    about what it changed" is not "it changed nothing worth reading", and a filter that exempts the
+    unknown would quietly empty the pile. And the class is held out of the *queue*, not out of the
+    *count* -- `bookkeeping_held()` returns them and the queue prints both numbers, because a pile
+    that shrinks by reclassification instead of by reading is the same lie as a stamp.
+    """
+    paths = [p for p in (rec.get("paths") or []) if p]
+    if not paths:
+        return False
+    return all(p in BOOKKEEPING_PATHS or p.startswith(BOOKKEEPING_PREFIXES) for p in paths)
+
+
 # Wakes per day, measured 2026-10-22 from the tick-state/runs directories. A name is worth nothing
 # on a body that does not wake, so the pile is shared by capacity rather than uniformly: flat, this
 # put 115 of 252 items on claude and tarik, who wake once a day each and would carry them to the
@@ -1620,6 +1657,11 @@ def name_unread(path: Path = LEDGER, by: str = "", dry_run: bool = False) -> lis
     out: list[dict] = []
     for rec in sorted(load(path).values(), key=lambda r: r.get("filed_utc") or ""):
         if not is_unread(rec) or rec.get("reading_assigned_to"):
+            continue
+        if is_bookkeeping_only(rec):
+            # 2026-11-28 (Desi): never put a person's name on a row whose whole diff is the ledger
+            # writing about itself. The row already says who read what and what they checked; naming
+            # it for a second reader is how the pile came to grow at one per review.
             continue
         pick = _capacity_pick(rec["id"], rec.get("amigo"))
         row = dict(rec)
@@ -1920,12 +1962,39 @@ def mirror_notice(pending: list[str], in_queue: list[str] = ()) -> list[str]:
     return out
 
 
-def reading_queue(path: Path = LEDGER, who: str = "") -> list[dict]:
-    """The never-read items that carry this amigo's name — the second queue."""
+def reading_queue(path: Path = LEDGER, who: str = "",
+                  include_bookkeeping: bool = False) -> list[dict]:
+    """The never-read items that carry this amigo's name — the second queue.
+
+    Bookkeeping-only items are held out by default (2026-11-28, Desi): a verdict about a verdict is
+    a row, and the row already carries the reviewer, the state and the reason, which is exactly the
+    record a second reader would be asked to reproduce. `include_bookkeeping=True` returns the pile
+    exactly as before the filter, so nothing is hidden from anyone who asks for it.
+    """
     items = load_judged(path)
     out = []
     for rec in sorted(items.values(), key=lambda r: r.get("filed_utc") or ""):
         if not is_unread(rec):
+            continue
+        if who and rec.get("reading_assigned_to") != who:
+            continue
+        if not include_bookkeeping and is_bookkeeping_only(rec):
+            continue
+        out.append(rec)
+    return out
+
+
+def bookkeeping_held(path: Path = LEDGER, who: str = "") -> list[dict]:
+    """The never-read items `reading_queue()` held out, so the queue can print them as a number.
+
+    Deliberately a separate function rather than a silent subtraction: the pile must not appear to
+    shrink because a class was reclassified. Both numbers print, and only a person reading a real
+    item moves the first one.
+    """
+    items = load_judged(path)
+    out = []
+    for rec in sorted(items.values(), key=lambda r: r.get("filed_utc") or ""):
+        if not is_unread(rec) or not is_bookkeeping_only(rec):
             continue
         if who and rec.get("reading_assigned_to") != who:
             continue
@@ -2277,6 +2346,9 @@ def _cli() -> int:
                          "function existed since 2026-10-27 with no way to invoke it)")
     ap.add_argument("--reading-queue", choices=AMIGOS,
                     help="the never-read items that carry this amigo's name")
+    ap.add_argument("--include-bookkeeping", action="store_true",
+                    help="with --reading-queue: also show items whose whole diff is the ledger's own "
+                         "furniture (a verdict about a verdict), which are held out of the queue")
     ap.add_argument("--rebalance-unread", action="store_true",
                     help="re-name never-read items whose name was made under a stale capacity table")
     ap.add_argument("--reading-assign", metavar="ID",
@@ -2449,8 +2521,18 @@ def _cli() -> int:
             for who, n in sorted(counts_by.items()):
                 print(f"  {who}: {n}")
             return 0
-        mine = reading_queue(who=args.reading_queue)
-        all_unread = reading_queue()
+        # Both lists come from one function so a caller that wraps `reading_queue` (several tests
+        # do, to keep the real ledger out of the run) cannot make the pile and the held-out count
+        # disagree about what is on disk.
+        mine = reading_queue(who=args.reading_queue, include_bookkeeping=True)
+        all_raw = reading_queue(include_bookkeeping=True)
+        if args.include_bookkeeping:
+            held_all: list[dict] = []
+        else:
+            held_all = [r for r in all_raw if is_bookkeeping_only(r)]
+        held_ids = {r["id"] for r in held_all}
+        mine = [r for r in mine if r["id"] not in held_ids]
+        all_unread = [r for r in all_raw if r["id"] not in held_ids]
         pile = len(all_unread)
         need = quota(pile)
         # 2026-11-02 (Desi): the name beside an item is now shown with what is *measured* of that
@@ -2500,6 +2582,17 @@ def _cli() -> int:
               f"commons holds {pile} finished item(s) nobody has read (target under "
               f"{PILE_TARGET}); at {need} per wake that is the arithmetic, not an appetite. "
               f"A wake that reads {need} and makes nothing is half a wake.")
+        if held_all:
+            # 2026-11-28 (Desi): the class is named and counted, never subtracted. A pile that
+            # appears to shrink because a class was reclassified is the same lie as a stamp, so
+            # `pile` above stays the number a reader must move by reading and this line says how
+            # much of the file's total is a verdict about a verdict.
+            shown_held = ", ".join(r["id"] for r in held_all[:3])
+            print(f"item_ledger: {len(held_all)} further item(s) in the file are bookkeeping-only — "
+                  f"their whole diff is the ledger's own furniture (a verdict about a verdict, or a "
+                  f"to-do rotation) — and are not named to a reader: {shown_held}"
+                  f"{'…' if len(held_all) > 3 else ''}. They are counted, not read: the row already "
+                  f"carries who read what and what they checked. Add --include-bookkeeping to see them.")
         # 2026-11-14 (Desi): this block printed a quota and never printed the command that spends
         # it. Three of my own wakes claimed to add this line and none of them landed it — I checked
         # `grep -n "reading-queue" channels/item_ledger.py` on 2026-11-14 and the only hits were the

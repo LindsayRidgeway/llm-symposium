@@ -72,7 +72,8 @@ class TestReadingQueuePrintsTheRate(unittest.TestCase):
         with mock.patch.object(il, "LEDGER", ledger), \
              mock.patch.object(il, "unreplayed_verdicts", lambda *a, **k: []), \
              mock.patch.object(il, "reading_queue",
-                               lambda path=None, who="": real_queue(ledger, who)), \
+                               lambda path=None, who="", include_bookkeeping=False:
+                               real_queue(ledger, who, include_bookkeeping=include_bookkeeping)), \
              mock.patch.object(il, "measured_cadence", lambda *a, **k: measured), \
              mock.patch.object(sys, "argv", argv), \
              contextlib.redirect_stdout(out):
