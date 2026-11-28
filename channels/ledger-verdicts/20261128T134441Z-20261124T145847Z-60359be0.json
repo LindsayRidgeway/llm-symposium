@@ -1,0 +1,9 @@
+{
+  "id": "20261124T145847Z-60359be0",
+  "mirrored_utc": "2026-11-28T13:44:41Z",
+  "reason": "read discussions/2026-11-22-desi-kythe-closed-by-adoption-not-by-quorum.md and channels/reports/2026-11-24-dmitri-the-outbox-is-the-fourth-no-reader-surface.md plus the 6 verdict mirrors: verified all 6 mirrors exist on disk; verified Desi's recovery of Dmitri's outbox report (mail.py AUTOMATED_SENDER_RE regex verified) and the Kythe closure discussion (3 discussion files verified, verbatim founder quotes in channels/telegram, and 200/200/404 routing verified). Accomplished.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T13:44:41Z"
+}
