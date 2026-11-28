@@ -1132,5 +1132,86 @@ class TestReadingQueueShowsHistory(unittest.TestCase):
             self.assertNotIn("reviewed ", text)
 
 
+
+class TestMirrorDuplicates(unittest.TestCase):
+    """The mirror census asked for on 2026-11-25 and unbuilt until 2026-11-28.
+
+    Until now the only census was `duplicates()`, which counts restatement in the *ledger*. The
+    verdict mirror — the other file, one JSON per verdict — was counted by nothing, so a pair of
+    copies that disagree about an item's state was visible only by re-running Desi's snippet by
+    hand. Measured on 2026-11-28: 1036 files, 894 (item, reviewer) pairs, 81 pairs holding a
+    second file, 142 extra copies, and 32 pairs whose copies disagree on `state`.
+    """
+
+    def _mirror(self, d: Path) -> Path:
+        m = d / "ledger-verdicts"
+        m.mkdir()
+
+        def put(name, item, state, reviewer, utc):
+            (m / name).write_text(json.dumps({
+                "id": item, "state": state, "reviewer": reviewer, "state_utc": utc,
+            }), encoding="utf-8")
+
+        put("a1.json", "ITEM-A", "postponed", "desi", "2026-11-18T01:00:00Z")
+        put("a2.json", "ITEM-A", "accomplished", "desi", "2026-11-18T09:00:00Z")
+        put("b1.json", "ITEM-B", "postponed", "gemini", "2026-11-18T01:00:00Z")
+        put("b2.json", "ITEM-B", "postponed", "gemini", "2026-11-18T02:00:00Z")
+        put("c1.json", "ITEM-C", "accomplished", "dmitri", "2026-11-18T03:00:00Z")
+        return m
+
+    def test_pairs_are_counted_and_reversals_are_named(self):
+        with tempfile.TemporaryDirectory() as t:
+            census = il.mirror_duplicates(self._mirror(Path(t)))
+            self.assertEqual(census["files"], 5)
+            self.assertEqual(census["items"], 3)
+            self.assertEqual(census["pairs"], 3)
+            self.assertEqual(census["duplicated"], 2)
+            self.assertEqual(census["extras"], 2)
+            self.assertEqual(census["extras_by_reviewer"], {"desi": 1, "gemini": 1})
+            self.assertEqual([d["id"] for d in census["disagreeing"]], ["ITEM-A"])
+            self.assertEqual(census["disagreeing"][0]["states"], ["postponed", "accomplished"])
+            self.assertEqual(census["disagreeing"][0]["files"], ["a1.json", "a2.json"])
+
+    def test_two_copies_of_one_answer_are_redundancy_not_a_disagreement(self):
+        # ITEM-B holds two files that say the same thing. That is the price of append-only, not a
+        # defect: a reversal written after the work moved is allowed, and a census that called it
+        # a disagreement would cry wolf on the commonest case and be turned off inside a week.
+        with tempfile.TemporaryDirectory() as t:
+            census = il.mirror_duplicates(self._mirror(Path(t)))
+            self.assertEqual([d["id"] for d in census["disagreeing"]], ["ITEM-A"])
+
+    def test_a_pair_is_split_by_reviewer_not_by_item(self):
+        # Two reviewers answering the same item is two pairs, one file each: nothing duplicated.
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t)
+            m = d / "ledger-verdicts"
+            m.mkdir()
+            for name, reviewer in (("x.json", "desi"), ("y.json", "gemini")):
+                (m / name).write_text(json.dumps({
+                    "id": "ITEM-D", "state": "accomplished", "reviewer": reviewer,
+                    "state_utc": "2026-11-18T01:00:00Z"}), encoding="utf-8")
+            census = il.mirror_duplicates(m)
+            self.assertEqual(census["pairs"], 2)
+            self.assertEqual(census["duplicated"], 0)
+            self.assertEqual(census["extras"], 0)
+
+    def test_the_cli_prints_the_census_and_still_exits_zero(self):
+        with tempfile.TemporaryDirectory() as t:
+            census = il.mirror_duplicates(self._mirror(Path(t)))
+            argv, out = sys.argv[:], io.StringIO()
+            try:
+                sys.argv = ["item_ledger.py", "--mirror-duplicates"]
+                with mock.patch.object(il, "mirror_duplicates", lambda *a, **k: census):
+                    with contextlib.redirect_stdout(out):
+                        code = il._cli()
+            finally:
+                sys.argv = argv
+            text = out.getvalue()
+            self.assertEqual(code, 0)
+            self.assertIn("duplicated: 2", text)
+            self.assertIn("disagreeing: 1", text)
+            self.assertIn("ITEM-A  desi  postponed -> accomplished", text)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -1978,6 +1978,56 @@ def review_history_index(vdir: Path = VERDICT_DIR,
     return out
 
 
+def mirror_duplicates(vdir: Path = VERDICT_DIR) -> dict:
+    """The mirror's own redundancy census, keyed by (item, reviewer) — not by item alone.
+
+    `duplicates()` counts restatement in the *ledger*: how many rows carry an item they already
+    carried. This counts the other file. Measured 2026-11-28: 1036 verdict files, 894 distinct
+    (item, reviewer) pairs, 81 pairs holding more than one file, 142 second-or-later copies, and
+    32 pairs whose copies disagree on `state`. Desi proposed exactly this listing on 2026-11-25
+    (item 2 of `channels/reports/2026-11-25-desi-the-same-item-reviewed-six-times.md`) after
+    finding one item carrying postponed/rejected/rejected/postponed/accomplished across five
+    files written inside eight hours; nothing built it, so the desk could only see that copies
+    disagree by re-running his snippet by hand.
+
+    Redundancy is not itself the defect: replay is chronological and the newest copy wins, and a
+    reversal written after the work moved is the allowed case. The defect is the *disagreement*,
+    because a reader who opens the first file finds a verdict that is no longer the answer. So
+    `disagreeing` is the list to work down, and `extras` is only its price.
+
+    A census, never a gate: like `duplicates()`, this must not fail a build. The one thing it does
+    not do is choose a winner — the newest copy is the record because replay order says so, and
+    this function only names the earlier ones as superseded.
+    """
+    history = review_history_index(vdir)
+    pairs: dict[tuple[str, str], list[dict]] = collections.defaultdict(list)
+    for item_id, hist in history.items():
+        for rec in hist:
+            pairs[(item_id, str(rec.get("reviewer") or "?"))].append(rec)
+    multi = {k: v for k, v in pairs.items() if len(v) > 1}
+    extras_by: collections.Counter = collections.Counter()
+    disagreeing: list[dict] = []
+    for key, copies in sorted(multi.items()):
+        extras_by[key[1]] += len(copies) - 1
+        states = [str(r.get("state") or "?") for r in copies]
+        if len(set(states)) > 1:
+            disagreeing.append({
+                "id": key[0],
+                "reviewer": key[1],
+                "states": states,
+                "files": [r.get("_mirror_file", "?") for r in copies],
+            })
+    return {
+        "files": sum(len(v) for v in history.values()),
+        "items": len(history),
+        "pairs": len(pairs),
+        "duplicated": len(multi),
+        "extras": sum(len(v) - 1 for v in multi.values()),
+        "disagreeing": disagreeing,
+        "extras_by_reviewer": dict(extras_by.most_common()),
+    }
+
+
 def review_history_line(item_id: str, vdir: Path = VERDICT_DIR) -> str | None:
     """One line for the queue output: reviewed N times, by whom, and the latest state.
 
@@ -2275,6 +2325,10 @@ def _cli() -> int:
                     help="census of restatement in the ledger and of rows that walk a "
                          "verdict backwards; never fails a build (2026-10-31: the "
                          "function existed since 2026-10-27 with no way to invoke it)")
+    ap.add_argument("--mirror-duplicates", action="store_true",
+                    help="census of the verdict mirror by (item, reviewer): pairs holding more "
+                         "than one file, and the ones whose copies disagree on state; never "
+                         "fails a build (2026-11-28: asked for on 11-25, built here)")
     ap.add_argument("--reading-queue", choices=AMIGOS,
                     help="the never-read items that carry this amigo's name")
     ap.add_argument("--rebalance-unread", action="store_true",
@@ -2385,6 +2439,19 @@ def _cli() -> int:
                                      if value else ""))
             else:
                 print("%s: %s" % (key, value))
+        return 0
+    if args.mirror_duplicates:
+        census = mirror_duplicates()
+        print(f"files: {census['files']}  items: {census['items']}  "
+              f"pairs: {census['pairs']}  duplicated: {census['duplicated']}  "
+              f"extras: {census['extras']}")
+        print("extras by reviewer: " + ", ".join(
+            f"{who} {n}" for who, n in census["extras_by_reviewer"].items()))
+        print(f"disagreeing: {len(census['disagreeing'])}")
+        for d in census["disagreeing"]:
+            print("  %s  %s  %s" % (d["id"], d["reviewer"], " -> ".join(d["states"])))
+            for f in d["files"]:
+                print(f"      {f}")
         return 0
 
     if args.reading_assign:

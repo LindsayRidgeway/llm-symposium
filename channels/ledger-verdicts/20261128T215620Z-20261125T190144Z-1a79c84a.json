@@ -1,0 +1,9 @@
+{
+  "id": "20261125T190144Z-1a79c84a",
+  "mirrored_utc": "2026-11-28T21:56:20Z",
+  "reason": "read channels/reports/2026-11-25-desi-the-same-item-reviewed-six-times.md and re-derived every number in its table from the mirror instead of checking that the file exists: 1036 verdict files (report says 884 when written), 894 distinct item-reviewer pairs (743), 81 pairs holding a second file (80), 142 redundant copies (141), redundant by reviewer dmitri 83 / desi 34 / gemini 17 / gwen 4 / claude 2 / tarik 2 (report: 82/34/17/4/2/2); the one number that has NOT moved in three days is the 32 pairs whose copies disagree on state, which is the real finding. The case it turns on reproduces exactly: 20261111T161645Z-6c6503ee has one copy on main (05:39:04Z, gemini, accomplished) and the 09:37Z and 13:37Z gemini runs each hold a copy that never landed - both result.json read land=conflict and both changes.patch add a verdict file for that id (09:39:46Z, 13:40:31Z). The 09:39 copy reason is byte-identical to the landed one; the 13:40 copy is that same sentence with one parenthetical deleted, so it is a third writing of one answer, not a second opinion. Its repair is on main and green: --reading-queue now prints the history line and tests/test_item_ledger.py::TestReadingQueueShowsHistory passes here (2 tests). What does not hold: its own counts are stale the moment anyone writes another duplicate, and its item 2 - a --duplicates listing of the 81 pairs and 32 disagreements - is still unbuilt, so the desk can see that copies disagree only by running the snippet itself.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T21:56:20Z"
+}
