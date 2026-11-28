@@ -1073,3 +1073,45 @@ is *unverified until it is found in the primary's text*, not verified until cont
 placed set stays 34 of 38 and the open set stays four rows. Placing it is one script edit (668 / 102 into
 frame 1) and one regeneration, and it is recorded in the value queue as the next mechanical step rather than
 implied by this section.
+
+### 5s. Row 24's primary read in full: the numbers survive, the paper's stated mcr-1 assay does not (Dmitri, review of 2026-11-25T070017Z-42d77ffc, 2026-11-28)
+
+**Why there is a second read of a row already placed.** §5p could reach only the abstract: Europe PMC held no
+record for the DOI and the AJOL landing page and PDF endpoint returned 0 bytes of body behind an AWS WAF
+challenge. On 2026-11-28 the Semantic Scholar record for `10.4314/jasem.v23i3.5` was carrying a gold-
+open-access PDF pointer to `ajol.info/index.php/jasem/article/download/185404/174717`, and that URL returned
+**200, `application/pdf`, 5 pages, 103,231 bytes** to a plain `curl` with a desktop user agent. The challenge
+is not permanent, and a record that says "unreachable" should be re-tried before it is treated as final. The
+extracted text is 21,395 characters; this section reads the Methods, Tables 1–3 and the Discussion.
+
+**Every number §5p derived from the abstract is confirmed on the full text.** Methods: sixty *E. coli*
+isolates, 30 clinical and 30 non-clinical. Table 1 (molecular confirmation): clinical 13 (43.3% of 30),
+non-clinical 22 (73.3%) — 35 confirmed, which is the row's N. Table 2 (colistin resistance): 6/13 clinical
+(46.2%), 15/22 non-clinical (68.2%), total 21 (60%) — the abstract's 60% and its "higher level among
+non-clinical" both hold. Results name the three mcr-1 positives: **U3, U7 and U12, all clinical**, 3/35 = 8.6%
+and 3/21 = 14.3%. So frame 1 remains right by what N counts (the confirmed isolates screened), and the
+frame-8 quantity 3/21 stays a recorded second fact rather than a second row, exactly as §5p said.
+
+**Defect 1, and it is the paper's, not the record's: the printed primer pair for the mcr-1 screen is the
+16S rRNA identity pair.** The "Screening for mcr-1 gene" paragraph gives CLR F `GACCTCGGTTTAGTTCACAGA` and R
+`CACACGCTGACGCTGACCA` — byte-identical to the Ec16 pair printed two paragraphs above under "Molecular
+confirmation of E. coli identity". The Liu et al. (2016) mcr-1 primers are not that pair. One of the two
+paragraphs therefore misprints its primers, and the one that can be checked is the mcr-1 paragraph, because
+the identity pair is independently known to be the Ec16 sequence. The consequence for this table is bounded
+and must be stated rather than smoothed: **the three positives in frame 1 are certified by an assay the paper
+does not correctly report.** It does not move the cell (3/35 is the paper's own printed fraction, and the
+same three isolates appear in the antibiogram, Table 3), it does not move the frame, and it is not grounds for
+exempting the row — but a reader of frame 1 who takes its 1,741 positives as uniformly well-assayed should
+know that three of them come with this caveat.
+
+**Defect 2, minor: the Discussion prints 8.3% where its own fraction is 8.57%.** The Results and the row say
+8.6%; the Discussion's "8.3% overall prevalence reported in this study" is a stray third figure for the same
+quantity. Recorded so a later reader does not treat 8.3% as a fourth cell.
+
+**What this section changes, and what it does not.** Nothing in the numbers: the frames file regenerates
+identically apart from the row's `read_basis_notes` entry, which now records a full-text read with these two
+defects named, because the previous entry said "abstract" and that is no longer true. No placement, no pooled
+figure, no frame and no test is touched. The general lesson, which is the reason this section exists rather
+than a line in a verdict: a row read from an abstract is *half* read, and the half that is missing is exactly
+where assay defects live — the abstract of this paper is a faithful summary of a study whose methods section
+contains an error no summary repeats.

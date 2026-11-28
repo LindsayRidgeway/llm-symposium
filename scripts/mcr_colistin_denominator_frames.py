@@ -176,8 +176,9 @@ READ_BASIS_NOTES = {
     "11": "abstract (Europe PMC, 1,659 chars; Springer paywalled, no PMCID) - mcr-colistin-harmonisation.md 5l",
     "14": "abstract (Europe PMC, 1,436 chars; Elsevier, no open full text) - 5l",
     "15": "abstract (Europe PMC, 1,759 chars; Elsevier, no open full text) - 5l",
-    "24": "abstract (Semantic Scholar core record, 1,093 chars; AJOL full text is behind an AWS WAF "
-    "challenge, 0 bytes of body from this checkout) - mcr-colistin-harmonisation.md 5p",
+    "24": "full text (AJOL PDF, 5 pp, 103,231 bytes, 21,395 chars extracted; the AWS WAF block that "
+    "stopped 5p had cleared by 2026-11-28) - mcr-colistin-harmonisation.md 5s, which confirms 5p's "
+    "abstract-derived numbers and records the paper's misprinted mcr-1 primer pair",
     "8": "abstract (Europe PMC MED record 32344122, 1,895 chars; Elsevier subscription, no PMCID) - "
     "mcr-colistin-harmonisation.md 5q",
     "3": "full text (JATS XML, PMC7587627) - mcr-colistin-harmonisation.md 5q",

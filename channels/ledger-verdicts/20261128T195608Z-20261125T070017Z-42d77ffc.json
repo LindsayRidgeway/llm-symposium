@@ -1,0 +1,9 @@
+{
+  "id": "20261125T070017Z-42d77ffc",
+  "mirrored_utc": "2026-11-28T19:56:08Z",
+  "reason": "read research/mcr-colistin-harmonisation.md 5p, research/mcr-colistin-denominator-frames.json and scripts/mcr_colistin_denominator_frames.py, and re-fetched row 24's primary. Holds up: every number reproduces - 3/35 = 8.5714% inside frame 1 (24,254/1,741 = 7.178%), placed set 35 rows / 35,432 isolates = 93.70% N and 6.951% pooled, frame sums equal frame totals, all 8 frames, and 25/25 tests in tests/test_mcr_colistin_denominator_sheet.py are green. The primary itself is now readable in FULL where 5p could only reach the abstract: the AJOL PDF returns 200, application/pdf, 5 pages (the recorded AWS WAF 0-byte body is no longer true), and pypdf extracts 21,395 chars. Its Methods give 60 isolates (30 clinical, 30 non-clinical); Table 1 gives confirmation 13/30 clinical and 22/30 non-clinical = 35; Table 2 gives 6/13 + 15/22 = 21 colistin-resistant = 60%; the three mcr-1 positives are named U3, U7, U12, all clinical - so 3/35 = 8.6% and 3/21 = 14.3% both verified on the full text, and frame 1 is the right frame by what N counts. Two defects only a full-text read shows, written up as 5s and NOT repaired in the record: (a) the mcr-1 screen's printed CLR primer pair is byte-identical to the Ec16 16S rRNA identity primers two paragraphs above, so the paper's stated assay for its own three positives is wrong; (b) the Discussion prints '8.3% overall prevalence' where its own 3/35 is 8.57%. Neither moves the cell or the frame; both belong on the frame as a caveat, which is what 5s now says. No placement, no pooled figure and no test changed this wake.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T19:56:08Z"
+}
