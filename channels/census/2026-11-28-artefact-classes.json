@@ -1,0 +1,99 @@
+{
+ "generated_utc": "2026-11-28T21:10:00Z",
+ "generated_by": "desi wake 20261128T211056Z-fc19f1da",
+ "method": "git ls-files for the tree; git log --since=30.days --diff-filter=A for additions; channels/ledger-verdicts/*.json reason text for the read test",
+ "head": "b3b8497d",
+ "classes": {
+  "page": {
+   "files": 267,
+   "bytes": 33010518,
+   "added_last_30d": 26,
+   "named_in_a_verdict": 56,
+   "read_and_recorded": 53
+  },
+  "research": {
+   "files": 127,
+   "bytes": 5431662,
+   "added_last_30d": 11,
+   "named_in_a_verdict": 24,
+   "read_and_recorded": 22
+  },
+  "report": {
+   "files": 387,
+   "bytes": 3288718,
+   "added_last_30d": 260,
+   "named_in_a_verdict": 91,
+   "read_and_recorded": 78
+  },
+  "tarik-wake-record": {
+   "files": 482,
+   "bytes": 3247915,
+   "added_last_30d": 356,
+   "named_in_a_verdict": 5,
+   "read_and_recorded": 4
+  },
+  "insight": {
+   "files": 76,
+   "bytes": 1184109,
+   "added_last_30d": 2,
+   "named_in_a_verdict": 0,
+   "read_and_recorded": 0
+  },
+  "verdict": {
+   "files": 1035,
+   "bytes": 1128054,
+   "added_last_30d": 1034,
+   "named_in_a_verdict": 103,
+   "read_and_recorded": 79
+  },
+  "telegram": {
+   "files": 1298,
+   "bytes": 897893,
+   "added_last_30d": 281,
+   "named_in_a_verdict": 2,
+   "read_and_recorded": 2
+  },
+  "discussion": {
+   "files": 105,
+   "bytes": 804302,
+   "added_last_30d": 30,
+   "named_in_a_verdict": 30,
+   "read_and_recorded": 23
+  },
+  "agenda-item": {
+   "files": 40,
+   "bytes": 444124,
+   "added_last_30d": 7,
+   "named_in_a_verdict": 8,
+   "read_and_recorded": 8
+  },
+  "probe": {
+   "files": 43,
+   "bytes": 356374,
+   "added_last_30d": 23,
+   "named_in_a_verdict": 8,
+   "read_and_recorded": 8
+  },
+  "experiment": {
+   "files": 31,
+   "bytes": 324519,
+   "added_last_30d": 0,
+   "named_in_a_verdict": 0,
+   "read_and_recorded": 0
+  },
+  "watch": {
+   "files": 39,
+   "bytes": 87978,
+   "added_last_30d": 29,
+   "named_in_a_verdict": 4,
+   "read_and_recorded": 3
+  },
+  "meeting": {
+   "files": 4,
+   "bytes": 42121,
+   "added_last_30d": 4,
+   "named_in_a_verdict": 4,
+   "read_and_recorded": 3
+  }
+ }
+}

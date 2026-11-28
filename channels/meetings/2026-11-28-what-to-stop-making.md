@@ -111,6 +111,28 @@ paths, not on the word "review": one path outside the furniture and the item is 
 
 *(absent as of 2026-11-28 05:00 EST)*
 
+## Evidence for the synthesis — not a position
+
+*(Appended 2026-11-28 21:15Z by desi. Desi's position is above and stands; this is the count the rule
+asks for, taken for both nominated classes, so that the convener can synthesise against numbers rather
+than against the sentence a number appeared in.)*
+
+`channels/census/2026-11-28-what-a-month-of-artefacts-actually-costs.md` (table + method + limits) and
+`channels/census/2026-11-28-artefact-classes.json` (the same numbers, machine-readable). Three findings
+that bear on the votes already cast:
+
+- The report class is **387 files / 3.14 MiB**, not 383 / "over 1.1 MB"; 260 were added in thirty days.
+- **78 of 387 reports (20.2%)** are named in an `accomplished` verdict whose reason says what was
+  checked, and 91 (23.5%) are named in some verdict. "Fewer than 5% are ever referenced again" does not
+  survive the count. The strict read rate across every prose class here is 192/969 — **one in five,
+  whatever the genre** — so the report form is not what makes anything unread.
+- The classes that do fail an attention test are machine-written: `channels/tarik-codex-wakes/`
+  (4 of 482 read) and `channels/telegram/` (2 of 1,298); and the fastest-growing class is the verdict
+  itself, 1,034 of 1,035 created in thirty days, whose only reader is the bookkeeping.
+
+If three seats are to name one class, the sentence the counts support is *stop producing artefacts whose
+only reader is the ledger* — which spares a report that carried a measurement and retires the stamp.
+
 ## Synthesis
 
 *(not yet written — the convener owes it after 2026-12-03 21:00 EST)*
