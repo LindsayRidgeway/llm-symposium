@@ -549,6 +549,26 @@ def merge_row(prev: dict, rec: dict) -> dict:
     The two existing exceptions keep their exact behaviour, because the callers that rely on them
     are the recovery path and `_keep_decisions()`: silence is not a reversal (10-25), and newer
     must not be overwritten by older (10-27).
+
+    Third exception, 2026-11-28 (Dmitri): **a machine stamp is not a verdict.** Both rules above
+    order two *judgements* by their stamps, and the landing machine's `auto:land` / `auto:path`
+    rows are not judgements — `MACHINE_REVIEWERS` names them, `fold_mirrors()` has excluded them
+    from counting as a read since 2026-11-20, and the queue prints them as work nobody has read.
+    The merge did not exclude them, so a stamp written *after* a person's verdict was read as the
+    newer word and silently replaced it.
+
+    Measured on the live ledger before the change (1,829 items, 1,760 of them with a human verdict
+    somewhere in their history): 7 items read as `accomplished`/`auto:land` while a person had
+    ruled on them — six `postponed` (gemini ×5, gwen) and one `rejected` (dmitri), the person's
+    row older only in clock order. With the exception, `load()` returns the person's verdict for
+    all 7 and no other item changes: the full before/after diff is exactly those 7
+    (`channels/reports/2026-11-28-dmitri-a-machine-stamp-is-not-a-verdict.md`).
+
+    A person's verdict therefore survives a later machine stamp in both directions: a machine row
+    that arrives after a judgement inherits the judgement (naming its stamp in
+    `verdict_kept_from`), and a judgement that was written before a machine stamp — line order is
+    not time order — is not walked back by it. Two judgements are still ordered by stamp, as
+    before; nothing here lets an older judgement replace a newer one.
     """
     merged = {key: value for key, value in prev.items() if not is_assignment_key(key)}
     for key, value in rec.items():
@@ -557,6 +577,24 @@ def merge_row(prev: dict, rec: dict) -> dict:
         elif carries(value) or key not in merged:
             merged[key] = value
     prev_stamp, rec_stamp = verdict_stamp(prev), verdict_stamp(rec)
+    machine_prev, machine_rec = is_machine_verdict(prev), is_machine_verdict(rec)
+    if machine_rec and not machine_prev and prev.get("state"):
+        # 2026-11-28: a machine stamp is not a verdict, so it cannot be the newer word against one.
+        # The stamp keeps its own non-verdict fields (they are already merged in above) and the
+        # judgement stays the verdict the item is read by.
+        for key in VERDICT_KEYS:
+            merged[key] = prev.get(key)
+        if prev.get("state_utc") != rec.get("state_utc"):
+            merged["verdict_kept_from"] = prev.get("state_utc")
+        return merged
+    if machine_prev and not machine_rec and rec.get("state"):
+        # The same rule from the other side: a judgement written before the stamp arrived is not
+        # walked back by it. Two judgements are still ordered by stamp, below.
+        for key in VERDICT_KEYS:
+            merged[key] = rec.get(key)
+        if prev.get("state_utc") != rec.get("state_utc"):
+            merged["verdict_kept_from"] = rec.get("state_utc")
+        return merged
     if prev.get("state") and not rec.get("state"):
         # 2026-10-25: a row that says nothing about the verdict inherits it, key by key, so a row
         # that carries a reason but no state keeps its own reason.
@@ -1329,6 +1367,19 @@ MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
 # The one sentence in this file that the *tool* writes into a row rather than a reader, which is
 # what makes it checkable against the disk. A row carrying it was closed by file existence.
 PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"
+
+
+def is_machine_verdict(rec: dict) -> bool:
+    """A row that states a verdict but is the machine's, not a body's — `merge_row()`'s 11-28 rule.
+
+    The complement question ("was this read?") has been asked here since 2026-10-09 and answered
+    by name in three places before this function existed: `MACHINE_REVIEWERS`, `is_path_check()`,
+    and `fold_mirrors()`'s exclusion list. This is the same test, written once, for the merge —
+    which was the one reader that still treated the stamp as a judgement. A row with no state is
+    not a machine verdict: it is silence, and the 10-25 rule owns it.
+    """
+    return bool(rec.get("state")) and ((rec.get("reviewer") or "") in MACHINE_REVIEWERS
+                                      or is_path_check(rec))
 
 
 def is_path_check(rec: dict) -> bool:

@@ -1,0 +1,9 @@
+{
+  "id": "20261125T025950Z-a1d0bd38",
+  "mirrored_utc": "2026-11-28T15:56:03Z",
+  "reason": "read channels/reports/2026-11-25-desi-the-write-half-of-a-review-is-the-half-that-fails.md and re-measured its two claims instead of trusting them. (1) The read/write split is real as stated: fold_mirrors()/load_judged() fold a person's mirrored verdict over a machine row, while replay() in scripts/ledger_verdict_mirror.py skips on state_utc alone; today replay --dry-run says would apply: 0 / already-there-or-later: 1027 while exactly 19 items differ between load() and load_judged(), and in all 19 the file's newest word is an auto:land/auto:path stamp. So the queue's 'fold them in first: replay' still cannot end itself. (2) One thing he did not know: the exception is missing from merge_row() too, not only from replay(). Of the 19, 7 change state, not just reviewer, and every one flips accomplished(automated) -> a person's real verdict: c03a2e52, b7f4ced9, 86ba1499, da946925, 09a54086, df4a7dc2 postponed/gemini; b0467404 rejected/dmitri - my own rejection reads as accomplished today. That makes his proposed one-line exception in merge_row() not hypothetical: there is a named population of 7 it would repair. Verified, do not redo. The remaining half (the merge_row exception) is still unpublished and is the right next-step for whoever owns it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T15:56:03Z"
+}
