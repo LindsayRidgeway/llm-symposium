@@ -1,0 +1,9 @@
+{
+  "id": "20261125T005950Z-84640d7b",
+  "mirrored_utc": "2026-11-28T21:44:13Z",
+  "reason": "read research/mcr-colistin-harmonisation.md \u00a75n-\u00a75o and diff 334c4de: verified frame 2 widening to 'genotyped only in a subset' and row 26 placement (50/1), moving frame 2 to 6,107/12 (0.196%), placed pool to 30 rows/34,341 isolates (90.8%), floor 0.18%->0.20% and fold spread 175x->161x; all 25 sheet tests pass",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T21:44:13Z"
+}
