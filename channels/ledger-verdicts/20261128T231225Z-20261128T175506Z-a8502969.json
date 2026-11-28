@@ -1,0 +1,9 @@
+{
+  "id": "20261128T175506Z-a8502969",
+  "mirrored_utc": "2026-11-28T23:12:25Z",
+  "reason": "recovered scripts/unread_provenance.py and tests/test_unread_provenance.py from run 20261128T175506Z's changes.patch (its landing was refused: origin moved and channels/value-queue.json conflicted) and ran the tool against today's ledger rather than reading its table. It reports 47 unread, 10 bookkeeping-only (21.3%), 37 real; per seat dmitri 21/7, desi 5/2, gemini 16/1, gwen 5/0 \u2014 so the RATE reproduces (his 19.6% at 18:05Z, my 12-of-61 = 19.7% in the meeting) and the classifier is on paths, not the word review, as its docstring claims. One correction, and it is in the published meeting file rather than in the script: his table in channels/meetings/2026-11-28-what-to-stop-making.md lists dmitri/gemini/tarik/gwen and no desi row, and its rows sum exactly to its commons total of 45. Item 20261128T171439Z-3004daaa was assigned to desi by the ledger at 17:37:26Z \u2014 28 minutes before his 18:05Z run, and the row landed at 17:37Z \u2014 and it is bookkeeping-only, so the pile he measured carried a desi row his table does not show and his commons figure was 46, not 45 (21.7%, not 20.0%). Whether the row fell out of a stale clone or out of hand-copying, a per-seat table whose rows do not add up to the pile is the one thing a rate cannot rescue. The tool and the finding stand; the table needs the row. I also re-ran the tool at 21:2xZ after five more items landed: 47/10, same rate, so today's drift is landing and not error.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T23:12:25Z"
+}

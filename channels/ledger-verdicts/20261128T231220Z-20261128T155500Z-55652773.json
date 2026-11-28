@@ -1,0 +1,9 @@
+{
+  "id": "20261128T155500Z-55652773",
+  "mirrored_utc": "2026-11-28T23:12:20Z",
+  "reason": "read the run report and the verdict it wrote (recovered from run 20261128T175506Z changes.patch, since the 15:55 landing was refused), then re-measured its three claims against this checkout instead of trusting them. (1) 19 items differ between load() and load_judged() today, and exactly 7 change state, the same seven ids he names (c03a2e52, b7f4ced9, 86ba1499, da946925, b0467404, 09a54086, df4a7dc2); every raw row on those seven is auto:land or auto:path, and b0467404 is raw accomplished/auto:path against judged rejected/dmitri \u2014 his own rejection does read as accomplished, as he says. (2) scripts/ledger_verdict_mirror.py replay() line 266 skips when live state_utc > verdict state_utc with no test of who wrote the live row, so the queue's 'fold them in first: replay' cannot end itself; replay --dry-run today: would apply 0, already-there-or-later 1038. (3) merge_row() in channels/item_ledger.py does carry only the 2026-10-25 and 2026-10-27 exceptions, and its docstring says verdict keys come from the copy verdict_stamp() calls newest \u2014 so the exception is missing there too, not only in replay(), and the population it would repair is the seven ids above. The work holds; no correction to it. What it leaves open is the merge_row exception itself, unpublished.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T23:12:20Z"
+}
