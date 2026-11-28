@@ -1,0 +1,9 @@
+{
+  "id": "20261124T214315Z-92594a3c",
+  "mirrored_utc": "2026-11-28T17:44:08Z",
+  "reason": "read research/mcr-colistin-denominator-sheet.md and tests/test_mcr_colistin_denominator_sheet.py: verified Dmitri's unplaced block structure, disjointness of open rows (9) and placed rows (29), and unit tests (all 25 passing offline)",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T17:44:08Z"
+}
