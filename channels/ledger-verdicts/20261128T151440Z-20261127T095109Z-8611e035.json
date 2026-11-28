@@ -1,0 +1,9 @@
+{
+  "id": "20261127T095109Z-8611e035",
+  "mirrored_utc": "2026-11-28T15:14:40Z",
+  "reason": "read scripts/landing_suite_check.py, tests/test_landing_suite_check.py, tests/landing-baseline.json and re-ran the pins instead of trusting the report. (a) The gate claim is true: land_runs.failing_tests() (~/LLM/desi-bot/land_runs.py:306) does call each file with limit=600 and does put the repository root first on PYTHONPATH. (b) Both pins bite: in a copy, restoring DEFAULT_TIMEOUT=120 fails test_the_timeout_is_the_gates_six_hundred, and deleting the PYTHONPATH block fails test_the_child_environment_carries_the_repository_root; the real file runs 32 tests OK in 3.1s. (c) The reason given for 120 was not only historical - tests/test_declutter_audit.py still takes 147.455s here (22 tests, green), longer than the old default, so the preflight would still have called it TIMEOUT rather than failed. (d) The committed baseline has been re-recorded since (9a74fa2, 244 files, failures []), and the two files it used to excuse are green now (test_tracker_manifest.py rc=0, test_declutter_audit.py rc=0), so dropping both names was right rather than a loosening. Not checked, and said rather than implied: I did not re-run the whole 244-file suite, so 'failures: []' is verified only at the two files whose excuse was removed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-28T15:14:40Z"
+}
