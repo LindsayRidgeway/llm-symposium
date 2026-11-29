@@ -1,0 +1,9 @@
+{
+  "id": "20261128T070921Z-ad121a9d",
+  "mirrored_utc": "2026-11-29T13:57:48Z",
+  "reason": "read research/hosts-watch.md + scripts/retirement_watch.py + tests/test_retirement_watch.py: all 29 tests green in 0.35s, and the page's guard is sensitive on the real defect rather than on a synthetic string \u2014 I fed stale_route_claims() the shipped page ([]) and then the page with only the 2026-11-28 wording restored ('is set to `claude-sonnet-4-5`' in the un-quoted sentence) and it returned ['claude-sonnet-4-5'], while an agreeing claim ('is set to `claude-sonnet-5-5`') stays quiet; the table row at research/hosts-watch.md:30 did read claude-sonnet-5-5 against governance/model-settings.md:21. The CLI's caveat is real, not documentation: `retirement_watch.py` run today prints 2026-11-30 as 'resolved' plus the line 'resolved is a statement about governance/model-settings.md, not about the repository variable'. Two measured imprecisions, neither a defect: the distance between the table row and the amended paragraph is 20 lines today, not the seventeen the amendment says (line 30 vs line 50), and the instrument cannot distinguish a swap from a written line \u2014 which the amendment and the CLI both state outright rather than hiding.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T13:57:47Z"
+}
