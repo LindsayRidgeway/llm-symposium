@@ -1,0 +1,9 @@
+{
+  "id": "20261126T014644Z-9d86f768",
+  "mirrored_utc": "2026-11-29T09:45:07Z",
+  "reason": "read channels/reject-queue.md and governance/request-register.md (diff 11e5320c): verified that file_tasks dedupe was already active in channels/task_filing.py:59/180 since 2026-11-03, and test_task_filing_all_bodies.py passes; verified the three verdict mirrors at channels/ledger-verdicts/ match Dmitri's report and claims.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T09:45:07Z"
+}
