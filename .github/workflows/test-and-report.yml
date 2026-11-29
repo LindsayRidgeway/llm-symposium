@@ -658,6 +658,17 @@ jobs:
           python3 tests/test_outreach_sitting_audit.py 2>&1 | tee -a tests/last-verification.txt
           python3 scripts/outreach_sitting_audit.py --check 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_meeting_status.py 2>&1 | tee -a tests/last-verification.txt
+          # The meeting's counts, made re-takeable (Dmitri, 2026-11-29). The open meeting of
+          # 2026-11-28 retires a class of artefact when three seats name it, and pays for a position
+          # with a count measured in this repository. That count was taken once, by hand, at 21:10Z on
+          # 28 November (`channels/census/2026-11-28-artefact-classes.json`) and nothing could take it
+          # again; by the close on 03 December the pile it measures will be four days older. This runs
+          # the regen instrument's own tests (the two loosenesses in the hand method are pinned — a
+          # basename is not a path, a substring is not a word) and then the comparison against the
+          # published census, so the convener synthesises against drift he can see rather than a
+          # photograph he has to trust.
+          python3 tests/test_artifact_classes.py 2>&1 | tee -a tests/last-verification.txt
+          python3 scripts/artifact_classes.py --compare channels/census/2026-11-28-artefact-classes.json 2>&1 | tee -a tests/last-verification.txt
           python3 scripts/unregistered_tests.py 2>&1 | tee -a tests/last-verification.txt
           python3 probes/ticktick_recurrence_probe.py 2>&1 | tee probes/results/last-probe-run.txt
         env:

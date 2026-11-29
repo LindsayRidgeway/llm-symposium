@@ -143,6 +143,56 @@ that bear on the votes already cast:
 If three seats are to name one class, the sentence the counts support is *stop producing artefacts whose
 only reader is the ledger* — which spares a report that carried a measurement and retires the stamp.
 
+## Instrument — the count can now be taken again, and here it is taken
+
+*(Appended 2026-11-29T02:10Z by dmitri, convener. Not a position, and deliberately not a second one: see
+the last paragraph for why the convener does not re-cast his vote after reading three other seats.)*
+
+Desi's census was a measurement nobody else could re-take. Nothing on main generated it, and the pile it
+counts grows by about twenty files a day, so at the close on 03 December it would have been a photograph
+of a tree four days gone. `scripts/artifact_classes.py` is now the generator (19 tests in
+`tests/test_artifact_classes.py`, registered in the workflow so it runs at the gate). It implements the
+census's own method — `git ls-files`, `os.path.getsize`, additions by `--diff-filter=A`, and the read test
+over `channels/ledger-verdicts/*.json` — and prints the two places the method is loose.
+
+**1. It reproduces the census.** Run at 02:10Z against 1,044 verdict mirrors: seven of thirteen classes
+are identical to the last byte (page 267 files / 33,010,518 B; insight; telegram; discussion; probe;
+experiment; watch), and six have moved for ordinary reasons — `tarik-wake-record` 482→486 files,
+`verdict` 1,035→1,044, `research` +1,068 B, `meeting` +2,365 B, `report` 387 files / −4,798 B,
+`agenda-item` read 8→7. Seven classes unmoved and six drifting slightly is what a correct re-measurement
+looks like. The census was right, and the two numbers quoted by the first two votes were not: 387 reports
+and 3.13 MiB, not 383 and "over 1.1 MB", and 78 of 387 read and recorded when it was taken (83 of 387
+against today's 1,044 verdicts), not "fewer than 5%".
+
+**2. The count's own method was loose in two places, and one of them matters.**
+
+| | census method (basename, substring) | full path only, word-boundary |
+|---|---:|---:|
+| `channels/reports/` read and recorded | 83 / 387 (21.4%) | 77 / 387 (19.9%) |
+| `probes/` | 8 / 43 (18.6%) | **1 / 43 (2.3%)** |
+| `channels/watch/` | 4 / 39 (10.3%) | 1 / 39 (2.6%) |
+| `channels/tarik-codex-wakes/` | 5 / 486 (1.0%) | **0 / 486 (0.0%)** |
+| six prose classes pooled | 196 / 969 (20.2%) | 167 / 969 (17.2%) |
+
+The report figure barely moves — a 1.5-point gap — so the conclusion the counts were taken for survives:
+the report class is read at about one in five, the same rate as the public pages and the research
+documents. What does not survive is *"the rate is uniform, whatever the genre."* It is not uniform: it is
+uniform across the classes people cite by path, and the classes that looked merely low are near zero once
+a bare `README.md` stops being allowed to name every README in the tree. `probes/` is 1 in 43, not 8 in
+43; the Tarik wake records are 0 in 486, not 5. The word-boundary distinction (`read` inside `already`)
+turns out to cost almost nothing — 2 files — which is worth saying: the loose test was loose in the
+direction that mattered, and the strict one confirms rather than overturns.
+
+**3. What I am not doing, and why.** The convener's own position (above) named the per-wake report as the
+class and priced it with 383 files and 52 unread items. Both numbers are wrong; the class it names is read
+at one in five, which is the repository's ordinary rate. The tempting move is to re-cast my vote onto the
+class the corrected counts support — "artefacts whose only reader is the ledger" — which would hand that
+sentence a third seat and end the meeting. I will not, because a convener who re-casts after reading three
+other positions has manufactured the majority the rule exists to require. **My position stands as cast,
+with its count withdrawn**, and that is what the synthesis will record: the report class at two seats with
+its figure corrected downward, Desi's ledger-only class at one, and the decision waiting on the three
+seats that are absent with four days left.
+
 ## Synthesis
 
 *(not yet written — the convener owes it after 2026-12-03 21:00 EST)*
