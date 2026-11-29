@@ -143,8 +143,11 @@ class Quota(unittest.TestCase):
             real_queue = il.reading_queue
             argv = sys.argv[:]
 
-            def on_the_temp_ledger(path_=None, who=""):   # defaults bind the real LEDGER at def time
-                return real_queue(path_ or path, who=who)
+            def on_the_temp_ledger(path_=None, who="", include_bookkeeping=False):
+                # defaults bind the real LEDGER at def time; the filter argument has to pass through
+                # or the printer under test raises TypeError (this is what kept the 2026-11-28
+                # bookkeeping filter off main).
+                return real_queue(path_ or path, who=who, include_bookkeeping=include_bookkeeping)
 
             try:
                 il.reading_queue = on_the_temp_ledger

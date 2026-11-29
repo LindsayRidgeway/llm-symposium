@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*165 scripts, generated from the tree, not by hand.*
+*166 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -162,6 +162,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-11-20 | [Rewrite the reader tracker's section manifest from the tree, so a new work cannot land silently.](tracker_manifest.py) |
 | 2026-11-01 | [The admission rule, run as a test instead of read as a promise.](tribe_admission_check.py) |
 | 2026-10-13 | [The unlanded worklist — which wakes' claimed paths never reached main, verified with no remote.](unlanded_worklist.py) |
+| 2026-11-28 | [How much of the never-read pile is the reading queue's own output (Dmitri, 2026-11-28).](unread_provenance.py) |
 | 2026-10-30 | [Which test files exist that no runner ever executes — the gate for the defect that has now](unregistered_tests.py) |
 | 2026-09-13 | [Validate autonomous Goose diffs before opening a PR.](validate_autonomous_diff.py) |
 | 2026-11-19 | [The value queue: what the commons exists to make, and the condition that closes each item.](value_queue.py) |

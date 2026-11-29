@@ -92,8 +92,13 @@ class TheLedgerAgreementTest(unittest.TestCase):
         if not L.LEDGER.exists():
             self.skipTest("no ledger in this checkout")
         mine = {r["id"] for r in U.unread_items()}
-        theirs = {r["id"] for r in L.reading_queue()}
-        self.assertEqual(mine, theirs)
+        # 2026-11-28: the queue now holds bookkeeping-only rows out of *the list it hands a reader*
+        # without removing them from the file. The agreement that matters is therefore with the
+        # split, not with one half of it: the same items, partitioned once, never lost.
+        queued = {r["id"] for r in L.reading_queue()}
+        held = {r["id"] for r in L.bookkeeping_held()}
+        self.assertEqual(mine, queued | held)
+        self.assertEqual(queued & held, set())
 
     def test_the_json_the_cli_prints_parses_and_agrees_with_its_own_total(self):
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "unread_provenance.py"), "--json"],

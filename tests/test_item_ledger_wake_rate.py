@@ -33,7 +33,11 @@ def row(item_id: str, amigo: str, assigned_to: str, filed: str = "2026-11-01T10:
     return {
         "id": item_id, "amigo": amigo, "title": "t " + item_id, "short_title": "short",
         "filed_utc": filed, "state": "accomplished", "reason": "landed",
-        "reviewer": "auto:land", "paths": ["channels/items.jsonl"],
+        # 2026-11-28: one real path, not just the ledger. A row whose whole diff is the ledger's own
+        # furniture is now held out of the queue (the class `is_bookkeeping_only` names), so a fixture
+        # made only of `channels/items.jsonl` would never reach the rate printer under test here.
+        "reviewer": "auto:land",
+        "paths": ["channels/items.jsonl", "channels/reports/2026-11-01-a-fixture-report.md"],
         "reading_assigned_to": assigned_to, "reading_assigned_by": "collect",
         "reading_assigned_kind": "draw", "reading_assigned_utc": "2026-11-01T11:00:00Z",
     }
@@ -72,7 +76,8 @@ class TestReadingQueuePrintsTheRate(unittest.TestCase):
         with mock.patch.object(il, "LEDGER", ledger), \
              mock.patch.object(il, "unreplayed_verdicts", lambda *a, **k: []), \
              mock.patch.object(il, "reading_queue",
-                               lambda path=None, who="": real_queue(ledger, who)), \
+                               lambda path=None, who="", include_bookkeeping=False:
+                               real_queue(ledger, who, include_bookkeeping=include_bookkeeping)), \
              mock.patch.object(il, "measured_cadence", lambda *a, **k: measured), \
              mock.patch.object(sys, "argv", argv), \
              contextlib.redirect_stdout(out):
