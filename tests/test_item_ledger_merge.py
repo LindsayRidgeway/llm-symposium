@@ -105,15 +105,33 @@ class RealLedgerTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.now), 800, "the ledger shrank — is the path right?")
         self.assertEqual(set(self.now), set(self.was))
 
+    # The two ids where a landing stamp outranked the only reader who judged the work. Both are
+    # `postponed` by gemini at 21:34:53Z and `accomplished` by `auto:land` at 21:52:42Z; the merge
+    # now reads the reader. Named rather than filtered, so a third id cannot join them silently:
+    # tests/test_item_ledger_machine_verdict.py pins the rule, this pins its footprint on the file.
+    MACHINE_BEHIND_A_READER = ("20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2")
+
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):
-        changed = []
-        for item_id, rec in self.now.items():
-            before = self.was[item_id]
-            if any(rec.get(k) != before.get(k) for k in il.DECISION_FIELDS):
-                changed.append((item_id, {k: (before.get(k), rec.get(k))
-                                          for k in il.DECISION_FIELDS
-                                          if rec.get(k) != before.get(k)}))
-        self.assertEqual(changed, [], f"{len(changed)} item(s) changed decision under the merge")
+        """The property that licensed the merge — with one measured exception, dated 2026-11-29.
+
+        The old rule was "a stated verdict wins whole, newest first", and the landing machine states
+        a verdict when it lands a run — after the reading. So two items read `postponed` by their
+        only reader and `accomplished` by `auto:land`, and the merge handed them to the machine.
+        That is not the merge being wrong about chronology; it is a stamp being read as a judgement.
+        The exception is therefore allowed only where the legacy answer came from a machine row and
+        a human verdict exists on the same id, and the merged answer is required to BE that verdict.
+        """
+        changed = [i for i, rec in self.now.items()
+                   if any(rec.get(k) != self.was[i].get(k) for k in il.DECISION_FIELDS)]
+        self.assertEqual(sorted(changed), sorted(self.MACHINE_BEHIND_A_READER),
+                         "the only decisions that may move are a stamp giving way to its reader")
+        for item_id in changed:
+            readers = [r for r in self._copies(item_id)
+                       if il.verdict_stamp(r) and not il.is_machine_verdict(r)]
+            self.assertTrue(readers, item_id)
+            newest = max(readers, key=il.verdict_stamp)
+            self.assertEqual(self.now[item_id]["state"], newest["state"], item_id)
+            self.assertEqual(self.now[item_id]["reviewer"], newest["reviewer"], item_id)
 
     def test_the_merge_only_ever_adds_fields(self):
         # The other half of the promise: the merged record is a superset of the last line, so a
@@ -136,6 +154,10 @@ class RealLedgerTest(unittest.TestCase):
                     continue
                 if key == "verdict_kept_from" and il.carries(rec.get("state")):
                     continue    # cleared on purpose: this row decided for itself
+                if key in il.VERDICT_KEYS and il.is_machine_verdict(before) and any(
+                        il.verdict_stamp(r) and not il.is_machine_verdict(r)
+                        for r in self._copies(item_id)):
+                    continue    # 2026-11-29: the last line was a stamp, not the verdict
                 lost.append((item_id, key, value, rec.get(key)))
         self.assertEqual(lost, [], f"{len(lost)} field(s) lost under the merge")
 
@@ -154,7 +176,10 @@ class RealLedgerTest(unittest.TestCase):
         self.assertTrue(census["disagree_state"], "no disagreement today — nothing is tested")
         for item_id in census["disagree_state"]:
             stated = [r for r in self._copies(item_id) if il.verdict_stamp(r)]
-            newest = max(stated, key=il.verdict_stamp)
+            readers = [r for r in stated if not il.is_machine_verdict(r)]
+            # 2026-11-29: where a reader judged the item, the newest *reader* decides; a landing
+            # stamp is kept in the file but never wins the item. Otherwise, unchanged.
+            newest = max(readers or stated, key=il.verdict_stamp)
             self.assertEqual(self.now[item_id]["state"], newest["state"], item_id)
 
     def _copies(self, item_id):

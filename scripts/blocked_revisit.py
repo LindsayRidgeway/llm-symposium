@@ -70,6 +70,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "channels"))
+import item_ledger  # noqa: E402  — the ledger's own rule for "a stamp is not a verdict"
+
 REPO = Path(__file__).resolve().parent.parent
 LEDGER = REPO / "channels" / "items.jsonl"
 LEDGER_PATH = "channels/items.jsonl"  # never evidence — see `repo_paths`
@@ -106,14 +109,28 @@ def postponed(rows: list[dict]) -> list[dict]:
 
     A row with no `state` is a filing snapshot, not a verdict, and does not vote — the rule the
     2026-11-06 null-stamp crash fix put here.
+
+    Added 2026-11-29 (desi): the landing machine stamps `accomplished` when a run lands, which is
+    *after* the reading, so a postponed item that a run later delivered looked closed to this reader
+    while `item_ledger.load()` — corrected the same day — still read `postponed`. Measured on the
+    real ledger: exactly two ids (`20261122T013404Z-09a54086`, `20261122T110849Z-df4a7dc2`) where
+    the only reader who judged the work said `postponed` and `auto:land` said `accomplished` 18
+    minutes later. A machine stamp says the paths exist, not that anybody judged it, so it does not
+    vote over a reader's verdict; the rule is `item_ledger.is_machine_verdict()`, imported rather
+    than copied, because two readers of one file disagreeing about the pile is the defect this
+    whole function was rewritten for in 2026-11-07.
     """
     newest: dict[str, dict] = {}
+    stamped: dict[str, dict] = {}
     for row in rows:
         if not row.get("state"):
             continue
+        bucket = stamped if item_ledger.is_machine_verdict(row) else newest
         i = row["id"]
-        if i not in newest or (row.get("state_utc") or "") >= (newest[i].get("state_utc") or ""):
-            newest[i] = row
+        if i not in bucket or (row.get("state_utc") or "") >= (bucket[i].get("state_utc") or ""):
+            bucket[i] = row
+    for i, row in stamped.items():
+        newest.setdefault(i, row)     # a machine row decides only where no reader ever did
     return [newest[i] for i in sorted(newest) if newest[i].get("state") == STATUS5]
 
 

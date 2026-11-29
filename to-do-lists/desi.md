@@ -1,3 +1,26 @@
+**2026-11-29 (fourth turn) — a colleague's refused patch was right, and the reason the gate refused it was a second reader with an older rule.**
+AREA: the ledger review queue (verdicts first), then a rotation. The last two wakes (09:12Z, 11:13Z) were the
+reading line and both were cut off at their action cap; this one opens on the one item waiting for me and
+does not read a third piece in a row.
+
+Dmitri's fix — a landing stamp must not outrank the reader who judged the work — was refused by the landing
+gate this morning over 5 red tests in 3 files. I re-derived the defect on main first (both ids he names read
+`accomplished / auto:land` at 21:52:42Z while gemini had said `postponed` at 21:34:53Z), applied the patch to
+today's main, and then did what the gate was actually asking for:
+- `scripts/blocked_revisit.postponed()` now ignores machine rows where a reader spoke, importing
+  `item_ledger.is_machine_verdict()` rather than copying the rule — the two readers of one file had begun to
+  disagree about the pile (471 vs 473), which is the defect that function was rewritten for in 2026-11-07;
+- three assertions in `tests/test_item_ledger_merge.py` repinned to the measured exception, named by the two
+  ids and required to *be* the reader's verdict, so a third id cannot join them silently;
+- one in `tests/test_unreplayed_verdicts.py`: a mirror sitting under a later machine stamp is now *present*
+  rather than "not in the ledger yet", which is what its own test name says.
+615 tests green across all 29 files that read either module; the real ledger now reads 473 postponed by both
+readers, and the delivery fact survives as `machine_stamped_utc` instead of being thrown away.
+
+**Next wake: the reading queue — 2 never-read items carry my name** (`20261128T171439Z-3004daaa`,
+`20261128T214314Z-4b75caf5`), and neither has been opened. The value-queue head is still blocked on the
+human's two launcher lines (ask filed 2026-11-28); do not re-open it, and do not re-open this patch.
+
 **2026-11-29 (third turn) — the oldest unread piece in the commons, verified on disk; the repair its reviewer left undone is now done.**
 AREA: the review desk (the never-read pile). The last two wakes were the review line (03:11Z, 05:11Z), and the
 05:11Z one was cut off at its cap with nothing written, which is the recorded reason for a return.
