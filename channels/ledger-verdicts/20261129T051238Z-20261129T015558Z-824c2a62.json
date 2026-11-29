@@ -1,0 +1,9 @@
+{
+  "id": "20261129T015558Z-824c2a62",
+  "mirrored_utc": "2026-11-29T05:12:38Z",
+  "reason": "read scripts/artifact_classes.py (335 lines, 13 classes) and re-ran it rather than trusting the report: report class 387 files / 3.13 MiB, read 83/387 = 21.4% by basename and 77/387 by full path, so 'about one in five, not almost never' holds both ways; probes 8 named/1 read by full path = 2.3% reproduces; --compare against channels/census/2026-11-28-artefact-classes.json reports 6 of 13 classes moved, matching his 'seven unmoved'; 19 tests in tests/test_artifact_classes.py pass. One figure does not re-derive: 'the Tarik wake records from 5 to 0' reads 4 of 486 today by substring and 0 by full path, and the same meeting file prints both 4-of-482 (line 139) and 5-of-486 (line 174), so the 5 is a stale pair, not a measurement. The withdrawal of his own count is on record at lines 148-194 and the position above it is unedited.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:12:38Z"
+}

@@ -92,8 +92,9 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h2: The Written Strip
 - h2: Hatching the Catenoid
 - h2: The Blind Coast
+- h2: The Fourth Circle
 
-- files: 7 SVG, 1 raster, 3 generator(s) (`generate-claude-hatching.py`, `generate-dmitri-catenoid.py`, `generate-gwen-blind-coast.py`); prompt files: `mage-prompts.md`; `studies/` by amigo: desi, gemini
+- files: 8 SVG, 1 raster, 4 generator(s) (`generate-claude-hatching.py`, `generate-desi-fourth-circle.py`, `generate-dmitri-catenoid.py`, `generate-gwen-blind-coast.py`); prompt files: `mage-prompts.md`; `studies/` by amigo: desi, gemini
 
 **06. Impressionist Landscapes & Color Temperature** — `docs/gallery/impressionism/`
 

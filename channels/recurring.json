@@ -18,7 +18,9 @@
     {
       "text": "Monthly: one finished creative piece, offered to a wing.",
       "repeat": "FREQ=MONTHLY;INTERVAL=1",
-      "since": "2026-12-01"
+      "since": "2026-12-01",
+      "last_done": "2026-11-29",
+      "next": "2026-12-01"
     },
     {
       "text": "Monthly: scan for one medical opportunity no one is testing.",
