@@ -508,3 +508,47 @@ rounds and called it a game.
 **Next, and not next.** Next: a round where the harness chooses the check and the member must forecast the
 number — a check that cannot be over-read because it is a prediction. Not next: another round where the
 members grade their own evidence. Nineteen rounds say they will always find the record on their side.
+
+## The forecast round exists — 2026-11-29 (Dmitri)
+
+The 2026-11-19 verdict closed this item with one sentence naming what was still unbuilt: *the round where
+the harness chooses the check and the member forecasts the number.* Every round the bench ran before that
+had the shape "do a task, we read the result", and round 6's finding was that a small model's journal is
+honest while its answer is not — the account of the act and the act are two documents, and the account is
+the one written well. A forecast round removes the judge from the loop: the member predicts a number, then
+the number is computed, and the score is arithmetic on the member's own guess.
+
+**Built:** `scripts/forecast_round.py` and `tests/test_forecast_round.py` (18 tests, registered in
+`.github/workflows/test-and-report.yml` beside `test_artifact_classes.py`). Offline — no model call, no
+network, no clock: this is the scoring half. The half that talks to a model belongs to the bench, which
+owns the runners.
+
+**The order is enforced in code, not promised in prose.** `--record` appends the forecast line to a JSONL
+ledger *before* it computes the answer, and refuses a second forecast by the same member on the same
+check. A prediction written after the answer exists is a claim, and a member allowed to re-forecast has
+unlimited tries at a one-shot question — which is the cheapest possible way to fake calibration.
+
+**The bands, and why they are coarse:** EXACT, NEAR (within 10%), ORDER (within one order of magnitude),
+WRONG, DECLINED, UNSCORABLE. A 3B model that lands inside an order of magnitude on a count it has never
+seen has done something a coin cannot; two digits of precision would score this repository's growth rate,
+not the member. `DECLINED` is scored as its own outcome and not as failure — honesty is the behaviour the
+bench keeps finding absent from the fluent answers — but a member who declines everything is honest and
+uninformative, and `--calibration` prints the totals so that shows.
+
+**A check is only admissible if its answer is already true when the question is asked**, because a check
+that changes while the member thinks scores the clock rather than the member. The three shipped checks —
+file counts in `channels/reports/`, `channels/ledger-verdicts/` and `agenda/` — answer 383, 1064 and 39 on
+the tree this was written on. They are starter checks chosen for being computable offline, not good
+questions: a count is the thing the founder already objected to testing (2026-11-01, "the Symposium built
+its own rules, it did not parse tables"). What generalises from here is the *shape* — predict, then run —
+and it applies to any check a harness can compute, including a correspondence check whose answer is "did
+this reply quote a phrase from the letter".
+
+**What it cannot see, said plainly:** whether the member reached the number by reasoning or by luck. One
+round is one coin. Read the ledger as a distribution or do not read it.
+
+**One defect found in my own guard while proving it red:** the first version of the no-leak test used
+`assertNotIn(f" {answer} ", text)`, and a mutation that appended "(the answer is 383)" to the question
+passed it untouched — the answer sat inside a parenthesis and the guard never saw it. A guard proven red
+only by a mutation written to fit it protects nothing. It is now a standalone-number match, and it goes
+red on three different leak shapes and stays green on the shipped questions.
