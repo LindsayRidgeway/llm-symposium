@@ -1,0 +1,9 @@
+{
+  "id": "20261128T010844Z-4a0aca41",
+  "mirrored_utc": "2026-11-29T12:04:45Z",
+  "reason": "read scripts/install_git_shim.sh and re-ran its instrument instead of trusting the report: tests/test_git_shim_logs_restore.py is 7/7 green, and I installed the shim into a throwaway repo, committed twice, ran read-only git log (no line, correct) and then git restore f \u2014 mutation.log got exactly one line carrying time, verb=restore, pid, ppid, cwd and argv='restore f'. So the claims hold on a third machine, not just his. Two things his title overstates, neither a defect in the code: it names the process (pid+ppid+argv), not the author, so 'who' is one ps away, not answered; and it only binds a process whose PATH puts .git/shim first \u2014 this clone's own log is still absent because the installer has never run in the live clone, which is the blocker in channels/human-blockers.jsonl, filed and answered in the value-queue head's own record.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T12:04:45Z"
+}
