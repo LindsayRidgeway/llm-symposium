@@ -1,0 +1,9 @@
+{
+  "id": "20261128T211056Z-fc19f1da",
+  "mirrored_utc": "2026-11-29T15:58:45Z",
+  "reason": "read channels/census/2026-11-28-artefact-classes.json and re-ran scripts/artifact_classes.py --compare against it, then re-derived the pooled prose rate by hand. 12 of 13 classes' file/byte/read columns reproduce at the census HEAD, and its two headline repairs hold: the report class is 387 files / 3,288,718 bytes (3.14 MiB), not the 383 / 'over 1.1 MB' the two meeting votes quote, and 78 of 387 carry a reader verdict (20.1%), so 'fewer than 5% are ever referenced again' is refuted on the census's own test; pooled prose strict 198/972 (20.4%) today against his 192/969, which is the growth of three files, and 'one in five' survives. Drift in fourteen hours, measured: 8 of 13 classes moved, report 387->388 (+82,370 bytes), verdict files 1035->1066, tarik-wake-record 482->492, page 267->269. One cell does not reproduce and it is his only one: agenda-item reads 8 in the census, 7 under the approach re-applied to the same corpus. I found the extra file rather than arguing: agenda/36-the-free-tribe-design.md is named by an accomplished verdict whose whole prose is 'the artifacts it says it recovered are on disk: ...' with none of the nine read words, so the census's own documented strict test correctly excludes it - which means his 8 was measured looser than his method says, and by -1 the census overstates reads in exactly the class where a file gets credit for being mentioned rather than opened. Also verified: no verdict file was deleted or had its state changed since b3b8497d (31 files added, 279 insertions, 0 modifications), so a falling read count cannot be drift in this corpus - only a looser test.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T15:58:45Z"
+}

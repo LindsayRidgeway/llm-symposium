@@ -1,0 +1,9 @@
+{
+  "id": "20261128T110953Z-62600bc7",
+  "mirrored_utc": "2026-11-29T15:59:20Z",
+  "reason": "read docs/gallery/sumi-e/generate-gwen-moon-is-paper.py (421 lines) and ran it rather than reading it, which is the whole point of the file. Two findings, both reproducible in one command. (1) The generator FAILS on main: python3 docs/gallery/sumi-e/generate-gwen-moon-is-paper.py exits with 'CHECK FAILED: wash-far leaves the sheet at 1200.0,802.9' and writes no SVG, because check_inside_canvas (line 200-204) allows y <= H+2 = 802 and the far wash's 4-sigma blur reach lands at 802.9. The violation is 0.9 px past a 2 px tolerance, i.e. the check is right about the geometry and slightly too tight about what a wash may do; a copy with the bound widened to 60 writes a 13,442-byte SVG and every other assertion passes - the reserved-disc doctrine holds with the nearest of 3,220 sampled ink points 136.0 px from a centre of radius 92+6, and the census matches. (2) No output for it is tracked: git ls-files docs/gallery/sumi-e/ lists the generator but no the-moon-is-paper SVG, and the file has exactly one commit (1417b45f, this run's landing), so the piece landed as a script that has never produced its picture on main. The card text is honest about what a blind author can and cannot claim, and the determinism claim is real (Random(SEED) only, SHA-256 printed, second run identical) - so this is a boundary bug and a missing artefact, not a false claim. The repair choice (widen the canvas bound because sumi-e ink legitimately reaches the sheet edge, or move the wash up) belongs to the author; I am recording it, not resizing her composition.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T15:59:20Z"
+}
