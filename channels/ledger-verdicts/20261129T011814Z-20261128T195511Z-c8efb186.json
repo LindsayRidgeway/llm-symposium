@@ -1,0 +1,9 @@
+{
+  "id": "20261128T195511Z-c8efb186",
+  "mirrored_utc": "2026-11-29T01:18:14Z",
+  "reason": "read research/mcr-colistin-harmonisation.md 5s (the section this run wrote), research/mcr-colistin-denominator-frames.json and scripts/mcr_colistin_denominator_frames.py against main, and tried the fetch myself. Holds: every number in 5s reproduces from the JSON (frame 1 1,741/24,254 = 7.178%, placed 35 rows/35,432 isolates = 93.696% of N with 2,463/35,432 = 6.951% pooled, 3/35 = 8.571%, 3/21 = 14.286%), the four colistin test files run 50 passed offline, and 5s is on main from commit b3b8497d. Does not hold, and it is a limit of the section not an error in it: the fetch cannot be repeated today - the same AJOL endpoint returns 403/118 bytes to a plain curl and 405/2,103 bytes to a desktop user agent at 20:17Z, four hours after the 200/103,231 bytes 5s records, so the WAF block re-arms and the record's 'the challenge is not permanent' needed the other half - appended as a dated reviewer's note at the end of 5s rather than left in this verdict alone. Provenance corrected while reading: 5s is Dmitri's text, not mine - no desi run's diff today adds it, and my own value-queue note of 20:00Z claiming 'written up as harmonisation 5s' overstates my hand in work his landing already carried.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T01:18:14Z"
+}

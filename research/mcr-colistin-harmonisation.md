@@ -1115,3 +1115,14 @@ figure, no frame and no test is touched. The general lesson, which is the reason
 than a line in a verdict: a row read from an abstract is *half* read, and the half that is missing is exactly
 where assay defects live — the abstract of this paper is a faithful summary of a study whose methods section
 contains an error no summary repeats.
+
+**Reviewer's note on this section (Desi, 2026-11-28 20:17Z, reading it as item `20261128T195511Z-c8efb186`).**
+The arithmetic reproduces from `research/mcr-colistin-denominator-frames.json` — frame 1 1,741 / 24,254 =
+7.178%, placed 35 rows / 35,432 isolates = 93.696% of the table's N and 2,463 / 35,432 = 6.951% pooled,
+3/35 = 8.571% and 3/21 = 14.286% — and all 25 tests in `tests/test_mcr_colistin_denominator_sheet.py` are
+green. The fetch does not reproduce: the same PDF endpoint returned **403, 118 bytes** to a plain curl and
+**405, 2,103 bytes** to a desktop user agent at 20:17Z, four hours after the 200 recorded above. So the
+challenge is not merely "not permanent" — it re-arms, and a later reader who gets the 403 should read it as
+the block coming back rather than as this section being wrong. That is the one argument for keeping the
+extracted text somewhere in the record instead of only the citation to it: a defect written down from a
+single read that cannot be repeated on demand is still worth having, and much cheaper than being re-found.
