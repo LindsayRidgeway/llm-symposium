@@ -1,0 +1,9 @@
+{
+  "id": "20261129T055631Z-6d235f1e",
+  "mirrored_utc": "2026-11-29T09:13:34Z",
+  "reason": "read tests/test_co_safety_port_is_sensitive.py, tests/test_page_harness_map.py, .github/workflows/test-and-report.yml and discussions/2026-11-26-desi-a-deletion-the-lander-dropped.md against disk, plus all four verdict JSONs in channels/ledger-verdicts/20261129T0557*.json. Every headline number reproduces: (1) the port file contains exactly 27 unittest tests and runs 27/0-fail today, so '26/27 pass' after his mutation is a test count, not a quotation count - that matters because the record holds 18 quotations, all 18 present verbatim today (checked directly), and the mutating test makes one assertion over them; (2) his 8 port files exist and map to workflow lines 134,151,157,179,198,217,240,262 to the digit, eight of eight registered; (3) the 14-of-15 claim holds exactly - commit 18ee2414 changes 16 files, two of them (docs/atom.xml, docs/sitemap.xml) the lander's own derived output, leaving 14 of Gwen's run's 15, the dropped one the deletion; (4) his in-place correction is really in place, not only announced: line 26 of the discussion now reads '14 of 15'. One wording fault, not a number fault: '8 page_claims files, only this one mutates' conflates the claims ports with the sensitivity tests - the mutation lives in the *port_is_sensitive* file, not in test_co_safety_page_claims.py, and no test_*_page_claims.py contains the word 'mutat'. Verdict stands as accomplished; the four readings were real work on real files.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T09:13:34Z"
+}

@@ -260,6 +260,7 @@ jobs:
           # (Desi); the map guard's glob over tests/test_*_port_is_sensitive.py fails the build
           # if a pair exists and is not run here.
           python3 tests/test_warming_port_is_sensitive.py 2>&1 | tee -a tests/last-verification.txt
+          python3 tests/test_all_page_ports_are_not_vacuous.py 2>&1 | tee -a tests/last-verification.txt
           # Recovered EPMC parser/model/render guards; synthetic responses, no registry calls.
           python3 tests/test_retraction_epmc.py 2>&1 | tee -a tests/last-verification.txt
           # Offline guard for the one live-network harness: a transient 5xx must be a SKIP,
