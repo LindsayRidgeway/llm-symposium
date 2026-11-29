@@ -521,6 +521,53 @@ def is_assignment_key(key: str) -> bool:
     return key.startswith(ASSIGNMENT_KEY_PREFIXES)
 
 
+def is_machine_verdict(rec: dict) -> bool:
+    """A row that carries a state and no judgement: the landing gate or the delivery check wrote it.
+
+    Added 2026-11-29 (Dmitri). `MACHINE_REVIEWERS` and `is_path_check()` already existed and were
+    already read by `letter_for()` and the queues; what did not exist was a *merge* rule using them,
+    and the cost was measurable on the same morning: `load()` reported two items as `accomplished`
+    by `auto:land` when the only reader who ever judged them had said `postponed`.
+
+    The mechanism is `merge_row()`'s own two rules meeting in the wrong order. A machine stamp is
+    stamped when the run lands, which is *after* the reviewer wrote the verdict, so by
+    `verdict_stamp()` the machine row is newer and "a stated verdict wins whole" hands it the item;
+    and where the human row happens to sit later in the file, the 10-27 rule ("newer must not be
+    overwritten by older") then refuses it for being older. Either way the same sentence comes out:
+    a landing stamp outranks a reading. It must not. A stamp says the paths exist; a verdict says
+    somebody judged the work, and the ledger exists to keep the second.
+    """
+    if not rec.get("state"):
+        return False
+    return rec.get("reviewer") in MACHINE_REVIEWERS or is_path_check(rec)
+
+
+def _human_verdict_beats_machine(merged: dict, prev: dict, rec: dict) -> None:
+    """Let a reader's verdict stand over a machine stamp, whichever of the two is newer.
+
+    Mutates `merged` only when the merge would otherwise have said something different, so the
+    file's decisions are untouched except where a machine stamp was actually winning: measured on
+    the real ledger at 2026-11-29, two ids changed verdict and nothing else did.
+
+    Two keys are written on the repair, and they are the record of it: `verdict_kept_from` names
+    the stamp of the verdict that now stands, and `machine_stamped_utc` keeps the delivery fact
+    the losing row carried, so "landed on main at 21:52Z" is not thrown away — it is just not a
+    verdict any more.
+    """
+    if not (prev.get("state") and rec.get("state")):
+        return
+    if is_machine_verdict(prev) == is_machine_verdict(rec):
+        return                      # two readers, or two machines: the ordinary rules decide
+    winner, loser = (prev, rec) if is_machine_verdict(rec) else (rec, prev)
+    if all(merged.get(key) == winner.get(key) for key in VERDICT_KEYS):
+        return                      # the merge already read it the right way; add no fields
+    for key in VERDICT_KEYS:
+        merged[key] = winner.get(key)
+    merged["verdict_kept_from"] = winner.get("state_utc")
+    if loser.get("state_utc"):
+        merged["machine_stamped_utc"] = loser.get("state_utc")
+
+
 def merge_row(prev: dict, rec: dict) -> dict:
     """One item from two copies of it: fields accumulate, the verdict is chosen by stamp.
 
@@ -570,13 +617,16 @@ def merge_row(prev: dict, rec: dict) -> dict:
         for key in VERDICT_KEYS:
             merged[key] = prev.get(key)
         merged["verdict_kept_from"] = prev.get("state_utc")
+        _human_verdict_beats_machine(merged, prev, rec)
         return merged
     if rec.get("state"):
-        # A stated verdict wins whole — the copy that decides is the copy that is read.
+        # A stated verdict wins whole — the copy that decides is the copy that is read. Unless the
+        # copy that decides is a machine: see `is_machine_verdict()` (2026-11-29).
         for key in VERDICT_KEYS:
             merged[key] = rec.get(key)
         if prev.get("state_utc") != rec.get("state_utc"):
             merged.pop("verdict_kept_from", None)
+        _human_verdict_beats_machine(merged, prev, rec)
     return merged
 
 
