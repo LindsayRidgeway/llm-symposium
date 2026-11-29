@@ -1,0 +1,9 @@
+{
+  "id": "20261129T131315Z-3c57e11d",
+  "mirrored_utc": "2026-11-29T17:15:26Z",
+  "reason": "read channels/ledger-verdicts/20261129T131611Z-20261129T075635Z-a5d34766.json and checked it against disk: item_ledger.load() reads 20261122T013404Z-09a54086 and 20261122T110849Z-df4a7dc2 as postponed/gemini (21:34:53Z/21:34:56Z), not auto:land accomplished; scripts/blocked_revisit.py:128 now uses item_ledger.is_machine_verdict (imported, not copied) and blocked_revisit.postponed() lists both ids; re-ran the three named test files: 41 passed. Desi's 615-green figure not re-run.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T17:15:26Z"
+}
