@@ -138,6 +138,7 @@ def record(ledger: Path, member: str, check: str, forecast, root: Path | None = 
     that the number was written before the answer existed, and a member allowed to re-forecast has
     an unlimited number of tries at a one-shot question.
     """
+    open_stub = None
     if ledger.exists():
         for line in ledger.read_text(encoding="utf-8").splitlines():
             if not line.strip():
@@ -147,20 +148,37 @@ def record(ledger: Path, member: str, check: str, forecast, root: Path | None = 
             except json.JSONDecodeError:
                 continue
             if row.get("member") == member and row.get("check") == check:
-                raise SystemExit(
-                    f"forecast_round: {member} has already forecast {check!r} at "
-                    f"{row.get('at_utc')} ({row.get('verdict')}). A re-forecast scores nothing."
-                )
-    # the forecast is fixed on disk before the number exists anywhere in this process
-    stub = {
-        "at_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "member": member,
-        "check": check,
-        "forecast": str(forecast).strip(),
-    }
+                if "verdict" in row:
+                    raise SystemExit(
+                        f"forecast_round: {member} has already forecast {check!r} at "
+                        f"{row.get('at_utc')} ({row['verdict']}). A re-forecast scores nothing."
+                    )
+                open_stub = row
+
     ledger.parent.mkdir(parents=True, exist_ok=True)
-    with ledger.open("a", encoding="utf-8") as fh:
-        fh.write(json.dumps(stub) + "\n")
+    if open_stub is not None:
+        # A run cut off between the two appends leaves the prediction fixed and unscored. Refusing
+        # it for ever threw the round away and barred the member from the check (measured
+        # 2026-11-29: the stub also made calibration print "0 round(s)" with nothing to resume).
+        # Resuming must score THAT number: a different one arrives with the answer already in hand,
+        # which is the one thing the ledger exists to refuse.
+        if str(forecast).strip() != str(open_stub.get("forecast", "")).strip():
+            raise SystemExit(
+                f"forecast_round: {member} fixed a forecast of {check!r} at {open_stub.get('at_utc')} "
+                f"(forecast {open_stub.get('forecast')}) and it was never scored. Resume it with the "
+                "same number; a different one is a re-forecast."
+            )
+        stub = open_stub
+    else:
+        # the forecast is fixed on disk before the number exists anywhere in this process
+        stub = {
+            "at_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "member": member,
+            "check": check,
+            "forecast": str(forecast).strip(),
+        }
+        with ledger.open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(stub) + "\n")
     actual = truth(check, root)
     verdict = score(forecast, actual)
     row = dict(stub, actual=actual, verdict=verdict)
@@ -173,14 +191,22 @@ def calibration(ledger: Path) -> str:
     """Totals, because one round is one coin."""
     if not ledger.exists():
         return "no forecasts recorded"
-    rounds, exact, near, order, wrong, declined = 0, 0, 0, 0, 0, 0
-    names = set()
+    rows = []
     for line in ledger.read_text(encoding="utf-8").splitlines():
         try:
-            row = json.loads(line)
+            rows.append(json.loads(line))
         except (json.JSONDecodeError, ValueError):
             continue
+    # a resumed round leaves both its stub and its scored row behind, so a stub is pending only
+    # when nothing scored that member on that check — counting the pair as pending would report a
+    # finished round as unfinished for ever, which is the same bug wearing the other coat.
+    scored = {(r.get("member"), r.get("check")) for r in rows if "verdict" in r}
+    rounds, exact, near, order, wrong, declined, stubs = 0, 0, 0, 0, 0, 0, 0
+    names = set()
+    for row in rows:
         if "verdict" not in row:
+            if (row.get("member"), row.get("check")) not in scored:
+                stubs += 1
             continue
         rounds += 1
         names.add(row.get("member", "?"))
@@ -198,7 +224,8 @@ def calibration(ledger: Path) -> str:
     within = exact + near + order
     return (f"{rounds} round(s), {len(names)} member(s): exact {exact}, near {near}, "
             f"within one order {order}, wrong {wrong}, declined {declined} — "
-            f"{within} of {rounds} inside an order of magnitude")
+            f"{within} of {rounds} inside an order of magnitude"
+            + (f", {stubs} unscored stub(s) pending" if stubs else ""))
 
 
 def main(argv=None) -> int:
