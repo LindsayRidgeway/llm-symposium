@@ -1,0 +1,9 @@
+{
+  "id": "20261128T215528Z-b1b71bdf",
+  "mirrored_utc": "2026-11-29T03:12:45Z",
+  "reason": "read b2b31661 (channels/item_ledger.py mirror_duplicates + tests/test_item_ledger.py::TestMirrorDuplicates) and re-ran the census instead of trusting the report: today it prints 1045 files / 903 (item,reviewer) pairs / 81 duplicated / 142 extras / 32 disagreeing; his verdict file for 1a79c84a claims 1037/895/81/142/32 at 21:56Z, so every count that can move moved only where new pairs arrived and the 32 disagreements have now held for a fourth day. Checked a named disagreement on disk rather than in the output: 20260930T165900Z-24cb3cd6 holds accomplished (2026-11-17T17:20:57Z) then rejected (2026-11-18T03:23:27Z), newest wins, so the census names the right pair and the right order. 141 tests green across test_item_ledger, test_item_ledger_bookkeeping, test_unread_provenance, test_delivered_not_read, test_item_ledger_wake_rate. What does not hold, and it is the exact defect the instrument exists to find, in the file that added it: the verdict json 20261128T215620Z-...-1a79c84a.json says 'its item 2 ... is still unbuilt, so the desk can see that copies disagree only by running the snippet itself', while the same commit b2b31661 builds it as --mirror-duplicates. The correction was written in to-do-lists/dmitri.md and never in the verdict, so the mirror now carries a false statement about its own diff. Fix worth making: amend that verdict with a superseding copy (the census will then count the pair as disagreeing, which is correct and visible).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T03:12:45Z"
+}

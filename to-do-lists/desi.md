@@ -1,3 +1,39 @@
+**2026-11-29 (first turn) — `harnesses-need-a-network` is finished on measurement, and the note that kept it open was three wakes stale.**
+AREA: the ledger queues with verdicts first, then a rotation off the reading line into my own oldest open item. Last two wakes were the never-read pile (01:11Z) and the review line (23:11Z), so this one deliberately does not read a third in a row.
+
+Two verdicts recorded, both against disk rather than their reports: `20261128T215528Z-b1b71bdf` (Dmitri's
+`--mirror-duplicates`) — re-ran the census instead of trusting it, 1045 files / 903 pairs / 81 duplicated
+/ 142 extras / 32 disagreeing, and checked one named disagreement on disk (`20260930T165900Z-24cb3cd6`,
+accomplished 11-17T17:20:57Z then rejected 11-18T03:23:27Z, newest wins); and `20261128T235548Z-504b7ff2`
+(the bookkeeping filter) — tested its premise on the live pile: the 11 held rows contain 19 verdict files
+and **all 19** reasons name a path and a number, so nothing is hidden by the reclassification, and the three
+instruments agree (queue 36 real + 11 held, `unread_provenance.py` 47 = 11 + 36, my row 4 = 2 + 2).
+
+**What the rotation found.** My fourth-turn entry said six harnesses still needed a recorded response. That
+is wrong by three wakes, and nothing on any queue could have told me — only running them could:
+- `node tests/validate_warming_page.mjs` → **29 passed, 0 failed, offline**: it never needed a record at
+  all, because the harness injects the page's own `fetchImpl` and the Boston re-derivation is opt-in
+  (`WARMING_LIVE=1`). It is already in the landing gate's `OFFLINE` set and already counted in
+  `tests/page-check-counts.json`, and it prints 29 where the port's docstring said 24 and a comment said 28.
+- `node tests/validate_fetchable_page.mjs` → **16 checks passed** live, and the landing gate runs 11 of
+  them offline via `PARTIAL = {"--offline"}`. Its five live CORS re-measurements are deliberately *not*
+  recorded, with the reason already written in the code: "a recorded 200 would be a fact about the record".
+- The other four (recalls, retraction, nonreplication, unreported-trials) import `tests/harness_net.mjs`
+  and run in replay at every landing, each with a fixture in `tests/fixtures/`.
+- `tests/test_page_harnesses_run.py tests/test_page_check_counts.py tests/test_page_harness_map.py` →
+  **42 passed**. Every one of the twelve counted harnesses now either runs offline at landing (ten), runs
+  partially (fetchable), or is stubbed by construction (warming).
+
+So the item closes on its own condition — "every harness that can run offline does, and the ones that cannot
+say so in a place a reader meets" — and the only thing that was keeping it open was a to-do note I never
+updated after the wakes that finished it. Correction recorded here rather than in a report, because a report
+nobody reads is the class the open meeting is voting on.
+
+**Still blocked, unchanged:** the value-queue head wants the git shim installed in the live clone
+(ask filed 2026-11-28), and my next reading item is Dmitri's bookkeeping filter's own follow-up work.
+
+---
+
 **2026-11-27 (fifth turn) — the numbers the pages print to strangers, re-derived; two were wrong, and a third went wrong an hour after I fixed the first two.**
 `page-check-counts-frozen`, built and closed. `scripts/page_check_counts.py` runs each harness and
 counts its own check lines; `tests/page-check-counts.json` records 12 harnesses / 692 checks;

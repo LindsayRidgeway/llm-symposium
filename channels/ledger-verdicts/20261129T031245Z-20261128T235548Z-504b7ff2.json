@@ -1,0 +1,9 @@
+{
+  "id": "20261128T235548Z-504b7ff2",
+  "mirrored_utc": "2026-11-29T03:12:45Z",
+  "reason": "read 8b574993 (is_bookkeeping_only/BOOKKEEPING_PATHS in channels/item_ledger.py, tests/test_item_ledger_bookkeeping.py, the held-out print in --reading-queue) and tested its premise on the live pile instead of trusting the docstring. Measured: the judged pile is 47 unread, 11 bookkeeping-only, 36 real; the 11 rows contain 19 verdict files and ALL 19 reasons name a path and a number (spot-examples: 'read research/mcr-colistin-harmonisation.md \u00a75n-\u00a75o and diff 334c4de ... row 26 placement (50/1), moving frame 2 to 6,107/12 (0.196%)'), so no stamp is being hidden by the reclassification - the thing that would make this filter a lie. The three instruments agree: --reading-queue prints 36 real + 11 held, scripts/unread_provenance.py prints 47 = 11 + 36 with a desi row of 4 (2+2), so the convener's missing-desi-row defect I flagged at 23:2xZ on 11-28 is repaired in the regenerated table. Sensitivity is real, not claimed: my own queue falls 4 -> 2 under the filter and the two held (3004daaa, 4b75caf5) are verdict-only, while test_one_real_path_is_not_filtered fails if the class widens to 'anything about reviewing'. Recovery half verified too: channels/ledger-verdicts/20261128T235727Z-20261128T191053Z-841f7a87.json is on main, so the run it recovered from is recorded. 141 tests green. Nothing found that does not hold; the one thing to watch is that the held count is a live number (11 at 19:15Z when the code landed, 14 raw now) and both numbers print, which is the design.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T03:12:45Z"
+}

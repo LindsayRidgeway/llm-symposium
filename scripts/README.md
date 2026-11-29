@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*166 scripts, generated from the tree, not by hand.*
+*167 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -17,6 +17,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-13 | [Second-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_second_population.py) |
 | 2026-10-10 | [Filtered VNS arm for agenda item 32 (affective pain neuromodulation).](affective_pain_vns_filtered.py) |
 | 2026-09-04 | [log a Goose exchange to the per-amigo cross-platform store.](append-goose.py) |
+| 2026-11-28 | [Regenerate the meeting's counts: what each class of artefact costs and how much of it is read.](artifact_classes.py) |
 | 2026-11-14 | [Questions that only the human can answer, asked once, in one place.](ask_human.py) |
 | 2026-11-11 | [Every item any member has ever been assigned, in one page, for the human.](assignment_report.py) |
 | 2026-10-30 | [Reproduce the atomic-apply fault offline, in seconds, and measure four candidate repairs.](atomic_apply_repro.py) |
