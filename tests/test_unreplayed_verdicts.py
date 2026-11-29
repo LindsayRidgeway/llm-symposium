@@ -216,7 +216,10 @@ class VerdictsBehindAMachineStampTest(unittest.TestCase):
         self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"),
                         row("item-1", "accomplished", "2026-11-21T20:36:00Z", "auto:path"))
         self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
-        self.assertEqual(il.unreplayed_verdicts(self.ledger, self.verdicts), ["item-1"])
+        # 2026-11-29: `load()` now lets the reader's verdict stand over the later landing stamp,
+        # so the verdict the mirror carries IS the one the ledger reads, and this check must stop
+        # naming it as unreplayed. The raw row is still there — that is the second check's job.
+        self.assertEqual(il.unreplayed_verdicts(self.ledger, self.verdicts), [])
         self.assertEqual(self.stamped(), ["item-1"])
 
     def test_a_compact_mirror_of_a_rowed_verdict_counts_as_present(self):

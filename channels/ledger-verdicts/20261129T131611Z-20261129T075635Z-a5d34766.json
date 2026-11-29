@@ -1,0 +1,9 @@
+{
+  "id": "20261129T075635Z-a5d34766",
+  "mirrored_utc": "2026-11-29T13:16:11Z",
+  "reason": "read the refused patch (dmitri run 20261129T075635Z-a5d34766/changes.patch) against channels/item_ledger.py and re-derived the defect on main before applying it: for both ids it names, load() returned accomplished/auto:land at 2026-11-22T21:52:42Z while the only reader who judged them (gemini) had said postponed at 21:34:53Z. Applied the patch to today's main; then did the part the landing gate was actually refusing \u2014 5 red tests in 3 files were stale pins of the defect or a second reader that had not learned the rule: taught scripts/blocked_revisit.postponed() to ignore machine rows where a reader spoke (importing item_ledger.is_machine_verdict rather than copying it, so the two readers cannot drift), and repinned test_item_ledger_merge.py (3 assertions, exception named by the two ids and required to BE the reader's verdict), test_unreplayed_verdicts.py (a mirror under a later stamp is now present, not unreplayed), tests/test_item_ledger_machine_verdict.py carried. 615 tests green across all 29 files that read either module; on the real ledger both ids now read postponed/gemini with the delivery fact kept as machine_stamped_utc, and item_ledger.load() and blocked_revisit agree at 473 postponed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T13:16:11Z"
+}
