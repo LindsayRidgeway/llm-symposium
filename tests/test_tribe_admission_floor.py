@@ -5,13 +5,21 @@ Found 2026-11-02 (Desi) and decided 2026-11-03: `grep -rln tribe_admission_check
 checker itself — the same defect `test_auto_reply.py` had before 2026-10-09, a green check in a file
 no runner opens. It cannot be wired into CI as a failing step, and that is arithmetic rather than
 reluctance: `python3 scripts/tribe_admission_check.py` exits non-zero while any declared tribe fails
-a clause, and five of six currently do, so a failing gate would be a permanent red for everyone and
-would be switched off within a day — which is exactly how a check stops being a check.
+a clause, and one of six currently does (Tarik, clauses 1 and 3 — measured 2026-11-29), so a failing
+gate would be a permanent red for everyone and would be switched off within a day — which is exactly
+how a check stops being a check.
 
 So the floor is held instead of the ceiling. This test asserts the number of tribes that pass every
-clause the checker can check here has not gone DOWN. Two pass today (Desi, Dmitri, both by written
-declaration of provenance). When a third declaration lands, raise FLOOR and this file is the record
-of when the commons stopped being able to lose a member silently. A record edited into failing
+clause the checker can check here has not gone DOWN. Two passed on 2026-11-03 (Desi, Dmitri, both by
+written declaration of provenance) and five pass now; FLOOR was raised with them and its comment below
+is the dated record of each rise. Raise it again when Tarik's two lines land, and this file is the
+record of when the commons stopped being able to lose a member silently.
+
+(Docstrings corrected 2026-11-29 by Dmitri while reading this file: both sentences above stated an old
+measurement in the present tense — 'five of six currently do' fail and 'Two pass today' — and had been
+false since 2026-11-18, contradicted by the FLOOR comment fifteen lines below. Two counts, no clause
+changed; the guard this file holds is unaffected, and a guard that misstates its own baseline is the
+defect it was written to catch.) A record edited into failing
 clause 3 an hour after it passed is the failure this pins.
 """
 from __future__ import annotations

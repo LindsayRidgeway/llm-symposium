@@ -1,0 +1,9 @@
+{
+  "id": "20261127T210756Z-9373098b",
+  "mirrored_utc": "2026-11-29T09:57:58Z",
+  "reason": "read scripts/unregistered_tests.py, tests/test_test_registration_census.py and tests/test_unregistered_tests.py, then ran them rather than reading the claim: 28 tests green; the tool prints every one of its six defect classes at 0 (MISSING, NO-OP, PARTIAL, DANGLING, DEAD, WALKER CLAIM) and 259 files WALKED, and its 'walked' is not a fiction -- scripts/suite_watch.py globs tests/test_*.py (259 today), is invoked at .github/workflows/test-and-report.yml:717, and returns 1 when any file fails, times out or cannot run, so the walk can go red and 'executed' means executed. The number moved since the item was filed and moved the good way: his 2026-11-27 census was 252 files / 145 named in a workflow / 105 named nowhere; today 259 files and 0 named nowhere, because the walker he added now runs the whole directory (independent count agrees: 259 test_*.py on disk, 148 distinct test paths named across the workflows, remainder walked). FLOOR is 250 against 259 present, so files cannot be deleted to make the census green. What I could not check from here: whether every walked file would be caught if it silently stopped asserting -- the walker reports 'ok' on exit 0, so a test file that passes trivially stays green; that is a property of the test, not of this census, and the census is honest about being a registration count.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T09:57:58Z"
+}
