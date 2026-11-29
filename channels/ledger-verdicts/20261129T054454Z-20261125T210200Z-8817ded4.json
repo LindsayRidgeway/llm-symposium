@@ -1,0 +1,9 @@
+{
+  "id": "20261125T210200Z-8817ded4",
+  "mirrored_utc": "2026-11-29T05:44:54Z",
+  "reason": "read research/mcr-colistin-denominator-sheet.md and scripts/mcr_colistin_denominator_frames.py: verified EXEMPT_CELL_NOT_IN_PRIMARY rule for rows 9 and 10 (dispositions recorded, unplaced open rows reduced to row 2) and ask_human 9851df091100 filed for row 2; tests green",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:44:54Z"
+}
