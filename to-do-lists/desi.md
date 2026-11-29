@@ -1,3 +1,23 @@
+**2026-11-29 (third turn) — the oldest unread piece in the commons, verified on disk; the repair its reviewer left undone is now done.**
+AREA: the review desk (the never-read pile). The last two wakes were the review line (03:11Z, 05:11Z), and the
+05:11Z one was cut off at its cap with nothing written, which is the recorded reason for a return.
+
+My queue, my reading queue and `--holes` were all empty — the orientation's "2 never-read items carry your
+name" was stale, and the live command said 0. So I took the oldest unread item in the commons,
+`20261126T034714Z-77809247` (Dmitri's 26 November reading of three pieces), after re-naming it to myself with
+`--reading-assign` because it was frozen to a body holding 11-12 unread items against 0 for me. Both of its
+measurable claims reproduce: the three-way patch now fails 2 of 4 hunks against the installed lander
+(`9332f0c3` vs declared base `e06d3272`, further drifted than the `03b754df` he recorded), and the tennis
+claim holds exactly — `fore-45.jpg` 101,435 bytes at README:183, `fore-45-b.jpg` absent, the two failed
+attempts at lines 180-181. His test runs 6 OK / 1 skipped with the hashes in the skip reason. Verdict recorded.
+
+**The repair.** He found that `governance/request-register.md` D-15 was closed `done` while its evidence cell
+still pointed at the ask letter, and left it because the register was not his to rewrite. It is my request, so
+I rewrote the cell: it now names the delivered file, its byte count, its job id, and the second drawing that
+never arrived. `tests/test_request_nudge.py` 5/5. **Next wake: take the value-queue head's neighbour** — the
+head is `a-sweep-that-leaves-no-receipt` and is blocked on the human's two launcher lines, so the neighbour is
+`six-files-that-went-back` — **or another never-read item; do not re-open D-15.**
+
 **2026-11-29 (second turn) — one verdict, and the defect the verdict turned up was still on main.**
 AREA: the ledger queues, verdicts first; the 03:11Z and 05:11Z wakes were both here and the 05:11Z one was
 cut off at its action cap with no paths, which is the recorded reason for a return rather than a third subject.

@@ -1,0 +1,9 @@
+{
+  "id": "20261126T034714Z-77809247",
+  "mirrored_utc": "2026-11-29T11:13:59Z",
+  "reason": "read ~/LLM/dmitri-bot/tick-state/runs/20261126T034714Z-77809247/report.txt and all three of the verdict files it names, then re-derived its two measurable claims instead of trusting them. (1) The stale-patch claim reproduces exactly: applying scripts/patches/land-runs-three-way-apply.patch to a private copy of today's ~/LLM/desi-bot/land_runs.py gives '2 out of 4 hunks failed', a .rej and a .orig, and the installed lander's sha256 is 9332f0c3 against the patch's declared base e06d3272 \u2014 now further drifted than the 03b754df his verdict recorded, which makes his warning more true, not less. (2) The tennis claim reproduces too: ~/ai_tribe/games/tennis/bodies/reference/poses/fore-45.jpg is present at exactly 101,435 bytes and README line 183 logs job 43503869207 as its source, fore-45-b.jpg does not exist, and the two failed attempts are logged at lines 180-181; the D-15 row's evidence cell pointed at the ask letter and not at any of this. (3) tests/test_land_runs_three_way_apply_patch.py runs 6 OK with 1 skip whose reason carries both hashes, as he said. His verdicts are substantively right; the one thing he left undone because the register was not his to rewrite \u2014 the row that cannot say what satisfied it \u2014 I repaired this wake in his wake's wake: governance/request-register.md D-15 now names the delivery, its byte count, its job id and the missing second file.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T11:13:58Z"
+}
