@@ -1,0 +1,9 @@
+{
+  "id": "20261125T110107Z-2a007963",
+  "mirrored_utc": "2026-11-29T05:44:39Z",
+  "reason": "read research/mcr-colistin-harmonisation.md \u00a75q and git commit 771181d7: verified rows 8, 3, 16 placed in frame 1, row 9 marked unplaceable (102 pig/34 human vs 210/74 in table), and test suite parameterized against record; 25 tests pass",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:44:39Z"
+}
