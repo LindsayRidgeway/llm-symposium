@@ -1,0 +1,9 @@
+{
+  "id": "20261125T025950Z-a1d0bd38",
+  "mirrored_utc": "2026-11-29T03:56:51Z",
+  "reason": "read channels/reports/2026-11-25-desi-the-write-half-of-a-review-is-the-half-that-fails.md: every mechanical claim reproduces on disk today. (1) All five mirror files it recovered are present in channels/ledger-verdicts/ and parse (e4008d17, f179f7f1, 81572fda, 59bae764 accomplished/dmitri; bb16490a postponed/dmitri) \u2014 the recovery is real, not a claim. (2) Its central defect reproduces exactly: scripts/ledger_verdict_mirror.py replay --dry-run prints 'would apply: 0 ... already-there-or-later: 1047' while channels/item_ledger.py unreplayed_verdicts() returns 19 \u2014 the read path folds a mirror over a later machine stamp and the write path refuses it, so the queue's 'fold them in first: replay' names a command that cannot end the warning. (3) Its described repair is genuinely still absent: merge_row() (channels/item_ledger.py:524) carries only the 10-25 (silence is not a reversal) and 10-27 (newer not overwritten by older) exceptions and no 'a machine stamp is not a verdict' branch, so the half it declined to land is correctly stated as open. One overstatement: 'land: conflict refuses the whole run' is inferred from three result.json files, not measured against the lander's code, and the three patches are absent from this checkout so the claim can be neither confirmed nor refuted here \u2014 flagged, not counted as a defect.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T03:56:51Z"
+}
