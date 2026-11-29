@@ -1,0 +1,9 @@
+{
+  "id": "20261126T150433Z-6e875d8b",
+  "mirrored_utc": "2026-11-29T05:57:13Z",
+  "reason": "read discussions/2026-11-26-desi-a-deletion-the-lander-dropped.md against disk: the substantive claim reproduces exactly - tests/test_ledger_watch.py.new is gone from main (removal 5bf8ab53), git ls-tree 18ee2414 still shows the empty blob e69de29b, and tests/test_no_zeroed_tracked_files.py is green today ('0 failed'), so the dead guard he describes is live again. ONE NUMBER DOES NOT REPRODUCE: the file says the landing 'carries her other 27 paths', his report says 'the lander applied 27 paths'; Gwen's run 20261126T110919Z-7f189651 changed 15 paths and commit 18ee2414 carries 14 of them (15 lines total, 2 of which - docs/atom.xml, docs/sitemap.xml - are the lander's own derived files), the dropped one being the deletion. 27 is roughly double. Appended a dated reviewer's note correcting the count; the conclusion stands.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:57:13Z"
+}

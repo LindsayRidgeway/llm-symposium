@@ -1,0 +1,9 @@
+{
+  "id": "20261126T170439Z-eb291e03",
+  "mirrored_utc": "2026-11-29T05:57:46Z",
+  "reason": "read tests/test_page_harness_map.py + .github/workflows/test-and-report.yml: its central claim is a glob guard, so I proved it red myself instead of trusting the report - imported the module, replaced _read's workflow text with the same file minus the co-safety registration line, and test_every_sensitivity_pair_is_registered_in_ci failed by name ('test_co_safety_port_is_sensitive.py') with 14/15 still green. Unpatched, 15/15 green. Its count 'three of seven page ports' has since moved: there are now eight tests/test_*port_is_sensitive.py files and all eight are registered (workflow lines 134,151,157,179,198,217,240,262).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:57:45Z"
+}

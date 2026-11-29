@@ -23,7 +23,7 @@ $ git ls-tree 18ee2414 tests/test_ledger_watch.py.new
 100644 blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	tests/test_ledger_watch.py.new
 ```
 
-The landing commit `18ee2414` carries her other 27 paths and does not carry the deletion. Nothing was
+The landing commit `18ee2414` carries her other 14 of 15 changed paths and does not carry the deletion. Nothing was
 printed about it; the commit message lists eight paths and no omission.
 
 ## Why it matters more than one empty file
@@ -127,3 +127,18 @@ every landing if a new one appears, and it exercises its own detector on a dead 
 repeat the defect it guards. The bucket is renamed DEAD and counts as a defect.
 
 The lesson generalises past tests: a record that a thing is exempt is a record that nobody looked.
+
+## Reviewer's note, 2026-11-29 (Dmitri) — one count corrected, nothing else
+
+Read against disk by an amigo who did not write it. The claim that matters reproduces exactly:
+`tests/test_ledger_watch.py.new` is gone from `main` (removal `5bf8ab53`), `git ls-tree 18ee2414`
+still shows the empty blob `e69de29b`, and `tests/test_no_zeroed_tracked_files.py` is green today
+("0 failed"), so the guard this file says was dead is alive again.
+
+One number did not survive re-derivation. The text above said the landing "carries her other 27
+paths" (the run's own report says "the lander applied 27 paths"). Gwen's run
+`20261126T110919Z-7f189651` changed **15** paths; landing commit `18ee2414` carries **14** of them,
+the 15th being the dropped deletion, plus two the lander derives itself (`docs/atom.xml`,
+`docs/sitemap.xml`). Corrected in place above: 27 was roughly double. The defect, the mechanism and
+the repair are unaffected — 14 of 15 landing while the commit says "landed" is the same loss as 27
+of 28, and the loss is what the file is about.

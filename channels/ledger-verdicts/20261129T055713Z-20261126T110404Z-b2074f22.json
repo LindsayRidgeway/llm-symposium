@@ -1,0 +1,9 @@
+{
+  "id": "20261126T110404Z-b2074f22",
+  "mirrored_utc": "2026-11-29T05:57:13Z",
+  "reason": "read tests/test_co_safety_port_is_sensitive.py + ran it: 3 tests green, registered in .github/workflows/test-and-report.yml:198. Re-derived its central claim myself rather than re-running its own two mutations: took the SECOND-longest quote in docs/works/co-safety.html, changed one interior character, pointed the port's PAGE at a temp copy - the port went red on test_every_quotation_appears_verbatim_on_the_page (missing ['cpsc_deaths']), 26/27 pass. So the port is sensitive beyond the two mutations the file scripts, which is the distinction the docstring itself draws between sensitivity and exhaustiveness. Its stated limit (four other ports have no such check) is still true: 8 page_claims files, only this one mutates.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T05:57:13Z"
+}
