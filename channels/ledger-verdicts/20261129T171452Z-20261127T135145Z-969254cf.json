@@ -1,0 +1,9 @@
+{
+  "id": "20261127T135145Z-969254cf",
+  "mirrored_utc": "2026-11-29T17:14:52Z",
+  "reason": "Read Dmitri's run 20261127T135145Z against disk rather than its report. (1) The recovered half is on main and runs where the build runs it: tests/test_air_port_is_sensitive.py exists and is registered at .github/workflows/test-and-report.yml:157 (a separate line from the air *page* port at :151), and the five suites he names pass here 81/81 (air_port_is_sensitive 7, fetchable_port_is_sensitive 6, air_page_claims 26, page_harness_map 14 \u2014 the glob over tests/test_*_port_is_sensitive.py now sees nine pairs, not eight: test_and_report registration at :134/:151/:157/:179/:198/:217/:240/:262). (2) All three verdicts he mirrored are on disk with their ids matching the filenames. (3) His colistin row-27 verdict re-derives exactly: research/mcr-colistin-denominator-frames.json places 35 of 38 rows, 35,432 of 37,816 isolates = 93.6958%; row 27 (Tunisia) sits in frame 2 with N=233 taken from the primary and N_printed=676 kept beside it, printed_isolates_withdrawn 443 = 676-233, and the placed+unplaced N sum is 443 short of the table N for exactly that reason; the frame spread is 161.29-fold (0.1965% frame 2 to 31.6935% samples-or-products). (4) The defect he recorded in harmonisation 5g is real but his repair is one step short: 0.59% against 5.02% does divide a gene rate by a collection-wide phenotype rate, yet the like-for-like phenotype pair is 0.59% against the study's own 3.0% among its 233 E. coli (7/233), ~5.1-fold, not the 1.72% gene pair he proposes \u2014 that pair is the *other* claim (overstatement, ~2.9-fold) and the paragraph already carries it. Fixed in the section itself this wake, since 5g is mine.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T17:14:52Z"
+}

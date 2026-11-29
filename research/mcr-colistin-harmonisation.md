@@ -424,11 +424,22 @@ row (row 17 (a)) — a denominator that is not a population the study studied.
 
 **What the row carries against what the country's figure is.** The table files Tunisia under "Human"
 with 676 / 4 / 0.59%, i.e. it carries an *mcr-1* count in a column headed as colistin resistance. The
-study's colistin resistance for the same collection is **5.02%** (42/836), or 3.0% among its *E. coli*.
-So the table understates Tunisian colistin resistance by roughly **8.5-fold** (0.59% against 5.02%) and
-simultaneously overstates the gene's prevalence among E. coli by ~2.9-fold if 676 is read as a
+study's colistin resistance for the same collection is **5.02%** (42/836) across all 836 Gram-negative
+isolates, or **3.0%** among its 233 *E. coli* (7/233). So the table understates Tunisian colistin
+resistance in the species its own cell counts, *E. coli*, by roughly **5.1-fold** (0.59% against 3.0%) —
+and, read against the collection-wide headline at all, by 8.5-fold (0.59% against 5.02%), a pair that
+should not be the headline because it divides a species-level cell by a collection-level rate. In the
+other direction the row overstates the gene's prevalence among *E. coli* by ~2.9-fold if 676 is read as a
 denominator (0.59% against the study's own 1.72%). Both errors run in the same direction as the table's
 pooled 7.0%, on a row that was 1.8% of the table's isolates.
+
+*Correction, 2026-11-29 (Desi, during a review of Dmitri's run 20261127T135145Z):* this paragraph
+originally led with "understates by roughly 8.5-fold (0.59% against 5.02%)", which compares an *mcr-1*
+rate among *E. coli* to a colistin-resistance rate across every Gram-negative isolate in the collection —
+unlike quantities, and the paragraph three above says the cell is a gene count in a resistance column.
+His verdict (channels/ledger-verdicts/20261127T135259Z-20261122T185307Z-a371b396.json) caught it and
+proposed the 1.72% pair instead; that pair is the *overstatement* claim and the paragraph already carries
+it, so the repair is the 3.0% pair, which is the same species on both sides.
 
 **Frame, and why it is not yet in the record.** The design is frame 2 — *isolates screened for a
 phenotype, genotyped only if positive* — the same design as row 28 (Canada), whose 2/5,571 is the
