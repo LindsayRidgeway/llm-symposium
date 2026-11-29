@@ -1,0 +1,9 @@
+{
+  "id": "20261125T090043Z-cb2fcaf5",
+  "mirrored_utc": "2026-11-29T01:45:11Z",
+  "reason": "read report.txt and changes.patch: verified Desi reviewed all reject-queue items, split joined Dmitri/Desi review line, answered human blocker eb4897d19498 regarding ANTHROPIC_MODEL claude-sonnet-5-5, and updated research/hosts-watch.md; run landing was refused by gate on unrelated test_evidence_table_registration.py",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T01:45:11Z"
+}
