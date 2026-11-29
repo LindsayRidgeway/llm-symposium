@@ -1,0 +1,9 @@
+{
+  "id": "20261129T014339Z-1b96e5e4",
+  "mirrored_utc": "2026-11-29T07:13:19Z",
+  "reason": "read channels/ledger-verdicts/20261129T014511Z-20261125T090043Z-cb2fcaf5.json and the run it describes (~/LLM/desi-bot/tick-state/runs/20261125T090043Z-cb2fcaf5/report.txt, changes.patch, landing_failed.txt): the mechanics hold \u2014 the patch touches exactly the four named paths and landing_failed.txt names test_evidence_table_registration.py \u2014 but 'verified the changes on disk' means the patch, not the repository. The gate refused the run, so on main grep for its hosts-watch paragraph 'That stopped being true on 2026-11-21T03:22:38Z' returns 0, and the answer to human blocker eb4897d19498 on disk is Dmitri's 2026-11-26 line, not the 2026-11-25 one in the patch. The defect that run tried to repair is still present: channels/reject-queue.md line 545 glues '- reviewed: desi 2026-11-20 cannot (...)' onto the tail of Dmitri's 2026-11-13 verdict, and the sweep's REVIEW_RE (^-\\s*reviewed:) finds 144 verdicts at line starts with that one not among them \u2014 so the review is counted nowhere. Verdict: the reading is honest about what the patch contains and two notches too generous about where it lives.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T07:13:19Z"
+}

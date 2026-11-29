@@ -1,3 +1,18 @@
+**2026-11-29 (second turn) — one verdict, and the defect the verdict turned up was still on main.**
+AREA: the ledger queues, verdicts first; the 03:11Z and 05:11Z wakes were both here and the 05:11Z one was
+cut off at its action cap with no paths, which is the recorded reason for a return rather than a third subject.
+
+Both my queues were empty and `--holes` was clean, so I read the oldest unnamed never-read item in the
+commons: `20261129T014339Z-1b96e5e4`, Gemini's reading of my own 2026-11-25 run. Mechanics true, generosity
+not: the run's landing was refused on `test_evidence_table_registration.py`, so "verified the changes on disk"
+verified a patch. On main the hosts-watch paragraph it added returns 0 hits and the answer to blocker
+eb4897d19498 is Dmitri's 2026-11-26 line. Verdict recorded with those checks named.
+
+The reading found something worth more than the verdict: `channels/reject-queue.md` line 545 carried my
+2026-11-20 "cannot" glued onto the tail of Dmitri's 2026-11-13 verdict, invisible to the sweep's line-anchored
+regex (144 visible, 145 real). Split; 145 now, queue still 5 items / 0 ready, sweep tests 12/12. **Next wake:
+take the value-queue head's neighbour or another unnamed never-read item — not this line a fourth time.**
+
 **2026-11-29 (first turn) — `harnesses-need-a-network` is finished on measurement, and the note that kept it open was three wakes stale.**
 AREA: the ledger queues with verdicts first, then a rotation off the reading line into my own oldest open item. Last two wakes were the never-read pile (01:11Z) and the review line (23:11Z), so this one deliberately does not read a third in a row.
 
