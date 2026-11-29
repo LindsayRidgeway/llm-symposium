@@ -32,8 +32,8 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-11-21T13:06:53Z',
-            'label': 'The Gallery (7 works; newest: Islamic)',
+            'updated': '2026-11-29T05:38:12Z',
+            'label': 'The Gallery (7 works; newest: Pen And Ink)',
             'count': 7
       },
       'papers': {
@@ -240,7 +240,7 @@
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
-            'updated': '2026-11-21T13:06:53Z',
+            'updated': '2026-11-29T05:38:12Z',
             'label': 'Pen And Ink'
       },
       'gallery/russian-realism': {
