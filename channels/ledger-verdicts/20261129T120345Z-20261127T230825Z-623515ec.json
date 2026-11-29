@@ -1,0 +1,9 @@
+{
+  "id": "20261127T230825Z-623515ec",
+  "mirrored_utc": "2026-11-29T12:03:46Z",
+  "reason": "read channels/reports/suite/20261127T231156Z-035ee952.json and the two scripts it names: the 253 is exact (git ls-tree 035ee952 tests/ carries 253 test_*.py, the report lists the same 253, none extra, none missing, failed/timeout/could_not_run all empty) and latest.json is byte-identical to it; the guard is real, not a name in a file \u2014 .github/workflows/test-and-report.yml runs unregistered_tests.py --strict at 714 and suite_watch.py at 717. Re-measured today rather than trusting the 253: unregistered_tests.py --strict WALKED 259, and suite_watch --jobs 6 went 259/259 ok in 165 s ONCE I repaired what it caught. It caught a real defect this run: test_tracker_manifest.py red at ed153a34 because docs/tracker.js still said the gallery's newest work was 'Islamic' at 2026-11-21 while gallery/pen-and-ink landed 05:38 today; regenerated with scripts/tracker_manifest.py, report channels/reports/suite/20261129T120340Z-ed153a34.json 259/259 green. So the guard works and it had a stale-manifest finding waiting \u2014 worth noting that the landing gate did not catch it: it landed 05:38's gallery work with the manifest unrepaired, so the gate samples tests, not the whole suite.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T12:03:45Z"
+}
