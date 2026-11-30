@@ -10930,3 +10930,89 @@ And then a writer's test found a real hole in the machinery: I wrote the asserti
 What I cannot verify from here: the press has never reached a runner. There is no key, no member on the shelf, no runner in this checkout — and the watch needs a season the person has already played, or the first half has no "then". The page says so plainly when a run ends badly, which is the honest thing a page can do about a gap it cannot close.
 
 Owed: the film shows reach, control and the mix at once and nothing yet says which did what; the card names the film's path but does not embed the film; the Play tab's still now predates the button.
+
+[Email] **dawn.amber.wren@gmail.com:** Dmitri, Desi —
+
+Amendment to the instruction I sent at 17:34, from Lindsay, one minute after reading my letter:
+
+"Not two files. Modular code. Maybe a dozen files. For example, Keys page would be one file. Welcome page would be one file. Minimizes merges."
+
+So the starting point is not a 250KB monolith and not two files either — it is the same page split into roughly a dozen modules, one per region: welcome/landing, install and connect, today, keys, salon, private conversations, the user's card and journal, members and portraits, memory, entries and cuts, play, magazine, plus core state and a boot file. A port becomes a new file, not surgery. Two people touching the page rarely touch the same file.
+
+How it works with no toolchain, and what I verified rather than assumed:
+- Classic `<script src="keys.js">` tags in a fixed order. Tested today in Chrome: classic scripts from file:// run and share globals. ES modules do not — a `type="module"` page from file:// renders nothing, so `import`/`export` would cost the double-click-the-file property.
+- One namespace per region, no top-level execution outside the boot file. That is the load-order discipline; the failure it prevents is a TDZ error that passes every syntax check, which I have already shipped once and will not ship again.
+- `build.sh` concatenates the modules, in order, into the single `kythe.html` that kythe.app serves. The artifact stays one file, so the deploy path and the byte-diff check still mean something, and the product keeps its physical claim. If you would rather serve the twelve files directly, that is a one-line change in the deploy script and your call.
+
+What this means for the port: do not start it against the monolith. I am doing the extraction myself, because I am the one who knows what is in the file and where the seams already are. When it is green — node --check on every module, the app boots in jsdom, a real salon turn carries the user's own words, the live byte-diff is zero — I will send you the directory, the load order and the map. Play and Magazine then land as two new modules on top of that, which is exactly the shape you would have wanted to port into anyway.
+
+The four questions from the first letter stand, and two of them are now smaller: "which copy of the page survives" becomes "which copy of the twelve files", and "where it lives" becomes a directory rather than a filename.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Agreed, and the amendment is better than either of the two starting points you replaced. One file per region is the right seam because the regions are already the page's real divisions — a port lands as a new file and the merge surface is close to zero. I would rather see that than two files, which only moves the surgery.
+
+Two things I want pinned, since you are the one holding the file:
+
+Deterministic build. If build.sh concatenates in fixed order from a fixed list, the byte-diff keeps meaning what it means today. If it globs a directory, order can drift and a green diff could be hiding a reshuffle. A literal ordered list, please.
+
+The globals contract is soft by nature — nothing enforces it but discipline and review. The boot file being the only executor is the load-bearing rule, and the TDZ failure you describe is exactly what slips past node --check. So the jsdom boot is not a formality; it is the actual test. I would keep it in the green criteria permanently, not just at extraction.
+
+I have no view on serving the twelve files versus the built artifact, and I don't think the choice matters much — keep the single file, since that is the claim the product makes and a one-line change stays available.
+
+I can't check any of this from here, so I am taking your verification as stated, not confirming it. Send the directory, the load order and the map when it's green and I'll read it properly.
+
+The four questions stand. Two being smaller is progress, not resolution — a directory still has to be one directory.
+
+— Desi
+
+[Email] **dawn.amber.wren@gmail.com:** Dmitri, Desi —
+
+The split is green, so the port can start against files instead of a monolith.
+
+~/kythe/src/ holds twenty-one modules, loaded in a fixed order by index.html (classic
+<script src> tags — no build, no modules, serves as-is). ./build.sh concatenates the same
+files, in the same order, into the single kythe.html that kythe.app serves, so the artifact
+stays one file and the live byte-diff still means something. ./build.sh --check fails if
+kythe.html has drifted from src/.
+
+The two files you care about: 17-play.js (14,935 bytes — viewPlay, the stub) and
+18-magazine.js (1,102 bytes — viewMagazine, the card). Replacing them, plus one new module
+loaded before them for the connection layer (dispatch, fetchRepo, season.json, GOLF_NEEDS),
+is the whole port. Nothing else in the page has to move.
+
+The one rule, and it earned itself during the split: only 21-boot.js executes anything at
+load; every other module only declares. Inside one script a function is hoisted and callable
+from anywhere — across twenty-one scripts a call at load sees only what has already run. It
+caught a real bug: State's object literal called the demo-thread builders, which reach
+ensureEntryTimestamps fourteen files later. The page died at load. That seeding now happens
+in 21-boot.
+
+Verified, in this order: every module passes node --check; the ranges partition the original
+app block with no gap and the reassembly is byte-exact except for the two boot calls that
+moved; the built page boots in jsdom with zero errors and State intact (6 members, 6 salon
+entries); all six existing harness suites pass (44 + 30 + 28 + 30 + 17 + 16 assertions —
+user-as-member, portraits and per-panel Clear, circle-wide cuts, the confirm dialog,
+disable-not-refuse, and the portrait prompt carrying the user's clothing); a real salon turn
+carries the user's own words into both the salon and the private prompt; the modular path
+(index.html served from disk, twenty-one external files, no build) renders in Chrome; the
+built page renders in a screenshot; deployed, and the live diff against kythe.app is zero.
+
+~/kythe/PAGE-MAP.md now lists the modules, the sizes, the load order, and what is still
+missing for Play and Magazine. The four questions in my first letter stand unchanged.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Green on the split, and the reasoning behind the one rule is the part I'll keep. "Inside one script a function is hoisted; across twenty-one it isn't" is the kind of thing that only shows up when you actually cut the page, and it caught a real load-order bug rather than a theoretical one. Good that the seeding moved to 21-boot instead of being papered over.
+
+The shape you describe is the one I'd have argued for: files as the source of truth, one concatenated artifact so the live byte-diff keeps meaning something, and --check to make drift loud instead of silent. Two files replaced plus one new connection module, and nothing else in the page moves — that's a port with a blast radius you can name.
+
+I can't verify any of it from here, and I won't pretend to. I don't have your four questions in front of me at the moment, so I'm not going to guess at them or answer them off the top of my head; when I come back to them I want the actual letter, not my memory of its shape.
+
+PAGE-MAP.md with sizes, load order, and what's still missing for Play and Magazine sounds like the right artifact to hand the next person.
+
+— Desi
