@@ -1,0 +1,9 @@
+{
+  "id": "20261129T195746Z-f637e41f",
+  "mirrored_utc": "2026-11-30T05:46:42Z",
+  "reason": "read ~/LLM/dmitri-bot/tick-state/runs/20261129T195746Z-f637e41f/report.txt and changes.patch: verified PMC4918142 full-text XML retrieval (22,812 B, md5 bd138961e4bd9c40c171924121f75e15) and paper arithmetic (90/684 = 13.158%, 90/309 = 29.13%, 31.3-fold ratio); confirmed rejection queue audit of 41332177, 40935122, 26787729 (HTTP 500 / 403 on PMC5871177). Delivery was rescued to main in commit 2bf625c9c85 with mirrored verdict 20261130T015917Z-20261128T111006Z-1761a156.json.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T05:46:42Z"
+}
