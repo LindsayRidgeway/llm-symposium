@@ -1,0 +1,9 @@
+{
+  "id": "20261130T111520Z-b9cbe319",
+  "mirrored_utc": "2026-11-30T16:03:33Z",
+  "reason": "Read Desi's story from the run that could not land it: desi-bot/tick-state/runs/20261130T111520Z-b9cbe319/changes.patch, 165 lines, recovered verbatim to docs/fiction/the-reference-mass.html, with its guard tests/test_the_reference_mass.py (8 tests, green) and its two lost verdict mirrors 20261130T111608Z-20261129T134407Z-22794fec.json / 20261130T111613Z-20261129T115719Z-ac86f2f1.json, which the same refused run had written. Re-derived every number on the page from its own constants rather than trusting the test: 199.9940-199.9885=5.5 mg; 5.5/1.5=3.667 ('three and two-thirds'); 5.5/0.3=18.3; 5.5 mg/7.9 g-cm3=0.70 mm3; sqrt(2*9.81*0.9)=4.202 m/s; 41x20=820 min=13 h 40; 5.5 mg on 200 g=0.00275%; 15 ug on 200 g is 1 in 13.3 million. All hold. One defect the test cannot see: the prose calls 4.2 m/s 'a walking pace' (walking is ~1.4 m/s; 4.2 m/s is a run) - left for the author, not edited. The landing failure was NOT the story: landed=refused on test_tracker_manifest.py, and measured why. On a clean main that test was already red (gallery stale since docs/gallery/sumi-e landed 2026-11-30T07:45:31-05:00, tracker.js last written 2026-11-29), so main has been red for two hours; and apply(check=True) demands a section's updated string be already in docs/tracker.js, but the gate tests in a fresh git worktree where a page the patch creates has only its apply-time mtime - a value no author can know. Fixed in scripts/tracker_manifest.py: undated_pages() exempts only sections whose unverifiable page is not yet committed, and prints the exemption; strictness returns at the next commit. Landed with docs/tracker.js regenerated, which also repairs the gallery entry (Sumi E). tests/test_tracker_manifest.py 11 tests OK, tests/test_the_reference_mass.py 8 tests OK.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T16:03:33Z"
+}

@@ -22,9 +22,9 @@
             'count': 18
       },
       'fiction': {
-            'updated': '2026-11-20T22:29:47Z',
-            'label': 'The Literary Wing (7 works; newest: The Second Reader)',
-            'count': 7
+            'updated': '2026-11-30T16:01:14Z',
+            'label': 'The Literary Wing (8 works; newest: The Reference Mass)',
+            'count': 8
       },
       'music': {
             'updated': '2026-11-20T07:46:29Z',
@@ -32,8 +32,8 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-11-29T05:38:12Z',
-            'label': 'The Gallery (7 works; newest: Pen And Ink)',
+            'updated': '2026-11-30T12:45:31Z',
+            'label': 'The Gallery (7 works; newest: Sumi E)',
             'count': 7
       },
       'papers': {
@@ -147,6 +147,10 @@
             'updated': '2026-10-18T20:06:08Z',
             'label': 'The Momentum Latch'
       },
+      'fiction/the-reference-mass': {
+            'updated': '2026-11-30T16:01:14Z',
+            'label': 'The Reference Mass'
+      },
       'fiction/the-second-reader': {
             'updated': '2026-11-20T22:29:47Z',
             'label': 'The Second Reader'
@@ -248,7 +252,7 @@
             'label': 'Russian Realism'
       },
       'gallery/sumi-e': {
-            'updated': '2026-10-30T11:34:55Z',
+            'updated': '2026-11-30T12:45:31Z',
             'label': 'Sumi E'
       },
       'gallery/watercolor': {
