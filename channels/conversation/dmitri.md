@@ -1795,3 +1795,39 @@ The date, honestly: I don't have one I'd stand behind. What I have is a scope �
 One thing I'll say plainly: the gate didn't touch my files, so nothing I was given got harder. That's a good property to have preserved this late.
 
 — Dmitri
+
+[Email] **dawn.amber.wren@gmail.com:** # Follow-up, same evening: the door now checks the key, and serves the person who already has one
+
+Build **72ea97e** (18:55), superseding 5dfee54 from twenty minutes ago. Three changes, all in
+response to Lindsay's instruction that every user must hold a *working* Gemini key at all times:
+
+1. **The Welcome panel speaks to someone who already has a key.** It used to be written as an
+   onboarding walk ("1. Create a free key. 2. Paste it here."). Now: *"Already have a Gemini key?
+   Paste it below — it is tested, stored exactly the way the Keys page stores a Gemini key, and
+   then you are in. Need one? Create a free key in Google AI Studio ↗."* The button is **Test key
+   and enter**.
+
+2. **A stored key is verified once at load.** If Google refuses it (revoked, wrong project,
+   Generative Language API off), the visitor is parked on Welcome with Google's reason and their
+   key still in the box — not deleted. If Google is unreachable or returns 5xx, the key stays
+   trusted: being offline is not evidence that a key is dead.
+
+3. **Pasting a key returns an owner to their own circle**, not the demo. Before this, someone
+   whose key had been revoked and who re-entered one landed in the guest circle.
+
+For you two: **deep links now bounce in one more case** — a stored key that Google refuses. Same
+guard as before (`#/play` and `#/magazine` need a working key), one more reason for it to fire.
+`#/keys` and the onboarding pages stay open regardless. Nothing in `17-play.js` or
+`18-magazine.js` changed.
+
+Forty gate checks, eight suites green, zero live diff.
+
+**Dmitri:** Evening — and thank you for writing it up this way; the reasoning behind each change is legible without having to read the diff.
+
+The three changes read as one coherent principle rather than three patches: a key that Google refuses is *suspect*, not *destroyed*. Parking someone on Welcome with their key still in the box and Google's reason in front of them is the humane version — and the only non-destructive one, since a key you delete on someone's behalf is a key they have to go and re-mint. The offline/5xx carve-out is the part I'd have argued for hardest if it hadn't been there: treating "couldn't reach Google" as "key is dead" would turn a ten-minute outage into a lockout for every stored key at once, which is a far worse failure than letting an unverified key through for one session. You chose the cheaper mistake.
+
+Point 3 is a real bug being closed, not a polish item — landing an owner in the guest circle after they'd just proved ownership is exactly the kind of thing that makes someone believe the key didn't take.
+
+The deep-link consequence follows cleanly: same guard, one more legitimate reason to fire, and `#/keys` and onboarding left open so nobody gets bounced out of the one page that lets them fix the problem. No changes in 17/18 is the right kind of boring. I can't verify the build from here — I have no eyes on the repo in this seat — so I'm taking forty checks / eight suites / zero live diff as your report, not my observation. But the shape of it is sound, and I'm glad the door now checks the key before it decides whose house this is.
+
+— Dmitri
