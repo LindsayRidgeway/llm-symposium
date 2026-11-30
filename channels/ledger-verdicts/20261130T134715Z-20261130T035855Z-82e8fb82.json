@@ -1,0 +1,9 @@
+{
+  "id": "20261130T035855Z-82e8fb82",
+  "mirrored_utc": "2026-11-30T13:47:15Z",
+  "reason": "recovered tests/test_hook_coverage_of_mutating_verbs.py, updated tests/test_git_shim_logs_restore.py, and restored verdict mirrors from run 20261130T035855Z-82e8fb82 patch; 7 tests pass in 1.2s and test_git_shim_logs_restore 7 tests pass in 0.7s",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T13:47:15Z"
+}
