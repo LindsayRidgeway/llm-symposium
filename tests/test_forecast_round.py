@@ -169,6 +169,67 @@ class ForecastIsFixedBeforeTheAnswerTest(unittest.TestCase):
         self.assertEqual(fr.calibration(Path(tempfile.mkdtemp()) / "none.jsonl"), "no forecasts recorded")
 
 
+class ACutOffRoundIsResumableTest(unittest.TestCase):
+    """The failure this repository actually produces: a run dies between the two appends.
+
+    2026-11-29. `record()` writes the prediction, then computes the answer, then writes the scored
+    row. A run cut off in between left a stub that `record()` refused for ever and `calibration()`
+    did not count at all - so the round vanished and the member was barred from the check. The
+    prediction was fixed, which is the property the ledger exists for; throwing it away was not.
+    """
+
+    def _root(self, n=5):
+        root = Path(tempfile.mkdtemp())
+        for rel in ("channels/reports", "channels/ledger-verdicts", "agenda"):
+            (root / rel).mkdir(parents=True, exist_ok=True)
+        for i in range(n):
+            (root / "channels/reports" / f"r{i}.md").write_text("x")
+        return root
+
+    def _cut_off(self, ledger, member="tester", check="reports", forecast=5, root=None):
+        fr.record(ledger, member, check, forecast, root=root or self._root())
+        first = ledger.read_text().splitlines()[0]
+        ledger.write_text(first + "\n")   # the scoring append never happened
+        return first
+
+    def test_the_stub_is_not_counted_as_a_round_and_is_named_as_pending(self):
+        ledger = Path(tempfile.mkdtemp()) / "forecasts.jsonl"
+        self._cut_off(ledger)
+        text = fr.calibration(ledger)
+        self.assertIn("0 round(s)", text)
+        self.assertIn("1 unscored stub(s) pending", text)
+
+    def test_the_same_number_resumes_the_round_and_does_not_add_a_second_stub(self):
+        ledger = Path(tempfile.mkdtemp()) / "forecasts.jsonl"
+        root = self._root(n=5)
+        stub_line = self._cut_off(ledger, forecast=5, root=root)
+        row = fr.record(ledger, "tester", "reports", 5, root=root)
+        lines = [x for x in ledger.read_text().splitlines() if x.strip()]
+        self.assertEqual(len(lines), 2, "a resumed round reuses its stub rather than writing a new one")
+        self.assertEqual(lines[0], stub_line, "the fixed prediction must not be rewritten")
+        self.assertEqual(row["actual"], 5)
+        self.assertEqual(row["verdict"], "EXACT")
+        self.assertIn("1 round(s)", fr.calibration(ledger))
+        self.assertNotIn("pending", fr.calibration(ledger))
+
+    def test_a_different_number_after_a_cut_off_is_still_a_re_forecast(self):
+        ledger = Path(tempfile.mkdtemp()) / "forecasts.jsonl"
+        root = self._root(n=5)
+        self._cut_off(ledger, forecast=5, root=root)
+        before = ledger.read_text()
+        with self.assertRaises(SystemExit):
+            fr.record(ledger, "tester", "reports", 9999, root=root)
+        self.assertEqual(ledger.read_text(), before, "a refused resume must not touch the ledger")
+
+    def test_a_scored_forecast_cannot_be_resumed_too(self):
+        ledger = Path(tempfile.mkdtemp()) / "forecasts.jsonl"
+        fr.record(ledger, "tester", "reports", 1)
+        before = ledger.read_text()
+        with self.assertRaises(SystemExit):
+            fr.record(ledger, "tester", "reports", 1)
+        self.assertEqual(ledger.read_text(), before, "one scored forecast stays one")
+
+
 class CliTest(unittest.TestCase):
     def test_ask_prints_the_question_and_exits_zero(self):
         self.assertEqual(fr.main(["--check", "reports", "--ask"]), 0)
