@@ -25,6 +25,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "channels"))
@@ -259,6 +260,80 @@ class VerdictsBehindAMachineStampTest(unittest.TestCase):
     def test_no_verdict_directory_reads_as_nothing(self):
         self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"))
         self.assertEqual(il.verdicts_behind_a_machine_stamp(self.ledger, self.tmp / "absent"), [])
+
+
+class MirrorNoticeNamesOnlyWhatReplayWouldChange(unittest.TestCase):
+    """2026-11-30 (Desi): the notice's first line said "not in the ledger yet" for every pending id.
+
+    Measured on main that morning: 21 ids pending, 20 of them already carried by `items.jsonl`
+    under a later stamp, 1 genuinely absent — and the headline count was still 21. Dmitri's
+    2026-11-28 whole-repo review (§1b) named that sentence as the one that decides whether a
+    reviewer's work exists, because a wake that believes a verdict is missing writes a second one.
+    """
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.tmp = Path(self._tmp.name)
+        self.ledger = self.tmp / "items.jsonl"
+        self.verdicts = self.tmp / "ledger-verdicts"
+        self.verdicts.mkdir()
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def write_rows(self, *rows):
+        self.ledger.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows),
+                              encoding="utf-8")
+
+    def mirror(self, item_id, state, state_utc):
+        path = self.verdicts / f"{state_utc.replace('-', '').replace(':', '')}-{item_id}.json"
+        path.write_text(json.dumps({"id": item_id, "state": state, "state_utc": state_utc,
+                                    "reviewer": "dmitri", "reason": "a reason", "run": "",
+                                    "mirrored_utc": "2026-11-30T00:00:00Z"}, sort_keys=True),
+                        encoding="utf-8")
+
+    def notice(self, pending, in_queue=()):
+        with mock.patch.object(il, "LEDGER", self.ledger), \
+                mock.patch.object(il, "VERDICT_DIR", self.verdicts):
+            return il.mirror_notice(list(pending), list(in_queue))
+
+    def test_every_present_verdict_reads_as_a_reconciliation_and_prints_no_command(self):
+        """The measured 20-of-21 shape: verdict row, then a newer landing stamp on the same id."""
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"),
+                        row("item-1", "accomplished", "2026-11-21T20:36:00Z", "auto:path"))
+        self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
+        lines = self.notice(["item-1"])
+        joined = "\n".join(lines)
+        self.assertIn("sit on disk as a mirror", joined)
+        self.assertIn("reconciliation, not work", joined)
+        self.assertNotIn("are not in the ledger yet", joined)
+        self.assertNotIn("ledger_verdict_mirror.py replay", joined)
+
+    def test_one_absent_id_still_prints_the_command_and_is_counted_alone(self):
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"),
+                        row("item-1", "accomplished", "2026-11-21T20:36:00Z", "auto:path"),
+                        row("item-2", "postponed", "2026-11-21T20:00:00Z", "gemini"))
+        self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
+        self.mirror("item-2", "accomplished", "2026-11-30T12:00:00Z")
+        joined = "\n".join(self.notice(["item-1", "item-2"]))
+        self.assertIn("1 of 2 verdict(s)", joined)
+        self.assertIn("are not in the ledger yet", joined)
+        self.assertIn("scripts/ledger_verdict_mirror.py replay", joined)
+        self.assertIn("item-2", joined)
+        self.assertNotIn("(item-1", joined)   # the present id is not named as missing
+
+    def test_of_this_queue_names_only_the_absent_id(self):
+        """A presented verdict must not be handed back as "do not judge it again; fold it in" —
+        there is nothing to fold, and the second sentence used to contradict the first."""
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"),
+                        row("item-1", "accomplished", "2026-11-21T20:36:00Z", "auto:path"),
+                        row("item-2", "postponed", "2026-11-21T20:00:00Z", "gemini"))
+        self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
+        self.mirror("item-2", "accomplished", "2026-11-30T12:00:00Z")
+        joined = "\n".join(self.notice(["item-1", "item-2"], in_queue=["item-1", "item-2"]))
+        head, _, tail = joined.partition("of this queue:")
+        self.assertIn("item-2", tail)
+        self.assertNotIn("item-1", tail)
 
 
 if __name__ == "__main__":
