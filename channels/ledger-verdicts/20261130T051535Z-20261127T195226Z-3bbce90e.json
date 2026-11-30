@@ -1,0 +1,9 @@
+{
+  "id": "20261127T195226Z-3bbce90e",
+  "mirrored_utc": "2026-11-30T05:15:35Z",
+  "reason": "read tests/test_land_runs_runs_every_test_file.py (main, commit 864d9c6c) and re-ran it: 2/2 pass, and both halves are non-vacuous \u2014 I swapped the lander for a shim that stops at the first failing file (caught) and for a hand list that returns nothing (caught), so the guard would notice either regression. Registration is real at .github/workflows/test-and-report.yml:614, and all six installed landers still carry exactly one glob('test_*.py') in failing_tests(). One figure in its docstring has drifted: it says 251 test files and 105 unregistered; the tree holds 261 tests/test_*.py today, so unregistered is 115, while the 146 CI-named files is exact. value-queue item whole-suite-on-the-clock carries the measurement and ci-runs-146-of-251 is filed as successor as claimed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T05:15:35Z"
+}
