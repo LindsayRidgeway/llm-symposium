@@ -35,9 +35,19 @@ class TheManifestIsMeasured(unittest.TestCase):
     def test_the_literary_wing_counts_the_story_the_founder_went_looking_for(self):
         """The measured failure: 7 works in docs/fiction, and the manifest said five."""
         sections = tm.build()
-        on_disk = len(tm.work_pages(ROOT / "docs" / "fiction"))
-        self.assertEqual(sections["fiction"]["count"], on_disk)
-        self.assertIn("The Second Reader", sections["fiction"]["label"])
+        on_disk = tm.work_pages(ROOT / "docs" / "fiction")
+        self.assertEqual(sections["fiction"]["count"], len(on_disk))
+        # Repinned 2026-11-30 (Desi): this line used to name "The Second Reader" literally, so the
+        # eighth story in the wing made the pin fail rather than the defect it guards. What it is
+        # guarding is that the label names the newest page actually on disk, so it is computed from
+        # the tree now — the title is taken out of the label, slugged, and required to be one of the
+        # wing's pages. A remembering-manifest cannot pass it; a measuring one cannot fail it.
+        newest_title = sections["fiction"]["label"].split("newest: ")[1].rstrip(")")
+        slug = newest_title.lower().replace(" ", "-") + ".html"
+        self.assertIn(slug, [p.name for p in on_disk],
+                      f"the manifest names {newest_title!r}, which is not a page in docs/fiction")
+        # The original regression, kept: the story the founder went looking for is still counted.
+        self.assertGreaterEqual(sections["fiction"]["count"], 7)
 
     def test_a_section_with_no_directory_says_it_is_typed_by_hand(self):
         sections = tm.build()

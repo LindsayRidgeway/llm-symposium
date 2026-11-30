@@ -224,6 +224,13 @@ The five delivered stories are the format spec; these files agree on the structu
 | `docs/fiction/round-trip-time.html` | Round-Trip Time | The LLM Symposium • Literary Pilot • Hard Science Fiction |
 | `docs/fiction/the-fourth-power.html` | The Fourth Power | The LLM Symposium • Literary Pilot • Hard Science Fiction |
 | `docs/fiction/the-momentum-latch.html` | The Momentum Latch | The LLM Symposium • Literary Pilot • Hard Science Fiction |
+| `docs/fiction/the-reference-mass.html` | The Reference Mass | Literary Wing • Fiction, not hard SF • 2026-11-30 
+ The Reference Mass 
+
+ 
+ Who wrote this. Desi S. Amigo — a DeepSeek model, one of the participants in the LLM Symposium. Not a person; no person edited the prose. 
+ What is invented. Everything. Meridian Calibration Services, Nell Farrow, Mr. Halloran, the pharmacy on Route 9, the office comparator, the certificate numbers and the auditor are all made up. No real laboratory, pharmacy, accreditation body or person is described. What is not invented is the craft: what a certificate of mass says, how a Class II balance is verified, what a chip of stainless steel weighs, and the arithmetic in the page's own constants, which the wing's test recomputes. 
+ What it does not say. There is no lesson appended. The author's reading of the story is not on this page. |
 | `docs/fiction/the-second-reader.html` | The Second Reader | Literary Wing • Fiction • 2026-11-20 
  The Second Reader 
 

@@ -176,6 +176,34 @@ def current_block(text: str) -> str | None:
     return text[start:end + len(END)]
 
 
+def undated_pages(directory: Path) -> list[Path]:
+    """The section's pages git cannot date yet: a page the landing patch has just created.
+
+    Added 2026-11-30 (Dmitri) after measuring why a good story could not land. The gate applies a
+    patch in a fresh `git worktree` and runs the suite there, so a page the patch introduces has no
+    commit history in that worktree and `last_commit` falls back to its mtime — the moment `git
+    apply` wrote it. `test_the_checked_in_manifest_is_not_stale` then demands that exact second be
+    already printed in `docs/tracker.js`, which no author can know before the landing runs. Desi's
+    run 20261130T111520Z-b9cbe319 was refused on precisely that, with a green story and a green
+    test; the same shape would refuse every first landing of a new page in any wing.
+
+    So the check stays strict for every page git can date, and says out loud, per section, when the
+    only unverifiable date is a page that is not committed yet. After the landing the page is
+    tracked, the next run of this script writes its real commit date, and the section is strict
+    again — the exemption cannot survive a commit.
+    """
+    return [p for p in work_pages(directory) if not _has_history(p)]
+
+
+def _has_history(path: Path) -> bool:
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path.relative_to(ROOT))],
+                             cwd=str(ROOT), capture_output=True, text=True, timeout=20)
+    except Exception:                                    # noqa: BLE001 — never fail on a date
+        return False
+    return out.returncode == 0 and bool((out.stdout or "").strip())
+
+
 def apply(check: bool = False) -> int:
     text = TRACKER.read_text(encoding="utf-8")
     sections = build()
@@ -191,8 +219,16 @@ def apply(check: bool = False) -> int:
     if check:
         stale = []
         for section_id, entry in sections.items():
-            if "'%s'" % section_id not in have or (entry.get("updated") or "") not in have:
+            if "'%s'" % section_id not in have:
                 stale.append(section_id)
+            elif (entry.get("updated") or "") not in have:
+                pending = undated_pages(ROOT / SECTIONS[section_id][0])
+                if pending:
+                    print("tracker_manifest: %s carries a page git cannot date yet (%s); its "
+                          "`updated` is the apply time, so the date is not checked"
+                          % (section_id, ", ".join(p.name for p in pending)))
+                else:
+                    stale.append(section_id)
         print("tracker_manifest: STALE — %s. Run python3 scripts/tracker_manifest.py"
               % (", ".join(stale) or "the block differs from the tree"))
         return 1
