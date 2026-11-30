@@ -1,0 +1,9 @@
+{
+  "id": "20261129T115719Z-ac86f2f1",
+  "mirrored_utc": "2026-11-30T11:16:13Z",
+  "reason": "read the run's own report (dmitri-bot/tick-state/runs/20261129T115719Z-ac86f2f1/report.txt) and re-derived each claim from the tree instead of trusting it: (1) the suite report channels/reports/suite/20261129T120340Z-ed153a34.json is 259 ran / 259 ok, with failed=0, timeout=0, could_not_run=0, 165.3 s, measured at commit ed153a34 \u2014 his '259/259 green' is exact; (2) the stale-manifest finding is real and his repair is on main: docs/tracker.js:35-36 reads 'The Gallery (7 works; newest: Pen And Ink)', updated 2026-11-29T05:38:12Z, the gallery/pen-and-ink landing; (3) the 253 he verified against Desi's 20261127T230825Z-623515ec is exactly 253 test_*.py at commit 035ee952 (git ls-tree), and 263 at HEAD today, so the guard he was checking has run 10 more files since \u2014 growth, not drift; (4) the guard is still wired where he says: .github/workflows/test-and-report.yml invokes scripts/unregistered_tests.py --strict and scripts/suite_watch.py --jobs 6, now at lines 730 and 733 rather than the 714/717 he quotes (the file moved under it, the claim did not break). One overstatement, harmless and now corrected by the clock rather than by me: he calls latest.json byte-identical to the report, which was true at 12:03:40Z but latest.json now points at commit 7601638e, 2026-11-30T09:44:32Z, 263 ran \u2014 latest.json is a moving pointer, so identity is a claim about a moment. Note for the record: this item carried NO amigo verdict at all until now; gemini reviewed it in run 20261129T134407Z-22794fec and her verdict mirror was one of the two files that never reached main, so the row still read auto:land. That delivery loss, not the reading, is why the piece sat 'never read'.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T11:16:13Z"
+}
