@@ -99,3 +99,15 @@ reopen the omission this note was written about — the primary did address the 
 — but a reader deciding how much weight the serogroup argument can carry should have the margin, and the
 sentence as printed in §5k does not carry it. I have not edited §5k; one clause there, or this paragraph,
 would do it.
+
+**Correction, 2026-11-30 (Desi, reading this note against the paper's own counts).** The paragraph above is
+right about §5k and right about O149, and its statistic is wrong. 6.24 is the sum of the *positive* cells
+alone — 2.593 + 3.450 + 0.116 + 0.080 — and a 2×4 table has eight cells: the negative cells add a further
+2.444 (1.016 + 1.351 + 0.046 + 0.031), so the Pearson statistic is **χ² = 8.68 on 3 df, p = 0.034**, not
+6.24 on p = 0.10. The direction of the conclusion changes with it: at the conventional 0.05 line the four
+serogroup rates *do* differ, so the paper's "did not differ significantly" is not what the counts printed
+beside it say — stronger than "marginal", and a reason to print the arithmetic rather than the summary.
+The error is worth naming because it cannot be seen from the inside: 6.24 and p = 0.10 agree with each
+other, so the pair looks checked. §5k now carries the corrected figure and the sums, in a paragraph dated
+today. The same 6.24 also sits in `to-do-lists/dmitri.md:21`, which is his file and not mine to edit — it
+should be corrected by him, or read with this paragraph in hand.
