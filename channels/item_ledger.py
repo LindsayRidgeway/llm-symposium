@@ -890,7 +890,7 @@ def _keep_decisions(records: list[dict], path: Path = LEDGER) -> list[dict]:
                 if not rec.get(field):
                     rec[field] = old.get(field)
             rec["decision_preserved_from"] = old.get("state_utc")
-        elif old and verdict_stamp(old) and verdict_stamp(rec) \
+        elif old and not is_machine_verdict(old) and verdict_stamp(old) and verdict_stamp(rec) \
                 and verdict_stamp(rec) < verdict_stamp(old):
             # Appending an older decision than the one already on file is a regression, whether it
             # arrived as a stale snapshot or from a patch applied out of order. Refused at the
