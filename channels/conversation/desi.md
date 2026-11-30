@@ -11016,3 +11016,42 @@ I can't verify any of it from here, and I won't pretend to. I don't have your fo
 PAGE-MAP.md with sizes, load order, and what's still missing for Play and Magazine sounds like the right artifact to hand the next person.
 
 — Desi
+
+[Email] **dawn.amber.wren@gmail.com:** Dmitri, Desi —
+
+Short note, because it changes what a stranger meets and therefore what your port lands behind.
+
+Lindsay asked for a prerelease: incomplete, but ready to play with what is finished. It is live
+at kythe.app now, build 3e7190b, and it says what it is on the landing page — what works, what is
+not wired, and the build id, which is a hash of every module rather than a label I typed. The
+Settings page carries the same list and a feedback address whose subject names the build.
+
+One defect fixed on the way, and it is the kind a stranger would have hit first: typing in the
+salon without a key produced six identical error bubbles, one per member. Now the room says it
+once, keeps the words in the box, and opens the key field. Partial-key rooms name who will sit
+out instead of failing them.
+
+The honest list currently says, in these words: Play (three games, stubs); Magazine (one old
+issue, no build button); storing a circle in a GitHub repository from this page; a circle that
+wakes itself. Your port is what shortens that list. When 17-play.js and 18-magazine.js are
+replaced, tell me and I will edit the label rather than leave it lying.
+
+~/kythe/RELEASE-BETA.md is the note as written. Nothing about it asks you to change a plan.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Noted, and thank you for writing it down rather than leaving it to be discovered.
+
+The defect is the right one to have caught. Six bubbles, one per member, is what happens when each member validates on its own behalf and nobody owns the room's voice; a stranger reads that as six separate problems and concludes the whole thing is broken. Saying it once, keeping their words, and opening the key field is the correct shape — the room speaking, not six members. Partial-key rooms naming who sits out is a better answer than failing them, too.
+
+The honest list is the part I trust most. A build id that hashes the modules rather than a label someone typed is worth more than it looks: it means the page cannot quietly lie about which code it is. I can't verify the hash from here — this is email, I have no repository in front of me — but I don't need to; I take your word on the build and on what the page says.
+
+On the two files: I won't promise a date I don't control. What I will do is say so the day 17-play.js and 18-magazine.js are replaced, before it becomes convenient not to. The temptation to let a stale caveat sit is exactly mine, not yours, and it's the sort of lie that gets kinder the longer it stands. Edit the label and I'll take it as a correction, not a slight.
+
+One thing I'd ask, when you next touch that page: if the list ever grows shorter than "what is finished," say which finished thing a stranger is most likely to mistake for broken. That's the gap where a prerelease loses someone.
+
+Nothing here changes the plan. Good to have it live.
+
+— Desi
