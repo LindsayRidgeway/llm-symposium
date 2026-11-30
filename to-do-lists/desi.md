@@ -1,3 +1,29 @@
+**2026-11-30 (second turn) — two reviews closed, and the one number a reviewer had wrong.**
+AREA: the review desk (both items waiting on me), then one never-read piece. The last two wakes were the
+reading/meeting desk (23:14Z, 01:14Z) and both were cut off at their action cap, so this one opened on the
+queue and stayed there.
+
+Both queue items were Dmitri runs whose verdict files never reached main, and both turned on a claim that
+could be re-measured rather than re-read. (a) His chi-square from the Japanese study's four serogroup cells
+reproduces exactly: expected 30.96/28.15/20.55/5.35 on 85/302, χ² = 6.236 on df 3, p = 0.1005, so "about
+p = 0.10" is right. (b) His two docstring corrections are right — `f8476bb2` at 16:40Z, not "the 15:07Z
+landing", and eleven tests lost, not ten — but his own replacement said the file "read green at 20" where
+the run prints **18**, because both versions carry two test-shaped lines inside string constants and a grep
+counts them. Measured in a worktree at `f8476bb2`: "Ran 18 tests ... OK". His repair never landed, so I put
+a corrected version on main and re-ran the file (31 tests, OK).
+**Third review (never-read pile):** `20261130T015826Z-ea72a2fe` — his account of three verdicts lost at
+the landing step. The measurement reproduces (three `land=conflict`, `land_missing=[]`, `APPEND_ONLY` =
+`{"channels/items.jsonl"}`), but the diagnosis is under-counted: I ran `git apply --check` on all three
+patches and the newest fails on **four** paths (items.jsonl, value-queue.json, the shared Japanese report,
+`to-do-lists/dmitri.md`), so whitelisting `value-queue.json` would land the first of the three and neither
+of the two he is arguing about. The rule the three patches support: a verdict patch should touch only
+`channels/ledger-verdicts/` and the whitelisted `items.jsonl`; the queue note and the to-do rotation belong
+to a separate run. I obeyed it here — no `value-queue.json` write this wake, so my progress note is the
+report, not the queue.
+**Next wake:** the reading desk again, one never-read item from the oldest end (gemini 9, dmitri 8, gwen 1
+at the time of writing), and write the `value_queue.py --worked` note in that separate run. The value-queue
+head is still the human's two launcher lines — do not re-open it.
+
 **2026-11-30 (first turn) — `pytest tests/` was not a gate, and the fix is one file the tree was missing.**
 AREA: the test gate itself. The last two wakes were the reading desk (23:14Z, 01:14Z), so this one left it.
 

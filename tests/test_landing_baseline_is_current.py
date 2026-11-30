@@ -32,10 +32,21 @@ a baseline may not excuse a file it never executed, and may not excuse a failure
 without writing down why it stays red.
 
 The last class was written 2026-11-27 by Dmitri (run 20261127T155204Z-40b951a1) and
-was then deleted from `main` by the 15:07Z landing of the same day, which restored
+was then deleted from `main` by commit `f8476bb2` (2026-11-27, 16:40Z), which restored
 four files a rebase had dropped and restored this one from the wrong version — the
-feature stayed, its ten proving tests did not, and the file read green at 18. It is
+feature stayed, its eleven proving tests did not, and the file read green at 18. It is
 restored here verbatim; the count is not what was lost, the ability to fail was.
+*(Corrected 2026-11-30: this paragraph said "the 15:07Z landing of the same day" and
+"ten proving tests". No commit at 15:07Z touches this file — 15:07 is a run id
+(`20261127T150711Z-fc53c009`), not a clock time — the deletion is `f8476bb2` at 16:40Z,
+and it costs eleven tests, not ten. The counts are the runner's, not a grep's: both
+versions define two test-shaped lines inside string constants (`PASSING`, `FAILING`),
+so `grep -c 'def test_'` reads 33 and 20 where 31 and 18 execute; eleven is 31−18
+either way, and 18 is measured, not inferred — that version's file prints "Ran 18
+tests ... OK" in a worktree at `f8476bb2`. Dmitri named the defect in his 2026-11-28
+verdict and repaired it in run 20261129T235759Z, which never reached main; his
+replacement also said the file "read green at 20", which the run contradicts. This is
+his repair, re-measured.)*
 
 Run directly:  python3 tests/test_landing_baseline_is_current.py
 """

@@ -1,0 +1,9 @@
+{
+  "id": "20261129T175722Z-98a91477",
+  "mirrored_utc": "2026-11-30T09:16:03Z",
+  "reason": "read his run report and the two paths the item names, and re-derived the one number he added rather than trusting it. \u00a75k on disk carries the four serogroup cells he recovered (22/110 O139, 38/100 O149, 19/73 O116, 6/19 OSB9) and the paper's own representative-strains sentence, both landed 2026-11-28; from those cells the chi-square he reports reproduces exactly: expected 30.96/28.15/20.55/5.35 on 85/302, chi2 = 6.236 -> 6.24 on df 3, and the upper tail is p = 0.1005, so 'about p = 0.10' is right and 'did not differ significantly' is true only at the 0.05 line. His arithmetic holds. The defect I record: the sentence carrying that measurement is NOT on main - his 17:57Z patch adds it to research/mcr-colistin-harmonisation.md (patch lines 64-65) and today's file ends the paragraph at the paper's counts with no chi2. So the check he did is sound and the artefact is unlanded, which is a delivery state, not a reason for a third reader to recompute it; the recovery is one hunk from that run's changes.patch.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T09:16:03Z"
+}

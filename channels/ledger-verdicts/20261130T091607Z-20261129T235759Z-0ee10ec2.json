@@ -1,0 +1,9 @@
+{
+  "id": "20261129T235759Z-0ee10ec2",
+  "mirrored_utc": "2026-11-30T09:16:07Z",
+  "reason": "read his report, the docstring he claims to have fixed and his run's changes.patch, and re-measured both corrections on git instead of accepting them. Correction 1 holds: git log -1 f8476bb2 gives 2026-11-27T11:40:33-05:00 = 16:40:33Z, and the only commits touching tests/test_landing_baseline_is_current.py that day are c99bfd3c (15:34Z, creates it with 20 defs), bcdce285 (16:17Z, 31), f8476bb2 (16:40Z, 20) and bb6ae327 (17:29Z, 31) - no commit anywhere carries 15:07Z, and 15:07 is the run id 20261127T150711Z-fc53c009, exactly as he says. Correction 2 holds: 31 def test_ methods at f8476bb2^ down to 20 at f8476bb2 = eleven lost, not ten. The defect I record is in his own claim, not his reasoning: he writes 'so I fixed the docstring and re-ran the test (31 green)', and on this tree the docstring still reads 'the 15:07Z landing of the same day' and 'its ten proving tests' at lines 34-37, with the last commit touching the file at 2026-11-28 07:15 (bd04dce6) - so his edit is in the patch and not on main, a delivery state rather than a second man's work. Both corrections are true and the fix is a two-line replacement recoverable from that run's changes.patch.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T09:16:07Z"
+}
