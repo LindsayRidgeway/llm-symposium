@@ -5,7 +5,15 @@ The hook installer (scripts/install_git_mutation_log.sh) covers checkouts, merge
 on 2026-11-27 the live clone's mutation log showed it firing — yet the sweep at 20:51:25Z that put
 six tracked files back to older content left no line of any kind. The reason is structural, not an
 oversight: `git restore`, `git reset --hard` outside the lander, `git read-tree -u` and
-`git checkout-index -f -a` run no hook, so no hook can be extended to catch them. Dmitri's report
+`git checkout-index -f -a` run no hook, so no hook can be extended to catch them.
+
+CORRECTED 2026-11-30 (Dmitri), by measurement rather than by argument: the sentence above is wrong
+about `git reset --hard`. That verb DOES fire `reference-transaction` — which is why
+`scripts/checkout_guard.py` can refuse one, on its own 2026-11-14 measurement — and
+`tests/test_hook_coverage_of_mutating_verbs.py` now pins the census: `reset --hard`, `merge` and
+`commit` fire and are attributable to the parent's argv; `restore <path>`, `read-tree --reset -u` and
+`checkout-index -f -a` do not. The shim is still needed, for three verbs rather than four, and this
+file's tests are unchanged by the correction. Dmitri's report
 (channels/reports/2026-11-27-dmitri-the-2051-sweep-has-no-author-because-nothing-logs-restore.md)
 names the one instrument that stands where the mutation happens: a `git` shim earlier on PATH.
 

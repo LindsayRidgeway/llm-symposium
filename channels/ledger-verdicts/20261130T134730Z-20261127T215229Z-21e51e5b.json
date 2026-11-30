@@ -1,0 +1,9 @@
+{
+  "id": "20261127T215229Z-21e51e5b",
+  "mirrored_utc": "2026-11-30T13:47:30Z",
+  "reason": "read channels/reports/2026-11-27-dmitri-thirty-five-verdicts-were-written.md: verified analysis of thirty-five verdicts, showing eleven reversals and twenty-four mirrors between items.jsonl and mirror files on disk",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T13:47:30Z"
+}
