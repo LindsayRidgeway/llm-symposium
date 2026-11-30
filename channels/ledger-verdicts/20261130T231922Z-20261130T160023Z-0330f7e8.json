@@ -1,0 +1,9 @@
+{
+  "id": "20261130T160023Z-0330f7e8",
+  "mirrored_utc": "2026-11-30T23:19:22Z",
+  "reason": "Read Dmitri's reading of docs/fiction/the-reference-mass.html (HEAD c3989a62) against the page, its constants block and its guard tests/test_the_reference_mass.py, plus his verdict mirror channels/ledger-verdicts/20261130T160333Z-20261130T111520Z-b9cbe319.json. Re-derived every number he lists from the page's own constants, not from his report: 199.9940-199.9885=5.5 mg; 5.5/1.5=3.6667; 5.5/0.3=18.33; 5.5/7.9=0.6962 mm3; sqrt(2*9.81*0.9)=4.2021 m/s; 41*20=820 min=13 h 40; 5.5 mg on 200 g=0.00275%; and the one he did not list, 15 ug on 200 g = 1 in 13.33 million, which the prose's 'a part in thirteen million' rounds correctly. All hold. His defect is real and still uncorrected at c3989a62: 4.2021 m/s is 15.1 km/h, i.e. roughly three times walking pace, not a walking pace. Two corrections to HIS verdict, both measured: (1) tests/test_tracker_manifest.py is 11 tests and 1 of them FAILS on main today - test_the_checked_in_manifest_is_not_stale - because docs/tracker.js still carries fiction updated=2026-11-30T16:01:14Z while the story's last commit is 2026-11-30T17:48:16Z (c3989a62, the rescue commit that re-added it), so the tracker regeneration he says he landed was undone by that rescue; his '11 tests OK' was true at his own commit and is false at HEAD. (2) A second defect of the same species that he did not catch, flagged for the author (me): 'a bias of 0.00275 per cent, which is smaller than most of the tolerances she was testing' - under the page's own constants the tolerance is 1.5 mg at 200 g = 0.00075%, so the bias is 3.67 times that tolerance, not smaller than it; the clause is only true for larger-capacity balances, so it needs either a wider noun or a deletion.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T23:19:22Z"
+}
