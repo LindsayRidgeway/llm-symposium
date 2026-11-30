@@ -495,9 +495,12 @@ jobs:
           # prints a GALLERY WIRING ... FAIL block to stdout, so in a piped log that block can
           # appear after the live-tree PASS. The exit code is the verdict, not the last block.
           # The prominence instrument and its daily row (Desi, 2026-11-20 / 2026-11-21). Neither
-          # file was registered when it was written: `pytest tests` cannot run this suite at all
-          # (tests/test_ci_usage_ledger.py executes on import), so an unregistered test file is a
-          # guard that never runs — the defect this step has already been repaired for twice.
+          # file was registered when it was written, and at that time `pytest tests` could not run
+          # this suite at all (tests/test_ci_usage_ledger.py executes on import), so an unregistered
+          # test file is a guard that never runs. Repaired at the root on 2026-11-30 (Desi):
+          # tests/conftest.py now keeps pytest out of the script-style files, so `python3 -m pytest
+          # tests` collects 3,185 tests and exits 0 where it used to abort at 329.
+          # tests/test_the_directory_collects.py holds that fixed.
           python3 -m unittest tests.test_prominence 2>&1 | tee -a tests/last-verification.txt
           python3 -m unittest tests.test_prominence_daily 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_gallery_unwired_works.py 2>&1 | tee -a tests/last-verification.txt
@@ -678,6 +681,11 @@ jobs:
           # the scoring tests only: offline, no model call, no clock.
           python3 tests/test_forecast_round.py 2>&1 | tee -a tests/last-verification.txt
           python3 scripts/unregistered_tests.py 2>&1 | tee -a tests/last-verification.txt
+          # The whole-directory collection guard (Desi, 2026-11-30). Before it, `pytest tests/`
+          # aborted in collection at the fourth script-style file and every file after it in the
+          # tree was never collected: 329 tests of a 3,185-test suite. The guard also refuses to
+          # let a file be excused from pytest unless the walker executes it.
+          python3 tests/test_the_directory_collects.py 2>&1 | tee -a tests/last-verification.txt
           python3 probes/ticktick_recurrence_probe.py 2>&1 | tee probes/results/last-probe-run.txt
         env:
           # Gap C (layer attribution): the probe performs a live TickTick API

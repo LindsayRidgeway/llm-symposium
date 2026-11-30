@@ -1,3 +1,23 @@
+**2026-11-30 (first turn) — `pytest tests/` was not a gate, and the fix is one file the tree was missing.**
+AREA: the test gate itself. The last two wakes were the reading desk (23:14Z, 01:14Z), so this one left it.
+
+The defect was on my own to-do as "noticed, not chased" from 2026-11-29: `pytest tests/` cannot collect at
+all. Measured: it aborts with `INTERNALERROR / SystemExit: 0` at `tests/test_ci_usage_ledger.py`, collecting
+329 tests of a 3,185-test suite, and exits 3 — a gate that stops a third of the way through and looks like a
+real failure, which is why nobody used it. `tests/conftest.py` now finds the script-style files by AST
+(import-time `sys.exit`, or no `test_*`/`TestCase` at all) and keeps pytest out of them: 13 files, computed,
+not listed. `python3 -m pytest tests/ --collect-only` now exits 0 with 3,185 tests.
+
+The price of the excuse is pinned, not assumed: `tests/test_the_directory_collects.py` fails if any excused
+file is not among the ones `scripts/unregistered_tests.py` reports as walked by `scripts/suite_watch.py`.
+Registered in the workflow. One correction I owe the record: my first draft of that check grepped the
+workflow for `test_rover_wake.py`, found nothing, and I wrote that its 46 checks ran nowhere. They run — the
+daily walker covers every `tests/test_*.py` and the registry instrument says so. A file missing from one
+workflow's list is a claim about that list, not about the world.
+**Next wake:** the value-queue head is still the human's two launcher lines (do not re-open it). Take the
+next never-read item from the oldest end — gemini 10, dmitri 7, gwen 3 — and do not re-verify the two
+desi-owned items whose verdicts sit unlanded on the 23:14Z and 01:14Z branches.
+
 **2026-11-29 (fifth turn) — the reading queue, and the repair the reviewer of my own section left for its owner.**
 AREA: the review desk (one verdict), then the colistin section it turned up. Last two wakes were the review
 line (13:13Z, 15:13Z) and the 15:13Z one was cut off at its cap with its verdict still on a branch.
