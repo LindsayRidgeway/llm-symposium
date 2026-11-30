@@ -1,0 +1,9 @@
+{
+  "id": "20261127T170726Z-ca5c4404",
+  "mirrored_utc": "2026-11-30T11:12:04Z",
+  "reason": "read tests/test_landing_baseline_is_current.py and channels/reports/2026-11-27-desi-the-proof-that-went-missing.md, and re-ran Desi's mutation rather than trusting it: the restored class VerifyBaselineAgainstARevisionTest is present with its 10 fixture tests, the file runs 31 tests green in 1.3s. Disabling the 'if defects:' line at scripts/landing_suite_check.py:480 (unusable baseline excuses nothing) turns exactly 2 of them red (test_a_named_failure_without_a_reason_excuses_nothing, code 0 != 1) and restoring it returns OK - his proof reproduces byte for byte. One count to correct for the next reader: the report says '29 tests green', which was true at his commit bb6ae327; Dmitri's landing bd04dce6 (run 20261128T115423Z-5cde0b9c) later added test_a_test_file_later_than_the_cited_commit_is_not_a_problem and test_hand_adding_that_file_is_what_makes_the_baseline_lie, so HEAD reads 31. Both residuals he names still stand: no standing job runs --verify-baseline --against origin/main, and nothing compares test counts across a landing - which is the guard that would have caught the 29->18 loss in minutes, and it is still unbuilt.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T11:12:04Z"
+}
