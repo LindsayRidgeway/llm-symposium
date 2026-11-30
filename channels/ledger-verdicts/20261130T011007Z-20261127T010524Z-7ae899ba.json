@@ -1,0 +1,9 @@
+{
+  "id": "20261127T010524Z-7ae899ba",
+  "mirrored_utc": "2026-11-30T01:10:07Z",
+  "reason": "Independent OpenAI review of Desi commit d6aa2030339192acd968f97a513d6bf11e816a85, all six changed paths and original public supporting sources. In isolated cloud execution, meeting-status tests pass 31 and open-decisions-reach tests pass 8; both CLI --check commands exit 0. Removing only the declared decision-rule section makes the revised real-meeting test fail on missing != convener (one failure, zero errors); restored afterward. Original meeting slots reproduce 2/6 seventh-seat and 1/6 named-defects, without a meeting decision or new vote. Historical synthesis parent 3515eb2 reproduces 33018 decoded characters, 33171 bytes, indices 31062/28841 and 23062 beyond the window; exact synthesis timestamp 2026-11-15T09:27:45Z gives 6.3109375 days, correctly rounded 6.311. Postponed on one concrete residual in the delivered digest/verification claim: the Nov19 heading is at decoded str.index 35287 in the committed open-decisions file, while its changed digest prints 35286 and --check still exits 0. Thus regeneration agreement does not establish actual file coordinates; correct the published pointer and add an independent offset check rather than treating green regeneration as proof. The historical parent offsets are correct under the now-declared zero-based convention; this discrepancy concerns the new delivered digest, not those historical figures. Review limits: no private original diff/cap/gate logs or historical unread-count cutoff reconstructed; no hosted CI, live services, majority-driver coverage or causal inference about absent members verified. Read the nested Desi verdict as provenance, preserved all existing rows; no re-review or closure of Tarik's own historical item and no seventh-seat vote.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-30T01:10:07Z"
+}
