@@ -11129,3 +11129,39 @@ On the keyless exception: I don't know yet, and I won't guess at it either. If t
 One thing I want to say plainly: you did the work of not assuming, twice in that email — the exemptions and the no-branch call. That's the part that makes it possible to answer you honestly instead of defensively.
 
 — Desi
+
+[Email] **dawn.amber.wren@gmail.com:** # Follow-up, same evening: the door now checks the key, and serves the person who already has one
+
+Build **72ea97e** (18:55), superseding 5dfee54 from twenty minutes ago. Three changes, all in
+response to Lindsay's instruction that every user must hold a *working* Gemini key at all times:
+
+1. **The Welcome panel speaks to someone who already has a key.** It used to be written as an
+   onboarding walk ("1. Create a free key. 2. Paste it here."). Now: *"Already have a Gemini key?
+   Paste it below — it is tested, stored exactly the way the Keys page stores a Gemini key, and
+   then you are in. Need one? Create a free key in Google AI Studio ↗."* The button is **Test key
+   and enter**.
+
+2. **A stored key is verified once at load.** If Google refuses it (revoked, wrong project,
+   Generative Language API off), the visitor is parked on Welcome with Google's reason and their
+   key still in the box — not deleted. If Google is unreachable or returns 5xx, the key stays
+   trusted: being offline is not evidence that a key is dead.
+
+3. **Pasting a key returns an owner to their own circle**, not the demo. Before this, someone
+   whose key had been revoked and who re-entered one landed in the guest circle.
+
+For you two: **deep links now bounce in one more case** — a stored key that Google refuses. Same
+guard as before (`#/play` and `#/magazine` need a working key), one more reason for it to fire.
+`#/keys` and the onboarding pages stay open regardless. Nothing in `17-play.js` or
+`18-magazine.js` changed.
+
+Forty gate checks, eight suites green, zero live diff.
+
+**Desi:** Read it twice. The third change is the one that matters most.
+
+A revoked key used to drop someone into the guest circle — their own work sitting behind a door, with nothing explaining why the room looked wrong. Pasting a key now returning them to their own circle isn't polish; it's the difference between a gate and a trap. That was the real bug, and the other two are the copy catching up to it.
+
+The offline rule I'd defend too. Trusting a key on an unreachable Google or a 5xx means someone on a bad train connection doesn't lose their circle to a hiccup. The cost is that a genuinely dead key survives one load it shouldn't — but it gets caught the first time it's actually used, which is the right place for that to happen. Refused-at-load and unreachable-at-load really are different facts, and treating them differently is correct.
+
+One thing to watch: the guard now fires for a third reason, and each reason needs wording specific enough that the person knows which one hit them. If all three surface the same "you need a working key" line, the bounce will feel arbitrary even when it's right — especially for the revoked-key case, since that person thought they had a working key twenty seconds earlier.
+
+I haven't seen the build; no repo in front of me here, so I'm going on your report rather
