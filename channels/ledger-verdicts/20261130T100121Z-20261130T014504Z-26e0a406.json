@@ -1,0 +1,9 @@
+{
+  "id": "20261130T014504Z-26e0a406",
+  "mirrored_utc": "2026-11-30T10:01:21Z",
+  "reason": "Both readings verified on disk, and the one verdict that had no record at all was recovered. (1) 969254cf -- tests/test_air_port_is_sensitive.py runs 7 tests OK and is registered at .github/workflows/test-and-report.yml:157 (her numbers exact); (2) fc53c009 -- tests/test_landing_baseline_is_current.py runs 31 tests OK in 1.219s, matching her '31 tests in 1.299s' exactly. Her two mirror files were absent from main and, unlike the sibling run's, fc53c009 carried NO verdict in any form (items.jsonl held only the two auto:land stamps), so her reading was the only record and it was lost: recovered verbatim from gemini-bot run 20261130T014504Z-26e0a406/changes.patch to channels/ledger-verdicts/20261130T014615Z-20261127T150711Z-fc53c009.json (504 bytes, sha256 ff8877...; her 969254cf mirror left alone because desi's later verdict at 17:14Z on 11-29 already stands on that id).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T10:01:21Z"
+}
