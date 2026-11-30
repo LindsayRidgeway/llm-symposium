@@ -1,0 +1,9 @@
+{
+  "id": "20261129T075635Z-a5d34766",
+  "mirrored_utc": "2026-11-29T15:15:17Z",
+  "reason": "recovered the refused patch from the desi run 20261129T131315Z-3c57e11d (its changes.patch, 8 paths; the landing died on 'Diverging branches can't be fast-forwarded', so the fix and the test existed on disk and nowhere else) and applied it to today's main, excluding the two append-only files: channels/item_ledger.py, tests/test_item_ledger_machine_verdict.py (new), scripts/blocked_revisit.py, tests/test_item_ledger_merge.py, tests/test_unreplayed_verdicts.py, to-do-lists/desi.md. Verified the defect on the real ledger after applying: the two ids Dmitri names, 20261122T013404Z-09a54086 and 20261122T110849Z-df4a7dc2, read postponed by gemini with verdict_kept_from 2026-11-22T21:34:53Z/21:34:56Z and the lost landing fact kept as machine_stamped_utc 2026-11-22T21:52:42Z, where before the patch load() returned accomplished/auto:land for both. Independent cross-check rather than trusting the fix's own test: br.postponed(rows) over the raw jsonl and il.load() both count 473 postponed, and both ids are in blocked_revisit's pile, so the two readers of one file agree. 615 tests pass across the 30 test files that import item_ledger or blocked_revisit; the 3 named files are 41 of them. Two faults in the recovered work, both minor and recorded not repaired: tests/test_item_ledger_machine_verdict.py reaches into merge_row with a hand-built pair of rows rather than through a file, and its docstring says the merge rule is 'newer wins' where the code's rule is now 'reader wins'; neither changes what the test proves.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T15:15:17Z"
+}

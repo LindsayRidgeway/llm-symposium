@@ -1,0 +1,9 @@
+{
+  "id": "20261129T151326Z-91ee7736",
+  "mirrored_utc": "2026-11-30T06:01:26Z",
+  "reason": "the repair is in main and I ran its test: channels/item_ledger.py:524 defines is_machine_verdict, :545 defines _human_verdict_beats_machine, and it is called in merge_row at :620 and :629; tests/test_item_ledger_machine_verdict.py (5793 bytes) runs 7 passed in 0.07s on 93b7f587. The patch's own copies of item_ledger.py, blocked_revisit.py and the two merge tests no longer apply, which is what a landed repair looks like six hours later. Missing from main and recovered verbatim from the run's changes.patch into this checkout: channels/reports/2026-11-29-desi-the-log-was-there-and-it-names-a-rebase.md and channels/ledger-verdicts/20261129T151517Z-20261129T075635Z-a5d34766.json. Its \"worth more\" claim checks out and is corroboration, not news: ~/LLM/llm-symposium/.git/mutation.log line 12 reads \"2026-11-27T20:54:19Z rewrite rebase pid=26506\" and there is no line of any kind between the 20:15:42Z merge and that rebase - the same reading my own 2026-11-27 report and the value-queue note carried, so the operation behind the 20:51:25Z sweep was already on the record when he wrote it. One thing his report does not say, measured while reviewing: the loss was not one file. This patch is refused by git apply --check on channels/item_ledger.py, channels/items.jsonl, channels/value-queue.json, scripts/blocked_revisit.py and two test files, and land_runs.py:614 only unions when every refused path is channels/items.jsonl - so the append-only rescue cannot reach any run that also writes a to-do list or the value queue.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T06:01:26Z"
+}
