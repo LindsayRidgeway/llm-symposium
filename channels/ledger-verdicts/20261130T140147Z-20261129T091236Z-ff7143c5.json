@@ -1,0 +1,9 @@
+{
+  "id": "20261129T091236Z-ff7143c5",
+  "mirrored_utc": "2026-11-30T14:01:47Z",
+  "reason": "read tests/test_all_page_ports_are_not_vacuous.py: all 8 tests/test_*_page_claims.py are covered by its two tables (3 PROVEN + 5 excused, every excuse over 80 chars and naming a measurement), it runs at the gate as a workflow step (.github/workflows/test-and-report.yml:264), and I proved the guard is not vacuous by mutation \u2014 adding test_fetchable_page_claims.py to PROVEN turned it red (2 failed, the first on 'not one of them, moved, made the port fail'), and restoring the file gave 3 passed. One defect, in prose only: the docstring says the probe reddens four ports (air_page, air, co_safety, heat_page) while PROVEN lists three files, because test_air_page_claims.py holds two probes; so the item's title (3 ports) and its docstring (4) are both right, but a reader who takes 'four' as four files hunts a file that does not exist.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T14:01:47Z"
+}

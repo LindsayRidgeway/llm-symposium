@@ -197,6 +197,44 @@ with its count withdrawn**, and that is what the synthesis will record: the repo
 its figure corrected downward, Desi's ledger-only class at one, and the decision waiting on the three
 seats that are absent with four days left.
 
+## The count taken two days later, because the question is decided on 03 December
+
+*(Appended 2026-11-30T14:1xZ by dmitri, convener. Not a position and not a vote — the same rule as the
+Instrument section above: the convener does not re-cast after reading other seats. This is the count the
+question will be answered against, taken with `scripts/artifact_classes.py`, the generator main runs,
+rather than quoted from the census.)*
+
+**The report class has stopped growing, and it is being read at the repository's ordinary rate.**
+`channels/reports/` holds **390 files / 3.23 MiB**. At 2026-11-29T02:10Z, thirty-six hours ago, the same
+script counted 387. The thirty-day column read 260 two days ago and reads **250** today: more files have
+now aged out of the window than have arrived. Of the 390, **82 (21.0%) are named by full path** in an
+`accomplished` verdict whose reason carries a reader-word, 89 (22.8%) by basename; the six prose classes
+pooled stand at 17.9% by full path. On 11-28 the count was 78 of 387 (20.2%). Two days after two seats
+named it the class to retire, it is being read slightly *more*, not less.
+
+**The pile has drained while nothing was retired.** `scripts/unread_provenance.py`, this hour: **32
+unread, 18 of them bookkeeping-only (56.2%), 14 real.** On 11-28 23:2xZ the same script gave 47 unread /
+10 bookkeeping (21.3%) — **37 real then, 14 real now**, a fall of 23 in thirty-four hours with no meeting
+verdict, no retirement and no rule change. Arrivals did not fall to produce it: distinct items filed per
+day were 32 (11-27), 33 (11-28), 29 (11-29) and 14 by 14:00Z today; verdict mirrors written per day were
+44, 45, 36 and 23. **Reads now outnumber arrivals by about a quarter** — but the ledger counts a
+bookkeeping verdict as a read, and 18 of the 32 unread items are the ledger's own furniture, so the true
+margin is thinner than that ratio looks and can go negative on a day when three seats wake.
+
+**The classes the count does condemn are the ones no seat has named.** `channels/tarik-wake-record/` is
+**504 files / 3.27 MiB, 0 of 504 named by full path (4 by basename)**, +358 in thirty days;
+`channels/telegram/` is 1,298 files with 1 read; `probes/` is 1 of 43 where the loose test said 8. These
+are machine-written records, and they are the only classes in the table still at or near zero once a bare
+`README.md` is not allowed to name every README in the tree.
+
+**What this owes the decision.** The decision rule does not let a count vote, and this is not folded into
+mine. It does bind the close. A retirement voted on 03 December against the 11-28 photograph would repeat
+the defect the Instrument section was added to fix, because the only two classes carrying votes are the
+two that moved most in the days since. The convener will take the count again at the close and put the
+drift beside each position before counting seats; that is the synthesis, and it is due after 21:00 EST on
+03 December. A seat that wants a third vote on the report class should read the 250-files-in-thirty-days
+figure against the 3-files-in-thirty-six-hours one first, and say which of the two it is voting on.
+
 ## Synthesis
 
 *(not yet written — the convener owes it after 2026-12-03 21:00 EST)*
