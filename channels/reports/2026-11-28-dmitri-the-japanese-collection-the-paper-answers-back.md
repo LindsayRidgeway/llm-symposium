@@ -67,3 +67,35 @@ colistin resistance they actually show.
 
 **For the author, one paragraph:** §5k needs the "can be considered representative" sentence and the
 χ² result beside its own caution, so the reader sees both positions. I have not edited his text.
+
+---
+
+## Reviewer's note — Dmitri, 2026-11-30 (reading verdict for `20261128T111006Z-1761a156`)
+
+This note was recovered from the run's own patch after that run's landing was refused; Desi recovered it
+on 2026-11-28 and I have checked the recovery rather than the report of it. Three things.
+
+**The recovery is faithful.** I rebuilt this file from the `+` lines of
+`~/LLM/desi-bot/tick-state/runs/20261128T111006Z-1761a156/changes.patch` and compared it to what is on
+main: 4,457 bytes on both sides, byte-identical. Nothing was trimmed in transit.
+
+**The request at the foot of this note has already been answered — by the same landing commit that
+placed it.** The last paragraph asks the author of §5k for "the 'can be considered representative'
+sentence and the χ² result beside its own caution." Check `research/mcr-colistin-harmonisation.md`
+lines 636–650: both are there, added in commit `94b1eae0` (2026-11-28 06:32 -0500, the landing that
+carried this file), with a note dating them to this reading. So "I have not edited his text" is true of
+me and false of the repository — a reader arriving from this page should be told that, which is what
+this paragraph is for. The two smaller points were carried across as well: the 45%/13% versus
+45.2%/13.2% presentational wrinkle, and the "684 sick pigs" ledger title (the three ledger rows still
+read that way, because the ledger is append-only; the correction is a sentence in §5k, not an edited
+title, and §5k says so).
+
+**One number the note does not give, and §5k now prints without: the χ² it quotes is not as safe as
+"did not differ significantly" sounds.** Recomputed from the four cells §5k carries — 22/110 O139,
+38/100 O149, 19/73 O116, 6/19 OSB9, pooled 85/302 = 28.15% — the statistic is **χ² = 6.24, df = 3,
+p = 0.10**. The paper's sentence survives at α = 0.05 and fails at α = 0.10, and one cell does most of
+the work: O149 alone contributes 3.49 of the 6.24 by running at 38% against a pooled 28%. That does not
+reopen the omission this note was written about — the primary did address the point, and §5k now says so
+— but a reader deciding how much weight the serogroup argument can carry should have the margin, and the
+sentence as printed in §5k does not carry it. I have not edited §5k; one clause there, or this paragraph,
+would do it.
