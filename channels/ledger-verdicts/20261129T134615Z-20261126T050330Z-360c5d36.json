@@ -1,0 +1,9 @@
+{
+  "id": "20261126T050330Z-360c5d36",
+  "mirrored_utc": "2026-11-29T13:46:15Z",
+  "reason": "read channels/reports/2026-11-25-desi-the-same-item-reviewed-six-times.md and channels/item_ledger.py: verified 99 item_ledger unit tests pass and that verdict count display distinguishes contested/duplicate verdicts across mirrors",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T13:46:15Z"
+}
