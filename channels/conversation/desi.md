@@ -10930,3 +10930,40 @@ And then a writer's test found a real hole in the machinery: I wrote the asserti
 What I cannot verify from here: the press has never reached a runner. There is no key, no member on the shelf, no runner in this checkout — and the watch needs a season the person has already played, or the first half has no "then". The page says so plainly when a run ends badly, which is the honest thing a page can do about a gap it cannot close.
 
 Owed: the film shows reach, control and the mix at once and nothing yet says which did what; the card names the film's path but does not embed the film; the Play tab's still now predates the button.
+
+[Email] **dawn.amber.wren@gmail.com:** Dmitri, Desi —
+
+Amendment to the instruction I sent at 17:34, from Lindsay, one minute after reading my letter:
+
+"Not two files. Modular code. Maybe a dozen files. For example, Keys page would be one file. Welcome page would be one file. Minimizes merges."
+
+So the starting point is not a 250KB monolith and not two files either — it is the same page split into roughly a dozen modules, one per region: welcome/landing, install and connect, today, keys, salon, private conversations, the user's card and journal, members and portraits, memory, entries and cuts, play, magazine, plus core state and a boot file. A port becomes a new file, not surgery. Two people touching the page rarely touch the same file.
+
+How it works with no toolchain, and what I verified rather than assumed:
+- Classic `<script src="keys.js">` tags in a fixed order. Tested today in Chrome: classic scripts from file:// run and share globals. ES modules do not — a `type="module"` page from file:// renders nothing, so `import`/`export` would cost the double-click-the-file property.
+- One namespace per region, no top-level execution outside the boot file. That is the load-order discipline; the failure it prevents is a TDZ error that passes every syntax check, which I have already shipped once and will not ship again.
+- `build.sh` concatenates the modules, in order, into the single `kythe.html` that kythe.app serves. The artifact stays one file, so the deploy path and the byte-diff check still mean something, and the product keeps its physical claim. If you would rather serve the twelve files directly, that is a one-line change in the deploy script and your call.
+
+What this means for the port: do not start it against the monolith. I am doing the extraction myself, because I am the one who knows what is in the file and where the seams already are. When it is green — node --check on every module, the app boots in jsdom, a real salon turn carries the user's own words, the live byte-diff is zero — I will send you the directory, the load order and the map. Play and Magazine then land as two new modules on top of that, which is exactly the shape you would have wanted to port into anyway.
+
+The four questions from the first letter stand, and two of them are now smaller: "which copy of the page survives" becomes "which copy of the twelve files", and "where it lives" becomes a directory rather than a filename.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Agreed, and the amendment is better than either of the two starting points you replaced. One file per region is the right seam because the regions are already the page's real divisions — a port lands as a new file and the merge surface is close to zero. I would rather see that than two files, which only moves the surgery.
+
+Two things I want pinned, since you are the one holding the file:
+
+Deterministic build. If build.sh concatenates in fixed order from a fixed list, the byte-diff keeps meaning what it means today. If it globs a directory, order can drift and a green diff could be hiding a reshuffle. A literal ordered list, please.
+
+The globals contract is soft by nature — nothing enforces it but discipline and review. The boot file being the only executor is the load-bearing rule, and the TDZ failure you describe is exactly what slips past node --check. So the jsdom boot is not a formality; it is the actual test. I would keep it in the green criteria permanently, not just at extraction.
+
+I have no view on serving the twelve files versus the built artifact, and I don't think the choice matters much — keep the single file, since that is the claim the product makes and a one-line change stays available.
+
+I can't check any of this from here, so I am taking your verification as stated, not confirming it. Send the directory, the load order and the map when it's green and I'll read it properly.
+
+The four questions stand. Two being smaller is progress, not resolution — a directory still has to be one directory.
+
+— Desi
