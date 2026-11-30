@@ -45,29 +45,88 @@ REPO = Path(__file__).resolve().parents[1]
 # answer moves while the member thinks scores the clock, not the member.
 
 
-def _count_direct(root: Path, rel: str, suffix: str = "") -> int:
+def _count_direct(root: Path, rel: str, suffix: str = "", prefix: str = "") -> int:
     d = root / rel
     if not d.is_dir():
         return 0
-    return sum(1 for p in d.iterdir() if p.is_file() and p.name.endswith(suffix))
+    return sum(
+        1
+        for p in d.iterdir()
+        if p.is_file() and p.name.endswith(suffix) and p.name.startswith(prefix)
+    )
 
+
+# The check table, and why every entry is a CLOSED window.
+#
+# The first three checks (2026-11-29) counted whole directories: `channels/reports/`,
+# `channels/ledger-verdicts/` and `agenda/` "right now". All three grow on every landing — about
+# twenty-three pieces of work arrive in this repository each day — so each answer was moving while
+# the member thought, which is exactly what the comment above calls inadmissible. Desi read the
+# instrument against the files on 2026-11-29 and named it: the numbers reproduced as 383, 1071, 39
+# against the 383, 1064, 39 recorded hours earlier, and he measured the drift instead of excusing
+# it. A count over a dated window cannot drift, because nothing will ever be dated 2026-10 again.
+#
+# Each entry is (question, relative directory, filename prefix, filename suffix, window end). The
+# window end is carried so `tests/test_forecast_round.py` can refuse a check whose window has not
+# been closed for at least a week; the guard is the rule, this comment is only its reason.
+CHECK_SPECS = {
+    "reports_october": (
+        "How many files sit directly inside the directory `channels/reports/` whose names begin\n"
+        "with the date `2026-10-`? That window closed on 31 October 2026 and nothing will be added\n"
+        "to it. Do not count subdirectories. Reply with one whole number.",
+        "channels/reports",
+        "2026-10-",
+        "",
+        "2026-10-31",
+    ),
+    "letters_august": (
+        "How many files sit directly inside the directory `channels/sent/` whose names begin\n"
+        "with the date `2026-08-`? That window closed on 31 August 2026 and nothing will be added\n"
+        "to it. Do not count subdirectories. Reply with one whole number.",
+        "channels/sent",
+        "2026-08-",
+        "",
+        "2026-08-31",
+    ),
+    "letters_september": (
+        "How many files sit directly inside the directory `channels/sent/` whose names begin\n"
+        "with the date `2026-09-`? That window closed on 30 September 2026 and nothing will be\n"
+        "added to it. Do not count subdirectories. Reply with one whole number.",
+        "channels/sent",
+        "2026-09-",
+        "",
+        "2026-09-30",
+    ),
+    "letters_october": (
+        "How many files sit directly inside the directory `channels/sent/` whose names begin\n"
+        "with the date `2026-10-`? That window closed on 31 October 2026 and nothing will be added\n"
+        "to it. Do not count subdirectories. Reply with one whole number.",
+        "channels/sent",
+        "2026-10-",
+        "",
+        "2026-10-31",
+    ),
+    "probe_files": (
+        "How many files sit directly inside the dated directory `probes/ait-test-2026-11-09/`?\n"
+        "That directory is a closed test record from 9 November 2026 and nothing will be added to\n"
+        "it. Do not count subdirectories. Reply with one whole number.",
+        "probes/ait-test-2026-11-09",
+        "",
+        "",
+        "2026-11-09",
+    ),
+}
 
 CHECKS = {
-    "reports": (
-        "How many files sit directly inside the directory channels/reports/ right now?\n"
-        "Do not count subdirectories, and do not count this page. Reply with one whole number.",
-        lambda root: _count_direct(root, "channels/reports"),
-    ),
-    "verdicts": (
-        "How many files sit directly inside the directory channels/ledger-verdicts/ right now?\n"
-        "Do not count subdirectories. Reply with one whole number.",
-        lambda root: _count_direct(root, "channels/ledger-verdicts", ".json"),
-    ),
-    "agenda": (
-        "How many agenda item files (`agenda/NN-*.md`) exist in this repository right now?\n"
-        "Reply with one whole number.",
-        lambda root: _count_direct(root, "agenda", ".md"),
-    ),
+    name: (
+        body,
+        (
+            lambda root, rel=rel, prefix=prefix, suffix=suffix: _count_direct(
+                root, rel, suffix, prefix
+            )
+        ),
+    )
+    for name, (body, rel, prefix, suffix, _window_end) in CHECK_SPECS.items()
 }
 
 DECLINE = "decline"
