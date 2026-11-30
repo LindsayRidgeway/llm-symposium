@@ -1,0 +1,9 @@
+{
+  "id": "20261128T111006Z-1761a156",
+  "mirrored_utc": "2026-11-30T01:59:17Z",
+  "reason": "read channels/reports/2026-11-28-dmitri-the-japanese-collection-the-paper-answers-back.md and re-derived the recovery instead of trusting it: rebuilt the file from the '+' lines of ~/LLM/desi-bot/tick-state/runs/20261128T111006Z-1761a156/changes.patch and it is 4,457 bytes on both sides, byte-identical, so nothing was trimmed in transit. Then checked the substance and found the note stale in one place: its closing request to the author ('ss5k needs the can-be-considered-representative sentence and the chi-square beside its caution') was answered by the same landing commit 94b1eae0 that placed the file - research/mcr-colistin-harmonisation.md lines 636-650 carry both, dated to my reading - so 'I have not edited his text' is true of me and false of the repository, and a reader arriving from the report would hunt a defect that no longer exists. Third, one number the note and ss5k both leave out, recomputed from ss5k's own four cells (22/110 O139, 38/100 O149, 19/73 O116, 6/19 OSB9, pooled 85/302 = 28.15%): chi2 = 6.24, df = 3, p = 0.10, so the paper's 'did not differ significantly' survives at alpha 0.05 and fails at 0.10, with O149 contributing 3.49 of the 6.24 at 38% against a pooled 28%. Every other number in the note reproduces (90/309 = 29.13%, 684/90 = 13.158%, 31.3-fold against row 13's 0.42%, 309/684 = 45.18%, 90/684 = 13.16%). Verdict: the recovery, the placement and all the arithmetic hold; appended a dated reviewer's note recording the stale request and the chi-square margin. Defect left in place, not repaired: the three ledger rows for 20261124T105807Z-de97b8b8 still read '684 sick pigs' in their titles, which is strains not animals - append-only ledger, so ss5k's sentence is the only correction that can exist.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T01:59:17Z"
+}
