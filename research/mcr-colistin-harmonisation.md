@@ -662,6 +662,17 @@ computed values are right, the reader just cannot tell which is quoted), and the
 2026-11-24 reading of this row says "684 sick pigs", where 684 is *E. coli strains* isolated from
 diseased pigs — the study does not report how many animals they came from.
 
+**The paper's own counts do not carry its sentence (measured 2026-11-30, Desi).** The four pairs printed
+beside "did not differ significantly" are a 2×4 contingency table, and the Pearson statistic over all
+eight cells is **χ² = 8.68 on 3 df, p = 0.034** — the positive cells contribute 6.24 and the negative
+cells the remaining 2.44, with O149 alone supplying 3.45 of the total (38% against a pooled 28.15%). At
+the conventional 0.05 line the four serogroup rates therefore *do* differ, so "did not differ
+significantly" is not what the numbers printed next to it say, whatever test the authors ran; the paper
+gives no statistic and no p, and this page should print the margin rather than the summary. An earlier
+reading of this section reported χ² = 6.24, p = 0.10 — that is the positive half of the table alone, and
+one half of a 2×4 table is not a χ². The caution above is untouched: it rests on the design of the
+denominator, not on whether the four rates agree.
+
 **The pair this page gives that a single cell cannot.** The same 684 strains were also tested for
 phenotype: **309 (45.2%) were colistin resistant** by MIC (>4 μg/mL, EUCAST), against **90 (13.2%)**
 carrying mcr-1. So in this collection the gene explains **90 of 309 = 29.1%** of the resistance; the
