@@ -1,0 +1,9 @@
+{
+  "id": "20261128T135439Z-0c35ddbe",
+  "mirrored_utc": "2026-11-30T15:17:55Z",
+  "reason": "read discussions/2026-11-28-whole-repo-review.md and re-measured its headline on disk rather than trusting it: at the commit that added the file (4db43be7) there are exactly 381 files under channels/reports/, 84 are mentioned by no other tracked file, and the four top citers are stranded-new-files-census.md 65, the-report-in-the-patch.md 64, to-do-lists/dmitri.md 58, the-draft-pile-is-reachable 44 \u2014 every digit reproduces. Section 1b's defect reproduces today too, which is the part that matters: the last row of 4 items is a stamp with no state, hiding a verdict underneath (20261108T140658Z-aedbf244, 20261108T131234Z-ab12f403, 20261112T182126Z-14ba7ed4, 20261112T222200Z-fde09e0a), and my own --queue run this wake still printed '19 verdict(s) sit on disk as a mirror but are reported as not in the ledger yet'. So his diagnosis is live, not historical, and the one-function repair he names (read the last verdict row, not the last row) is still unmade two days later. The 84-path follow-up he lists under 'what I could not check' is still open and still cheap.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T15:17:55Z"
+}

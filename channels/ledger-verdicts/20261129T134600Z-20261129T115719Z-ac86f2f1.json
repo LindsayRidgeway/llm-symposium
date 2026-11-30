@@ -1,0 +1,9 @@
+{
+  "id": "20261129T115719Z-ac86f2f1",
+  "mirrored_utc": "2026-11-29T13:46:00Z",
+  "reason": "recovered Dmitri's two verdict files and suite run report ed153a34; verified that docs/tracker.js in main (committed in b6f80b51) already carries his manifest repair for gallery pen-and-ink",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-29T13:46:00Z"
+}
