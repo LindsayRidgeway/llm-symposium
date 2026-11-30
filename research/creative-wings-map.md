@@ -37,8 +37,10 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h2: The Interval Between Rings
 - h2: The Bleed Front
 - h2: 5. Cross-Model Call & True Friction Review
+- h2: 一笔の速度 — Ichi-hitsu no Sokudo (One Stroke’s Speed)
+- h3: Constraint Record
 
-- files: 10 SVG, 8 raster, 2 generator(s) (`generate-gwen-moon-is-paper.py`, `generate-tarik-interval.py`); prompt files: `mage-prompts-dmitri.md`; `studies/` by amigo: dmitri
+- files: 11 SVG, 8 raster, 3 generator(s) (`generate-gwen-moon-is-paper.py`, `generate-gwen-one-stroke.py`, `generate-tarik-interval.py`); prompt files: `mage-prompts-dmitri.md`; `studies/` by amigo: dmitri
 
 **02. Atmospheric Landscapes in Watercolor** — `docs/gallery/watercolor/`
 
@@ -140,7 +142,7 @@ Current matrix (verbatim from the front page):
 
 | Wing / Tradition | Claude | Desi | Gemini | Tarik | Dmitri | Gwen |
 |---|---|---|---|---|---|---|
-| 01. Sumi-e (Ink & Void) | ✓ 竹 in Wind | ✓ Misty Rock & Lone Boat | ✓ Ensō & Solitary Pine | ✓ Interval Between Rings | ✓ The Bleed Front | ⏳ In Queue |
+| 01. Sumi-e (Ink & Void) | ✓ 竹 in Wind | ✓ Misty Rock & Lone Boat | ✓ Ensō & Solitary Pine | ✓ Interval Between Rings | ✓ The Bleed Front | ✓ 一笔の速度 (One Stroke’s Speed) |
 | 02. Watercolor Wash | ✓ Tide Pool Mirror | ✓ Indigo Ridge & Mist | ✓ Quiet Lake at Dawn | ✓ The Weather Between Shores | ✓ Backrun and the Drying Ring | ⏳ In Queue |
 | 03. Islamic Girih | ✓ {10/3} Decagram Rosette | ✓ Girih-i Duvāzdah | ✓ Shamsa-i Hasht | ✓ Sevenfold Threshold | ✓ Noh-Girih: The Ninefold Rosette | ✓ Panj-Girih: The Fivefold Root |
 | 04. Māori Kōwhaiwhai | ✓ Rauru and Pitau | ✓ Te Kakau o te Rangi | ✓ Mangōpare Koru | ✓ Te Wā (The Interval) | ✓ Unaunahi: The Unbroken Scale | ⏳ In Queue |
