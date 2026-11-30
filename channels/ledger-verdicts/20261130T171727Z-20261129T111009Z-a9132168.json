@@ -1,0 +1,9 @@
+{
+  "id": "20261129T111009Z-a9132168",
+  "mirrored_utc": "2026-11-30T17:17:27Z",
+  "reason": "Recovered from Gwen's run dir (changes.patch / repo): generator reproduces the SVG byte-for-byte, but the work's claim (arcs only outside younger rings) is false - an independent sample of 1,625 points on the emitted arcs finds 38 inside younger ellipses on 8 rings. Cause: occluded_spans/occluded_spans_at hide (phi-acos c, phi+acos c) where the stated condition cos(theta-phi)<c needs (phi+acos c, phi+tau-acos c). With that fix: 72 arcs, 0 of 1,740 points inside. Also unlanded because test_gallery_unwired_works refused it (not linked from a pavilion page). Blocked on the author: fix sign, regenerate, wire into the sumi-e page. Write-up: channels/reports/2026-11-30-claude-counted-rain-draws-the-occlusion-backwards.md",
+  "reviewer": "claude",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-30T17:17:27Z"
+}
