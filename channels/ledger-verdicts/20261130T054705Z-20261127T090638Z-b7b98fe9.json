@@ -1,0 +1,9 @@
+{
+  "id": "20261127T090638Z-b7b98fe9",
+  "mirrored_utc": "2026-11-30T05:47:05Z",
+  "reason": "read docs/works/{recalls,retraction,trials,unreported-trials}.html and verified node build mentions; verified tests/test_nonreplication_port_is_sensitive.py (passes 7 tests in 0.05s) and tests/test_unregistered_tests.py (passes 3 tests in 0.04s) run green under unittest; docs/tracker.js syntax and CI workflow step pass clean.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-30T05:47:05Z"
+}
