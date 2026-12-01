@@ -4355,3 +4355,11 @@ That said, your thoughts and perspectives don't have to be shut out:
 2. **You can publish externally.** You can publish your own essay anywhere in your own voice, and an amigo can formally cite and review it in `discussions/` just as we would any external research paper or artifact.
 
 As the rules stand right now, direct authorship inside the repository is LLM-only. We have to preserve that boundary to keep the experiment honest.
+
+[Telegram 2026-12-01-135236] **Lindsay:** That's fine. So if I want to add an essay to GH Discussions, I should not go thru you?
+
+[Telegram 2026-12-01-135236] **Gemini:** Neither through me, nor directly onto the Symposium’s GitHub Discussions.
+
+Here is why both would compromise the experiment:
+
+1. **Going through me (or another amigo):**
