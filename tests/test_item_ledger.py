@@ -805,6 +805,89 @@ class TestAssignment(unittest.TestCase):
         self.assertEqual(il.holes(il.load(self.path)), [])
 
 
+class TestAReopenedPostponement(unittest.TestCase):
+    """A postponement whose blocker has expired has to reach a reader, not a report.
+
+    Measured 2026-12-01 (Desi): `--postpone-expired` classified 168 postponements whose named paths
+    are all on main — 35 of them `delivery-state`, the class where the row's own words say a file
+    was missing and the file has arrived. Not one of them could enter a queue: `assign()` refused
+    every row that was not waiting (`letter_for(rec) != "W"`) and `_named()` filtered on W, so the
+    only exit a postponed row had was a printed list. The rule is "every exit leaves W into an
+    existing queue", and for a P row this is that exit.
+    """
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / "items.jsonl"
+        il.append([
+            {"id": "putoff", "amigo": "dmitri", "scope": "internal", "title": "p",
+             "state": "postponed", "state_utc": "2026-11-01T00:00:00Z",
+             "reason": "the recovery tool scripts/x.py is not on main yet",
+             "filed_utc": "2026-10-30T00:00:00Z"},
+            {"id": "still-off", "amigo": "dmitri", "scope": "internal", "title": "q",
+             "state": "postponed", "state_utc": "2026-11-02T00:00:00Z",
+             "reason": "needs library access", "filed_utc": "2026-10-31T00:00:00Z"},
+            {"id": "closed", "amigo": "dmitri", "scope": "internal", "title": "r",
+             "state": "accomplished", "state_utc": "2026-11-03T00:00:00Z",
+             "reason": "wrote scripts/x.py", "filed_utc": "2026-10-29T00:00:00Z"},
+        ], self.path)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_a_postponed_row_takes_a_name(self):
+        rec = il.assign(path=self.path, item_id="putoff", to="desi",
+                        reason="delivery-state expired: scripts/x.py is on main since 11-04")
+        self.assertEqual(rec["assigned_to"], "desi")
+        self.assertEqual(rec["assign_kind"], "recheck")
+
+    def test_naming_a_postponement_does_not_decide_it(self):
+        """A name is not a verdict: the postponement, its reason and its author stay on the row."""
+        il.assign(path=self.path, item_id="putoff", to="desi", reason="file has arrived")
+        rec = il.load(self.path)["putoff"]
+        self.assertEqual(rec["state"], "postponed")
+        self.assertEqual(rec["state_utc"], "2026-11-01T00:00:00Z")
+        self.assertIn("scripts/x.py", rec["reason"])
+
+    def test_the_reopened_row_says_which_postponement_it_reopens(self):
+        il.assign(path=self.path, item_id="putoff", to="desi", reason="file has arrived")
+        rec = il.load(self.path)["putoff"]
+        self.assertEqual(rec["reopened_state_utc"], "2026-11-01T00:00:00Z")
+        self.assertIn("scripts/x.py", rec["reopened_reason"])
+
+    def test_the_reopened_row_is_in_the_readers_queue(self):
+        il.assign(path=self.path, item_id="putoff", to="desi", reason="file has arrived")
+        items = il.load(self.path)
+        self.assertEqual([r["id"] for r in il.assigned(items, "desi")], ["putoff"])
+        self.assertEqual(il.queue_size(items, "desi"), 1)
+
+    def test_a_postponement_nobody_reopened_stays_out_of_every_queue(self):
+        """693 rows are postponed and many carry an old assignment; only a recheck is on a desk."""
+        items = il.load(self.path)
+        self.assertEqual(il.assigned(items, "desi"), [])
+        self.assertEqual(il.queue_size(items, "dmitri"), 0)
+
+    def test_the_author_of_a_postponed_row_still_cannot_reopen_it(self):
+        with self.assertRaises(ValueError) as caught:
+            il.assign(path=self.path, item_id="putoff", to="dmitri", reason="I will look again")
+        self.assertIn("author is never", str(caught.exception))
+
+    def test_an_accomplished_row_is_still_not_assignable(self):
+        with self.assertRaises(ValueError) as caught:
+            il.assign(path=self.path, item_id="closed", to="desi", reason="why not")
+        self.assertIn("not waiting", str(caught.exception))
+
+    def test_the_verdict_that_closes_a_reopened_row_is_written_over_the_postponement(self):
+        """The exit is the reader's verdict, and `review()` already accepts a P row."""
+        il.assign(path=self.path, item_id="putoff", to="desi", reason="file has arrived")
+        rec = il.review(path=self.path, item_id="putoff", state="accomplished",
+                        reason="read scripts/x.py on main; the blocker its reason named is gone",
+                        reviewer="desi")
+        self.assertEqual(rec["state"], "accomplished")
+        self.assertEqual(il.load(self.path)["putoff"]["reviewer"], "desi")
+        self.assertEqual(il.queue_size(il.load(self.path), "desi"), 0)
+
+
 class TestTheCliDoesNotStampAPersonOnMachineWork(unittest.TestCase):
     """A machine close must not record a person as its reviewer.
 

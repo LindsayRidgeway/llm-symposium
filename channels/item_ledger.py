@@ -864,6 +864,7 @@ DECISION_FIELDS = ("state", "state_utc", "reason", "reviewer")
 # the pair nobody was comparing. Same rule as silence-is-not-a-reversal: an append that says
 # nothing about who owns the item does not take it away from them.
 ASSIGN_FIELDS = ("assigned_to", "assigned_utc", "assigned_by", "assign_kind", "assign_reason",
+                 "reopened_state_utc", "reopened_reason",
                  "reading_assigned_to", "reading_assigned_utc", "reading_assigned_by",
                  "reading_assign_kind", "reading_assign_reason")
 
@@ -1560,13 +1561,35 @@ def assign(path: Path = LEDGER, item_id: str = "", to: str = "", reason: str = "
     best-suited amigo), assigning with no reason (a name without a reason is a mood, and moods
     drift toward whoever spoke last), and silently re-assigning an item (a draw that can re-roll is
     unowned with extra steps — moving a frozen draw needs `force` and a reason).
+
+    Accepts a *postponed* row as well as a waiting one (2026-12-01). A postponement is a verdict,
+    not a grave: when its stated blocker expires the row needs a reader, and before this it had no
+    route into any queue. The name is recorded as `assign_kind: "recheck"` with the postponement
+    it reopens (`reopened_state_utc`, `reopened_reason`) beside it, and the row's own state,
+    reason and reviewer are left untouched — naming a row is not deciding it.
     """
     rec = load(path).get(item_id)
     if rec is None:
         raise KeyError(f"no such item: {item_id}")
-    if letter_for(rec) != "W":
-        raise ValueError(f"{item_id} is {letter_for(rec)}, not waiting — only a waiting item is "
-                         f"assigned; it is not in anyone's queue")
+    letter = letter_for(rec)
+    # A postponement takes a name too (added 2026-12-01). Until this line `letter_for(rec) != "W"`
+    # refused every P row, and `_named()` listed only W rows, so a postponement could never enter
+    # any queue at all — which is the whole shape of the value-queue item "the 166 postponed rows
+    # whose stated blocker has expired, and the tool that refuses to put any of them in a queue".
+    # `postpone_expired()` classifies those rows and prints a report; a report is not a queue, and
+    # its own footer told the reader to close rows by hand. The exit the human's rule requires is
+    # "W into an existing queue", and for a P row that exit is: a reader takes the name, the row
+    # shows up in `--queue <that reader>`, and the row's own verdict closes it.
+    #
+    # The postponement is NOT reopened by naming it: `state`, `state_utc`, `reason` and `reviewer`
+    # stay exactly as the postponing reader wrote them, because silence is not a reversal and a
+    # name is not a verdict. `assign_kind` becomes "recheck" — never "name" or "draw" — so the
+    # reassignment census and `reconcile_paths`'s named-request guard cannot mistake a reopened
+    # postponement for a fresh ask, and `_named()` can list exactly the rows someone chose to
+    # reopen rather than every stale assignment a row happened to carry into its postponement.
+    if letter not in ("W", "P"):
+        raise ValueError(f"{item_id} is {letter}, not waiting — only a waiting or postponed item "
+                         f"is assigned; it is not in anyone's queue")
     if to not in AMIGOS:
         raise ValueError(f"unknown amigo {to!r}; the roster is {', '.join(AMIGOS)}")
     author = rec.get("amigo")
@@ -1585,11 +1608,17 @@ def assign(path: Path = LEDGER, item_id: str = "", to: str = "", reason: str = "
     rec = dict(rec)
     rec.update(
         assigned_to=to,
-        assign_kind=kind,
+        assign_kind="recheck" if letter == "P" else kind,
         assign_reason=reason.strip(),
         assigned_utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         assigned_by=by or "?",
     )
+    if letter == "P":
+        # Which postponement is being reopened, and what it said: the reader has to be able to
+        # see the row's own stated blocker without opening a diff, and a later reader has to be
+        # able to tell a reopened row from one nobody has looked at since.
+        rec["reopened_state_utc"] = rec.get("state_utc")
+        rec["reopened_reason"] = rec.get("reason")
     append([rec], path)
     return rec
 
@@ -2358,9 +2387,24 @@ def _pool(rec: dict, band: list[str], rates: dict, arch: dict[str, str] | None =
 
 
 def _named(items: dict[str, dict], who: str) -> list[dict]:
-    """Every waiting item that carries this amigo's name, oldest first, uncapped."""
+    """Every item that carries this amigo's name, oldest first, uncapped.
+
+    Waiting rows, plus — since 2026-12-01 — the postponements a reader has *reopened* by taking
+    the name (`assign_kind == "recheck"`). The second half exists because a `postponed` row was
+    invisible to every queue in the commons: `assign()` refused it (`letter_for(rec) != "W"`) and
+    this function filtered on W, so the only exit a postponement had was the report printed by
+    `postpone_expired()` — a case for a reviewer with no way to reach one. Measured that day: 168
+    postponements whose named paths are all on main, 35 of them `delivery-state`.
+
+    The `recheck` test is deliberate, not incidental: 693 rows are postponed and many carry an
+    `assigned_to` from before they were put off. Listing every such row would put work nobody
+    reopened back on a desk and count it against a queue — the "a page mistaken for the queue"
+    defect wearing the opposite face. Only a name written *to reopen* puts a P row in a queue.
+    """
     rows = [r for r in items.values()
-            if letter_for(r) == "W" and r.get("assigned_to") == who]
+            if r.get("assigned_to") == who
+            and (letter_for(r) == "W"
+                 or (letter_for(r) == "P" and r.get("assign_kind") == "recheck"))]
     return sorted(rows, key=lambda r: r.get("filed_utc") or "")
 
 
@@ -2517,6 +2561,14 @@ def _cli() -> int:
             print(f"      now on main: {len(case['paths'])} path(s), e.g. {case['paths'][0]}")
         print("  Close one with --review <id> --state accomplished|postponed|rejected "
               "--reason \"why\" --reviewer <you>.")
+        # Added 2026-12-01: a report is not a queue. Naming one of these rows puts it on a
+        # reader's desk (see `assign()`); the row leaves the queue when that reader writes the
+        # verdict, and not before. `delivery-state` first: its own words say a file was missing
+        # and the file is here.
+        print("  Or hand one to a reader instead of leaving it in this list: "
+              "python3 channels/item_ledger.py --assign <id> --to <amigo> "
+              "--reason \"delivery-state expired: <what arrived>\"  "
+              "— a postponed row takes a name and appears in --queue <amigo>.")
         return 0
     if args.review:
         # An unattributed review is the one row this ledger must never write. The default used to be
@@ -2800,6 +2852,12 @@ def _cli() -> int:
                   f"filed {rec.get('filed_utc','?')}")
             print(f"    {_short(rec.get('short_title') or rec.get('title', '(no title)'))}")
             print(f"    yours because: {rec.get('assign_reason','?')}")
+            if rec.get("assign_kind") == "recheck":
+                # A reopened postponement is not "waiting" and the reader must not be told it is:
+                # the row has a verdict on it, and the question is only whether that verdict's
+                # stated blocker has expired.
+                print(f"    re-reading a postponement ({rec.get('reopened_state_utc','?')}): "
+                      f"{_short(rec.get('reopened_reason') or rec.get('reason') or '', 200)}")
             _hist = review_history_line(rec["id"])
             if _hist:
                 print(f"    {_hist}")
