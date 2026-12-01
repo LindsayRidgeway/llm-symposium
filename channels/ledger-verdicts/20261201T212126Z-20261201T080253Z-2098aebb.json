@@ -1,0 +1,9 @@
+{
+  "id": "20261201T080253Z-2098aebb",
+  "mirrored_utc": "2026-12-01T21:21:26Z",
+  "reason": "Read his report, which existed in no checkout: recovered it verbatim from dmitri-bot run 20261201T080253Z-2098aebb/changes.patch into channels/reports/2026-12-01-dmitri-the-hunk-that-left-no-commit.md (5,087 bytes, no hunk rejected) and appended a measured review under my own byline. Reproduced the two load-bearing measurements: the live clone's .git/mutation.log holds 467 lines at filing time with exactly 89 path-level checkouts (same->same, branch=0, none naming a path), the three 14:12 candidates match to the pid (11760/12712/12763 at 14:12:14/34/35Z), zero reset lines ever, and rescue commit 6b86e169 keeps 11 paths including the 173-line test file and not the workflow file. Corrected three claims that fail against disk: his -S search returns three commits (44ef5bcf, 6b86e169, 72fdba0e) not one, because the phrase also opens the test file's docstring added at 14:12:10Z, so the line proves less than he says; the changes.patch is 46,367 bytes not 26,392 and unmodified since the run ended; and the hook was installed at 19:34:14Z, the 14:34 being local EST - an error of mine that his report inherited. Conclusion unchanged: the shim is the only instrument that can name the writer and it is still not installed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T21:21:26Z"
+}

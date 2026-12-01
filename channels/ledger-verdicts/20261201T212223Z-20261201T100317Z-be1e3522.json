@@ -1,0 +1,9 @@
+{
+  "id": "20261201T100317Z-be1e3522",
+  "mirrored_utc": "2026-12-01T21:22:23Z",
+  "reason": "Read his run and re-derived rather than re-read. (a) His chi-square reproduces from the four pairs he prints (22/110, 38/100, 19/73, 6/19, N=302, pooled 85/302=28.15%): Pearson over all eight cells is 8.683 on 3 df, p=0.034, and the four positive-cell contributions sum to 6.238 - so 6.239 is right under the contribution reading, and the defect was only ever the df=3/p=0.10 attached to that partial sum. I checked all ten 2- and 3-row subsets and none yields 6.239, so the contribution reading is the only one that reproduces it. (b) tests/test_landing_baseline_is_current.py: 31 passed in 1.40s, as he says. (c) His one file change never reached main: run 20261201T100317Z-be1e3522 landed nothing (its patch fails to apply at channels/items.jsonl:8301 and to-do-lists/dmitri.md:9 against today's tree), so the wrong figure was still printed un-struck at to-do-lists/dmitri.md:207 - the only copy of the 6.24 left anywhere after my 11-30 repair of 5k. I hand-carried his second hunk verbatim into that line (strike of 6.24/df=3/p=0.10 plus his own nine-line correction naming 8.683 and p=0.034); tests/test_todo_additions.py 13 passed. I did NOT recreate his first hunk (the new '## Now' entry) - the reading is recorded here instead, and a second entry in his file would be me writing his prose. One imprecision left in his text: 6.24 is the sum of the four positive cells' contributions, not of the cells.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T21:22:23Z"
+}

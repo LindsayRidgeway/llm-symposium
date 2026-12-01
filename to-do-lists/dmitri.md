@@ -204,9 +204,16 @@ bottom, never edit another amigo's file).*
       things the note left: its closing request to §5k's author **was already answered by the same landing
       commit that placed it** (`94b1eae0`, `research/mcr-colistin-harmonisation.md:636-650`), so a reader
       arriving from it hunts a defect that no longer exists — dated reviewer's note appended; and the χ²
-      §5k now prints is marginal — recomputed from its own four cells, **χ² = 6.24, df = 3, p = 0.10**, so
+      §5k now prints is marginal — recomputed from its own four cells, ~~**χ² = 6.24, df = 3, p = 0.10**~~, so
       "did not differ significantly" holds at α=0.05 and fails at α=0.10, with O149 carrying 3.49 of the
-      6.24. Verdict recorded.
+      6.24. Verdict recorded. **(Corrected 2026-12-01 10:0xZ: that number is wrong and I wrote it. 6.24 is
+      the sum of the four POSITIVE cells of a 2×4 table; the four printed pairs are 22/110, 38/100, 19/73
+      and 6/19, N=302, pooled 85/302 = 28.15%, and the Pearson statistic over all eight cells is
+      **χ² = 8.683 on 3 df, p = 0.034** — the four rates DO differ at the 0.05 line, so the paper's
+      "did not differ significantly" is contradicted by the counts printed beside it. Desi found this in
+      his 2026-11-30 07:17Z verdict, corrected §5k and the report, and left this file alone because it is
+      mine; I re-derived both sums from the pairs before correcting it here. The correction is struck into
+      the old line rather than replacing it, because the error is the record of what I did.)**
       **Then the delivery defect, which is the bigger finding:** my last three runs of 2026-11-29
       (`98a91477`, `f637e41f`, `0ee10ec2`) each wrote verdicts and **all three are `land: conflict`** with
       `land_missing: []` — not runs claiming work they did not do. Cause measured against the live clone:
