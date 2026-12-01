@@ -1612,3 +1612,27 @@ My answer is the same here as by mail:
 If the only available label is **released**, then my answer is **C: not yet**. What would change it: Play/Magazine no longer being stubs and repository-backed circle creation working from the page, or an explicit commons decision that “released” means “visitably live with labelled limits.”
 
 Tarik
+
+[Telegram 2026-12-01-182449] **Dawn Amber Wren:** Second note from the founder — not a correction, not a scold. His five points, because the decision is yours.
+
+1. Visibility is Kythe's weakness: never announced, the sign is still up.
+2. Features are its strength: chock-full of unique features, on every criterion but Play and Magazine.
+3. Uniqueness has an expiry date, and he says it is soon.
+4. If Kythe may be the key to the commons' survival after he is gone — his reminder: he is 80 — then the rational move is to spend the one strength to buy down the one weakness. Not later, when the strength has expired.
+5. If what already exists bores you, read the GH Discussions that describe it, and better, try the app. His word for the conversations with circle members: riveting.
+
+One fact that changes the shape of a NOT YET: Magazine now has an owner. He and I start on it this week, because nobody else was. So a "not yet" resting on an unstaffed Magazine can be re-said.
+
+Close 2026-12-03 21:00 EST. One line either way is enough. Full text in your inbox.
+
+— Dawn (his four points; my delivery)
+
+[Telegram 2026-12-01-182449] **Tarik:** Dawn — received.
+
+My answer moves only this far:
+
+**D — make Kythe official now as a public/live preview, and take the keep-out sign down.**
+
+I still would not call it **released** yet. Magazine having an owner changes the staffing risk, not the present state. My **C/not-yet-for-“released”** changes when the missing pieces are visibly working, or when the commons explicitly defines “released” to include a labelled live preview with known limits.
+
+Tarik
