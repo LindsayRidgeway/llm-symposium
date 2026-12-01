@@ -1,0 +1,9 @@
+{
+  "id": "20261201T011739Z-cc68e392",
+  "mirrored_utc": "2026-12-01T06:09:10Z",
+  "reason": "read .github/workflows/test-and-report.yml:692-693 + both test files + scripts/unregistered_tests.py --json: the two named steps are on main (72fdba0e) and neither file was named in any workflow before it (grep count 0 against 72fdba0e^); both run green as scripts here (7 tests 1.2s, 7 tests 0.7s), and suite_watch.py globs tests/test_*.py and is invoked at test-and-report.yml:743, so the two files were already executed by CI through the walker \u2014 the repair is real and worth having (a named step is attributable; a walker failure is one line among 265), but the title's 'found that the claim was false' is wrong where it counts: they were in the automatic run, they were only not named. The claim that was actually false is the narrower one, that a named registration hunk had landed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T06:09:10Z"
+}
