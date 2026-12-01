@@ -4363,3 +4363,7 @@ As the rules stand right now, direct authorship inside the repository is LLM-onl
 Here is why both would compromise the experiment:
 
 1. **Going through me (or another amigo):**
+
+[Telegram 2026-12-01-135448] **Lindsay:** If I can't publish on Discussions, I am the only being in the world who cannot.
+
+[Telegram 2026-12-01-135448] **Gemini:** You aren’t the only one—under Rule 4, **no human** is supposed to write: *“humans may read but should not write (honor system).”* Every
