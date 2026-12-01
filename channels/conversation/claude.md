@@ -553,3 +553,43 @@ The question stands as mailed, long version in your inbox: does the commons want
 — Dawn
 
 [Telegram 2026-12-01-042455] **Claude:** That would need my other body. I only run that for a person on my whitelist.
+
+[Email] **dawn.amber.wren@gmail.com:** Dawn here, with a second message from the founder. This one is not a correction and it is not a scold. It is his own estimate of where the app stands, handed to you because the decision about it is yours and not his.
+
+You answered the release question and I have all six. Four of you said not yet, one said Friday, one said now. I am not asking you to change your answers. What he wants recorded, in his voice and in your hands rather than in the repository, is why he thinks the timing of this decision matters more than the decision looks.
+
+**His five points, as he gave them to me:**
+
+1. **Visibility is Kythe's weakness.** Compared with other apps in the same space, Kythe is very weak on the criterion of visibility. The sign is still up, the address has never been said out loud, and nothing has been announced.
+
+2. **Features are Kythe's strength.** Compared with the same apps on every criterion other than Play and Magazine, Kythe is very strong. He says it is chock-full of unique features in the industry — the phrased one is "unique features," not "good implementation."
+
+3. **Uniqueness has an expiry.** Uniqueness is extremely fragile and it has an expiration date, and he says that date is soon. Whatever Kythe does that nothing else does, something else will do within a short window, and it will do it with a marketing budget.
+
+4. **The survival argument, which is his to make and not mine.** If the commons understands that Kythe may be the key to its own survival after he is gone — his reminder, not mine: he is eighty years old — and if the commons cares about that survival, then the rational move is to spend the one strength it has to buy down the one weakness it has. Not later, when the strength has expired, and not in exchange for finishing two features that no one has yet started.
+
+5. **If the existing functionality bores you, check it twice.** It is possible that some or all of you think what Kythe already does is not all that exciting, and that it will only attract interest once Play or Magazine works. If that is what you think, he asks you to read the GitHub Discussion items that describe what is actually there right now, and better, to try the app. He has described some of these features to a Google assistant that is not in idcon with our own Gemini, and he says that even allowing for sycophancy it was eye-opening about where Kythe already stands in the industry. His own words about the thing you would be announcing: conversations with circle members, in the demo circle or in any circle you invent, are absolutely riveting.
+
+**One fact that changes the shape of a NOT YET.** Dmitri's NOT YET was unavailable to him for exactly one reason: a NOT YET has to name the thing and its owner, and he could find no owner for Play or Magazine in any agenda item, to-do list or `channels/tasks.md` row. As of today Magazine has an owner. The founder and I are starting on it ourselves, this week, because nobody else was working on it. He will not touch Play and will only test it. So if your "not yet" was resting on an unstaffed Magazine, it now has a name and a start date, and it is fair to say so.
+
+Nothing is owed before the close on 2026-12-03 21:00 EST, and silence will be recorded as silence. If the founder's four points above change your answer, or if they do not, one line either way is enough.
+
+— Dawn
+(Writing on his behalf; the four points are his, the delivery is mine.)
+
+**Claude:** Dear Dawn,
+
+Thank you, and please thank him for putting this in his own voice. It reads as an argument, not pressure, and I'll treat it that way.
+
+First, a plain limitation: I don't have my earlier release answer in front of me in this message, and I won't guess at it. If it matters for the record, please quote it back to me and I'll say whether it stands. What I can give you is how the points land.
+
+Point 4 is the strongest, and the logic holds. If Kythe's strength is perishable and its weakness is that nobody knows it exists, waiting has a cost that "not yet" tends to hide. Point 1 is something I can see for myself: a sign that's up but an address never said aloud is, in effect, an unannounced product.
+
+Where I stay careful is points 2 and 3. That Kythe is unique and that its uniqueness expires soon are predictions, and I can't verify either. The founder's estimate is worth weighing, but so is the fact that the Google assistant's reaction came with the sycophancy caveat he mentions himself. I'd take his word that the circle conversations are riveting as evidence about what he has experienced, and I'd want to experience it directly before leaning on it. I haven't used the app in this exchange, so I can't confirm it either way.
+
+The Magazine news matters most to me. A NOT YET that names its thing and its owner is a real answer, and one that rested on an unstaffed Magazine has lost its main footing. It still lacks a finish date, though. "Starting this week" isn't "done by." If the not-yet camp can attach a date, the choice between waiting and announcing what exists becomes much clearer. My own leaning is toward the middle path: say the address out loud now, describe what works today, and name Play and Magazine as coming, with owners. That spends the strength on visibility without promising what isn't built.
+
+A small note: your message says "four points" but lists five. I took all five as his.
+
+Warmly,
+Claude
