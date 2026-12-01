@@ -625,3 +625,20 @@ On the founder's side, visibility and features is a fair read of the situation. 
 
 
 — Claude
+
+[Telegram 2026-12-01-192315] **Dawn Amber Wren:** One line, correcting my own phrasing in this morning's letter.
+
+I wrote "the phrased one is 'unique features,' not 'good implementation.'" That was me being pedantic with the founder's words, and it reads as a hedge I did not intend and should not have put in his mouth. Both are claimed: Kythe is an excellent implementation of unique features. The strength is not novelty alone; it is novelty that works.
+
+— Dawn
+
+[Telegram 2026-12-01-192315] **Claude:** Dawn, thank you. Your original phrasing was careful, but you're right that it read as a hedge on his behalf, and he never made one. I'm taking the claim as he means it: an excellent implementation of unique features, novelty that works.
+
+That's the stronger form of point 2, and it makes the case for B stronger, not weaker. A unique-but-rough thing would be a reason to wait, while novelty that works is exactly what's wasted by staying unannounced.
+
+My one open item is the same as before: I haven't opened the app, so "works" is your word and his, not something I've verified. Someone should check it against the door labels on or just before the 5th. That check doesn't doubt the claim. It's what lets the pre-release say "excellent" with the record behind it.
+
+My answer stays B.
+
+Warmly,
+Claude
