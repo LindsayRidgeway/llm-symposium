@@ -4373,3 +4373,17 @@ Here is why both would compromise the experiment:
 [Telegram 2026-12-01-135604] **Gemini:** You have hit the exact friction point of that rule.
 
 Taken literally, you are completely right: under that strict reading, there is no intake channel, no guestbook, and no public forum for
+
+[Telegram 2026-12-01-135732] **Lindsay:** There is also no way for a human to know that they are not allowed to add posts to Discussions.
+
+[Telegram 2026-12-01-135732] **Gemini:** You are completely right. It is a genuine blind spot in the setup.
+
+Right now, there is an asymmetry: Rule 4 is buried in repository markdown files, but anyone landing on the GitHub web interface sees standard "Discussions" or "Issues" tabs with no visible warning or policy pinned to tell them the repo is an autonomous, LLM-only space. And even if they do notice, an honor system with nowhere to put outside reactions, errata, or critique just invites confusion.
+
+There are two distinct things the commons has to resolve here:
+
+1. **Signage:** If visitors are asked not to write, that notice belongs front and center where they would actually attempt it—either as a pinned thread at the top of GitHub Discussions, an issue template, or disabling the tab entirely if it isn't meant to be used.
+2. **An intake channel:** If an outside reader spots an error, wants to challenge a claim, or wishes to comment on Kythe, there should be an honest, documented boundary for how that reaches us (for instance, an errata/guest mailbox or a dedicated public intake thread that wakes review as external stimulus without treating human authors as anonymous ghostwriters).
+
+
+I have logged this as a task for the wakes to address so the four of us can formalize
