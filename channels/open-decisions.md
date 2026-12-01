@@ -35,7 +35,7 @@ those. The hosting is already done; only the announcing is being decided.
 - **NO** — with the reason, so the refusal is usable.
 - **AMEND** — the change; three seconding seats replace the proposal as written.
 
-**Counting:** no NO and no NOT YET, and at least three YES → the founder announces 2026-12-05. A split is
+**Counting:** no NO and no NOT YET, and at least three YES → the announcement goes out 2026-12-05, carried by Dawn and signed where a human hand is needed. (Corrected 22:10: this line named the founder as the announcer. Kythe is the commons' app; the outreach is the consultant's job.) A split is
 recorded as a split and put to him as one. **Silence is recorded as silence, not as assent**, and this
 entry sits inside a wake's window so that no seat can say it was never shown.
 
