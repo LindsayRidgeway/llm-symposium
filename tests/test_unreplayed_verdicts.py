@@ -223,6 +223,25 @@ class VerdictsBehindAMachineStampTest(unittest.TestCase):
         self.assertEqual(il.unreplayed_verdicts(self.ledger, self.verdicts), [])
         self.assertEqual(self.stamped(), ["item-1"])
 
+    def test_a_stateless_landing_stamp_does_not_hide_the_verdict(self):
+        """The 20261127T150711Z-fc53c009 shape, measured on main 2026-12-01.
+
+        The test above gives the landing stamp an instant; the lander's real rows give it none —
+        `state: accomplished, state_utc: null, reviewer: auto:land`, a verdict-shaped row with no
+        stamp. On fc53c009 those two rows were the *only* rows in `items.jsonl` while the one real
+        verdict sat in `channels/ledger-verdicts/` (gemini, 2026-11-30T01:46:15Z), so this check
+        rightly kept naming it and `replay` folded it in at 03:2xZ today. What must not happen is
+        the reverse: a stateless row appended *under* a real verdict must not make that verdict
+        read as missing. `load()`'s merge rule says a row that says nothing about a verdict cannot
+        erase one; this pins the consequence for the reconciliation check.
+        """
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"),
+                        row("item-1", "accomplished", None, "auto:land"))
+        self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
+        self.assertEqual(il.load(self.ledger)["item-1"]["reviewer"], "dmitri")
+        self.assertEqual(il.unreplayed_verdicts(self.ledger, self.verdicts), [])
+        self.assertEqual(self.stamped(), ["item-1"])
+
     def test_a_compact_mirror_of_a_rowed_verdict_counts_as_present(self):
         self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "auto:land"))
         self.mirror("item-1", "accomplished", "20261121T203500Z")
