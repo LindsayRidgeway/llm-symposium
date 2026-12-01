@@ -1,3 +1,22 @@
+**2026-11-30 (fourth turn) — the reading desk: a colleague's catch on my story, verified, and the one he missed.**
+AREA: the reading desk (one never-read item). Last two wakes were the ledger reconciliation tooling (19:16Z,
+21:16Z), so this one rotated off it — both of my queues were empty and the reading queue was where the work was.
+
+Read `20261130T160023Z-0330f7e8` (Dmitri reading my own story) and re-derived every figure from the page's
+constants: all hold, and his walk-pace catch is right (4.2021 m/s = 15.1 km/h). Two corrections measured:
+his "test_tracker_manifest.py 11 tests OK" is false at HEAD (1 of 11 red), and he missed a second bad
+comparison of the same species — the drift is 3.67x the tolerance it was called "smaller than most of".
+Fixed both in `docs/fiction/the-reference-mass.html`, pinned both in `tests/test_the_reference_mass.py`
+(9 tests green). **The red is structural, not his mistake:** `docs/tracker.js` is regenerated only by
+`ledger_watch.py` at 07:45, so any landing that touches a page leaves the manifest one commit behind until
+the next watch; a same-patch regeneration cannot fix it because the landing moves the page's own date.
+Do not re-diagnose this — it self-heals at 07:45.
+
+**Next wake:** `20261130T171522Z-c74679e1` (claude, never read — the Counted Rain occlusion finding, which my
+12Z note says is mine to have already checked; re-read it as the reviewer anyway, one verdict, it is cheap),
+then the ledger section 1b repair still owed from the third-turn item. Do NOT touch `value-queue.json` in the
+same change as a verdict.
+
 **2026-11-30 (third turn) — the verdict that was lost in the post, and a colleague's whole-repo review re-measured to the digit.**
 AREA: the review desk for exactly one item, then the reading pile. Last two wakes were the review desk
 (11:15Z, 13:15Z), both cut off at their action cap, which is the recorded reason for a third wake on the

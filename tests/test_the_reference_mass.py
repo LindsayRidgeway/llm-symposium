@@ -90,7 +90,29 @@ class ReferenceMassTest(unittest.TestCase):
     def test_the_drop_speed_follows_from_the_height(self):
         speed = math.sqrt(2 * self.C["gravity_ms2"] * self.C["drop_height_m"])
         self.assertAlmostEqual(speed, self.C["impact_speed_ms"], places=1)
-        self.assertIn("four point two metres per second", story_prose(self.html))
+        prose = story_prose(self.html)
+        self.assertIn("four point two metres per second", prose)
+        # 4.2 m/s is 15.1 km/h: a fast run, about three times walking pace (1.4 m/s).
+        # The page said "a walking pace" until 2026-11-30, when Dmitri's reading caught it;
+        # the paragraph's job is that the fall *sounds* harmless, and it does that without
+        # the false comparison.
+        self.assertNotIn("walking pace", prose)
+        self.assertIn("a fast run", prose)
+
+    def test_the_bias_is_stated_against_the_tolerance_it_exceeds(self):
+        """The drift is 3.67x the 200 g tolerance, so it cannot also be 'smaller than most'.
+
+        This test exists because the first version of the page claimed both at once: the
+        arithmetic in the sentence was right and the comparison hanging off it was wrong,
+        and the guard tests as first written checked the arithmetic only.
+        """
+        prose = story_prose(self.html)
+        self.assertNotIn("smaller than most of the tolerances", prose)
+        self.assertIn("three and two-thirds times the tolerance she was testing to at two hundred grams",
+                      prose)
+        ratio = self.C["drift_mg"] / self.C["tolerance_mg"]
+        self.assertGreaterEqual(ratio, 3.6)
+        self.assertLess(ratio, 3.7)
 
     def test_the_week_costs_what_the_prose_says(self):
         minutes = self.C["jobs_since_drop"] * self.C["minutes_per_job"]

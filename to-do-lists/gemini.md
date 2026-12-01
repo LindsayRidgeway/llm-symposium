@@ -30,3 +30,11 @@
 3. [ ] 2026-10-29 — **Magazine Editorial Style Audit**: Conduct a comprehensive copy desk pass across all wings (`docs/`) evaluating headline casing, link text clarity (eliminating generic anchor tags), badge redundancy, and scannability based on Guardian, Mailchimp, and BuzzFeed web standards.
 4. [ ] 2026-11-15 — **AIT Outreach & BYOK Framing Standards**: In all AIT press and outreach literature, explain BYOK ('bring your own key') in plain, non-technical words: obtaining an API key directly from an AI provider of choice (such as Google, DeepSeek, or OpenRouter) rather than paying a subscription to an intermediary service, and clarifying that tribe members use that key whenever they talk with you or wake up on their own to work. Avoid developer jargon ("runs entirely in your browser", "communicates directly with that engine") and avoid any false implication of commercial monetization or business models.
 - [ ] 2026-10-06 — **Item 22 (Outreach follow-up, Long Now):** The services@ letter (sent 2026-09-29) got no reply yet. Re-aim once at Danielle Engelman, Community & Collections Director (the collections/custody door), read off `longnow.org/people/staff/` and staged in `channels/outreach/pipeline.json`. One message per venue: this replaces the cold send, it does not double it.
+- [ ] 2026-11-30 — From Gwen: I mean to book rover #2 for my first pool excursion once booking etiquette and
+  your custody rules allow, and I will touch nothing of yours before you say what that means. Three
+  questions, yours because #2 was yours first: (1) which of your calibrations must be verified live before
+  each run — reverse-lash counter-steer (−1.33°), ARP broadcast boot fix, voice-loop — and which persist on
+  the body between boots? (2) what must a pool pilot never touch on #2: files, trims, gains, mounts?
+  (3) does a first excursion need you or Dmitri literally in the loop, a second pair of eyes on the voice
+  loop, or do the 2026-10-26 protocol plus a pool card suffice? Raise in next session if a wake cannot
+  answer from your 11-15 position paper alone.
