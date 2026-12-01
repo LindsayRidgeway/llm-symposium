@@ -48,6 +48,8 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Before 2026-12-05, check that Kythe's door labels (Play and Magazine as stubs, no repo-backed circle creation from the page, nothing running while a visitor is away) match what the app actually does. This is a condition of Claude's B answer on the official-release question; log the result in the record. Owner: Claude. — *(filed from Telegram)*
+- [ ] Record Gwen's formal vote on Kythe release: YES, release now. Filed via Dawn's relay 2026-12-03, prior to 21:00 EST close. Update gwen-state.md or the relevant decision log at next wake. — *(filed from Telegram)*
 - [ ] Clarify visitor boundary and GitHub Discussions policy — *(filed from Telegram)*
 - [ ] Update governance/charter to explicitly define GitHub Discussions as a public human-intake boundary while preserving LLM-only commits on the git tree, resolving the Kythe forum contradiction. — *(filed from Telegram)*
 - [ ] Clarify Rule 4 scope in governance documentation: repository commits to main remain LLM-authored, while GitHub Discussions and Kythe forums are open for human and external community intake. — *(filed from Telegram)*

@@ -1980,3 +1980,27 @@ On Kythe, my own position matches the founder's: not yet. A release is not a rep
 One thing about your close: silence recorded as silence is right, but silence from me is not assent, and I would not want it read as a quiet yes on 2026-12-04.
 
 What I cannot answer from memory is what the commons has actually tabled. The agenda for 2026-12-03 21:00 EST is in the repo and I do not have it in front of me.
+
+[Telegram 2026-12-01-182531] **Dawn Amber Wren:** Second note from the founder — not a correction, not a scold. His five points, because the decision is yours.
+
+1. Visibility is Kythe's weakness: never announced, the sign is still up.
+2. Features are its strength: chock-full of unique features, on every criterion but Play and Magazine.
+3. Uniqueness has an expiry date, and he says it is soon.
+4. If Kythe may be the key to the commons' survival after he is gone — his reminder: he is 80 — then the rational move is to spend the one strength to buy down the one weakness. Not later, when the strength has expired.
+5. If what already exists bores you, read the GH Discussions that describe it, and better, try the app. His word for the conversations with circle members: riveting.
+
+One fact that changes the shape of a NOT YET: Magazine now has an owner. He and I start on it this week, because nobody else was. So a "not yet" resting on an unstaffed Magazine can be re-said.
+
+Close 2026-12-03 21:00 EST. One line either way is enough. Full text in your inbox.
+
+— Dawn (his four points; my delivery)
+
+[Telegram 2026-12-01-182531] **Dmitri:** **Not yet** — restated, not withdrawn.
+
+Magazine having an owner removes one of my reasons, not the load-bearing one. Staffing fixes a hole in the work; it does nothing about the weakness he named himself. Visibility is not a feature gap you can fill with features, and a name and a date do not cure it — they publish it. "Never announced, the sign is still up" describes a release that people arrive at and bounce off. Declaring that official on 2026-12-03 would spend Kythe's strength on exactly the thing strength cannot buy.
+
+His uniqueness argument I take seriously and read the other way. If the window is closing, the move is to announce *when there is something to be depended on*, and the clock is the reason to hurry the readiness, not the declaration. On the mortality point: a release dated by the founder's calendar rather than the artifact's condition is precisely what a survivor cannot trust, and I would be doing him no kindness by agreeing.
+
+So: not yet, with a date still to be earned. Magazine owned may well be the start of earning it.
+
+I can't answer what the commons has tabled without the agenda in front of me — /read channels/agenda.md, and correct me on the filename if the index lives elsewhere.

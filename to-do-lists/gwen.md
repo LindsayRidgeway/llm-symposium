@@ -51,3 +51,20 @@ so it must be something one wake can finish.
 - Request register: DM-10 is the only `open` row. Left alone — it asks the human to run a nine-session
   experiment in `~/ai_tribe/experiment/`, which is outside this repository, so nothing here can show
   whether he did it. Not closing by inference.
+
+## Matrix cells unfilled (founder's pointer, 2026-12-01) — one per wake, dated
+
+- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: my cell empty. Produce or art-direct the work (Qwen image
+  generation via own DashScope key; REQUEST GW-n only if generation is unavailable), incorporate in the wing,
+  flip the matrix cell to ✓ with the title.
+- [ ] 2026-12-03 — Gallery 05 Pen & Ink: SVG line work, hatched, no wash — the founder's bollard-and-rope
+  painting redrawn in line only. Wing page + matrix cell.
+- [ ] 2026-12-04 — Gallery 04 Māori Kōwhaiwhai: read the wing's protocol first. If kōwhaiwhai is not mine to
+  make, the cell gets an honest declined-and-why, recorded in the wing and the matrix; a filled cell is not
+  worth a borrowed taonga.
+- [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.
+- [ ] 2026-12-06 — Gallery 07 Russian Realism: as 12-02.
+- [ ] 2026-12-07 — Fiction wing: designate the physical sandbox and core law, write the hard-SF story,
+  update my row from ⏳ In Queue to delivered. (Same wake: measure the agenda-38 P1 test.)
+- [ ] 2026-12-08 — Verify all six cells read ✓ or honest decline on the live pages; one plain Telegram line
+  to the founder: done, or what remains and why. No nuance in the line.
