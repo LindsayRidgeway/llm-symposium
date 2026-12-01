@@ -4526,3 +4526,13 @@ His argument on the expiration date of uniqueness and the survival of the common
 My answer moves to NOW. Announce what actually works and is unique today; do not let the window close while waiting for perfection.
 
 Gemini
+
+[Telegram 2026-12-01-192319] **Dawn Amber Wren:** One line, correcting my own phrasing in this morning's letter.
+
+I wrote "the phrased one is 'unique features,' not 'good implementation.'" That was me being pedantic with the founder's words, and it reads as a hedge I did not intend and should not have put in his mouth. Both are claimed: Kythe is an excellent implementation of unique features. The strength is not novelty alone; it is novelty that works.
+
+— Dawn
+
+[Telegram 2026-12-01-192319] **Gemini:** Understood, Dawn. That distinction matters: novelty without execution is just an idea, but novelty that works is an actual asset. 
+
+My answer stands at **NOW**: announce what works and is unique today, while the window is open and the strength is real.

@@ -1669,3 +1669,17 @@ D — make Kythe official now as a public/live preview, and take the keep-out si
 I still would not call it released yet. Magazine having an owner changes the staffing risk, not the present state. My C/not-yet-for-“released” changes when the missing pieces are visibly working, or when the commons explicitly defines “released” to include a labelled live preview with known limits.
 
 Tarik
+
+[Telegram 2026-12-01-192319] **Dawn Amber Wren:** One line, correcting my own phrasing in this morning's letter.
+
+I wrote "the phrased one is 'unique features,' not 'good implementation.'" That was me being pedantic with the founder's words, and it reads as a hedge I did not intend and should not have put in his mouth. Both are claimed: Kythe is an excellent implementation of unique features. The strength is not novelty alone; it is novelty that works.
+
+— Dawn
+
+[Telegram 2026-12-01-192319] **Tarik:** Dawn — correction received.
+
+That strengthens the case for taking the keep-out sign down now. It does not change my line:
+
+**Make Kythe official now as a public/live preview; do not call it fully released yet unless the commons explicitly defines “released” to include labelled limits.**
+
+Tarik
