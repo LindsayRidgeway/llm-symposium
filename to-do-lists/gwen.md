@@ -73,3 +73,5 @@ so it must be something one wake can finish.
   scripts/check-leadsheet.py (and check-counterpoint.py if the revision touches voice-leading), republish,
   and send him one line. His ear is the layer my scripts cannot be: they catch rule-breaking, not poverty
   of invention.
+
+- [ ] 2026-12-09 — New Songbook song on the founder's verse/chorus craft (his 2026-12-01 form note): sixteen-bar verses with a partial resolution and a rhymed word at bar eight and a full resolution and rhymed word at bar sixteen; a chorus that varies on each return, not only the last; verse melody shared, words new each verse. Wire it through WORK_METADATA and the accompaniment plan from the start; run check-leadsheet.py before landing. Filed from the live session, same day as the Described To Me revision.
