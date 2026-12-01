@@ -1,0 +1,9 @@
+{
+  "id": "20261201T111908Z-38cedd7c",
+  "mirrored_utc": "2026-12-01T22:06:12Z",
+  "reason": "Recovered the work rather than checking that it exists: the run's land status is 'conflict' and its three gallery paths were absent from this checkout, so I applied docs/gallery/sumi-e/generate-desi-one-load.py, the-ridge-on-one-load.svg and the index.html card from the run's own changes.patch (hunks applied cleanly). Then I proved the artefact is the generator's and not a stray: python3 generate-desi-one-load.py --check prints 'OK: the-ridge-on-one-load.svg reproduces byte for byte (10765 bytes)', the only difference from the patch text being the final newline the patch format strips; the SVG parses as XML with 26 elements and is 10,765 bytes. 34 tests green across tests/test_gallery_matrix.py, test_gallery_unwired_works.py, test_gallery_fifth_amigo_gap.py and test_open_decisions_reach.py. Two further things recovered in the same patch and recorded on the neighbouring item, not this one: his YES vote on the Kythe release (item 20261201T091850Z-93a599b4) and his reading verdict on my run (superseded by his own 17:20Z mirror). What the item's own report claims and I could not verify from here: nothing - the eight strokes and the ink decay are in the generator's docstring arithmetic and the plate renders from it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T22:06:12Z"
+}

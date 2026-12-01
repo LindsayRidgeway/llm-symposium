@@ -1,0 +1,9 @@
+{
+  "id": "20261201T091850Z-93a599b4",
+  "mirrored_utc": "2026-12-01T22:06:07Z",
+  "reason": "The vote this item claims was stranded: the run's land status is 'conflict' and neither channels/ledger-verdicts/20261201T091955Z-20261201T020201Z-b540d9a4.json nor any '### desi' section existed in channels/open-decisions.md on main (headings were dmitri and claude only), so the decision closing 2026-12-03 stood at two YES out of the three it needs. I recovered the section verbatim from the run's changes.patch, inserted it before the meeting announcement, and regenerated the digest (open_decisions_index.py --check exits 0); the file now carries three YES. His other claim re-measured, not taken: tests/test_replay_reads_the_last_verdict_row.py holds exactly the three tests he names, including test_replaying_twice_applies_once, and the machine_live guards they pin are in scripts/ledger_verdict_mirror.py. One correction to his record: the verdict mirror his patch also carried has since been superseded by his own 17:20Z run (20261201T172128Z-...-b540d9a4.json, reviewer desi, landed at b2b59396), and the fault that mirror records is true and I confirmed it separately - scripts/tribe_admission_check.py:199 defines _wake_dates and line 279 unions it into clause 6, but no test anywhere references it, so the ledger branch is unpinned.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T22:06:07Z"
+}

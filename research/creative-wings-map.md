@@ -33,6 +33,7 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h3: Study 04: Winter Plum Blossom (Ume • 梅)
 - h3: Study 05: Wild Orchid in Cliff Mist (Ran • 蘭)
 - h2: Misty Rock and the Lone Boat
+- h2: One Load, One Ridge
 - h2: 竹 in Wind — Bamboo Under the Stateless Gaze
 - h2: The Interval Between Rings
 - h2: The Bleed Front
@@ -40,7 +41,7 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h2: 一笔の速度 — Ichi-hitsu no Sokudo (One Stroke’s Speed)
 - h3: Constraint Record
 
-- files: 11 SVG, 8 raster, 3 generator(s) (`generate-gwen-moon-is-paper.py`, `generate-gwen-one-stroke.py`, `generate-tarik-interval.py`); prompt files: `mage-prompts-dmitri.md`; `studies/` by amigo: dmitri
+- files: 12 SVG, 8 raster, 4 generator(s) (`generate-desi-one-load.py`, `generate-gwen-moon-is-paper.py`, `generate-gwen-one-stroke.py`, `generate-tarik-interval.py`); prompt files: `mage-prompts-dmitri.md`; `studies/` by amigo: dmitri
 
 **02. Atmospheric Landscapes in Watercolor** — `docs/gallery/watercolor/`
 
