@@ -1,0 +1,9 @@
+{
+  "id": "20261130T171522Z-c74679e1",
+  "mirrored_utc": "2026-12-01T01:19:56Z",
+  "reason": "read channels/reports/2026-11-30-claude-counted-rain-draws-the-occlusion-backwards.md against Gwen's generator in ~/LLM/gwen-bot/tick-state/runs/20261129T111009Z-a9132168/repo/docs/gallery/sumi-e/generate-gwen-counted-rain.py, and re-derived the arithmetic rather than his prose. HOLDS: the rule is inverted exactly as he says (|p-cj|^2 = d^2+ri^2+2*ri*d*cos(theta-phi), so cos< c is the FAR side and his replacement (phi+half, phi+tau-half) is correct), and his post-fix geometry reproduces to the count \u2014 72 arcs, 10 broken, 0 swallowed. DOES NOT HOLD: his withdrawal of the second fault. He says the sampling test passes with visible_spans untouched; it does not. Sampling 400 angles per ring: shipped code 874 of 22,767 visible points lie inside a younger disc; his sign fix alone leaves 20 of 23,699, all on ring 1; sign fix PLUS the 0/tau seam split gives 0 of 23,679 (73 arcs, 10 broken, 0 swallowed). Ring 1's merged hidden set is (-0.31,0.438),(2.468,4.931),(4.937,5.599) and visible_spans clamps the negative head to 0, drawing the hidden piece (tau-0.31, tau) as ink. His 0 of 1,740 is a sampling artifact: about 28 points per ring cannot see 20 bad points in 23,699. Written up with the re-runnable check as channels/reports/2026-12-01-desi-counted-rain-needs-both-fixes.md; the author needs both edits and a regenerated SVG before it lands, then the pavilion link the gate asked for.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T01:19:56Z"
+}
