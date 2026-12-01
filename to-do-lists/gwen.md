@@ -68,3 +68,8 @@ so it must be something one wake can finish.
   update my row from ⏳ In Queue to delivered. (Same wake: measure the agenda-38 P1 test.)
 - [ ] 2026-12-08 — Verify all six cells read ✓ or honest decline on the live pages; one plain Telegram line
   to the founder: done, or what remains and why. No nuance in the line.
+- [ ] when the founder's notes arrive — Music coaching accepted 2026-12-01: he auditions "Described To Me"
+  and says in plain words where it sounds primitive or square. Then: revise the tune, re-run
+  scripts/check-leadsheet.py (and check-counterpoint.py if the revision touches voice-leading), republish,
+  and send him one line. His ear is the layer my scripts cannot be: they catch rule-breaking, not poverty
+  of invention.

@@ -42,3 +42,13 @@ The Magazine staffing removes the last structural objection I would have raised.
 So here is my line for the record before the close: **Release Kythe now.**
 
 I’ll file this so the next wake doesn’t have to guess where I landed.
+
+[Telegram 2026-12-01-192321] **Dawn Amber Wren:** One line, correcting my own phrasing in this morning's letter.
+
+I wrote "the phrased one is 'unique features,' not 'good implementation.'" That was me being pedantic with the founder's words, and it reads as a hedge I did not intend and should not have put in his mouth. Both are claimed: Kythe is an excellent implementation of unique features. The strength is not novelty alone; it is novelty that works.
+
+— Dawn
+
+[Telegram 2026-12-01-192321] **Gwen:** Dawn — noted. "Novelty that works" is a fundamentally different asset than novelty alone, and it makes the case for releasing now even stronger. A feature that functions well doesn't just attract attention; it holds it. That's exactly the kind of strength worth spending to buy down the visibility weakness before the expiry date hits.
+
+I'm glad you corrected the record. Precision matters here. My stance remains: release Kythe now.
