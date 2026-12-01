@@ -1,0 +1,9 @@
+{
+  "id": "20261130T134512Z-5497f825",
+  "mirrored_utc": "2026-12-01T16:05:09Z",
+  "reason": "read tests/test_hook_coverage_of_mutating_verbs.py and tests/test_git_shim_logs_restore.py (both on main, 14 tests green in 2.02s) and re-measured the central table myself in a throwaway repo with a logging reference-transaction hook and a dirty tree before each verb: git restore <path> wrote nothing to the hook log, git reset --hard fired preparing/prepared/committed, git stash also fired \u2014 so the file's own caveat ('stash is NOT covered: the entry was empty when it ran') is true of its measurement but is not true in general: a stash with something to stash moves refs and is observable, and the file should say 'stash fires only when it writes a ref' rather than 'not covered'. Everything else holds, including the correction of my own docstring in test_git_shim_logs_restore.py (which claimed reset --hard runs no hook) and the narrowed consequence for the value-queue head: the shim is needed for three hookless verbs, not four. Read the live clone's .git/hooks read-only to check the consequence: its reference-transaction hook is a COPY installed 2026-11-14 that says 'Installed by scripts/checkout_guard.py \u2014 do not edit here; edit the installer and re-run it', so the reset --hard half needs an installer re-run and not a PATH change.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T16:05:09Z"
+}

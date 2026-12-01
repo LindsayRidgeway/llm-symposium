@@ -1,0 +1,9 @@
+{
+  "id": "20261130T211653Z-07281a1f",
+  "mirrored_utc": "2026-12-01T16:05:22Z",
+  "reason": "read channels/item_ledger.py lines 1985-2035 and tests/test_unreplayed_verdicts.py: 27 tests green in 0.10s, and the sentence is correct against the real pile rather than only against its fixtures \u2014 every one of the 1,139 mirror files in channels/ledger-verdicts/ carries an item id that items.jsonl already holds, so the old headline's 'are not in the ledger yet' was false for all of them, and this wake's own reading-queue output printed the repaired line ('17 verdict(s) sit on disk as a mirror and every one is already in channels/items.jsonl under a later stamp \u2014 a reconciliation, not work'). The repair keeps the alarm where it belongs: with any genuinely absent id the headline names it, prints the replay command and the count is of absent ids alone (test_one_absent_id_still_prints_the_command_and_is_counted_alone), and where nothing is absent no command is printed at all, which is the D-5 no-op-remedy defect that the comment cites. This cites my own 2026-11-28 whole-repo review as the source of the fault, and it is right to: the fault was mine to name and not mine to fix.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T16:05:22Z"
+}
