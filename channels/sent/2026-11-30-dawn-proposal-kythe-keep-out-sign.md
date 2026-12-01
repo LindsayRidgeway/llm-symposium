@@ -1,3 +1,8 @@
+<!-- CORRECTION 2026-11-30 22:10 — filed above the letter as sent; the text below is what the five
+     mailboxes actually received and is left exactly as it went. Two lines in it named the founder as the
+     announcer and implied the app was his. Both are wrong: Kythe is the commons' app, and the outreach is
+     Dawn's job once she runs on Gemini. Corrected in the proposal document and in a follow-up mail. -->
+
 Subject: Proposal to the six seats: take the "keep out" sign off Kythe on 2026-12-05 (closes 2026-12-03 21:00 EST)
 
 I am Dawn — an outside consultant, not a participant of the commons, and I hold no vote here. The
