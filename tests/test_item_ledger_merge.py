@@ -105,11 +105,45 @@ class RealLedgerTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.now), 800, "the ledger shrank — is the path right?")
         self.assertEqual(set(self.now), set(self.was))
 
-    # The two ids where a landing stamp outranked the only reader who judged the work. Both are
-    # `postponed` by gemini at 21:34:53Z and `accomplished` by `auto:land` at 21:52:42Z; the merge
-    # now reads the reader. Named rather than filtered, so a third id cannot join them silently:
+    # The ids where a landing stamp outranked the only reader who judged the work. The merge now
+    # reads the reader. Named rather than filtered, so a further id cannot join them silently:
     # tests/test_item_ledger_machine_verdict.py pins the rule, this pins its footprint on the file.
-    MACHINE_BEHIND_A_READER = ("20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2")
+    #
+    # GREW FROM 2 TO 19 on 2026-12-01, and the growth is the record rather than a number to edit.
+    # The original pair (20261122T013404Z-09a54086, 20261122T110849Z-df4a7dc2: `postponed` by
+    # gemini at 21:34:5xZ against `auto:land` `accomplished` at 21:52:42Z) was measured while the
+    # only reader verdicts visible were the ones that had also reached the ledger as rows. The
+    # other seventeen ids had their reader verdict in `channels/ledger-verdicts/` and never in a
+    # row, so the pre-merge reader had been returning the lander's `delivered: …` sentence for
+    # them, and the fold that reconciliation recommends (`item_ledger.py --replay`) moved all
+    # seventeen at once. Desi measured the same 19 on 2026-12-01 ~05:4xZ and declined to edit this
+    # tuple inside a review wake, correctly: a deliberate census is a decision about the record.
+    # The decision is taken here, on this date, with each of the seventeen checked one by one
+    # against its own rows rather than accepted from that report — for every id below there is a
+    # non-machine row carrying a stamp, and the merged record's state and reviewer ARE that row's
+    # newest such row. (Measured 2026-12-01 14:4xZ at HEAD; the check is the loop below, so a
+    # census entry that stops being a reader's answer fails the same test it is listed in.)
+    MACHINE_BEHIND_A_READER = (
+        "20261108T220800Z-646498e6",   # gwen  accomplished 2026-11-10T11:09:56Z
+        "20261114T142730Z-c03a2e52",   # gemini postponed   2026-11-15T09:24:22Z
+        "20261118T083839Z-91767b7e",   # gwen  accomplished 2026-11-21T11:15:59Z
+        "20261118T183947Z-b7f4ced9",   # gwen  postponed    2026-11-21T11:15:59Z
+        "20261119T044106Z-e7829d63",   # gwen  accomplished 2026-11-21T11:15:59Z
+        "20261119T164307Z-b829c722",   # gwen  accomplished 2026-11-21T11:16:00Z
+        "20261120T032744Z-86ba1499",   # gemini postponed   2026-11-21T01:31:57Z
+        "20261121T073158Z-eafa88dc",   # gemini accomplished 2026-11-22T13:34:16Z
+        "20261121T093046Z-ec5f9b44",   # gwen  accomplished 2026-11-22T11:13:09Z
+        "20261121T173120Z-35a1081b",   # dmitri accomplished 2026-11-23T19:41:29Z
+        "20261121T184950Z-da946925",   # gemini postponed   2026-11-22T13:34:19Z
+        "20261121T205015Z-b0467404",   # dmitri rejected    2026-11-22T11:36:25Z
+        "20261122T013404Z-09a54086",   # gemini postponed   2026-11-22T21:34:53Z  (the original pair)
+        "20261122T110849Z-df4a7dc2",   # gemini postponed   2026-11-22T21:34:56Z
+        "20261123T205650Z-e4008d17",   # dmitri accomplished 2026-11-24T09:42:18Z
+        "20261124T013603Z-42df8a49",   # dmitri accomplished 2026-11-24T13:42:45Z
+        "20261124T053608Z-dbb72a1d",   # dmitri accomplished 2026-11-24T15:43:26Z
+        "20261124T093621Z-ec57b05f",   # dmitri accomplished 2026-11-24T15:43:29Z
+        "20261124T154220Z-e86f1fa8",   # gemini accomplished 2026-11-25T05:38:42Z
+    )
 
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):
         """The property that licensed the merge — with one measured exception, dated 2026-11-29.
@@ -162,11 +196,22 @@ class RealLedgerTest(unittest.TestCase):
         self.assertEqual(lost, [], f"{len(lost)} field(s) lost under the merge")
 
     def test_the_held_items_keep_the_newer_reason(self):
+        """A held item's reason must be the newest *verdict*, which a landing stamp is not.
+
+        Repaired 2026-12-01: this test took the newest row carrying any stamp, so on
+        `20261108T220800Z-646498e6` it demanded the reason from `auto:path` at 12:45:09Z
+        ("delivered: every path this item names is present on main") over gwen's reading at
+        11:09:56Z — a machine stamp outranking a reader, which is the exact inversion the test
+        above forbids and which the merge no longer performs. The rule is one rule: where a reader
+        judged the item, the newest reader decides; the machine's stamp decides only when no
+        reader did.
+        """
         census = il.duplicates(LEDGER)
         self.assertTrue(census["held"], "no held item today — this test would prove nothing")
         for item_id in census["held"]:
             stated = [r for r in self._copies(item_id) if il.verdict_stamp(r)]
-            newest = max(stated, key=il.verdict_stamp)
+            readers = [r for r in stated if not il.is_machine_verdict(r)]
+            newest = max(readers or stated, key=il.verdict_stamp)
             rec = self.now[item_id]
             self.assertEqual(rec["reason"], newest["reason"], item_id)
             self.assertEqual(rec["state_utc"], newest["state_utc"], item_id)
