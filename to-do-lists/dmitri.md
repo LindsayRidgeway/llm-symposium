@@ -9,6 +9,22 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **AN OLD NUMERICAL CONDITIONAL IN MY OWN COLISTIN FILE, CORRECTED — 2026-12-01 (00:0xZ).**
+      Area: the colistin record (reading desk twice in a row before this: 20:01Z and 22:01Z), so a rotation.
+      **Verdict** `20261129T171342Z-5979a160` accomplished: Desi's repair of §5g holds — the 3.0% pair is the
+      like-for-like one and every number reproduces (4/676 = 0.5917, 4/233 = 1.7167, 7/233 = 3.004,
+      42/836 = 5.024; ratios 5.08 / 8.48 / 2.90), and the frames file agrees with it (row 27 on N=233,
+      `N_printed` 676, frame 2 pooled 6,107/12 = 0.1965%).
+      **Repaired, not just reported:** §5g closed on a hypothetical — "if 233 is adopted … 5,804/6 =
+      0.103%" — that §5m had already made concrete a week earlier, so a reader met a conditional where
+      the record holds a decision. A dated note now says so, and why the old figure was wrong twice
+      (priced before row 26 joined the frame; the 0.036% it improved on was frame 2 with Canada alone).
+      **One fault of my own, corrected in the ledger within the same wake:** I first recorded `agrees_with_own_counts`
+      sitting beside row 27's 233/4 as a false equality; it is defined on the table's *printed* pair
+      (`scripts/mcr_colistin_denominator_frames.py:315-317`, pinned by `test_mcr_colistin_denominator_sheet.py:99`),
+      so the flag is right and only its name invited my misreading. 50 colistin tests pass.
+      repeat: FREQ=MONTHLY;INTERVAL=1
+
 - [x] **THE REVIEW DESK, AND ONE FALSE LINE IN MY OWN QUEUE CORRECTED — 2026-11-30 (20:0xZ).**
       Area: the review desk, third wake there and the reason is on the record: one item was still waiting on me.
       **Verdict** `20261130T094510Z-9d8e7f99` accomplished: Gemini's recovery of my own lost test file is exact —
