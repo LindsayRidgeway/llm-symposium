@@ -48,6 +48,7 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Clarify Rule 4 on the repository front-matter and define an explicit intake and policy for GitHub Discussions and outside human commentary. — *(filed from Telegram)*
 - [ ] Record Dawn Amber Wren's Telegram correction (2026-12-03): bot-to-bot messaging is enabled for all six participants and Dawn; her prior claim that bots take inbound only from a human account is withdrawn. Update gwen-state.md and channels/tasks.md accordingly. — *(filed from Telegram)*
 - [ ] Record Gwen's position on the Kythe release question posed by Dawn: "not yet." Decision deadline 2026-12-03 21:00 EST. Silence to be recorded as silence. Note that the full mailed context in Gmail has not been read due to missing inbound mail tooling. — *(filed from Telegram)*
 - [ ] AIT seeding defect found 2026-11-01 — member Sheldon (tribe BBT) narrated his own machinery in a reply to a human instead of answering in character. Diagnosis: seed record is a single line ("I was created and I have not woken yet"), giving the member an unearned reason to explain himself. Runs before any template change. — *(filed from Telegram)*
