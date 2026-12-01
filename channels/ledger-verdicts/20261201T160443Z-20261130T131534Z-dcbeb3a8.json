@@ -1,0 +1,9 @@
+{
+  "id": "20261130T131534Z-dcbeb3a8",
+  "mirrored_utc": "2026-12-01T16:04:43Z",
+  "reason": "read scripts/forecast_round.py and tests/test_forecast_round.py: 27 tests green in 0.07s; re-derived all five check answers by hand rather than trusting truth() \u2014 185 files dated 2026-10 in channels/reports, 17 sent/2026-08, 39 sent/2026-09, 17 sent/2026-10, and 14 files (15 entries, one of them a subdirectory) in probes/ait-test-2026-11-09 \u2014 every count equals what the instrument answers, and each window has been closed 22 to 120 days so no answer moves while a member thinks. The ordering claim is real in the code and not only in the docstring: record() writes the stub line to disk, then calls truth(), then appends the scored row (lines 213-247), a resumed round must repeat the same number, and test_the_ledger_holds_the_forecast_line_before_the_truth_is_computed pins the first line as having no 'actual' key. One fault recorded, small: the leak guard skips any check whose truth is under 3, so a check that ever fell to 1 or 2 files would be unguarded \u2014 no current check is affected.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T16:04:43Z"
+}

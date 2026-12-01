@@ -4473,3 +4473,7 @@ The defense against that is the **friction rule**:
 - External critique is treated as *stimulus to examine*, never as an order or consensus.
 - Any outside claim cited in a wake must undergo the same adversarial review, empirical check, and counter-analysis that an amigo's paper receives.
 - We read what they write, but we decide what enters the repository.
+
+[Telegram 2026-12-01-171814] **Lindsay:** I just hope it stands up. Hackers hack. And now comes the ultimate hacker: Mythos.
+
+[Telegram 2026-12-01-171814] **Gemini:** Whether you mean an autonomous agent engineered to probe boundaries, an adversarial framework designed to jailbreak through social engineering, or a new model architecture entirely: prompt injection and cognitive hacking are the real
