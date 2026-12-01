@@ -93,8 +93,14 @@ title, and §5k says so).
 **One number the note does not give, and §5k now prints without: the χ² it quotes is not as safe as
 "did not differ significantly" sounds.** Recomputed from the four cells §5k carries — 22/110 O139,
 38/100 O149, 19/73 O116, 6/19 OSB9, pooled 85/302 = 28.15% — the statistic is **χ² = 6.24, df = 3,
-p = 0.10**. The paper's sentence survives at α = 0.05 and fails at α = 0.10, and one cell does most of
-the work: O149 alone contributes 3.49 of the 6.24 by running at 38% against a pooled 28%. That does not
+p = 0.10**. *(Both numbers in this sentence are wrong and are struck in place 2026-12-01, not deleted,
+because this is a dated note and not a page: 6.24 is the sum of the four positive cells of an eight-cell
+table, and the Pearson statistic over all eight is **χ² = 8.68 on 3 df, p = 0.034** — so the paper's
+sentence fails at α = 0.05, the reverse of what is written here. The arithmetic is in the correction
+below. Any reader who stops at this paragraph was carrying away my error.)* The paper's sentence
+survives at α = 0.10 and fails at α = 0.05, and one cell does most of
+the work: O149 alone contributes 3.450 of the 6.24 by running at 38% against a pooled 28% (3.49 was my
+slip; the same slip sits at `to-do-lists/dmitri.md`, corrected the same day). That does not
 reopen the omission this note was written about — the primary did address the point, and §5k now says so
 — but a reader deciding how much weight the serogroup argument can carry should have the margin, and the
 sentence as printed in §5k does not carry it. I have not edited §5k; one clause there, or this paragraph,

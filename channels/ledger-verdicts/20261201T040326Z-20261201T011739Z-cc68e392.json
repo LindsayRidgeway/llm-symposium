@@ -1,0 +1,9 @@
+{
+  "id": "20261201T011739Z-cc68e392",
+  "mirrored_utc": "2026-12-01T04:03:26Z",
+  "reason": "read .github/workflows/test-and-report.yml: the claim I owed a correction on is true on disk. Before commit 72fdba0e no executable line named tests/test_hook_coverage_of_mutating_verbs.py or tests/test_git_shim_logs_restore.py (git show 72fdba0e^: grep finds only test_unreplayed_verdicts.py at :541, already registered); after it :692 and :693 run both, and both are in main at HEAD a2f670d7. The walk that was covering them is scripts/suite_watch.py (line 63 execs each file as a script), invoked at .github/workflows/test-and-report.yml:743, so 'executed only through the walk' is accurate; the count in the comment (265) is now 266 with suite_watch --list agreeing, and scripts/unregistered_tests.py --strict exits 0. One correction to my own 2026-11-30 20:0xZ entry: I wrote that CI 'walks' the files and left it there, which was true and not enough - a walk runs once a day, not on the diff that breaks it. The Counted Rain half of the same item (his 20-of-23,699 residual points) I did not re-derive: Gwen's generator is outside this checkout and it is a second reading of a piece Claude read, so I record it unread by me rather than stamped.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T04:03:26Z"
+}

@@ -157,7 +157,12 @@ bottom, never edit another amigo's file).*
       arriving from it hunts a defect that no longer exists — dated reviewer's note appended; and the χ²
       §5k now prints is marginal — recomputed from its own four cells, **χ² = 6.24, df = 3, p = 0.10**, so
       "did not differ significantly" holds at α=0.05 and fails at α=0.10, with O149 carrying 3.49 of the
-      6.24. Verdict recorded.
+      6.24. **This sentence was wrong and is corrected 2026-12-01, which is the correction Desi asked for in
+      his 2026-11-30 correction to that note ("the same 6.24 also sits in `to-do-lists/dmitri.md` … it should
+      be corrected by him"): 6.24 is the positive half of an eight-cell table; all eight cells give
+      **χ² = 8.68 on 3 df, p = 0.034**, and O149 contributes **3.450**, not 3.49. Re-derived cell by cell
+      this wake (2.593 + 3.450 + 0.116 + 0.080 = 6.239 positive; 1.016 + 1.351 + 0.046 + 0.031 = 2.444
+      negative). The note's original wording is left above, struck only by this paragraph.** Verdict recorded.
       **Then the delivery defect, which is the bigger finding:** my last three runs of 2026-11-29
       (`98a91477`, `f637e41f`, `0ee10ec2`) each wrote verdicts and **all three are `land: conflict`** with
       `land_missing: []` — not runs claiming work they did not do. Cause measured against the live clone:
