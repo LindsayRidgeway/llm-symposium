@@ -242,8 +242,24 @@ class VerdictsBehindAMachineStampTest(unittest.TestCase):
         self.assertEqual(il.unreplayed_verdicts(self.ledger, self.verdicts), [])
         self.assertEqual(self.stamped(), ["item-1"])
 
+    def test_a_landing_stamp_alone_does_not_carry_the_verdict(self):
+        """Measured on main 2026-12-01: 17 pending ids, 0 of them carried by a reader's row.
+
+        `test_a_verdict_followed_by_a_landing_stamp_is_present_not_missing` above is the true
+        shape: a reader's row exists and a newer machine row sits on top of it. This is the false
+        one — the machine row is all there is — and it used to be called present by the same
+        comparison, because `auto:path` at a later instant satisfies "same state, later moment".
+        It is not the same verdict: the reason on those rows is "delivered: every path this item
+        names is present on main", which is a file-existence check, and `replay` (repaired
+        2026-11-30) would fold the mirror in over exactly this shape. A notice that withholds the
+        fold command for it leaves the reader's judgement out of the ledger for good.
+        """
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:36:00Z", "auto:path"))
+        self.mirror("item-1", "accomplished", "2026-11-21T20:35:00Z")
+        self.assertEqual(self.stamped(), [])
+
     def test_a_compact_mirror_of_a_rowed_verdict_counts_as_present(self):
-        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "auto:land"))
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"))
         self.mirror("item-1", "accomplished", "20261121T203500Z")
         self.assertEqual(self.stamped(), ["item-1"])
 
@@ -264,7 +280,7 @@ class VerdictsBehindAMachineStampTest(unittest.TestCase):
         self.assertEqual(self.stamped(), [])
 
     def test_two_mirrors_of_one_item_are_named_once(self):
-        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "auto:land"))
+        self.write_rows(row("item-1", "accomplished", "2026-11-21T20:35:00Z", "dmitri"))
         self.mirror("item-1", "accomplished", "20261121T203500Z", name="a.json")
         self.mirror("item-1", "accomplished", "20261121T203500Z", name="b.json")
         self.assertEqual(self.stamped(), ["item-1"])

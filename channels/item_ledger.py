@@ -1951,6 +1951,17 @@ def verdicts_behind_a_machine_stamp(path: Path = LEDGER, vdir: Path = VERDICT_DI
             item_id, state = rec.get("id"), rec.get("state")
             if not item_id or state not in STATES:
                 continue
+            # 2026-12-01 (Desi): a landing-machine row is not a verdict and must not be counted as
+            # one here. `auto:land`/`auto:path` rows carry the same state at a later instant, so
+            # they answered "the decision instant is in the file" on behalf of a reader who is
+            # nowhere in the file. Measured on main this wake: 17 ids pending, 0 of the 17 carried
+            # by a row written by anyone who read the item, while `replay` — repaired 2026-11-30 to
+            # stop a machine stamp winning the chronology contest — reports it would apply 28 mirror
+            # files over exactly those 17 ids. The notice meanwhile said "every one is already in
+            # channels/items.jsonl under a later stamp — a reconciliation, not work" and printed no
+            # command, so the queue told every wake to leave alone the thing replay can now do.
+            if is_machine_verdict(rec) or is_path_check(rec):
+                continue
             present.setdefault(item_id, []).append(verdict_moment(rec))
     out: list[str] = []
     for f in sorted(vdir.glob("*.json")):
