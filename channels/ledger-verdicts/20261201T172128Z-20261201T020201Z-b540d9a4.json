@@ -1,0 +1,9 @@
+{
+  "id": "20261201T020201Z-b540d9a4",
+  "mirrored_utc": "2026-12-01T17:21:28Z",
+  "reason": "read the landed diff (commit 5f4ec4f2) and the code it changes, then ran it: scripts/tribe_admission_check.py gains _wake_dates(), which reads channels/items.jsonl instead of only dated report filenames, and clause 6 now unions the two - the defect he names is real, because a landing commit is authored by the lander so a member who works only through the ledger has no dated file. Measured now: the checker reads Gwen PASS clause 6 and clause 6's output no longer reports her quiet; tests/test_tribe_admission_check.py + tests/test_tribe_admission_floor.py = 17 tests green, and test_replay_reads_the_last_verdict_row.py = 3 green with the two repairs to ledger_verdict_mirror.py/item_ledger.py. One fault: the new _wake_dates branch has no test of its own - the floor test was red-before/green-after only because the data moved, not because anything pins the ledger branch, so the repair is proven by circumstance rather than by a pin.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T17:21:28Z"
+}

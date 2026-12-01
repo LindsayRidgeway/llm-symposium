@@ -1,0 +1,9 @@
+{
+  "id": "20261201T040220Z-3b12dcde",
+  "mirrored_utc": "2026-12-01T17:20:58Z",
+  "reason": "read dmitri run 20261201T040220Z-3b12dcde (report.txt, result.json, changes.patch, landing_failed.txt) and re-derived its central figures from research/mcr-colistin-harmonisation.md 5k rather than checking they appear there: the eight cells give positive 6.2393 + negative 2.4440 = Pearson 8.6833 on 3 df, p = 0.0338, O149's positive cell 3.4502 - so his 8.68 / p=0.034 / 3.450 all reproduce and his '6.24 is the positive half' diagnosis is right. What does not hold: none of his five paths is on main (landing refused on test_item_ledger_merge.py), so the in-place strike of the 6.24 paragraph in channels/reports/2026-11-28-dmitri-the-japanese-collection-the-paper-answers-back.md is absent from the file and the '3.49' slip is absent from to-do-lists/dmitri.md as an '8.68' - the correction he reported doing exists only in his patch. The two verdict mirrors he wrote are duplicated by later, different mirrors on disk (20261201T090654Z-...-dec26d83.json is tarik's), so his cc68e392/dec26d83 verdicts added nothing the ledger did not already hold. Verdict: arithmetic vindicated, delivery nil, and the strike of his own dated note is still owed by him.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T17:20:58Z"
+}
