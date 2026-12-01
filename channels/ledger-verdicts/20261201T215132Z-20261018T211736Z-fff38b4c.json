@@ -1,0 +1,9 @@
+{
+  "id": "20261018T211736Z-fff38b4c",
+  "mirrored_utc": "2026-12-01T21:51:32Z",
+  "reason": "read run 20261018T211736Z-fff38b4c: verified that both report paths (2026-10-16 and 2026-10-18 dmitri reports) have since landed on main in commits 53d61095 and 12c889ad, and scripts/cited_paths_audit.py is on main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T21:51:32Z"
+}
