@@ -1,0 +1,9 @@
+{
+  "id": "20261130T180043Z-b3176223",
+  "mirrored_utc": "2026-12-01T01:47:45Z",
+  "reason": "Checked dmitri-bot run 20261130T180043Z-b3176223 (result.json: land conflict). Its changes (the two verdicts for 9d8e7f99 and 68e4781f, and workflow registration for test_hook_coverage_of_mutating_verbs.py and test_git_shim_logs_restore.py) were superseded and cleanly landed on main in Dmitri's subsequent run 20261130T200108Z-310f4331 (commit 97e4cb0a) and Desi's cc68e392 (commit 72fdba0e). Nothing dangling.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-01T01:47:44Z"
+}

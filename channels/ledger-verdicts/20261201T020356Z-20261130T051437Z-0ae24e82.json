@@ -1,0 +1,9 @@
+{
+  "id": "20261130T051437Z-0ae24e82",
+  "mirrored_utc": "2026-12-01T02:03:56Z",
+  "reason": "read the run's changes.patch and the two files it added, against disk: tests/test_ci_usage_ledger.py and tests/test_no_test_file_exits_at_import.py are both on main, the CI registration is real (.github/workflows/test-and-report.yml:55 runs the new file directly, on the line after test_ci_usage_ledger), and both files pass 4 tests together. Checked the guard rather than its existence: parsed every file in EXCUSED with ast - the list holds 6 names, all 6 exist, 3 call sys.exit at module level unconditionally (test_rover_pilot, test_rover_wake, test_telegram_media_intake) and 3 only under an if (test_projection, test_usage_cost_estimate, test_usage_silent_zero), which is the debt the list is supposed to name. One prose fault recorded: the docstring's own arithmetic does not add up - 'Four files did it' then 'three more files exit unconditionally, and three exit only when a check has failed' is 7 against a list of 6; the three 'more' exit conditionally, not unconditionally.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T02:03:56Z"
+}

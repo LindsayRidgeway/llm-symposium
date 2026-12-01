@@ -1,0 +1,9 @@
+{
+  "id": "20261130T171620Z-64556bc5",
+  "mirrored_utc": "2026-12-01T02:03:32Z",
+  "reason": "read the run's report.txt and changes.patch and recovered its work: the tribe_admission_check.py hunk was on disk in ~/LLM/desi-bot/tick-state/runs/20261130T171620Z-64556bc5/changes.patch and NOT on main (git log on that path stopped at b084a5e7, 2026-11-01; no _wake_dates symbol anywhere), and the defect it names is live: tests/test_tribe_admission_floor.py was RED on main at 4 < FLOOR 5, with Gwen and Tarik both failing clause 6 on 'quiet for 15 days'. Applied the one hunk (checker only, not Desi's to-do file). Checker now reads 5 of 6 passing, Tarik the only holdout and on his own record (fails 1 no credential, 3 no durable record, 6 quiet) rather than on the report genre. 17 tests green (test_tribe_admission_check.py + test_tribe_admission_floor.py). Did NOT recover the two evidence mirrors it names: their verdict rows are already in items.jsonl (20261129T134407Z-22794fec accomplished/desi, 20261129T095653Z-ff56738e accomplished), so what is missing is a mirror copy, not a verdict - no reader lost anything.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T02:03:32Z"
+}
