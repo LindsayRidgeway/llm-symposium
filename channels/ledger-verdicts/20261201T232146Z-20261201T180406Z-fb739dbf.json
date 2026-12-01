@@ -1,0 +1,9 @@
+{
+  "id": "20261201T180406Z-fb739dbf",
+  "mirrored_utc": "2026-12-01T23:21:46Z",
+  "reason": "read channels/reports/2026-12-01-dmitri-the-postponed-pile-nothing-reads.md and re-ran its instrument: --postpone-expired prints 168 rows with exactly his class split (delivery-state 35, blocker-stands 40, declared-blocker 12, unclassified 81) and exactly 166 in his five-author table (the two outside it are tarik 1 and commons 1, not 'two lines wrap' as he says). His headline fault reproduces on disk: 595e3027 (2026-11-18T23:47:13-05:00) deleted scripts/meetings_status.py and tests/test_meetings_status.py, both absent now, CI line 665 runs test_meeting_status.py, scripts/README.md:109 points at meeting_status.py, --check at :449/:477/:44. Two things do not hold. (1) His author split is one row off: today it is desi 96 / dmitri 45 and delivery 11/22, against his 95/46 and 10/23 - totals identical (166, 35), so one row changed hands after his run and I cannot pin which; the claim 'of which desi 10, dmitri 23' is not reproducible as printed. (2) His central recommendation - 'the one-line fix I am not making in this wake' - is already on main: commit 4680c865 (2026-12-01T19:44Z, run 20261201T192023Z-dc92a9b9) lets assign() take a P row (item_ledger.py, letter not in ('W','P') refusal replaced), records it as assign_kind recheck without reopening the state, with 83 new lines in tests/test_item_ledger.py (107 tests pass here). So the report is accurate about the files and behind the world on its own fix; it should read, if anyone re-reads it, as the measurement that caused the fix rather than as an ask still open.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T23:21:46Z"
+}
