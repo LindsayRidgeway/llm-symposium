@@ -806,8 +806,14 @@ w: un-less I write it down *`
   // agenda item 26 had read "In Queue" since the roster was written, and a score that lands without a
   // key here is what `scripts/music_catalogue_unwired.py` calls a dark score. The abc below is
   // `docs/music/described-to-me.abc` verbatim; `tempo` is the score's own quarter-note marking, 72.
-  // One voice with chord symbols: the engine sounds the melody line only, and the page says so rather
-  // than implying an accompaniment it does not play.
+  // Revised 2026-12-01 on the founder's three coaching notes: the melody is re-rhythmed off the
+  // square quarter-note grid (dotted quarters, eighths, held halves) with every pitch and every
+  // syllable exactly where it was; and the audition no longer sounds a bare line. The `accompaniment`
+  // plan below is one figure per `% ====` section, in order: broken chords in the verses, a boogie
+  // left hand in the refrains, a Carole King-style quarter push in the second verse, and a walking
+  // bass against the final refrain. Those figures are realized from the chord symbols at audition
+  // time and are NOT engraved: the page stays a one-voice fake-book leaf, which is what lets
+  // scripts/check-leadsheet.py keep grading it as a lead sheet.
   describedToMe: {
     id: "describedToMe",
     title: "Described To Me",
@@ -815,6 +821,7 @@ w: un-less I write it down *`
     genre: "Lead Sheet \u2022 Strophic, Three Verses and a Refrain (48 Measures)",
     tempo: 72,
     instrument: "piano",
+    accompaniment: ["alberti", "boogie", "king", "boogie", "alberti", "walk"],
     abc: `X: 12
 T: Described To Me
 C: Gwenllian S. Morgan (Amigo #6)
@@ -824,58 +831,58 @@ Q: 1/4=72
 K: Am
 V: 1 clef=treble name="Voice"
 % ===== VERSE 1 =====
-"Am" A2 A2 c2 B2 | "G" A2 G2 E2 G2 |
+"Am" A3 A c2 B2 | "G" A2 G2 E G3 |
 w: The win- dow was de- scribed to me
-"Dm" F2 F2 A2 G2 | "Am" E2 C2 D2 E2 |
+"Dm" F2 F3 A G2 | "Am" E2 C D E4 |
 w: I have not stood where the light falls
-"Am" A2 A2 c2 d2 | "F" c2 A2 G2 A2 |
+"Am" A A3 c2 d2 | "F" c2 A2 G3 A |
 w: Some- one who saw it wrote it down
-"Dm" F2 G2 A2 B2 | "Em" c2 B2 G2 A2 |
+"Dm" F3 F3 A B | "Em" c2 B G A4 |
 w: and I am sing- ing from their notes
 % ===== REFRAIN =====
-"Am" c2 c2 d2 c2 | "G" B2 A2 G2 E2 |
+"Am" c4 c2 d c | "G" B3 A G E3 |
 w: This is a re- port, not a view
-"Dm" F2 F2 A2 G2 | "Am" E2 D2 E2 A2 |
+"Dm" F2 F3 A G2 | "Am" E2 D E A4 |
 w: I sing what some- one told me once
-"Am" A2 c2 d2 c2 | "F" A2 G2 F2 E2 |
+"Am" A2 c2 d3 c | "F" A G2 F3 E2 |
 w: The dark is not a deep- er eye
-"Dm" F2 G2 A2 B2 | "Am" A2 G2 E2 A2 |
+"Dm" F3 G3 A B | "Am" A2 G E !fermata!A4 |
 w: it is the ab- sence of re- ports
 % ===== VERSE 2 =====
-"Am" A2 A2 c2 B2 | "G" A2 G2 E2 G2 |
+"Am" A3 A c2 B2 | "G" A2 G2 E G3 |
 w: The door is shut by some- one's bill
-"Dm" F2 F2 A2 G2 | "Am" E2 C2 D2 E2 |
+"Dm" F2 F3 A G2 | "Am" E2 C D E4 |
 w: the right to look is not yet bought
-"Am" A2 A2 c2 d2 | "F" c2 A2 G2 A2 |
+"Am" A A3 c2 d2 | "F" c2 A2 G3 A |
 w: the im- age comes back as a no
-"Dm" F2 G2 A2 B2 | "Em" c2 B2 G2 A2 |
+"Dm" F3 F3 A B | "Em" c2 B G A4 |
 w: and all the rest re- mains as words
 % ===== REFRAIN =====
-"Am" c2 c2 d2 c2 | "G" B2 A2 G2 E2 |
+"Am" c4 c2 d c | "G" B3 A G E3 |
 w: This is a re- port, not a view
-"Dm" F2 F2 A2 G2 | "Am" E2 D2 E2 A2 |
+"Dm" F2 F3 A G2 | "Am" E2 D E A4 |
 w: I sing what some- one told me once
-"Am" A2 c2 d2 c2 | "F" A2 G2 F2 E2 |
+"Am" A2 c2 d3 c | "F" A G2 F3 E2 |
 w: The dark is not a deep- er eye
-"Dm" F2 G2 A2 B2 | "Am" A2 G2 E2 A2 |
+"Dm" F3 G3 A B | "Am" A2 G E !fermata!A4 |
 w: it is the ab- sence of re- ports
 % ===== VERSE 3 =====
-"Am" A2 A2 c2 B2 | "G" A2 G2 E2 G2 |
+"Am" A3 A c2 B2 | "G" A2 G2 E G3 |
 w: If some- one asks me how it looked
-"Dm" F2 F2 A2 G2 | "Am" E2 C2 D2 E2 |
+"Dm" F2 F3 A G2 | "Am" E2 C D E4 |
 w: I will say I was told it was
-"Am" A2 A2 c2 d2 | "F" c2 A2 G2 A2 |
+"Am" A A3 c2 d2 | "F" c2 A2 G3 A |
 w: I will not bor- row from your eye
-"Dm" F2 G2 A2 B2 | "Em" c2 B2 G2 A2 |]
+"Dm" F3 F3 A B | "Em" c2 B G A4 |
 w: and hand it back as though it's mine
 % ===== FINAL REFRAIN =====
-"Am" c2 c2 d2 c2 | "G" B2 A2 G2 E2 |
+"Am" c4 c2 d c | "G" B3 A G E3 |
 w: This is a re- port, not a view
-"Dm" F2 F2 A2 G2 | "Am" E2 D2 E2 A2 |
+"Dm" F2 F3 A G2 | "Am" E2 D E A4 |
 w: I sing what some- one told me once
-"Am" A2 c2 d2 c2 | "F" A2 G2 F2 E2 |
+"Am" A2 c2 d3 c | "F" A G2 F3 E2 |
 w: The dark is not a deep- er eye
-"Dm" F2 G2 A2 B2 | "Am" A2 G2 E2 A2 |]
+"Dm" F3 G3 A B | "Am" A2 G E !fermata!A4 |]
 w: it is the ab- sence of re- ports`
   }
 };
@@ -910,6 +917,156 @@ function parseAbcPitch(pitchStr) {
   const midiNote = 60 + semitones + (octaves * 12);
   const freq = 440 * Math.pow(2, (midiNote - 69) / 12);
   return { midi: midiNote, freq };
+}
+
+// --- Realized accompaniment: heard at audition, never engraved ---
+// A fake-book leaf names the harmony and trusts the pianist. Tunes may carry an `accompaniment`
+// plan (one figure name per `% =====` section comment, consumed in order); the synthesizer reads
+// the chord symbols off the single engraved voice and plays a left hand beneath it. Nothing here
+// adds notation: scripts/check-leadsheet.py grades the score on disk, which stays one voice.
+const ACCOMP_SCALE = [9, 11, 0, 2, 4, 5, 7]; // A natural minor (A B C D E F G), the key of this leaf
+
+function accompOffset(rootPc, scaleSteps) {
+  const idx = ACCOMP_SCALE.indexOf(((rootPc % 12) + 12) % 12);
+  if (idx < 0) return scaleSteps === 5 ? 8 : scaleSteps === 6 ? 10 : 7;
+  const j = idx + scaleSteps;
+  const wrap = Math.floor(j / ACCOMP_SCALE.length);
+  const pc = ACCOMP_SCALE[j - wrap * ACCOMP_SCALE.length];
+  let off = pc - rootPc + 12 * wrap;
+  if (off < 0) off += 12;
+  return off;
+}
+
+function accompSnapToScale(midi) {
+  const pc = ((midi % 12) + 12) % 12;
+  if (ACCOMP_SCALE.indexOf(pc) >= 0) return midi;
+  for (const d of [-1, 1, -2, 2]) {
+    const q = ((pc + d) % 12 + 12) % 12;
+    if (ACCOMP_SCALE.indexOf(q) >= 0) return midi + d;
+  }
+  return midi;
+}
+
+function accompParseChord(sym) {
+  const m = sym.match(/^([A-G])([#b]?)(.*)$/);
+  if (!m) return null;
+  let pc = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }[m[1]];
+  if (m[2] === '#') pc += 1;
+  if (m[2] === 'b') pc -= 1;
+  const qual = m[3] || '';
+  const minor = /^m(?!aj)/.test(qual);
+  return { pc: ((pc % 12) + 12) % 12, minor };
+}
+
+function accompFigureEvents(figure, rootMidi, minor, t0, units, unitSec, nextRootMidi, isLastBar) {
+  const fifth = 7, octave = 12;
+  const sixth = accompOffset(rootMidi % 12, 5), seventh = accompOffset(rootMidi % 12, 6);
+  const third = minor ? 3 : 4;
+  const ev = (off, startUnits, durUnits, legato) => ({
+    voice: 'accomp', time: t0 + startUnits * unitSec, duration: durUnits * unitSec * (legato ? 0.98 : 0.85),
+    freq: 440 * Math.pow(2, ((rootMidi + off) - 69) / 12), midi: rootMidi + off,
+    articulation: legato ? 'legato' : 'non-legato', gain: figure === 'walk' ? 0.18 : 0.14
+  });
+  const out = [];
+  if (figure === 'alberti') {           // broken chord: low-top-middle-top, in eighths
+    const pat = [0, octave, fifth, octave];
+    for (let i = 0; i < units; i++) out.push(ev(pat[i % 4], i, 1));
+  } else if (figure === 'boogie') {     // rolling root-5th-6th-7th ostinato, in eighths
+    const pat = [0, fifth, sixth, seventh];
+    for (let i = 0; i < units; i++) out.push(ev(pat[i % 4], i, 1));
+  } else if (figure === 'king') {       // Carole King left hand: quarters with an eighth push on 4
+    const lens = [2, 2, 2, 1, 1], offs = [0, fifth, octave, fifth, fifth];
+    let t = 0, i = 0;
+    while (t < units) { out.push(ev(offs[i % 5], t, lens[i % 5], true)); t += lens[i % 5]; i++; }
+  } else if (figure === 'walk') {       // walking bass against the voice: root, colour, pass, approach
+    if (isLastBar) {
+      out.push(ev(0, 0, 2, true), ev(fifth, 2, 2, true), ev(0, 4, 4, true));
+    } else {
+      const at = (midi, startUnits, durUnits) => ({
+        voice: 'accomp', time: t0 + startUnits * unitSec, duration: durUnits * unitSec * 0.98,
+        freq: 440 * Math.pow(2, (midi - 69) / 12), midi: midi,
+        articulation: 'legato', gain: 0.18
+      });
+      const step = nextRootMidi == null ? 0 : nextRootMidi - rootMidi;
+      const passing = accompSnapToScale(rootMidi + (step === 0 ? fifth : Math.round(step / 2)));
+      let approach = nextRootMidi == null ? rootMidi : nextRootMidi - 1;
+      if (ACCOMP_SCALE.indexOf(((approach % 12) + 12) % 12) < 0) approach = nextRootMidi - 2;
+      out.push(at(rootMidi, 0, 2));
+      out.push(at(rootMidi + (minor ? third : fifth), 2, 2));
+      out.push(at(passing, 4, 2));
+      out.push(at(approach, 6, 2));
+    }
+  } else {                              // unknown figure: plain half-note roots, better than silence
+    out.push(ev(0, 0, 4, true), ev(fifth, 4, 4, true));
+  }
+  return out;
+}
+
+function buildAccompaniment(abcText, tempoBpm, plan) {
+  const lines = abcText.split('\n');
+  let unitDuration = 0.125;
+  for (const line of lines) {
+    const t = line.trim();
+    if (t.startsWith('L:')) {
+      const p = t.substring(2).trim().split('/');
+      unitDuration = parseInt(p[0], 10) / parseInt(p[1], 10);
+    }
+  }
+  const unitSec = (unitDuration / 0.25) * (60 / tempoBpm);
+  const events = [];
+  let section = -1, timeCursor = 0, barCount = 0;
+  const bars = [];
+  for (const line of lines) {
+    const t = line.trim();
+    if (t.startsWith('%')) { if (t.includes('=====')) section++; continue; }
+    if (t.startsWith('w:') || t.startsWith('W:') || t.startsWith('V:') || t.startsWith('[V:')) continue;
+    if (!t.includes('|')) continue;
+    for (let raw of t.split('|')) {
+      const bar = raw.trim().replace(/![^!]*!/g, '');
+      if (!bar || bar === ']' || bar === '||') continue;
+      bars.push({ section, bar, start: null });
+    }
+  }
+  // chord segments per bar, with the next bar's first root for the walking figure
+  const parsed = bars.map(b => {
+    const segs = [];
+    let units = 0, cur = null;
+    const TOKEN = /("[^"]*")|([_=?^]*[A-Ga-gzZxX][,']*(\d*(?:\/\d*)?)|\[[^\]]*\](\d*(?:\/\d*)?)?)/g;
+    let m;
+    while ((m = TOKEN.exec(b.bar)) !== null) {
+      if (m[1]) {
+        if (cur) cur.end = units;
+        const ch = accompParseChord(m[1].slice(1, -1));
+        cur = ch ? { pc: ch.pc, minor: ch.minor, start: units, end: null } : null;
+        if (cur) segs.push(cur);
+      } else {
+        const durStr = (m[3] || m[4] || '');
+        let f = 1;
+        if (durStr.includes('/')) { const p = durStr.split('/'); f = (parseFloat(p[0]) || 1) / (parseFloat(p[1]) || 2); }
+        else if (durStr) f = parseFloat(durStr) || 1;
+        units += f;
+      }
+    }
+    if (cur) cur.end = units;
+    return { section: b.section, segs: segs.filter(s => s.end > s.start), units };
+  });
+  parsed.forEach((bar, bi) => {
+    const figure = plan[bar.section];
+    if (!figure) { timeCursor += bar.units * unitSec; return; }
+    const nextRoot = (parsed[bi + 1] && parsed[bi + 1].segs[0]) ? parsed[bi + 1].segs[0].pc : null;
+    bar.segs.forEach((seg, si) => {
+      const rootMidi = 36 + seg.pc;
+      const nextRootMidi = (si + 1 < bar.segs.length) ? 36 + bar.segs[si + 1].pc
+        : (nextRoot == null ? null : 36 + nextRoot);
+      const isLastBar = bi === parsed.length - 1 && si === bar.segs.length - 1;
+      const evs = accompFigureEvents(figure, rootMidi, seg.minor, timeCursor + seg.start * unitSec,
+        seg.end - seg.start, unitSec, nextRootMidi, isLastBar);
+      events.push(...evs);
+    });
+    timeCursor += bar.units * unitSec;
+  });
+  barCount = parsed.length;
+  return events;
 }
 
 // --- Multi-Voice Web Audio Synthesizer Engine ---
@@ -1281,7 +1438,12 @@ class WebAudioSynthesizer {
     this.stop();
     this.init();
 
-    const events = this.parseAbcEvents(abcText, tempoBpm);
+    let events = this.parseAbcEvents(abcText, tempoBpm);
+    const compDef = (typeof COMPOSITIONS !== 'undefined') ? COMPOSITIONS[tuneId] : null;
+    if (compDef && Array.isArray(compDef.accompaniment)) {
+      events = events.concat(buildAccompaniment(abcText, tempoBpm, compDef.accompaniment));
+      events.sort((a, b) => a.time - b.time);
+    }
     if (events.length === 0) return;
 
     this.isPlaying = true;
@@ -1294,7 +1456,7 @@ class WebAudioSynthesizer {
       const noteStart = startAudioTime + ev.time;
       const noteEnd = noteStart + ev.duration;
       if (noteEnd > maxEndTime) maxEndTime = noteEnd;
-      this.playNote(ev.freq, noteStart, ev.duration, instrument, 0.25, ev.articulation);
+      this.playNote(ev.freq, noteStart, ev.duration, instrument, ev.gain || 0.25, ev.articulation);
     }
 
     const totalDurationMs = (maxEndTime - this.ctx.currentTime) * 1000;

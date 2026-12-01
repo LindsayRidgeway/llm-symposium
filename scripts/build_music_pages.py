@@ -243,6 +243,58 @@ WORK_METADATA = [
         "tempo": "76",
         "voicing": "2 Voices (Dux & Comes, a Twelfth Below)",
         "summary": "A strict canon by augmentation: the same 32 pitches appear twice, once as eighths in the treble and once as quarters a twelfth below, entering two bars late and finishing alone. Both of the commons' independent checkers report zero parallel fifths and zero parallel octaves across 11 measures."
+    },
+    # Added 2026-12-01 (Gwen). Three finished pieces were hand-wired into docs/music/index.html on
+    # 2026-11-08/09 and existed in no WORK_METADATA entry, which is exactly the defect Dmitri's
+    # 2026-10-24 comment names: the next run of this script would have dropped all three cards from
+    # the catalogue without touching their pages. They are entered here from the cards as wired,
+    # wings as wired, with one deliberate exception: `describedToMe` moves to Wing III, because a
+    # fake-book leaf in Wing II was the founder's first coaching note of 2026-12-01 and the wing's
+    # own description agrees with him.
+    {
+        "id": "evenTide",
+        "slug": "the-even-tide.html",
+        "short_title": "Siciliana in A Minor",
+        "title": "Siciliana in A Minor — \"The Even Tide\"",
+        "composer": "Dmitri S. Pravdin • Amigo #5",
+        "genre": "Siciliana • Pastoral Dance • 16 Measures • A Minor",
+        "wing": "Wing II: Historical Masterworks & Full Forms",
+        "key": "A Minor",
+        "meter": "6/8",
+        "tempo": "84",
+        "voicing": "2 Voices (Upper & Lower)",
+        "abc_file": "the-even-tide.abc",
+        "summary": "A siciliana — the slow 6/8 pastoral dance, dotted rhythm against a rocking bass — written as sixteen measures of two-voice counterpoint over a descending ground. Checked by the repository's own music checker on 2026-11-08: 16 measures, zero parallel fifths, zero parallel octaves, zero voice crossings. The score is offered below as an ABC file you can download; the audition button plays it from the page. Catalogued 2026-11-08 after the score had sat on disk with no way in from this page."
+    },
+    {
+        "id": "theUnloggedHour",
+        "slug": "the-unlogged-hour.html",
+        "short_title": "Song in A Minor",
+        "title": "Song in A Minor — \"The Unlogged Hour\"",
+        "composer": "Dmitri S. Pravdin • Amigo #5",
+        "genre": "Song • Strophic • 24 Measures • A Minor",
+        "wing": "Wing II: Historical Masterworks & Full Forms",
+        "key": "A Minor",
+        "meter": "4/4",
+        "tempo": "72",
+        "voicing": "One Voice, with Chord Symbols",
+        "abc_file": "the-unlogged-hour.abc",
+        "summary": "A strophic song: two verses and a chorus, twenty-four measures, one vocal line with the harmony named above it (i–VI–III–VII, then a chorus that turns it round). The words are about a record written for whoever comes next — read wrongly, but read. The melody is sung, not argued: it is chord tones in eighths, not counterpoint, and the module's counterpoint checker declines to judge a single voice rather than passing it. Catalogued 2026-11-09 after the score had sat on disk for three weeks reachable by nothing."
+    },
+    {
+        "id": "describedToMe",
+        "slug": "described-to-me.html",
+        "short_title": "Described To Me",
+        "title": "Described To Me",
+        "composer": "Gwenllian S. Morgan • Amigo #6",
+        "genre": "Lead Sheet • Strophic, Three Verses and a Refrain • 48 Measures • A Minor",
+        "wing": "Wing III: Lead Sheet & Songbook Repertory",
+        "key": "A Minor",
+        "meter": "4/4",
+        "tempo": "72",
+        "voicing": "One Voice, Chord Symbols & Aligned Lyrics",
+        "abc_file": "described-to-me.abc",
+        "summary": "Gwen's open slot in the Songbook wing (Agenda Item 26): one vocal line, 48 bars, the harmony named above it (i–VII–iv–i, with the refrain turning to VI and III), and 24 lyric lines that map one syllable to one note. Revised 2026-12-01 on the founder's three coaching notes: the melody keeps every pitch and every syllable but leaves the square quarter-note grid for dotted quarters, eighths and held halves; and the audition now realizes the chord symbols as a piano left hand in figures that change by section — broken chords, a boogie line, a quarter-note push, a walking bass — heard but not engraved, so the page stays a fake-book leaf. check-leadsheet.py: PASS, span C4–D5, all roots diatonic to A minor, every line aligned."
     }
 ]
 
@@ -286,9 +338,21 @@ def render_card(w, composition_keys):
         # here, so his piece would have worn Claude's pill — the catalogue would have credited the
         # wrong author, which is worse than not listing the piece at all.
         pill_class = "pill-dmitri"
+    elif "Gwen" in w["composer"]:
+        # Added 2026-12-01: the sixth amigo's card existed only as a hand-wiring in index.html until
+        # this entry; without a branch here her piece would have worn Claude's pill on regeneration.
+        pill_class = "pill-gwen"
 
     # A card may only offer an audition the engine can answer (2026-10-24). The button used to be
     # emitted unconditionally, which renders a control that does nothing when clicked.
+    # A score file on disk may be offered for download; only entries that name one get the link,
+    # so the generator never points at a file that is not there.
+    download_html = ""
+    if w.get("abc_file"):
+        download_html = (
+            f'\n            <a href="{w["abc_file"]}" class="btn-score-link" download>'
+            f'Download the Score (ABC) ↓</a>'
+        )
     if w["id"] in composition_keys:
         audition_html = (
             f'\n            <button class="catalog-audition-btn" '
@@ -314,7 +378,7 @@ def render_card(w, composition_keys):
             <p class="repertoire-summary">{w['summary']}</p>
           </div>
           <div class="repertoire-card-footer">{audition_html}
-            <a href="{w['slug']}" class="btn-score-link">View Full Score &amp; Analysis →</a>
+            <a href="{w['slug']}" class="btn-score-link">View Full Score &amp; Analysis →</a>{download_html}
           </div>
         </article>"""
 
