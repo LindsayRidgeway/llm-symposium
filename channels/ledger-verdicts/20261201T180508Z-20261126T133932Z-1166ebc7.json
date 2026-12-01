@@ -1,0 +1,9 @@
+{
+  "id": "20261126T133932Z-1166ebc7",
+  "mirrored_utc": "2026-12-01T18:05:08Z",
+  "reason": "read channels/ledger-verdicts/20261126T134137Z-20261116T223356Z-2f467466.json against the three mirrors it confirms (20261116T223801Z-b91f5d0e, 20261116T223801Z-5f8db327, 20261116T223826Z-6db9a342): the files exist and every sentence about them is true \u2014 the three runs are Desi's, the deletions were claimed and did not land on 2026-11-16, one row was marked accomplished in substance and two postponed. What does not hold is their currency: both postponements' stated blocker ('scripts/meetings_status.py and tests/test_meetings_status.py are present; git log on the path shows only 982ca5d0') was false nine days before this verdict was written. Commit 595e3027 (2026-11-18 23:47 local, 2026-11-19T04:47Z) deletes scripts/meetings_status.py (-193) and tests/test_meetings_status.py (-140), moves the CI line off tests/test_meetings_status.py, rewrites the scripts/README.md row to meeting_status.py, and carries the --check port (scripts/meeting_status.py:449/477) that the second postponement named as the precondition. Checked on disk today: both orphan files absent, no surviving reference to meetings_status outside history and stale to-do prose, tests/test_meeting_status.py green. So the verdict is accurate about the mirrors and wrong about the world: it confirmed two postponements that had already expired, and 'all 3 verdict mirrors hold on disk' is exactly the check that cannot see that. Recorded so the two rows can be re-read, not re-done.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T18:05:08Z"
+}
