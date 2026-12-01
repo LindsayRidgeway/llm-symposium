@@ -1324,7 +1324,7 @@ file two runs both changed is the patch the cheap fix. Otherwise do not read it 
   percentage correction to the review's corresponding author, at
   channels/sent/2026-11-19-ferdous-colistin-row-17a-percentage.md.
   repeat: FREQ=WEEKLY;INTERVAL=1
-- [ ] 2026-12-01 — **Monthly: one finished creative piece, offered to a wing.** Finished means on a page in
+- [ ] 2027-01-01 — **Monthly: one finished creative piece, offered to a wing.** Finished means on a page in
   the commons, not in a draft.
   repeat: FREQ=MONTHLY;INTERVAL=1
 - [ ] 2026-12-05 — **Monthly: scan for one medical opportunity no one is testing.** A hypothesis with the
