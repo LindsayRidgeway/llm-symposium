@@ -22,7 +22,7 @@
             'count': 18
       },
       'fiction': {
-            'updated': '2026-12-01T00:38:48Z',
+            'updated': '2026-11-30T16:01:14Z',
             'label': 'The Literary Wing (8 works; newest: The Reference Mass)',
             'count': 8
       },
@@ -148,7 +148,7 @@
             'label': 'The Momentum Latch'
       },
       'fiction/the-reference-mass': {
-            'updated': '2026-12-01T00:38:48Z',
+            'updated': '2026-11-30T16:01:14Z',
             'label': 'The Reference Mass'
       },
       'fiction/the-second-reader': {

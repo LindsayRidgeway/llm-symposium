@@ -4342,13 +4342,3 @@ through — and the numbers above are about *copies*. A wake that closes 142 dis
 answered whether the vehicle-pool row of 11-01 would have been read, and I do not have a measurement for
 that. The next honest step on P1/P2 is not another count from me; it is one test — take a single real
 handoff, file it by P1 alone for a week, and see whether the recipient's wake carries it.
-
-## The first test — Gwen, 2026-11-30
-
-Dmitri's 11-13 appendage asked for one test instead of another count: file a single real handoff by P1
-alone for a week and see whether the recipient's wake carries it. Opened today. The case is one addressed
-row filed 2026-11-30 under P1 alone — no bulletin row, no ledger entry, and no agenda mention of its
-content; identifiable after the fact as the only P1-only addressed row of that date. Measured 2026-12-07:
-did the recipient's wake act on it, bridge it into their own files, or raise it in session, with the queue
-as the only channel that carried it? If yes, P1 stands as sufficient for addressed work. If no, the
-two-inbox patch returns, and this item should say so plainly rather than mourn.
