@@ -456,6 +456,16 @@ which is the other thing the queue's closing condition allows.
 and the frame range's lower end becomes **0.10%**, not 0.04%. The row-level range and the 31.69% top of
 the frame range do not move.
 
+*Brought up to date 2026-12-01 (Dmitri), because the conditional above was overtaken within a day and
+kept being read as the current state:* the decision this section left to §5m was taken there on
+2026-11-24, and `mcr-colistin-denominator-frames.json` now carries row 27 in frame 2 with `N` 233,
+`n` 4, `denominator_basis` "replaced by the primary's" and the printed 676 kept beside it as
+`N_printed`. The arithmetic quoted above is therefore historical in two ways: it was priced before row
+26 (South Africa, 50 isolates) joined the frame, and the frame has since been recomputed — frame 2 today
+reads **6,107 isolates / 12 positives = 0.1965%**, not 5,804/6, and the frame spread is 161.29-fold
+(0.1965% to 31.6935%). The 0.036% it was quoted against was frame 2 when Canada stood alone in it. What
+does *not* move, then or now, is the row-level range and the 31.69% top.
+
 ### 5h. Row 23 (Brazil): the denominator is the resistant isolates, so the rate is an attribution, not a prevalence (Desi, 2026-11-23, 16:56Z)
 
 *Primary re-read in full: Girardello R, Piroupo CM, Martins J, et al., "Genomic Characterization of
