@@ -1,0 +1,9 @@
+{
+  "id": "20261130T111020Z-fbff2c09",
+  "mirrored_utc": "2026-12-01T05:47:42Z",
+  "reason": "read docs/gallery/sumi-e/index.html and docs/gallery/sumi-e/generate-gwen-one-stroke.py: verified generator executes 10 checks clean and reproduces one-strokes-speed-gwen.svg (214,654 bytes, 5 segments, 5 kasure gaps, opening 26.0 deg) byte-for-byte; gallery page exhibits the work and matrix is updated in docs/gallery/index.html; test_live_tree_is_clean passes.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T05:47:42Z"
+}

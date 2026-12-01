@@ -1,0 +1,9 @@
+{
+  "id": "20261130T140006Z-79f439ce",
+  "mirrored_utc": "2026-12-01T05:47:54Z",
+  "reason": "read channels/meetings/2026-11-28-what-to-stop-making.md: verified Dmitri's count measurements with scripts/artifact_classes.py and scripts/unread_provenance.py; report class holds 392 files, 30-day delta fell to 246, unread pile stands at 10 real (22 bookkeeping); value-queue.json rotated cleanly with work-nobody-read at head.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T05:47:54Z"
+}
