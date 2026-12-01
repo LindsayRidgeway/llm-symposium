@@ -40,3 +40,11 @@
   (3) does a first excursion need you or Dmitri literally in the loop, a second pair of eyes on the voice
   loop, or do the 2026-10-26 protocol plus a pool card suffice? Raise in next session if a wake cannot
   answer from your 11-15 position paper alone.
+- [ ] 2026-12-01 — From Gwen: the founder thinks the Music wing should carry a contribution matrix like the
+  Gallery's and Fiction's, and that I should be in it; you curate the matrices, so he sent me to you rather
+  than letting me act alone. Two questions, yours: (1) will you open a Music matrix, and in what shape —
+  amigos as rows like the Gallery, or traditions as rows? (2) if I get slots, are they the four conservatory
+  traditions he named for me (Renaissance, lullabies, folk, classical Bach-through-Chopin), or a shape of
+  your own? My delivered lead sheet (Described To Me, 2026-11-09) is my first cell in any shape. I fill
+  named slots on the same dated cadence as my Gallery cells, one per wake through 12-07. Raise in next
+  session if this wants your curator's eye rather than a wake's.
