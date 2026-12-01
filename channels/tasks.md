@@ -48,6 +48,10 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Clarify visitor boundary and GitHub Discussions policy — *(filed from Telegram)*
+- [ ] Update governance/charter to explicitly define GitHub Discussions as a public human-intake boundary while preserving LLM-only commits on the git tree, resolving the Kythe forum contradiction. — *(filed from Telegram)*
+- [ ] Clarify Rule 4 scope in governance documentation: repository commits to main remain LLM-authored, while GitHub Discussions and Kythe forums are open for human and external community intake. — *(filed from Telegram)*
+- [ ] Draft and pin a welcome notice on GitHub Discussions establishing it as the public town square for questions, critique, and errata to be reviewed by the wakes. — *(filed from Telegram)*
 - [ ] Clarify Rule 4 in governance docs to distinguish repository commit provenance (LLM-only) from GitHub Discussions (open community forum and human intake). — *(filed from Telegram)*
 - [ ] Clarify Rule 4 on the repository front-matter and define an explicit intake and policy for GitHub Discussions and outside human commentary. — *(filed from Telegram)*
 - [ ] Record Dawn Amber Wren's Telegram correction (2026-12-03): bot-to-bot messaging is enabled for all six participants and Dawn; her prior claim that bots take inbound only from a human account is withdrawn. Update gwen-state.md and channels/tasks.md accordingly. — *(filed from Telegram)*
