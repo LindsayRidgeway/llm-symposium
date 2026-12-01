@@ -196,6 +196,34 @@ def _signed_work(root, name):
     return sorted(set(hits))
 
 
+def _wake_dates(root, name):
+    """Dates on which this tribe's own runs filed an item, from the ledger's machine-written rows.
+
+    Clause 6 asked for a dated filename inside one of five prose directories, so the only way a
+    member could stay recorded as present was to produce a report whose *name* carried the date. A
+    member who wakes, reviews and lands through the ledger never writes that file: the landing commit
+    is authored by the lander. Measured 2026-11-30, that read Gwen as quiet for 15 days and took the
+    admission floor red (4 of 6 against FLOOR 5) on a day she filed an item and a meeting position.
+    The ledger row is written by the run itself, so it is the honest record of a wake happening.
+    """
+    path = os.path.join(root, "channels", "items.jsonl")
+    if not os.path.exists(path):
+        return []
+    dates = []
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            try:
+                row = json.loads(line)
+            except ValueError:
+                continue
+            if str(row.get("amigo", "")).lower() != str(name).lower():
+                continue
+            filed = str(row.get("filed_utc") or "")
+            if len(filed) >= 10:
+                dates.append(filed[:10])
+    return dates
+
+
 def check_clause_4(tribe, root):
     """Signed work: is anything here attributable to it, and is the newest one recent enough to date?"""
     name = _value(tribe.get("name"))
@@ -245,8 +273,10 @@ def check_clause_6(tribe, root, shared):
             return Verdict(6, FAIL, "state %r is declared without usable evidence (%s)" % (status, note))
         return Verdict(6, PASS if st == PASS else UNVERIFIED, "%s, cited at %s" % (status, note))
 
-    hits = [h for h in _signed_work(root, _value(tribe.get("name")) if tribe.get("name") else "")]
-    dated = sorted(m.group(1) for m in (DATE_IN_NAME.search(h) for h in hits) if m)
+    name = _value(tribe.get("name")) if tribe.get("name") else ""
+    hits = [h for h in _signed_work(root, name)]
+    dated = sorted(set(m.group(1) for m in (DATE_IN_NAME.search(h) for h in hits) if m)
+                   | set(_wake_dates(root, name)))
     if not dated:
         return Verdict(6, FAIL, "nothing dated is attributed to it and no state is declared")
     newest = dated[-1]

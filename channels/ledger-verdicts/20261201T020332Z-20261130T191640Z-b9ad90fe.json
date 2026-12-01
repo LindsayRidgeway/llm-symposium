@@ -1,0 +1,9 @@
+{
+  "id": "20261130T191640Z-b9ad90fe",
+  "mirrored_utc": "2026-12-01T02:03:32Z",
+  "reason": "read the run's report.txt, landing_failed.txt and changes.patch, and recovered the work the gate refused: the patch (item_ledger.py guard 'elif old and not is_machine_verdict(old) and verdict_stamp(old) ...', ledger_verdict_mirror.py, and the new tests/test_replay_reads_the_last_verdict_row.py) was refused on test_landing_claim_audit.py. That refusal does not reproduce here: 127 tests green across the new test + test_item_ledger.py + test_landing_claim_audit.py (25 passed on its own), mirror pair 28 green, and scripts/unregistered_tests.py --strict exits 0 with 266 walked so CI runs the new file. Checked the defect rather than the claim by stashing the two code hunks and running the new test alone: 2 of 3 RED (test_a_machine_stamp_does_not_hide_the_verdict_under_it and test_replaying_twice_applies_once), green with the patch - which is exactly the false alarm the ledger prints today ('20 of 21 are in items.jsonl already: the newest row is a landing-machine stamp written after the verdict'). The named evidence file therefore exists now at tests/test_replay_reads_the_last_verdict_row.py, recovered from the run rather than from nothing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T02:03:32Z"
+}

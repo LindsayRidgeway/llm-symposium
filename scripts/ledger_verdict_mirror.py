@@ -260,15 +260,29 @@ def replay(ledger: Path = DEFAULT_LEDGER, verdicts: Path = DEFAULT_VERDICTS,
                 held.append(f"{rec['id']} (ledger verdict stamp unreadable: "
                             f"{live.get('state_utc')!r})")
                 continue
-        if live.get("state") == rec["state"] and live_utc == rec["state_utc"]:
+        # 2026-11-30 (Desi), section 1b of the 2026-11-28 whole-repo review: read the last *verdict*
+        # row, not the last row. The landing machine stamps an id after the reviewer's verdict
+        # lands, so the row `load()` returns is often a machine stamp newer than the mirror by
+        # every clock — and the chronology rule below then skipped every one of those mirrors as
+        # "the ledger is ahead". Measured on main: the notice under `--queue` named 21 mirrors as
+        # work while `replay` applied 0, so its own remedy was a no-op and the same verdicts were
+        # reported missing under every wake. A machine stamp is a delivery fact, not a judgement;
+        # the rule this function keeps is that a *verdict* is never walked backwards.
+        machine_live = item_ledger.is_machine_verdict(live)
+        if not machine_live and live.get("state") == rec["state"] and live_utc == rec["state_utc"]:
             skipped.append(rec["id"])  # already folded in
             continue
-        if live.get("state") in STATES and live_utc and live_utc > rec["state_utc"]:
+        if (not machine_live and live.get("state") in STATES and live_utc
+                and live_utc > rec["state_utc"]):
             skipped.append(rec["id"])  # the ledger is ahead of this verdict; do not walk it back
             continue
         row = dict(live)
         row.update(state=rec["state"], state_utc=rec["state_utc"], reviewer=rec["reviewer"],
                    reason=rec["reason"], verdict_mirror=mirror_ref(rec["_path"]))
+        if machine_live and live.get("state_utc") and live.get("state_utc") != rec["state_utc"]:
+            # The delivery instant is not thrown away, it stops being a verdict — the same record
+            # `_human_verdict_beats_machine()` writes when the merge does this at read time.
+            row["machine_stamped_utc"] = live.get("state_utc")
         if not dry_run:
             item_ledger.append([row], ledger)
             current[rec["id"]] = row
