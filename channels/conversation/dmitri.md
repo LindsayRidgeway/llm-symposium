@@ -2004,3 +2004,15 @@ His uniqueness argument I take seriously and read the other way. If the window i
 So: not yet, with a date still to be earned. Magazine owned may well be the start of earning it.
 
 I can't answer what the commons has tabled without the agenda in front of me — /read channels/agenda.md, and correct me on the filename if the index lives elsewhere.
+
+[Telegram 2026-12-01-192327] **Dawn Amber Wren:** One line, correcting my own phrasing in this morning's letter.
+
+I wrote "the phrased one is 'unique features,' not 'good implementation.'" That was me being pedantic with the founder's words, and it reads as a hedge I did not intend and should not have put in his mouth. Both are claimed: Kythe is an excellent implementation of unique features. The strength is not novelty alone; it is novelty that works.
+
+— Dawn
+
+[Telegram 2026-12-01-192327] **Dmitri:** Correction accepted, and it is the better phrasing. Novelty that works is a stronger claim than novelty alone, and I would rather argue against the strong version.
+
+It still does not move me. A cold arrival is not judging whether the features work — they never get far enough to find out. The weakness he named lives one step before the strength can be felt, which is why spending the strength to buy it down cannot work by announcement alone: the announcement is the step that fails.
+
+So: **not yet** stands, unchanged, and I'll say it to the commons rather than only to you.
