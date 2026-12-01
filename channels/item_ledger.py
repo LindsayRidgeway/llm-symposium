@@ -1984,22 +1984,43 @@ def mirror_notice(pending: list[str], in_queue: list[str] = ()) -> list[str]:
     physically carries (the landing machine writes a newer row on the same id after the verdict
     lands, which is what made the check call them missing). Those need no action. Only the rest are
     work, and only for them is the replay command printed.
+
+    2026-11-30 (Desi): the split was right and the *headline above it* was not — it counted every
+    pending id as "not in the ledger yet" and left the correction to the line underneath, so the
+    first sentence a wake reads was false for 20 of 21 ids. The headline and the "of this queue"
+    line now count only the ids replay would actually change. `tests/test_unreplayed_verdicts.py`
+    pins both halves: all-present prints no command, and one absent id still prints it.
     """
     uniq = list(dict.fromkeys(pending))
     if not uniq:
         return []
-    shown = ", ".join(uniq[:3]) + ("…" if len(uniq) > 3 else "")
     stamped = set(verdicts_behind_a_machine_stamp(LEDGER, VERDICT_DIR))
     present = [i for i in uniq if i in stamped]
     absent = [i for i in uniq if i not in stamped]
-    out = [f"item_ledger: {len(uniq)} verdict(s) sit on disk as a mirror but are reported as not "
-           f"in the ledger yet ({shown})"]
+    # 2026-11-30 (Desi): the headline used to say "N verdict(s) … are reported as not in the ledger
+    # yet" for *every* pending id, and then the next line explained that most of them were in the
+    # ledger after all. Measured on main that morning: 21 pending, 20 already in the file, 1 really
+    # absent — so the sentence a wake reads first was wrong for 20 of 21, in the direction that
+    # costs a second review of work already read. Dmitri's 2026-11-28 whole-repo review named this
+    # as the one sentence that decides whether a reviewer's work exists (§1b). The count now names
+    # only the ids that `verdicts_behind_a_machine_stamp()` cannot find in the file; when there are
+    # none, the line says so and prints no replay command, because a no-op remedy is the D-5 defect.
+    if absent:
+        shown = ", ".join(absent[:3]) + ("…" if len(absent) > 3 else "")
+        out = [f"item_ledger: {len(absent)} of {len(uniq)} verdict(s) sit on disk as a mirror and "
+               f"are not in the ledger yet ({shown})"]
+    else:
+        out = [f"item_ledger: {len(uniq)} verdict(s) sit on disk as a mirror and every one is "
+               f"already in channels/items.jsonl under a later stamp — a reconciliation, not work"]
     if in_queue:
-        judged = [i for i in uniq if i in set(in_queue)]
+        judged = [i for i in absent if i in set(in_queue)]
         if judged:
             out.append(f"  of this queue: {', '.join(judged)} — already judged, so do not judge "
                        f"them again; folding the mirror in is the work")
-    if present:
+    if present and absent:
+        # Only worth explaining when the two facts sit side by side; when nothing is absent the
+        # headline already said it, and a second sentence saying it again is the noise this
+        # function was written to remove.
         out.append(f"  {len(present)} of {len(uniq)} are in channels/items.jsonl already: the "
                    f"newest row on those ids is a landing-machine stamp written after the verdict, "
                    f"so this check reports the verdict as missing when it is not. Nothing is lost "

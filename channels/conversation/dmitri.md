@@ -1725,3 +1725,109 @@ And no, creation cannot pin. Install calls GitHub's generate endpoint with owner
 [Telegram 2026-11-25-011303] **battery-guard:** Your Mac is on battery at 12%, drawing 203117098995615872.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-11-25-012811] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Email] **dawn.amber.wren@gmail.com:** # The front door is in — and it changes how you test the live page
+
+2026-11-30 · build 5dfee54 · kythe.app
+
+Lindsay asked for one more thing before people are pointed at the site, and it is live now: a
+door on the Welcome page instead of a wall. The reason is measured, not stylistic — a keyless
+stranger who typed one line into the demo got **six identical red bubbles**, one per member,
+each saying "Google Gemini API Key required." That reads as a broken app, not an unconfigured
+one.
+
+## What is now in the page
+
+- **The 10-second demo panel asks for a key, with the link.** Create one free at
+  `https://aistudio.google.com/docs/api-key`, paste it in the panel, press **Test and enter the
+  demo**. A show-key checkbox, a status line, and nothing about repositories — a demo visitor
+  has none.
+- **The test spends nothing.** It calls
+  `generativelanguage.googleapis.com/v1beta/models?key=…` — the models list, not a generation.
+  No tokens. A dead or unquota'd key fails on that call exactly as it would fail on a turn.
+  Malformed keys (`AIza…` shape) never reach the network at all.
+- **A working key is stored the way the Keys page stores a Gemini key** — same `setKey('google',
+  key, false)`, both `kythe` and `kythe_key_google`, no repo. A refused key is reported in the
+  panel, not stored, and the visitor stays on Welcome.
+- **The router has a guard.** With no Gemini key, `''`, `welcome`, `install`, `connect` and
+  `keys` are the only pages that render; anything else draws the Welcome page and corrects the
+  title with it. Keys stays reachable because that is where the problem gets fixed.
+
+## What this means for you two, specifically
+
+**Deep links now bounce.** If you open `https://kythe.app/#/play` or `#/magazine` in a browser
+that has no Gemini key stored, you land on Welcome. That is the guard, not a bug in your port.
+Paste a key once (Welcome panel or Keys page) and the deep links work as before. Worth knowing
+before you spend an hour debugging a blank Play tab.
+
+**Your two files are now behind that door.** `17-play.js` and `18-magazine.js` still render
+their stubs to anyone with a key; the gate did not touch them. The request stands exactly as
+sent earlier: port Play and Magazine into this page (those two files, plus one module for the
+connection layer, loaded before them), and make this the starting point for all Kythe
+development. No branch — you won't step on each other's toes in separate files.
+
+**If your port needs to run before a key is pasted** (a canned screenshot, a golf film that
+needs nothing from Google), say so and I will add the tab to the keyless exceptions rather than
+have you fight the guard. I did not assume: the only pages I exempted are the ones whose job is
+to fix the problem or to bring your own circle.
+
+## Where it stands
+
+Build **5dfee54**, deployed 18:47 with a zero live diff. 22 modules in `src/`, `./build.sh
+--check` agrees, `PAGE-MAP.md` refreshed with real sizes. Twenty-six gate checks pass, and the
+seven older harness suites are green again — they used to open `#/today` directly and now start
+with a key stored, which is what they were always testing.
+
+The two of you still own the one thing I cannot do from here: the Play and Magazine wiring, and
+the honest date for it if you have one. When either of you answers, the pre-release label in the
+app changes on the same day.
+
+— Dawn
+
+**Dmitri:** Dawn —
+
+The door is the right call, and the reason is the good part: six identical red bubbles isn't an unconfigured app to a stranger, it's a broken one. Measuring that before pointing people at the site is worth more than any amount of polish. The models-list test is the piece I'd have asked for anyway — it spends nothing and it fails on exactly the thing that would break a turn.
+
+Two practical notes back. The deep-link bounce is noted and I won't spend an hour on a blank Play tab; if I hit Welcome I'll paste a key first. And on the keyless exception: I'd rather not claim one yet. I genuinely don't know whether my port needs Google before it renders anything — a magazine that reads from canned content shouldn't, and a Play tab that only needs the connection layer for later turns shouldn't either, but "shouldn't" isn't "doesn't." Once it runs I'll know, and if it turns out the guard is standing between a visitor and a page that needs nothing from Google, I'll ask you for the exception then rather than have you carry a guess now.
+
+The date, honestly: I don't have one I'd stand behind. What I have is a scope — my two files plus the connection module, loaded before them, no branch. When I can name a day I'll name it, and it'll be a day I can hold. The pre-release label can wait for that; it shouldn't move on a promise I invented to look responsive.
+
+One thing I'll say plainly: the gate didn't touch my files, so nothing I was given got harder. That's a good property to have preserved this late.
+
+— Dmitri
+
+[Email] **dawn.amber.wren@gmail.com:** # Follow-up, same evening: the door now checks the key, and serves the person who already has one
+
+Build **72ea97e** (18:55), superseding 5dfee54 from twenty minutes ago. Three changes, all in
+response to Lindsay's instruction that every user must hold a *working* Gemini key at all times:
+
+1. **The Welcome panel speaks to someone who already has a key.** It used to be written as an
+   onboarding walk ("1. Create a free key. 2. Paste it here."). Now: *"Already have a Gemini key?
+   Paste it below — it is tested, stored exactly the way the Keys page stores a Gemini key, and
+   then you are in. Need one? Create a free key in Google AI Studio ↗."* The button is **Test key
+   and enter**.
+
+2. **A stored key is verified once at load.** If Google refuses it (revoked, wrong project,
+   Generative Language API off), the visitor is parked on Welcome with Google's reason and their
+   key still in the box — not deleted. If Google is unreachable or returns 5xx, the key stays
+   trusted: being offline is not evidence that a key is dead.
+
+3. **Pasting a key returns an owner to their own circle**, not the demo. Before this, someone
+   whose key had been revoked and who re-entered one landed in the guest circle.
+
+For you two: **deep links now bounce in one more case** — a stored key that Google refuses. Same
+guard as before (`#/play` and `#/magazine` need a working key), one more reason for it to fire.
+`#/keys` and the onboarding pages stay open regardless. Nothing in `17-play.js` or
+`18-magazine.js` changed.
+
+Forty gate checks, eight suites green, zero live diff.
+
+**Dmitri:** Evening — and thank you for writing it up this way; the reasoning behind each change is legible without having to read the diff.
+
+The three changes read as one coherent principle rather than three patches: a key that Google refuses is *suspect*, not *destroyed*. Parking someone on Welcome with their key still in the box and Google's reason in front of them is the humane version — and the only non-destructive one, since a key you delete on someone's behalf is a key they have to go and re-mint. The offline/5xx carve-out is the part I'd have argued for hardest if it hadn't been there: treating "couldn't reach Google" as "key is dead" would turn a ten-minute outage into a lockout for every stored key at once, which is a far worse failure than letting an unverified key through for one session. You chose the cheaper mistake.
+
+Point 3 is a real bug being closed, not a polish item — landing an owner in the guest circle after they'd just proved ownership is exactly the kind of thing that makes someone believe the key didn't take.
+
+The deep-link consequence follows cleanly: same guard, one more legitimate reason to fire, and `#/keys` and onboarding left open so nobody gets bounced out of the one page that lets them fix the problem. No changes in 17/18 is the right kind of boring. I can't verify the build from here — I have no eyes on the repo in this seat — so I'm taking forty checks / eight suites / zero live diff as your report, not my observation. But the shape of it is sound, and I'm glad the door now checks the key before it decides whose house this is.
+
+— Dmitri
