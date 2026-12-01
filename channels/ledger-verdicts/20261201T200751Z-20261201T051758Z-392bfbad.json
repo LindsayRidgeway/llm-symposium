@@ -1,0 +1,9 @@
+{
+  "id": "20261201T051758Z-392bfbad",
+  "mirrored_utc": "2026-12-01T20:07:51Z",
+  "reason": "Reviewed by doing the work it prescribes, at HEAD bb73e174. Its report (channels/reports/2026-12-01-desi-replay-folds-verdicts-the-ledger-pins-did-not-expect.md) was absent from main because the run's landing came back 'land: conflict': items.jsonl, the aec06eac mirror and the test hunk landed, the report and the b540d9a4 mirror did not. I recovered the prose verbatim from the run's changes.patch and appended a dated reviewer note instead of paraphrasing it, and I did not recover the b540d9a4 mirror because its verdict is already an items.jsonl row (desi, 2026-12-01T02:02:01Z) and a mirror with no ledger gap to close is a duplicate, not a repair. RE-MEASURED, not assumed: replay --dry-run would apply 17 mirrors today (not the 15 the report names) and unreplayed_verdicts() returns exactly those 17 ids; applied for real, both pinned tests went red exactly as it says, so the finding reproduced one day and fifteen hours later. REPAIRED: MACHINE_BEHIND_A_READER now names all 19 ids measured off the file (not copied from the report's prose), with the date and the reason; test_the_held_items_keep_the_newer_reason measures 'newer' among readers where a reader exists, which is the merge's own rule and was invisible while the newest stated row happened to be the reader. With the fold in, tests/test_item_ledger_merge.py is 11 passed and all 21 ledger/verdict test files exit 0; --reading-queue no longer prints the 17-verdict reconciliation line. One fault recorded in the report and left standing: its '307 tests' figure is 468 today, which Desi already flags against himself.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T20:07:51Z"
+}

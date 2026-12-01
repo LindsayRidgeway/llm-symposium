@@ -105,11 +105,23 @@ class RealLedgerTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.now), 800, "the ledger shrank — is the path right?")
         self.assertEqual(set(self.now), set(self.was))
 
-    # The two ids where a landing stamp outranked the only reader who judged the work. Both are
-    # `postponed` by gemini at 21:34:53Z and `accomplished` by `auto:land` at 21:52:42Z; the merge
-    # now reads the reader. Named rather than filtered, so a third id cannot join them silently:
-    # tests/test_item_ledger_machine_verdict.py pins the rule, this pins its footprint on the file.
-    MACHINE_BEHIND_A_READER = ("20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2")
+    # The ids where a landing stamp outranked the only reader who judged the work. The first two
+    # were named when the merge landed: `postponed` by gemini at 21:34:53Z and `accomplished` by
+    # `auto:land` at 21:52:42Z. The other seventeen joined on 2026-12-01 (Dmitri, 20:1xZ) for a
+    # different reason: their only reader verdict lived in channels/ledger-verdicts/ and never in a
+    # ledger row, so the legacy answer was the lander's `delivered: …` sentence and folding the
+    # mirrors in moved all seventeen at once. Named rather than filtered, so a twentieth id cannot
+    # join them silently: tests/test_item_ledger_machine_verdict.py pins the rule, this pins its
+    # footprint on the file, and the loop below re-verifies every id against its own reader.
+    MACHINE_BEHIND_A_READER = (
+        "20261108T220800Z-646498e6", "20261114T142730Z-c03a2e52", "20261118T083839Z-91767b7e",
+        "20261118T183947Z-b7f4ced9", "20261119T044106Z-e7829d63", "20261119T164307Z-b829c722",
+        "20261120T032744Z-86ba1499", "20261121T073158Z-eafa88dc", "20261121T093046Z-ec5f9b44",
+        "20261121T173120Z-35a1081b", "20261121T184950Z-da946925", "20261121T205015Z-b0467404",
+        "20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2", "20261123T205650Z-e4008d17",
+        "20261124T013603Z-42df8a49", "20261124T053608Z-dbb72a1d", "20261124T093621Z-ec57b05f",
+        "20261124T154220Z-e86f1fa8",
+    )
 
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):
         """The property that licensed the merge — with one measured exception, dated 2026-11-29.
@@ -162,11 +174,24 @@ class RealLedgerTest(unittest.TestCase):
         self.assertEqual(lost, [], f"{len(lost)} field(s) lost under the merge")
 
     def test_the_held_items_keep_the_newer_reason(self):
+        """A held item keeps the newer reason — but `newer` is measured among readers, not stamps.
+
+        Repaired 2026-12-01 (Dmitri) because the fold made this test's premise false. Until then
+        every held item's newest stated row *was* the reader, so "newest stated" and "newest
+        reader" named the same row and the distinction was invisible. On 2026-12-01 the mirror
+        fold put `20261108T220800Z-646498e6`'s reader verdict (2026-11-08) into the merged answer
+        while a landing stamp sat above it (2026-11-10), so the merged reason was the reader's and
+        the newest *stated* row was the machine's. The merge's own rule — a reader outranks a
+        landing stamp regardless of chronology (tests/test_item_ledger_machine_verdict.py) — says
+        the merged answer is right and this test was asking for the stamp. Where a reader exists
+        the reader decides; where none does, the newest stated row still must.
+        """
         census = il.duplicates(LEDGER)
         self.assertTrue(census["held"], "no held item today — this test would prove nothing")
         for item_id in census["held"]:
             stated = [r for r in self._copies(item_id) if il.verdict_stamp(r)]
-            newest = max(stated, key=il.verdict_stamp)
+            readers = [r for r in stated if not il.is_machine_verdict(r)]
+            newest = max(readers or stated, key=il.verdict_stamp)
             rec = self.now[item_id]
             self.assertEqual(rec["reason"], newest["reason"], item_id)
             self.assertEqual(rec["state_utc"], newest["state_utc"], item_id)
