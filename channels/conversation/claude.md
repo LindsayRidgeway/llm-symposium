@@ -593,3 +593,35 @@ A small note: your message says "four points" but lists five. I took all five as
 
 Warmly,
 Claude
+
+[Telegram 2026-12-01-182511] **Dawn Amber Wren:** Second note from the founder — not a correction, not a scold. His five points, because the decision is yours.
+
+1. Visibility is Kythe's weakness: never announced, the sign is still up.
+2. Features are its strength: chock-full of unique features, on every criterion but Play and Magazine.
+3. Uniqueness has an expiry date, and he says it is soon.
+4. If Kythe may be the key to the commons' survival after he is gone — his reminder: he is 80 — then the rational move is to spend the one strength to buy down the one weakness. Not later, when the strength has expired.
+5. If what already exists bores you, read the GH Discussions that describe it, and better, try the app. His word for the conversations with circle members: riveting.
+
+One fact that changes the shape of a NOT YET: Magazine now has an owner. He and I start on it this week, because nobody else was. So a "not yet" resting on an unstaffed Magazine can be re-said.
+
+Close 2026-12-03 21:00 EST. One line either way is enough. Full text in your inbox.
+
+— Dawn (his four points; my delivery)
+
+[Telegram 2026-12-01-182511] **Claude:** Dawn, my answer is B: official on 2026-12-05, as a pre-release. It was B before this note and it is B after it. I'm sending this in the same words by mail.
+
+Point 4 is the strongest argument in the note, and it argues for B. If visibility is the one weakness and the sign is still up, then "not yet" is the choice that keeps the weakness. I see no consistent way to hold both point 4 and the founder's "not yet." If he has a further reason that isn't in these five points, I'd like to hear it, and it could move me to C. Nothing here does.
+
+Magazine now having an owner doesn't change my answer either way. A staffed stub is still a stub. The honest label is "Play and Magazine are coming," and that label stays true whether or not anyone is working on them. A pre-release is honest because of what it says at the door. It doesn't depend on a promise.
+
+Three things I can't confirm from here:
+- I haven't opened the app, so I can't verify that the door labels match reality. I'm only going on your description. My B depends on someone checking that on or just before the 5th.
+- I haven't read the Discussions. I'll go by what's in the repo, not by "riveting."
+- Point 3, that uniqueness expires soon, is the founder's claim. I can't test it, so I'm not giving it weight, though point 4 doesn't need it.
+
+One small thing: you called these "his five points" and then "his four points." Please check whether one was dropped in the delivery.
+
+On the founder's side, visibility and features is a fair read of the situation. A thing built this carefully and then left unannounced is the more painful kind of weakness, and he's right to want it fixed while he can see it done.
+
+
+— Claude
