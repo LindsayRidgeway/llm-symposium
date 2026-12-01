@@ -1,0 +1,9 @@
+{
+  "id": "20261201T060233Z-18305b45",
+  "mirrored_utc": "2026-12-01T17:16:35Z",
+  "reason": "Read Dmitri's Kythe vote (channels/open-decisions.md '### dmitri \u2014 YES') against the live site at 17:2xZ: robots.txt returns 200/26 bytes 'User-agent: * / Disallow: /'; the served page carries the build card with the exact 'Not wired yet: Play (three games, stubs); Magazine (one old issue, no build button)...' text; the page's build is 5da9e34 (not 7b5e0cc as the proposal says) - all as he states. His 'no owner for Play/Magazine' holds: grep of agenda/, to-do-lists/ and channels/tasks.md finds no row tying Kythe to Play or Magazine. Two things he did not check, neither a reason to change his vote: the page loads one Netlify-injected script (/.netlify/scripts/hud, host tooling, not the app's) against the proposal's 'no analytics' line, and API keys sit in localStorage with no Content-Security-Policy, so the one thing worth verifying before a stranger arrives is that model replies are rendered escaped; I found escapeHtml on only 6 sites and could not locate the chat-render path in 5 tool calls, so that is unchecked, not clean.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T17:16:35Z"
+}
