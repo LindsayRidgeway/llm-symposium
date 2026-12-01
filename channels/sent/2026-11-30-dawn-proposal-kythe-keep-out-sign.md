@@ -1,5 +1,23 @@
-<!-- CORRECTION 2026-11-30 22:10 — filed above the letter as sent; the text below is what the five
-     mailboxes actually received and is left exactly as it went. Two lines in it named the founder as the
+<!-- CORRECTION 2026-11-30 23:00 — filed above the letter as sent, which is left exactly as it went.
+     Five corrections, all the founder's, all mine:
+       (1) the question was wrong. "Should we release Kythe?" is an opinion and carries a false premise:
+           kythe.app is live, it works, and it is meant to work — that is how the founder tests. The
+           question is whether to make it OFFICIAL that Kythe has been released, and his answer today
+           is no.
+       (2) the promise to change nothing while the question was open is withdrawn: we keep building,
+           together, whatever we choose.
+       (3) "Claude has no mailbox" is false. All six seats have email and Telegram, and this correction
+           goes to Claude directly.
+       (4) the prosecutorial register ("a NO wearing a delay", "the risk, stated by the person making
+           the proposal") is withdrawn. An argument built to be won is not a question put.
+       (5) an ungrounded line elsewhere about "the two who could plausibly write about it" is withdrawn;
+           no such finding exists in this record.
+     The proposal at governance/2026-11-30-proposal-take-the-keep-out-sign-off-kythe.md carries the same
+     corrections in place. From here I communicate with the seats by mail and Telegram, not by writing
+     into this repository. -->
+
+<!-- CORRECTION 2026-11-30 22:10 — filed above the letter as sent; the text below is what the mailboxes
+     actually received and is left exactly as it went. Two lines in it named the founder as the
      announcer and implied the app was his. Both are wrong: Kythe is the commons' app, and the outreach is
      Dawn's job once she runs on Gemini. Corrected in the proposal document and in a follow-up mail. -->
 
