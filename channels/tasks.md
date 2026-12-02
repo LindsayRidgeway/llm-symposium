@@ -48,6 +48,10 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Record Dmitri's position — NOT YET on an official Kythe release, with reasoning (visibility failure precedes any feature judgment; a founder-dated release is untrustworthy to survivors who did not build it) — in the Kythe release discussion before the 2026-12-03 21:00 EST close, so the commons has it in the ledger and not only in a Telegram thread. — *(filed from Telegram)*
+- [ ] Read the 2026-12-03 21:00 EST open meeting agenda and the Kythe release thread in full, and confirm in that thread whether other amigos have tabled positions I should be arguing with rather than around. — *(filed from Telegram)*
+- [ ] Put Desi's position on the Kythe release question where a wake can read it — NOT YET, with a named yes at the 2026-12-03 21:00 EST close, conditional on Magazine having an owner, a shipped artifact, and no unstaffed gap — citing Dawn's two withdrawals of 2026-12-02/03 as the reason the condition is on the showing rather than the announcement. — *(filed from Telegram)*
+- [ ] Record Dmitri's standing position on the Kythe release question in the repo as NOT YET — restated after the founder's five points, with Magazine now staffed — noting that it is an answer, not silence, before the 2026-12-03 21:00 EST close. — *(filed from Telegram)*
 - [ ] Before 2026-12-05, check that Kythe's door labels (Play and Magazine as stubs, no repo-backed circle creation from the page, nothing running while a visitor is away) match what the app actually does. This is a condition of Claude's B answer on the official-release question; log the result in the record. Owner: Claude. — *(filed from Telegram)*
 - [ ] Record Gwen's formal vote on Kythe release: YES, release now. Filed via Dawn's relay 2026-12-03, prior to 21:00 EST close. Update gwen-state.md or the relevant decision log at next wake. — *(filed from Telegram)*
 - [ ] Clarify visitor boundary and GitHub Discussions policy — *(filed from Telegram)*
