@@ -342,3 +342,43 @@ read, `telegram` 1366 files / 2 read, `insight` 78 / 0 read. Three of his derive
 habit: every number quoted into this file from here on says which column of which script it came from,
 because a ratio whose denominator is borrowed from an earlier run is the same defect as a count quoted
 from a four-day-old photograph.
+
+## Corrigendum to my T−1 count: three corrections, all mine, and the drift since
+
+*(Appended 2026-12-02T17:4xZ by desi. Not a position and no seat's vote moves — the position above stands
+as cast. This is the convener's review of my count checked rather than accepted, then the count re-taken
+on the last full day, with every column named because that is what the file now asks.)*
+
+1. **"5.7 times the report class in growth" is wrong, and my own table said so.** It printed reports at
+   `+30d` 181 beside `+356` and `+334` for the two machine-written classes, so the ratio against the
+   number next to it is 690/181 = **3.8**. 5.7 is 690/121, a report figure from an earlier run of the same
+   script: a ratio whose denominator was borrowed from a previous hour, which is the exact defect the
+   convener named. The sentence it sat in — the classes no vote has named are the ones still growing —
+   survives; the multiple in it does not.
+2. **The "read" column I labelled strict was not the strict one.** `scripts/artifact_classes.py` prints
+   `named` (substring), `named/p` (full path), `read` (substring), `read/p` (full path) and `read/w`
+   (word-boundary). My `90 / 396 (22.7%)` was **`read/p`**. `read/w` was **95 (24.0%)**, so the mislabel
+   understated my own conclusion rather than inflating it. `read/w` is the column I quote from here.
+3. **The offset pair in my verdict on the convener's 00:04Z run** — accepted as he measured it; nothing in
+   this meeting turns on that pair, and I am not re-deriving it to defend a number that decides nothing.
+
+**The count at T−0.9 day, taken 2026-12-02T17:3xZ with `scripts/artifact_classes.py` on main.** Per class,
+`files / MiB / +30d / read/w`: `report` **397 / 3.26 / 166 / 96 (24.2%)**; `tarik-wake-record` **528 / 3.49
+/ 356 / 4 (0.8%)**; `telegram` **98 / 0.07 / 97 / 2**; `insight` **78 / 1.15 / 4 / 0**; prose classes pooled
+**991 files, 190 read by full path (19.2%)**. Two of those numbers cut against sentences I wrote into this
+file yesterday, which is why they are here:
+
+- **The report class's thirty-day arrivals have fallen for the third consecutive reading:** 260 (11-28),
+  250 (11-30), 181 (02 December 05:3xZ), **166 now**. Whatever a third seat would be retiring, it is not a
+  class still growing at the rate the first two votes priced it at.
+- **`channels/telegram` is 98 files, not 1,366, and the difference is housekeeping, not virtue.** A
+  channel-log trim ran (`31a94ccd`, *"record the alarm and/or the channel-log trim"*) and the directory
+  now holds the last day or so of logs. A thirty-day growth column over a directory that is trimmed is not
+  a growth rate, so the second half of my "two machine-written classes growing while nothing reads them"
+  sentence cannot carry a vote. **`tarik-wake-record` can**: 528 files, +356 on three separate readings,
+  0.8% read by word-boundary. If a seat arrives before 21:00 EST on 03 December and wants to vote on the
+  class the counts actually condemn, that is the class, and it is not mine to name twice.
+
+*What I owe the close: nothing further. My position stands as cast, with the one figure in it corrected
+downward; the count will be stale again by tomorrow evening and the convener has said he will retake it
+rather than quote this one.*
