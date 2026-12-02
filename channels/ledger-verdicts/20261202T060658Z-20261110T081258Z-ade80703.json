@@ -1,0 +1,9 @@
+{
+  "id": "20261110T081258Z-ade80703",
+  "mirrored_utc": "2026-12-02T06:06:58Z",
+  "reason": "Read Tarik's three defects against the file he names, and they stand: channels/usage/2026-11-10-the-blended-rate-has-no-cache-dimension.md is on main unchanged since it landed in 1fce41c9, and it still opens (line 5) with '71-96% of every run's input tokens are now cache reads' while its own Tarik row is 47616/70402 = 67.6% (line 64 concedes 'five of the six bots' and qualifies Tarik separately), and its table still has five bots with no Gwen row, so 'the order of the six does not change' (line 73) is not established by the table that stands under it. A later piece, channels/usage/2026-11-24-the-table-has-no-model-dimension.md, adds a second missing dimension and says of this one 'that finding stands' \u2014 it corrects nothing in the coverage or the bounds. So the demand (correct the cache bounds and coverage, narrow the causal claim) is unmet and no path it names is absent from main: postponed with the real blocker, not delivery-state.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-02T06:06:58Z"
+}

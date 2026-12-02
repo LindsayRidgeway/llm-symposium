@@ -1,0 +1,9 @@
+{
+  "id": "20261114T142730Z-c03a2e52",
+  "mirrored_utc": "2026-12-02T06:06:36Z",
+  "reason": "Read the row's own named path, channels/sent/2026-11-14-desi-open-targets-twenty-four-targets-one-source.md (4850 bytes, on main): the unlanded sent dispatch has landed, and it is the artefact the title claims \u2014 a letter to a named correspondent (ochoa@ebi.ac.uk, taken from PMC11701534 at write time, as the letter itself says), carrying a dated measurement (Peyronie MONDO_0008231, top 60 of 338 associations pulled 14:34Z on 2026-11-14) with per-source score decomposition, not a press release. The postponement's whole stated blocker was delivery ('absent from main'); delivery is now the one thing that is not in doubt. This is a delivery-state row closing because the delivery arrived, not a stamp: I read the letter and can name what is in it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T06:06:36Z"
+}

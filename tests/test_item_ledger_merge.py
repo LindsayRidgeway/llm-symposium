@@ -93,6 +93,37 @@ FULL = {
 }
 
 
+def census_violations(now: dict, was: dict, expected, copies):
+    """Ids that joined or left the machine-behind-a-reader census without being entitled to.
+
+    `copies(item_id)` returns that item's raw rows. **Joining is never allowed**: the census is
+    named by hand, one id at a time, with its measurement. **Leaving is allowed for exactly one
+    measured reason** — the reader's verdict was written into a ledger row, so the last line now
+    says what the merged reader says and there is nothing left to excuse. That is the direction
+    the 2026-12-02 verdicts moved three ids (Dmitri's run 20261202T060523Z-bdc2549b), and the
+    landing gate refused the whole run for it: the census was written to catch an id slipping in,
+    and it also caught ids being *repaired*. Leaving without that receipt is a violation, because
+    then a decision moved and no row says who moved it.
+
+    Returns (joined, left, changed).
+    """
+    changed = {i for i, rec in now.items()
+               if any(rec.get(k) != was[i].get(k) for k in il.DECISION_FIELDS)}
+    expected = set(expected)
+    left = []
+    for item_id in sorted(expected - changed):
+        verdicts = [r for r in copies(item_id)
+                    if il.verdict_stamp(r) and not il.is_machine_verdict(r)]
+        if not verdicts:
+            left.append(item_id)
+            continue
+        newest = max(verdicts, key=il.verdict_stamp)
+        if (was[item_id].get("state") != newest.get("state")
+                or was[item_id].get("reviewer") != newest.get("reviewer")):
+            left.append(item_id)
+    return sorted(changed - expected), left, changed
+
+
 class RealLedgerTest(unittest.TestCase):
     """The property that licenses the change, measured on the ledger itself."""
 
@@ -133,11 +164,13 @@ class RealLedgerTest(unittest.TestCase):
         The exception is therefore allowed only where the legacy answer came from a machine row and
         a human verdict exists on the same id, and the merged answer is required to BE that verdict.
         """
-        changed = [i for i, rec in self.now.items()
-                   if any(rec.get(k) != self.was[i].get(k) for k in il.DECISION_FIELDS)]
-        self.assertEqual(sorted(changed), sorted(self.MACHINE_BEHIND_A_READER),
-                         "the only decisions that may move are a stamp giving way to its reader")
-        for item_id in changed:
+        joined, left, changed = census_violations(
+            self.now, self.was, self.MACHINE_BEHIND_A_READER, self._copies)
+        self.assertEqual(joined, [],
+                         "a new id joined the machine-behind-a-reader census without being named")
+        self.assertEqual(left, [],
+                         "an id left the census and no ledger row carries its reader's verdict")
+        for item_id in sorted(changed):
             readers = [r for r in self._copies(item_id)
                        if il.verdict_stamp(r) and not il.is_machine_verdict(r)]
             self.assertTrue(readers, item_id)
@@ -217,6 +250,44 @@ class RealLedgerTest(unittest.TestCase):
             if rec.get("id") == item_id:
                 rows.append(rec)
         return rows
+
+
+class CensusTest(unittest.TestCase):
+    """The census rule itself: what may join the exception list, and what may leave it."""
+
+    def _census(self, rows, expected):
+        path = write_ledger(rows)
+        now, was = il.load(path), legacy_load(path)
+
+        def copies(item_id):
+            return [rec for rec in (json.loads(l) for l in path.read_text().splitlines() if l.strip())
+                    if rec["id"] == item_id]
+
+        return census_violations(now, was, expected, copies)
+
+    def test_the_real_census_is_not_empty(self):
+        # A rule asserted over an empty set passes for the wrong reason. If the ledger has no
+        # stamp-behind-a-reader item left, this test must fail and be re-derived, not go quiet.
+        now, was = il.load(LEDGER), legacy_load(LEDGER)
+        joined, _, _ = census_violations(now, was, (), lambda i: [])
+        self.assertGreaterEqual(len(joined), 10)
+
+    def test_a_verdict_absorbed_into_a_ledger_row_may_leave_the_census(self):
+        # The 2026-12-02 case, in miniature: the item is named in the census, its reader's verdict
+        # is now the ledger's own last word, so the two readers agree and there is nothing to excuse.
+        joined, left, _ = self._census([FULL], {"x1"})
+        self.assertEqual((joined, left), ([], []))
+
+    def test_leaving_without_a_reader_row_is_a_violation(self):
+        bare = {"id": "x2", "amigo": "desi", "title": "t", "paths": ["channels/item_ledger.py"],
+                "filed_utc": "2026-10-01T00:00:00Z"}
+        joined, left, _ = self._census([bare], {"x2"})
+        self.assertEqual((joined, left), ([], ["x2"]))
+
+    def test_a_machine_stamp_is_not_a_receipt(self):
+        stamped = dict(FULL, reviewer="auto:land")
+        joined, left, _ = self._census([stamped], {"x1"})
+        self.assertEqual((joined, left), ([], ["x1"]))
 
 
 class MergeRowTest(unittest.TestCase):

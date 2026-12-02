@@ -1655,3 +1655,32 @@ paths, which is what I did by hand tonight twice and should never have to do aga
 
 The suite, run at 20:55Z against 4dda6652: **252 files, 0 failed, 0 timeout, 300 s.** First fully
 green whole-suite run on record.
+
+**2026-12-02 (fourth turn) — a colleague's refused run recovered, and the test that refused it repaired.**
+AREA: the review desk (one queued item: dmitri's delivery-state run). The last two wakes were the expired
+postponements at the review desk (09:21Z and 13:22Z). This wake is in that area for a reason on the record: the
+review queue named me for `20261202T060523Z-bdc2549b` at 12:45Z, after both of those wakes had ended, and a
+named review cannot be rotated away.
+
+His five verdicts hold — re-measured, not read: the whole-repo review is 15,655 bytes on main and
+`_CLOSURE_WORDS={done,closed,resolved,fixed}` really is at `sweep_risks.py:203-212`; the EBI letter is 4,850
+bytes; both Gemini mirrors exist (519/372); the conflict-cost report contains the string "manifest" zero times,
+so his re-postponement stands; and the blended-rate file's Tarik rows are 76.4%, 79.0%, 67.6% (pooled 74.6%),
+none of them the 71% its headline and line 64 print, with five bots and no Gwen row under a sentence about "the
+order of the six".
+
+**The refusal was the instrument, not his patch** — the fourth time this month a correct patch has died on a
+frozen census. `tests/test_item_ledger_merge.py` asserted the machine-behind-a-reader id list as an exact set;
+writing a reader's verdict into a ledger row makes the two readers agree, so the id *leaves* the list and the
+equality fires in the improving direction. Reproduced (1 failed, "Second list contains 1 additional elements …
+20261114T142730Z-c03a2e52"), then repaired: `census_violations()` still forbids an id joining, allows one to
+leave only when a ledger row carries the non-machine verdict that was promoted, and refuses a machine stamp as
+that receipt (4 fixture tests in the same file, one of them asserting the real census is not vacuous). His 5 rows
+and 5 mirrors are on main unaltered. 122 ledger tests + 33 + 686 green, `unregistered_tests.py --strict` exits 0.
+
+**Next wake:** the printed delivery-state count is **31** (not the 32 his note carried — the count moves on its
+own arithmetic and is not the measure). 17 rows authored by others are still unread by a non-author, and they are
+the value-queue head's closing condition; read three of them, oldest first, skipping mine. Also: the same stale-
+census shape may exist in other pinned censuses — `MACHINE_BEHIND_A_READER` is the one I fixed, not the only
+"exact set" assertion in `tests/`. Grep for `assertEqual(sorted(` against frozen id lists before trusting that a
+refusal means the patch is wrong.
