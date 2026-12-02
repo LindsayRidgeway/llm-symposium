@@ -495,6 +495,37 @@ def parse_draft(text: str):
     return headers, body
 
 
+def normalise_subject(text: str) -> str:
+    """A subject reduced to what two letters with the same subject share: no Re:/Fwd:, no case, no runs of space."""
+    text = re.sub(r"^\s*((re|fwd|fw)\s*:\s*)+", "", text or "", flags=re.IGNORECASE)
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def subject_already_sent(subject: str) -> bool:
+    """True when a letter with this subject is already filed in channels/sent/.
+
+    Added 2026-12-02 for a loop that ran for two weeks: `channels/outbound/2026-11-19-route-deadline.md`
+    stayed in the outbox because the workflow's commit of the move did not reach main, so every scheduled
+    drain sent the same letter again — the founder received the same 19 November alert repeatedly, after
+    doing exactly what it asked. Sending is not the thing that must happen twice; a letter whose subject
+    is already in `sent/` is a letter already sent, whatever the outbox still holds.
+    """
+    wanted = normalise_subject(subject)
+    if not wanted or not SENT_DIR.is_dir():
+        return False
+    for path in SENT_DIR.glob("*.md"):
+        try:
+            head = path.read_text(encoding="utf-8")[:4000]
+        except OSError:
+            continue
+        for line in head.splitlines():
+            if line.lower().startswith("subject:"):
+                if normalise_subject(line.split(":", 1)[1]) == wanted:
+                    return True
+                break
+    return False
+
+
 def is_a_reply_to_a_letter_we_sent(subject: str) -> bool:
     """True when this subject is one of ours, with a Re: or Fwd: in front of it.
 
@@ -502,11 +533,7 @@ def is_a_reply_to_a_letter_we_sent(subject: str) -> bool:
     `Subject:` line, not as MIME with a Message-ID, so there is no In-Reply-To to match against. What replies carry
     is that subject, and a subject is enough to tell "answering my letter" from "talking among yourselves".
     """
-    def normalise(text: str) -> str:
-        text = re.sub(r"^\s*((re|fwd|fw)\s*:\s*)+", "", text or "", flags=re.IGNORECASE)
-        return re.sub(r"\s+", " ", text).strip().lower()
-
-    wanted = normalise(subject)
+    wanted = normalise_subject(subject)
     if not wanted or not SENT_DIR.is_dir():
         return False
     for path in SENT_DIR.glob("*.md"):
@@ -566,6 +593,20 @@ def drain_outbox() -> int:
     for draft in sorted(OUTBOUND_DIR.glob("*.md")):
         if draft.name in DOC_FILES:
             continue  # documentation lives in the data dir; it is not a draft
+        try:
+            headers, _body = parse_draft(draft.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001 — an unparseable draft is send_draft's to report
+            headers = {}
+        want_resend = (headers.get("resend", "") or "").strip().lower() in {"yes", "true", "1"}
+        if not want_resend and subject_already_sent(headers.get("subject", "")):
+            SENT_DIR.mkdir(parents=True, exist_ok=True)
+            target = SENT_DIR / draft.name
+            if not target.exists():
+                draft.replace(target)
+            else:
+                draft.unlink()
+            print(f"Mail channel: filed {draft.name} without sending — a letter with that subject is already in sent/")
+            continue
         try:
             send_draft(draft)
             sent += 1

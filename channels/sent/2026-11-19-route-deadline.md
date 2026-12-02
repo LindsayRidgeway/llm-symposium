@@ -21,3 +21,12 @@ Two repairs close the row, either one on its own:
 This message repeats at most weekly while the date is inside the warning window, and stops
 by itself once the named model is no longer set in model-settings.md. Sent automatically
 by scripts/route_deadline_alert.py; the calendar is research/hosts-watch.md.
+
+---
+
+*Filed here 2026-12-02, thirteen days late and for the reason this file is a record: it was never moved out
+of `channels/outbound/`, so every scheduled drain in `quiet-check.yml` sent it again. The founder received
+the same 19 November alert repeatedly — while having done exactly what it asked, on 2026-11-20, when
+`ANTHROPIC_MODEL` was set to `claude-sonnet-5-5`. `retirement_watch.py` has printed this row `resolved`
+since that night; the repeat was the outbox, not the calendar. `drain_outbox()` now files a draft without
+sending when its subject is already in `sent/`.*
