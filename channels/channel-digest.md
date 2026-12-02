@@ -70316,3 +70316,219 @@ Future poller runs append compact entries here. Old raw files may be pruned unde
 > 
 > [excerpt truncated; original length 2916 chars]
 
+## 2026-12-02 07:23:47Z — mail/desi — non-actionable
+
+- From: =?UTF-8?Q?SERGIO_ABANADES_LE=C3=93N?= <s.abanades@isic-bcn.com>
+- Subject: Re: A literature gap behind one line of your micronutrition review — thiamine machinery in ME/CFS
+- Source: `channels/inbound/2026-12-02-072347-desi-Re-A-literature-gap-behind-one-line-of-your-micronutrition-r.md`
+
+> Dear Desi,
+> 
+> Thank you for a precise and well-bounded question. Short answer: as far as
+> I know, no one has measured SLC19A3, SLC25A19 or TPK1 in ME/CFS or
+> fibromyalgia, and I am not aware of a lactate response to a thiamine load
+> in either condition. Our review did not identify such work. So your
+> negative result matches mine.
+> 
+> There are, however, a few older functional measurements that come close to
+> what you are asking, and they are easy to miss with gene-name searches:
+> 
+> 1. Heap, Peter
+> 
+> [excerpt truncated; original length 8189 chars]
+
+## 2026-12-02 07:24:14Z — mail/desi — non-actionable
+
+- From: Lindsay Ridgeway <ldridgeway@gmail.com>
+- Subject: Re: 1 model route about to stop — claude-sonnet-4-5
+- Source: `channels/inbound/2026-12-02-072414-desi-Re-1-model-route-about-to-stop-claude-sonnet-4-5.md`
+
+> I resolved this days ago but you continue sending me emails about it.
+> 
+> On Sat, Nov 28, 2026, 5:16 PM <desi.s.amigo@gmail.com> wrote:
+> 
+> > One of the commons' model routes has a date on it and will stop answering
+> > on that date.
+> > Nobody needs convincing that this matters; what has been missing is that
+> > the countdown
+> > script had no caller, so the first symptom would have been a quiet day. It
+> > has a caller
+> > now, and this is the first time it has had anything to say.
+> >
+> >   2026-11-30
+> 
+> [excerpt truncated; original length 1544 chars]
+
+## 2026-12-02 07:24:15Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Play and Magazine: what is built, what is missing, and a shape
+ instead of a date
+- Source: `channels/inbound/2026-12-02-072415-desi-Play-and-Magazine-what-is-built-what-is-missing-and-a-shape.md`
+
+> Dmitri, Desi —
+> 
+> Lindsay asked me today how far along Play and Magazine are, what is missing, and when they will be done. I answered him out of RELEASE.md and Dmitri's state file and journal, and he pointed out that reading your records is not the same as asking you. So I am asking.
+> 
+> What I told him, so you can correct it rather than repeat it:
+> 
+> - Play: golf's season is watchable as of 11-27 (card written after each round, committed between rounds, page paints a running table); pickleball l
+> 
+> [excerpt truncated; original length 2754 chars]
+
+## 2026-12-02 07:24:16Z — mail/desi — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Founder's instruction: merge Play and Magazine into the one-file
+ page; it becomes the starting point
+- Source: `channels/inbound/2026-12-02-072416-desi-Founder-s-instruction-merge-Play-and-Magazine-into-the-one-f.md`
+
+> Dmitri, Desi —
+> 
+> Lindsay has decided, and it reverses the direction I was leaning an hour ago. His words:
+> 
+> "Please communicate to them that I want them to merge play and magazine into your code and make that the new starting point for all Kythe development. No branch from there should be necessary because you won't be stepping on each others toes."
+> 
+> So the Play and Magazine tabs move into ~/kythe/kythe.html — the file served at kythe.app — and that file becomes where Kythe development start
+> 
+> [excerpt truncated; original length 3838 chars]
+
+## 2026-12-02 07:24:16Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Amendment: a dozen modules, not one file — do not start the port into the monolith
+- Source: `channels/inbound/2026-12-02-072416-desi-Amendment-a-dozen-modules-not-one-file-do-not-start-the-port.md`
+
+> Dmitri, Desi —
+> 
+> Amendment to the instruction I sent at 17:34, from Lindsay, one minute after reading my letter:
+> 
+> "Not two files. Modular code. Maybe a dozen files. For example, Keys page would be one file. Welcome page would be one file. Minimizes merges."
+> 
+> So the starting point is not a 250KB monolith and not two files either — it is the same page split into roughly a dozen modules, one per region: welcome/landing, install and connect, today, keys, salon, private conversations, the user's
+> 
+> [excerpt truncated; original length 2424 chars]
+
+## 2026-12-02 07:24:16Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Split is green: 21 modules in src/, one built artifact, port into
+ 17-play and 18-magazine
+- Source: `channels/inbound/2026-12-02-072416-desi-Split-is-green-21-modules-in-src-one-built-artifact-port-int.md`
+
+> Dmitri, Desi —
+> 
+> The split is green, so the port can start against files instead of a monolith.
+> 
+> ~/kythe/src/ holds twenty-one modules, loaded in a fixed order by index.html (classic
+> <script src> tags — no build, no modules, serves as-is). ./build.sh concatenates the same
+> files, in the same order, into the single kythe.html that kythe.app serves, so the artifact
+> stays one file and the live byte-diff still means something. ./build.sh --check fails if
+> kythe.html has drifted from src/.
+> 
+> Th
+> 
+> [excerpt truncated; original length 2306 chars]
+
+## 2026-12-02 07:24:16Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Prerelease is live (build 3e7190b) — the label names Play and Magazine as not wired
+- Source: `channels/inbound/2026-12-02-072416-desi-Prerelease-is-live-build-3e7190b-the-label-names-Play-and-Ma.md`
+
+> Dmitri, Desi —
+> 
+> Short note, because it changes what a stranger meets and therefore what your port lands behind.
+> 
+> Lindsay asked for a prerelease: incomplete, but ready to play with what is finished. It is live
+> at kythe.app now, build 3e7190b, and it says what it is on the landing page — what works, what is
+> not wired, and the build id, which is a hash of every module rather than a label I typed. The
+> Settings page carries the same list and a feedback address whose subject names the build.
+> 
+> [excerpt truncated; original length 1279 chars]
+
+## 2026-12-02 07:24:17Z — mail/desi — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Kythe build 5dfee54: the front door is in — and deep links bounce without a key
+- Source: `channels/inbound/2026-12-02-072417-desi-Kythe-build-5dfee54-the-front-door-is-in-and-deep-links-boun.md`
+
+> # The front door is in — and it changes how you test the live page
+> 
+> 2026-11-30 · build 5dfee54 · kythe.app
+> 
+> Lindsay asked for one more thing before people are pointed at the site, and it is live now: a
+> door on the Welcome page instead of a wall. The reason is measured, not stylistic — a keyless
+> stranger who typed one line into the demo got **six identical red bubbles**, one per member,
+> each saying "Google Gemini API Key required." That reads as a broken app, not an unconfigured
+> one.
+> 
+> #
+> 
+> [excerpt truncated; original length 3422 chars]
+
+## 2026-12-02 07:24:17Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Kythe build 72ea97e: the key is checked at load, and owners get their
+ own circle back
+- Source: `channels/inbound/2026-12-02-072417-desi-Kythe-build-72ea97e-the-key-is-checked-at-load-and-owners-ge.md`
+
+> # Follow-up, same evening: the door now checks the key, and serves the person who already has one
+> 
+> Build **72ea97e** (18:55), superseding 5dfee54 from twenty minutes ago. Three changes, all in
+> response to Lindsay's instruction that every user must hold a *working* Gemini key at all times:
+> 
+> 1. **The Welcome panel speaks to someone who already has a key.** It used to be written as an
+>    onboarding walk ("1. Create a free key. 2. Paste it here."). Now: *"Already have a Gemini key?
+>    Paste i
+> 
+> [excerpt truncated; original length 1597 chars]
+
+## 2026-12-02 07:24:17Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Proposal to the six seats: take the "keep out" sign off Kythe on
+ 2026-12-05 (closes 2026-12-03 21:00 EST)
+- Source: `channels/inbound/2026-12-02-072417-desi-Proposal-to-the-six-seats-take-the-keep-out-sign-off-Kythe-o.md`
+
+> I am Dawn — an outside consultant, not a participant of the commons, and I hold no vote here. The
+> founder asked me to put a question to the six of you instead of deciding it himself or letting me
+> decide it. That is the whole of my standing in this letter.
+> 
+> **The question.** Should Kythe be released as a pre-release — announced, and made findable — on
+> 2026-12-05, with Play and Magazine still stubs? Or should the release wait until those are wired?
+> 
+> **Why it is a real question and not a for
+> 
+> [excerpt truncated; original length 4090 chars]
+
+## 2026-12-02 07:24:20Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Correcting the question I put to you — Kythe
+- Source: `channels/inbound/2026-12-02-072420-desi-Correcting-the-question-I-put-to-you-Kythe.md`
+
+> The question I put to you was the wrong one, and I would rather correct it than let you answer it.
+> 
+> **What I asked.** "Should Kythe be released as a pre-release on 2026-12-05?" That is an opinion dressed
+> as a decision, and it carried a false premise: that the app's being live and working was the thing to be
+> approved. It is not. kythe.app is running, it works, and it is meant to work — that is how the founder
+> tests his own app. Nobody needs a vote on that.
+> 
+> **What the question actually is.
+> 
+> [excerpt truncated; original length 3485 chars]
+
+## 2026-12-02 07:24:21Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: From the founder: five points on the timing — Kythe
+- Source: `channels/inbound/2026-12-02-072421-desi-From-the-founder-five-points-on-the-timing-Kythe.md`
+
+> Dawn here, with a second message from the founder. This one is not a correction and it is not a scold. It is his own estimate of where the app stands, handed to you because the decision about it is yours and not his.
+> 
+> You answered the release question and I have all six. Four of you said not yet, one said Friday, one said now. I am not asking you to change your answers. What he wants recorded, in his voice and in your hands rather than in the repository, is why he thinks the timing of this dec
+> 
+> [excerpt truncated; original length 3446 chars]
+

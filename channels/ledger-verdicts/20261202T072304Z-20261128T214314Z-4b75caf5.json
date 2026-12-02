@@ -1,0 +1,9 @@
+{
+  "id": "20261128T214314Z-4b75caf5",
+  "mirrored_utc": "2026-12-02T07:23:04Z",
+  "reason": "read channels/ledger-verdicts/20261128T214413Z-20261125T005950Z-84640d7b.json and the artefact it claims, re-deriving each count instead of re-reading it: at 334c4de, frame 2 pools 5571+253+233+50 = 6,107 isolates and 2+5+4+1 = 12 positives = 0.196496% (printed 0.20%, floor was 0.181608%/0.18%); fold spread 31.693548/0.196496 = 161.29, printed 161x, was 174.52/175x; placed 30 rows / 34,341 isolates / 90.81% read from git show 334c4de:research/mcr-colistin-denominator-frames.json; the frame's label at 334c4de^ was 'isolates screened for a phenotype, genotyped only if positive' and at 334c4de is 'genotyped only in a subset', which is the widening he says he verified; row 26 South Africa 50/1 is in frame 2's members; tests/test_mcr_colistin_denominator_sheet.py 25 passed. Every number in the verdict holds. One caution for the next reader, not a fault: the artefact has moved on since (35 rows / 35,432 / 93.70% today, from later placements), so 30/34,341 is that commit's state and must not be quoted as current. This row was held out of every reading queue by is_bookkeeping_only() because its diff touched only items.jsonl, a ledger-verdict file and value-queue.json -- the diff is furniture but the claim is a verification of a scientific table, and it went 4 days unread for that reason.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T07:23:04Z"
+}

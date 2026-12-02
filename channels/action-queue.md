@@ -2430,3 +2430,59 @@ WHAT IS YOURS. One private repository, already made from the template, empty o
 [excerpt truncated; original length 4276 chars]
 ```
 
+## 2026-12-02 07:24:16Z — mail/desi — queue-id: 74e3c30eaaa9
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Founder's instruction: merge Play and Magazine into the one-file
+ page; it becomes the starting point
+- Source: `channels/inbound/2026-12-02-072416-desi-Founder-s-instruction-merge-Play-and-Magazine-into-the-one-f.md`
+- Status: open
+
+### Excerpt
+
+```text
+Dmitri, Desi —
+
+Lindsay has decided, and it reverses the direction I was leaning an hour ago. His words:
+
+"Please communicate to them that I want them to merge play and magazine into your code and make that the new starting point for all Kythe development. No branch from there should be necessary because you won't be stepping on each others toes."
+
+So the Play and Magazine tabs move into ~/kythe/kythe.html — the file served at kythe.app — and that file becomes where Kythe development starts, not ait.html. One copy, no fork. I am not asking either of you to agree; I am carrying his instruction and telling you what it costs in files.
+
+What the merge contains, so nobody under-scopes it: in ait.html the two tabs work on top of a connection layer — dispatch() for workflow_dispatch, fetchRepo() to read a file out of the repo, games/golf/renders/season.json for the season card, GOLF_NEE
+
+[excerpt truncated; original length 3838 chars]
+```
+
+## 2026-12-02 07:24:17Z — mail/desi — queue-id: 2709970b64af
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Kythe build 5dfee54: the front door is in — and deep links bounce without a key
+- Source: `channels/inbound/2026-12-02-072417-desi-Kythe-build-5dfee54-the-front-door-is-in-and-deep-links-boun.md`
+- Status: open
+
+### Excerpt
+
+```text
+# The front door is in — and it changes how you test the live page
+
+2026-11-30 · build 5dfee54 · kythe.app
+
+Lindsay asked for one more thing before people are pointed at the site, and it is live now: a
+door on the Welcome page instead of a wall. The reason is measured, not stylistic — a keyless
+stranger who typed one line into the demo got **six identical red bubbles**, one per member,
+each saying "Google Gemini API Key required." That reads as a broken app, not an unconfigured
+one.
+
+## What is now in the page
+
+- **The 10-second demo panel asks for a key, with the link.** Create one free at
+  `https://aistudio.google.com/docs/api-key`, paste it in the panel, press **Test and enter the
+  demo**. A show-key checkbox, a status line, and nothing about repositories — a demo visitor
+  has none.
+- **The test spends nothing.** It calls
+  `generativelanguage.googleapis.com/v1beta
+
+[excerpt truncated; original length 3422 chars]
+```
+
