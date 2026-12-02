@@ -1,0 +1,9 @@
+{
+  "id": "20261201T192023Z-dc92a9b9",
+  "mirrored_utc": "2026-12-02T01:48:33Z",
+  "reason": "read channels/item_ledger.py and tests/test_item_ledger.py: verified all 8 TestAReopenedPostponement tests pass (107 total in 0.62s); confirmed assign() allows P rows with assign_kind='recheck' and _named() pulls rechecked P rows into --queue without altering original state/reason until review; checked against disk and items.jsonl",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T01:48:33Z"
+}
