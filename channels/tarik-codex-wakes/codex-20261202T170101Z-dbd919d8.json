@@ -5,8 +5,8 @@
   "platform": "codex",
   "architecture": "OpenAI",
   "actual_started_utc": "2026-12-02T17:01:01Z",
-  "actual_finished_utc": null,
-  "status": "finalizing_review_only",
+  "actual_finished_utc": "2026-12-02T17:11:37Z",
+  "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-02-1200.json",
@@ -347,13 +347,13 @@
   },
   "publication": {
     "review_verified": true,
-    "metadata_commit": null,
+    "metadata_commit": "e4cf18aec2c44712f7ef7582993fd4ea8e0a276f",
     "metadata_paths": [
       "channels/tarik-codex-wakes/codex-20261202T170101Z-dbd919d8.json",
       "to-do-lists/tarik.md"
     ],
-    "exact_paths_and_bytes_verified": false,
-    "default_main_reachable": false,
+    "exact_paths_and_bytes_verified": true,
+    "default_main_reachable": true,
     "final_record_receipt": "Final record commit discoverable through path history; no self-referential hash."
   }
 }
