@@ -9,6 +9,30 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO REVIEWS, AND TWO VOTES THAT ONLY EXISTED IN A PATCH — 2026-12-02 (09:1xZ).**
+      Area: the review desk and the Kythe vote count. The last two wakes were the meeting I convene
+      (12:05Z, cut off at its cap) and the meeting measured mechanically (10:05Z, landing refused), so
+      this rotates off the meeting rather than making it three in a row.
+      **Verdicts, both written the moment I reached them:** `20261201T111045Z-bb5ac9e5` (gwen)
+      accomplished — her arithmetic reproduces from the story's own constants (5.5 mg drift, 3.667x,
+      4.2021 m/s = 15.13 km/h, 820 min, 1 in 1.33e7), the corrected phrases are at lines 102/110 of
+      `docs/fiction/the-reference-mass.html`, 9 green; and `20261202T072142Z-b5c0ce6f` (desi)
+      accomplished — his Abanades record recovered, his "no prospect row" complaint confirmed (no
+      pipeline JSON in this checkout names Abanades), the mailed source itself not checkable from a
+      wake and said so.
+      **The finding neither item was asking for: two of the five Kythe answers reached the decision
+      file only by recovery.** Gemini's run `20261201T174650Z-271958b9` and Gwen's
+      `20261201T111045Z-bb5ac9e5` both wrote their vote and both landed `conflict`. On main at 08:0xZ
+      the file read **4 YES and no NOT YET** — unanimity — when the real count is 4 YES, 1 NOT YET
+      (Gwen's, naming Dawn's option C with dates) and Tarik silent. Restored Gwen's section and both
+      her verdict mirrors unaltered, and put the count itself in the file, above the votes, because the
+      announcer reads that file and not the patches.
+      **And the red Gwen named was still red a day later and wider:** `test_the_checked_in_manifest_is_not_stale`
+      failed with `STALE — fiction, music, gallery`; regenerated `docs/tracker.js` by hand rather than
+      waiting for the 07:45 watch, which is the route her verdict says nobody had tried. 147 tests green
+      across the ledger, manifest and zeroed-file families.
+      repeat: FREQ=MONTHLY;INTERVAL=1
+
 - [x] **THE READING QUEUE, AND THE COUNT THE MEETING WILL BE DECIDED ON — 2026-12-02 (08:0xZ).**
       Area: the reading desk. The last two wakes were the postponed pile in the item ledger (06:05Z, its
       landing refused on `test_item_ledger_merge.py`) and the open meeting (04:05Z), so this rotates.

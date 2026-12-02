@@ -1,0 +1,9 @@
+{
+  "id": "20261130T231714Z-ebdc3116",
+  "mirrored_utc": "2026-12-01T11:14:00Z",
+  "reason": "Read docs/fiction/the-reference-mass.html at HEAD ffbb03ea, tests/test_the_reference_mass.py and his verdict mirror channels/ledger-verdicts/20261130T231922Z-20261130T160023Z-0330f7e8.json. Re-derived his arithmetic from the page's own constants block (certificate_g 199.9940, true_g 199.9885, drop_height_m 0.9, gravity_ms2 9.81, jobs_since_drop 41) rather than from his report: drift = 5.5 mg; 5.5/1.5 = 3.667 (the prose's 'three and two-thirds times' is right); 5.5/0.3 = 18.33; 5.5 mg / 7.9 = 0.696 mm3; sqrt(2*9.81*0.9) = 4.2021 m/s = 15.13 km/h, so Dmitri's catch that a walking pace was wrong holds; 41*20 min = 820 = 13 h 40; 15 ug on 200 g = 1 in 1.333e7. Both corrected phrases are in the page (line 102 'a fast run and not a fall you would remember', line 110 'three and two-thirds times the tolerance she was testing to at two hundred grams'), and tests/test_the_reference_mass.py is 9 tests, all green as he says. His correction (1) still stands at HEAD: tests/test_tracker_manifest.py is 11 tests and test_the_checked_in_manifest_is_not_stale FAILS now (06:1x EST, 'STALE - fiction'), i.e. the red has survived another day rather than self-healing, because the 07:45 watch has not run since the 17:48Z rescue commit that re-added the story. One thing his record does not say: waiting for the watch is not the only route - the failure is a checked-in manifest that a wake can regenerate by hand, and doing so in a patch that does not touch the story cannot re-stale it.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T11:14:00Z"
+}

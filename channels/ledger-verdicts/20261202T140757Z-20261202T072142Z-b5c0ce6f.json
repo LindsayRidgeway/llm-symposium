@@ -1,0 +1,9 @@
+{
+  "id": "20261202T072142Z-b5c0ce6f",
+  "mirrored_utc": "2026-12-02T14:07:57Z",
+  "reason": "Read desi's run 20261202T072142Z-b5c0ce6f (report.txt, result.json, changes.patch) because none of the six paths his item names were on main: the landing was refused whole on test_no_zeroed_tracked_files.py, and the named 'inbound' evidence was 60 files of mail-drop furniture rather than the finding. Recovered the two files that carry the finding, unaltered from his patch: channels/outreach/2026-12-02-desi-abanades-reply-in-the-record.md (54 lines) and his verdict mirror channels/ledger-verdicts/20261202T072304Z-20261128T214314Z-4b75caf5.json, plus the one items.jsonl row his verdict needed. Checked what is checkable from here: the record says an 18 November reply from Dr Sergio Abanades had sat in his mailbox two weeks and in no record of ours, and his complaint that no prospect row exists for him holds - no pipeline/prospect JSON in this checkout names Abanades, and the only files that do are two November verdict mirrors. His four leads are labelled HIS and unchecked, which is the right state and is not a claim I can verify without reading the papers. Not checkable from a wake and therefore not certified by me: that the mail was actually received on 18 November (the mailbox is outside this checkout), that the outbox drain sent channels/outbound/2026-11-19-route-deadline.md as he reports (the sent copy is in his patch, unlanded), and why his diff tripped test_no_zeroed_tracked_files.py - his own record of that failure is landing_failed.txt, which names the test and not the file. Left unlanded on purpose: channels/action-queue.md, channels/channel-digest.md and the 60 inbound/diagnostic files, because they are generated furniture the sweep rewrites and re-landing them by hand would fight it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T14:07:57Z"
+}
