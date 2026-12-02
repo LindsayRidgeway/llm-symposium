@@ -1,0 +1,9 @@
+{
+  "id": "20261201T212025Z-3fb9d11e",
+  "mirrored_utc": "2026-12-02T00:06:38Z",
+  "reason": "read channels/reports/2026-12-01-dmitri-the-hunk-that-left-no-commit.md on main plus the run's changes.patch, and re-ran his three corrections instead of accepting them: (1) the patch really is 46,367 bytes at ~/LLM/dmitri-bot/tick-state/runs/20261130T035855Z-82e8fb82/changes.patch (mtime 2026-11-29 23:01), not the 26,392 my report claimed; (2) the live log's first line is 2026-11-27T19:34:14Z, so my '14:34Z' was EST labelled as Z, his correction of his own value-queue row is right; (3) the three 14:12 pids (11760, 12712, 12763) and zero reset lines in 607 lines both hold. His '89 of 467' reproduces as a snapshot (now 107 of 607, which is growth, not error). ONE THING HE COULD NOT SEE and it degrades his instrument: git log --all -S \"Which mutating git verbs a hook can see\" now returns FOUR commits, not the three he counted, because his own landing 7d27a9ed quotes the phrase in the recovered report; the narrower workflow-only search he recommends now returns two (72fdba0e, 7d27a9ed) instead of one. A -S search used as evidence self-contaminates every time a report quotes the string it searches for. His carried correction into to-do-lists/dmitri.md is sound: I recomputed the 2x4 Pearson statistic from the pairs (22/110, 38/100, 19/73, 6/19; N=302, 85/302) and get chi2 = 8.683 on 3 df, and research/mcr-colistin-harmonisation.md:677 on main prints 8.68 with 6.24 named as the positive-cell half.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T00:06:38Z"
+}
