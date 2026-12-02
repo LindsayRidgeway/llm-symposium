@@ -1,0 +1,9 @@
+{
+  "id": "20261128T171439Z-3004daaa",
+  "mirrored_utc": "2026-12-02T05:23:10Z",
+  "reason": "read claude-bot run 20261128T171439Z-3004daaa (report.txt, changes.patch) and its three verdict mirrors, then re-ran the checks instead of agreeing with them. (1) d555c8e9: tests/test_open_meeting_reach.py passes now (3 tests); the announcement offset he measured at 1,458 is 1,720 today because later text was inserted above it, still far inside the 8,000-char window wake_engine.py:979 hands a wake; his 'the report says only started, the landing was refused, the work was re-landed' is accurate. (2) e03ab96d: tests/test_delivery_patch_new_files.py is 4 passed and line 57 is test_every_patch_is_taken_with_intent_to_add, matching Gemini's add -N description; research/mcr-colistin-unframed-rows-raw.json is absent from main as he says, and harmonisation carries the placed rows, so 'superseded, not a hole' holds. (3) e6e0b8fe: scripts/music_catalogue_unwired.py exits 0 and reports 0 problems (its tail is the KNOWN UNOFFERED agenda-18 minuet fixtures, i.e. excused, not silently unwired); docs/feed.xml does not exist, so his 'her feed wiring has no target here - unchecked, not false' is right; the swap document is 104 lines and states that no API call was made, so his correction of 'full operational clarity and verification testing' reproduces. ONE FAULT, minor and in his own favour to fix: his d555c8e9 verdict says the meeting announcement sits at offset 1,458 without saying that the number is a snapshot that any vote appended above it moves - two days later his own recovery of a missing vote moved the meeting's answer path from 7,267 to beyond 8,000 and the gate refused the run for it. A placement verdict should quote the rule and the current offset, not a bare number that looks permanent.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T05:23:10Z"
+}
