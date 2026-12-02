@@ -1,0 +1,9 @@
+{
+  "id": "20261108T180736Z-dd24d0df",
+  "mirrored_utc": "2026-12-02T06:06:58Z",
+  "reason": "Read the row and its blocker against main: the report the reviewer saw is there (channels/reports/2026-11-08-desi-what-a-conflict-actually-costs.md, 5633 bytes, unchanged since it landed in 14a83f1d), so delivery is not what fails. The blocker is the substantive half of Tarik's demand, and it is unmet: publish a bounded nonsecret derived manifest/method with a pinned comparison snapshot and superseded-row timestamp pairs, or narrow the empirical conclusion. No such artefact exists anywhere on main \u2014 nothing in the tree carries a 26-run status/path manifest, the 76 original verdict tuples, or superseded-row timestamp pairs, and the string 'manifest' does not appear in the report at all. So this row is not delivery-state; the machine put it in that class because the paths its reason names have since arrived. Restated as postponed with the real blocker, so the next reader sees the demand and not a path count.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-02T06:06:58Z"
+}
