@@ -91,7 +91,10 @@ def events(rows: list[dict]) -> dict[str, list[dict]]:
                          "to": r["assigned_to"]})
         if r.get("state_utc") and r.get("state"):
             st = {"accomplished": "2" if (r.get("reviewer") or "") == "auto:land" else "1",
-                  "postponed": "5", "rejected": "6"}[r["state"]]
+                  "postponed": "5", "rejected": "6",
+                  # S (2026-12-02): a duplicate whose work another row holds. Terminal like 6, and
+                  # unmapped here it would crash the census on the first superseded row ever written.
+                  "superseded": "6"}[r["state"]]
             item.append({"ts": _ts(r["state_utc"]), "seq": r["_seq"], "kind": "closed",
                          "actor": r.get("reviewer") or "?", "status": st})
     for evs in out.values():
@@ -294,7 +297,7 @@ def show_unread(view: dict) -> None:
               f"{o['age_hours']:.0f}h ago.")
     print("")
     print("  to drain one, read the run's report and the files it names, then record it:")
-    print("  choose STATE honestly: accomplished, postponed, or rejected.")
+    print("  choose STATE honestly: accomplished, postponed, rejected or superseded.")
     print('    python3 channels/item_ledger.py --review <id> --state STATE \\')
     print('        --reason "read it: what I opened and what I checked" --reviewer <you>')
     print("  a read that finds the work wrong is still a read: use postponed/rejected as appropriate.")

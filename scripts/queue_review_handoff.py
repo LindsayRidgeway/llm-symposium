@@ -47,7 +47,7 @@ def task_for(rec: dict) -> dict:
             f"Review ledger item {item}. Read its report in {rec.get('amigo')}-bot/tick-state/runs/{item}/ "
             f"and the paths it names: {paths}. Judge what is on disk, not the run's own claim, and do not "
             "redo the work. Then close it with exactly one exit, the reason being the record: "
-            f"`python3 channels/item_ledger.py --review {item} --state accomplished|postponed|rejected "
+            f"`python3 channels/item_ledger.py --review {item} --state accomplished|postponed|rejected|superseded "
             f'--reason "why" --reviewer tarik`. accomplished only for work you did yourself in this '
             "wake; postponed for what stops it; rejected for what should never be done."
         ),

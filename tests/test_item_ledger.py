@@ -254,7 +254,10 @@ class TestCounts(unittest.TestCase):
         c = il.counts(self.rows(), None)
         self.assertEqual(c["N"]["total"] + c["V"]["total"],
                          c["A"]["total"] + c["D"]["total"] + c["P"]["total"]
-                         + c["W"]["total"] + c["R"]["total"])
+                         + c["W"]["total"] + c["R"]["total"] + c["S"]["total"])
+        # S (2026-12-02) is the fourth exit, superseded-by-another-item. None in this fixture, and
+        # its own test file is tests/test_superseded_exit.py.
+        self.assertEqual(c["S"]["total"], 0)
         self.assertEqual(c["N"]["total"] + c["V"]["total"], 6)
         self.assertNotIn("U", c)          # the letter he retired, 2026-10-06
         # D (2026-10-25) is not that letter: it is a delivery with no reader, not a state with no

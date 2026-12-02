@@ -253,7 +253,7 @@ class CommandLine(unittest.TestCase):
         self.assertIn("Did a thing", out)
         self.assertIn("--review <id>", out)
         self.assertIn("1 name only files present in this checkout", out)
-        self.assertIn("accomplished, postponed, or rejected", out)
+        self.assertIn("accomplished, postponed, rejected or superseded", out)
         self.assertIn("--state STATE", out)
 
     def test_limit_reaches_the_command_line(self):
@@ -307,7 +307,7 @@ class CommandLine(unittest.TestCase):
         self.assertEqual((item["title"], item["paths"]), ("historical title", ["present/a.md"]))
         result = subprocess.run(base, capture_output=True, text=True, timeout=10)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("accomplished, postponed, or rejected", result.stdout)
+        self.assertIn("accomplished, postponed, rejected or superseded", result.stdout)
         self.assertIn("current checkout, not a historical Git tree", result.stdout)
 
 

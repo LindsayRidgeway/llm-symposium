@@ -63,7 +63,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(REPO / "channels"))
 import item_ledger  # noqa: E402  (the ledger tool itself: same append lock, same row shape)
 
-STATES = ("accomplished", "postponed", "rejected")
+STATES = ("accomplished", "postponed", "rejected", "superseded")
 DEFAULT_LEDGER = REPO / "channels" / "items.jsonl"
 DEFAULT_VERDICTS = REPO / "channels" / "ledger-verdicts"
 

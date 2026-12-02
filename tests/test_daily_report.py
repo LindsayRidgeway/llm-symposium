@@ -135,12 +135,14 @@ class TestShortName(unittest.TestCase):
 class TestReportShape(unittest.TestCase):
     def test_the_letters_are_reported_and_the_identity_is_printed(self):
         out = render(hours=24)
-        for letter in ("N", "V", "A", "D", "P", "W", "R"):
+        for letter in ("N", "V", "A", "D", "P", "W", "R", "S"):
             self.assertIn(f"{letter}=", out, letter)
         # D was added 2026-10-25: A had been carrying both "a model read it" and "a machine found
         # its paths", so 263 unread items were reported as accomplishments. The identity gained a
         # term; the check is the same check, and it still has to balance.
-        self.assertIn("N+V=A+D+P+W+R", out)
+        # S was added 2026-12-02 for the duplicate exit, and the identity gained that term for the
+        # same reason D did: a letter the report does not print is a letter the daily check drops.
+        self.assertIn("N+V=A+D+P+W+R+S", out)
         self.assertNotIn("U=", out)          # the human retired U on 2026-10-06
 
     def test_the_waiting_total_survives_truncation(self):

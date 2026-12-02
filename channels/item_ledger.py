@@ -28,6 +28,8 @@ He took the two collapsed words apart again, and the split is the whole point:
     N  performed, no review needed      V  performed, needs review
     A  accomplished                      P  postponed **by a decision** (reason on disk)
     W  waiting for review (nobody has looked)          R  rejected
+    S  superseded by another item (the duplicate exit, 2026-12-02: state `superseded` +
+       `superseded_by`, a pointer that has to resolve — see `review()`)
 
     N + V = A + P + W + R
 
@@ -159,7 +161,7 @@ EXTERNAL_PREFIXES = (
     "channels/outreach/",       # submissions/pitches to outside organisations
 )
 
-STATES = ("accomplished", "postponed", "rejected")
+STATES = ("accomplished", "postponed", "rejected", "superseded")
 
 # Where the monthly price band lives, and how far from the cheapest an amigo may be and still count
 # as "least expensive". The band rule is stated here so the file it writes can say what it means.
@@ -1326,7 +1328,7 @@ def _mirror_verdict(rec: dict, path: Path = LEDGER) -> Path | None:
 
 
 def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str = "",
-           reviewer: str = "human") -> dict:
+           reviewer: str = "human", superseded_by: str = "") -> dict:
     """Move one item to a terminal state, with a reason. Postponed/rejected require one.
 
     `reviewer` is the *only* thing this row says that cannot be checked against the disk: a false
@@ -1344,9 +1346,30 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
             "moving an item to accomplished means the work itself is done — name it (a path or a "
             "run id), not that you looked. A stamp is not a review, and it is the one exit the "
             "human forbade on 2026-10-09")
-    rec = load(path).get(item_id)
+    items_now = load(path)
+    rec = items_now.get(item_id)
     if rec is None:
         raise KeyError(f"no such item: {item_id}")
+    # `superseded` is the fourth exit, added 2026-12-02. Until then a duplicate row had only three
+    # ways out and every one of them lied: `accomplished` made a reviewer who did none of the work
+    # claim it (the one thing `_names_work` exists to forbid), `postponed` left it in a queue for
+    # ever, and `rejected` said the work should never be done when in fact it was done elsewhere.
+    # The exit is not a stamp because it is not a claim: it carries the id of the row that holds the
+    # work, and the pointer is checked against the ledger at write time, so a verdict that says
+    # "this is a duplicate of X" is true or it is refused.
+    if state == "superseded":
+        pointer = superseded_by.strip()
+        if not pointer:
+            raise ValueError(
+                "a superseded row must name the item that holds the work "
+                "(--superseded-by <id>): a duplicate closed with no pointer is an accomplished "
+                "stamp with the work taken out of it")
+        if pointer == item_id:
+            raise ValueError("an item cannot supersede itself")
+        if pointer not in items_now:
+            raise ValueError(
+                f"--superseded-by names {pointer!r}, which is not in the ledger. The pointer has "
+                "to resolve, or the exit is a way to close a row without saying where the work is")
     # The author is never the reviewer — enforced, not merely drawn. The draw has excluded the
     # author since 2026-10-18 (and his architecture with him), but it could only govern items the
     # draw named; a verdict typed by hand walked past it. Measured 2026-11-13: of 410 model verdicts
@@ -1367,6 +1390,8 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     rec = dict(rec)
     rec.update(state=state, state_utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                reason=reason.strip(), reviewer=reviewer)
+    if state == "superseded":
+        rec["superseded_by"] = superseded_by.strip()
     append([rec], path)
     _mirror_verdict(rec, path)
     return rec
@@ -1419,6 +1444,11 @@ def letter_for(rec: dict) -> str:
     reading queue are the same predicate, so they cannot drift apart.
     """
     state = rec.get("state")
+    # S (2026-12-02) is the fourth exit: a duplicate row whose work is held by another item. It is
+    # neither A nor R — nobody did the work here, and nothing about the work was wrong. The pointer
+    # (`superseded_by`) is what makes it checkable, and `review()` refuses a row without one.
+    if state == "superseded":
+        return "S"
     if state == "accomplished":
         return "D" if is_unread(rec) else "A"
     if state == "rejected":
@@ -1493,7 +1523,7 @@ def counts(items: dict[str, dict], hours: int | None = None) -> dict:
     def blank() -> dict:
         return {"total": 0, "internal": 0, "external": 0, "by_amigo": {}}
 
-    out = {g: blank() for g in ("N", "V", "A", "P", "W", "R", "D")}
+    out = {g: blank() for g in ("N", "V", "A", "P", "W", "R", "D", "S")}
     out["A"]["by_review"] = 0
     out["D"]["by_gate"] = 0
     out["decisions"] = 0
@@ -2462,6 +2492,8 @@ def _cli() -> int:
     ap.add_argument("--amigo", choices=AMIGOS)
     ap.add_argument("--review", metavar="ID")
     ap.add_argument("--state", choices=STATES)
+    ap.add_argument("--superseded-by", default="", metavar="ID",
+                    help="with --state superseded: the item that holds the work this row duplicates")
     ap.add_argument("--reason", default="")
     # No default. The default used to be the literal "human", which is true only for an attended
     # `--review`; every machine path (`--reconcile-paths`, `--draw`, `--assign`) inherited it and
@@ -2590,7 +2622,7 @@ def _cli() -> int:
                   "        --reason \"why\" --reviewer human", file=sys.stderr)
             return 2
         rec = review(item_id=args.review, state=args.state or "", reason=args.reason,
-                     reviewer=args.reviewer)
+                     reviewer=args.reviewer, superseded_by=args.superseded_by or "")
         print(f"item_ledger: {rec['id']} -> {rec['state']}: {rec['reason']}")
         return 0
     if args.reconcile:
@@ -2907,7 +2939,7 @@ def _cli() -> int:
                 print(f"    paths: {', '.join(rec['paths'][:6])}")
         print("\nTo record one verdict (the reason is mandatory — it is the whole record):")
         print("  python3 channels/item_ledger.py --review <id> --state accomplished|postponed|"
-              "rejected \\\n      --reason \"why\" --reviewer <your name>")
+              "rejected|superseded \\\n      --reason \"why\" --reviewer <your name>")
         print("Read what the run produced before judging it. 'Not now, because X' is a "
               "postponement.\nNothing written down is not a review — it stays waiting.")
         return 0
@@ -2921,10 +2953,10 @@ def _cli() -> int:
         for label, hours in (("lifetime", None), (f"last {args.hours}h", args.hours)):
             c = counts(items, hours)
             left = c["N"]["total"] + c["V"]["total"]
-            right = sum(c[g]["total"] for g in ("A", "P", "W", "R", "D"))
+            right = sum(c[g]["total"] for g in ("A", "P", "W", "R", "D", "S"))
             print(f"{label:10s} "
-                  + "  ".join(f"{g}={c[g]['total']}" for g in ("N", "V", "A", "P", "W", "R", "D"))
-                  + ("  ✓ N+V=A+D+P+W+R" if left == right else "  ✗ identity broken")
+                  + "  ".join(f"{g}={c[g]['total']}" for g in ("N", "V", "A", "P", "W", "R", "D", "S"))
+                  + ("  ✓ N+V=A+D+P+W+R+S" if left == right else "  ✗ identity broken")
                   + f"   (A: {c['A']['by_review']} read by a model / D: {c['D']['total']} closed "
                     f"by a machine and unread; decisions this window: {c['decisions']})")
         waiting_rows = [r for r in items.values() if letter_for(r) == "W"]

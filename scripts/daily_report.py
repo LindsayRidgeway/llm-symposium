@@ -87,8 +87,9 @@ GROUP_LABEL = {
     "P": "P — postponed by a decision (reason on disk)",
     "W": "W — waiting for review (nobody has looked)",
     "R": "R — rejected",
+    "S": "S — superseded by another item (a duplicate; the pointer names where the work is)",
 }
-LETTERS = ("N", "V", "A", "D", "P", "W", "R")
+LETTERS = ("N", "V", "A", "D", "P", "W", "R", "S")
 GROUPS = LETTERS
 AMIGO_ORDER = ("desi", "claude", "gemini", "tarik", "dmitri", "gwen")
 LIST_CAP = 8
@@ -994,7 +995,7 @@ def _review_block(items: dict[str, dict], window: dict, hours: int) -> list[str]
     # today is an accomplishment today, but the letters count items filed in the window, so it never
     # appears in the A line above — and the human reads A=0 in the window as "no reviews are being
     # done" when the review happened. Exits are counted by their own state_utc, which is the fact.
-    exits = [r for r in items.values() if _in_window(r, hours) and _letter(r) in ("A", "P", "R", "D")]
+    exits = [r for r in items.values() if _in_window(r, hours) and _letter(r) in ("A", "P", "R", "D", "S")]
     if exits:
         tally = collections.Counter(_letter(r) for r in exits)
         reviewed = sum(1 for r in exits if _letter(r) == "A"
@@ -1025,7 +1026,7 @@ def _review_block(items: dict[str, dict], window: dict, hours: int) -> list[str]
                f" / ever {_who(collections.Counter(r['reviewer'] for r in reviews))}"
                f"  ({len(reviews)} decisions by a body, ever; every other A is the lander's gate alone)")
 
-    left = [r for r in items.values() if _letter(r) in ("P", "R") and _in_window(r, hours)]
+    left = [r for r in items.values() if _letter(r) in ("P", "R", "S") and _in_window(r, hours)]
     out += ["", f"### Blockers: left W in the last {hours}h without being accomplished ({len(left)})",
             "These are the items a review moved somewhere other than A, each with the reason that "
             "stopped it. This is the list that says *why* the commons is stuck rather than how much."]
@@ -1300,18 +1301,18 @@ def render(hours: int = 24, now: dt.datetime | None = None,
         "",
         "Letters (your scheme of 2026-10-07; the split you insisted on):",
     ] + [f"  {GROUP_LABEL[g]}" for g in LETTERS] + [
-        "`N+V = A+D+P+W+R` holds by construction. A is work a model read; D is work a machine "
+        "`N+V = A+D+P+W+R+S` holds by construction. A is work a model read; D is work a machine "
         "closed and nobody read. What carries information is the split between A and D, and "
         "whether W is draining.",
         "",
         f"**Lifetime**  " + "  ".join(f"{g}={life[g]['total']}" for g in LETTERS)
-        + ("  ✓ N+V=A+D+P+W+R" if life["N"]["total"] + life["V"]["total"]
-           == sum(life[g]["total"] for g in "ADPWR") else "  ✗ the identity is broken — investigate"),
+        + ("  ✓ N+V=A+D+P+W+R+S" if life["N"]["total"] + life["V"]["total"]
+           == sum(life[g]["total"] for g in "ADPWRS") else "  ✗ the identity is broken — investigate"),
         f"    A: {life['A']['by_review']} read by a model / D: {life['D']['total']} delivered and "
         f"unread.  P: {life['P']['total']} decided.  W: {life['W']['total']} never looked at.",
         f"**Last {hours}h**  " + "  ".join(f"{g}={window[g]['total']}" for g in LETTERS)
         + ("  ✓" if window["N"]["total"] + window["V"]["total"]
-           == sum(window[g]["total"] for g in "ADPWR") else "  ✗"),
+           == sum(window[g]["total"] for g in "ADPWRS") else "  ✗"),
         f"    A: {window['A']['by_review']} read by a model / D: {window['D']['total']} delivered "
         f"and unread.  P: {window['P']['total']} decided.  W: {window['W']['total']} never "
         f"looked at.",
