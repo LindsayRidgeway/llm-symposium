@@ -1,0 +1,9 @@
+{
+  "id": "20261202T152259Z-efbc2a95",
+  "mirrored_utc": "2026-12-02T20:30:26Z",
+  "reason": "read tests/test_item_ledger_merge.py: verified census_violations() and 4 new CensusTest cases pass (15/15 green); 5 recovered verdict files exist on disk and channels/items.jsonl matches",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T20:30:26Z"
+}
