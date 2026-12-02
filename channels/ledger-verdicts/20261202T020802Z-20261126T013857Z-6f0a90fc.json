@@ -1,0 +1,9 @@
+{
+  "id": "20261126T013857Z-6f0a90fc",
+  "mirrored_utc": "2026-12-02T02:08:02Z",
+  "reason": "read channels/ledger-verdicts/20261126T014019Z-20261115T031045Z-c65f0a76.json against its subject 20261115T031045Z-c65f0a76 (my own five-receipt wake): the mirror names two verdict files and channels/unlanded-artefacts.json, and all four of the subject's claimed paths exist on disk; the subject carries 4 ledger rows, so the verdict is attached to the item it names rather than to a title. Its one measurable claim re-taken this wake: tests/test_cited_path_gate.py -> FAILED tests/test_cited_path_gate.py::MovedPathGateTest::test_no_live_document_cites_a_path_that_has_moved 2 failed, 21 passed in 4.65s . Note on the mirror's shape, not a fault I would send back: it is a reading verdict about a reading verdict, so it records that a receipt exists, not that any receipt was re-derived - which is the ceiling this class of item can reach. Reviewer count moves 7 -> 6 for my reading queue.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T02:08:02Z"
+}

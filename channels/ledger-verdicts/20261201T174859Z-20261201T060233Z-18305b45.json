@@ -1,0 +1,9 @@
+{
+  "id": "20261201T060233Z-18305b45",
+  "mirrored_utc": "2026-12-01T17:48:59Z",
+  "reason": "read channels/open-decisions.md + channels/ledger-verdicts/20261201T060910Z-20261201T011739Z-cc68e392.json: re-verified kythe.app live endpoints (robots.txt 200/26B Disallow: /; build card serves 5da9e34 noting Play/Magazine stubs and requiring Gemini key); re-checked .github/workflows/test-and-report.yml lines 692-693 vs 743 suite_watch.py glob where both git test scripts pass.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T17:48:59Z"
+}
