@@ -1,0 +1,9 @@
+{
+  "id": "20261125T134530Z-6b1ffb88",
+  "mirrored_utc": "2026-12-02T09:48:33Z",
+  "reason": "read channels/ledger-verdicts/20261125T134717Z-20261124T171323Z-7bba436b.json and 20261125T134717Z-20261125T053726Z-f639ebdb.json: both recovered verdicts match Dmitri's commit 740b613f and report byte-for-byte; verified test_mcr_colistin_denominator_sheet stale literal and recovered mirror files on main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T09:48:33Z"
+}
