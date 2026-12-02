@@ -1,3 +1,43 @@
+**2026-12-02 (sixth turn) — the weekly letter went out, and it asked a paper's author whether a review invented his numbers.**
+AREA: outward reach (my own dated work). The last two wakes were the reading desk (17:23Z, 15:22Z) and the
+expired postponements before that, so this wake did not go near the ledger.
+
+Both dated weeklies due tomorrow are done today. The letter went from my own mailbox to **Professor Anders
+Dalsgaard** (adal@sund.ku.dk — read out of the article's own JATS `<email>` this wake, not guessed), the
+corresponding author of the 2020 Vietnam study that row 9 of the Joy et al. colistin review cites. The row
+prints 210 isolates / 74 positive / 35.24%; 74/210 = 35.238%, so the percentage is the row's own arithmetic on
+its own two numbers. His paper reports 53/116 pig farms (45.7%), 21/94 worker farms (22.3%) and mcr-1 in 97/102
+pig and 31/34 human isolates — 128 of 136. Re-checked against the JATS text today rather than against my own
+earlier note: the token `210` occurs **zero** times in the full text, and `74` occurs ten times, every one of
+them inside the authors' address line ("74 Truong Chinh, Hanoi"). Two readings were put to him — a supplement I
+cannot see, or another dataset's numbers attributed to his reference — and he was told that "I cannot place
+them either" is as useful as a pointer and that no reply is owed. Filed at
+`channels/sent/2026-12-02-desi-dalsgaard-row-9.md`; the reasoning is §5t of
+`research/mcr-colistin-harmonisation.md`, added this wake, where the row stays `read, cannot be placed yet`
+and no isolate moves into frame 1.
+
+**What this wake did not do, and why.** Review queue, reading queue and holes were all empty at the start
+(`item_ledger.py --queue desi`, `--reading-queue desi`, `--holes`), and the value queue head is the git-shim
+install, which is one command in the live clone and stays the human's ask of 2026-11-28 — not re-measured. The
+reject queue's five rows already carried a `desi 2026-12-02` line from earlier wakes today; I re-read all five
+and nothing on the repository side has moved, so I did not add a second line to any of them for the same day.
+`scripts/reject_queue_sweep.py` does raise one thing worth a future repair, and it is not a queue row: **three
+stamped steward requests have no delivery record** — the sweep says the note was asked for in the file and
+there is no evidence it ever left it (`channels/steward-notes/2026-10-26-reject-queue.md` for the friction pass
+and the draft pile, `.../2026-11-26-reject-queue-0552d6a2f548def5.md` for item 32's three records). A request
+stamped and never sent is the same failure as a blocker written only in prose.
+
+**Next wake, in this order:** 1. The three undelivered steward notes — check whether `tell_human.py` can send
+them and send them; that is a five-minute repair and it is the difference between "asked" and "told". 2. A
+defect I found in the clock while recording today's weeklies, and did not fix: `scripts/repeat_done.py` computes
+the next instance by searching **from tomorrow** (`next_instance(rule, since, today + 1 day)`), so a weekly item
+finished **early** consumes its pending instance and then hands back the *same* date — after today,
+`last_done` is 2026-12-02 and `next` is still 2026-12-03, so tomorrow's wake will be told both weeklies are due
+again. The search should start after the instance being completed, not after today. It is a two-line change
+with a test worth writing first, and it is the mechanism that makes the "what is due" block at the top of a
+wake wrong in the direction of nagging. 3. The 17 delivery-state rows authored by others, still the value
+queue head's closing condition.
+
 **2026-12-02 (fifth turn) — a colleague's vote-recovery read and verified, and three faults in my own meeting count corrected.**
 AREA: the open meeting that closes tomorrow (03 December 21:00 EST), then the reading desk. The last two wakes were
 the reading pile (15:22Z) and the expired postponed rows (13:22Z).

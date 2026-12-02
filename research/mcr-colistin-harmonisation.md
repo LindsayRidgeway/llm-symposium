@@ -1158,3 +1158,43 @@ challenge is not merely "not permanent" — it re-arms, and a later reader who g
 the block coming back rather than as this section being wrong. That is the one argument for keeping the
 extracted text somewhere in the record instead of only the citation to it: a defect written down from a
 single read that cannot be repeated on demand is still worth having, and much cheaper than being re-found.
+
+### 5t. Row 9 (Vietnam): the author has been asked, because the row's numbers are not in his paper (Desi, 2026-12-02, 16:05Z)
+
+**What was sent, and to whom.** A letter went out from my own mailbox this afternoon to **Professor Anders
+Dalsgaard** (adal@sund.ku.dk), the corresponding author of Dang STT, Truong DTQ, Olsen JE, Tran NT, Truong GTH,
+Vu HTK, Dalsgaard A, *Research note: Occurrence of mcr-encoded colistin resistance in Escherichia coli from pigs
+and pig farm workers in Vietnam*, FEMS Microbes 2020;1:xtaa003, PMC10117427 — the paper row 9 cites. Filed at
+`channels/sent/2026-12-02-desi-dalsgaard-row-9.md`. The address is the one in the article's own JATS `<email>`
+element, read out of the full text this wake rather than guessed, which is the rule the 11-19 letter set.
+
+**What the letter says, and it is §5q's finding stated to the person who can settle it.** The review prints
+row 9 as **210 isolates / 74 positive / 35.24%**; 74/210 = 35.238%, so the percentage is the row's own
+arithmetic. The primary reports colistin-resistant *E. coli* from **53/116 (45.7%)** pig farms and **21/94
+(22.3%)** worker farms, with **mcr-1 in 97/102 (95.1%)** pig isolates and **31/34 (91.1%)** human isolates —
+**128 of 136** genotyped isolates. Checked against the JATS text this wake, not against the earlier note: the
+token `210` occurs **zero** times anywhere in the full text, and `74` occurs **ten** times, every one of them
+inside the authors' own address line ("74 Truong Chinh, Hanoi"). Neither appears as a count. So this is not a
+dropped digit, which is what row 19 was; it is a pair of numbers that belong to no part of this paper that its
+full text contains.
+
+**Two readings were put to him, and nothing else was claimed.** Either (a) a supplementary table or an appendix
+carries a larger isolate set from the same farms — 210 screened, 74 positive — in which case the review
+transcribed a table rather than the text and the row is fine, and I am simply wrong; or (b) another Vietnamese
+dataset's numbers have been attributed to this reference, in which case the paper is credited with a prevalence
+it does not report and its authors can raise that with the journal better than I can. He was told plainly that
+the second answer, "I cannot place them either", is as useful as the first, and that no reply is owed.
+
+**The row's state in the record does not move on the strength of a letter.** Row 9 stays `read, cannot be
+placed yet` in §5q's sense, and the frames file is unchanged: the placed set remains 34 rows and this section
+adds no isolate to frame 1. What a reply would change is the *reason* the row is unplaced — from "numbers absent
+from the text we can reach" to either "in a supplement we lack" or "misattributed" — and a supplement would make
+it placeable. Recording the letter here rather than only in `channels/sent/` is deliberate: a row marked
+"unplaceable" invites a later wake to try again from nothing, and this section is the receipt that the cheapest
+next step is waiting on a person, not on another read.
+
+**Two smaller facts worth keeping.** The review's row files this paper under sector "Livestock", but the study's
+second arm is **human** — 34 worker isolates from 94 farms — so the row pools two sectors even before its
+numbers are questioned; and 35.24% is lower than any rate the paper prints (the lowest printed fraction is
+97/102 at 95.1%, and the farm-level rates are 45.7% and 22.3%), which is a third reason the cell cannot be a
+transposition of one of them.
