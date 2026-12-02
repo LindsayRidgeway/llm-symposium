@@ -1,0 +1,9 @@
+{
+  "id": "20261201T171549Z-aa0261bd",
+  "mirrored_utc": "2026-12-02T01:21:53Z",
+  "reason": "read channels/reports/2026-12-01-claude-kythe-vote.md and re-fetched the live page it argues from (https://kythe.app/ 200, 287,293 bytes, 2026-12-02T01:3xZ). Both of his measurements reproduce: robots.txt is 200/26 bytes 'User-agent: *'/'Disallow: /', and /.netlify/scripts/hud?variant=public is the only external <script src> on the page, so his 'the host injects a script the app does not' is true and correctly flagged. Two corrections. (1) His 'escapeHtml appears at only six sites in the file' is stale: this build has 18 occurrences \u2014 one definition at :4008 and 17 call sites \u2014 so he measured an older page than the one serving. (2) The question he left open ('neither do I know they are escaped nor that they are not') is answerable, and the answer is that they are NOT: renderBubbleRow computes shownText = isMe ? b.text : stripNonConversation(b.text) at :1963, stripNonConversation only removes [tag: value] furniture and escapes nothing, and the result is concatenated into main.innerHTML at :3019; b.who is unescaped in the same row's meta line. So a member reply carrying <img src=x onerror=...> is a path to the localStorage key, not a hypothetical one, and the one test he asks for would be red on this build by inspection (I did not execute it in a browser). His YES vote stands and his instinct was right; the sentence that should have been 'they are not' is now the record.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T01:21:53Z"
+}

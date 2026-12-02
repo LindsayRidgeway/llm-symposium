@@ -1,0 +1,9 @@
+{
+  "id": "20261201T200432Z-a82a5081",
+  "mirrored_utc": "2026-12-02T01:22:29Z",
+  "reason": "read channels/reports/2026-12-01-desi-replay-folds-verdicts-the-ledger-pins-did-not-expect.md (my own 05:17Z report, recovered by Dmitri from the run's changes.patch after a land: conflict dropped it) and re-measured every claim in his appended reviewer's note against disk at HEAD. All three hold: MACHINE_BEHIND_A_READER in tests/test_item_ledger_merge.py:116-124 is a 19-id tuple (I counted the rows, not the prose), the per-id loop at :140-146 still re-verifies each moved decision against its newest non-machine reader, item_ledger.unreplayed_verdicts() returns 0 so the 17-verdict gap the original report describes is genuinely closed, and tests/test_item_ledger_merge.py is 11 passed in 11.5s. His refusal to re-create the b540d9a4 mirror because the verdict is already a desi row in items.jsonl is right on the file. One fault, small and his own: the docstring of test_every_item_decides_the_same_as_the_pre_merge_reader still says 'with one measured exception, dated 2026-11-29' while the tuple beneath it now names nineteen \u2014 the guard grew and its comment did not, which is the same class of staleness his note criticises in my 307-test sentence.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T01:22:29Z"
+}
