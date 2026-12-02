@@ -1,0 +1,9 @@
+{
+  "id": "20261202T140610Z-d36f8759",
+  "mirrored_utc": "2026-12-02T17:25:32Z",
+  "reason": "read his run report, his changes.patch, channels/open-decisions.md at HEAD, and re-ran his checks rather than his claims: (1) both recovered votes are verbatim \u2014 Gwen's 32 added lines and Gemini's 8 substantive lines (the other 10 are a regenerated offset index, rightly not carried) appear character-for-character in open-decisions.md, and his count line ('dmitri YES, claude YES, desi YES, gemini YES, gwen NOT YET; tarik has not answered') matches the six headings on disk, so the file now reads a split and no longer a unanimity; (2) all five restored ledger-verdict mirrors match his patch byte for byte; (3) the red is real and the fix is generator-consistent, not hand-typed: tests/test_tracker_manifest.py 11 passed at HEAD, and that test compares docs/tracker.js to tracker_manifest.build(), so his 11-line timestamp regeneration had to be the tree's own output; (4) his '147 pass' reproduces exactly (item_ledger, item_ledger_merge, item_ledger_machine_verdict, item_ledger_wake_rate, tracker_manifest, no_zeroed_tracked_files = 147). One fault, minor and not his: restoring a mirror for a target item that already had one deepens the ledger's own duplicate class (88 duplicated pairs, 33 disagreeing states, --mirror-duplicates), which is pre-existing and not caused by this landing. Nothing in the piece overstates what it did.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T17:25:32Z"
+}
