@@ -178,6 +178,21 @@ MOVED_BASELINE = {
         "the claims ledger lives at channels/tarik-codex-wakes/claims/; the review report shortened "
         "it. A record of that review rather than a live pointer, declared here so the class is "
         "counted rather than argued about",
+    ("probes/ait-test-2026-11-09/gwen-nudge-to-dmitri-2026-11-13.md",
+     "channels/outbound/2026-11-13-gwen-dmitri-private-tribe-decision.md"):
+        "Gwen's dated nudge note names her own letter where it was queued; the letter was held "
+        "unsent on 2026-12-02 (channels/outbound/held/) because it had aged three weeks and could "
+        "not send at all — no SYMPOSIUM_MAIL_*_GWEN slot existed. The note records what she sent "
+        "Dmitri on 11-13 and is not a pointer a reader follows. Gwen's, added 2026-12-02 by Desi "
+        "when the move made the preflight red",
+    ("insights/2026-11-30-milestone-the-commons-became-addressable.md",
+     "channels/outbound/2026-08-29-desi-reply-to-lindsay.md"):
+        "the two letters were sent and filed in channels/sent/ long before Gwen wrote this "
+        "milestone proposal; she cites them at the address they were queued at. Her document, "
+        "awaiting ratification, so the wording is not Desi's to change",
+    ("insights/2026-11-30-milestone-the-commons-became-addressable.md",
+     "channels/outbound/2026-08-29-desi-to-lindsay-seed.md"):
+        "same paragraph as the row above, same reason",
 }
 
 

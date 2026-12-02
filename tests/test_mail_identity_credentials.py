@@ -167,6 +167,83 @@ class MailIdentityTests(unittest.TestCase):
         self.assertEqual(login, ("tarik@example.test", "tarik-password"))
         self.assertEqual(message["From"], "tarik@example.test")
 
+    # ---- a letter already in sent/ is not sent again (the 19 Nov alert that arrived for two weeks) ----
+    def _outbox(self, subjects_and_bodies):
+        """Build outbox/ + sent/ under a temp dir, return (outbox, sent, patcher)."""
+        td = tempfile.mkdtemp()
+        root = Path(td)
+        (root / "outbound").mkdir()
+        (root / "sent").mkdir()
+        for name, subject, body in subjects_and_bodies:
+            (root / "outbound" / name).write_text(
+                f"Identity: desi\nTo: recipient@example.test\nSubject: {subject}\n\n{body}\n",
+                encoding="utf-8",
+            )
+        return root / "outbound", root / "sent"
+
+    def test_a_draft_whose_subject_is_already_in_sent_is_filed_and_not_transmitted(self):
+        env = {
+            "SYMPOSIUM_MAIL_USER_TARIK": "tarik@example.test",
+            "SYMPOSIUM_MAIL_APP_PASSWORD_TARIK": "tarik-password",
+        }
+        out, sent = self._outbox([("2026-11-19-alert.md", "One of the commons' model routes has a date on it", "body")])
+        (sent / "2026-11-19-alert.md").write_text(
+            "Identity: desi\nTo: recipient@example.test\nSubject: One of the commons' model routes has a date on it\n\nfiled\n",
+            encoding="utf-8",
+        )
+        with (
+            mock.patch.dict(os.environ, env, clear=True),
+            mock.patch.object(mail, "OUTBOUND_DIR", out),
+            mock.patch.object(mail, "SENT_DIR", sent),
+            mock.patch.object(mail.smtplib, "SMTP", FakeSMTP),
+        ):
+            sent_count = mail.drain_outbox()
+        self.assertEqual(sent_count, 0)
+        self.assertEqual(FakeSMTP.instances, [], "a letter already in sent/ must not be transmitted again")
+        self.assertFalse((out / "2026-11-19-alert.md").exists(), "and it must leave the outbox")
+
+    def test_a_new_draft_still_sends(self):
+        env = {
+            "SYMPOSIUM_MAIL_USER_DESI": "desi@example.test",
+            "SYMPOSIUM_MAIL_APP_PASSWORD_DESI": "desi-password",
+        }
+        out, sent = self._outbox([("2026-12-02-new.md", "A letter nobody has sent", "body")])
+        with (
+            mock.patch.dict(os.environ, env, clear=True),
+            mock.patch.object(mail, "OUTBOUND_DIR", out),
+            mock.patch.object(mail, "SENT_DIR", sent),
+            mock.patch.object(mail.smtplib, "SMTP", FakeSMTP),
+        ):
+            sent_count = mail.drain_outbox()
+        self.assertEqual(sent_count, 1)
+        self.assertEqual(len(FakeSMTP.instances), 1)
+
+    def test_a_deliberate_resend_can_say_so_in_the_draft(self):
+        env = {
+            "SYMPOSIUM_MAIL_USER_TARIK": "tarik@example.test",
+            "SYMPOSIUM_MAIL_APP_PASSWORD_TARIK": "tarik-password",
+        }
+        out, sent = self._outbox([])
+        (sent / "old.md").write_text("Subject: Same subject again\nfiled\n", encoding="utf-8")
+        (out / "again.md").write_text(
+            "Identity: tarik\nTo: r@example.test\nSubject: Same subject again\nResend: yes\n\nbody\n",
+            encoding="utf-8",
+        )
+        with (
+            mock.patch.dict(os.environ, env, clear=True),
+            mock.patch.object(mail, "OUTBOUND_DIR", out),
+            mock.patch.object(mail, "SENT_DIR", sent),
+            mock.patch.object(mail.smtplib, "SMTP", FakeSMTP),
+        ):
+            sent_count = mail.drain_outbox()
+        self.assertEqual(sent_count, 1)
+
+    def test_the_subject_normaliser_ignores_reply_prefixes_and_case(self):
+        self.assertEqual(
+            mail.normalise_subject("  Re: FWD:  One of the commons' model routes "),
+            "one of the commons' model routes",
+        )
+
     # ---- the relay transport is opt-in, and refuses the one thing it cannot do safely -------------
     def test_the_relay_is_off_unless_the_variable_says_otherwise(self):
         with mock.patch.dict(os.environ, {}, clear=True):
@@ -204,6 +281,28 @@ class MailIdentityTests(unittest.TestCase):
         for name in sorted(mail.IDENTITIES):
             self.assertIn(name, mail.FROM_IDENTITY_ENV)
             self.assertEqual(mail.FROM_IDENTITY_ENV[name], "SYMPOSIUM_MAIL_FROM_" + name.upper())
+
+    def test_the_scheduled_drain_passes_every_amigo_a_credential_slot(self):
+        """A seat the workflow never passes env to can never send, and fails silently.
+
+        Measured 2026-12-02: `channels/outbound/2026-11-13-gwen-dmitri-private-tribe-decision.md`
+        failed at every drain with `RuntimeError: no credentials configured for identity 'gwen'`
+        — Gwen joined 2026-10-29, `mail.IDENTITIES` was extended to hold her, and neither
+        workflow grew a `SYMPOSIUM_MAIL_USER_GWEN` slot. `can never send` and `has nothing to
+        send` print the same line in a job log nobody reads, so the registry and the workflows
+        must agree on the roster, not on the credentials' contents.
+        """
+        workflow = (REPO_ROOT / ".github" / "workflows" / "quiet-check.yml").read_text(
+            encoding="utf-8"
+        )
+        for name in sorted(mail.IDENTITIES):
+            for env_var in mail.IDENTITIES[name]:
+                self.assertIn(
+                    env_var,
+                    workflow,
+                    f"quiet-check.yml — the only scheduled job that drains the outbox — never "
+                    f"passes `{env_var}` to the drain, so `{name}`'s letters cannot leave",
+                )
 
 
 if __name__ == "__main__":
