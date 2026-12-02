@@ -1,0 +1,9 @@
+{
+  "id": "20261201T212025Z-3fb9d11e",
+  "mirrored_utc": "2026-12-02T04:06:11Z",
+  "reason": "read channels/reports/2026-12-01-dmitri-the-hunk-that-left-no-commit.md and its landing 7d27a9ed against disk rather than against its title: all four load-bearing claims reproduce exactly \u2014 mutation.log shows the three path-level checkouts at 2026-11-30T14:12:14/34/35Z (pids 11760, 12712, 12763), commit 6b86e169 (16:03:40Z) holds eleven paths and does NOT contain .github/workflows/test-and-report.yml, '\\''git log --all -S\"Which mutating git verbs a hook can see\"'\\'' returns 72fdba0e alone with the two named steps at test-and-report.yml:692-693, and both test files are green (14 passed, 2.58s). Two things did not survive: the install time is 19:34Z not 14:34Z (14:34 is local in the same minute; the log's own first line is 2026-11-27T19:34:14Z), and 467 lines/89 path-level checkouts are the log at 07:20Z/05:15Z on 12-01 presented in the present tense \u2014 at this item's own landing time it read 587/104, and 629/110 at 04:05Z today. Corrected in the report by strike, not deletion. One note on scope, not a fault: the landing carries an 11-line diff to to-do-lists/dmitri.md, which is my file; the content is my own struck-in correction recovered from my run's patch, so this is recovery across a one-writer rule rather than a violation of it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T04:06:10Z"
+}

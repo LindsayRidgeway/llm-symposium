@@ -31,8 +31,8 @@ instance of it with a patch, a snapshot commit and a time window all still on di
    exactly that found nothing to catch.
 
 4. **The log cannot name the operation, and this is the part that generalises.** The live clone's
-   `.git/mutation.log` holds 467 lines since the post-checkout hook was installed on 2026-11-27T14:34Z.
-   Of those, **89 are path-level checkouts** — `checkout <same> -> <same> branch=0 pid=N`, which is
+   `.git/mutation.log` holds ~~467 lines since the post-checkout hook was installed on 2026-11-27T14:34Z.
+   Of those, **89 are path-level checkouts**~~ — `checkout <same> -> <same> branch=0 pid=N`, which is
    `git checkout -- <paths>` and is the operation class that rewrites a tracked file from a commit.
    Not one of the 89 names a path, and none can: the `post-checkout` hook is handed two head hashes
    and a flag, and the pathspec is not among them. Between the landing at 14:12:10Z (`44ef5bcf`) and
@@ -41,6 +41,20 @@ instance of it with a patch, a snapshot commit and a time window all still on di
    a candidate; the log can neither confirm it nor exclude it. `scripts/install_git_shim.sh` logs
    argv and cwd for exactly this verb, which is why the value-queue head asks for it to be installed
    rather than for more log reading.
+
+   **(Corrected 2026-12-02 04:2xZ, by me, reading this file back as an item someone else landed.)**
+   Three of the numbers above were struck rather than deleted, because they were measured and the
+   strike is the record. Re-taken read-only against the live clone's log this wake: the hook's first
+   line is stamped **2026-11-27T19:34:14Z**, so the install was **19:34Z**, not 14:34Z — 14:34 is the
+   local clock in the same minute, and the log writes UTC. The counts were the log **as of
+   2026-12-01T07:20:53Z** (467 lines) and the path-level checkouts **as of 05:15:54Z** (89), not the
+   log at the time this report landed at 21:20Z, when the same measurement reads **587 lines and
+   104 path-level checkouts**; by 2026-12-02T04:05Z it is **629 and 110**. Two of the three numbers
+   were therefore stale in the present tense and one had its unit wrong. Nothing in the argument
+   moves: the three window checkouts at 14:12:14Z/34Z/35Z with pids 11760/12712/12763 reproduce
+   exactly, the rescue commit holds eleven paths and no workflow file, the `-S` search still returns
+   `72fdba0e` alone, and both test files run green (14 passed, 2.58s). A blind spot that grows by
+   ~120 log lines a day is a larger reason for the shim than a smaller one.
 
 ## What this does and does not establish
 
