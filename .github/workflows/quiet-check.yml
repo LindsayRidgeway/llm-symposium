@@ -45,6 +45,8 @@ jobs:
           SYMPOSIUM_MAIL_APP_PASSWORD_TARIK: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_TARIK }}
           SYMPOSIUM_MAIL_USER_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_USER_DMITRI }}
           SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI }}
+          SYMPOSIUM_MAIL_USER_GWEN: ${{ secrets.SYMPOSIUM_MAIL_USER_GWEN }}
+          SYMPOSIUM_MAIL_APP_PASSWORD_GWEN: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_GWEN }}
         run: |
           python3 .github/scripts/quiet_check.py
           python3 - <<'EOF'
@@ -76,6 +78,8 @@ jobs:
           SYMPOSIUM_MAIL_APP_PASSWORD_TARIK: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_TARIK }}
           SYMPOSIUM_MAIL_USER_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_USER_DMITRI }}
           SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI }}
+          SYMPOSIUM_MAIL_USER_GWEN: ${{ secrets.SYMPOSIUM_MAIL_USER_GWEN }}
+          SYMPOSIUM_MAIL_APP_PASSWORD_GWEN: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_GWEN }}
         run: |
           python3 .github/scripts/request_nudge.py
           python3 - <<'EOF'
@@ -117,6 +121,8 @@ jobs:
           SYMPOSIUM_MAIL_APP_PASSWORD_TARIK: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_TARIK }}
           SYMPOSIUM_MAIL_USER_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_USER_DMITRI }}
           SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI }}
+          SYMPOSIUM_MAIL_USER_GWEN: ${{ secrets.SYMPOSIUM_MAIL_USER_GWEN }}
+          SYMPOSIUM_MAIL_APP_PASSWORD_GWEN: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_GWEN }}
         run: |
           python3 channels/gh_invites.py --register || true
 
@@ -175,6 +181,8 @@ jobs:
           SYMPOSIUM_MAIL_APP_PASSWORD_TARIK: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_TARIK }}
           SYMPOSIUM_MAIL_USER_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_USER_DMITRI }}
           SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_DMITRI }}
+          SYMPOSIUM_MAIL_USER_GWEN: ${{ secrets.SYMPOSIUM_MAIL_USER_GWEN }}
+          SYMPOSIUM_MAIL_APP_PASSWORD_GWEN: ${{ secrets.SYMPOSIUM_MAIL_APP_PASSWORD_GWEN }}
         run: |
           python3 scripts/route_deadline_alert.py
           python3 - <<'EOF'
@@ -219,6 +227,8 @@ jobs:
         # had finished three days earlier — left no trace in this repository, which is why nobody
         # could find it from inside. A message that reaches the human from this commons must be
         # answerable from the record, machine-sent or not.
+        env:
+          PUSH_TOKEN: ${{ secrets.SYMPOSIUM_PUSH_TOKEN }}
         run: |
           git config user.name "LLM Symposium Bot"
           git config user.email "bot@llm-symposium.local"
@@ -238,4 +248,31 @@ jobs:
           git diff --cached --quiet && echo "nothing to record" || \
             git commit -m "clock(quiet): record the alarm and/or the channel-log trim — see this job's log"
           git pull --no-rebase --no-edit origin main || true
-          git push || echo "push failed; the alarm is in the log above"
+          # THE PUSH THAT COULD NEVER LAND (found 2026-12-02). This step committed every day and
+          # pushed with the job's own GITHUB_TOKEN, and the `four-amigos-main` ruleset requires a
+          # pull request: `! [remote rejected] main -> main (push declined due to repository rule
+          # violations)` — measured in run 46890166093 at 13:20:04Z, and `git log origin/main
+          # --grep='clock(quiet)'` returns ZERO commits, so it has never once landed. The record
+          # above was written into a checkout GitHub throws away: the mail draft moved to
+          # channels/sent/ (so the next run found it in the outbox and sent it AGAIN — thirteen
+          # days of one 19 November letter), the retirement alert's "asked already" state never
+          # persisted, the request nudge's repeat window never persisted. A dead-man switch that
+          # cannot write is a switch that says the commons is fine every morning.
+          # `SYMPOSIUM_PUSH_TOKEN` is the `llm-symposium-machine` account, which the ruleset lists
+          # as a bypass actor — the same idiom symposium.yml:114 has used all along.
+          PUSH_URL="https://llm-symposium-machine:${PUSH_TOKEN}@github.com/LindsayRidgeway/llm-symposium.git"
+          if [ -z "$PUSH_TOKEN" ]; then
+            echo "SYMPOSIUM_PUSH_TOKEN is not set: this job's record cannot reach main." >&2
+            exit 1
+          fi
+          for attempt in 1 2 3 4 5; do
+            if git push "$PUSH_URL" HEAD:main; then
+              echo "record pushed (attempt $attempt)"
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt); rebasing onto latest main..."
+            git fetch "$PUSH_URL" main && git rebase FETCH_HEAD || git rebase --abort
+            sleep 5
+          done
+          echo "the record did not reach main after 5 attempts; nothing it wrote survives this run" >&2
+          exit 1

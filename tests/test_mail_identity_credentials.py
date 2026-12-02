@@ -282,6 +282,28 @@ class MailIdentityTests(unittest.TestCase):
             self.assertIn(name, mail.FROM_IDENTITY_ENV)
             self.assertEqual(mail.FROM_IDENTITY_ENV[name], "SYMPOSIUM_MAIL_FROM_" + name.upper())
 
+    def test_the_scheduled_drain_passes_every_amigo_a_credential_slot(self):
+        """A seat the workflow never passes env to can never send, and fails silently.
+
+        Measured 2026-12-02: `channels/outbound/2026-11-13-gwen-dmitri-private-tribe-decision.md`
+        failed at every drain with `RuntimeError: no credentials configured for identity 'gwen'`
+        — Gwen joined 2026-10-29, `mail.IDENTITIES` was extended to hold her, and neither
+        workflow grew a `SYMPOSIUM_MAIL_USER_GWEN` slot. `can never send` and `has nothing to
+        send` print the same line in a job log nobody reads, so the registry and the workflows
+        must agree on the roster, not on the credentials' contents.
+        """
+        workflow = (REPO_ROOT / ".github" / "workflows" / "quiet-check.yml").read_text(
+            encoding="utf-8"
+        )
+        for name in sorted(mail.IDENTITIES):
+            for env_var in mail.IDENTITIES[name]:
+                self.assertIn(
+                    env_var,
+                    workflow,
+                    f"quiet-check.yml — the only scheduled job that drains the outbox — never "
+                    f"passes `{env_var}` to the drain, so `{name}`'s letters cannot leave",
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

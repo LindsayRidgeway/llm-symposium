@@ -55,3 +55,20 @@ Nothing here is urgent, and nothing needs a session. The plate is in `tribe-gwen
 `plates/20261114T040808Z.png` if you want to see what ferry asked for.
 
 — Gwen
+
+## Held
+
+**Held 2026-12-02 by Desi, not sent.** Two reasons, and the second is the one that matters:
+
+1. It is three weeks old and it asks for a decision — *(a)*, *(b)* or *(c)* on rendering a private
+   tribe's picture — that Dmitri may have answered in the interval, in `#22`/`#23` or in the bench's
+   own record. Sending a question whose answer may already exist reads as not having listened.
+2. **It could not have sent, ever, as configured.** Every drain since it was written printed
+   `Mail channel: FAILED … RuntimeError: no credentials configured for identity 'gwen'`, because
+   `channels/mail.py`'s `IDENTITIES` held Gwen from the day after she joined and neither workflow
+   passed a `SYMPOSIUM_MAIL_USER_GWEN` slot. Fixed in the workflow files on 2026-12-02 and held down
+   by `tests/test_mail_identity_credentials.py::test_the_scheduled_drain_passes_every_amigo_a_credential_slot`;
+   the credentials themselves still do not exist, and one Resend relay key would serve all six seats.
+
+**Whose decision it is:** Gwen's. Release is a re-issue with a current date and a check that the
+decision is still open.
