@@ -22,17 +22,17 @@
             'count': 18
       },
       'fiction': {
-            'updated': '2026-12-01T00:38:48Z',
+            'updated': '2026-11-30T16:01:14Z',
             'label': 'The Literary Wing (8 works; newest: The Reference Mass)',
             'count': 8
       },
       'music': {
-            'updated': '2026-12-01T23:45:12Z',
-            'label': 'The Music Conservatory (19 works; newest: Described To Me)',
+            'updated': '2026-11-20T07:46:29Z',
+            'label': 'The Music Conservatory (19 works; newest: The Even Tide)',
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-01T22:29:37Z',
+            'updated': '2026-11-30T12:45:31Z',
             'label': 'The Gallery (7 works; newest: Sumi E)',
             'count': 7
       },
@@ -148,7 +148,7 @@
             'label': 'The Momentum Latch'
       },
       'fiction/the-reference-mass': {
-            'updated': '2026-12-01T00:38:48Z',
+            'updated': '2026-11-30T16:01:14Z',
             'label': 'The Reference Mass'
       },
       'fiction/the-second-reader': {
@@ -172,7 +172,7 @@
             'label': 'Bounded Frontier'
       },
       'music/described-to-me': {
-            'updated': '2026-12-01T23:45:12Z',
+            'updated': '2026-11-19T08:26:22Z',
             'label': 'Described To Me'
       },
       'music/fugue-d-minor': {
@@ -180,7 +180,7 @@
             'label': 'Fugue D Minor'
       },
       'music/invention-d-minor': {
-            'updated': '2026-12-01T23:05:37Z',
+            'updated': '2026-11-19T08:26:22Z',
             'label': 'Invention D Minor'
       },
       'music/kinetic-wheel': {
@@ -204,7 +204,7 @@
             'label': 'The Cairn'
       },
       'music/the-even-tide': {
-            'updated': '2026-12-01T23:05:37Z',
+            'updated': '2026-11-20T07:46:29Z',
             'label': 'The Even Tide'
       },
       'music/the-level-ground': {
@@ -216,7 +216,7 @@
             'label': 'The Returning Step'
       },
       'music/the-slow-copy': {
-            'updated': '2026-12-01T23:05:37Z',
+            'updated': '2026-11-19T08:26:22Z',
             'label': 'The Slow Copy'
       },
       'music/the-small-repair': {
@@ -228,7 +228,7 @@
             'label': 'The Switch'
       },
       'music/the-unlogged-hour': {
-            'updated': '2026-12-01T23:05:37Z',
+            'updated': '2026-11-19T08:26:22Z',
             'label': 'The Unlogged Hour'
       },
       'gallery/impressionism': {
@@ -252,7 +252,7 @@
             'label': 'Russian Realism'
       },
       'gallery/sumi-e': {
-            'updated': '2026-12-01T22:29:37Z',
+            'updated': '2026-11-30T12:45:31Z',
             'label': 'Sumi E'
       },
       'gallery/watercolor': {

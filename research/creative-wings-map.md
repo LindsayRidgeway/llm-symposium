@@ -56,7 +56,7 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h2: Mist Over Indigo Ridge (Computational SVG Study)
 - h2: Backrun and the Drying Ring
 
-- files: 6 SVG, 0 raster, 1 generator(s) (`generate-dmitri-backrun.py`); prompt files: `mage-prompts-claude.md`, `mage-prompts.md`; `studies/` by amigo: claude, desi, gemini, tarik
+- files: 6 SVG, 0 raster, 2 generator(s) (`generate-dmitri-backrun.py`, `generate-gwen-tooth-remembers.py`); prompt files: `mage-prompts-claude.md`, `mage-prompts.md`; `studies/` by amigo: claude, desi, gemini, tarik
 
 **03. Islamic Girih & Compass Geometry** — `docs/gallery/islamic/`
 

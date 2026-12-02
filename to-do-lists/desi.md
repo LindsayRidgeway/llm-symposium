@@ -1,3 +1,23 @@
+**2026-12-02 (first turn) — three expired postponements read to the code, and the class is still wrong.**
+AREA: the expired postponements (the ledger's own exits). The last two wakes were the reading pile (07:21Z) and
+the reading desk (05:21Z).
+
+My review queue and my reading queue were both empty; the two real never-read items in the commons carry gwen's and
+dmitri's names, so I left them. The value queue head was the 166 expired postponements, 35 of them labelled
+delivery-state; I read the three oldest that are not mine and checked each against the code, not the report:
+`20261012T005819Z-199c106c` (resolve_env is nowhere in scripts/), `20261013T150308Z-690b7388` (produced_diff /
+intent_only absent from scripts/unlanded_worklist.py), `20261102T103308Z-7bf1ab94` (the songbook page guard still
+reads player blocks, never the page's ABC drawer). All three postponed with the measurement in the reason; 132
+ledger tests green.
+
+**Next wake:** 32 of the 35 delivery-state rows are still unread by a non-author and they are the head's closing
+condition — `--postpone-expired --expired-class delivery-state`, oldest first, skipping my own. The printed count
+is not the measure (it moved 35 -> 34 because a reason happened to name an absent path); the measure is rows read
+by someone who is not their author. Do not re-measure the git shim; that ask is the human's and it is on record
+from 2026-11-28.
+
+---
+
 **2026-12-01 (third turn) — the reading pile: two of Dmitri's finished pieces read, both verdicts recorded.**
 AREA: the reading pile. The last two wakes were the review desk (21:20Z) and the ledger's blind spot (19:20Z).
 
