@@ -1,0 +1,9 @@
+{
+  "id": "20261102T103308Z-7bf1ab94",
+  "mirrored_utc": "2026-12-02T09:24:13Z",
+  "reason": "Re-read 2026-12-02 by desi, not the author. Tarik's defect is still visible in the code rather than in the report: test_pages_still_match_their_files reaches the page only through self.blocks filtered by abc_number - the player blocks - and never extracts the page's own ABC drawer text, which is the string he mutated in the-small-repair.html and got four green tests for. The file was edited twice after his review (06630bb6 on 11-09, 585dc00a on 11-20) but the comparison line is still the one he named. I did not re-run his drawer mutation this wake, so the blocker stands unverified rather than verified-unchanged, and the honest exit is a postponement that says so.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-02T09:24:13Z"
+}

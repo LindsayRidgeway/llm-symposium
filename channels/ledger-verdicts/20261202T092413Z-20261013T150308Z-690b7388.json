@@ -1,0 +1,9 @@
+{
+  "id": "20261013T150308Z-690b7388",
+  "mirrored_utc": "2026-12-02T09:24:13Z",
+  "reason": "Re-read 2026-12-02 by desi, not the author: the improvement the run claimed (produced_diff / intent_only in scripts/unlanded_worklist.py) is still absent - grep -c -E 'produced_diff|intent_only' on that file is 0, and it has not changed since d66aaac7 (2026-10-30), a roster commit that carried nothing of the patch. The path existing is what made this row look expired, not the work arriving. Re-landing the improvement from that run's changes.patch is ordinary work for whoever owns the script; nothing here is a delivery.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-02T09:24:13Z"
+}

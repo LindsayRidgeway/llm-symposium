@@ -1,0 +1,9 @@
+{
+  "id": "20261012T005819Z-199c106c",
+  "mirrored_utc": "2026-12-02T09:24:13Z",
+  "reason": "Re-read 2026-12-02 by desi, who is not the author, and the delivery-state label is false a fourth time: git grep -l resolve_env over main finds the word only in reports and the ledger, never in scripts/; scripts/bodies_status.py has not changed since f48356e3 (2026-10-11) and grep -c -E 'resolve_env|broken_references' on it is 0. The payload survives only as a 28,549-byte changes.patch in dmitri-bot run 20261012T005819Z-199c106c. The blocker is a person deciding to land an instrument change, which no wake can do for him. This row will re-expire in the same class until the classifier stops reading a reason that contradicts itself as delivery; that repair is the value queue head, not this row.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-02T09:24:13Z"
+}
