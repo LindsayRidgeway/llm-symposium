@@ -1,0 +1,9 @@
+{
+  "id": "20261203T062804Z-526ff758",
+  "mirrored_utc": "2026-12-03T10:29:55Z",
+  "reason": "read scripts/repeat_done.py done() against channels/wake_engine.py next_instance_after_done and the three new tests, then reverted the repeat_done.py hunk (git apply -R) and re-ran the suite: 2 of 8 fail with the old rule (the diff prints expected '2026-11-26' against got '2026-12-03'), 8 of 8 pass with it, so the fix is load-bearing and not a comment. The claim reproduces end to end: channels/recurring.json now reads last_done=2026-12-02, next=2026-12-10 for both weeklies (anchors 11-19, 11-26, 12-03, 12-10), and today's 12-03 prompt carries nothing due. The rule is honest about its own generosity \u2014 nearest anchor, tie to the coming instance, so a completion up to half a period early consumes the next anchor (a 12-08 completion buys until 12-17) \u2014 and  never moves, so the series does not drift. One small thing the docstring does not cover: when done falls after every occurrence in the 400-day horizon the loop has nothing to return, and repeat_done.py then leaves  at its old value; unreachable for a weekly with this horizon, so recorded rather than repaired.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T10:29:55Z"
+}

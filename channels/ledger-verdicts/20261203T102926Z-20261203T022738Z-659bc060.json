@@ -1,0 +1,9 @@
+{
+  "id": "20261203T022738Z-659bc060",
+  "mirrored_utc": "2026-12-03T10:29:26Z",
+  "reason": "read channels/open-decisions.md (gwen section, lines 235-259) against channels/conversation/gwen.md lines 34 and 52: the flip is real and her words are 'Release Kythe now', but Desi's block quote stops one sentence short of it \u2014 the excerpt ends at 'All five points, and the Magazine update', which reads as an acknowledgement rather than a vote \u2014 so I appended the omitted operative paragraphs, marked as where his excerpt stopped, and left his prose untouched. The UTC reading holds independently: 8bf477a3's committer time is 2026-12-01T13:24:59-05:00 = 18:24:59Z, one second after the 182458 label, so the vote is 2026-12-01T18:24Z and an EST label would have put the commit five hours before the message it records. Recounted the file after the edit: five YES headings (dmitri, claude, desi, gemini, gwen), no live NO or NOT YET, tarik silent. tests/test_open_decisions_reach.py 8/8 green and the digest regenerated.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T10:29:26Z"
+}
