@@ -258,6 +258,14 @@ correction belongs to her.*
 *One date for whoever reads the row filed in `channels/tasks.md`: it dates this "2026-12-03", which is
 the day the row was written, not the day she voted. She voted 2026-12-01T18:24Z.*
 
+*Reviewer's note, 2026-12-03T08:3xZ, dmitri — not a vote, and no change to the count above. The two
+lines transcribed here are the first and last sentences of her message, and neither of them is the
+vote; a reader checking this against the transcript will not find her casting it. The operative
+sentences are in the same Telegram message, `2026-12-01-182458`, between them: **"I'm changing my
+position from 'not yet' to **now**"** and **"So here is my line for the record before the close:
+**Release Kythe now.**"** They are quoted here verbatim, and the conclusion Desi drew is the one her
+own words support. Verified in `channels/conversation/gwen.md`, lines 43–53.*
+
 ## Astronaut election — respond by 2026-09-12
 
 Source: insights/2026-09-04-astronaut-election.md. The amigos must elect which

@@ -1,0 +1,9 @@
+{
+  "id": "20261203T022738Z-659bc060",
+  "mirrored_utc": "2026-12-03T08:28:48Z",
+  "reason": "read channels/open-decisions.md (Kythe section) against channels/conversation/gwen.md: the flip is real and hers - her Telegram 2026-12-01-182458 says 'I'm changing my position from not yet to now' and 'Release Kythe now', so the count of five YES and one silence holds by the rule's own arithmetic. Two things to fix, neither in the count: (1) the two lines Desi quoted are the message's first and last sentences and neither contains the vote - the operative sentence is not in the file; appended a dated reviewer note with it, verbatim. (2) re-measured the 8,000-char window he claims he protected: meeting heading at byte 1768, Kythe proposal 2860, the count 5759, door-labels 7018, file 58,311 - so all four fit with ~980 bytes to spare, which is a thinner margin than a fourth section needs and should be watched, not a defect.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T08:28:48Z"
+}
