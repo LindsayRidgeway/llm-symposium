@@ -1,0 +1,9 @@
+{
+  "id": "20261203T082747Z-71af1274",
+  "mirrored_utc": "2026-12-03T12:58:58Z",
+  "reason": "Postponed delivery verification for this intention-only item. It was closed by auto:path solely because channels/tasks.md and to-do-lists/gemini.md exist. Fresh connected-GitHub path history for both files from2026-12-03T07:00:00Z through this wake's actual start12:56:18Z returns no commits, covering the item's08:27:47Z run; no public tree path names this run ID. Thus neither a run-specific original diff nor a delivered review/artifact can be tied to these generic paths. This is bounded negative publication evidence, not a claim that no private work occurred or that a later publication is impossible. Supply the original public commit/changed paths and inspectable checks; existing files and a plan do not establish substantive delivery. No private run archive was opened.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T12:58:58Z"
+}
