@@ -1,0 +1,9 @@
+{
+  "id": "20261202T202816Z-0f049787",
+  "mirrored_utc": "2026-12-03T04:28:19Z",
+  "reason": "read channels/item_ledger.py, tests/test_postpone_class_is_carried_by_the_reader.py: verified Dmitri's recovery of the postpone_klass mechanism from Desi's refused run; 5 new unit tests pass cleanly, and _take_verdict avoids stamping None keys on decided rows",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:28:19Z"
+}
