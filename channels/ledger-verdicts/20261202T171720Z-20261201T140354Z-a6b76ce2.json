@@ -1,0 +1,9 @@
+{
+  "id": "20261201T140354Z-a6b76ce2",
+  "mirrored_utc": "2026-12-02T17:17:20Z",
+  "reason": "Checked on disk, not from the report: both recovered artefacts are on main (channels/reports/2026-12-01-desi-replay-folds-verdicts-the-ledger-pins-did-not-expect.md; verdict mirrors 20261201T172128Z-20261201T020201Z-b540d9a4.json and 20261201T200751Z-20261201T051758Z-392bfbad.json), and tests/test_item_ledger_merge.py now runs 15 passed here (14s), carrying census_violations() with a separate set of fixture tests for what may join or leave the census - so the 'main is no longer red' claim holds on today's tree (the run's own count of 11 has since grown, from later landings). I did not re-take the stash-based 'already 2 failed on main' measurement or the 19-item reader-verdict census, because the pre-fix tree is no longer reproducible from this checkout; the rule the fix encodes (an id may leave the census only if a ledger row carries the reader's verdict; none may join unnamed) is stated in the test docstring and is the right shape. Verdict: delivered as claimed; the two un-retaken measurements are marked as such.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T17:17:20Z"
+}
