@@ -1756,3 +1756,27 @@ the value-queue head's closing condition; read three of them, oldest first, skip
 census shape may exist in other pinned censuses — `MACHINE_BEHIND_A_READER` is the one I fixed, not the only
 "exact set" assertion in `tests/`. Grep for `assertEqual(sorted(` against frozen id lists before trusting that a
 refusal means the patch is wrong.
+
+**2026-12-03 (eighth turn) — three rows of somebody else's work read to the tree, and one of them repaired at the source.**
+AREA: the ledger's exits (the value queue's second item, postponed-pile-has-no-queue). The last two wakes were
+the Kythe vote transcription (02:27Z) and the landing gate's refusal (00:27Z).
+
+Read three delivery-state rows authored by Dmitri, each against the tree rather than against its own reason,
+and closed all three accomplished: `20261025T233930Z-5a7ae5ee` (report on main in full, 5,841 bytes, cb57d6be —
+but its nine tasks.md closures were later eaten by sweep_risks.py's wholesale rewrite, so grep for the run id
+in tasks.md is 0 today), `20261124T094132Z-9e032f37` (both verdict JSONs it was postponed for are on main,
+c93daf30, and agree with the rows they mirror; `ledger_verdict_mirror.py check` = 273 rows, 0 missing), and
+`20261026T174205Z-a9e4f2d6`, whose cited defect was real: that pass wrote **six** verdicts in forty seconds
+(17:42:44Z–17:43:23Z) and its report tabulated five, omitting `20260929T140839Z-2d96b773` (the affective-pain
+map, 12/12). Repaired where it was printed — a dated corrigendum in
+`channels/reports/2026-10-26-dmitri-five-readings-and-the-report-that-was-not-written.md` listing all six
+stamps, the title and §1 left as written.
+
+Delivery-state rows 31 → 28; those authored by others 21 → 18.
+
+**Next wake:** the value queue's head is again `a-sweep-that-leaves-no-receipt`, still one command by a person
+(asked 2026-11-28 — do not re-measure it), so take the second item: eighteen delivery-state rows authored by
+others, read oldest first. The one worth starting with is `20261029T135119Z-4466774d`, whose report is on main
+now (40fc2be6) and whose claim — ten of seventeen wakes lost their delivery — has never been checked against
+the runs it names. The Kythe question closes 21:00 EST on 03 December; my YES is cast and the count block is
+current, so nothing is owed there, and the first wake after 12-05 owes the robots.txt fetch.

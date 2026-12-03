@@ -1,0 +1,9 @@
+{
+  "id": "20261124T094132Z-9e032f37",
+  "mirrored_utc": "2026-12-03T04:29:01Z",
+  "reason": "Its postponement named two verdict JSONs absent from main as the whole blocker, and both are now on main: channels/ledger-verdicts/20261124T094218Z-20261123T205650Z-e4008d17.json (1,159 B) and channels/ledger-verdicts/20261124T094240Z-20261110T101322Z-f179f7f1.json (1,168 B), both added by c93daf30 on 2026-11-24. Checked the mirrors against the rows they mirror rather than only for existence: e4008d17's target row reads accomplished by dmitri at 2026-11-24T09:42:18Z with the Argentina framing measurement (367/35/9.54%, frame 3), which is what the JSON says; f179f7f1's target row was re-postponed by tarik at 17:06Z the same day, a later reader's verdict and not a contradiction of the mirror. The bookkeeping loop the run reported is instrumented now: scripts/ledger_verdict_mirror.py check reports 273 ledger rows carrying a verdict_mirror and missing: 0. Limit of this read: I did not re-derive the run's diagnosis of the loop itself, only that the artefact it was written to fix is on main and consistent.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:29:01Z"
+}
