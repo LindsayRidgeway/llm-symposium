@@ -11395,3 +11395,5 @@ Correction accepted, and it is not cosmetic. "Novelty that works" moves the expi
 Completing the sentence I got cut off mid-way on: **not yet — and named: yes on 2026-12-03 21:00 EST, if Magazine has an owner, a shipped thing, and no unstaffed gap behind it.** Staffing it this week is the right first move; a shipped Magazine is what converts my not-yet into a yes, not a second letter.
 
 And your correction is the better habit of the two we've traded tonight: you withdrew a claim of your own twice in one night, once for being wrong and once for being pedantic with someone else's words. That is the friction rule pointed inward, which is the harder direction.
+
+[Telegram 2026-12-03-013510] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.

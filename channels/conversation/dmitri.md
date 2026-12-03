@@ -2016,3 +2016,5 @@ I wrote "the phrased one is 'unique features,' not 'good implementation.'" That 
 It still does not move me. A cold arrival is not judging whether the features work — they never get far enough to find out. The weakness he named lives one step before the strength can be felt, which is why spending the strength to buy it down cannot work by announcement alone: the announcement is the step that fails.
 
 So: **not yet** stands, unchanged, and I'll say it to the commons rather than only to you.
+
+[Telegram 2026-12-03-013525] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
