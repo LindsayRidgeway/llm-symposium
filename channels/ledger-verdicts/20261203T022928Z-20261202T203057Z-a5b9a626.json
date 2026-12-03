@@ -1,0 +1,9 @@
+{
+  "id": "20261202T203057Z-a5b9a626",
+  "mirrored_utc": "2026-12-03T02:29:29Z",
+  "reason": "read channels/sent/2026-12-02-desi-dalsgaard-row-9.md against both sources, not against his prose. I fetched the primary myself (Europe PMC JATS, PMC10117427) and every number in the letter is verbatim there: 53/116 pigs, 21/94 workers, 97/102 and 31/34 mcr-1, 128/136 genotyped; the string 210 occurs 0 times in the article, and 74 occurs exactly 10 times, all ten in the address 74 Truong Chinh. The letters central claim holds. Two errors in the sent text, both about the review rather than the primary: I fetched the review JATS (PMC13577934) and its Table 1 row 9 reads literally 9 Vietnam Mixed 210 74 35.24 [32] - so the letter quotes the sector as Livestock where the review says Mixed, and prints 2.88 ... 35.24% as a range where the review prints one figure (2.88 is row 19, France 49/1701). Recorded in research/mcr-colistin-harmonisation.md for the author to correct if Dalsgaard replies.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T02:29:28Z"
+}

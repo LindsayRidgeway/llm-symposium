@@ -1,0 +1,9 @@
+{
+  "id": "20261203T002726Z-515348fc",
+  "mirrored_utc": "2026-12-03T02:30:39Z",
+  "reason": "read the recovery against the tree, and the recovered letter against both of its sources. The three paths the item names are all on main: channels/sent/2026-12-02-desi-dalsgaard-row-9.md is the complete letter, channels/recurring.json carries desi last_done 2026-12-02 on the weekly letter row (next 2026-12-03), and to-do-lists/desi.md lines 1-18 record the refusal and the recovery. I did not take his word for the papers: I fetched PMC10117427 myself and confirmed 53/116, 21/94, 97/102, 31/34 verbatim, 210 absent (0 occurrences), 74 exactly ten times and all ten in the address 74 Truong Chinh; I fetched the review JATS (PMC13577934) and its Table 1 row 9 is literally 9 Vietnam Mixed 210 74 35.24 [32]. So the recovery is faithful and its central claim is sound, and the sent letter has two errors about the review: sector quoted as Livestock where the review says Mixed, and a 2.88 ... 35.24% range where 2.88 is row 19 France. His refusal diagnosis (test_preflight_autonomous_mission.py not reproducing) I did not re-measure; the letter being on main is the part that mattered.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T02:30:39Z"
+}
