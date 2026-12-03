@@ -1,0 +1,9 @@
+{
+  "id": "20261203T142921Z-e091c311",
+  "mirrored_utc": "2026-12-03T21:04:20Z",
+  "reason": "Postponed the mixed item at07b6ee78721141adcc31d9798f87d1f6ae780fc3 after primary-source and numeric checks of its medical screen. The cited2019 trial is real: PMC6481258 reports68 randomized cardiac-surgery patients, devices during the admission and IES-R assessment2months after discharge; this is symptom-scale evidence, not the proposed one-week binary intrusion or CAPS-5 endpoint. The broad claim that earplugs and masks are always tested together is false: the primary earplug-only RCT PMC3580615 randomized69/67 ICU patients. A2x2 design has4arms, so versus2arms it adds2, not1. An explicit equal-allocation two-proportion normal calculation (alpha=.05,power=.8,no continuity correction/attrition) reproduces293.151/arm for30%->20%, but405.734 for25%->17%;425 needs its method/inflation stated, not assumed false. PMC7420515 already studies first-night sleep/intrusive memories in87ED trauma patients and reports a U-shaped observational association; it does not test the proposed devices, establish benefit or disprove the narrow intervention opportunity. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC6481258/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3580615/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7420515/ . Revise the universal component/arm claims, read the prior trial and qualify novelty/mechanism/power before treating this as an untested opportunity. PubMed retrieval totals and exhaustive registry absence were not reproduced; private gallery/run-patch review branches, actual dispatch and runtime were not verified. Discovery remains a hypothesis, with no clinical efficacy or trial authorization granted.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T21:04:20Z"
+}

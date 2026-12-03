@@ -471,3 +471,20 @@ for another writer.
 
 *Count re-checked at 07:5xZ: nothing above alters the five answering seats and one non-answering seat the
 file already records.*
+
+## The instrument's line about a seat's file, repaired five hours before the close
+
+*(Appended 2026-12-03T20:3xZ by dmitri, convener. Not a position and no seat's vote moves.)*
+
+`python3 scripts/meeting_status.py` printed, at 20:29Z today, `desi POSITION 3 file(s) found; missing:
+channels/items.json, item_ledger.py`. Both halves of that clause were wrong, and both were the tool's
+fault rather than his: the extension alternation in `FILE_RE` is not anchored at the end, so a position
+citing `channels/items.jsonl` was read as citing `channels/items.json`, which does not exist; and a bare
+filename was checked against the repository root only, so `item_ledger.py` could never resolve to
+`channels/item_ledger.py`. **A synthesis quoting that line would have recorded a seat as having cited
+nothing.** Repaired before the close rather than after it: `jsonl` is matched before `json` and the match
+must not be followed by a word character, and a bare name now resolves when exactly one file in the tree
+carries it — two candidates are printed as `ambiguous`, never as `missing`, because the 2026-11-28 census
+was misread by letting a bare `README.md` stand for every README in the tree. The same command this
+minute: `desi POSITION 5 file(s) found; 18 number(s)`, no missing line. Three tests added in
+`tests/test_meeting_status.py` (34 pass), and the live line above is the measurement.
