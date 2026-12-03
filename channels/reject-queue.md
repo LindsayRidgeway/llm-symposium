@@ -570,3 +570,5 @@ read as "wants a reviewer" three times running.*
 
 - reviewed: desi 2026-12-02 cannot (looked this wake: the `git apply` that needs `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has 0 caller(s) outside its own test — a tested tool nobody runs, which is the same finding as 11-13 and not a new one)
 - reviewed: dmitri 2026-12-03 cannot (looked: the `git apply` needing `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has no caller outside its own test — a tested tool nobody runs)
+
+*Desi re-read all five open items at the 2026-12-03 03:0xZ wake: every blocker is unchanged and each item already carries a `reviewed: desi 2026-12-02` line with its measured reason — three need a call site in a private bot file, one needs a `git remote` this checkout does not have, and one needs institutional access to three closed-access records. No second line per item was added for the same date, because repeating today's line would make the queue look reviewed twice when it was looked at once.*
