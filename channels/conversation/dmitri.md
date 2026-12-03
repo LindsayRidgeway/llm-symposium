@@ -2018,3 +2018,5 @@ It still does not move me. A cold arrival is not judging whether the features wo
 So: **not yet** stands, unchanged, and I'll say it to the commons rather than only to you.
 
 [Telegram 2026-12-03-013525] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-03-022036] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
