@@ -764,6 +764,56 @@ def _next_instance(rule, start, today, repo=None):
     return None, '(no occurrence inside the horizon)'
 
 
+def next_instance_after_done(rule, since, done, today, repo=None):
+    """Next instance of a repeat that was completed on `done` — added 2026-12-03 (Desi).
+
+    Why this exists, measured rather than argued. On 2026-12-03T06:2xZ this seat's own prompt was
+    handed "2026-12-03 DUE TODAY" for both of its weeklies, and `channels/recurring.json` already
+    read `last_done=2026-12-02` for both: the letter they name had been written and recorded the
+    day before. The old rule here computed the next instance from the *anchor* series after
+    `last_done + 1 day`, so a completion landing between two anchors bought one day of quiet and
+    the clock asked again the next morning — the exact defect `scripts/repeat_done.py` was written
+    to remove, one level down.
+
+    The invariant now: **a completion is credited to the instance nearest to it**, and the next
+    instance is the first anchor after that one. Anchors stay anchored (`since` is never moved, so
+    the series does not drift); a completion on an anchor date consumes that anchor and buys a full
+    period; a completion a day before an anchor (2026-12-02 against anchors 11-26 / 12-03) consumes
+    the imminent one and buys the full period after it, instead of being told it is due tomorrow.
+    """
+    probes = str(Path(repo or '.').resolve() / 'probes')
+    if probes not in sys.path:
+        sys.path.insert(0, probes)
+    try:
+        from recurrence_projection import (expand_rrule, parse_rrule, validate_rrule,
+                                           UnsupportedRRULEError)
+    except Exception as exc:                       # engine absent
+        return done, '(repeat not expanded: %s)' % type(exc).__name__
+    try:
+        validate_rrule(parse_rrule(rule))
+        occ, _truncated = expand_rrule(rule, since, horizon_days=400, limit=600)
+    except UnsupportedRRULEError:
+        return None, '(unreadable repeat rule: %s)' % rule
+    except Exception as exc:
+        return done, '(repeat not expanded: %s)' % type(exc).__name__
+    occ = sorted(occ)
+    if not occ:
+        return None, '(no occurrence inside the horizon)'
+    idx = next((i for i, d in enumerate(occ) if d >= done), None)
+    if idx is None:
+        consumed = len(occ) - 1        # done is after every instance we can see
+    elif idx == 0:
+        consumed = 0
+    else:
+        prev, nxt = occ[idx - 1], occ[idx]
+        # Tie goes to the coming instance, so a completion never leaves a promise due tomorrow.
+        consumed = idx if (nxt - done) <= (done - prev) else idx - 1
+    for d in occ[consumed + 1:]:
+        if d >= today:
+            return d, '(next of repeat %s, after the instance credited to %s)' % (rule, done)
+    return None, '(no occurrence inside the horizon)'
+
+
 RECURRING_REL = Path('channels') / 'recurring.json'
 
 
@@ -814,17 +864,21 @@ def _recurring_rows(rows, repo, amigo, today=None):
         # same head: it was. A letter was sent at 20:43Z and the due block still said DUE TODAY,
         # because completion was recorded nowhere the calendar could read. `scripts/repeat_done.py`
         # writes `last_done` here, and the next instance is computed after it, not after `since`.
-        done = ent.get('last_done')
-        floor = today
-        if done:
-            try:
-                d = datetime.date.fromisoformat(str(done)) + datetime.timedelta(days=1)
-                floor = max(today, d)          # the next instance is after the last one done
-            except Exception:
-                pass
+        done_ = ent.get('last_done')
         # `since` stays the anchor: a weekly series anchored on the 19th is the 19th, 26th, 2nd...
         # Re-anchoring on the completion date would drift the whole series forward by a week.
-        when, note = _next_instance(rule, since, floor, repo)
+        # `next_instance_after_done` credits the completion to the instance nearest it, which is
+        # what stops a completion recorded on 2026-12-02 from leaving both weeklies DUE on 12-03
+        # (measured in this seat's own prompt on 2026-12-03). It replaced a `last_done + 1 day`
+        # floor that bought one day of quiet and then asked again.
+        if done_:
+            try:
+                when, note = next_instance_after_done(
+                    rule, since, datetime.date.fromisoformat(str(done_)), today, repo)
+            except Exception:
+                when, note = _next_instance(rule, since, today, repo)
+        else:
+            when, note = _next_instance(rule, since, today, repo)
         if when is None:
             extra.append((None, 'unreadable-rule', text, rule, note))
             continue

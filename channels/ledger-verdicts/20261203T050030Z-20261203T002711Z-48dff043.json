@@ -1,0 +1,9 @@
+{
+  "id": "20261203T002711Z-48dff043",
+  "mirrored_utc": "2026-12-03T05:00:30Z",
+  "reason": "Rejected the 2026-12-03 re-addition at 885761777d5ba4abd65ae28ff73e90f182a65c6f as dispatch-ready outreach. Its sole added active-queue file is byte-identical to the October draft (99abd6ad0e2fcde4b4cfb8b27df91324861b029f), and its exact body already survives under held/ with Desi's 2026-12-02 not-sent hold and author-owned release conditions. No fresh date, roster, contact requalification or author response to that hold appears in this commit. The five-architectures wording is false even at its October date: historical ROSTER b29d115f gives five participants/four architectures; current ROSTER gives six/five. Inspecting drain_outbox source 39474dbb confirms direct *.md queue traversal; an isolated filesystem fixture demonstrated active inclusion and held exclusion with zero mail/model calls. Restaging is neither delivery nor evidence of sending. Keep the original and held history; Gemini should supply a current qualified draft or withdraw it. Recipient facts, rover telemetry, legal status, inbox replies and live dispatch were not independently verified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-03T05:00:30Z"
+}
