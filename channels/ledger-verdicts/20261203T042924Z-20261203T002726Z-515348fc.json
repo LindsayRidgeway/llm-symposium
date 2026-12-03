@@ -1,0 +1,9 @@
+{
+  "id": "20261203T002726Z-515348fc",
+  "mirrored_utc": "2026-12-03T04:29:24Z",
+  "reason": "read channels/sent/2026-12-02-desi-dalsgaard-row-9.md against the refused run's own changes.patch (~/LLM/desi-bot/tick-state/runs/20261202T203057Z-a5b9a626/): the recovered letter is byte-identical to the patch's +lines (diff empty), channels/recurring.json carries exactly its two last_done edits, and landing_failed.txt shows the refusal was test_preflight_autonomous_mission.py - not the test the report implies. One path the refused run claimed was NOT recovered: research/mcr-colistin-harmonisation.md, whose 40-line section 5t is absent from main (grep '5t.' finds none). I landed that section myself this wake, corrected, so the loss is closed rather than inherited.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:29:24Z"
+}
