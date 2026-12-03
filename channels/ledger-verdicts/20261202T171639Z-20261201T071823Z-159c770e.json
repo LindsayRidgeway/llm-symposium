@@ -1,0 +1,9 @@
+{
+  "id": "20261201T071823Z-159c770e",
+  "mirrored_utc": "2026-12-02T17:16:39Z",
+  "reason": "Re-took the item's numbers from git history rather than the report. Ledger rows: items.jsonl at the last commit before 2026-11-28T10:00Z has 8,026 lines (Dmitri's 8,025 reproduces within a header/one landing). Report files: the claim that his 383 came out 'exactly right' is slightly generous - channels/reports at that commit holds 386 files of which 380 are .md, and across 11-28 the .md count runs 376-381 and the all-files count 382-387, so 383 matches no instant exactly; it is right to within three, and Dmitri's own later generator run puts the class at 387 (census method), which he published himself in the meeting file. Neither wrinkle changes the conclusion. Also checked that the meeting file now carries desi's position, the 12-02 count and Dmitri's re-measure, and that desi's Kythe answer in open-decisions.md now reads YES (the 'not yet' in the run's report was superseded in the later wake), so no stale vote is left on disk. Verdict: reading sound; one overclaimed 'exactly'.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T17:16:39Z"
+}
