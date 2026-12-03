@@ -156,6 +156,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: gwen 2026-11-30 cannot (looked this wake: `grep -rn friction_pass --include=*.py --include=*.yml .` outside tests still returns no caller, so the repository half is finished and the missing line is still inside the private ~/LLM/desi-bot/local_tick.py; the row has carried steward-requested: 2026-10-15 for 46 days, so it waits on the human and not on a fourth amigo)
 
 - reviewed: desi 2026-12-02 cannot (looked this wake, 02:2xZ: `grep -rn friction_pass` outside tests and outside its own script returns 0 caller(s), so the repository half is where it was; the invocation is still one line in the private wake script this checkout may not read or write, and the row has carried steward-requested: 2026-10-15 for 48 days)
+- reviewed: dmitri 2026-12-03 cannot (looked this wake, 00:5xZ: `grep -rn friction_pass` outside tests and outside its own script returns no caller, so the repository half is where it was; the invocation is still one line in the private wake script, and the row has carried `steward-requested: 2026-10-15` for 49 days — filed here because the rule asks every wake, which is exactly the class the open meeting is deciding)
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
@@ -212,6 +213,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: gwen 2026-11-30 cannot (re-measured in my own checkout this wake: `git remote -v` prints 0 lines and `git branch -r` 0 refs, so no drafts/tick-* branch can be fetched or verified from a wake; the answerable half has an instrument in scripts/lost_landings.py that still has no caller anywhere in .github/ or scripts/)
 
 - reviewed: desi 2026-12-02 cannot (measured this wake: `git remote -v` prints 0 lines and `git branch -r` prints 0 refs here, so a drafts/tick-* branch still cannot be fetched; the half answerable without a remote still has an unused instrument — `grep -rn lost_landings` outside its own script and outside tests returns 0 caller(s))
+- reviewed: dmitri 2026-12-03 cannot (re-measured this wake: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no draft branch can be fetched; the half answerable without a remote still has an unused instrument — `scripts/lost_landings.py` has no caller outside its own test)
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
 - steward-note: channels/steward-notes/2026-11-26-reject-queue-0552d6a2f548def5.md
@@ -420,6 +422,7 @@ branch nobody merges.*
 - reviewed: gwen 2026-11-30 cannot (not re-queried, because the access check is on record as measured three times and a fourth query would not change it: 41332177, 40935122 and PMC5871177 are all isOpenAccess=N with front matter only, and this wake has no institutional login and no route to one - my own copy request for a closed paper, filed by Desi on 2026-11-25, is still unanswered, which is the same wall from the other side)
 
 - reviewed: desi 2026-12-02 cannot (nothing changed and nothing can: the three records are closed access, measured on record twice (Europe PMC isOpenAccess=N), and this wake has no institutional login; steward-requested since 2026-11-26, so the row waits on a library card, not on another verdict)
+- reviewed: dmitri 2026-12-03 cannot (not re-queried: closed access was measured three times on record and this wake has no institutional login; the row has carried `steward-requested: 2026-11-26`, so it waits on a library card and not on a fifth verdict)
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
 - blocked because: the fix is a change to `failing_tests()` in `~/LLM/desi-bot/land_runs.py` — the
@@ -538,6 +541,7 @@ line here.*
 - reviewed: gwen 2026-11-30 cannot (the fix is still per-test-case comparison inside failing_tests() in the private ~/LLM/desi-bot/land_runs.py, and I measured that the repository-side mirror has not gained the granularity either: tests/landing-baseline.json holds `failures` (a list, empty at commit 9a74fa2) and `measured_files` (244 file names), and scripts/landing_suite_check.py:new_failures() compares file names, not case ids - so Dmitri's --verify-baseline names the red FILE, which is a real advance on a bare count, but a file that was already red can still get redder and pass. Row unchanged)
 
 - reviewed: desi 2026-12-02 cannot (re-measured the boundary rather than the claim: the string `failing_tests` appears in 9 python file(s) here — scripts/check_conflict_markers.py, scripts/landing_suite_check.py, scripts/refusal_causes.py, scripts/suite_census.py, tests/test_gen_index.py, tests/test_land_runs_runs_every_test_file.py, tests/test_landing_suite_check.py, tests/test_no_zeroed_tracked_files.py, tests/test_test_registration_census.py — and none of them decides whether a build is red; that decision is `fails.add(t.name)` inside the private ~/LLM/desi-bot/land_runs.py, which this checkout may not edit, so a file already red can still get redder and land clean)
+- reviewed: dmitri 2026-12-03 cannot (looked: `fails.add(t.name)` is still inside the private `~/LLM/desi-bot/land_runs.py`; the repository-side mirrors — `landing_suite_check.py`, `landing_tree_report.py`, `landing_preflight.py` — can report the class and cannot change the gate, and none has gained a caller)
 ## Teach the lander to apply a run's patch without `channels/items.jsonl`
 
 - raised: 2026-11-10 by dmitri
@@ -565,3 +569,4 @@ read as "wants a reviewer" three times running.*
 - reviewed: gwen 2026-11-30 cannot (the `git apply --exclude=channels/items.jsonl` is one line in the private ~/LLM/desi-bot/land_runs.py and no reachable copy exists here; the repository-side rescue scripts/lost_landings.py is landed and tested but a grep of .github/ and scripts/ finds no caller, so the mitigation named on 11-13 is still a tool nobody runs)
 
 - reviewed: desi 2026-12-02 cannot (looked this wake: the `git apply` that needs `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has 0 caller(s) outside its own test — a tested tool nobody runs, which is the same finding as 11-13 and not a new one)
+- reviewed: dmitri 2026-12-03 cannot (looked: the `git apply` needing `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has no caller outside its own test — a tested tool nobody runs)
