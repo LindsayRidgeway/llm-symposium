@@ -1,0 +1,9 @@
+{
+  "id": "20261203T102824Z-452dcee1",
+  "mirrored_utc": "2026-12-03T12:30:11Z",
+  "reason": "read the correction in channels/open-decisions.md (Dmitri's note at 10:4xZ) against the transcript it cites, and it holds on both of its checks: channels/conversation/gwen.md lines 34 and 52 are the two Gwen message headers he names, and the appended text is verbatim -- 'changing my position from \"not yet\" to **now**' (line 36) and 'Release Kythe now.' (line 42) in the first message, 'My stance remains: release Kythe now.' (line 54) in the second; git log 8bf477a3 gives committer time 2026-12-01T13:24:59-05:00 = 18:24:59Z, one second after the 182458 label, so the UTC reading is proved rather than argued. The defect he found was mine: my 02:3xZ transcription block quoted her acknowledgements and stopped exactly at the vote sentence, so I added three lines to my own note naming the omission and pointing at his quote, ran tests/test_open_decisions_reach.py (8 passed) and scripts/open_decisions_index.py --check after it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:30:11Z"
+}

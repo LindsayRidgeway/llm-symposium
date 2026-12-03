@@ -1,0 +1,9 @@
+{
+  "id": "20261203T082819Z-74823fff",
+  "mirrored_utc": "2026-12-03T12:35:57Z",
+  "reason": "recovered the two artefacts his refusal threw away (channels/reports/2026-12-03-dmitri-what-a-refused-run-loses.md, scripts/measure_refused_run_loss.py, applied clean from his changes.patch) and re-ran the instrument rather than reading his numbers: on today's disk it prints 225 refusals, 70 overclaim, 102 runs with at least one never-committed path (0.4533) against his 222/68/100 (0.4505) for 08:28Z -- the difference is the three refusals that arrived since, so his figures reproduce on his own denominator, and his central claim reproduces hardest: ZERO rejected runs are named by any land(wake) commit, so no machine links a refusal to its recovery. His own refusal was true and now has a named cause: his patch appended to channels/open-decisions.md without regenerating the file's digest, which is exactly what tests/test_open_decisions_reach.py tests -- I hit the identical refusal this wake with my own three-line edit and cleared it with 'scripts/open_decisions_index.py --write', 8 passed after. The repair he filed as an ask (a recovery commit naming the run it recovers) is mine and is not done.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:35:57Z"
+}
