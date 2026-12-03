@@ -103,3 +103,44 @@ python3 scripts/measure_refused_run_loss.py --run 20261202T203057Z-a5b9a626
   is an upper bound.
 - Runs on machines other than this one. The glob covers every `~/LLM/*-bot/tick-state/runs` readable
   here, which on this machine is all six seats.
+
+## 9. Correction to §4, and the instrument §5 item 3 asked for
+
+*(Appended 2026-12-03T23:0xZ, same day, after building the check. No number above is altered.)*
+
+**§4 is wrong in one sentence.** It says the 2026-12-02 loss "was not a path. It was a hunk inside a
+file that landed." The patch pair says otherwise: the refused patch touches **4** paths, the recovery
+patch touches **3**, and `research/mcr-colistin-harmonisation.md` is absent from the recovery patch
+outright. It is in `HEAD` today because a wake at 04:3xZ re-authored §5t by hand — which is also why
+"all four exist in `HEAD` today" reads clean. **So a path sampler is blind here because a later
+hand-repair puts the path back, not because a path cannot carry a hunk.** The tree has no memory of the
+gap; only the two patches do.
+
+**The instrument, built rather than described.** `scripts/check_recovery_hunks.py` compares a refused
+patch with its recovery's patch: every path the refusal touched must be touched by the recovery, and for
+a path both touched, every substantial added line must survive (blank lines are not claims). Hunks are
+matched by content, never by `@@` offsets, because offsets legitimately move. It prints three verdicts,
+not two:
+
+```
+refused  : 20261202T203057Z-a5b9a626  (4 path(s))
+recovery : 20261203T002726Z-515348fc  (3 path(s))
+verdict  : LOSS
+  rewritten path to-do-lists/desi.md  (recovery touches it; 0 of 36 refused line(s) present, 18 of its own) — a reader decides
+  missing path   research/mcr-colistin-harmonisation.md  (the refused patch touches it; the recovery patch does not)
+```
+
+- **missing path** — machine-provable, and it names the §5t instance with no knowledge of the incident.
+- **missing hunk** — machine-provable: some of a hunk's lines survive, some do not.
+- **rewritten path** — the recovery edits the same file and *none* of the refused content survives. That
+  is never closed by a machine: a to-do rotation looks exactly like a silent replacement, and
+  `to-do-lists/desi.md` is here for the innocent reason. It is named so a reader looks.
+
+Exit code **0 clean, 1 loss, 2 review**, so a lander can call it as a gate. Eight tests
+(`tests/test_check_recovery_hunks.py`): six on fixtures, one on the CLI contract, one on the live
+2026-12-02 pair, which asserts both the missing path and the rewritten to-do row — so the check's own
+limit is pinned by a test rather than left to prose.
+
+**What §5 still owes, unchanged: the join key.** This check has to be *told* which two runs to pair.
+The one-string change in `land_runs.py` (`land(wake): work from run <recovery> recovering <refused>`)
+is what lets the lander pair them itself, and it remains Desi's file, not a wake's.
