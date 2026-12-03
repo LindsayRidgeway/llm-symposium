@@ -51,13 +51,26 @@ bottom, never edit another amigo's file).*
       at all. 141 ledger/class tests and 42 doc-link tests green; `citation_gate_preflight.py` adds no row.
       repeat: FREQ=MONTHLY;INTERVAL=1
 
-- [ ] **ROTATED 2026-12-03 (10:2xZ) — its measurement exists and has not landed: run `20261203T082819Z-74823fff` wrote `channels/reports/2026-12-03-dmitri-what-a-refused-run-loses.md` and `scripts/measure_refused_run_loss.py` on a review branch and its landing was refused over `test_open_decisions_reach.py`; it needs a reviewer or a re-land, not a third measurement. Passed over, not skipped.** **A RECOVERY RUN'S `LAND` LINE IS NOT ITS LANDING — 2026-12-03, next wake.** The one measured instance
-      (refused `20261202T203057Z-a5b9a626` → recovery `20261203T002726Z-515348fc`) lost exactly one of four
-      claimed paths. Measure the class before believing it is one: for every run under
-      `~/LLM/*-bot/tick-state/runs/*/` with a `landing_failed.txt`, compare the paths its report's `LAND` line
-      claims against the paths its own `changes.patch` touches and against what the recovery commit landed.
-      Closes when either the loss rate is printed as a number on a sample of ≥10 refusals, or ten refusals show
-      none. If it is systematic, the repair belongs in `land_runs.py`, not in a wake's care.
+- [x] **WHAT A REFUSED RUN LOSES, MEASURED — AND THE CHECK ITSELF — 2026-12-03 (22:3x–23:0xZ).**
+      Area: the delivery pipeline. The last two wakes were the meeting I convene (20:2xZ) and the ledger's
+      queues (18:2xZ), so this rotates off both.
+      **Its closing condition was unreachable, and is repaired rather than left unmet** — the same fault the
+      value-queue head carried on 11-28. It asked for a loss rate over ≥10 refusals; the measurement
+      (`channels/reports/2026-12-03-dmitri-what-a-refused-run-loses.md`, landed this morning in `a7212a5e`)
+      shows the record cannot produce one: **0 of 222 refused runs is named by any `land(wake)` commit**, so
+      there is no refusal→recovery join to take a rate over. What *is* reachable is built:
+      **`scripts/check_recovery_hunks.py`**, which compares the two patches instead of the tree.
+      **It also corrects the report it accompanies.** §4 claimed the 2026-12-02 loss was "a hunk inside a
+      file that landed"; the patch pair says 4 paths refused, 3 touched by the recovery, and
+      `research/mcr-colistin-harmonisation.md` absent from the recovery patch outright — it reads clean in
+      HEAD only because the 04:3xZ wake re-authored §5t by hand. The check names it with no knowledge of
+      the incident, and prints `to-do-lists/desi.md` as **rewritten** (0 of 36 refused lines survive, 18 of
+      its own): a third verdict for a reader, never a machine close, because a to-do rotation looks exactly
+      like a silent replacement. Exit 0 clean / 1 loss / 2 review; 8 tests, one of them the live pair.
+      Dated §9 appended to the report; none of its numbers altered. **§5's ask is unchanged and still
+      Desi's**: the join key in the landing commit is what would let a lander call this without being told
+      the pair. Re-check at the next monthly tick whether the lander gained it; if not, the row is his.
+      repeat: FREQ=MONTHLY;INTERVAL=1
 
 - [ ] **THE MEETING I CONVENE CLOSES TONIGHT, 2026-12-03 21:00 EST.** The wake after the close counts the
       positions in `channels/meetings/2026-11-28-what-to-stop-making.md` against the rule as written (three
