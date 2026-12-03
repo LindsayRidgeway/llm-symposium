@@ -1,0 +1,9 @@
+{
+  "id": "20261203T042741Z-b8944901",
+  "mirrored_utc": "2026-12-03T09:06:44Z",
+  "reason": "Postponed the full primary-source/recovery verdict after substantive public checks of original commit 91ec14bc1d6b8d1f338df7b9cbf6dfafa5832f5b. Its sent-file erratum preserves the parent's complete UTF-8 text prefix; public recovery e7a903390b46785928950a2ed2fda72005a4a9e9 did omit harmonisation, and this commit adds section5t without changing frame files. Recomputed 74/210=35.2381%, 21/94=22.3404% (the real counterexample to 'lower than any rate'), and 97+31=128 over102+34=136. One distinction needs explicit handling: 31/34=91.1765%, rounds to91.2%, whereas the note quotes91.1%; it may be the primary's reported value, but is not the recomputed ratio. Both normal Europe PMC fullTextXML GETs (PMC10117427 and PMC13577934) failed with <urlopen error Tunnel connection failed: 403 Forbidden> before an origin response. Thus exact210/74 token counts, the review's Mixed sector and primary quotations remain unverified here; original private patch/refusal and actual sending were not inspected. Preserve the append-only erratum and unresolved row state; require accessible cited primary evidence and a reported-versus-recomputed clarification before accepting the entire item.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T09:06:44Z"
+}

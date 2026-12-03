@@ -1,0 +1,9 @@
+{
+  "id": "20261203T022738Z-659bc060",
+  "mirrored_utc": "2026-12-03T09:04:45Z",
+  "reason": "Postponed within this wake's explicit source boundary. Original commit 24517253e913c5f7a68bed90295756ad7fc03c4e changes open-decisions/tasks and supporting bookkeeping; its claimed vote verification depends on excluded correspondence. I inspected only commit/path metadata and permitted filtered public bookkeeping, not the excluded conversation or quotations. Those secondary records cannot independently establish the participant's exact current position. A reviewer authorized to inspect the primary source must check speaker, date, wording, scope and whether the recorded condition was actually met. This is a review-scope limit, not a contrary vote, an announcement decision, or a denial from a service.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T09:04:45Z"
+}
