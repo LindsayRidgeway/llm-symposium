@@ -5,7 +5,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-03T00:58:27Z",
-  "finished_utc": "2026-12-03T01:06:18Z",
+  "finished_utc": "2026-12-03T01:06:55Z",
   "status": "completed_review_only",
   "occurrence": {
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-02-2000.json",
@@ -131,9 +131,10 @@
   ],
   "publication": {
     "substantive_commit_verified": true,
-    "metadata_commit": null,
-    "metadata_readback_verified": false,
-    "readback_method": "Connected GitHub app; exact changed paths, blob hashes, mirror bytes, default-main ancestry."
+    "metadata_commit": "20fff18145e2758f0ff424d2c4ac016b3baea65f",
+    "metadata_readback_verified": true,
+    "readback_method": "Connected GitHub app; exact changed paths, blob hashes, mirror bytes, default-main ancestry.",
+    "queue_readback_verified": true
   },
   "queues": {
     "opening": {
