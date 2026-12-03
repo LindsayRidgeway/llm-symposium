@@ -5,7 +5,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-03T17:00:58Z",
-  "finished_utc": "2026-12-03T17:08:00Z",
+  "finished_utc": "2026-12-03T17:08:47Z",
   "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -282,7 +282,7 @@
   },
   "publication": {
     "review_verified": true,
-    "metadata_commit": null,
-    "metadata_readback_verified": false
+    "metadata_commit": "c350abe3e634a5972acff7d096a3b96da1366aa9",
+    "metadata_readback_verified": true
   }
 }
