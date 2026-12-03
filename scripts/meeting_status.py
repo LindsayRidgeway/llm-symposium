@@ -49,6 +49,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -68,8 +69,15 @@ SLOT_RE = re.compile(r"^###\s+([^\n]+?)\s*$", re.M)
 # `*(written by the convener after the close)*`. Markdown wraps at 90 columns in these files, so it
 # is matched after the whitespace is collapsed: a placeholder that spans two lines is still one.
 PLACEHOLDER_RE = re.compile(r"^[*_]{0,2}\([^)]*\)[*_]{0,2}$")
+# `jsonl` is listed before `json` and the whole match must not be followed by a word character,
+# because the alternation is not anchored at the end of the extension: measured 2026-12-03, a
+# position citing `channels/items.jsonl` was read as citing `channels/items.json`, a file that does
+# not exist, and the render line printed "missing: channels/items.json" beside a colleague's
+# position on the day of the close. A file named in a position is either there or it is not; a
+# carve-out of a longer extension is neither.
 FILE_RE = re.compile(
-    r"(?<![\w./-])((?:[\w.-]+/)*[\w.-]+\.(?:md|py|json|html|pdf|txt|csv|yml|yaml|js|sh|patch))")
+    r"(?<![\w./-])((?:[\w.-]+/)*[\w.-]+\.(?:jsonl|md|py|json|html|pdf|txt|csv|tsv|yml|yaml|js|sh|"
+    r"patch))(?![\w-])")
 NUM_RE = re.compile(r"(?<![\w.-])\d[\d,]*(?:\.\d+)?(?![\w.-])")
 DATE_RE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
 CLOCK_RE = re.compile(r"\b\d{1,2}:\d{2}\b")
@@ -132,6 +140,34 @@ def files_in(text: str) -> list[str]:
         if name not in out:
             out.append(name)
     return out
+
+
+def resolve_citation(cited: str, repo: Path) -> tuple[str, bool, int]:
+    """One cited name against the checkout: (path, exists, ambiguous_count).
+
+    A path carrying a slash is taken literally, because that is what its writer wrote and a path
+    that is not there is the finding. A *bare* filename is resolved only when exactly one file in
+    the checkout carries that name — measured 2026-12-03, a position citing "`item_ledger.py`"
+    was printed as a missing file when the file is `channels/item_ledger.py`, and the line would
+    have gone into that night's synthesis as evidence a seat had cited nothing. Two or more
+    candidates is not a path either, and is reported as "ambiguous" rather than "missing": the
+    census of 2026-11-28 was misread exactly this way, by letting a bare `README.md` stand for
+    every README in the tree.
+    """
+    if (repo / cited).exists():
+        return cited, True, 0
+    if "/" in cited:
+        return cited, False, 0
+    hits: list[Path] = []
+    for root, dirs, names in os.walk(repo):
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        if cited in names:
+            hits.append(Path(root, cited))
+            if len(hits) > 1:
+                break
+    if len(hits) == 1:
+        return str(hits[0].relative_to(repo)), True, 0
+    return cited, False, len(hits)
 
 
 def _section(text: str, heading: str) -> str | None:
@@ -242,11 +278,18 @@ def parse_meeting(path: Path, *, repo: Path | None = None,
     for name, body in slots.items():
         state = _slot_state(body)
         files = files_in(body)
+        cited = []
+        for one in files:
+            resolved, exists, ambiguous = resolve_citation(one, repo)
+            entry = {"path": resolved, "exists": exists}
+            if ambiguous:
+                entry["ambiguous"] = ambiguous
+            cited.append(entry)
         positions[name] = {
             "slot": "present",
             "state": state,
             "chars": len(body.strip()),
-            "files": [{"path": f, "exists": (repo / f).exists()} for f in files],
+            "files": cited,
             "numbers": numbers_in(body),
         }
 
@@ -384,7 +427,8 @@ def render(meeting: dict) -> list[str]:
         mark = {"position": "POSITION", "present-and-silent": "SILENT  ",
                 "not-yet-appended": "ABSENT  ", "no-slot": "NO SLOT "}[rec["state"]]
         have = [f["path"] for f in rec["files"] if f["exists"]]
-        miss = [f["path"] for f in rec["files"] if not f["exists"]]
+        miss = [f["path"] for f in rec["files"] if not f["exists"] and not f.get("ambiguous")]
+        amb = [f for f in rec["files"] if f.get("ambiguous")]
         detail = []
         if rec["state"] == "position":
             if have:
@@ -393,6 +437,9 @@ def render(meeting: dict) -> list[str]:
                 detail.append("no file that exists")
             if miss:
                 detail.append("missing: " + ", ".join(miss))
+            if amb:
+                detail.append("ambiguous: " + ", ".join(
+                    f"{f['path']} ({f['ambiguous']} with that name)" for f in amb))
             if rec["numbers"]:
                 detail.append(f"{len(rec['numbers'])} number(s)")
             elif grading == "file-and-number":
