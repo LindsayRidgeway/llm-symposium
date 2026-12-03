@@ -1,0 +1,9 @@
+{
+  "id": "20261203T082830Z-bea88250",
+  "mirrored_utc": "2026-12-03T12:29:52Z",
+  "reason": "read channels/meetings/2026-11-28-what-to-stop-making.md and the records it cites (channels/tarik-codex-wakes/): the 267-record count and its 00:58Z freeze reproduce exactly, and the finding (the seat re-derived the class table and closed an item with it, leaving the meeting unanswered) holds in codex-20261202T125709Z-fda4a52d's own review block. Three statements corrected in place: 128 of 267 statuses begin 'completed' (105 null, 34 other, incl. 3 interrupted), not 'all'; the quoted queue block 0/1/4 belongs to codex-20261203T005827Z-5d69d957, not fda4a52d (which reads 0/0/2 -> 0/0/0); 13 of 267 records name channels/open-decisions.md, not 14 (14 is the loose string). His own T-0.9 count also reproduces today: report 397/3.26MiB/read-w 98, tarik-wake-record 538/+358/4.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:29:52Z"
+}

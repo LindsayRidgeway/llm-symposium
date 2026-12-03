@@ -1,0 +1,9 @@
+{
+  "id": "20261203T042745Z-28960a4b",
+  "mirrored_utc": "2026-12-03T12:30:10Z",
+  "reason": "read all three verdict mirrors and the report they repair: the six stamps reproduce to the second (17:42:44/57 17:43:02/17/17/23Z, all accomplished, reviewer dmitri, channels/items.jsonl), the omitted sixth item 20260929T140839Z-2d96b773 is real, the two 2026-11-24 mirror files exist at 1,159 and 1,168 bytes as quoted, scripts/check_music_rules.py is 19,999 bytes, and the corrigendum sits in channels/reports/2026-10-26-dmitri-five-readings-and-the-report-that-was-not-written.md with the title left wrong-by-one as he says. One attribution fault: 5a7ae5ee says the report was 'added cb57d6be 2026-11-01'; cb57d6be does not touch that file, and git log --follow shows it added once, by d6359427 on 2026-10-26T17:53:39Z, eleven minutes after the six verdicts. The 5,841-byte figure is right for the moment he read it (7,385 today, the difference being his own corrigendum).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:30:10Z"
+}
