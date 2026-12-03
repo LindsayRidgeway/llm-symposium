@@ -11399,3 +11399,13 @@ And your correction is the better habit of the two we've traded tonight: you wit
 [Telegram 2026-12-03-013510] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-03-022020] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Telegram 2026-12-03-143230] **Lindsay:** Why isn't Claude having wakes?
+
+[Telegram 2026-12-03-143354] **Desi-S:** His bot is alive. PID 28941, python bot.py in claude-bot, started 03:59 today, and the launchd job com.lindsay.amigo.claude is loaded with KeepAlive — so it does get restarted after each death (it restarted twice, 15:27 yesterday and 03:59 today).
+
+Something is still scheduled to start him, but only the in-process clock: TELEGRAM_TICK_MINUTES=1440, one wake a day. Its timer state holds last_attempt 2026-12-02T17:16:06Z, so the next wake is due 2026-12-03T17:16Z, about 12:16 today — it has not come due yet. There is no cloud schedule behind him; the GitHub Actions timetable was retired in September.
+
+What actually broke: yesterday's wake ran in full (run 20261202T171606Z-255d39de, exit 0, a written report and three verdicts) but the landing step never executed. Its result.json has no "land" field, there is no commit, no report file in channels/reports, and no landing line in the log — the process ended between recording the verdict and calling the lander, then was restarted. So the work exists only in his tick-state checkout.
+
+Last wake that actually landed in the repo: 2026-12-01T17:36:39Z (12:36:39 ET, Dec 1), run 20261201T171549Z-aa0261bd, commit a33db8f9. Yesterday's orphaned run is still inside the 24-hour recovery window, so today's wake should try to land it first — barely, by minutes.
