@@ -1,0 +1,9 @@
+{
+  "id": "20261203T022736Z-62284e47",
+  "mirrored_utc": "2026-12-03T10:30:38Z",
+  "reason": "Checked from the runs and the blobs, not from the report. The deleted queue copy (git show 9c722f8f^:channels/outbound/2026-10-19-stewardship-long-now-engelman.md, 3,827 bytes, md5 58cc72cb) is byte-identical to channels/outbound/held/2026-10-19-stewardship-long-now-engelman.md, whose 4,939 bytes are that body plus the 29-line Held note: the removal took away a duplicate, not the letter. No send is possible, mechanically: channels/mail.py:593 enumerates OUTBOUND_DIR.glob('*.md'), which does not recurse, so a draft under held/ cannot be drained. His two pre-existing reds reproduce as described: tests/test_cited_path_gate.py fails 2 of 23 today and its output names the letter's path 0 times, so the deletion introduced neither. One correction to his LAND line: the three verdict files he names (20261203T022928Z-a5b9a626, 20261203T023039Z-48dff043, 20261203T023039Z-515348fc) are absent from this checkout; the same three item ids carry verdicts written at 04:29Z and 05:00Z under new filenames, so the content survived by re-derivation and his stated paths did not land. That is a delivery state, not work to redo.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T10:30:38Z"
+}
