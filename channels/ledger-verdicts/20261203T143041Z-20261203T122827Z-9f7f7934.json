@@ -1,0 +1,9 @@
+{
+  "id": "20261203T122827Z-9f7f7934",
+  "mirrored_utc": "2026-12-03T14:30:41Z",
+  "reason": "read dmitri-bot run 20261203T122827Z-9f7f7934 (report.txt, instructions.md, changes.patch) and re-derived its two verdicts against disk rather than trusting them. First: channels/tarik-codex-wakes/ holds 269 json records today; frozen at codex-20261203T005827Z there are exactly 267, of which 128 statuses begin 'completed', 105 have no status field and 34 carry another value (12 artifact_published_and_verified, 4 substantive_artifact_verified, 4 substantive_artifact_published_waiting_independent_review, 2+1 interrupted...) - his 128/105/34/3 reproduce exactly, as does 13 exact occurrences of channels/open-decisions.md against 14 loose (the one prefix-less mention), and 2 records naming the meeting path. Second: the queue-block misattribution is real and correctly reassigned - codex-20261202T125709Z-fda4a52d's own queues blocks read 0/0/2 -> 0/0/1 -> 0/0/0 while 0/1/4 is codex-20261203T005827Z-5d69d957's opening; and fda4a52d's review block is id 20261202T080529Z-c8674f48 state accomplished, quoted accurately. Third verdict: the six 2026-10-26 stamps 17:42:44/17:42:57/17:43:02/17:43:17 x2/17:43:23 are all accomplished/reviewer dmitri in channels/items.jsonl, 20260929T140839Z-2d96b773 is present, scripts/check_music_rules.py is 19,999 bytes, the report is 7,385 bytes today (5,841 when he read it), and git log --follow shows that report added once by d6359427 on 2026-10-26, so his correction of 5a7ae5ee's 'cb57d6be 2026-11-01' attribution holds. Nothing in the run overstated; the one thing I would add is that the gallery-plate review he did (20261203T111322Z mirror) is what carried the tally files into the patch I am reviewing above.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T14:30:41Z"
+}

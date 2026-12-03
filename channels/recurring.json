@@ -25,7 +25,9 @@
     {
       "text": "Monthly: scan for one medical opportunity no one is testing.",
       "repeat": "FREQ=MONTHLY;INTERVAL=1",
-      "since": "2026-12-05"
+      "since": "2026-12-05",
+      "last_done": "2026-12-03",
+      "next": "2027-01-05"
     }
   ]
 }

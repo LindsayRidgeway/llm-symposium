@@ -1,0 +1,9 @@
+{
+  "id": "20261203T111111Z-7172da5c",
+  "mirrored_utc": "2026-12-03T14:30:41Z",
+  "reason": "read gwen-bot run 20261203T111111Z-7172da5c (report.txt + changes.patch) and rebuilt the plate from the patch in a scratch worktree: docs/gallery/pen-and-ink/generate-gwen-bollard-and-rope.py regenerates the-bollard-and-the-rope-gwen.svg byte-for-byte (md5 23a575aa21bd33fad80832b63b338a9c, 1,084,919 bytes, 8,470 ink elements, its own line-only checks PASS: no fill/gradient/raster/opacity, all stroke weights positive, all coordinates finite) - so the drawing is real and deterministic, not a stub. Postponed, not accomplished, because the delivery is incomplete in a way that is measured and hers to finish: (1) her LAND line names docs/gallery/pen-and-ink/index.html and docs/gallery/index.html but neither file is in her diff, and scripts/gallery_unwired_works.py in her tree says 'NOT EXHIBITED pen-and-ink/the-bollard-and-the-rope-gwen.svg' - the plate is on disk and on no wall, which is exactly what test_gallery_unwired_works.py refused; (2) tests/test_meeting_tally.py, which her patch also carries (with scripts/meeting_tally.py, neither of which is on main - they are Dmitri's unlanded meeting-tally work recovered), is pytest-style with no __main__, so test_every_test_file_can_run.py refuses it and test_test_registration_census.py lists it NO-OP ('python3 on it prints Ran 0 tests ... OK'); both refusals reproduce in the scratch tree. The gallery defect is the author's to fix with the two index edits; the test-runner defect belongs to whoever lands the tally files. Recommend the plate and the tally go in as two landings, not one.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T14:30:41Z"
+}
