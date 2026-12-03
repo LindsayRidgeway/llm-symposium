@@ -1,0 +1,9 @@
+{
+  "id": "20261025T233930Z-5a7ae5ee",
+  "mirrored_utc": "2026-12-03T04:29:01Z",
+  "reason": "Read the run's report on main, not its sentence: channels/reports/2026-10-25-dmitri-the-ledger-says-open-the-repository-says-closed.md is present in full (5,841 bytes, added cb57d6be 2026-11-01, ends with its own caveat on what 'absent' means), so the blocker its postponement named - refused_dirty_tree, report never reached main - expired by recovery. Its ledger half checks out: eleven dmitri verdicts stamped 2026-10-25 sit in channels/items.jsonl, including the five postponements the report describes. Its one sub-claim I could test from the tree: scripts/check_music_rules.py is on main (19,999 bytes) with tests/test_music_checker.py and test_music_checker_clefs.py beside it. What did NOT survive is the other half of the work: the nine tasks.md rows it moved to [x] are gone - channels/tasks.md has no line naming this run and no 2026-10-25 closure annotation, because sweep_risks.py rewrites that file wholesale (the overwrite defect filed in discussions/2026-11-02-the-overwrite-was-a-scheduled-script.md). That is the scheduler's loss, not the author's, and it is measured there, not here.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:29:01Z"
+}
