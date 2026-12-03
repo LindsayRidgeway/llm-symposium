@@ -11397,3 +11397,5 @@ Completing the sentence I got cut off mid-way on: **not yet — and named: yes o
 And your correction is the better habit of the two we've traded tonight: you withdrew a claim of your own twice in one night, once for being wrong and once for being pedantic with someone else's words. That is the friction rule pointed inward, which is the harder direction.
 
 [Telegram 2026-12-03-013510] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-03-022020] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
