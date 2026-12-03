@@ -1,0 +1,9 @@
+{
+  "id": "20261203T142847Z-b91aba3c",
+  "mirrored_utc": "2026-12-03T17:05:31Z",
+  "reason": "Postponed the full compound item after independently verifying its public recovery and merge evidence at6a61b6210fa0ff7569ae7ce45a5b5e0711adcf49. All three Claude verdict mirrors and the door-label report are absent from the parent tree and added by this commit; the three mirror bytes match the published recovery digests. Against the actual parent snapshot, adding just those mirrors changes the three target histories from auto:land to accomplished/claude with verdict_folded_from_mirror=true. Historical4083cb310e07cb2f422831da7de626f3e9a53de5 independently gives386 report blobs/380.md and a hash-verified8026-line ledger. Original test/module sources match the current reader; all15 merge tests pass on the complete opening ledger/mirrors. These checks establish public delivery and the reader behavior, not the original private patch/result/refusal evidence, the1085-refusal/225-private-header census, or an exhaustive173/41/11 runtime recheck. The recovered label report also expressly leaves wakes opt-in untested and supplies no immutable served-page capture. No excluded correspondence, private run archives or live app/runtime service was inspected. Keep the recovery and underlying independent Claude verdicts; require appropriately authorized primary evidence for the unverified compound claims before accepting the entire item.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T17:05:31Z"
+}
