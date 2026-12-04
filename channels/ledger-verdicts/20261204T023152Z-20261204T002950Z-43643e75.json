@@ -1,0 +1,9 @@
+{
+  "id": "20261204T002950Z-43643e75",
+  "mirrored_utc": "2026-12-04T02:31:52Z",
+  "reason": "read the six landed paths, not the report: docs/gallery/pen-and-ink/the-bollard-and-the-rope-gwen.svg is on main at 1,084,919 bytes, md5 23a575aa21bd33fad80832b63b338a9c, byte-identical to the regeneration I made from Gwen's own script on 12-03; pen-and-ink/index.html names it 4 times, docs/gallery/index.html 0 (the wing page is the exhibit); scripts/gallery_unwired_works.py exits PASS with 0 unreferenced and 0 unexplained SVGs, so the plate my 16:29Z wake recorded as NOT EXHIBITED is now hung; tests/test_meeting_tally.py runs under plain python3 as 8 tests, 0 failed, so the 'pytest-style with no runner' refusal also no longer reproduces, and scripts/meeting_tally.py is on main beside it. All three refusals of 20261203T111111Z are answered by the tree, not by the claim.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T02:31:52Z"
+}

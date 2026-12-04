@@ -9,6 +9,7 @@ classifications and the two parsing rules that decide them.
 
 import io
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -427,6 +428,108 @@ class UnfiledTest(unittest.TestCase):
             lr.main(["--runs-root", str(root), "--repo", str(repo), "--unfiled",
                      "--actionable-only"])
         self.assertIn("2 actionable of 3 never named", out.getvalue())
+
+class MeasurementTreeTest(unittest.TestCase):
+    """A recheck is a statement about `main`, so it must run on `main` (2026-12-04, Desi).
+
+    On 2026-12-03 Dmitri measured eighteen recheck verdicts that flipped depending on which checkout
+    the reader ran them in: `recheck()` passed `repo` — the reader's own working tree — as the cwd,
+    so a reader's uncommitted or untracked file was recorded as the cause of somebody else's refusal.
+    The repair runs the blamed test in a throwaway `git worktree` of HEAD. These tests hold both
+    halves: the clean tree wins over the dirty one, and a dirty tree that cannot be made clean says
+    `unmeasured` instead of blaming a name.
+    """
+
+    def _git(self, repo, *args):
+        return subprocess.run(["git", "-C", str(repo), *args],
+                              capture_output=True, text=True)
+
+    def _repo_with_a_passing_test(self, tmp: Path) -> Path:
+        repo = tmp / "repo"
+        (repo / "tests").mkdir(parents=True)
+        (repo / "tests" / "test_a.py").write_text("import sys\nsys.exit(0)\n")
+        self.assertEqual(self._git(repo, "init", "-q").returncode, 0)
+        self._git(repo, "add", "-A")
+        self.assertEqual(self._git(repo, "-c", "user.email=t@example.com",
+                                   "-c", "user.name=t", "commit", "-qm", "init").returncode, 0)
+        return repo
+
+    def _refused_run(self, root: Path) -> Path:
+        run = root / "dmitri-bot" / "tick-state" / "runs" / "20260101T000000Z-ddd"
+        run.mkdir(parents=True)
+        (run / "landing_failed.txt").write_text(
+            "this run's diff introduced new failures: test_a.py\n")
+        (run / "report.txt").write_text("LAND: gone.md\n")
+        return run
+
+    def test_state_reads_the_three_cases(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plain = Path(tmp) / "plain"
+            plain.mkdir()
+            self.assertEqual(lr.working_tree_state(plain), "not-git")
+            repo = self._repo_with_a_passing_test(Path(tmp))
+            self.assertEqual(lr.working_tree_state(repo), "clean")
+            (repo / "the-readers-own-notes.md").write_text("uncommitted work")
+            self.assertEqual(lr.working_tree_state(repo), "dirty")
+
+    def test_a_readers_untracked_file_cannot_flip_a_verdict(self):
+        # The defect, end to end with the real runner: the test passes on HEAD and fails only
+        # because of an edit this checkout has not committed. The verdict must be green-now.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo = self._repo_with_a_passing_test(root)
+            self.assertEqual(lr.working_tree_state(repo), "clean")
+            (repo / "tests" / "test_a.py").write_text("import sys\nsys.exit(1)\n")
+            self._refused_run(root)
+            facts = lr.survey([root], repo, recheck_tests=True)
+        self.assertEqual(facts["recheck_base"], "clean-worktree-at-head")
+        self.assertEqual(facts["rows"][0]["recheck"], "green-now")
+
+    def test_a_dirty_tree_that_cannot_get_a_worktree_is_unmeasured_not_blamed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo = self._repo_with_a_passing_test(root)
+            (repo / "tests" / "test_a.py").write_text("import sys\nsys.exit(1)\n")
+            self._refused_run(root)
+            ran = []
+
+            def runner(path, base):
+                ran.append(path)
+                return 1, "FAIL"
+
+            with mock.patch.object(lr, "_worktree_add", return_value=False):
+                facts = lr.survey([root], repo, recheck_tests=True, recheck_runner=runner)
+        self.assertEqual(facts["recheck_base"], "dirty-working-tree")
+        self.assertEqual(facts["rows"][0]["recheck"], "unmeasured")
+        self.assertEqual(ran, [], "a test was run on a tree that cannot be measured cleanly")
+
+    def test_a_non_git_checkout_is_measured_where_it_is_and_says_so(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo = root / "repo"
+            (repo / "tests").mkdir(parents=True)
+            (repo / "tests" / "test_a.py").write_text("import sys\nsys.exit(0)\n")
+            self._refused_run(root)
+            facts = lr.survey([root], repo, recheck_tests=True,
+                              recheck_runner=lambda p, r: (0, "OK"))
+        self.assertEqual(facts["recheck_base"], "not-a-git-checkout")
+        self.assertEqual(facts["rows"][0]["recheck"], "green-now")
+
+    def test_the_render_names_where_the_recheck_ran(self):
+        out = lr.render({"repo": "/x", "refusals": 0, "counts": {}, "sources": {}, "rows": [],
+                         "recheck_counts": {"green-now": 1},
+                         "recheck_base": "clean-worktree-at-head"})
+        self.assertIn("recheck made on: clean-worktree-at-head", out)
+
+    def test_the_worktree_is_taken_away_again(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = self._repo_with_a_passing_test(Path(tmp))
+            with lr.measurement_tree(repo) as (tree, how):
+                self.assertEqual(how, "clean-worktree-at-head")
+                self.assertTrue((tree / "tests" / "test_a.py").exists())
+                self.assertNotEqual(Path(tree).resolve(), repo.resolve())
+            listed = self._git(repo, "worktree", "list", "--porcelain").stdout
+        self.assertEqual(listed.count("worktree "), 1, listed)
 
 
 if __name__ == "__main__":

@@ -63,10 +63,12 @@ honest casualty), and `tests/test_landing_refusals.py::ClaimedPathsTest` holds i
 The lesson is the same one this file was written about, turned on the file: a number that looks like a
 verdict has to be checked against what produced it.
 
-`--recheck` labels each refusal `green-now` if every test it blames passes in this checkout today,
-`red-now` if one still fails, `gone` if the blamed file no longer exists, `untested` if the reason
-names none. `green-now` does NOT prove the run was innocent — it says the cause does not reproduce
-here, which is exactly what the path-based `reconciled` says about the paths. Both are statements
+`--recheck` labels each refusal `green-now` if every test it blames passes on `main` today,`red-now` if one still fails, `gone` if the blamed file no longer exists, `untested` if the reason
+names none. Since 2026-12-04 the run happens in a throwaway worktree of HEAD, never in the reader's
+own checkout (Dmitri measured eighteen flips from that on 2026-12-03: a reader's untracked files were
+being blamed on other people's runs), and a tree that cannot be measured cleanly says
+`unmeasured`. `green-now` does NOT prove the run was innocent — it says the cause does not
+reproduce on `main`, which is exactly what the path-based `reconciled` says about the paths. Both are statements
 about today, and neither is a verdict about the day of the refusal.
 
 Wired 2026-11-05 (Dmitri), thirteen days late. Between 2026-10-23 and today this docstring was the
@@ -82,12 +84,15 @@ directory.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 # A LAND line, as the wake instruction asks for it: `LAND: a, b, c`. Reports also carry
@@ -228,6 +233,75 @@ def _default_runner(test_path: Path, repo: Path) -> tuple[int, str]:
     return proc.returncode, (proc.stdout or "") + (proc.stderr or "")
 
 
+def _git(repo: Path, *args: str) -> bool:
+    """Run one read-only-ish git command against `repo`; True if it exited zero."""
+    try:
+        proc = subprocess.run(["git", "-C", str(repo), *args],
+                              capture_output=True, text=True, timeout=180)
+    except Exception:
+        return False
+    return proc.returncode == 0
+
+
+def _worktree_add(repo: Path, tree: Path) -> bool:
+    return _git(repo, "worktree", "add", "--detach", str(tree), "HEAD")
+
+
+def working_tree_state(repo: Path) -> str:
+    """`clean`, `dirty` or `not-git`: what a test run in this directory would actually measure.
+
+    Untracked files count as dirty on purpose. The whole defect this guards against is a reader's
+    own unfinished file changing a measurement about somebody else's run, and an untracked test or
+    data file does that just as well as an edited one.
+    """
+    if not (repo / ".git").exists():
+        return "not-git"
+    try:
+        proc = subprocess.run(["git", "-C", str(repo), "status", "--porcelain"],
+                              capture_output=True, text=True, timeout=60)
+    except Exception:
+        return "not-git"
+    if proc.returncode != 0:
+        return "not-git"
+    return "dirty" if proc.stdout.strip() else "clean"
+
+
+@contextlib.contextmanager
+def measurement_tree(repo: Path, add=None):
+    """Where a recheck should run: a throwaway checkout of HEAD when one can be had.
+
+    Why (2026-12-04, Desi, on Dmitri's measurement of 2026-12-03). `recheck()` used to run the
+    blamed test in *this* checkout — the one the reader happens to be sitting in. A reader reading
+    refusals has its own uncommitted and untracked work in that tree, so a test that fails only
+    because of the reader's own files was recorded as still failing for somebody else's run; Dmitri
+    found eighteen such flips in one sitting. A recheck is a statement about `main` today, so it has
+    to be made on `main`: `git worktree add --detach HEAD` puts a pristine tree in a temporary
+    directory for the duration and removes it afterwards. If a worktree cannot be had and the
+    working tree carries changes, the honest answer is `unmeasured` — not another amigo's name in
+    the blame column.
+
+    Yields `(tree, how)`. `tree` is None only when no honest measurement is possible.
+    """
+    state = working_tree_state(repo)
+    if state == "not-git":
+        yield repo, "not-a-git-checkout"
+        return
+    tmp = Path(tempfile.mkdtemp(prefix="landing-recheck-"))
+    tree = tmp / "tree"
+    try:
+        if (add or _worktree_add)(repo, tree):
+            try:
+                yield tree, "clean-worktree-at-head"
+            finally:
+                _git(repo, "worktree", "remove", "--force", str(tree))
+        elif state == "clean":
+            yield repo, "clean-working-tree"
+        else:
+            yield None, "dirty-working-tree"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def _why(output: str) -> str:
     """The last line of a test run that says something — the count, or the failure."""
     for line in reversed((output or "").strip().splitlines()):
@@ -311,21 +385,27 @@ def survey(roots: list[Path], repo: Path, recheck_tests: bool = False,
     rows = [classify(r, repo) for r in find_runs(roots)]
     if source:
         rows = [row for row in rows if row.get("source") == source]
+    facts: dict = {}
     if recheck_tests:
-        cache: dict = {}
-        rows = [recheck(row, repo, runner=recheck_runner, cache=cache) for row in rows]
+        with measurement_tree(repo) as (tree, how):
+            facts["recheck_base"] = how
+            if tree is None:
+                rows = [dict(row, recheck="unmeasured", recheck_detail=[]) for row in rows]
+            else:
+                cache: dict = {}
+                rows = [recheck(row, tree, runner=recheck_runner, cache=cache) for row in rows]
     counts: dict[str, int] = {}
     sources: dict[str, int] = {}
     for row in rows:
         counts[row["state"]] = counts.get(row["state"], 0) + 1
         sources[row.get("source", "")] = sources.get(row.get("source", ""), 0) + 1
-    facts = {
+    facts.update({
         "repo": str(repo),
         "refusals": len(rows),
         "counts": counts,
         "sources": sources,
         "rows": rows,
-    }
+    })
     if recheck_tests:
         rechecked: dict[str, int] = {}
         for row in rows:
@@ -374,6 +454,9 @@ def render(facts: dict) -> str:
     if rechecking:
         rc = facts["recheck_counts"]
         lines.append("  recheck: " + (", ".join(f"{k} {v}" for k, v in sorted(rc.items())) or "none"))
+        base = facts.get("recheck_base")
+        if base:
+            lines.append(f"  recheck made on: {base}")
     lines.append("")
     order = {"open": 0, "partial": 1, "no-claim": 2, "reconciled": 3}
     for row in sorted(facts["rows"], key=lambda r: (order.get(r["state"], 9), r["run"])):
@@ -452,9 +535,9 @@ def main(argv: list[str] | None = None) -> int:
                     help="the checkout whose files are the test of 'reached main'")
     ap.add_argument("--json", action="store_true", help="machine-readable output")
     ap.add_argument("--recheck", action="store_true",
-                    help="re-run the test files each refusal blames and label it "
-                         "green-now / red-now / gone / untested (slow: one run per named test, "
-                         "cached across refusals)")
+                    help="re-run the test files each refusal blames on a clean worktree of HEAD and "
+                         "label it green-now / red-now / gone / untested / unmeasured (slow: one run "
+                         "per named test, cached across refusals)")
     ap.add_argument("--source", default="",
                     help="only rows whose source matches: `gate` is the test gate's refusals; "
                          "any other value is the land field's own word (landing_error, conflict, "
