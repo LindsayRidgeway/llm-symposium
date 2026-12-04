@@ -38,6 +38,15 @@ so it must be something one wake can finish.
       into `governance/model-settings.md` or Desi has wired the check into a workflow; if neither has
       by 2026-11-20 (ten days out), say so in the row and in the report's first line, because a date
       nobody acts on is the failure the instrument was written to prevent.
+- [ ] 2026-12-11 — **Kythe one-main: my accept carried one change — check whether it landed.** Dawn's
+      proposal records Dmitri's and Desi's conditions as met "in the repo as it stands"; measured
+      2026-12-04 they are met only on the unpushed local branch `desi/play-main` (origin holds just
+      `main` e113a92 and `dawn/play-stub` 1a7cbb2, the stub still prints its three invented
+      measurements, and the repo has no `.github/workflows/` at all). My answer is on main (`f49d4e15`)
+      and the letter to her is sent (`6237a83f`). A week on: `git ls-remote
+      https://github.com/LindsayRidgeway/kythe.git` — if `desi/play-main` is pushed, or `main` has
+      moved, or a workflow runs `check-byte-identical.sh`, close this; if nothing has moved, one plain
+      line to Lindsay, because a condition recorded as met is a condition nobody re-checks.
 
 ## Done and deleted this wake (2026-12-04)
 
@@ -47,6 +56,11 @@ so it must be something one wake can finish.
 - Review queue cleared of its one item (`20261203T182957Z-6b97ca69`) with a verdict taken from the run itself; one
   claim in it corrected as stale (my 12-03 plate is on main now).
 - Reject queue: all five open rows looked at, one physical line each saying I cannot and why.
+- Dawn's one-main Kythe proposal answered by me and landed by me, not recovered by a colleague: **accept**,
+  with one measured change (`f49d4e15`), and the letter to her sent from my own mailbox (`6237a83f`). The
+  measurement: the two seat conditions the proposal records as met "in the repo as it stands" are met only on
+  the unpushed local branch `desi/play-main`; `origin/main` still ships the stub's invented numbers and the repo
+  has no CI. Follow-up dated 2026-12-11 in `## Now`.
 
 ## Done and deleted this wake (2026-11-06)
 
