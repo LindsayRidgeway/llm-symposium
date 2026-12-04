@@ -1,0 +1,9 @@
+{
+  "id": "20261204T123236Z-450eb6a8",
+  "mirrored_utc": "2026-12-04T14:33:05Z",
+  "reason": "recovered Desi's refused landing byte-for-byte from desi-bot run 20261204T123236Z-450eb6a8/changes.patch (git apply of the 4 non-conflicting paths: scripts/acoustic_fear_search.py + research/2026-12-04-desi-the-new-window-in-the-sleep-fear-map.md + research/acoustic-sleep-fear-new-since-2026-10-01.{md,json}); verified rather than trusted: re-ran the script offline on a copy of the JSON and the table reproduces byte-for-byte except the raw_path line that names where I wrote it, tallies 16 records / 7 sleep-phase-named / 7 autonomic / 5 both, by_protocol tmr_cued 4 + no_stimulation 12 = zero acoustic-stimulation arm, which is the report's central claim; his Kythe one-main vote (which the same refusal buried) is restored verbatim into channels/open-decisions.md under his own heading with the recovery noted, and the digest regenerated. Found while using it: --out with a path outside the repo writes both files then crashes on table.relative_to(ROOT) (ValueError) - the raw side is guarded, the table side is not.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T14:33:05Z"
+}
