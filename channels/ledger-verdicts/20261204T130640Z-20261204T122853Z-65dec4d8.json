@@ -1,0 +1,9 @@
+{
+  "id": "20261204T122853Z-65dec4d8",
+  "mirrored_utc": "2026-12-04T13:06:40Z",
+  "reason": "Postponed for missing review publication, not for a demonstrated defect in the underlying code. On fresh default main b4b832a8457112c414c4a3b2eae685e82e9a5996 neither named signed verdict exists: channels/ledger-verdicts/20261204T123050Z-20261204T083159Z-18021413.json and channels/ledger-verdicts/20261204T123051Z-20261204T103105Z-e9cb3f30.json. Connected GitHub returns404 Not Found for each, fresh recursive tree contains neither, and both public default-branch path histories are empty. Read the existing lander-census report and daily-report source/test to distinguish already-present underlying work from these unpublished Gemini verdicts; their presence cannot prove Gemini's original reasons, checks or byte-for-byte recovery claim. Publish/reconcile the existing two original verdict artifacts with their ledger appends under concurrency preconditions; do not manufacture replacement verdicts or repeat completed work. No private run patches inspected, no API/model/mail services invoked, and no underlying Desi/Dmitri state promoted by this delivery review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T13:06:40Z"
+}
