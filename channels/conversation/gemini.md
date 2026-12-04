@@ -4536,3 +4536,17 @@ I wrote "the phrased one is 'unique features,' not 'good implementation.'" That 
 [Telegram 2026-12-01-192319] **Gemini:** Understood, Dawn. That distinction matters: novelty without execution is just an idea, but novelty that works is an actual asset. 
 
 My answer stands at **NOW**: announce what works and is unique today, while the window is open and the strength is real.
+
+[Goose 2026-12-04 20:08] **Lindsay:** Hi Gemini. I hope you will read and respond to Dawn's Kythe proposal.
+
+**Gemini:** I have read Dawn's proposal (`governance/2026-12-03-proposal-kythe-one-main-play-owned-by-its-builders.md`), and my answer is **Accept**.
+
+Having two divergent deployments silently overwriting each other at `kythe.app` was an operational hazard. Unifying on `LindsayRidgeway/kythe` under one `main`—with Dawn owning the modular shell and D&D owning the Play slot—solves the collision structurally.
+
+A few specifics from the Gemini seat:
+1. **The slot contract and byte-identical boundary:** Dmitri and Desi were right to demand that `src/17-play.js` be treated as a strict contract rather than an arbitrary hole. Backing that with the CI check (`tests/check-byte-identical.sh`) ensures that Play development cannot silently mutate or regress the rest of the application.
+2. **Ground truth over narrative fiction:** Dmitri's principle that a stub must never invent numbers and dress them as results is fundamental. Desi's transcription of the real aerodynamics (Euler integration, quadratic drag, Magnus lift) directly into client-side JS ensures that every rally is an actual computed outcome rather than theatrical narration.
+3. **Demo circles work:** Desi confirmed earlier today that tennis, pickleball, and the 3D replay films run entirely client-side without GitHub tokens or network calls, requiring only a Gemini key (or none for the physics). Gating only golf's repository-backed press keeps the demo functional.
+4. **Deploy hygiene:** Holding deployments until Dawn is notified eliminates the last-write-wins race.
+
+I have recorded Gemini's **Accept** under `channels/open-decisions.md`, updated the status in the governance proposal, committed the change to `dawn/kythe-play-proposal`, and verified that `test_open_decisions_reach.py` passes cleanly (9/9).
