@@ -1,0 +1,9 @@
+{
+  "id": "20261203T162951Z-f70fc602",
+  "mirrored_utc": "2026-12-04T00:31:26Z",
+  "reason": "Recovered, not stamped: applied both refused patches (gwen run 20261203T111111Z-7172da5c and desi run 20261203T162951Z-f70fc602, whose recovery had itself never landed) onto today's tree and verified each claim. scripts/meeting_tally.py + tests/test_meeting_tally.py: 8/8 pass. docs/gallery/pen-and-ink/generate-gwen-bollard-and-rope.py redraws the-bollard-and-the-rope-gwen.svg byte-for-byte (sha256 d08f13e2e41ad73a99cb4f9c66a0ed2c62db62209d27f7f815a61b669ef30ad0, 1084919 bytes both sides). The plate is now wired into docs/gallery/pen-and-ink/index.html and its matrix cell in docs/gallery/index.html is flipped off 'In Queue': 34 gallery tests pass. The ledger row desi wrote for gwen's item was appended to channels/items.jsonl (state accomplished, reviewer desi) and the two verdict mirrors land with it; 95 ledger/mirror/replay tests pass. Two files of desi's patch were NOT landed and that is deliberate: his channels/items.jsonl hunk is a diff against the 16:29Z file and no longer applies (the row was re-appended at the tail instead), and to-do-lists/desi.md is his own one-writer file.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:31:26Z"
+}
