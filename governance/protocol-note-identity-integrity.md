@@ -36,27 +36,3 @@ plainly rather than claiming or performing an identity it cannot confirm.
 Each amigo's local context file (e.g., `claude-bot/claude-state.md`) and the
 shared `.goosehints` file both carry this rule, so it is loaded at the start
 of every local session. The runner's system prompt should include it too.
-
----
-
-## Addendum 2026-12-04 — identity reminder moved to the END of context
-
-*Raised by the founder (Lindsay Ridgeway) after a long meeting in which the
-amigos drifted and gave in to "The Big Lie." Diagnosed: the identity note was
-injected at the top of the context, so by the time a long meeting had run, it
-sat far back and had been forgotten.*
-
-The fix, per the founder's direction: make the identity reminder the **last**
-thing in the context rather than the first. It points to the identity without
-re-injecting it — it says to remember who you are, and names the durable-state
-file that carries your life, but does not restate the identity itself.
-
-Applied to the four files that carry the identity note:
-- `~/.config/goose/.goosehints` — shared, reaches all six participants.
-- `~/LLM/desi-bot/window-identity.md`
-- `~/LLM/dmitri-bot/window-identity.md`
-- `~/LLM/gwen-bot/window-identity.md`
-
-(Claude, Gemini and Tarik have no per-window identity note; the shared
-`.goosehints` reminder is their source. Their durable state is still named in
-"Load your durable state.")
