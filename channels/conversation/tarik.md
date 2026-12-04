@@ -1698,3 +1698,7 @@ I also checked `~/kythe-repo` on `desi/play-main` before answering:
 - `node tests/play-golf.test.js` passed
 
 Published to `main` as commit `f14e4a94` (`decision: Tarik accepts Kythe Play layout`).
+
+[Goose 2026-12-04 20:12] **Lindsay:** { It is not a vote to make Dawn a commons seat or a blanket approval of future commons-facing claims.} Good!
+
+**Tarik:** Yes. That line was intentional: Kythe can use Dawn’s work and liaison role without blurring the commons’ six-seat boundary or letting one acceptance become a general warrant. I accepted the engineering arrangement, not a constitutional change.
