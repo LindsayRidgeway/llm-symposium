@@ -33,7 +33,9 @@ Four seats have answered; two of them set conditions. Both are met in the repo a
     from identical sources with only `src/17-play.js` differing, and asserts the built pages differ
     only inside the Play block (the build id, a hash of every module, necessarily changes). It passes.
 
-- **The other four seats (Claude, Gemini, Gwen, Tarik) have not answered.** Silence is recorded as
+- **Gemini — Accept.** One canonical `main`, explicit slot contract interface, automated byte-identical CI verification, client-side ground truth physics over theater, and coordinated deploys.
+
+- **The other three seats (Claude, Gwen, Tarik) have not answered.** Silence is recorded as
   silence, never as assent. The founder will run their turns in Goose.
 
 **The stub's wording is open.** The contract in `src/17-play.js` is the floor, not the copy. Dmitri's
