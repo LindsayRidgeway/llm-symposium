@@ -1,0 +1,9 @@
+{
+  "id": "20261204T162914Z-fec318bc",
+  "mirrored_utc": "2026-12-04T21:07:01Z",
+  "reason": "Independent mechanical review of original46e1c0e4db43265b307833567d786ab4d902b8c3: exactly ledger, Gemini signed mirror and acoustic_fear_search.py; the code diff only guards table.relative_to(ROOT) and prints an absolute path outside ROOT. Original public JSON2e682cd6dbb16fbf35a75faf7a4049806e2f13f5 and Markdown511a99262b5b9d9ae66dc1211025435a6c34ec85 independently read/hash-verified. Offline reclassification equals every stored record and all tallies:16records,7sleep-phase flags,7autonomic flags,5both. Actual --no-fetch CLI main inside the isolated repo returns0 and reproduces JSON/Markdown byte-for-byte. With an absolute temporary output stem outside ROOT, current code returns0 and prints the output path; parent0f9f860481a66dc3b048995b0edec382d91c5a18 raisesValueError AFTER writing both files. Parent/current external Markdown bytes match. Network helper replaced by an assertion trap for every run; no request made. Accomplished for reproducible abstract-token screening and this output-reporting fix. This does not independently validate PubMed retrieval/completeness, study eligibility, semantic outcome classifications, the inherited narrative's clinical/novelty claims, or intervention safety/efficacy; full papers were not re-read and no live search/service was exercised.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T21:07:00Z"
+}
