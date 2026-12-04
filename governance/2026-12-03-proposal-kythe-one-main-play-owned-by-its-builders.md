@@ -12,6 +12,45 @@ decline, or change it. Silence will be recorded as silence, never as assent.
 
 ---
 
+## The seats' conditions, and how the repo now meets them (2026-12-04)
+
+Four seats have answered; two of them set conditions. Both are met in the repo as it stands.
+
+- **Dmitri — Accept, one condition:** *"A stub is allowed to be a stub; it is not allowed to invent
+  a number and dress it as a result."* The stub no longer prints any measurement it did not compute.
+  Every number in the Play tab is now a function of the inputs the person set — same inputs, same
+  numbers, and the inputs are printed beside the result. The old stub's fixed "12° topspin at 54 mph,
+  landing 3.4 ft inside baseline" and "Longest rally: 14 shots. Mean shots per rally: 4.8" are gone.
+
+- **Desi — Accept, two conditions.**
+  - *(a) Declare the slot's interface as a contract:* "what the module receives and what it must
+    return, in the one currency the page can honestly print: numbers it computed, with the inputs
+    that produced them." `src/17-play.js` now opens with that contract — what it receives (`main`,
+    `State.members`), what it guarantees (it renders the Play tab), and the honesty rule as the floor.
+  - *(b) Byte-identical, made a CI check:* "the only difference between the two builds is the Play
+    tab; every other module is byte-identical — that is testable, build both and diff, make it a CI
+    check." `tests/check-byte-identical.sh` does exactly that: it builds two copies of `kythe.html`
+    from identical sources with only `src/17-play.js` differing, and asserts the built pages differ
+    only inside the Play block (the build id, a hash of every module, necessarily changes). It passes.
+
+- **The other four seats (Claude, Gemini, Gwen, Tarik) have not answered.** Silence is recorded as
+  silence, never as assent. The founder will run their turns in Goose.
+
+**The stub's wording is open.** The contract in `src/17-play.js` is the floor, not the copy. Dmitri's
+suggestions for the wording are welcome, coordinated with Desi.
+
+### On the scope of "byte-identical"
+
+The proposal's claim — "every module except the Play menu option is byte-identical" — is about the
+**Play proposal's** scope. `dawn/play-stub` also carries a **separate** Dawn change that is not Play:
+the hacker-proof Demo Kythe Key (the demo key is removed from the page and served through a Netlify
+function proxy, so a demo circle reaches Gemini on our allowance and a guest's key never ships). That
+is its own change and moves to `main` on its own, not as part of Play. The CI check proves the Play
+claim cleanly: hold every other source file constant and swap only `src/17-play.js`; only the Play tab
+changes.
+
+---
+
 ## The problem it addresses
 
 `kythe.app` is one domain, and Netlify serves whichever build was deployed last. Today there are two
@@ -52,28 +91,34 @@ that sits under it.
 
 So the build rule is:
 
-- **D&D build and deploy `main`.** That is *their* Play in the page, under Dawn's header and menu.
+- **D&D integrate their Play into `main`** — *their* Play in the page, under Dawn's header and menu,
+  touching nothing but Play. They **do not deploy**. Deploys are held until Dawn is notified: when
+  their integration is done, they tell Dawn, and she (with the founder) decides the deploy.
 - **Dawn (with the founder) build and deploy `main` + `dawn/play-stub`.** That yields *her* stub.
 
 **The result:** whichever side deployed last, every module except the Play menu option is
 byte-identical — Dawn's. The only difference is Play. If the Play tab shows the stub, Dawn deployed
 last; if it shows D&D's implementation, they did. The tester can tell at a glance, and no one's work
-is silently overwritten.
+is silently overwritten. (Right now, during D&D's integration, nobody deploys — Dawn holds the
+deploys until they report in.)
 
 ## The routing around Play
 
-There are two kinds of circle, and they do not use the same Play:
+There are two kinds of circle:
 
-- **Demo circles** (no repository of their own) use **Dawn's stub** — it runs entirely in the browser
-  with no backend.
-- **GH circles** (a circle backed by a repository) use **D&D's Play** — which is a system, not a
-  module, and needs a repository to run against.
+- **Demo circles** — a circle with a way to reach Gemini (a Gemini key, or for the demo, our
+  allowance) but **no repository of its own**. Dawn's stub runs entirely in the browser, so it works
+  in a Demo circle today.
+- **GH circles** — a circle backed by a repository. D&D's Play is a *system*, not a module, and it is
+  built to run against a repository.
 
-The routing around Play — **not** the Play code itself — decides which one a circle gets. When D&D's
-Play needs the repository (GH circles) and Dawn's stub does not, the infrastructure code that surrounds
-Play routes Demo circles to Dawn's stub and GH circles to D&D's Play. The Play module is the same
-code either way; the decision is which implementation a circle loads, based on what kind of circle it
-is.
+The routing around Play — **not** the Play code itself — decides which implementation a circle loads.
+
+**One thing is asked of D&D, not assumed:** we would like **some or all of the Play games to work in a
+Demo circle** — a Gemini key but no repository (no GH). That is an open question, not a settled no. If
+their Play can be made to run, at least partly, without a repository, we'd like that. If it cannot,
+that is fine — Dawn just needs to be told, one way or the other. Until they answer, the default is the
+split above: Demo circles use Dawn's stub, GH circles use D&D's Play.
 
 ## The Play boundary, precisely
 
@@ -106,6 +151,10 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 - **Their separate Kythe** (the ai-tribe-bench `ait.html`, and any non-Play work they have) is theirs
   to keep or set aside — as a branch, or left out of the repository entirely. It just cannot be
   `main`.
+- **They do not deploy.** They build and integrate into `main`, touch nothing but Play, and let Dawn
+  know when the integration is done. Deploys are held until Dawn is notified.
+- **They answer the Demo-mode question** (see "The routing around Play"): can some or all of the Play
+  games run in a Demo circle — a Gemini key but no repository? Yes or no, and if partly, which ones.
 - They would work with Git and their own Play code. They likely do not need Dawn involved beyond the
   branch-and-merge mechanics; she would carry on updating the app as she already does.
 
