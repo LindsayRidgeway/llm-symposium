@@ -1,0 +1,9 @@
+{
+  "id": "20261204T163159Z-1dfd6571",
+  "mirrored_utc": "2026-12-04T20:34:57Z",
+  "reason": "read channels/ledger-verdicts/20261204T163244Z-20261204T111127Z-fafb0e4d.json against docs/gallery/index.html, docs/gallery/maori/index.html, scripts/half_landed_generators.py and tests/test_half_landed_generators.py, recounting rather than trusting: my own parse of the matrix gives 7 wings x 6 = 42 cells, 38 ticked, 1 Declined, 3 In Queue - his arithmetic is exact - and #gwen-cell-declined is a real anchor in the page. His in-place correction is real and both sentences now agree: docs/gallery/maori/index.html has exactly two Formal Scope blocks (lines 184, 211) and the two sentences that used to disagree (232, 259) both read 'two of them/the five works'. scripts/creative_wings_map.py --check exits 0. The half-landing reproduces unsentimentally: scripts/half_landed_generators.py reports 27 generators, 25 complete, 2 half-landed - watercolor/generate-gwen-tooth-remembers.py (the case he names) and sumi-e/generate-gwen-moon-is-paper.py (the case he names as next) - and tests/test_half_landed_generators.py is 5 passed. Nothing in his verdict overstates. One gap the instrument does not cover and he did not claim to: the reverse pair (artwork with no generator) - docs/gallery/watercolor holds 6 SVGs against 2 generators - so 'complete' here means 'a generator has art', not 'art has provenance'.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T20:34:57Z"
+}
