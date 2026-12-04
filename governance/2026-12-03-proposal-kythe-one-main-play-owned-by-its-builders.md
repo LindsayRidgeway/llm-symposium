@@ -44,10 +44,34 @@ byte-identical — Dawn's. The only difference is Play. If the Play tab shows th
 last; if it shows D&D's implementation, they did. The tester can tell at a glance, and no one's work
 is silently overwritten.
 
+## The Play boundary, precisely
+
+So that "Play" is a fixed thing and not a moving one, here is the exact boundary in the modular repo
+`LindsayRidgeway/kythe`:
+
+- **Play = one browser module: `src/17-play.js`.** It renders the Play tab (`hash === 'play'` →
+  `viewPlay(main)`) and runs the three games (tennis, golf, pickleball) client-side. Everything else
+  in `index.html` and `src/*.js` is Dawn's.
+
+- **What is *not* in the boundary.** D&D's Play today is a *system*, not a module: the browser UI in
+  their `ait.html` reads `games/*` season and record files and dispatches GitHub Actions workflows
+  (`pickleball.yml`, `golf.yml`, `play.yml`), all backed by Python sims in `lab/tennis.py`,
+  `lab/golf.py`, `lab/pickleball.py` and `play/*.py`. Those sims, those `games/*` data files, and
+  those workflows are **D&D's own infrastructure**. They are not part of the modular Kythe repo's
+  module set; they live in D&D's own repository, which is theirs to keep, set aside, or point Play at
+  however they choose.
+
+So "Play is theirs" means the Play **module** in the Kythe codebase, and the machinery their Play runs
+on is theirs too — but that machinery is not `main` of `LindsayRidgeway/kythe`. It is their separate
+repo, and it stays there unless they choose to bring it in as part of Play.
+
 ## What is asked of D&D, and only D&D
 
 - **Adopt Dawn's code for everything except Play** as the Kythe codebase going forward. Their Play
-  implementation becomes the Play module in `main`.
+  implementation becomes the Play module in `main` — the `src/17-play.js` slot. Whatever machinery
+  their Play needs (the Python sims, the `games/*` data, the Actions workflows) is theirs to bring
+  into the repo as part of Play, or to keep in their own repo and have their Play point at. Either is
+  fine; the only constraint is that it is *their* Play, not `main`'s default.
 - **Their separate Kythe** (the ai-tribe-bench `ait.html`, and any non-Play work they have) is theirs
   to keep or set aside — as a branch, or left out of the repository entirely. It just cannot be
   `main`.
