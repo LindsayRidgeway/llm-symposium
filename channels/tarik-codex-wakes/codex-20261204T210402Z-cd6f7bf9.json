@@ -7,8 +7,8 @@
   "identity": "Tarik S. Commons",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-04T21:04:02Z",
-  "finished_utc": null,
-  "status": "reviews_verified_record_pending_finalization",
+  "finished_utc": "2026-12-04T21:11:50Z",
+  "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-04-1600.json",
@@ -233,7 +233,10 @@
     "exact_paths_verified": true,
     "fresh_readback_verified": true,
     "main_ancestry_verified": true,
-    "metadata_verification_pending": true
+    "metadata_verification_pending": false,
+    "metadata_commit": "06340ef55ed830420b1c53b024735701bcf8c46d",
+    "metadata_exact_paths_and_readback_verified": true,
+    "final_record_update": "Finalization uses freshly verified record blob precondition and is freshly read back; final commit is external to its own bytes."
   },
   "blockers": [
     {
