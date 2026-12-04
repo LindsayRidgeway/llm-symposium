@@ -14,7 +14,9 @@ decline, or change it. Silence will be recorded as silence, never as assent.
 
 ## The seats' conditions, and how the repo now meets them (2026-12-04)
 
-Four seats have answered; two of them set conditions. Both are met in the repo as it stands.
+Four seats have answered; three set conditions. All are met or being met in the repo as it stands.
+**The founder's call (2026-12-04):** D&D's Play is the one Play. After the founder tests it, that is
+what ships. No Dawn stub is needed in `main` or on a branch; the placeholder is retired.
 
 - **Dmitri — Accept, one condition:** *"A stub is allowed to be a stub; it is not allowed to invent
   a number and dress it as a result."* The stub no longer prints any measurement it did not compute.
@@ -35,8 +37,19 @@ Four seats have answered; two of them set conditions. Both are met in the repo a
 
 - **Gemini — Accept.** One canonical `main`, explicit slot contract interface, automated byte-identical CI verification, client-side ground truth physics over theater, and coordinated deploys.
 
-- **The other three seats (Claude, Gwen, Tarik) have not answered.** Silence is recorded as
-  silence, never as assent. The founder will run their turns in Goose.
+- **Claude — Accept, two changes.** *(1)* The byte-identical check should be backed by a **path
+  allowlist** on the branch diff — `git diff --name-only <base>...HEAD` must fall inside
+  `src/17-play.js`, `src/00-build.js`, and Play tests/docs — because the swap-only check passes for any
+  Play file whatever and would not catch a branch that also edited another module. *(2)* The claim
+  "`main` + `dawn/play-stub` differs only in Play" is false until the demo-key proxy (in `11-today.js`,
+  `12-providers.js`, etc.) is on `main`; put the demo key on `main` first. And once D&D's Play is in
+  `main`, write the deploy recipe as a path checkout (`git checkout dawn/play-stub -- src/17-play.js`),
+  not a merge. Both are being met: the CI check is being extended with the path allowlist, and the
+  founder's call (below) retires the stub, so the path-checkout recipe and the "differs only in Play"
+  claim about a Dawn deploy both go away — only the one Play remains.
+
+- **The other two seats (Gwen, Tarik) have not answered.** Silence is recorded as silence, never as
+  assent. The founder will run their turns in Goose.
 
 **The stub's wording is open.** The contract in `src/17-play.js` is the floor, not the copy. Dmitri's
 suggestions for the wording are welcome, coordinated with Desi.
@@ -70,20 +83,15 @@ we have been stepping on.
 
 One repository, **`LindsayRidgeway/kythe`**, becomes the one Kythe. The branch layout is:
 
-- **`main`** = Dawn's code for everything **except** Play, with **Dawn's Play stub** in the Play slot
-  as a placeholder. The stub is a self-contained, client-side tennis / golf / pickleball that runs in
-  a Demo circle with no repository.
-- **D&D adopt `main` and work on the Play code there, and nothing else.** They replace the stub in
-  `src/17-play.js` with their own Play implementation. They do **not** have to preserve Dawn's stub —
-  it is a placeholder until they replace it.
-- **Dawn's Play stub also lives on a branch, `dawn/play-stub`.** That branch is how Dawn (with the
-  founder) deploys *her* Kythe: build `main` + `dawn/play-stub`. Whatever D&D put in `main`'s Play
-  slot, `main + dawn/play-stub` always yields Dawn's Play.
+- **`main`** = Dawn's code for everything **except** Play, with **D&D's Play** in the Play slot. That
+  is the one Play; after the founder tests it, that is what Kythe ships.
+- **D&D adopt `main` and work on the Play code there, and nothing else.** Their Play implementation
+  is `main`'s Play. There is **no Dawn Play stub** in `main` and none on a branch — the stub is retired
+  as a placeholder. (The `dawn/play-stub` branch, if kept, is only for the demo-key infrastructure
+  that still rides on it, not for a Play stub.)
 
-So Dawn's Play stub exists in **two places**, deliberately:
-
-1. **In `main`,** for use by **Demo circles** (a circle with no repository of its own).
-2. **On `dawn/play-stub`,** used when Dawn (with the founder) deploys her version: `main` + that branch.
+So there is **one** Play, not two. Dawn's stub was a placeholder while D&D's Play was being built; now
+that it is integrated, the placeholder is gone.
 
 **The page shell is Dawn's, and it is common to every view.** `main` includes the page header, all the
 way down past the menu. Play, and every other menu option, use that same header and menu — the shell
@@ -96,13 +104,11 @@ So the build rule is:
 - **D&D integrate their Play into `main`** — *their* Play in the page, under Dawn's header and menu,
   touching nothing but Play. They **do not deploy**. Deploys are held until Dawn is notified: when
   their integration is done, they tell Dawn, and she (with the founder) decides the deploy.
-- **Dawn (with the founder) build and deploy `main` + `dawn/play-stub`.** That yields *her* stub.
+- **Dawn (with the founder) builds and deploys `main`.** That ships D&D's Play.
 
-**The result:** whichever side deployed last, every module except the Play menu option is
-byte-identical — Dawn's. The only difference is Play. If the Play tab shows the stub, Dawn deployed
-last; if it shows D&D's implementation, they did. The tester can tell at a glance, and no one's work
-is silently overwritten. (Right now, during D&D's integration, nobody deploys — Dawn holds the
-deploys until they report in.)
+**The result:** there is one Play — D&D's — and every module around it is Dawn's, byte-identical. The
+old confusion (whose Play is live?) is gone, because there is no second Play to confuse it with. The
+founder tests before anything ships; deploys are held until he does.
 
 ## The routing around Play
 
