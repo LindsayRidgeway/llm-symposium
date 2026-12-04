@@ -395,6 +395,104 @@ def _unlanded_block(now: dt.datetime, bots_root: Path | None = None,
     return out
 
 
+def lost_verdict_rows(bots_root: Path | None = None, repo: Path | None = None) -> dict:
+    """The ledger lines a failed landing threw away, counted against the ledger as it is *today*.
+
+    Wired 2026-12-04 (dmitri), which is the other half of the to-do item "wire one of the three
+    instruments for the atomic-apply fault, or delete two of them". `unlanded_worklist` got its
+    reader on 2026-11-11 (see `unlanded_rows` above); `scripts/ledger_row_recovery.py` — the tool
+    that *recovers* the rows a failed patch discarded — could be run by a person and by its own
+    tests, and was invoked by nothing that a reader sees. So the number that matters to the review
+    queues was invisible: the lander is atomic over the whole patch, one refused hunk in
+    `channels/items.jsonl` takes every verdict in the same patch with it, and the item goes back on
+    a queue as though nobody had read it. That is the review-drain loop, and this block is its size.
+
+    How it reads. For every run whose `result.json` does not report a clean landing, take the rows
+    its `changes.patch` adds to `channels/items.jsonl` (the same reader the recovery tool uses — do
+    not re-implement it here) and ask the live ledger whether it already holds a line at least as
+    new for the same `id`. A row is *lost* when it does not. A row that is merely **older** than the
+    ledger's line is skipped: the item moved on without it, and appending it would be a regression,
+    which is the recovery tool's own rule. A row that is lost **and** whose state differs from the
+    ledger's is *disputed* — that is the one that changes what a queue does, because the run recorded
+    a verdict and the item is still sitting as though it had not.
+
+    What it cannot do, stated so nobody trusts it further. Only rows a run wrote to a patch on disk
+    can be counted, so a verdict lost with no patch (a run that died before writing one) is
+    invisible; the count is a floor. A run whose patch was re-landed later is excluded only through
+    the stamp comparison above, which is why the block prints the newest disputed item rather than a
+    total alone. Off this Mac there are no run trees, and the block is absent rather than zero —
+    the same contract `_wakes_block` and `unlanded_rows` keep.
+    """
+    root = bots_root or REPO.parent
+    out: dict = {"runs": 0, "runs_affected": 0, "lost": [], "disputed": []}
+    if not any((root / ("%s-bot" % b) / "tick-state" / "runs").is_dir() for b in AMIGO_ORDER):
+        return out
+    from scripts import ledger_row_recovery as R  # noqa: E402  (lazy: render without it)
+    ledger = R.load_rows((repo or REPO) / "channels" / "items.jsonl")
+    for bot in AMIGO_ORDER:
+        for run_dir in sorted((root / ("%s-bot" % bot) / "tick-state" / "runs").glob("*")):
+            patch = run_dir / "changes.patch"
+            if not patch.is_file():
+                continue
+            out["runs"] += 1
+            try:
+                result = json.loads((run_dir / "result.json").read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                result = {}
+            land = str(result.get("land") or "")
+            if land.startswith("landed") and "behind origin" not in land:
+                continue
+            try:
+                text = patch.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                continue
+            if "+++ b/channels/items.jsonl" not in text:
+                continue
+            rows, _bad = R.added_rows(text)
+            if not rows:
+                continue
+            out["runs_affected"] += 1
+            append, _current, _staler = R.plan(rows, ledger)
+            for rec in append:
+                have = ledger.get(rec["id"]) or {}
+                row = {"id": rec["id"], "run": run_dir.name, "amigo": bot,
+                       "state": rec.get("state"), "ledger_state": have.get("state"),
+                       "stamp": R._stamp(rec)}
+                out["lost"].append(row)
+                if rec.get("state") != have.get("state"):
+                    out["disputed"].append(row)
+    return out
+
+
+def _lost_verdict_block(now: dt.datetime, bots_root: Path | None = None,
+                        repo: Path | None = None) -> list[str]:
+    """How many verdicts are on disk in a patch and not in the ledger — the review-drain loop's size."""
+    try:
+        out = lost_verdict_rows(bots_root, repo)
+    except Exception as exc:                                  # noqa: BLE001
+        return ["", f"(the lost-verdict count could not be read: {type(exc).__name__}: {exc})"]
+    if not out["lost"]:
+        return []
+    disputed = out["disputed"]
+    lines = ["", "### Verdicts written and thrown away by a failed landing",
+             f"**{len(out['lost'])} ledger line(s) written by {out['runs_affected']} run(s) whose "
+             f"landing failed are not in the ledger today; {len(disputed)} of them would change an "
+             f"item's state.** The lander applies a patch atomically, so one refused hunk in "
+             f"`channels/items.jsonl` discards every verdict beside it and the item returns to a "
+             f"queue as though nobody had read it."]
+    for row in sorted(disputed, key=lambda r: r["stamp"] or "", reverse=True)[:3]:
+        lines.append("  %-7s %s  %s → ledger says %s  (%s)" % (
+            row["amigo"], row["id"], row["state"], row["ledger_state"] or "no line",
+            (row["stamp"] or "?")[:16]))
+    if len(disputed) > 3:
+        lines.append("  … +%d more disputed line(s)" % (len(disputed) - 3))
+    if len(disputed) < len(out["lost"]):
+        lines.append("  The rest are newer copies of a state the ledger already holds — a second "
+                     "reading note on an item, not a lost verdict. A floor, not a total: a run that "
+                     "died before writing a patch leaves nothing to count.")
+    return lines
+
+
 def wake_outcomes(now: dt.datetime, hours: int, bots_root: Path | None = None) -> dict:
     """What each body's wake engine actually did in the window — read from the runs, this Mac only.
 
@@ -1320,6 +1418,7 @@ def render(hours: int = 24, now: dt.datetime | None = None,
     landed = last_landing()
     lines += _landing_block(now, hours, landed, landing_gap(items, landed))
     lines += _unlanded_block(now)
+    lines += _lost_verdict_block(now)
     lines += _wakes_block(now, hours)
     lines += _diagnosis(window, life, hours, items, now)
     lines += _review_block(items, window, hours)
