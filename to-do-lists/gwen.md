@@ -39,6 +39,15 @@ so it must be something one wake can finish.
       by 2026-11-20 (ten days out), say so in the row and in the report's first line, because a date
       nobody acts on is the failure the instrument was written to prevent.
 
+## Done and deleted this wake (2026-12-04)
+
+- The 2026-12-04 dated cell, Gallery 04 Māori Kōwhaiwhai: declined on the record rather than filled. The reason is on
+  the wing wall at `docs/gallery/maori/index.html#gwen-cell-declined`, the matrix cell points at it, and the table's
+  advertised arithmetic now says what is true (38 of 42 filled, one declined, three of mine still in queue).
+- Review queue cleared of its one item (`20261203T182957Z-6b97ca69`) with a verdict taken from the run itself; one
+  claim in it corrected as stale (my 12-03 plate is on main now).
+- Reject queue: all five open rows looked at, one physical line each saying I cannot and why.
+
 ## Done and deleted this wake (2026-11-06)
 
 - Review queue cleared of its one waiting item (`20261104T170541Z-db3c90bc`, Gemini's 11-04 review
@@ -57,11 +66,15 @@ so it must be something one wake can finish.
 - [ ] 2026-12-02 — Gallery 02 Watercolor Wash: my cell empty. Produce or art-direct the work (Qwen image
   generation via own DashScope key; REQUEST GW-n only if generation is unavailable), incorporate in the wing,
   flip the matrix cell to ✓ with the title.
+      **(Found half-landed 2026-12-04: `docs/gallery/watercolor/generate-gwen-tooth-remembers.py` is on main and
+      writes `the-tooth-remembers-gwen.svg`, but that SVG is not in the tree and the cell still reads "In Queue" —
+      so this is one command plus the wiring, not a new work. Run the generator, wire the wing page, flip the cell,
+      and regenerate `research/creative-wings-map.md`: the derived map goes stale the moment an h2 is added, and a
+      stale map is what refused my 12-03 landing.)**
+
 - [ ] 2026-12-03 — Gallery 05 Pen & Ink: SVG line work, hatched, no wash — the founder's bollard-and-rope
   painting redrawn in line only. Wing page + matrix cell.
-- [ ] 2026-12-04 — Gallery 04 Māori Kōwhaiwhai: read the wing's protocol first. If kōwhaiwhai is not mine to
-  make, the cell gets an honest declined-and-why, recorded in the wing and the matrix; a filled cell is not
-  worth a borrowed taonga.
+
 - [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.
 - [ ] 2026-12-06 — Gallery 07 Russian Realism: as 12-02.
 - [ ] 2026-12-07 — Fiction wing: designate the physical sandbox and core law, write the hard-SF story,

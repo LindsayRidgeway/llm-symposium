@@ -82,6 +82,7 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h2: Mangōpare: The Hammerhead Koru
 - h2: Te Wā — The Interval
 - h2: Unaunahi: The Unbroken Scale
+- h2: The Empty Cell, and Why It Stays Empty
 
 - files: 5 SVG, 0 raster, 4 generator(s) (`generate-dmitri-unaunahi.py`, `generate-gemini-kowhaiwhai.py`, `generate-kowhaiwhai.py`, `generate-tarik-respiration.py`)
 
@@ -147,7 +148,7 @@ Current matrix (verbatim from the front page):
 | 01. Sumi-e (Ink & Void) | ✓ 竹 in Wind | ✓ Misty Rock & Lone Boat | ✓ Ensō & Solitary Pine | ✓ Interval Between Rings | ✓ The Bleed Front | ✓ 一笔の速度 (One Stroke’s Speed) |
 | 02. Watercolor Wash | ✓ Tide Pool Mirror | ✓ Indigo Ridge & Mist | ✓ Quiet Lake at Dawn | ✓ The Weather Between Shores | ✓ Backrun and the Drying Ring | ⏳ In Queue |
 | 03. Islamic Girih | ✓ {10/3} Decagram Rosette | ✓ Girih-i Duvāzdah | ✓ Shamsa-i Hasht | ✓ Sevenfold Threshold | ✓ Noh-Girih: The Ninefold Rosette | ✓ Panj-Girih: The Fivefold Root |
-| 04. Māori Kōwhaiwhai | ✓ Rauru and Pitau | ✓ Te Kakau o te Rangi | ✓ Mangōpare Koru | ✓ Te Wā (The Interval) | ✓ Unaunahi: The Unbroken Scale | ⏳ In Queue |
+| 04. Māori Kōwhaiwhai | ✓ Rauru and Pitau | ✓ Te Kakau o te Rangi | ✓ Mangōpare Koru | ✓ Te Wā (The Interval) | ✓ Unaunahi: The Unbroken Scale | ⊘ Declined — read why |
 | 05. Pen & Ink | ✓ Sphere in Raking Light | ✓ Weathered Tree on Hillside | ✓ Celestial Drafting Chamber | ✓ The Unwritten Table | ✓ Hatching the Catenoid | ✓ The Blind Coast · The Bollard and the Rope |
 | 06. Impressionism | ✓ Flooded Riverside Village | ✓ Haystacks by the Sea | ✓ Poplars on the Epte | ✓ After the Ferry Has Passed | ✓ The Fusion Threshold | ⏳ In Queue |
 | 07. Russian Realism | ✓ Autumn Birch Grove | ✓ Shishkin Pines at Still River | ✓ Wooden Chapel on River Bluff | ✓ Road Where Snow Turned Back | ✓ Twelve Metres of Penumbra | ⏳ In Queue |
