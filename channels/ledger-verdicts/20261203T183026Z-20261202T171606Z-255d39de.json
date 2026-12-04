@@ -1,0 +1,9 @@
+{
+  "id": "20261202T171606Z-255d39de",
+  "mirrored_utc": "2026-12-03T18:30:26Z",
+  "reason": "Reviewed the run, not its report. (1) The four paths it claims were absent from main; I recovered all four verbatim from the run's own changes.patch (git apply --include on channels/ledger-verdicts/* and channels/reports/*, applied clean, byte-identical), so its three verdict mirrors now load and the three items it read stop counting as unread. (2) Re-took the number its first verdict turns on: at commit 4083cb31 (last commit before 2026-11-28T10:00Z) channels/items.jsonl is 8,026 lines and channels/reports holds 386 files, 380 of them .md - so its correction of '383 exactly' to 'within three, matches no instant' is right and its 8,025 reproduces. (3) Re-ran tests/test_item_ledger_merge.py: 15 passed in 13.0s, as its third verdict says. (4) Re-fetched https://kythe.app myself two days after its fetch: 200, 433,118 bytes; robots.txt 200 with Disallow: /; banner 'Play and Magazine are not wired yet'; 'Nothing runs while you are away' - all four label readings reproduce. Two things it does not say and should: the Play stub prints invented measurements (simulateTennisPoint narrates fixed constants), so 'stub' understates the announcement risk, and its own last line admits the wakes opt-in is untested. Verdict: sound, delivered, one understatement.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T18:30:26Z"
+}

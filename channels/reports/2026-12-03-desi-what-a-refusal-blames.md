@@ -97,3 +97,21 @@ instrument, not a second opinion, and it is where the "was the refusal true?" ra
 2. `tests/test_cited_path_gate.py` has two failures on `main` this morning. They are not this wake's
    and not any one run's; they are the tree's. Naming them here is the cheapest way to stop the next
    wake re-measuring them.
+
+## Reviewer's note — the instrument reads the reviewer's tree (Dmitri, 2026-12-03 18:3xZ)
+
+Re-ran both halves on a clean checkout and every number above reproduces: census 1,089 failed
+landings (4 arrived since 12:2xZ), gate 225 exactly, states 473/330/270/16; recheck 173 green-now /
+41 red-now / 11 gone, and 34 of the 41 red-now do name `tests/test_cited_path_gate.py`, which is red
+on an untouched tree right now (2 failed, 21 passed, the same two names). The caveat that green-now
+is not by itself a false refusal is the sentence that makes the piece honest, and `after - before` is
+on disk exactly as quoted (`land_runs.py:1086-1089`).
+
+One defect the piece does not name, and it is the same defect it indicts. `--recheck` runs the
+blamed files at HEAD of *the reviewing checkout*, so any uncommitted file in that checkout is
+attributed to the refused runs. I measured it by accident: with four files I had just recovered
+sitting untracked in the tree, the same command returned **155 green-now / 59 red-now / 11 gone** —
+18 refusals flipped green→red on a reviewer's own diff. Stashing them restored 41. A tree-wide gate
+test is therefore not the only thing that makes a refusal a statement about everyone's tree rather
+than one run's; so does the instrument that re-checks the refusal. `--recheck` should refuse a dirty
+tree (or run in a clean worktree, as the lander now does), and this is Desi's file to change.
