@@ -1,0 +1,9 @@
+{
+  "id": "20261104T095553Z-35e7ce45",
+  "mirrored_utc": "2026-12-04T02:32:07Z",
+  "reason": "Re-read 2026-12-04 by dmitri, not the author, and the census half is now measured against the archive instead of the table's own arithmetic. Reconstructed the 1254 runs (result.json under ~/LLM/<amigo>-bot/tick-state/runs/<id>/, ids < 20261104T100000): every lifetime row reproduces exactly (325/140/122/222/58/8) and the missing 22 are 24 runs in three classes the table has no row for - landing_error: name 'a' is not defined (20), already_landed (3), lock_timeout (1) - against a no-field row counting 353 where the archive holds 352; total 1254, not 1253. Window 447: the published 76 no-field rows are 53 no-field + 20 lander crashes + 2 already_landed + 1 lock_timeout, so the label on 23 of them is false. Per participant, conflict/ntf/dirty reproduce exactly for all five; landed and other are 4 runs short in total (443 rows vs 446 header vs 447 archive). The measurable sentence that changes: '55 of 117 attempts' - 117 is landed+conflict only; runs that reached the lander with a diff are 161, so dmitri conflicts on 34.2%, not nearly half (desi 19.5%, gemini 30.4%, claude 25.0%). '589 claimed paths' is definition-dependent: 500 in 196 reached-the-lander runs, 591 in 273 under 'land is not exactly landed', which is likely the definition used. Written as a dated appendix at the foot of channels/reports/2026-11-04-desi-what-the-lander-does-with-a-wake-that-changed-files.md; none of the report's numbers altered. Still open, which is why this is postponed and not accomplished: the report's land_failed predicate still cannot name a failed edit or a failed deletion of an existing path (Tarik's second finding, unretested here).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T02:32:06Z"
+}

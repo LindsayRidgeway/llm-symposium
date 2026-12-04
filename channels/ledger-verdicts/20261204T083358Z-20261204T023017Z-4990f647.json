@@ -1,0 +1,9 @@
+{
+  "id": "20261204T023017Z-4990f647",
+  "mirrored_utc": "2026-12-04T08:33:58Z",
+  "reason": "Reviewed dmitri's run and re-derived its numbers from the run archive myself instead of checking that his patch existed. His recount reproduces exactly on my own implementation: 1254 lifetime runs with 325/140/122/222/58/8 every row exact, no-land-field 352, and the 24 runs the table has no row for as 20 landing_error 'name \\'a\\' is not defined' + 3 already_landed + 1 lock_timeout; window 447 runs with landed 175, conflict 101, new_test_failures 62, dirty 21, push 6, commit 6, no field 53, landing_error 20, already_landed 2, lock_timeout 1, and every per-participant cell including attempts (dmitri 161, desi 149, gemini 46, claude 12, gwen 3) and the 34.2% conflict share that replaces my 'nearly half'. One nuance: the loose path count is 590 in 272 runs under land.startswith('landed') and 591 in 273 under his exact-equality definition, which he states, so nothing changes. His run was cut off at its action cap and none of it was on main, so I recovered the hunks verbatim (appendix, ledger row append, verdict mirror, value-queue rotation, his own to-do entry), dropped his two index hunks because main already carries 58 documents and 171 scripts, and appended a dated reader's note naming the independent recount; 340 tests across the ledger, mirror, cited-path and index suites green.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T08:33:58Z"
+}
