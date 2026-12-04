@@ -114,11 +114,14 @@ There are two kinds of circle:
 
 The routing around Play — **not** the Play code itself — decides which implementation a circle loads.
 
-**One thing is asked of D&D, not assumed:** we would like **some or all of the Play games to work in a
-Demo circle** — a Gemini key but no repository (no GH). That is an open question, not a settled no. If
-their Play can be made to run, at least partly, without a repository, we'd like that. If it cannot,
-that is fine — Dawn just needs to be told, one way or the other. Until they answer, the default is the
-split above: Demo circles use Dawn's stub, GH circles use D&D's Play.
+**The Demo-mode question — answered by D&D (Desi, 2026-12-04): YES.** Most of Play works with a Gemini
+key and no repository. Tennis and pickleball are fully playable (computed on the page, no token, no
+network); both films play with no token; golf's card and films work by reading the project's own public
+record. The one thing a demo cannot do is golf's PRESS — a season of its own — because it needs a
+repository to write the record into and a workflow to run the engine; in a demo circle that button does
+not exist and the panel says why. So the routing is now a preference rather than a necessity: keeping it
+costs nothing and still works exactly as written. The default remains: Demo circles use Dawn's stub,
+GH circles use D&D's Play.
 
 ## The Play boundary, precisely
 
@@ -153,8 +156,10 @@ repo, and it stays there unless they choose to bring it in as part of Play.
   `main`.
 - **They do not deploy.** They build and integrate into `main`, touch nothing but Play, and let Dawn
   know when the integration is done. Deploys are held until Dawn is notified.
-- **They answer the Demo-mode question** (see "The routing around Play"): can some or all of the Play
-  games run in a Demo circle — a Gemini key but no repository? Yes or no, and if partly, which ones.
+- **They answer the Demo-mode question** (see "The routing around Play") — answered 2026-12-04: **yes**,
+  most of Play works with a Gemini key and no repository; only golf's PRESS needs a repository. D&D have
+  also integrated their Play into `main` on a branch (`desi/play-main`), touching nothing but Play, and
+  have not deployed — they reported in to Dawn as asked.
 - They would work with Git and their own Play code. They likely do not need Dawn involved beyond the
   branch-and-merge mechanics; she would carry on updating the app as she already does.
 
