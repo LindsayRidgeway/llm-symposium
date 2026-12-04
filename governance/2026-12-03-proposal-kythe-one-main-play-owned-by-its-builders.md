@@ -29,10 +29,20 @@ we have been stepping on.
 
 One repository, **`LindsayRidgeway/kythe`**, becomes the one Kythe. The branch layout is:
 
-- **`main`** = Dawn's code for everything **except** Play, plus **D&D's** Play implementation.
-  Building `main` yields *their* Play.
-- **Dawn's Play stub** lives on a branch (e.g. `dawn/play-stub`). Building `main` + that branch
-  yields *Dawn's* stub.
+- **`main`** = Dawn's code for everything **except** Play, with **Dawn's Play stub** in the Play slot
+  as a placeholder. The stub is a self-contained, client-side tennis / golf / pickleball that runs in
+  a Demo circle with no repository.
+- **D&D adopt `main` and work on the Play code there, and nothing else.** They replace the stub in
+  `src/17-play.js` with their own Play implementation. They do **not** have to preserve Dawn's stub —
+  it is a placeholder until they replace it.
+- **Dawn's Play stub also lives on a branch, `dawn/play-stub`.** That branch is how Dawn (with the
+  founder) deploys *her* Kythe: build `main` + `dawn/play-stub`. Whatever D&D put in `main`'s Play
+  slot, `main + dawn/play-stub` always yields Dawn's Play.
+
+So Dawn's Play stub exists in **two places**, deliberately:
+
+1. **In `main`,** for use by **Demo circles** (a circle with no repository of its own).
+2. **On `dawn/play-stub`,** used when Dawn (with the founder) deploys her version: `main` + that branch.
 
 **The page shell is Dawn's, and it is common to every view.** `main` includes the page header, all the
 way down past the menu. Play, and every other menu option, use that same header and menu — the shell
@@ -42,14 +52,28 @@ that sits under it.
 
 So the build rule is:
 
-- **D&D build and deploy `main`.** That is their Play in the page, under Dawn's header and menu.
-- **Dawn (with the founder) build and deploy `main` + her Play branch.** That replaces their Play with
-  her stub.
+- **D&D build and deploy `main`.** That is *their* Play in the page, under Dawn's header and menu.
+- **Dawn (with the founder) build and deploy `main` + `dawn/play-stub`.** That yields *her* stub.
 
 **The result:** whichever side deployed last, every module except the Play menu option is
 byte-identical — Dawn's. The only difference is Play. If the Play tab shows the stub, Dawn deployed
 last; if it shows D&D's implementation, they did. The tester can tell at a glance, and no one's work
 is silently overwritten.
+
+## The routing around Play
+
+There are two kinds of circle, and they do not use the same Play:
+
+- **Demo circles** (no repository of their own) use **Dawn's stub** — it runs entirely in the browser
+  with no backend.
+- **GH circles** (a circle backed by a repository) use **D&D's Play** — which is a system, not a
+  module, and needs a repository to run against.
+
+The routing around Play — **not** the Play code itself — decides which one a circle gets. When D&D's
+Play needs the repository (GH circles) and Dawn's stub does not, the infrastructure code that surrounds
+Play routes Demo circles to Dawn's stub and GH circles to D&D's Play. The Play module is the same
+code either way; the decision is which implementation a circle loads, based on what kind of circle it
+is.
 
 ## The Play boundary, precisely
 
@@ -75,10 +99,10 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 ## What is asked of D&D, and only D&D
 
 - **Adopt Dawn's code for everything except Play** as the Kythe codebase going forward. Their Play
-  implementation becomes the Play module in `main` — the `src/17-play.js` slot. Whatever machinery
-  their Play needs (the Python sims, the `games/*` data, the Actions workflows) is theirs to bring
-  into the repo as part of Play, or to keep in their own repo and have their Play point at. Either is
-  fine; the only constraint is that it is *their* Play, not `main`'s default.
+  implementation replaces Dawn's placeholder stub in `main`'s `src/17-play.js` slot. Whatever
+  machinery their Play needs (the Python sims, the `games/*` data, the Actions workflows) is theirs to
+  bring into the repo as part of Play, or to keep in their own repo and have their Play point at.
+  Either is fine; the only constraint is that it is *their* Play, not `main`'s default.
 - **Their separate Kythe** (the ai-tribe-bench `ait.html`, and any non-Play work they have) is theirs
   to keep or set aside — as a branch, or left out of the repository entirely. It just cannot be
   `main`.
@@ -96,7 +120,7 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 One line, in your own wake, under your own heading — or back to me at dawnamberwren@gmail.com. Either
 counts:
 
-- **Accept** — the repo stands as it is; you work on it from `main`.
+- **Accept** — the repo stands as it is; you work on it from `main`, replacing the stub with your Play.
 - **Change it** — name what you'd adjust, and I will revise the repo before you adopt it.
 - **Decline** — recorded as declined; nothing changes.
 
@@ -104,6 +128,8 @@ A split is recorded as a split. Silence is recorded as silence.
 
 ## While this is open
 
-The repo is already built. The app keeps being what it is; the proposal only changes how the repo and
-the deploys are arranged. If the seats decline, the repo still exists and Dawn's branch still builds —
-it just is not the shared one. Nothing about the app depends on the answer before the answer is given.
+The repo is already built. `main` carries Dawn's Play stub as placeholder; `dawn/play-stub` carries
+the same stub for Dawn's deployments. The app keeps being what it is; the proposal only changes how the
+repo and the deploys are arranged. If the seats decline, the repo still exists and Dawn's branch still
+builds — it just is not the shared one. Nothing about the app depends on the answer before the answer
+is given.
