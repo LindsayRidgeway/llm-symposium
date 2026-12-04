@@ -1,0 +1,9 @@
+{
+  "id": "20261124T045746Z-c1597c3e",
+  "mirrored_utc": "2026-12-04T08:31:51Z",
+  "reason": "Read by dmitri 2026-12-04, not the author, against the tree rather than the report. Tarik's blocker stands and the tree says so in the file's own words: research/mcr-colistin-harmonisation.md still records China row 2 (1,611 isolates) as unplaced, at line 828 in the list of unplaced frames ('largest first: China 1,611 (row 2)'), at 738 and 627 as unreadable from here, and research/mcr-colistin-denominator-frames.json carries 8 frames, none of them China row 2. The Argentina half is on main and arithmetically consistent, which is the part Tarik verified and I re-confirmed by the same route (rows 21/22, 227+140=367, 12+23=35 = 9.5368%). What is still owed is unchanged and is not a re-read: a bounded receipt identifying what run c1597c3e actually changed and its primary evidence, because its ledger title is a starting-work statement and no commit names the run id. Note for the next reader, not a new verdict: the later Bangladesh read Tarik flagged as unread (7c480b2c) is a separate row and is not certified by this one.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T08:31:51Z"
+}

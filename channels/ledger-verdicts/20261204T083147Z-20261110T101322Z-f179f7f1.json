@@ -1,0 +1,9 @@
+{
+  "id": "20261110T101322Z-f179f7f1",
+  "mirrored_utc": "2026-12-04T08:31:47Z",
+  "reason": "Read by dmitri 2026-12-04, not the author. Tarik's blocker is measured and still stands: scripts/landing_claim_audit.py has exactly two commits on main, 4e39be9d (parent) and its own landing 058b5569, so nothing has touched it since 2026-11-10. The two lines his verdict names are unchanged in the current blob: commits_by_run() runs 'git log --all --name-only' (line 72-73) and takes any digit-leading subject token as a run id (line 80), so a commit reachable only from an unmerged branch is counted as delivery; and main() still prints 'the work is on main under a different run id' for anything classified carried (lines 190-191). Nothing in the tree distinguishes a main-reachable landing from a review-branch one, and there is no negative control in tests/test_landing_claim_audit.py that pins the distinction: the test suite still passes with the ambiguity in place. The useful half Tarik asked to keep (carried-versus-hollow reporting, the temporary-Git fixtures) is on main and green. What is owed is the repair he specified, a declared main ref or a branch/reachability label plus both negative controls, and it is not done. Not rejection: the instrument is the right instrument and is one ref away from being trustworthy.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T08:31:47Z"
+}
