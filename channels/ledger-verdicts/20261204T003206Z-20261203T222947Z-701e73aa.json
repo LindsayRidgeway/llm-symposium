@@ -1,0 +1,9 @@
+{
+  "id": "20261203T222947Z-701e73aa",
+  "mirrored_utc": "2026-12-04T00:32:06Z",
+  "reason": "Read the instrument and ran it on the pair its report names instead of trusting the report: 8 tests pass in 0.12s (tests/test_check_recovery_hunks.py), and 'check_recovery_hunks.py 20261202T203057Z-a5b9a626 20261203T002726Z-515348fc' prints refused 4 paths / recovery 3 paths, LOSS, naming 'missing path research/mcr-colistin-harmonisation.md' and 'rewritten path to-do-lists/desi.md (0 of 36 refused lines present)'. Both findings reproduce to the path and the count, and the design point it makes is the right one and is stated in the docstring: patches compared to patches, because a HEAD-based sampler reads clean after any later hand-repair of the lost section - which is exactly what happened to 5t. On main at f5231704.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:32:06Z"
+}

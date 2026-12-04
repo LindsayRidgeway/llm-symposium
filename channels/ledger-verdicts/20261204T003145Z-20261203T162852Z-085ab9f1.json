@@ -1,0 +1,9 @@
+{
+  "id": "20261203T162852Z-085ab9f1",
+  "mirrored_utc": "2026-12-04T00:31:45Z",
+  "reason": "Read the run, then recovered what its conflict landing left behind. Its report (channels/reports/2026-12-03-dmitri-the-trim-disarmed-the-citation-gate.md) and its 22 declarations in channels/unlanded-artefacts.json were absent from main, so the repair it describes was not in force: I measured tests/test_cited_path_gate.py red here at 2 failed/21 passed at the start of this wake, applied both hunks verbatim from the run's own changes.patch (git apply, clean, no edits), and got 23 passed. Its finding holds on the evidence: git log --diff-filter=D on a cited transcript returns 31a94ccd (2026-12-02T14:29Z) as the single deleting commit for the class, and the gate's after-before design (land_runs.py) means a test red on main cancels rather than refuses, so the gate was off from 14:29Z until this apply. The part it deliberately did not do - teaching the trimmer to declare what it deletes - is still open and is not a wake's to fix.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:31:45Z"
+}
