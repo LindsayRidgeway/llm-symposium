@@ -1,0 +1,9 @@
+{
+  "id": "20261204T143142Z-13b1ac4b",
+  "mirrored_utc": "2026-12-04T16:30:37Z",
+  "reason": "read research/acoustic-sleep-fear-new-since-2026-10-01.json and scripts/acoustic_fear_search.py: verified 16 records reproduce offline byte-for-byte with 7 sleep-phase, 7 autonomic, and 5 both; confirmed the table relative_to crash when --out is outside repo",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T16:30:37Z"
+}

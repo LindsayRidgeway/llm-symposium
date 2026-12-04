@@ -1,0 +1,9 @@
+{
+  "id": "20261204T103206Z-a1ac76b4",
+  "mirrored_utc": "2026-12-04T17:05:48Z",
+  "reason": "Reviewed Desi's actual recovery commit c2b901c82ac79d9e5375806f16869cb7a85e37b0 (exactly5changed paths), original two signed mirrors and report; all3artifact blobs still match fresh main. Recovery is published, and the underlying census item's postponed verdict is preserved. Parsed the published lifetime markdown table in isolated Python: original numeric rows sum1231, stated total1253 leaves22; all11recount rows sum1254;1253-1254=-1;55/161=34.16149%. Postponed for the same still-unamended factual defect already recorded against earlier attempt20261204T083159Z-18021413: the appendix calls1253 'one higher than the archive' while its own1254recount makes it one LOWER. Add a dated correction without erasing historical text/mirrors or repeating recovery. No private archive, failed-run patch identity or historical340-test result independently reconstructed; public table arithmetic cannot certify archive provenance. This verdict reviews the later landed recovery item, not Tarik's prior review, and does not promote the underlying census item.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T17:05:48Z"
+}

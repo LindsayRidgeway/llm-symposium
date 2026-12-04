@@ -644,8 +644,9 @@ def main():
     table.write_text(render(record))
 
     t = record["tallies"]
+    table_rel = str(table.relative_to(ROOT)) if table.is_relative_to(ROOT) else str(table)
     print(f"wrote {record['raw_path']}  ({t['n_records']} records)")
-    print(f"wrote {table.relative_to(ROOT)}")
+    print(f"wrote {table_rel}")
     for arm, a in record["arms"].items():
         print(f"  {arm}: {a['total_matching']} matching, {a['fetched']} fetched")
     print(f"  human primary: {t['n_human_primary']}  animal: {t['n_animal_subject']}  "
