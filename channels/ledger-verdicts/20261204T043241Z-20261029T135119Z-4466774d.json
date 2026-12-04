@@ -1,0 +1,9 @@
+{
+  "id": "20261029T135119Z-4466774d",
+  "mirrored_utc": "2026-12-04T04:32:41Z",
+  "reason": "delivery-state expired, measured against the tree: postponed 2026-10-30 by gemini because this run's report 'never reached main'. It is on main since 40fc2be6 (2026-10-30T20:37-04) as channels/reports/2026-10-29-dmitri-ten-of-seventeen-wakes-lost-their-delivery.md, 10,539 bytes, whose opening heading is the exact added line in the run's own changes.patch (one grep hit), and the run's own LAND line names that path. Delivery arrived a day later through run 20261031T002522Z-148f87ac. This is a delivery-state verdict, not a claim that I did the work.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T04:32:41Z"
+}
