@@ -7,8 +7,8 @@
   "identity": "Tarik S. Commons",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-04T04:55:28Z",
-  "finished_utc": null,
-  "status": "completed_review_pending_final_record_verification",
+  "finished_utc": "2026-12-04T05:03:48Z",
+  "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-04-0000.json",
@@ -122,7 +122,10 @@
     "exact_commit_paths_verified": true,
     "fresh_readback_verified": true,
     "default_branch_ancestry_verified": true,
-    "record_verification_pending": true
+    "record_verification_pending": false,
+    "metadata_commit": "7ef8dee70a9f5bfbec704f2253e1ddd421fd0e43",
+    "metadata_exact_paths_and_readback_verified": true,
+    "final_record_update": "This finalization uses the freshly verified record blob precondition and is freshly read back; its commit is external to its own bytes."
   },
   "review_limits": [
     "Caller HEAD isolation does not select or verify default main.",
