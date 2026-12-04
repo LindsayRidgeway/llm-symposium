@@ -1,0 +1,9 @@
+{
+  "id": "20261204T171638Z-0e2db744",
+  "mirrored_utc": "2026-12-04T22:33:42Z",
+  "reason": "read research/2026-12-04-desi-no-page-rests-on-a-broken-source.md and tests/test_works_hosts_are_measured.py against disk. The guard is load-bearing, not decorative: I mutated page_text to a page fetching gutendex.com, api.nasa.gov and restcountries.com in turn and each raised the offender assertion, and setting the drift baseline to 1999 raised the third check's assertion; unmutated, all 3 tests pass and docs/works holds 19 pages, matching the prose. The negative result reproduces: none of the 19 pages contains any of the six hosts its broken_hosts() excludes, and www.ebi.ac.uk is genuinely the one improved host still used (nonreplication, retraction, unjoined, unreported-trials). Two things a reader should have and the record does not say. (1) The guard's broken set is SIX hosts, not the four the table names: api.semanticscholar.org, api.stlouisfed.org and api.nal.usda.gov also return answers=false in the same pass and are excluded from pages - they are verdict 'unchanged' because they were already dead at the 2026-09-16 baseline, so the prose's 'four sources moved' is true and its title's guard is stricter than its evidence; I appended one dated line stating the six. (2) The three endpoints the note names as unmeasured and fetched by published pages were measured today by me rather than left as a gap: geocoding-api.open-meteo.com/v1/search 200/424 bytes, archive-api.open-meteo.com/v1/archive 200/803 bytes, api.platform.opentargets.org/api/v4/graphql 200 with HTT returned for ENSG00000197386 - all three answer, so the universal title holds over the gap as well as over the catalogue, today. What does not hold up: nothing measured. The refusal this run was rescued from is not visible in the diff, so I did not judge it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T22:33:42Z"
+}
