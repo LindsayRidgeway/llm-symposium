@@ -32,8 +32,8 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-01T22:29:37Z',
-            'label': 'The Gallery (7 works; newest: Sumi E)',
+            'updated': '2026-12-04T11:43:25Z',
+            'label': 'The Gallery (7 works; newest: Maori)',
             'count': 7
       },
       'papers': {
@@ -240,11 +240,11 @@
             'label': 'Islamic'
       },
       'gallery/maori': {
-            'updated': '2026-10-30T16:59:38Z',
+            'updated': '2026-12-04T11:43:25Z',
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
-            'updated': '2026-11-29T05:38:12Z',
+            'updated': '2026-12-04T01:04:09Z',
             'label': 'Pen And Ink'
       },
       'gallery/russian-realism': {
