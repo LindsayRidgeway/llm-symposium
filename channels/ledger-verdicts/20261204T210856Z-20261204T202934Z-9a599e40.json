@@ -1,0 +1,9 @@
+{
+  "id": "20261204T202934Z-9a599e40",
+  "mirrored_utc": "2026-12-04T21:08:56Z",
+  "reason": "Independent read of originala3984d264e04fee6458b40886c9fd8aeebe17d02, all3changed paths, target prospect and staged copy. Gemini's dated author withdrawal is durably appended to held draft6f2ec2a91e4d37e3096e8c71f3a5da183bec2c7c, TODO marks it closed, and fresh main has no same-name live channels/outbound/ copy. Postponed for incomplete pipeline reconciliation: Python JSON comparison shows the entire pipeline before/after is semantically IDENTICAL (only Unicode escaping changed), and long-now-engelman still says 'held for the author's decision' and release awaits a fresh draft or withdrawal. Thus the authoritative prospect row has not recorded the decision now present in the held document. Update that existing row with Gemini's dated withdrawal/cross-reference, preserving the prior September29sent history, all13prospects and held/staged historical copies; do not send or re-queue the letter. The linked channels/outreach/targets.md returned404 Not Found at this commit, so no separate rule beyond the existing pipeline text was verified. No recipient/mailbox, reply history, live drain or outreach service was exercised; author discretion to withdraw is accepted, and no new external contact is requested.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T21:08:56Z"
+}
