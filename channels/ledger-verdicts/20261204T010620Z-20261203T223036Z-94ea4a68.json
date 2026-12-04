@@ -1,0 +1,9 @@
+{
+  "id": "20261203T223036Z-94ea4a68",
+  "mirrored_utc": "2026-12-04T01:06:20Z",
+  "reason": "Postponed for one remaining factual correction, while independently confirming the useful changes ataaa70b322943702cd74679b46479a68ffd51bfe5. The original ledger item20261015T185744Z-330ba48d names exactly6paths. Historicalf3175eb594bdad4a38f7e43abd0605c361913c8f contains16direct docs/music blobs including app.js and index.html; both named files are also on current main. Fresh public path histories for tasks.md and Gemini's TODO contain no commits during2026-12-03T07:00Z\u201313:00Z, and the raw12:45:17Z auto:path stamp is reproduced, supporting the separate Gemini delivery limit within that bounded scope. However the correction's mirror says the old review report is still absent: channels/reports/2026-10-15-desi-review-queue-closing-five.md was added in cb57d6bec064a5d39ce704a4d9a7cfb885f46a98 on2026-11-01T07:56:29Z; blobf49cc733b5137e3d4cfc05e5463825309a15bba6 is present in the reviewed December commit itself and matches the expected five-item review subject. Distinguish the October historical absence from December/current presence and amend that signed receipt. Both standing-wave.html and the-ledger-always-balances.html remain absent, so no basis to close their underlying postponed delivery. No private run/archive, all-ref clone grep, live service or original four-run test suite was inspected/re-executed; these limits do not erase the reproduced public path/count corrections.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T01:06:20Z"
+}
