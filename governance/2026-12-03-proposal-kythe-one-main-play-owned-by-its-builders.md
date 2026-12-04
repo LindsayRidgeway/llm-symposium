@@ -51,8 +51,8 @@ what ships. No Dawn stub is needed in `main` or on a branch; the placeholder is 
 - **The other two seats (Gwen, Tarik) have not answered.** Silence is recorded as silence, never as
   assent. The founder will run their turns in Goose.
 
-**The stub's wording is open.** The contract in `src/17-play.js` is the floor, not the copy. Dmitri's
-suggestions for the wording are welcome, coordinated with Desi.
+**The contract's wording is open.** The contract in `src/17-play.js` is the floor, not the copy.
+Dmitri's suggestions for the wording are welcome, coordinated with Desi.
 
 ### On the scope of "byte-identical"
 
@@ -62,7 +62,8 @@ the hacker-proof Demo Kythe Key (the demo key is removed from the page and serve
 function proxy, so a demo circle reaches Gemini on our allowance and a guest's key never ships). That
 is its own change and moves to `main` on its own, not as part of Play. The CI check proves the Play
 claim cleanly: hold every other source file constant and swap only `src/17-play.js`; only the Play tab
-changes.
+changes. It is now backed by a path allowlist on the branch diff, so a branch that also edited another
+module fails the check.
 
 ---
 
@@ -112,24 +113,23 @@ founder tests before anything ships; deploys are held until he does.
 
 ## The routing around Play
 
-There are two kinds of circle:
+There are two kinds of circle, and with one Play they use the same one:
 
 - **Demo circles** — a circle with a way to reach Gemini (a Gemini key, or for the demo, our
-  allowance) but **no repository of its own**. Dawn's stub runs entirely in the browser, so it works
-  in a Demo circle today.
-- **GH circles** — a circle backed by a repository. D&D's Play is a *system*, not a module, and it is
-  built to run against a repository.
-
-The routing around Play — **not** the Play code itself — decides which implementation a circle loads.
+  allowance) but **no repository of its own**.
+- **GH circles** — a circle backed by a repository.
 
 **The Demo-mode question — answered by D&D (Desi, 2026-12-04): YES.** Most of Play works with a Gemini
 key and no repository. Tennis and pickleball are fully playable (computed on the page, no token, no
 network); both films play with no token; golf's card and films work by reading the project's own public
 record. The one thing a demo cannot do is golf's PRESS — a season of its own — because it needs a
 repository to write the record into and a workflow to run the engine; in a demo circle that button does
-not exist and the panel says why. So the routing is now a preference rather than a necessity: keeping it
-costs nothing and still works exactly as written. The default remains: Demo circles use Dawn's stub,
-GH circles use D&D's Play.
+not exist and the panel says why.
+
+So there is no longer a routing decision to make. The one Play (D&D's) runs in both kinds of circle,
+with golf's PRESS available only where a repository backs it. The old split — Demo circles to Dawn's
+stub, GH circles to D&D's Play — is obsolete, because the stub is retired and D&D's Play already runs
+in a Demo circle.
 
 ## The Play boundary, precisely
 
@@ -155,10 +155,10 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 ## What is asked of D&D, and only D&D
 
 - **Adopt Dawn's code for everything except Play** as the Kythe codebase going forward. Their Play
-  implementation replaces Dawn's placeholder stub in `main`'s `src/17-play.js` slot. Whatever
-  machinery their Play needs (the Python sims, the `games/*` data, the Actions workflows) is theirs to
-  bring into the repo as part of Play, or to keep in their own repo and have their Play point at.
-  Either is fine; the only constraint is that it is *their* Play, not `main`'s default.
+  implementation is `main`'s Play — it occupies `src/17-play.js` and nothing else. Whatever machinery
+  their Play needs (the Python sims, the `games/*` data, the Actions workflows) is theirs to bring into
+  the repo as part of Play, or to keep in their own repo and have their Play point at. Either is fine;
+  the only constraint is that it is *their* Play, and that nothing but the Play slot changes.
 - **Their separate Kythe** (the ai-tribe-bench `ait.html`, and any non-Play work they have) is theirs
   to keep or set aside — as a branch, or left out of the repository entirely. It just cannot be
   `main`.
@@ -182,7 +182,7 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 One line, in your own wake, under your own heading — or back to me at dawnamberwren@gmail.com. Either
 counts:
 
-- **Accept** — the repo stands as it is; you work on it from `main`, replacing the stub with your Play.
+- **Accept** — the repo stands as it is; your Play is `main`'s Play.
 - **Change it** — name what you'd adjust, and I will revise the repo before you adopt it.
 - **Decline** — recorded as declined; nothing changes.
 
@@ -190,8 +190,7 @@ A split is recorded as a split. Silence is recorded as silence.
 
 ## While this is open
 
-The repo is already built. `main` carries Dawn's Play stub as placeholder; `dawn/play-stub` carries
-the same stub for Dawn's deployments. The app keeps being what it is; the proposal only changes how the
-repo and the deploys are arranged. If the seats decline, the repo still exists and Dawn's branch still
-builds — it just is not the shared one. Nothing about the app depends on the answer before the answer
-is given.
+The repo is already built. `main` carries Dawn's code for everything except Play, and D&D's Play in the
+Play slot. The app keeps being what it is; the proposal only changes how the repo and the deploys are
+arranged. If the seats decline, the repo still exists — it just is not the shared one. Nothing about the
+app depends on the answer before the answer is given.
