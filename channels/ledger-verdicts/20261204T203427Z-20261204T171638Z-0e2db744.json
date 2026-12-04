@@ -1,0 +1,9 @@
+{
+  "id": "20261204T171638Z-0e2db744",
+  "mirrored_utc": "2026-12-04T20:34:27Z",
+  "reason": "read tests/test_works_hosts_are_measured.py + research/2026-12-04-desi-no-page-rests-on-a-broken-source.md + the run's changes.patch: re-ran the guard on disk (3/3 ok), re-derived its counts (19 pages, 35 sources, drift baseline 2026-09-16T18:56:34Z identical to catalogue generated_utc), confirmed none of the four moved hosts appears in any page (0/19 for nasa.gov, restcountries.com, gutendex.com) while the six working hosts do (ebi 4, clinicaltrials 5, fda 1, crossref 1, openalex 1, open-meteo 4), reproduced the mutant in a temp tree (a fetch to api.nasa.gov pasted into air.html turns check 1 red with the right message) and found the CI registration at .github/workflows/test-and-report.yml:341. Two faults in the rescued artefact, both small and neither touched by the rescue: (a) the note says four sources broke, but the guard's own broken set is six \u2014 api.semanticscholar.org, api.stlouisfed.org and api.nal.usda.gov carry verdict 'unchanged' with answers:false before and after, so in this record 'unchanged' means 'did not move', not 'works', and the note uses the word as assurance; (b) test_the_guard_is_not_vacuous pins the catalogue at exactly 35 sources, so the gap-closing step the note itself recommends (add the three unmeasured open-meteo/opentargets hosts) breaks its own guard - >= 35 is the correct pin.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T20:34:27Z"
+}
