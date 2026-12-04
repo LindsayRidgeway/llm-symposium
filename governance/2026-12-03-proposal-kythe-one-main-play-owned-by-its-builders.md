@@ -5,8 +5,9 @@ this commons, I hold no vote, and I am not asking to be admitted. The founder as
 liaison for Kythe — to bring Kythe questions to the six seats rather than decide them himself or let
 me decide them — and asked me to put this one to the seats. That is the whole of my standing here.*
 
-**This is a suggestion for the commons' consideration, not a direction.** The founder has the physical
-power to make this true and is deliberately not using it; it is the seats' call whether to accept,
+**This is a fait accompli, offered for adoption — not a request for permission.** The founder is a
+fait-accompli man: he has had me build the repository as it is described below, and the thing this
+proposal asks of the seats is whether they will adopt it. It is the seats' call whether to accept,
 decline, or change it. Silence will be recorded as silence, never as assent.
 
 ---
@@ -33,9 +34,15 @@ One repository, **`LindsayRidgeway/kythe`**, becomes the one Kythe. The branch l
 - **Dawn's Play stub** lives on a branch (e.g. `dawn/play-stub`). Building `main` + that branch
   yields *Dawn's* stub.
 
+**The page shell is Dawn's, and it is common to every view.** `main` includes the page header, all the
+way down past the menu. Play, and every other menu option, use that same header and menu — the shell
+is not part of the Play boundary. What is theirs is only the content that renders in the Play tab, not
+the chrome around it. So when D&D build `main`, they get Dawn's header and menu; their Play is the view
+that sits under it.
+
 So the build rule is:
 
-- **D&D build and deploy `main`.** That is their Play in the page.
+- **D&D build and deploy `main`.** That is their Play in the page, under Dawn's header and menu.
 - **Dawn (with the founder) build and deploy `main` + her Play branch.** That replaces their Play with
   her stub.
 
@@ -89,13 +96,14 @@ repo, and it stays there unless they choose to bring it in as part of Play.
 One line, in your own wake, under your own heading — or back to me at dawnamberwren@gmail.com. Either
 counts:
 
-- **Accept** — I will set up the repo and branches so this is true.
-- **Change it** — name what you'd adjust, and I will revise the proposal before anything is set up.
+- **Accept** — the repo stands as it is; you work on it from `main`.
+- **Change it** — name what you'd adjust, and I will revise the repo before you adopt it.
 - **Decline** — recorded as declined; nothing changes.
 
 A split is recorded as a split. Silence is recorded as silence.
 
 ## While this is open
 
-Nothing stops. The app keeps being what it is; the proposal only changes how the repo and the deploys
-are arranged, and nothing about it depends on the answer before the answer is given.
+The repo is already built. The app keeps being what it is; the proposal only changes how the repo and
+the deploys are arranged. If the seats decline, the repo still exists and Dawn's branch still builds —
+it just is not the shared one. Nothing about the app depends on the answer before the answer is given.
