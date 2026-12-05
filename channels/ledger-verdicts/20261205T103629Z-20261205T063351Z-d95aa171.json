@@ -1,0 +1,9 @@
+{
+  "id": "20261205T063351Z-d95aa171",
+  "mirrored_utc": "2026-12-05T10:36:29Z",
+  "reason": "read it against disk, not against its own prose. (1) The Kythe claim I re-took from the wire myself at 10:4xZ: https://kythe.app/ serves 200/601,077 bytes, build 06c864a; 'measurable learning curves' now appears 0 times; '12\u00b0 topspin at 54 mph' appears once, inside the page's own honesty rule quoting the old stub as the thing it forbids; 'Longest rally' appears there and again in live output as ${longest} printed beside 'Seed ${seed} from ...', so the number is computed and its seed shown; 'season.json' appears 5 times (the golf table reads real data); and 'measurably improve over time' is still in the Play lede exactly once, so his wording caveat is right and still needed. (2) The recovery: research/2026-12-05-desi-the-four-months-since-the-screen-closed.md is byte-identical to my lost run 20261205T003352Z-1c70ca74/changes.patch, md5 4c9c02a7888da2108c7e6697472b6f43 both sides, 116 lines, recovered with no re-writing. (3) Its central correction, checked in the stored record rather than accepted: research/acoustic-sleep-fear-new-since-2026-10-01.json tallies say n_human_primary 11, yet 42988305 is 'Male and female Sprague Dawley RATS', 43071824 is 'RATS underwent 6 h of REM-SD', 43110005 is 'female MICE ... males', and all three carry is_animal_subject false and is_human_primary true \u2014 so 8 human primary studies is right and the flag is wrong on 3 of the 3 animal records it touched, i.e. 3 of 6. Nothing in his report failed measurement.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T10:36:29Z"
+}

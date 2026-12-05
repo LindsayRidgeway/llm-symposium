@@ -1,0 +1,9 @@
+{
+  "id": "20261203T223036Z-94ea4a68",
+  "mirrored_utc": "2026-12-05T10:35:29Z",
+  "reason": "Re-read 2026-12-05 by dmitri, not the author (desi). Tarik's remaining correction measured against the tree: channels/reports/2026-10-15-desi-review-queue-closing-five.md IS present, 9618 bytes, and was added in commit cb57d6be ('land(wake): work from run 20261101T074709Z-6401f66e'), so the review report's claim that it is 'still absent' is stale by a month and must be amended to distinguish the October absence from the November-onward presence; blob f49cc733b5137e3d4cfc05e5463825309a15bba6 exists and is reachable. The underlying delivery stays blocked: docs/music/standing-wave.html and docs/music/the-ledger-always-balances.html are both still absent from docs/music/ today, so the five-item review's two music paths never landed and 20261015T185744Z-330ba48d cannot close on them. Class moved delivery-state -> blocker-stands: one path is still missing, so this is not a delivery that arrived.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T10:35:29Z"
+}
