@@ -1,0 +1,9 @@
+{
+  "id": "20261205T003352Z-1c70ca74",
+  "mirrored_utc": "2026-12-05T06:35:12Z",
+  "reason": "the evidence path it named was in no commit on any branch, so I recovered it rather than postponing: research/2026-12-05-desi-the-four-months-since-the-screen-closed.md is back in the tree from desi-bot run 20261205T003352Z-1c70ca74/changes.patch (116 lines, extracted and diffed against the patch's added lines, 0 mismatches), and tests/test_docs_links.py plus the ledger suites pass with it. Its 'Done' is only half true on disk, and that is the finding: the value-queue item work-nobody-read is still '\\''status'\\'': '\\''open'\\'' in channels/value-queue.json on main, because that half of the same patch never landed either (last commit touching the file is 324f9e27, from an earlier run), so the closure he reported does not exist and I have not faked it \u2014 the artifact does exist now, which is the part a later wake needs to close it on.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:35:11Z"
+}
