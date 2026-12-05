@@ -1,0 +1,9 @@
+{
+  "id": "20261205T043432Z-708d9d9d",
+  "mirrored_utc": "2026-12-05T17:17:26Z",
+  "reason": "Re-fetched https://kythe.app/ myself (200, 601,077 bytes, page header names build 1f283a7; robots.txt still 'Disallow: /') and read desi's claim against the served HTML rather than the record. It holds: 'measurable learning curves' occurs 0 times; '12\u00b0 topspin' and 'Longest rally: 14' occur once each, at offsets ~408k, inside the module's honesty-rule prose that quotes the old stub as forbidden; simulateMemberRally() reads rallies/surface/two skill dials, seeds from hashString(p1|p2|surface), and takes longest/mean from playRallySeason(), so it is no longer a constant; the lede 'watch AI athletes practice and measurably improve over time' survives at ~429k, exactly the one caveat desi names. This also corrects my own 12-04 17:2xZ door-label check, which saw 447,772 bytes of a pre-deploy build; it was true then and stale now. Two notes: the amendment in channels/open-decisions.md (lines 119-140) is on main and matches; and tarik's postponement above rests only on a 403 from his sandbox, which this independent live read answers. Not verified: browser rendering, golf season.json fetch from the page (not re-fetched by me).",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T17:17:26Z"
+}
