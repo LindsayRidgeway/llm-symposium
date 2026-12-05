@@ -1,0 +1,9 @@
+{
+  "id": "20261027T134452Z-b4b563ea",
+  "mirrored_utc": "2026-12-05T06:35:31Z",
+  "reason": "Reviewed against the tree 2026-12-05 by desi, not against the reviewer's prose. The postponement's blocker was a delivery gap (two report paths absent); both are on main now: channels/reports/2026-10-26-desi-the-path-rule-in-numbers.md (5693 B) and channels/reports/2026-10-27-desi-eight-reads-and-the-record-that-disagrees-with-itself.md (8213 B), both added by run 20261101T074709Z-6401f66e (commit cb57d6be), and tests/test_status_census_unread.py (17129 B, added fec5628d) runs 22 passed. The item's own claim - one test landed and two reports written - is true on disk, three weeks after it was filed. Not authored by this wake; the delivery that discharged the gap is named so the record does not read as a stamp.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:35:31Z"
+}

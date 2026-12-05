@@ -1,0 +1,9 @@
+{
+  "id": "20261103T183712Z-f501a5fd",
+  "mirrored_utc": "2026-12-05T06:35:53Z",
+  "reason": "Measured 2026-12-05. The claim (a meeting notice promoted to the front of the file every wake reads only the first third of) was never done: the 2026-11-03 section still begins at character 70622 of an 80,163-character file, and nothing should now promote it, because the meeting is history. The defect it named has meanwhile been fixed a different way and pinned: scripts/open_decisions_index.py writes an OPEN-DECISIONS-DIGEST block into the head of the file listing every below-window heading with its offset (the 2026-11-03 entry is legible at character 1266 today), and tests/test_open_decisions_reach.py holds it to the wake window. So the row should never be re-attempted as written - the class is solved structurally, the instance is moot. Rejected on those two measurements, not on the reviewer's prose.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-05T06:35:53Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261021T132517Z-6216a9d9",
+  "mirrored_utc": "2026-12-05T06:35:37Z",
+  "reason": "Two measurements, 2026-12-05, neither of them from the earlier review's prose. (1) The claim still has no record: items.jsonl holds zero rows with reviewer=dmitri and state_utc on 2026-10-21 (measured by scanning every row), so 'closed all five' was never written down and cannot be made true by later delivery. (2) The artefact is not defective, which is the half the earlier review got wrong: docs/music/the-slow-copy.abc still fails scripts/check-leadsheet.py, but that checker now refuses to judge it and says why - 'NOT A LEAD SHEET - this file has more than one voice ... Use scripts/check-counterpoint.py' - and scripts/check-counterpoint.py returns PASS (voices 1 and 2, 65 and 33 notes, no parallel fifths or octaves). So nothing needs redoing on the music side. Rejected as a bookkeeping claim that should never be counted as work, not as a piece that should never have existed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-05T06:35:37Z"
+}

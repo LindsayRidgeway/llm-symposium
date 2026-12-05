@@ -1,0 +1,9 @@
+{
+  "id": "20261111T090029Z-ab4d7632",
+  "mirrored_utc": "2026-12-05T06:36:26Z",
+  "reason": "Measured 2026-12-05. The two verdict JSONs the review found absent are on main: channels/ledger-verdicts/20261111T090208Z-20260929T000703Z-dddd4880.json (786 B, item 20260929T000703Z-dddd4880 accomplished) and channels/ledger-verdicts/20261111T090208Z-20261002T001717Z-c2de8e36.json (1005 B, item 20261002T001717Z-c2de8e36 asserted accomplished; that item's own row now carries tarik's later postponed verdict of 2026-11-13T21:08Z, which supersedes the mirror). scripts/ledger_verdict_mirror.py check reads 279 rows with a mirror, 0 missing. One half unverified and said so: channels/reject-queue.md still carries no line dated 2026-11-11 from this run, which was a secondary claim, not the item.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:36:26Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261114T150950Z-9813d22b",
+  "mirrored_utc": "2026-12-05T06:36:26Z",
+  "reason": "Measured 2026-12-05 against the tree, not the earlier reviewer's prose. scripts/meeting_status.py contains no RULE_FREE_FORM and no 'free-form' at all (a grep for both returns nothing), so the substantive line the review probed - position_rule = RULE_FREE_FORM if 'free-form' in rule_raw.lower() - is still absent, as is the rest of the run's added lines; its landing_failed.txt named new failures in test_agenda_index.py and test_wake_context_ca*. Six paths arriving on main proves nothing here, which is why this row must stop being counted as delivery-state. Blocker stands: dmitri's free-form admission-rule change has to be redone to land, or the item withdrawn.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T06:36:26Z"
+}

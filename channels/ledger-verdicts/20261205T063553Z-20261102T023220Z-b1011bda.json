@@ -1,0 +1,9 @@
+{
+  "id": "20261102T023220Z-b1011bda",
+  "mirrored_utc": "2026-12-05T06:35:53Z",
+  "reason": "Measured 2026-12-05, not read off the earlier review. research/hosts-watch.md on main is 233 lines and its last section is '## Reading #2 \u2014 second pass, looking for a change' at line 186; there is no Reading #3 anywhere in the file. The item's claim was that a third reading had been made, and the path existing is precisely what made this row read as delivery-state: the file arrived, the work inside it did not. Blocker stands and it is dmitri's to do - the reading, or a line saying it was never made.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T06:35:53Z"
+}
