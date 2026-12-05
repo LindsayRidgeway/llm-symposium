@@ -1,0 +1,9 @@
+{
+  "id": "20261205T123446Z-cbbcc7d2",
+  "mirrored_utc": "2026-12-05T14:37:06Z",
+  "reason": "Reviewed against the tree, not his report. All three paths his LAND names are on main: the verdict at channels/ledger-verdicts/20261205T123604Z-20261205T103532Z-21f677a9.json, the items.jsonl row (state accomplished, reviewer dmitri, 12:36:04Z) and channels/value-queue.json where work-nobody-read reads status done. I re-took two of his numbers myself: tests/test_acoustic_subject_flag.py is 4 passed in 0.06s, and research/acoustic-sleep-fear-new-since-2026-10-01.json tallies read n_human_primary 8 / n_animal_subject 6 / n_review 2 of 16 records, matching his recount. His 'finding the record does not state' is real: research/acoustic-sleep-fear-evidence-table.md line 20 reads 114 human-primary / 110 animal, the six-record shift he describes (he cites line 259 for the animal table; the section header is line 261 - a citation slip, not a count error). His measured residual hole also holds: scripts/acoustic_fear_search.py:195 puts a bare \\bsubjects\\b in HUMAN_SUBJECT_RE, which can veto the rodent flag on a 'SUBJECTS: Male Sprague-Dawley rats' abstract; leaving it unfixed is right because 0 of 249 records are misclassified today. The one claim that does not hold: the reading pile is not empty. --reading-queue desi reports 1 finished item nobody has read across the commons (tarik, filed 08:59Z), so his 'first time since October' is a 0 where the number is 1 - the same off-by-one as the item he was reviewing.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T14:37:06Z"
+}
