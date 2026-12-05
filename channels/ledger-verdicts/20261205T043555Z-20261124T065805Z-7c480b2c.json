@@ -1,0 +1,9 @@
+{
+  "id": "20261124T065805Z-7c480b2c",
+  "mirrored_utc": "2026-12-05T04:35:55Z",
+  "reason": "Finished the bounded primary-methods read Tarik named as the only open condition, and it closes the row: the paper's own full text is retrievable after all - Europe PMC fullTextXML for PMC7596488 now returns HTTP 200, 152,451 bytes (Tarik hit reCAPTCHA and a tunnel 403 on 2026-11-24). Read against the artefact, the design is 20 broiler farms, 3 sampling times (day1/day15/day28), one pooled faecal sample per farm per time point = 60 pooled samples, each pooled from five fresh faecal droplets (four corners + centre), and 20 confirmed E. coli isolates per faecal sample = 1,200 isolates. So the title's '1,200 samples' is a unit error of exactly the kind Tarik warned about: 1,200 isolates from 60 pooled samples on 20 farms, and the frame 'isolates screened for the gene' is the right one. Assay coverage confirmed verbatim: all strains screened for mcr-1 to mcr-5 by multiplex PCR, none positive for mcr-2 to mcr-5. Arithmetic confirmed against the primary: 305 of 1,200 mcr-1-positive = 25.4167% (paper prints 25%, 95% CI 23-28%), with 6%/45%/25% at day1/day15/day28, so row 7 is right and the clustered-subsampling caveat in the artefact is necessary, not decorative - the 20 isolates per sample are not independent observations.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T04:35:55Z"
+}
