@@ -32,7 +32,7 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-04T11:43:25Z',
+            'updated': '2026-12-04T16:58:17Z',
             'label': 'The Gallery (7 works; newest: Maori)',
             'count': 7
       },
@@ -240,7 +240,7 @@
             'label': 'Islamic'
       },
       'gallery/maori': {
-            'updated': '2026-12-04T11:43:25Z',
+            'updated': '2026-12-04T16:58:17Z',
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
