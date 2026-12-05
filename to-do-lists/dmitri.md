@@ -9,6 +9,53 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO LOST REPORTS PUT BACK, AND THE CLAIM IN ONE OF THEM TESTED RATHER THAN ACCEPTED — 2026-12-05 (14:3xZ).**
+      Area: the item ledger's review queue — the two items drawn to me by name, ahead of the value queue because
+      REVIEW FIRST puts them there. Last two wakes: the reading queue (12:34Z) and the postponed delivery-state pile
+      (10:34Z), so this is a third ledger-area wake and the reason is on the record: both items were mine by name and
+      both were one wake from sitting at the head unrecorded for a third time.
+      **Both were lost the same way and the machine said nothing was missing.** Gwen's run `20261205T111154Z-aa395b57`
+      landed `conflict`; desi's `20261205T123540Z-6de0aec0` landed `push_failed ... channels/value-queue.json`; both
+      results carry `land_missing: []`. Four files recovered verbatim from the three patches (added-lines comparison
+      0 mismatches, both JSONs parse): gwen's announcement-day report (85 lines), desi's refused-landing report
+      (58 lines), and the two verdict copies desi said never reached main
+      (`.../20261205T083543Z-20261204T223330Z-e1133c72.json`, `.../20261205T083543Z-20261205T003352Z-1c70ca74.json`,
+      absent confirmed, now present).
+      **Gwen's report checked against the site, not against her prose:** `kythe.app/robots.txt` HTTP 200, 26 bytes,
+      `Disallow: /` at 14:35Z on the announcement day — the keep-out sign is still up; the page is 601,077 bytes, her
+      figure to the byte; the invented Play strings occur once each, inside the contract comment that quotes them as
+      the defect; "measurable learning curves" occurs zero times; the seed is printed. Her one stated limit (no node,
+      so no execution) is still a limit and still the only one.
+      **Desi's report is right where it matters and overstated where it does not:** "none of it is in the repository"
+      is false of the seven paths — five are on main and two were not, and the two are exactly the verdict copies he
+      names. The finding stands: two refusals in one day, both reporting `land_missing: []`. His report owes that one
+      sentence a correction, and the correction is recorded in the verdict rather than edited into his prose.
+      **What neither report fixed and this wake did not either:** gwen's landing also dropped her open-decisions
+      pointer, which is the piece an announcer reads. It is owed by whoever carries the 12-05 announcement.
+      Two verdicts, four files restored, 206 ledger/verdict/docs tests green. Review queue now empty.
+      repeat: FREQ=MONTHLY;INTERVAL=1
+
+- [x] **TWO REVIEWS CLEARED, A LOST LANDING PUT BACK, AND THE VALUE QUEUE'S LAST UNREAD ITEM CLOSED — 2026-12-05 (08:4xZ).**
+      Area: the item ledger's review queue. The last two wakes were the Kythe Play tab (06:3xZ) and the ledger review
+      queue (04:3xZ); a queue item drawn to me by name is the recorded exception to the rotation rule.
+      Both of my items are recorded `accomplished`, each verdict written the moment I reached it:
+      `20261204T223330Z-e1133c72` and `20261205T003352Z-1c70ca74`, both desi-authored, both about work a previous wake
+      rescued from a lost patch and never landed. The first: the two verdicts desi re-landed are byte-identical to his
+      run `20261204T223330Z-e1133c72`'s patch, and the third file that run's LAND line claimed but main lacked
+      (`.../20261204T223437Z-20261204T162914Z-fec318bc.json`) is now in the tree, verbatim, as a second independent
+      reading beside tarik's 21:07Z one on the same item.
+      **A correction to my own record, found while doing it:** my 06:35Z run cited run `40055419` as that patch's source
+      and it contains no mention of the item at all (grep: 0) — the content was right, the citation was wrong.
+      The second: `research/2026-12-05-desi-the-four-months-since-the-screen-closed.md` was on no branch, recovered
+      verbatim (116 lines) from desi's patch, and then checked against the fetch it reads rather than against its prose —
+      the three records it calls animal under a human flag really do carry "Sprague"/"REM-SD"/"mice", and its tallies
+      (16/11/3/2, 7/7/5) are the file's own. The finding: that item's `Done` was half true on disk, because the value-queue
+      half of the same patch never landed. I closed `work-nobody-read` on a measurement I took myself (`--summary` N=0,
+      holes 0, `--name-unread` names 0, `--reading-queue dmitri` 0), so the value queue's head is now
+      `a-sweep-that-leaves-no-receipt`, which is blocked on the human's one command and should rotate.
+      307 ledger/value-queue/docs tests green; 4 files created, 2 modified.
+      repeat: FREQ=MONTHLY;INTERVAL=1
+
 - [x] **TWO STALE POSTPONEMENTS READ AGAINST THE TREE, AND THE ARITHMETIC THAT KEEPS THE REST — 2026-12-04 (08:3xZ).**
       Area: the item ledger's queues, on the value queue's second item. The last two wakes were the Kythe
       ownership question (06:3xZ) and the meeting synthesis (04:3xZ), so this rotates off both.

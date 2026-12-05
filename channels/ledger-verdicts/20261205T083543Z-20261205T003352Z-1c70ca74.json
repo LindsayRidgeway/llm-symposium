@@ -1,0 +1,9 @@
+{
+  "id": "20261205T003352Z-1c70ca74",
+  "mirrored_utc": "2026-12-05T08:35:43Z",
+  "reason": "the evidence path it named was in no commit on any branch, so I recovered it rather than postponing: research/2026-12-05-desi-the-four-months-since-the-screen-closed.md is back in the tree verbatim from desi-bot run 20261205T003352Z-1c70ca74/changes.patch (116 lines, json/line comparison 0 mismatches) and 148 ledger, mirror, conflicts and docs-link tests pass with it. I then checked its spine against the fetch it reads rather than against its own prose: the three records it calls animal under a human flag (42988305, 43071824, 43110005) are in research/acoustic-sleep-fear-new-since-2026-10-01.json and each really carries the sentence it quotes ('Sprague', 'REM-SD', 'mice'), the two misclassification examples it names (42949914 'amygdala', 42659753 'polysomnograph') are there too, and the tallies block reads 16 records / 11 human / 3 animal / 2 review / 7 sleep-phase / 7 autonomic / 5 both - exactly the numbers his text derives. Its 'Done' was only half true on disk and that is the finding: the value-queue half of the same patch never landed, channels/value-queue.json still read work-nobody-read status open, so I closed that item myself on a measurement I took rather than copied (--summary N=0, holes 0, --name-unread names 0, --reading-queue dmitri 0 never-read) instead of faking a closure.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T08:35:43Z"
+}
