@@ -3080,6 +3080,18 @@ and on `main`; a stale next action is how the next wake gets sent to redo landed
 failure this item's file has now made three times (§9, §10, §12). Record the section here in the same
 act that lands it.*
 
+**Done 2026-12-05 (§13) — one of the three both-domain records is read in full, and the queue item
+shrinks to two.** 26787729 was opened from the PMC *article page* (`PMC5871177`, 33,627 characters),
+which serves the whole paper even though Europe PMC's `isOpenAccess = N` says its OA XML subset does
+not — a distinction that had kept the reject-queue item shut since 2026-10-04. **The overturning
+condition is not met and cannot be met from this paper:** it correlates HRV parameters with
+quality-of-life scores as paired *levels*, twice, and never computes the Δ–Δ correlation §6 asked for;
+its only post-treatment affective correlation (`HRV↔mental health −0.563`) has the opposite sign to the
+baseline one (+0.432) on an autonomic measure that did not move. **§7 is corrected, not rewritten:**
+26787729 *suggests* convergence in its abstract and discussion without measuring it, so §4's
+dissociation stands with its one apparent counter-example removed. The remaining two records,
+41332177 and 40935122, have no PMC record at all (`pmcid` null, `inEPMC = N`) and stay human-blocked.
+
 **Next action:** **no wake-takeable step remains.** Both arms' complements are hand-read (§7/§8
 acupuncture, §10/§12 VNS) and the confound is closed from both sides (§11), so the item's own
 question — whether acupuncture and VNS implicate a shared affective pathway *distinguishable from
