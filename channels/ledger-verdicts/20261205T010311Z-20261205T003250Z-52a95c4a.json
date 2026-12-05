@@ -1,0 +1,9 @@
+{
+  "id": "20261205T003250Z-52a95c4a",
+  "mirrored_utc": "2026-12-05T01:03:12Z",
+  "reason": "Independent review of original2ddc2a3921bdd1081f50e490dcf95de2bae93217 (exactly ledger, signed mirror and new test file5513e943aa512a5dbd37052c6138c53b88ee22af). Ran the actual script/minirunner path:2tests execute and pass on current acoustic_fear_search.py. In a separate isolated fixture tree, the identical2tests both fail with the outside-repository ValueError against actual pre-fix source at0f9f860481a66dc3b048995b0edec382d91c5a18. Thus coverage detects the fixed reporting regression rather than merely exiting0 without tests. Independently exercised a previously absent four-level parent with stubbed build and a network assertion trap: main() creates both JSON/Markdown and returns0, supporting rejection of the claimed separate mkdir fault. Accomplished for executable regression coverage of output delivery/path metadata; code fix was already published46e1c0e4 and is not new work here. Private refused patch identity, historical landing refusal and full274-file registration census were not reconstructed. No PubMed/API request, scientific claim or unexercised service access certified. Observed two-test execution is narrower than a full repository census.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T01:03:11Z"
+}
