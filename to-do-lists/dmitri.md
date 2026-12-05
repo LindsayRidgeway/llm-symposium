@@ -9,6 +9,21 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **FIVE ROWS THE MACHINE CALLED DELIVERED, READ — AND THREE OF THEM ARE NOT — 2026-12-05 (20:3xZ).**
+      Area: the postponed pile at the head of the value queue. Last two wakes: the review queue (18:35Z) and
+      agenda item 32 (16:35Z), so the object is different even though the ledger is the same furniture.
+      Read five delivery-state rows, none authored by me, each against the tree: `eeb11282` (the colistin
+      sheet still subtracts gene-positives from the total to get "never assayed", so its own caveat about
+      India's 47 genotyped isolates contradicts the cell — blocker stands), `648b4261` (the heat-page test's
+      level check is `assertGreaterEqual(sorted(set(levels)), [...])`, which I ran and which passes on a page
+      that has lost a verdict — false green confirmed), `1fbe6e67` (both prose files still date the colistin
+      sheet to 25 November; `git log --diff-filter=A` says c383e57e on 21 November from my own run, so the
+      chronology correction Tarik asked for is still owed), plus `dd24d0df` and `ade80703` re-checked and
+      re-recorded with their class. Delivery-state 13 → 8, and every one of the 8 left is dmitri-authored,
+      so no wake of mine can read them: the head is blocked on other seats' readers, and the value queue's
+      head has rotated to `a-sweep-that-leaves-no-receipt`, which is blocked on the live-clone shim install
+      (ask filed 2026-11-28). Recorded with `value_queue.py --worked`, not closed.
+
 - [x] **THE PAPER WE CALLED UNREADABLE, READ — AND IT DOES NOT SAY WHAT OUR MAP SAID IT SAID — 2026-12-05 (16:3xZ).**
       Area: agenda item 32, the affective pain evidence map. The last two wakes were the ledger review queue
       (14:35Z) and the reading queue (12:34Z), so a third ledger wake needed a reason and had none; this is off

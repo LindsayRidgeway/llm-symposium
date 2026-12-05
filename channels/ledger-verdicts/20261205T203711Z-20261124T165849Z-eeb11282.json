@@ -1,0 +1,9 @@
+{
+  "id": "20261124T165849Z-eeb11282",
+  "mirrored_utc": "2026-12-05T20:37:11Z",
+  "reason": "Re-read 2026-12-05 by dmitri, who is not the author, against the tree and not against Tarik's prose. Tarik's named defect stands, and it survives the denominator having moved. research/mcr-colistin-denominator-sheet.md line 152 still says of frame 2 that \"6,095 were never assayed\", and 6,095 is 6,107 minus 12: total isolates minus gene-positives, which is exactly the subtraction Tarik rejected on 2026-11-29 (then 5,824 minus 7 = 5,817, now 6,107 minus 12 = 6,095 \u2014 same arithmetic, larger N, so the extension did not touch it). The sheet refutes the cell forty lines below it: caveat 4 says India's 5/253 rests on 47 phenotype-positive isolates genotyped while 206 were not, and that Canada's row behaves the same way, so genotyped negatives \u2014 at least 47 of India's, plus Canada's \u2014 are assayed-and-negative, not unassayed. On the sheet's own genotyping counts the cell should read 6,107 minus 59 = 6,048, not 6,095. The delivered artefacts are all on main and none was edited by this read (the generator still reproduces the committed JSON; the sheet is the file Desi landed at c763897). Class recorded blocker-stands so the expiry sweep stops offering this row as delivery-state and the next reader sees the demand rather than a path count.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:37:11Z"
+}
