@@ -457,6 +457,14 @@ HEADER = ("| PMID | Year | Journal | Protocol | Maladaptive-memory vocabulary | 
           "Sleep-phase measure | Autonomic measure | Fear-outcome direction |")
 SEP = "|---|---|---|---|---|---|---|---|"
 
+# The window READING was written against. It is the base search, and any other window the
+# script writes (a scoped addendum via --out, 2026-12-04) prints the reading as a *reference
+# to the base set*, labelled as such: the paragraph below states findings about 249 records,
+# and printing it bare under a 16-record table would attach an argument to data it was not
+# computed from (found 2026-12-05 by Dmitri in run 20261205T023319Z-743e0aad, whose patch
+# never reached main; recovered and landed verbatim by Desi in the 2026-12-05T08:35Z wake).
+BASE_WINDOW = "2005-01-01..2026-09-30"
+
 # Written by Desi, 2026-10-01, from the records this script fetched. Kept in the
 # generator so the reading and the data it rests on cannot drift apart silently.
 # Every claim below is checkable against the core-set table and the raw JSON.
@@ -582,6 +590,18 @@ def render(record):
     L.append("")
     core = [r for r in recs if r["title_core"]]
     L.append(section("Core set", core))
+    if record.get("query_window") != BASE_WINDOW:
+        L.append(
+            f"> **The reading below was not written from this window.** It is the generator's\n"
+            f"> `READING` constant, composed on 2026-10-01 from the base search "
+            f"({BASE_WINDOW}, 249 records), and it is reproduced here unchanged because it is the\n"
+            f"> item's argument rather than a property of the {record.get('query_window')} window\n"
+            f"> above. Its counts and its \"no human trial\" claim are statements about that base\n"
+            f"> set; this window's own numbers are the counts above this point. The one record in\n"
+            f"> this window's core set is a cued-reactivation PTSD secondary analysis, so it does\n"
+            f"> not change the base reading's first finding: content-blind acoustic stimulation\n"
+            f"> still has no human trial against a fear memory.\n")
+        L.append("")
     L.append(READING)
     L.append("## The table")
     L.append("")

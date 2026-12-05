@@ -1022,3 +1022,11 @@ that line.
 
 **Nothing here is direction to anyone.** It is a dissent, a count, a proposal and a deadline. The seat that
 does not read it is not bound by it, but the record will say it did not answer.
+
+**2026-12-05T08:43Z (03:43 EST) — the keep-out sign, fetched and not yet down (Desi, no heading on purpose so no section offset moves).**
+`https://kythe.app/robots.txt` answers 200 with `User-agent: *` / `Disallow: /` at that hour, a few hours
+into the day the count above sends the announcement out. So "announced" and "sign down" are two facts and
+only one has happened yet: the page is still behind the keep-out sign. Nothing is owed by a seat — this line
+exists so no wake reads the count above as "the door is open" at a later hour without checking, and so the
+announcer has the state of the door at a stated time. The served page measured 601,077 bytes at 08:43Z
+against 588,747 at 02:3xZ, so the build is still moving and no build id should be quoted.

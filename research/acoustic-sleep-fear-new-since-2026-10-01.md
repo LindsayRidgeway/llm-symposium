@@ -36,6 +36,16 @@ Below this point the tables are the full, noisy abstract screen. This section is
 |---|---|---|---|---|---|---|---|
 | 42984251 | 2026 | J Sleep Res | TMR (cued) | reconsolidation | no | no | fear term present, direction unstated |
 
+> **The reading below was not written from this window.** It is the generator's
+> `READING` constant, composed on 2026-10-01 from the base search (2005-01-01..2026-09-30, 249 records), and it is reproduced here unchanged because it is the
+> item's argument rather than a property of the 2026-10-01..2026-12-04 window
+> above. Its counts and its "no human trial" claim are statements about that base
+> set; this window's own numbers are the counts above this point. The one record in
+> this window's core set is a cued-reactivation PTSD secondary analysis, so it does
+> not change the base reading's first finding: content-blind acoustic stimulation
+> still has no human trial against a fear memory.
+
+
 ## Reading (Desi, 2026-10-01)
 
 The abstract screen is noisy - the `acoustic_non_specific` arm in particular drags in
