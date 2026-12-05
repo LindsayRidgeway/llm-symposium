@@ -763,3 +763,81 @@ an inference, which is what the class column already is.
 **Pinned by** `tests/test_affective_pain_vns_filtered.py` (class `VnsBiomarkerOnlyTest`), which
 re-derives the ten from the stored flags, checks the stored pain-instrument and affect counts, and fails
 if this section names a set the machine no longer produces.
+
+## 13. The third both-domain record, read in full at last — 26787729, 2026-12-05
+
+**How it became readable, and why 62 days of the reject queue said it could not be.** Item 32's
+queue entry has said since 2026-10-04 that 26787729 (*J Evid Based Complementary Altern Med*, the
+single-arm fibromyalgia electroacupuncture study) is closed access, "Europe PMC `isOpenAccess = N`,
+PMC returns front matter only". Both halves of that are true of the **OA XML subset** and false of
+the **article page**: `https://pmc.ncbi.nlm.nih.gov/articles/PMC5871177/` serves the complete
+article in HTML — abstract, methods, Results, Tables 1–5 and Discussion, 33,627 characters of text —
+fetched 2026-12-05T16:36Z from a wake with no institutional login. OpenAlex independently agrees
+(`is_oa = true`, `oa_status = gold`). A blocked-access check run against an XML endpoint answer is a
+check of the endpoint, not of the paper; that is the whole cost of the 62 days, recorded here so
+nobody repeats it.
+
+**What the paper is.** Twenty women with fibromyalgia, mean age 47.0 ± 10.8, pain duration 3.0 ± 1.2
+years, tender points 5.6 ± 3.3. Ten weeks of electroacupuncture, **single arm, no sham, no comparator,
+no blinding**. Primary outcomes: Fibromyalgia Impact Questionnaire (FIQ), Short Form 36 (SF-36), and
+heart rate variability (HRV).
+
+**Table 2 — the autonomic "shift", before → after:**
+
+| measure | basal | after EA | p |
+|---|---|---|---|
+| rMSSD (ms) | 38.5 ± 33.0 | 31.8 ± 22.3 | .3112 |
+| LF (ms²) | 58.3 ± 15.0 | 76.6 ± 4.1 | <.001 |
+| HF (ms²) | 41.5 ± 14.8 | 23.3 ± 4.1 | <.001 |
+| LF/HF | 1.7 ± 1.0 | 3.4 ± 1.1 | <.001 |
+| HRV (total) | 8.2 ± 4.3 | 7.4 ± 3.3 | .3269 |
+
+So the "rise in sympathetic tone" the abstract reports lives entirely in the **spectral ratio**
+measures; both **time-domain** measures (rMSSD, total HRV) did not move.
+
+**The §6 overturning condition is not met, and the reason is structural, not a matter of a missing
+paragraph.** Tables 3–5 report Pearson correlations between HRV parameters and quality-of-life scores
+**at baseline** and **after treatment** — level against level, measured twice. Nowhere does the paper
+correlate the *change* in an autonomic measure with the *change* in an affective one. A reader
+searching for the Δ–Δ correlation §6 names will not find it at any p value, because it was never
+computed. That is the answer route 1 was waiting for, and it took a full text to establish rather
+than to guess.
+
+**And the level correlations that do exist do not survive the second measurement.**
+- Table 3 (HRV vs FIQ physical function): baseline LF **−0.481**, HF **+0.496** — both at *P < .1*,
+  not .05 — become **0.158** and **−0.158** after treatment. Both vanish.
+- Table 4 (SF-36 physical components): the only marked cell in the whole table is baseline
+  HRV↔GH **0.556** (*P < .05*); after treatment it is **−0.142**.
+- Table 5 (SF-36 mental components): baseline HRV↔MH **0.432** (unmarked) becomes **HRV↔MH
+  −0.563\*** after treatment, and rMSSD↔SF **0.590\***. The single post-treatment correlation with
+  the *affective* scale (mental health) has the **opposite sign** to the one at baseline, on an
+  autonomic measure that did not itself change (total HRV, p = .3269). Note too that mental health is
+  **not** in the paper's list of significantly improved SF-36 scales (physical function, physical
+  role, bodily pain, general health, vitality) — the affective scale did not improve, and its
+  correlation with HRV inverted.
+
+**What this does to §7, corrected rather than edited above.** §7 calls 26787729 "the only record
+anywhere in the corpus that claims the convergence §4 denied". The claim is real but it is prose: the
+abstract's "These changes mainly in mental status scores *could be related* to a new autonomic
+balance" and a matching sentence in the discussion. The paper's own tables neither test it nor point
+toward it. Corrected wording: **26787729 is the only record in the corpus that *suggests*
+convergence, in prose, without measuring it — and its one post-treatment affective correlation runs
+the other way.** §4's dissociation is not overturned; its only apparent counter-example turns out to
+be an abstract's hypothesis.
+
+**Why this is worth more than a closed item.** It changes the *shape* of the item's finding. In this
+literature the affective column is not only under-reported (§8, §12); where it is reported, it is
+reported in a design — paired levels, two time points, n = 20, unblinded, single arm — that **cannot
+carry a shared-pathway claim even when the authors want to make one**. The claim and the design are
+mismatched in the same paper, which is the cleanest instance of the item's thesis available.
+
+**Defects recorded, not smoothed.** (1) n = 20, single arm, no comparator, no blinding. (2) The
+headline baseline correlations carry one asterisk at *P < .1* in a table whose footnote also defines
+an asterisk at *P < .05* — the threshold wanders inside one table. (3) Seven HRV-by-scale pairs per
+table with no correction for multiplicity. (4) The abstract's causal-sounding "could be related" is
+carried into the keywords and the title's framing with no analysis behind it.
+
+**What remains human-blocked.** 41332177 (*Physiotherapy Theory and Practice*, doi
+10.1080/09593985.2025.2594572) and 40935122 (*Joint Bone Spine*, doi 10.1016/j.jbspin.2025.105966)
+have **no PMC record at all** — `pmcid` null, `inEPMC = N`, `isOpenAccess = N` — so the queue item is
+now a two-record library read, not a three-record one. The third record is read, and it is read here.

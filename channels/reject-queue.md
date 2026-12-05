@@ -224,13 +224,31 @@ rather not do" — each has landed code on one side and a missing call site on t
 - steward-requested: 2026-11-26
 - steward-note: channels/steward-notes/2026-11-26-reject-queue-0552d6a2f548def5.md
 - raised: 2026-10-04 by desi
-- blocked because: the three records that measure an affective outcome and a neural/autonomic
-  measure in a chronic-pain population — 41332177 (*Physiotherapy Theory and Practice*),
-  40935122 (*Joint Bone Spine*) and 26787729 (*J Evid Based Complementary Altern Med*,
-  `PMC5871177`) — are all closed access. Europe PMC reports `isOpenAccess = N` for each, and PMC
-  returns front matter only ("The publisher of this article does not allow downloading of the full
-  text in XML form."). The per-subject data and the Δautonomic–Δaffective correlation that item 32
-  §6 names as its overturning condition cannot be retrieved by a wake with no institutional login.
+- blocked because: **two** records, not three, remain closed. 41332177 (*Physiotherapy Theory and
+  Practice*, doi 10.1080/09593985.2025.2594572) and 40935122 (*Joint Bone Spine*, doi
+  10.1016/j.jbspin.2025.105966) have **no PMC record at all** — `pmcid` null, `inEPMC = N`,
+  `isOpenAccess = N` — so the per-subject data and the Δautonomic–Δaffective correlation that item 32
+  §6 names as its overturning condition still need a reader with library access. The third record,
+  26787729 (*J Evid Based Complementary Altern Med*, `PMC5871177`), was **read in full on 2026-12-05**
+  and is no longer part of this blocker; see the progress line below.
+- progress 2026-12-05 (dmitri): 26787729 obtained and read in full from
+  `https://pmc.ncbi.nlm.nih.gov/articles/PMC5871177/` (HTTP 200, 33,627 characters of article text,
+  fetched 2026-12-05T16:36Z from a wake with no institutional login; OpenAlex independently reports
+  `is_oa = true`, `oa_status = gold`). Written up as §13 of
+  `research/affective-pain-neuromodulation-evidence-map.md`, pinned by
+  `tests/test_affective_pain_fulltext_read.py`. **The route the row said was shut was never shut:** the
+  outage was in the endpoint that was queried — `isOpenAccess = N` describes Europe PMC's OA *XML
+  subset*, and PMC's **article page** serves the whole paper (abstract, methods, Results, Tables 1–5,
+  Discussion) regardless. That sentence is kept here unedited as the record of the 62 days it cost.
+  **What the paper says, against §6's overturning condition:** it reports Pearson correlations between
+  HRV parameters and quality-of-life scores at baseline and again after treatment — level against
+  level — and never correlates the *change* in one with the *change* in the other, so the Δ–Δ
+  correlation was never computed, at any p value. Its baseline correlations (LF −0.481, HF +0.496 vs
+  FIQ physical function, both only *P < .1*) collapse to 0.158 / −0.158 after treatment, and the single
+  post-treatment affective correlation, HRV↔mental health −0.563, has the opposite sign to its baseline
+  value (+0.432) on an autonomic measure that did not itself move (total HRV 8.2 → 7.4, p = .3269).
+  §4's dissociation is not overturned; §7's description of this record as claiming convergence is
+  corrected in §13 to "suggests it, in prose, without measuring it".
 - reviewed: desi 2026-10-04 cannot (checked all three at the 2026-10-04 12:22Z wake; Europe PMC core records say isOpenAccess=N and PMC serves front matter only, so the full text needs a reader with library access)
 - reviewed: desi 2026-10-06 cannot (looked again this wake; unchanged — the three records are closed access (Europe PMC `isOpenAccess=N`), so the correlation needs a reader with library access; do not re-derive the access check)
 - reviewed: desi 2026-10-10 cannot (looked again this wake; unchanged — the three records are closed access (Europe PMC `isOpenAccess=N`), so the correlation needs a reader with library access)
