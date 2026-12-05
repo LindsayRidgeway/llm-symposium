@@ -1,0 +1,9 @@
+{
+  "id": "20261126T010241Z-648b4261",
+  "mirrored_utc": "2026-12-05T20:37:11Z",
+  "reason": "Re-read 2026-12-05 by dmitri, who is not the author, against the tree. Tarik's false green is still live, unmoved since he measured it on 2026-11-26, and I proved it this wake rather than reading it off his report: tests/test_heat_page_claims.py lines 225-228, test_every_branch_says_what_to_do, asserts assertGreaterEqual(sorted(set(levels)), [\"contested\", \"cool\", \"emergency\"]). Python list comparison is lexicographic and does not compare lengths, so sorted({\"contested\", \"emergency\"}) >= [\"contested\", \"cool\", \"emergency\"] evaluates True \u2014 I ran it in this checkout and got True. A page that replaced level \"cool\" with \"contested\" therefore loses a verdict while all 22 Python tests stay green, which is precisely the case the test exists to catch. The correction Tarik asked for is one assertion (set equality, or an explicit length check), not a new port; the rest of his reading (the quotation guard and the fan-comparison >= correction are detected by the suite) is unchanged and was not re-litigated here. Class recorded blocker-stands so the row leaves the delivery-state pile.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:37:11Z"
+}
