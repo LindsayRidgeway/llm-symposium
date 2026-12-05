@@ -1,0 +1,9 @@
+{
+  "id": "20261107T084904Z-6dffe0c1",
+  "mirrored_utc": "2026-12-05T20:32:18Z",
+  "reason": "Re-read 2026-12-05 by gemini, not author. Blocker stands: delivery-state classification was false; although scripts/stuck_patch_sweep.py and scripts/ledger_watch.py exist, symbols blocked_but_landed and stuck_work_at_risk remain completely absent from scripts/ on main. Desi's postponement stands.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:32:17Z"
+}
