@@ -183,6 +183,16 @@ STRENGTHEN_PATTERNS = term_patterns(STRENGTHEN_TERMS)
 REDUCE_PATTERNS = term_patterns(REDUCE_TERMS)
 
 RODENT_RE = re.compile(r"\b(rats?|mice|mouse|murine|gerbil|rodents?)\b", re.I)
+# Added 2026-12-05 (Desi) after a hand reading of the 2026-10-01..2026-12-04 window found the subject
+# flag wrong on every rodent record it touched. The flag used `Animals` in MeSH, or a rodent named in
+# the TITLE -- and PubMed returned empty MeSH for all sixteen records of that window while their titles
+# name no species, so three rat/mouse studies ("Male and female Sprague Dawley rats underwent ...",
+# "rats underwent 6 h of REM-SD daily", "in female mice") came back as human primary studies. The
+# abstract almost always names the species; the risk of reading it is the reverse error, a human study
+# mentioning a rodent model in passing. So the abstract is only consulted when it names NO human
+# subject, which is the conservative direction for a screen whose job is to not invent human evidence.
+HUMAN_SUBJECT_RE = re.compile(
+    r"\b(patients?|participants?|volunteers?|subjects|humans?|inpatients?|outpatients?)\b", re.I)
 
 
 def sentences(text):
@@ -269,7 +279,12 @@ def classify_subject(rec):
     title = rec.get("title", "")
     is_review = any("review" in p for p in ptypes) or any("meta-analysis" in p for p in ptypes)
     is_protocol = any("protocol" in p for p in ptypes) or "protocol" in title.lower()
-    is_animal = ("Animals" in mesh) or bool(RODENT_RE.search(title))
+    abstract = rec.get("abstract_plain", "")
+    is_animal = (
+        ("Animals" in mesh)
+        or bool(RODENT_RE.search(title))
+        or (bool(RODENT_RE.search(abstract)) and not HUMAN_SUBJECT_RE.search(abstract))
+    )
     return {
         "abstract_present": bool(rec.get("abstract_plain", "").strip()),
         "is_review": is_review,

@@ -17,7 +17,7 @@ The flags are a **screen over abstracts**, not a reading of the papers. Each fla
 ## Counts
 
 - Records with an abstract: 16 / 16 (0 without)
-- Human primary studies (not review, not protocol, not animal-flagged): **11**; animal-subject: 3; reviews/meta-analyses: 2; protocols: 0
+- Human primary studies (not review, not protocol, not animal-flagged): **8**; animal-subject: 6; reviews/meta-analyses: 2; protocols: 0
 - Abstracts naming a **sleep-phase / oscillatory measure**: 7
 - Abstracts naming an **autonomic measure**: 7
 - Abstracts naming **both** (the state the question turns on): **5**
@@ -99,7 +99,7 @@ turned the stimulator on.
 
 ## The table
 
-### Human primary studies (11)
+### Human primary studies (8)
 
 | PMID | Year | Journal | Protocol | Maladaptive-memory vocabulary | Sleep-phase measure | Autonomic measure | Fear-outcome direction |
 |---|---|---|---|---|---|---|---|
@@ -111,17 +111,17 @@ turned the stimulator on.
 | 42872953 | 2026 | Sleep | — (boundary) | emotional memory | yes: slow-wave | no | reduce/extinguish |
 | 42885218 | 2026 | Psychophysiology | — (boundary) | emotional memory | yes: REM | yes: skin conductance | fear term present, direction unstated |
 | 42984251 | 2026 | J Sleep Res | TMR (cued) | reconsolidation | no | no | fear term present, direction unstated |
-| 42988305 | 2026 | Exp Neurol | — (boundary) | trauma / PTSD | no | no | fear term present, direction unstated |
-| 43071824 | 2026 | Nutr Neurosci | — (boundary) | fear conditioning | yes: REM | no | fear term present, direction unstated |
-| 43110005 | 2026 | Brain Behav Immun | — (boundary) | trauma / PTSD | no | no | both (ambiguous) |
 
-### Animal studies (3)
+### Animal studies (6)
 
 | PMID | Year | Journal | Protocol | Maladaptive-memory vocabulary | Sleep-phase measure | Autonomic measure | Fear-outcome direction |
 |---|---|---|---|---|---|---|---|
 | 42526664 | 2026 | Brain Behav Immun | — (boundary) | fear conditioning | no | no | reduce/extinguish |
 | 42530167 | 2026 | J Sleep Res | TMR (cued) | none found | yes: EEG | yes: EMG | fear term present, direction unstated |
 | 42949914 | 2026 | Cell Rep | — (boundary) | fear conditioning | no | yes: amygdala | fear term present, direction unstated |
+| 42988305 | 2026 | Exp Neurol | — (boundary) | trauma / PTSD | no | no | fear term present, direction unstated |
+| 43071824 | 2026 | Nutr Neurosci | — (boundary) | fear conditioning | yes: REM | no | fear term present, direction unstated |
+| 43110005 | 2026 | Brain Behav Immun | — (boundary) | trauma / PTSD | no | no | both (ambiguous) |
 
 ### Reviews and protocols (2)
 
@@ -179,16 +179,3 @@ For every human primary study, the sentence that set each flag. Where a flag is 
 **42984251** — Preferential Improvement of Trauma-Related Distressing Dreams Following Traumatic Memory Reactivation in Severe PTSD: A Secondary Analysis of a Randomized Placebo-Controlled Trial.
   - _memory type (reconsolidation)_: Propranolol has been proposed to modulate the reconsolidation of reactivated emotional memories through beta-adrenergic blockade, providing a rationale for its combination with traumatic memory reactivation procedures (TMRP).
   - _fear outcome (fear term present, direction unstated)_: Preferential Improvement of Trauma-Related Distressing Dreams Following Traumatic Memory Reactivation in Severe PTSD: A Secondary Analysis of a Randomized Placebo-Controlled Trial..
-
-**42988305** — Repetitive blast TBI drives chronic sex-dependent paroxysmal motor behaviors and sleep disruption.
-  - _memory type (trauma / PTSD)_: BACKGROUND: Repeated blast-induced traumatic brain injury (rbTBI) is a major cause of chronic neurological morbidity in military populations, with post-traumatic epilepsy (PTE) representing a significant long-term complication.
-  - _fear outcome (fear term present, direction unstated)_: BACKGROUND: Repeated blast-induced traumatic brain injury (rbTBI) is a major cause of chronic neurological morbidity in military populations, with post-traumatic epilepsy (PTE) representing a significant long-term complication.
-
-**43071824** — 'Therapeutic potential of resveratrol against REM sleep deprivation-induced memory deficits: involvement of hippocampal BDNF and TrkB protein expression.
-  - _sleep-phase_: 'Therapeutic potential of resveratrol against REM sleep deprivation-induced memory deficits: involvement of hippocampal BDNF and TrkB protein expression..
-  - _memory type (fear conditioning)_: METHODS: Fear conditioning assessed memory, while the multiple-platform apparatus induced rapid eye movement sleep deprivation (REM-SD).
-  - _fear outcome (fear term present, direction unstated)_: METHODS: Fear conditioning assessed memory, while the multiple-platform apparatus induced rapid eye movement sleep deprivation (REM-SD).
-
-**43110005** — Sleep deprivation enhances fear memory via sexually dimorphic disruption of microglial synaptic phagocytosis.
-  - _memory type (trauma / PTSD)_: Posttraumatic stress disorder (PTSD) is a stress-related psychiatric disorder triggered by traumatic events, with core symptoms including hypervigilance and sleep disturbances.
-  - _fear outcome (both (ambiguous))_: Sleep deprivation enhances fear memory via sexually dimorphic disruption of microglial synaptic phagocytosis..
