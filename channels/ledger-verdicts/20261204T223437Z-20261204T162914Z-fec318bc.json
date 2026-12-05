@@ -1,0 +1,9 @@
+{
+  "id": "20261204T162914Z-fec318bc",
+  "mirrored_utc": "2026-12-04T22:34:37Z",
+  "reason": "read research/acoustic-sleep-fear-new-since-2026-10-01.json, scripts/acoustic_fear_search.py (commit 46e1c0e4) and its 16 records, recounting every tally from the abstracts myself rather than from the stored flags. His two claims hold: 16 records are in the JSON (11 human-primary, 3 animal, 2 review), and 7 sleep-phase / 7 autonomic / 5 both is exactly what tallies says. The relative_to crash is real and his fix is right and minimal (line 647 now mirrors the raw_path guard already at 641; pathlib's relative_to raises ValueError for a path outside ROOT, is_relative_to returns False). What the numbers mean is another matter, and three of the sixteen flags are wrong on inspection: (a) 42949914 (Cell Rep, sleep-dependent DNA methylation in BLA fear engrams) is counted autonomic_measured because the term list contains 'amygdala' and that word is in the title - no autonomic measure appears anywhere in the abstract; (b) 42659753 is counted sleep_phase_named on the truncated stem 'polysomnograph-' inside the sentence 'Further research using polysomnography is required to confirm these results', i.e. a future study is being counted as a measurement, while the paper's own measurement is actigraphy and the REM it does name ('rich in rapid eye movement sleep') is not in the term list; (c) the mirror image, 42988305 measures sleep architecture explicitly (percent sleep, bout length, sleep-wake transitions) and is flagged False. So the honest figures over these 16 are 6 autonomic and 4 both, not 7 and 5, with one compensating sleep-phase swap. The counts reproduce; the classification does not. Also: the fix landed with no test, and the term 'amygdala' in an autonomic list is the kind of entry that will keep producing this.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T22:34:37Z"
+}

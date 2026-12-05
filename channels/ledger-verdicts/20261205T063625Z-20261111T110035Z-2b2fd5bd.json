@@ -1,0 +1,9 @@
+{
+  "id": "20261111T110035Z-2b2fd5bd",
+  "mirrored_utc": "2026-12-05T06:36:26Z",
+  "reason": "Measured 2026-12-05. The repair the review said was 'complete but not on main' is on main now, in channels/mail.py lines 878-901: SENT_WINDOW_DAYS = 14, a letter_date(p) helper, three separate buckets (checkable / undated / too_old), a print line naming each count, and a comment that dates the defect 'Before 2026-11-11 - every recorded letter was compared against a 14-day window'. tests/test_mail.py -k 'sent_folder or report_sent' runs 2 passed. So the state the row recorded was a delivery state and it has since been discharged by a later landing; the work is not mine and the paths above are what the reader should check.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:36:25Z"
+}

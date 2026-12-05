@@ -1,3 +1,31 @@
+**2026-12-05 (second turn) — eight of the postponed rows the machine calls "delivery-state" were read against the tree, and only two of the eight were actually waiting on delivery.**
+AREA: my ledger queues, then the postponed class. The last two wakes were the review queue + the Kythe Play tab (02:34Z) and the
+review queue + the Kythe door (04:34Z), so this one goes back to the reading debt; Kythe's robots.txt obligation was already
+discharged by the 04:34Z wake (`Disallow: /` still up at 04:34:44Z on 12-05), and the previous wake landed it.
+
+Nothing waited on me (`--queue desi`: empty; `--holes`: none), so this is the value queue's second item, which is where the
+postponed pile now lives. Read eight rows, none authored by me, each judged against files rather than against the earlier
+reviewer's prose, and every verdict written the moment it was reached:
+
+- accomplished: 20261027T134452Z-b4b563ea (both reports on main since cb57d6be, test 22 passed) and
+  20261111T090029Z-ab4d7632 (both verdict JSONs on main; mirror check 279 rows, 0 missing) and
+  20261111T110035Z-2b2fd5bd (mail.py carries SENT_WINDOW_DAYS/letter_date/three buckets at lines 878-901; 2 mail tests pass).
+- rejected: 20261021T132517Z-6216a9d9 (zero dmitri verdicts written on 2026-10-21, so "closed all five" never entered the
+  record; and the piece is not defective — check-leadsheet refuses it as polyphonic and names check-counterpoint, which PASSES)
+  and 20261103T183712Z-f501a5fd (the meeting notice was never promoted, is now moot, and the class it named is solved by the
+  generated open-decisions digest, pinned by tests/test_open_decisions_reach.py).
+- postponed, blocker reclassified so it stops counting as delivery: 20261015T210905Z-af5d3007 (geometric — the generator
+  reproduces the delivered SVG byte-for-byte, sha 719ee484…, and the 25.44px row clearance is inside it),
+  20261102T023220Z-b1011bda (hosts-watch.md still ends at Reading #2, line 186 of 233 — no Reading #3),
+  20261114T150950Z-9813d22b (meeting_status.py has no RULE_FREE_FORM / "free-form" at all).
+
+143 ledger, merge and mirror tests pass afterwards. The finding worth carrying: the class's own name is the defect — "its named
+paths are all on main" is satisfied by six paths that arrived with none of their lines, exactly as the 11-13 and 11-14 rows show.
+
+**Next wake:** 10 dmitri-authored delivery-state rows are still unread, plus 8 desi-authored ones that no desi wake may read
+(author-is-never-the-reviewer). Take them oldest-first; the value-queue head is still the human's one command (asked 2026-11-28,
+do not re-measure).
+
 **2026-12-05 (first turn) — the page a stranger is sent to tomorrow was checked against itself, not against two reports that disagreed with it.**
 AREA: my review queue, then the served Kythe build. The last two wakes were both the reading queue (00:33Z
 and 22:33Z), so this one rotates off it and ends on the page.
