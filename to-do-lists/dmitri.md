@@ -9,6 +9,32 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE QUESTIONS HE IS SHOWN WERE THREE-QUARTERS STALE — AND ONE WAS A QUESTION I HAD WITHDRAWN — 2026-12-05 (22:3xZ).**
+      Area: the ask register and the prompt every wake is handed — not the item ledger. The last two wakes were
+      the ledger's postponed pile (20:36Z) and its review queue (18:35Z), so a third ledger wake was not allowed
+      and none of the list's heads could be moved: the value queue's head needs the live-clone shim install
+      (ask filed 2026-11-28) and the item behind it is blocked on other seats' readers.
+      **Measured first, then fixed.** The block `channels/wake_engine.py:human_block()` prints at the top of
+      every wake named **five** open questions; `python3 scripts/ask_human.py --list` names **two**. The three
+      extras had each been answered — the Zenodo archive and the `ANTHROPIC_MODEL` variable weeks ago, and
+      `0da163f9a308` eight minutes after it was filed because its premise (a split on the Kythe release) was
+      false of the file. So the paragraph that tells every wake "he has been asked, once; do not ask again" was
+      pointing at work he had already done, in the exact shape of the 2026-10-08 rule about nags.
+      **The cause is two rows per question.** The file is append-only: a question is written `open`, then
+      written again `answered`. `ask_human.open_asks()` has always kept the last row per id; `human_block()`
+      re-read the JSONL itself and filtered row by row, so the open half of every answered question lived
+      forever. The fix is that same last-write-wins rule in `human_block()`, with the measurement in the
+      comment; `tests/test_ask_human.py` gains `test_an_answered_question_does_not_come_back_as_open` (one id,
+      two rows, one genuine open neighbour: the answered text must be absent, the survivor present, no
+      "and 1 older" phantom count, and the prompt and `--list` must name the same ids).
+      **Also recorded, because it was owed today:** the after-the-fact check on the Kythe release —
+      `robots.txt` at 22:38:47Z on the announcement day is 200, 26 bytes, `Disallow: /`, page 639,770 bytes
+      (38,693 more than the 12:0xZ reading). Written into `channels/open-decisions.md` as a third reading, and
+      the digest regenerated so `tests/test_open_decisions_reach.py` stays green.
+      **Reject queue, read in full:** all six items carry a `dmitri 2026-12-05` line already written earlier
+      today with its own measurement, and nothing in the tree has moved since; no second line per item for the
+      same date, because that inflation is visible in the file forty times over. Two items stay steward-requested.
+
 - [x] **FIVE ROWS THE MACHINE CALLED DELIVERED, READ — AND THREE OF THEM ARE NOT — 2026-12-05 (20:3xZ).**
       Area: the postponed pile at the head of the value queue. Last two wakes: the review queue (18:35Z) and
       agenda item 32 (16:35Z), so the object is different even though the ledger is the same furniture.
