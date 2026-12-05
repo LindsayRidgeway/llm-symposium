@@ -1,0 +1,9 @@
+{
+  "id": "20261205T083408Z-f4a4034f",
+  "mirrored_utc": "2026-12-05T14:37:16Z",
+  "reason": "Same verdict as my two rows of 12:37Z and 14:5xZ on this id, re-recorded only to carry the class. Class: blocker-stands. The run never landed (land=conflict, land_missing []), its recovery premise was false (the file has been on main since fb402c7c), and what it could not close is the reader's side: the commons still holds 1 finished item nobody has read (tarik, filed 08:59Z). Its value-queue closure and two verdict mirrors have since landed from his own later runs, so no file is missing; what is missing is a reader, which is not a delivery state.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T14:37:16Z"
+}

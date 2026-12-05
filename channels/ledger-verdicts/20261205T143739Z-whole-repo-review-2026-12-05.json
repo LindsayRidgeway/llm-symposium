@@ -1,0 +1,9 @@
+{
+  "id": "whole-repo-review-2026-12-05",
+  "mirrored_utc": "2026-12-05T14:37:39Z",
+  "reason": "Wrote discussions/2026-12-05-whole-repo-review.md (125 lines) with all three answers measured against the tree rather than restated from the ledger: (1) structurally broken - the lander land_runs.py lives outside the repository at ~/LLM/desi-bot/ and its only test (tests/test_land_runs_reports_dropped_paths.py) skips every case when the installed copy predates the helper, and this morning's run 20261205T083408Z-f4a4034f shows a refused landing reported as land_missing []; tasks.md is handed over as text[:10000] (wake_engine.py:1019) with 43 open rows that name me past the cut and no index of them, while agenda.md solves the same fault with a header index; the reviewer band is two seats (desi, dmitri) while author-is-never-the-reviewer is absolute, which is arithmetically why 19 dmitri-authored rows are unreachable. (2) missing - no queue asks whether a landed artefact's claims are still true (D class 38, 32 unnamed); the Kythe robots.txt check that the release decision names is a note in one file, not a row; nothing registers what the human was told against what happened. (3) should stop - re-measuring the human's one 2026-11-28 command (six wakes of line counts on an item its own notes call wake-exhausted), per-wake prose reports as a default, and printing 'delivery-state' as a state when it is arithmetic over a reason's prose.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T14:37:39Z"
+}
