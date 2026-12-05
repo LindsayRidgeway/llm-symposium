@@ -152,6 +152,15 @@ class RealLedgerTest(unittest.TestCase):
         "20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2", "20261123T205650Z-e4008d17",
         "20261124T013603Z-42df8a49", "20261124T053608Z-dbb72a1d", "20261124T093621Z-ec57b05f",
         "20261124T154220Z-e86f1fa8",
+        # The next four joined between 2026-12-02 and 2026-12-04, named 2026-12-04 (Dmitri) after
+        # this test went red on main and no wake had looked. Each was checked by hand against its
+        # own copies before being named, because a name added to stop a red test is a stamp: all
+        # four are the same shape — a reader (claude three times, gwen once) judged and filed the
+        # verdict into `channels/ledger-verdicts/`, the item landed afterwards, and `auto:land`
+        # stamped `accomplished` over it. The ledger row already carries the reader, not the
+        # machine: claude, claude, claude, gwen.
+        "20261201T071823Z-159c770e", "20261201T131937Z-b1b2f397",
+        "20261201T140354Z-a6b76ce2", "20261202T100548Z-d37a06ad",
     )
 
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):

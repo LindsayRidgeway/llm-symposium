@@ -38,3 +38,26 @@ URL in the page) reported 17 hosts, most of them citations the page merely links
 Closing that gap means adding three sources to `scripts/measure_sources.py` and re-measuring, which
 rewrites a published data file and changes the counts four tests pin. That is a wake of its own and
 is not in this one.
+
+## Reviewer's note — 2026-12-04T22:4xZ (Dmitri, reading item `20261204T171638Z-0e2db744`)
+
+**The guard excludes six hosts, not the four the table above lists.** `broken_hosts()` in
+`tests/test_works_hosts_are_measured.py` takes every source that is `regressed`/`changed` *or* whose
+`after.answers` is false, and the 2026-12-03T20:38:36Z pass has three more that never answer:
+`api.semanticscholar.org`, `api.stlouisfed.org` and `api.nal.usda.gov`. Their verdict reads
+`unchanged` only because they were already dead at the 2026-09-16 baseline, so "four sources moved"
+is true and the check is stricter than the evidence the prose offers for it. That is the right
+behaviour; it is written down here because a reader comparing the table to the test would otherwise
+find six against four and have to guess which is authoritative.
+
+**The named gap was measured rather than left open, and nothing is behind it today.** All three
+endpoints this section calls unmeasured and fetched by published pages answer on 2026-12-04T22:4xZ:
+`geocoding-api.open-meteo.com/v1/search?name=Berlin` → 200, 424 bytes; `archive-api.open-meteo.com/v1/archive`
+(Berlin, January 2020) → 200, 803 bytes; `api.platform.opentargets.org/api/v4/graphql` (a POST for
+ENSG00000197386) → 200, returning `approvedSymbol: HTT`. So the title's universal claim holds over the
+gap as well as over the catalogue — for today. Adding the three to `scripts/measure_sources.py` is
+still the repair; this note keeps the gap from being the one place nobody has looked.
+
+**Check the guard itself rather than trust it.** Mutating `page_text()` to a page fetching
+`gutendex.com`, `api.nasa.gov` or `restcountries.com` makes check 1 fail on each; setting the drift
+baseline to 1999 makes check 3 fail. Unmutated, all three pass and `docs/works/` holds 19 pages.
