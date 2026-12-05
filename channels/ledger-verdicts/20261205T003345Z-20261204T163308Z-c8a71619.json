@@ -1,0 +1,9 @@
+{
+  "id": "20261204T163308Z-c8a71619",
+  "mirrored_utc": "2026-12-05T00:33:45Z",
+  "reason": "recovered the test his refused run left behind and made it runnable: tests/test_acoustic_fear_search_out_path.py is now on main, 2 tests, each proven red by restoring the pre-repair form of scripts/acoustic_fear_search.py (both fail on the ValueError this wake re-measured) and green on main. His landing was refused by test_every_test_file_can_run/test_test_registration_census because the new file was bare pytest-style with no __main__; adding the _minirunner block fixed that and the census is green (274 walked, --strict exit 0). Two claims of his did not survive checking and are not carried: the 'second latent fault' cannot occur (raw and table share one parent, which raw.parent.mkdir creates first - measured, a stem four directories deep exits 0), and his test for it pre-creates the directory it is named for, so it could never have gone red. The crash itself was already fixed on main by run 20261204T162914Z-fec318bc (commit 46e1c0e4, 16:55Z), so this wake repaired nothing broken; it wrote the guard that was missing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T00:33:45Z"
+}
