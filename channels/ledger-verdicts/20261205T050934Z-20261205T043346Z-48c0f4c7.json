@@ -1,0 +1,9 @@
+{
+  "id": "20261205T043346Z-48c0f4c7",
+  "mirrored_utc": "2026-12-05T05:09:34Z",
+  "reason": "Independently inspected original2117609e85c478abef2ec6decd964491662dda14 (3changed paths), Dmitri's signed verdict and the underlying public row7 artifacts. The public primary article https://pmc.ncbi.nlm.nih.gov/articles/PMC7596488/ (Ahmed et al.2020, doi10.1038/s41598-020-75608-2) was returned by the web tool as cached text: Abstract/Results support20farms, days1/15/28,60pooled fecal samples,20confirmed E.coli per sample=1200isolates, all-strain multiplexPCR for mcr1-5,305mcr1positive and no mcr2-5. Independently recomputed305/1200=25.4167%; row7 is in 'isolates screened for the gene', not1200independent samples or farm prevalence. All25denominator-sheet tests pass on hash-verified public inputs after supplying a missing local harmonisation fixture; an initial fixture-missing error was corrected. Accomplished for this bounded denominator/assay correction and preservation of nested-cluster caution. Limits: cached source retrieval is not current full-text access; a follow-up article read returned 'Checking your browser - reCAPTCHA'. The five-droplet corner/center detail and reported EPMC XML200/152451bytes were not independently reobserved. No clinical effect, independent-colony sampling, other studies' primary methods, private actions or unrelated cannot-status entries certified. No underlying independent verdict or historical row reset.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T05:09:34Z"
+}
