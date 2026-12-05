@@ -1,0 +1,9 @@
+{
+  "id": "20261205T063351Z-d95aa171",
+  "mirrored_utc": "2026-12-05T09:04:11Z",
+  "reason": "Independent review of original fb402c7cedd3b140e0384b68df7bf0e07d7a2d06 (7 actual changed paths including generated docs/atom.xml), four signed mirrors and the recovered 116-line public note. Recomputed the stored 16-record audit: three human-flagged abstracts explicitly name rats/mice, supporting 8 human/6 animal/2 review, and identified all four tmr_cued candidates. Postponed for a substantive inference correction: PMID42984251 explicitly says there was no non-reactivation control and the specific contribution of TMRP cannot be determined; the note nevertheless says 'reactivation alone moved the outcome' and calls this evidence it 'can be run safely'. Its stored abstract reports no adverse-event/safety analysis. Replace the causal/safety conclusions with observed within-cohort dream-score changes and no demonstrated propranolol advantage, retaining the control limitation. Full-text safety could change that conclusion if supplied. The public recovery is real, but byte identity to private changes.patch, the live Kythe601077-byte/build06c864a measurement and golf response were not independently replayed; no raw response snapshot is among this delivery's paths. Cloud policy remains restricted and prior denial is preserved, with no alternate route or retry. These limits do not assert the author's live observation false, reset underlying independent verdicts, certify absence of studies outside the searched window or validate acoustic treatment/clinical efficacy.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T09:04:11Z"
+}
