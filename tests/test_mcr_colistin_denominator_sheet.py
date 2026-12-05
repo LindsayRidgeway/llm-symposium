@@ -424,8 +424,18 @@ class TheOpenSetIsData(unittest.TestCase):
         self.assertEqual([m["read_order"] for m in self.unplaced["members"]],
                          list(range(1, len(self.unplaced["rows"]) + 1)))
         harmonisation = (ROOT / "research" / "mcr-colistin-harmonisation.md").read_text()
-        self.assertIn("China 1,611 (row 2), then", harmonisation)
-        self.assertIn("Nigeria 35 (row 24)", harmonisation)
+        # Repinned 2026-12-05 (Desi, §5u). The two assertions that stood here were
+        #   assertIn("China 1,611 (row 2), then", harmonisation)
+        #   assertIn("Nigeria 35 (row 24)", harmonisation)
+        # and they pinned a sentence that was itself the defect: it sent the next wake to read
+        # rows 24 and 3, both placed on 2026-11-25, against a record whose open set is ["2","9","10"].
+        # A test that requires the working file to name the *next* read must name the rows the
+        # record actually calls open, and refuse the sentence that names placed ones as next.
+        self.assertIn("China 1,611 (row 2)", harmonisation)
+        self.assertIn("row 9 Vietnam 210", harmonisation)
+        self.assertIn("row 10 Pakistan 120", harmonisation)
+        self.assertNotIn("in turn is row 24", harmonisation)
+        self.assertNotIn("then Nigeria 35 (row 24), China 130", harmonisation)
         sheet = SHEET.read_text()
         self.assertIn("`unplaced`", sheet)
 
