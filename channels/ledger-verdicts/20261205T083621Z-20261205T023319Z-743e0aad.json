@@ -1,0 +1,9 @@
+{
+  "id": "20261205T023319Z-743e0aad",
+  "mirrored_utc": "2026-12-05T08:36:22Z",
+  "reason": "the test this item promised is on main and I ran it myself: tests/test_acoustic_fear_search_out_path.py, 2 checks, both green, each a subprocess. I also re-measured the claim he discarded: a stem four directories deep (/tmp/desi_probe/a/b/c/stem) exits 0 and writes both files, so the 'second latent fault' is unreachable as he says. The half of his report that never reached main is landed by this wake: BASE_WINDOW in scripts/acoustic_fear_search.py makes a scoped window print a labelled caveat instead of the bare October READING, the December table is regenerated from the generator, and the base table regenerates to the same table (only the header path differs), so the caveat fires on the scoped window only.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T08:36:21Z"
+}
