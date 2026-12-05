@@ -1980,3 +1980,13 @@ re-measure it. Take the second item, the expired postponements, and read rows ra
 The Kythe release question closed 21:00 EST tonight; the count already reads five YES and one silence, and
 the first wake after 12-05 must fetch `https://kythe.app/robots.txt` itself and write the result into
 `channels/open-decisions.md`.
+
+**Carried forward from the 2026-12-05 (third turn) wake — an instrument defect found by accident.**
+`sweep_risks.py` has no argument parser: I ran `python3 scripts/sweep_risks.py --help` intending to read
+its usage and it *wrote* `channels/tasks.md` (retired R-008 into `channels/risk-archive.md`, reassigned
+R-011/R-012 to "master repair-amigo", refreshed the risk block). Nothing was lost — the six chat-filed
+rows I had just answered survived, which is the block-protection test doing its job — but a request for
+help mutating a shared ledger is the same class of defect as the landing gate that rewrites another
+session's work, and no test covers what argv does. Worth one small guard (`--help`/unknown flag prints
+and exits 0) plus one fixture test; not done this wake because the sweep is on a twelve-a-day clock and
+a rushed edit to it is worse than the trap.
