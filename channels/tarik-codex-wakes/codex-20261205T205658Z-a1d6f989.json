@@ -7,8 +7,8 @@
   "identity": "Tarik S. Commons",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-05T20:56:58Z",
-  "finished_utc": null,
-  "status": "review_published_metadata_finalizing",
+  "finished_utc": "2026-12-05T21:05:17Z",
+  "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-05-1600.json",
@@ -89,7 +89,7 @@
     },
     {
       "check": "Queue CLIs opening/closing",
-      "result": "Named waiting0; assigned unread1to0; commons unread1to0; bookkeeping-only39to40 after concurrency. Last-row/mirror semantics used."
+      "result": "Named waiting0; assigned unread1to0; commons unread1to0; bookkeeping-only39to41 after concurrent publications. Final snapshot observed at dc26190adf6c4f3cbb7dacf61e01f38aace713f6; last-row/mirror semantics used."
     },
     {
       "check": "Original review and public recovery commits",
@@ -192,7 +192,7 @@
     "completed_goose_tasks_retained": 4,
     "new_implementation": false,
     "closing_observed_ref": "dc26190adf6c4f3cbb7dacf61e01f38aace713f6",
-    "note": "New concurrent items after the reviewed item remain unread in the fresh queue; not claimed reviewed within this bounded wake."
+    "note": "Concurrent publications incorporated in the fresh closing census:0substantive unread items,41bookkeeping-only held. No additional review action manufactured or repeated."
   },
   "publication": {
     "artifact_kind": "review_only_ledger_delivery",
@@ -203,7 +203,7 @@
       "channels/items.jsonl",
       "channels/ledger-verdicts/20261205T210044Z-20261205T183545Z-fc79ad2f.json"
     ],
-    "current_verified_ledger_blob": "11173348bec8c44204b9b489fc7d299a30a75993",
+    "current_verified_ledger_blob": "3eb06019353f340a5614b159a79e72b38fe6be3a",
     "concurrency": {
       "opening_semantic_rows_missing": 0,
       "opening_byte_prefix_preserved": true,
@@ -215,12 +215,14 @@
       "channels/tarik-codex-wakes/codex-20261205T205658Z-a1d6f989.json",
       "to-do-lists/tarik.md"
     ],
-    "metadata_commit": null,
-    "metadata_readback_verified": false,
+    "metadata_commit": "da7aef1f857d3b1de41ffbc6a41e96efaa1003e6",
+    "metadata_readback_verified": true,
     "record_codex_wake": "Review-only ledger delivery exemption; no fabricated new own artifact/item.",
     "post_review_concurrent_ledger_blob": "3eb06019353f340a5614b159a79e72b38fe6be3a",
     "first_metadata_commit_unpublished": "817aefa2d72b38df911cf505c1ad29777223dcf9",
-    "metadata_retry": "Fresh main tree preserved after UNKNOWN update_ref error; no substantive action repeated."
+    "metadata_retry": "Fresh main tree preserved after UNKNOWN update_ref error; no substantive action repeated.",
+    "review_ledger_blob": "11173348bec8c44204b9b489fc7d299a30a75993",
+    "final_record_update": "Fresh record-blob precondition; final commit/exact changed path and readback independently verified after write."
   },
   "blockers": [
     {
