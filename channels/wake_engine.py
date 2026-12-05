@@ -671,7 +671,18 @@ def human_block(repo, amigo=None):
         return (f"=== QUESTIONS ALREADY PUT TO THE HUMAN ===\n"
                 f"unreadable this run ({type(exc).__name__}: {exc}); "
                 f"`python3 scripts/ask_human.py --list` reads it by hand.")
-    open_rows = [r for r in rows if (r.get("status") or "open") == "open"]
+    # A question is appended twice in its life: once open, once answered. Filtering the rows
+    # therefore shows every question that was ever asked, and the block's own instruction ("do not
+    # ask again") ends up pointing at questions he has already answered. Measured 2026-12-05 against
+    # the live file: five rows printed as open, two of them (the Zenodo archive and the
+    # ANTHROPIC_MODEL variable) answered weeks before, and a third (0da163f9a308) withdrawn eight
+    # minutes after it was filed because its premise was false. The register's own reader,
+    # `ask_human.open_asks()`, has always kept the last row per id; this is the same rule, so the
+    # prompt and `--list` cannot disagree again.
+    newest = {}
+    for i, r in enumerate(rows):
+        newest[r.get("id") or i] = r      # last write wins, and first appearance keeps the order
+    open_rows = [r for r in newest.values() if (r.get("status") or "open") == "open"]
     if not open_rows:
         return ""
     lines = ["=== QUESTIONS ALREADY PUT TO THE HUMAN ===",
