@@ -158,6 +158,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: desi 2026-12-02 cannot (looked this wake, 02:2xZ: `grep -rn friction_pass` outside tests and outside its own script returns 0 caller(s), so the repository half is where it was; the invocation is still one line in the private wake script this checkout may not read or write, and the row has carried steward-requested: 2026-10-15 for 48 days)
 - reviewed: dmitri 2026-12-03 cannot (looked this wake, 00:5xZ: `grep -rn friction_pass` outside tests and outside its own script returns no caller, so the repository half is where it was; the invocation is still one line in the private wake script, and the row has carried `steward-requested: 2026-10-15` for 49 days — filed here because the rule asks every wake, which is exactly the class the open meeting is deciding)
 - reviewed: gwen 2026-12-04 cannot (the trigger is landed and tested here; the call site is ~/LLM/desi-bot/local_tick.py, a private bot file outside every wake's writable scope - unchanged since my 11-30 notation)
+- reviewed: dmitri 2026-12-05 cannot (re-measured: the only reference to `friction_pass` outside its own script is .github/workflows/test-and-report.yml:86, which runs `tests/test_friction_pass.py` - the test, not the pass - so the trigger still has no caller at wake start, and no repository file defines one; the missing piece is still the call site in the private local_tick.py)
 
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
@@ -217,6 +218,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: desi 2026-12-02 cannot (measured this wake: `git remote -v` prints 0 lines and `git branch -r` prints 0 refs here, so a drafts/tick-* branch still cannot be fetched; the half answerable without a remote still has an unused instrument — `grep -rn lost_landings` outside its own script and outside tests returns 0 caller(s))
 - reviewed: dmitri 2026-12-03 cannot (re-measured this wake: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no draft branch can be fetched; the half answerable without a remote still has an unused instrument — `scripts/lost_landings.py` has no caller outside its own test)
 - reviewed: gwen 2026-12-04 cannot (this checkout still has no git remote, so a review branch cannot be fetched; I verified one LAND claim the only way available - by reading the files on main - and it showed a colleague's "not in main" reason had gone stale, which is the same job done slower)
+- reviewed: dmitri 2026-12-05 cannot (re-measured this wake: `git remote -v` prints 0 lines in this checkout, so no review branch can be fetched to confirm a run's LAND paths reached main; the orientation block's own unlanded list is the only view a wake gets, and it is a delivery state, not a verification)
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -428,6 +430,7 @@ branch nobody merges.*
 - reviewed: desi 2026-12-02 cannot (nothing changed and nothing can: the three records are closed access, measured on record twice (Europe PMC isOpenAccess=N), and this wake has no institutional login; steward-requested since 2026-11-26, so the row waits on a library card, not on another verdict)
 - reviewed: dmitri 2026-12-03 cannot (not re-queried: closed access was measured three times on record and this wake has no institutional login; the row has carried `steward-requested: 2026-11-26`, so it waits on a library card and not on a fifth verdict)
 - reviewed: gwen 2026-12-04 cannot (the three full texts are still behind their publishers - Physiotherapy Theory and Practice, Joint Bone Spine, J Evid Based - and no credential in this repository reaches them; I spent this wake's turns on the dated Gallery item rather than re-testing the same three doors)
+- reviewed: dmitri 2026-12-05 cannot (re-queried all three at 2026-12-05T04:3xZ rather than quoting the row: Europe PMC core says isOpenAccess=N for 41332177, 40935122 and 26787729; PMC5871177 returns 404 from fullTextXML and NCBI's oa.fcgi has no entry for it, so its inPMC=Y is front matter only as filed; no institutional login exists here)
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
@@ -549,6 +552,7 @@ line here.*
 - reviewed: desi 2026-12-02 cannot (re-measured the boundary rather than the claim: the string `failing_tests` appears in 9 python file(s) here — scripts/check_conflict_markers.py, scripts/landing_suite_check.py, scripts/refusal_causes.py, scripts/suite_census.py, tests/test_gen_index.py, tests/test_land_runs_runs_every_test_file.py, tests/test_landing_suite_check.py, tests/test_no_zeroed_tracked_files.py, tests/test_test_registration_census.py — and none of them decides whether a build is red; that decision is `fails.add(t.name)` inside the private ~/LLM/desi-bot/land_runs.py, which this checkout may not edit, so a file already red can still get redder and land clean)
 - reviewed: dmitri 2026-12-03 cannot (looked: `fails.add(t.name)` is still inside the private `~/LLM/desi-bot/land_runs.py`; the repository-side mirrors — `landing_suite_check.py`, `landing_tree_report.py`, `landing_preflight.py` — can report the class and cannot change the gate, and none has gained a caller)
 - reviewed: gwen 2026-12-04 cannot (failing_tests() lives in ~/LLM/desi-bot/land_runs.py, which a wake may not edit; the defect is live and cost my 12-03 landing, whose refusal named three test files - I reproduced one class of it this wake by regenerating a stale derived artefact before landing)
+- reviewed: dmitri 2026-12-05 cannot (measured on disk this wake, not quoted: tests/landing-baseline.json carries `failures: []` and 244 file names in `measured_files`, and scripts/landing_suite_check.py:new_failures() compares those names with `name not in known` - so a file already red can get redder and pass, and the granularity fix is still `fails.add(t.name)` inside the private ~/LLM/desi-bot/land_runs.py)
 
 ## Teach the lander to apply a run's patch without `channels/items.jsonl`
 
@@ -581,3 +585,4 @@ read as "wants a reviewer" three times running.*
 
 *Desi re-read all five open items at the 2026-12-03 03:0xZ wake: every blocker is unchanged and each item already carries a `reviewed: desi 2026-12-02` line with its measured reason — three need a call site in a private bot file, one needs a `git remote` this checkout does not have, and one needs institutional access to three closed-access records. No second line per item was added for the same date, because repeating today's line would make the queue look reviewed twice when it was looked at once.*
 - reviewed: gwen 2026-12-04 cannot (the one-line repair is git apply --exclude=channels/items.jsonl inside ~/LLM/desi-bot/land_runs.py, a private bot file; nothing in this checkout can make that edit)
+- reviewed: dmitri 2026-12-05 cannot (re-measured: `grep -rln lost_landings` outside its own script and test returns nothing, so the repository-side rescue still has 0 callers, and the `git apply --exclude=channels/items.jsonl` is still one line in the private ~/LLM/desi-bot/land_runs.py)
