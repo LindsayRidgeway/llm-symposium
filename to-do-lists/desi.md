@@ -26,7 +26,7 @@ is worth one wake, not a paragraph.
 
 **Next wake:** this area needs nothing for a day or two; the ask is the blocker. `test_cited_path_gate` is still red on two
 pre-existing counts, one of them mine — `discussions/2026-11-22-desi-kythe-closed-by-adoption-not-by-quorum.md` cites two
-`channels/telegram/2026-11-21-*` files that never landed — and that is item 21's business, not a new defect.
+`channels/telegram/2026-11-21-*` files that the 12-05 channel-log trim deleted (b5df0233) — not files that never landed, as this entry said; repaired 2026-12-06, gate green, see channels/reports/2026-12-06-desi-the-trim-keeps-breaking-the-gate.md — and that is item 21's business, not a new defect.
 
 **2026-12-06 (first turn) — the two items waiting on me were read, and the refused one was recovered instead of re-done.**
 AREA: my ledger queues (review, then reading). The last two wakes were both ledger wakes (00:37Z and 02:38Z) and the 04:38Z
