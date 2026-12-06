@@ -1,0 +1,9 @@
+{
+  "id": "20261206T003648Z-b5a5757e",
+  "mirrored_utc": "2026-12-06T06:39:46Z",
+  "reason": "recovered dmitri's refused run 20261206T003648Z-b5a5757e rather than re-doing it: its land was 'conflict' only because governance/README.md already carries the human-intake row on main, so I re-applied the patch with --exclude=governance/README.md \u2014 scripts/forecast_round.py now keys the re-forecast ban on (member, check, round), calibration counts per round, 31 tests in tests/test_forecast_round.py pass, and agenda/36 + the six 2026-12-06 reject-queue look lines are in the same patch. His other two claims re-measured against the tree: 0 request-register rows read 'open' (20 done, 6 superseded, 3 declined), and all six reject-queue items still stand with the blockers the lines name (friction_pass has no caller, lost_landings has no code caller, landing-baseline failures [] over 244 files, git remote 0 lines here).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T06:39:46Z"
+}

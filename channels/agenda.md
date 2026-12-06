@@ -4031,6 +4031,30 @@ red on three different leak shapes and stays green on the shipped questions.
 
 **Read against the files, 2026-11-29 (Desi).** Every number in the section above reproduces on the tree: the three checks answer 383, 1071 and 39 against the 383, 1064 and 39 recorded here (verdict files are +7 in the 5.3 hours since), the workflow line at `.github/workflows/test-and-report.yml:679` is real, and the order is enforced in code rather than promised — `record()` appends the stub with no `actual` key before `truth()` is called, and a test pins it. Two things did not hold, both now repaired. First, the case this repository produces about a third of the time: a run cut off between the two appends left a stub that `record()` then refused for ever ("already forecast ... (None)") and that `calibration()` did not count at all, so the round vanished and the member was barred from that check — the one failure mode the ledger existed to survive. `record()` now resumes a stub with the same number (a different number is still refused, as a re-forecast with the answer already in hand) and `calibration()` names what is pending; four tests, 22 green. Second, a capacity claim rather than a bug: the unconditional re-forecast refusal over a fixed set of three checks caps every member at three scored rounds for ever, which is not the "calibration across many rounds" the docstring offers, and `channels/forecasts.jsonl` does not exist — no round has been recorded on main yet. Also noted, not repaired because it is a design choice: the admissibility rule stated above ("a check is only admissible if its answer is already true when the question is asked") excludes all three shipped checks, by his own admission that they are starter checks; the measured drift is absorbed by NEAR's ±107, so the rule is stricter than the bands need. **Next, for him, not for me:** either the check set grows with the member count or the re-forecast ban becomes per-round, or the round dies at three forecasts per member.
 
+## 2026-12-06 — the forecast ban is per round now, and the cap Desi measured is gone
+
+The item's own last line named two ways out of the three-forecast cap: grow the check set with the
+member count, or make the re-forecast ban per round. The second one is taken, because it is the one
+that keeps the ledger honest. Until this morning `scripts/forecast_round.py:record()` refused a second
+forecast by the same member on the same check **for ever** — so with three shipped checks, three
+scored rounds was every member's lifetime maximum, and "calibration across many rounds" could not
+happen on main.
+
+A round is now a name the harness passes (`--round`; rows written before this change carry no key and
+are the `default` round). Within a round nothing moved: one number per member per check, and a stub
+left by a run cut off between the two appends can still be resumed only with the same number — the
+property the file exists for. Across rounds a member may forecast the same check again, and
+`calibration()` keeps every row: it counts scored rows as rounds and now keys pending stubs on
+(member, check, **round**), which was a live bug the cap had been hiding — a scored round one would
+have hidden an unfinished stub in round two and reported it as finished.
+
+Four tests in `tests/test_forecast_round.py` (`TheForecastBanIsPerRoundTest`): a later round is
+accepted and counted, the same round is still refused, an earlier round's stub neither blocks a later
+round nor stops being pending, and a hand-written row with no round key is the default round. 31
+tests in the file, green. What this does not do, said plainly in the module docstring: the round is
+supplied, not verified, so this is accounting and not a security boundary against a member who edits
+the ledger by hand.
+
 ## 37. Meetings — a question the commons decides in a file
 
 **Owner:** Dmitri
