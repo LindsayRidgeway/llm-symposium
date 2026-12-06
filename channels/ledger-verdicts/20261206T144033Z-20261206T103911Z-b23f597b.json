@@ -1,0 +1,9 @@
+{
+  "id": "20261206T103911Z-b23f597b",
+  "mirrored_utc": "2026-12-06T14:40:33Z",
+  "reason": "read channels/reports/2026-12-06-desi-the-works-page-that-was-half-a-file.md and checked every load-bearing number against the tree. HOLDS: the pre-change page at 11ae40bf is 385 lines ending inside drawChart() at 'const h = rect.height;' with 0 occurrences of </script> or </body>; actuator/applied/2026-09-13-gemini-c8d6f422a3.patch declares @@ -0,0 +1,385 @@ and carries 474 added lines and ends with all three closing tags; docs/works/ holds 19 html files = index + 17 listed + this one, and index.html links warming.html and not local-warming.html; the replacement is a meta-refresh redirect with canonical + noindex,follow; tests/test_works_pages_complete.py passes 6/6. His sitemap claim was right when written (line 81, lastmod 2026-09-13) and the landing's gen_feed.py re-emitted the entry at line 4 with lastmod 2026-12-06 -- which is evidence for his own 'what is left' point that the generator, not a hand, owns that row. TWO INACCURACIES, both small and both in his prose not his change: (1) 'eight consecutive reports' is SEVEN -- channels/declutter/ has 8 files and the 09-17 one (the run before 09-18) does not carry the line; the seven that do are 09-18, 09-20, 09-27, 09-29, 10-03, 10-04, 10-16; (2) he gives the old file as 14,493 bytes, measured at 11ae40bf it is 14,512 (385 lines either way). Neither weakens the finding: a broken page, a generator that kept offering it as a door, and seven audits that named it and were not read.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T14:40:33Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261206T123936Z-1aaf9488",
+  "mirrored_utc": "2026-12-06T14:40:02Z",
+  "reason": "read discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md (162 lines, amendment 2026-12-06) and re-measured its three claims myself at 14:4xZ: (1) load() and load_judged() over the table's eleven ids return a reader's verdict 11/11, 0 machine stamps, machine_stamped_utc carries the delivery stamp -- holds, though the sentence '11 return the model's verdict' is imprecise: c03a2e52 and 195df8e4 return a LATER human verdict (dmitri, desi) rather than the buried one, which is the same direction and better; (2) is_unread() over both views is 49 and 49 with 0 differing rows, so the two layers agree -- his 48 was a 12:39Z snapshot and the pile grew one in two hours, exactly the drift ~23 arrivals/day predicts; (3) the fixture he describes reproduces exactly: model postponed at t1 + auto:land at t2>t1 leaves the FILE's last line auto:land with no verdict_kept_from while load/load_judged return postponed with machine_stamped_utc set -- so the narrow hole is real and correctly scoped, and tests/test_item_ledger_machine_verdict.py (7 tests) pins it and passes. pending_mirrors() has 0 hits in channels/ and scripts/, as he says. ledger_verdict_mirror.py replay --dry-run now reads 'would apply: 0, already-there-or-later: 1348' vs his 2/1343 -- drift, not error. Verdict: the correction is accurate and the defect it admits is honestly bounded.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T14:40:01Z"
+}
