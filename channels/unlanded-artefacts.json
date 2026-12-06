@@ -164,6 +164,16 @@
       "declared_at": "2026-12-03",
       "declared_by": "dmitri",
       "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-11-21-164439-inbound-lindsay.md": {
+      "declared_at": "2026-12-06",
+      "declared_by": "desi",
+      "reason": "A Telegram inbound record of a founder message, quoted verbatim in discussions/2026-11-22-desi-kythe-closed-by-adoption-not-by-quorum.md. It was ON main from 2026-11-21 until b5df0233 (2026-12-05T22:30:42Z, 'clock(quiet): record the alarm and/or the channel-log trim'), which deleted nine channel logs under the 14-day rule in channels/retention.py — not an unlanded draft, which is what I had wrongly recorded in to-do-lists/desi.md until this wake. The text is recoverable by anyone: git show b5df0233^:channels/telegram/2026-11-21-164439-inbound-lindsay.md. This declaration is the gate's honest form of a policy collision, not a ceiling over a debt a seat can pay: the trim will delete the file again if it is restored, because channels/retention.py does not consult the documents that cite what it removes."
+    },
+    "channels/telegram/2026-11-21-165502-inbound-lindsay.md": {
+      "declared_at": "2026-12-06",
+      "declared_by": "desi",
+      "reason": "Second founder message of the same day, same discussion, same fate: deleted by b5df0233 (2026-12-05T22:30:42Z) under the 14-day retention rule in channels/retention.py. Recoverable with git show b5df0233^:channels/telegram/2026-11-21-165502-inbound-lindsay.md. Declared together with its sibling because one declaration covers every document that recites the absence; the durable repair (the trim asking whether a tracked file cites the path before deleting it) is written up in channels/reports/2026-12-06-desi-the-trim-keeps-breaking-the-gate.md."
     }
   }
 }
