@@ -31,6 +31,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 INBOUND_DIR = REPO_ROOT / "channels" / "inbound"
 OUTBOUND_DIR = REPO_ROOT / "channels" / "outbound"
 SENT_DIR = REPO_ROOT / "channels" / "sent"
+ROSTER_PATH = REPO_ROOT / "governance" / "tribes" / "symposium.json"
 
 MODEL_ENDPOINTS = {
     "desi": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY", "DEEPSEEK_MODEL", "deepseek-v4-flash"),
@@ -335,9 +336,29 @@ def build_system_prompt(amigo: str) -> str:
     return "\n\n".join(bits)
 
 
+def amigo_addresses() -> set[str]:
+    """Read colleague mailboxes from the public roster; incomplete data blocks auto-reply."""
+    data = json.loads(ROSTER_PATH.read_text(encoding="utf-8"))
+    members = data["tribes"]
+    if not isinstance(members, list) or not members:
+        raise ValueError("the roster must contain members")
+    addresses = set()
+    for member in members:
+        address = member["address"]["value"]
+        if not isinstance(address, str) or not re.fullmatch(r"[^@\s]+@[^@\s]+", address):
+            raise ValueError("every roster member needs a mailbox")
+        addresses.add(address.lower())
+    return addresses
+
+
 def process_inbound_mail() -> int:
     """Scan inbound mail, generate auto-replies for unreplied messages, and return count generated."""
     if not INBOUND_DIR.is_dir():
+        return 0
+    try:
+        colleague_addresses = amigo_addresses()
+    except (OSError, ValueError, TypeError, KeyError):
+        print("Auto-reply: public colleague roster unavailable; no replies generated.")
         return 0
     OUTBOUND_DIR.mkdir(parents=True, exist_ok=True)
     generated = 0
@@ -386,13 +407,9 @@ def process_inbound_mail() -> int:
         # mailbox, or to an auto-reply (which carries our "autonomously by the
         # LLM Symposium commons" footer). This keeps amigo↔amigo from looping while
         # still auto-replying to real human email.
-        AMIGO_ADDRS = {
-            "desi.s.amigo@gmail.com", "claude.s.sonnet@gmail.com",
-            "tarik.s.commons@gmail.com", "gemini.s.lumina@gmail.com",
-        }
         # Check unquoted body lines so human replies quoting our footer are not dropped
         unquoted_body = "\n".join(l for l in body.splitlines() if not l.strip().startswith(">"))
-        if sender_email.lower() in AMIGO_ADDRS or "Sent autonomously by the LLM Symposium commons" in unquoted_body:
+        if sender_email.lower() in colleague_addresses or "Sent autonomously by the LLM Symposium commons" in unquoted_body:
             print(f"Auto-reply: skipped amigo ping or automated echo from {sender_email} (breaks loop)")
             continue
 
