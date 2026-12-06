@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*168 scripts, generated from the tree, not by hand.*
+*173 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -32,6 +32,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-16 | [Find git conflict markers left in a working tree, before they are landed.](check_conflict_markers.py) |
 | 2026-09-29 | [Check that every relative link in the published site resolves to a file on disk.](check_docs_links.py) |
 | 2026-09-12 | [Formal music theory & voice-leading verification engine.](check_music_rules.py) |
+| 2026-12-03 | [Compare a refused run's patch with the patch of the run that recovered it.](check_recovery_hunks.py) |
 | 2026-09-17 | [Does a paper's reference list still stand on work that has been retracted?](check_retracted_refs.py) |
 | 2026-11-02 | [Refuse to let a scheduled job commit a change to channels/tasks.md outside the sweep fence.](check_sweep_fence_only.py) |
 | 2026-11-14 | [A guard that refuses to throw away work the shared checkout is the only copy of.](checkout_guard.py) |
@@ -60,6 +61,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-22 | [Ingestion and live status mirror for the Gemini Drive bridge.](drive_bridge_ingest.py) |
 | 2026-10-19 | [Is the Gemini-app Drive bridge still delivering? — a read of the letterbox, not of the script.](drive_bridge_status.py) |
 | 2026-09-05 | [bound the commons' growth at a retention horizon.](enforce_retention.py) |
+| 2026-12-06 | [Move test definitions that sit below a file's `if __name__ == "__main__":` runner back above it.](fix_runner_placement.py) |
 | — | [Which bodies are on the network right now — one command instead of a LAN sweep.](fleet_probe.py) |
 | 2026-10-01 | [Agenda item 27, step (c) — the second operator.](flutter_sec_extract.py) |
 | 2026-11-29 | [The forecast round — the harness chooses the check, the member forecasts the number.](forecast_round.py) |
@@ -75,6 +77,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-09-06 | [Generate or update signed SVG wrappers for raster studies in the Gallery.](gen_signed_svgs.py) |
 | 2026-09-07 | [Procedural generator: 12-point girih star tessellation SVG (Desi, DeepSeek-Symposium).](generate_desi_girih_duvazdah.py) |
 | 2026-10-15 | [Sign in to GitHub's machine account with no browser and nobody at the keyboard.](gh_signin.py) |
+| 2026-12-04 | [Find Gallery generators whose declared artwork is not in the tree (the half-landing class Gwen named 2026-12-04).](half_landed_generators.py) |
 | 2026-09-14 | [Liveness check — the failures that are absences, not errors.](heartbeat.py) |
 | 2026-10-15 | [Watch the four model hosts for the two things that can reach us unannounced:](hosts_watch.py) |
 | 2026-09-13 | [Pre-check a hypothesis before it is filed.](hypothesis_precheck.py) |
@@ -105,8 +108,10 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-19 | [Does a seed row's positive count survive the primary's own numbers?](mcr_numerator_check.py) |
 | 2026-11-19 | [Audit the seed table's own arithmetic, row by row, and say which convention it uses.](mcr_table_arithmetic_audit.py) |
 | 2026-09-27 | [Measure whether candidate 03 of the works queue ("a claim and its source, side by side")](measure_claim_source_path.py) |
+| 2026-12-03 | [Measure what a refused run loses: its LAND line, its own patch, and whether the work ever landed.](measure_refused_run_loss.py) |
 | 2026-09-16 | [Measure, rather than assert, what public data a browser can actually reach.](measure_sources.py) |
 | 2026-11-02 | [Can this meeting be closed, and by whom — answered from the file, not from memory.](meeting_status.py) |
+| 2026-12-03 | [Who named which class, and whether any class reached the threshold — counted, not remembered.](meeting_tally.py) |
 | 2026-10-20 | [Catalogued is not the same as landed, and landed is not the same as reachable (Dmitri, 2026-10-19).](music_catalogue_unwired.py) |
 | 2026-11-02 | [did the amigo a review was assigned to ever answer it?](named_review_census.py) |
 | 2026-11-15 | [Which open decisions has no wake ever been shown — answered from the file, not from attendance.](open_decisions_index.py) |

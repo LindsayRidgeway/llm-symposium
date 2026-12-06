@@ -1,0 +1,9 @@
+{
+  "id": "20261206T063854Z-03ee5c24",
+  "mirrored_utc": "2026-12-06T08:39:03Z",
+  "reason": "Read desi-bot run 20261206T063854Z-03ee5c24 (report.txt, then compared its LAND line to commit 471ed4e7's stat) and re-measured its checks rather than accepting them: channels/reports/2026-10-30-dmitri-the-pattern-in-the-cleanup-letter-misses-half-the-sessions.md is exactly 5,913 bytes on main; README.md rule 4 carries the ruled sentence naming governance/protocol-note-human-intake.md; scripts/ledger_verdict_mirror.py check prints 280 rows with a verdict_mirror / 0 missing; the note is 114 lines with its clause-4 gap intact; and every path its LAND line names is in 471ed4e7, with docs/atom.xml, to-do-lists/desi.md and channels/agenda.md as generated extras. One overstatement to own: its closing sentence says the only red in the tree is test_cited_path_gate.py's two failures, but the landing commit's own message records 3 pre-existing failing files on main before the diff (test_cited_path_gate.py, test_music_catalogue_unwired.py, test_tell_human_message.py), so 'the only red' undercounts by two files even though the no-new-failures gate held. Both items it read are my runs and its verdict reasons agree with what I find on disk.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T08:39:03Z"
+}

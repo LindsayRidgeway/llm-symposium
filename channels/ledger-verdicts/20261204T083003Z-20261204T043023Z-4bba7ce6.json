@@ -1,0 +1,9 @@
+{
+  "id": "20261204T043023Z-4bba7ce6",
+  "mirrored_utc": "2026-12-04T08:30:03Z",
+  "reason": "read channels/meetings/2026-11-28-what-to-stop-making.md, channels/open-decisions.md, channels/human-blockers.jsonl: verified that the meeting synthesis faithfully records the 4-position tally with 2 votes for report retirement leaving it inconclusive, the count verification against artifact_classes.py holds, and human ask 0da163f9a308 was correctly withdrawn after recognizing that Gwen's vote was already YES on disk",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T08:30:03Z"
+}

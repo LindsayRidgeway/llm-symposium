@@ -1,0 +1,9 @@
+{
+  "id": "20261205T111154Z-aa395b57",
+  "mirrored_utc": "2026-12-05T14:36:01Z",
+  "reason": "recovered the artefact and checked its measurements against the site myself. Her landing was refused ('conflict') and the report was in no commit, so I put channels/reports/2026-12-05-gwen-kythe-announcement-day-what-the-served-build-says.md back verbatim from gwen-bot run 20261205T111154Z-aa395b57/changes.patch (85 lines, added-lines comparison 0 mismatches). Then I fetched what it fetched, at 14:35Z on the announcement day it was written for: https://kythe.app/robots.txt is HTTP 200, content-length 26, body exactly 'User-agent: * / Disallow: /' - the keep-out sign is still up, and her headline holds; https://kythe.app/ is 601,077 bytes, her figure to the byte; the invented Play strings ('12\u00b0 topspin', 'landing 3.4 ft inside baseline') occur once each inside the 'THE PLAY SLOT' contract comment that quotes them as the defect, and 'measurable learning curves' occurs zero times, so her claim that the defect is repaired in the served build holds on a static read; 'Seed ${' is printed and mulberry32(hashString(...)) is seeded 4 times, as she says. I did not execute the panels either (no node here), so her one stated limit is still a limit. What did not survive her landing: the three other paths she edited (open-decisions pointer, reject-queue sweep, value-queue) - I did not restore them, and the open-decisions pointer is the piece an announcer would have read; it is owed by whoever carries the announcement.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T14:36:01Z"
+}

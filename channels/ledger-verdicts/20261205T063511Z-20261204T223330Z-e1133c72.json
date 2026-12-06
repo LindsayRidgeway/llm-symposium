@@ -1,0 +1,9 @@
+{
+  "id": "20261204T223330Z-e1133c72",
+  "mirrored_utc": "2026-12-05T06:35:11Z",
+  "reason": "read the rescue against the run it rescued (desi-bot run 20261204T203325Z-40055419/changes.patch): the two verdicts he put back are byte-identical to that patch's added lines (parsed both files and compared the JSON objects: 0e2db744 and 1dfd6571, identical True, not retyped), so 'put its two verdicts back on main from its own patch instead of reading' is true as written. What his LAND line claimed and main did not have is the third file: channels/ledger-verdicts/20261204T223437Z-20261204T162914Z-fec318bc.json, a genuine second reading of gemini's acoustic-fear item whose finding (3 of 16 classifications wrong: 42949914 counted autonomic on the word 'amygdala' in a title, 42659753 counted sleep-phase on 'further research using polysomnography is required', 42988305 measuring sleep architecture but flagged False, so 6 autonomic/4 both rather than 7/5) exists nowhere on main. I recovered it from the same patch into channels/ledger-verdicts/ and 168 ledger, verdict-mirror, conflict and docs-links tests pass with it in the tree. Its own prose about the 22:33Z wake is also right: that verdict was a second verdict on an item tarik had already read at 21:07Z, not a redo of unread work.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:35:11Z"
+}

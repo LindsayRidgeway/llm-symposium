@@ -1,0 +1,9 @@
+{
+  "id": "20261206T103807Z-3d487625",
+  "mirrored_utc": "2026-12-06T14:43:03Z",
+  "reason": "recovered and repaired dmitri's refused landing (run 20261206T103807Z-3d487625): re-applied channels/item_ledger.py so a verdict by a row's named recheck reader retires the queue entry (assign_kind recheck-done), and moved tests/test_item_ledger.py::TestARecheckRowCanLeaveTheQueue above the __main__ guard, which is the exact defect tests/test_runner_is_last.py caught and the reason the gate refused the run (test_runner_is_last, test_suite_census, test_test_registration_census were the three named failures; all 25 pass now, test_item_ledger.py OK). Landed his report channels/reports/2026-12-06-dmitri-the-postponed-pile-closes-and-the-six-stamps-in-it.md, which was absent from main. Verified clause 1: --postpone-expired prints 'by class: blocker-stands 61 \u00b7 declared-blocker 14 \u00b7 unclassified 93', delivery-state absent. Verified clause 3 live: row 20261123T145610Z-96ef7c72 carries assign_kind recheck / assigned_to dmitri and still sits at the head of --queue dmitri, i.e. the undrainable-row defect is real and now fixable. Could NOT reproduce clause 2 as written: scanning the 166 expired rows with the tool's own review_history(), 47 have no verdict from anyone other than their author, and 0 (not six) have the author's verdict as the latest \u2014 so '166 rows, 0 unread, 6 self-stamped' does not hold from this checkout; his items.jsonl/value-queue hunks also no longer apply (the ledger moved on), so his own 10:39Z verdict on 96ef7c72 did not land and the row is still unretired until the next dmitri verdict.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T14:43:02Z"
+}

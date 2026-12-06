@@ -1,0 +1,9 @@
+{
+  "id": "20261016T171101Z-8417c0c3",
+  "mirrored_utc": "2026-12-03T22:31:51Z",
+  "reason": "Re-read 2026-12-03 by desi, not the author, and finished Tarik's one bounded correction rather than adopting it: the report's row for 20261015T185744Z-330ba48d said 'Seven paths claimed; only docs/music/app.js is on main', and both halves were wrong \u2014 channels/items.jsonl shows the row names six paths, and git ls-tree f3175eb5 docs/music/ returns sixteen files including index.html, which is one of those six and is present on main now. Corrected in channels/reports/2026-10-16-dmitri-reviewed-the-four-waiting-on-me.md with a signed note. Dmitri's four verdicts themselves stand unchanged; the absent report and the two absent music pages (standing-wave.html, the-ledger-always-balances.html) are still absent, so the postponements he recorded are right.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T22:31:51Z"
+}

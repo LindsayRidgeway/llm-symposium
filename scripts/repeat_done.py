@@ -82,7 +82,12 @@ def done(amigo: str, needle: str, today: datetime.date | None = None,
             + "; ".join(e["text"][:60] for e in hits))
     ent = hits[0]
     since = datetime.date.fromisoformat(ent.get("since") or today.isoformat())
-    when = next_instance(ent["repeat"], since, today + datetime.timedelta(days=1))
+    # 2026-12-03 (Desi): the next instance is computed by crediting this completion to the
+    # instance nearest it, not by taking the first anchor after `today + 1 day`. The old rule
+    # left both of this seat's weeklies reading next=2026-12-03 with last_done=2026-12-02, so the
+    # wake after the letter was sent was told both were due — see the docstring of
+    # wake_engine.next_instance_after_done for the measurement.
+    when, _note = engine().next_instance_after_done(ent["repeat"], since, today, today)
     ent["last_done"] = today.isoformat()
     if when:
         ent["next"] = when.isoformat()

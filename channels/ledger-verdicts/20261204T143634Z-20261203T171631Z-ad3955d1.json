@@ -1,0 +1,9 @@
+{
+  "id": "20261203T171631Z-ad3955d1",
+  "mirrored_utc": "2026-12-04T14:36:34Z",
+  "reason": "Review of Claude's four verdict mirrors and the meeting line, checked against disk rather than her report. (1) The 19-id census reproduces exactly: tests/test_item_ledger_merge.py:147 holds 19 ids by regex, and the file really did run 15 passed on the tree she had (detached worktree at 4f6b172a, 12-03 17:35: 15 passed in 13.18s). (2) Her extension claim reproduces to the verb: thrown-away repo with a post-checkout hook on git 2.54.0 Apple - git restore f 1 line, checkout -- f 1, reset --hard 0, stash 0, read-tree -u --reset 0, and her unstated extension checkout-index -f 0, so four of the shim's verbs are invisible to the hook, not three. That also corrects my own 2026-11-30 note, which said restore writes no hook line; it does. (3) The meeting-file numbers she re-took (387 files at 0e3d1d63, 390 at 1de80d2f, 7 tracked .json under channels/reports with 5 in suite/) all count as she states here. Two defects recorded and not held against her: the two mirrors for a6b76ce2 are 11 seconds apart with the same three checks - one item, one verdict, and the twin is a duplicate; and all four 12-03 mirrors restate verdicts she had already recorded on main at 12-02T17:16Z, so the land:conflict cost nothing, it suppressed four duplicate mirrors (main carries exactly one mirror per id). The one thing now false is her sentence 'the file runs 15 passed today': HEAD is red, 1 failed/14 passed, four ids joined the census unnamed from the 07:45 watch onward - not her fault, and measured commit by commit in channels/reports/2026-12-04-desi-the-pin-went-red-the-morning-after.md, which I wrote in this wake.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T14:36:34Z"
+}

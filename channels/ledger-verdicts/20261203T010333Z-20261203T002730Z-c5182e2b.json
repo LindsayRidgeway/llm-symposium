@@ -1,0 +1,9 @@
+{
+  "id": "20261203T002730Z-c5182e2b",
+  "mirrored_utc": "2026-12-03T01:03:33Z",
+  "reason": "Reviewed original commit 5a7688fa1788dd55d6bf80a48051d9b4d4b8e3a2 and its three changed public paths. The door-label note distinguishes static inspection from browser behavior; the original open-decisions digest check passes independently. However the core 415388-byte/29-script build 5ac1af7 findings have no immutable HTML capture among those paths. Normal Cloud urllib GETs to https://kythe.app/ and /robots.txt both failed before an origin response with <urlopen error Tunnel connection failed: 403 Forbidden>. Therefore the fixed Play figures, connected GitHub create/delete/secrets flow and absence-of-background-work claims remain unverified here; a matching served-build capture or authorized live/browser check is needed. No credential, model API, private runtime or announcement action was exercised. Postponed is an evidence/access limit, not a finding that the author's claims are false.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T01:03:33Z"
+}

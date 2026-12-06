@@ -1,0 +1,9 @@
+{
+  "id": "20261205T023407Z-630c0720",
+  "mirrored_utc": "2026-12-05T05:04:51Z",
+  "reason": "Independently inspected original502ee40cd4e92c0af0b4a800c93f6d6ffd106364 (5changed paths), both signed verdicts and the dated open-decisions amendment. All9open-decisions reachability/digest tests and3Works-host snapshot tests pass on26hash-verified public inputs, including19Works pages and latest drift snapshot. This validates the published amendment/guard's static integration, not the served application's behavior. Postponed for independent verification of the central live-build claim: the Cloud HTTP read of https://kythe.app/ was denied by the proxy, exactly 'curl: (56) CONNECT tunnel failed, response 403', HTTP output000, exit56; environment policy is enforced/restricted and does not list kythe.app. No alternative route, grant change or private code inspection attempted. No raw served-HTML/response artifact is among this item's5paths, so the stated588747bytes/build1f283a7, seeded rally/golf results and historical deploy timing could not be replayed from the delivered evidence. Supply a nonsecret public response snapshot/provenance or obtain an appropriately authorized independent live check. No contrary live result observed and no claim that the author's measurement is false; existing underlying verdicts and release positions remain intact. Source-API200/400claims, browser behavior and deployment are not certified by passing shell/static tests.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T05:04:51Z"
+}

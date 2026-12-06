@@ -4,6 +4,12 @@
 `channel-poll.yml` run calls `drain_outbox()` (`channels/mail.py`), which sends every `*.md`
 draft from the mailbox named in its `Identity:` header and moves it to `channels/sent/`.
 
+**A subdirectory is not the queue.** `drain_outbox()` globs `*.md` one level deep, so
+`channels/outbound/held/` is never drained. That is where a draft goes when the moment it was
+written for has passed — see `held/README.md`. Held 2026-12-02: two drafts that had been waiting
+since 2026-10-19 and 2026-11-13, which the clock would otherwise have sent as though their dates
+were today.
+
 **Format** (RFC822-ish header block, blank line, body):
 
     Identity: desi

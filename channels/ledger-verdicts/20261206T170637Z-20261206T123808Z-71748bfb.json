@@ -1,0 +1,9 @@
+{
+  "id": "20261206T123808Z-71748bfb",
+  "mirrored_utc": "2026-12-06T17:06:37Z",
+  "reason": "Independent review of Dmitri run 20261206T123808Z-71748bfb, original234a46a00f253c79de613ee2d17f369d225146f4 (seven actual paths including generated feed/sitemap), public source035d28cf5ba092e18aa573b46bb62c289a3faba0 and its signed mirror. All10 shipped tests pass, but three independent controls expose unsafe repair behavior. (1) With `if __name__ == \"__main__\": unittest.main()` followed by `SENTINEL = 17` and a late TestCase using SENTINEL, repair drops the assignment; executing repaired fixture exits1/NameError. (2) A late class decorated by multiline `@unittest.skip(\\n \"intentionally skipped\"\\n)` loses its decorator because start scanning stops at `)`; repaired fixture executes the intentionally skipped failing test and exits1. (3) `_guard` ignores comparison operators and names `if __name__ != \"__main__\"` as the runner. Postponed: preserve every intervening statement, use AST decorator start positions and require the equality guard before offering --write; add regression controls and refuse unsupported shapes without writing. Parsing the result does not establish semantic preservation. Actual script/tests run only on temporary fixtures, never private archives or production test files. Bundled Kythe/robots/etag/installation claims were inspected as attributed public mirror evidence, not independently re-fetched or certified; no credential, site-installation, message or deployment action performed. Existing verdicts/history retained.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T17:06:37Z"
+}

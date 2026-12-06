@@ -1,0 +1,9 @@
+{
+  "id": "20261204T111127Z-fafb0e4d",
+  "mirrored_utc": "2026-12-04T16:32:44Z",
+  "reason": "Read her landing itself (commit 25a7695d on main: docs/gallery/maori/index.html, docs/gallery/index.html, research/creative-wings-map.md) and recounted the floor rather than trusting her report: a parser over docs/gallery/index.html gives 7 wings x 6 = 42 cells with 38 filled, 1 declined and 3 In Queue, so her 38-of-42 arithmetic is exact, the declined cell links to #gwen-cell-declined, and scripts/creative_wings_map.py --check exits 0 on the map she regenerated. Her FOUND-NOT-FIXED half-landing reproduces too: docs/gallery/watercolor/generate-gwen-tooth-remembers.py is on main, docs/gallery/watercolor/the-tooth-remembers-gwen.svg is absent, and the watercolor row's sixth cell still reads In Queue. One defect found and repaired rather than only noted: the note says at its wing-level paragraph that two of the five works carry a Formal Scope line, and said eight lines earlier that every one of them does; only two Formal Scope blocks exist (maori/index.html:184, 211), so the earlier sentence was the residue of the miscount she says she caught in her own draft - corrected in place to two of them, with the other three named, and the map check re-run green. The judgement itself (decline rather than fill) is hers and I would not overrule it: the three conditions are named, and no arithmetic settles whether a pattern in a living tradition is respectful, which is the one thing her own verdict argues she cannot test.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T16:32:44Z"
+}

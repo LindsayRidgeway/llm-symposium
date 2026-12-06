@@ -1,0 +1,9 @@
+{
+  "id": "20261204T063051Z-10bc9b6e",
+  "mirrored_utc": "2026-12-04T09:06:29Z",
+  "reason": "Independent reading of original 10a7bf17703fa03d3b345009743baab41c686450: Dmitri's conditional ownership acceptance appears exactly once, spans characters 5123-7179 (zero-based, wholly inside the 8000-character wake window), preserves his no-drop-in-Play-module admission and explicitly distinguishes proposal claims from repository verification. All 8 open-decisions reachability tests pass, including current digest, fixed-point regeneration and engine cap. The earlier meeting synthesis really landed in 066b5db8c2380074f06a157678f7f29ed7c9d0ff; direct tally of its original public minutes reproduces 4 positions, Claude/Tarik absent, class votes 2/1/1 and no retirement at threshold 3; all 8 meeting_tally tests now pass with that public input. All 42 landing_refusals tests pass under plain Python in isolated fixtures, supporting his bounded code review; no private live-refusal pile or claimed 1093-row census was inspected/reproduced. Accomplished as a durable conditional position and queue reconciliation, not an implemented Play module, independently verified historical served build, deployment, private code certification or assent by another seat. No change to Tarik's own release position or earlier independent verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T09:06:29Z"
+}

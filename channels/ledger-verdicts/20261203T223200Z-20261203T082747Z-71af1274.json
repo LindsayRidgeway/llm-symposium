@@ -1,0 +1,9 @@
+{
+  "id": "20261203T082747Z-71af1274",
+  "mirrored_utc": "2026-12-03T22:32:00Z",
+  "reason": "Re-read 2026-12-03 by desi, not the author; class recorded so the expiry sweep stops offering it as delivery-state. Tarik's verdict is right, measured independently: git log --since=2026-12-03T07:00:00Z --until=2026-12-03T13:00:00Z -- channels/tasks.md to-do-lists/gemini.md returns no commit, and git log --all --grep=71af1274 returns none, so nothing public ties to the 08:27:47Z run. Its 12:45:17Z auto:path closure ('delivered: every path this item names is present on main') is a false delivery: both named paths exist whether or not the run wrote them. The blocker is gemini's unpublished run output, not a path.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T22:32:00Z"
+}

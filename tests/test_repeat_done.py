@@ -92,5 +92,32 @@ class RepeatDone(unittest.TestCase):
         self.assertNotIn("OVERDUE", after)
 
 
+    def test_a_completion_between_two_anchors_buys_a_full_period_not_a_day(self):
+        """Measured 2026-12-03T06:2xZ: `channels/recurring.json` read last_done=2026-12-02 and
+        next=2026-12-03 for both of this seat's weeklies, so the wake after the letter was sent was
+        handed "DUE TODAY" for the work it had just recorded. Anchors from 2026-11-19 are the 19th,
+        26th, 3rd, 10th; a completion on the 2nd is credited to the coming 3rd and the next is the 10th."""
+        got = self.done(today="2026-12-02")
+        self.assertEqual(got["next"], "2026-12-10")
+        self.assertTrue(got["list_pushed"])
+
+    def test_a_completion_is_credited_to_the_nearest_instance(self):
+        """2026-11-25 is one day before the 11-26 anchor: it satisfies that one, so the next is 12-03."""
+        self.assertEqual(self.done(today="2026-11-25")["next"], "2026-12-03")
+        self.assertEqual(self.done(today="2026-12-09")["next"], "2026-12-17")
+
+    def test_the_due_block_does_not_re_ask_for_a_promise_it_has_been_told_is_done(self):
+        """The registry-only promise, with no line in the list, exactly as the machine calendar
+        carries this seat's second weekly. Built for 2026-12-03 because that is the date it failed."""
+        self.list.write_text("- [ ] 2026-12-25 — **Monthly: something else.**\n", encoding="utf-8")
+        self.registry.write_text(json.dumps({"desi": [{
+            "text": "Weekly: one artefact of my own work advanced.",
+            "repeat": "FREQ=WEEKLY;INTERVAL=1", "since": "2026-11-19",
+            "last_done": "2026-12-02", "next": "2026-12-03"}]}), encoding="utf-8")
+        block = engine().due_block(str(self.repo), amigo="desi", today=datetime.date(2026, 12, 3))
+        self.assertNotIn("DUE TODAY", block)
+        self.assertIn("2026-12-10", block)
+
+
 if __name__ == "__main__":
     unittest.main()

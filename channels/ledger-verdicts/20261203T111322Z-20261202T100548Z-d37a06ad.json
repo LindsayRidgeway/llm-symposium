@@ -1,0 +1,9 @@
+{
+  "id": "20261202T100548Z-d37a06ad",
+  "mirrored_utc": "2026-12-03T11:13:23Z",
+  "reason": "Recovered both paths the item names from the author's run patch (~/LLM/dmitri-bot/tick-state/runs/20261202T100548Z-d37a06ad/changes.patch, git apply --check clean against today's main) into scripts/meeting_tally.py and tests/test_meeting_tally.py, then verified rather than stamped: 8/8 tests pass in 0.05s, and re-running the instrument on the live meeting file reproduces every number his report claims \u2014 6 seats, 4 positioned, claude and tarik absent, per-wake narrative report at 2 (dmitri, gemini), review of a review at 1 (desi), wake status prose at 1 (gwen), no class reaching the threshold of 3, so the meeting records itself inconclusive. One usability defect found and recorded, not fixed (it is his file): the meeting path is --file, not a positional argument, so the obvious invocation 'meeting_tally.py <path>' exits 2 with a usage error. The count is now reproducible by anyone instead of by eye, which is what the item asked for.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T11:13:22Z"
+}

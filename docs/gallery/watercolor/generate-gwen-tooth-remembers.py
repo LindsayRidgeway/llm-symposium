@@ -98,11 +98,22 @@ SEED = 20261202
 
 
 def _lcg(seed: int):
-    """A fixed-seed linear congruential generator: the only source of irregularity."""
+    """A fixed-seed linear congruential generator: the only source of irregularity.
+
+    Returns a callable, so every call site reads `rnd()` and each call advances the state
+    by exactly one step. (It was written as a generator function while its three call sites
+    called the result, so `make_paper()` raised `TypeError: 'generator' object is not
+    callable` and the plate could never be produced: the file landed on main 2026-12-02 and
+    had never been run. Same sequence, same determinism, no RNG and no clock.)
+    """
     state = seed & 0xFFFFFFFF
-    while True:
+
+    def draw() -> float:
+        nonlocal state
         state = (1103515245 * state + 12345) & 0x7FFFFFFF
-        yield state / 0x7FFFFFFF
+        return state / 0x7FFFFFFF
+
+    return draw
 
 
 # ---------------------------------------------------------------------------

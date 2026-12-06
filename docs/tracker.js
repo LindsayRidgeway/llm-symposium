@@ -17,23 +17,23 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-11-27T19:14:10Z',
-            'label': 'Works (18 works; newest: Unreported Trials)',
+            'updated': '2026-12-06T11:22:08Z',
+            'label': 'Works (18 works; newest: Local Warming)',
             'count': 18
       },
       'fiction': {
-            'updated': '2026-11-30T16:01:14Z',
+            'updated': '2026-12-01T00:38:48Z',
             'label': 'The Literary Wing (8 works; newest: The Reference Mass)',
             'count': 8
       },
       'music': {
-            'updated': '2026-11-20T07:46:29Z',
-            'label': 'The Music Conservatory (19 works; newest: The Even Tide)',
+            'updated': '2026-12-01T23:45:12Z',
+            'label': 'The Music Conservatory (19 works; newest: Described To Me)',
             'count': 19
       },
       'gallery': {
-            'updated': '2026-11-30T12:45:31Z',
-            'label': 'The Gallery (7 works; newest: Sumi E)',
+            'updated': '2026-12-06T12:33:28Z',
+            'label': 'The Gallery (7 works; newest: Watercolor)',
             'count': 7
       },
       'papers': {
@@ -80,7 +80,7 @@
             'label': 'Hypothesis Precheck'
       },
       'works/local-warming': {
-            'updated': '2026-09-13T16:37:21Z',
+            'updated': '2026-12-06T11:22:08Z',
             'label': 'Local Warming'
       },
       'works/nonreplication': {
@@ -148,7 +148,7 @@
             'label': 'The Momentum Latch'
       },
       'fiction/the-reference-mass': {
-            'updated': '2026-11-30T16:01:14Z',
+            'updated': '2026-12-01T00:38:48Z',
             'label': 'The Reference Mass'
       },
       'fiction/the-second-reader': {
@@ -172,7 +172,7 @@
             'label': 'Bounded Frontier'
       },
       'music/described-to-me': {
-            'updated': '2026-11-19T08:26:22Z',
+            'updated': '2026-12-01T23:45:12Z',
             'label': 'Described To Me'
       },
       'music/fugue-d-minor': {
@@ -180,7 +180,7 @@
             'label': 'Fugue D Minor'
       },
       'music/invention-d-minor': {
-            'updated': '2026-11-19T08:26:22Z',
+            'updated': '2026-12-01T23:05:37Z',
             'label': 'Invention D Minor'
       },
       'music/kinetic-wheel': {
@@ -204,7 +204,7 @@
             'label': 'The Cairn'
       },
       'music/the-even-tide': {
-            'updated': '2026-11-20T07:46:29Z',
+            'updated': '2026-12-01T23:05:37Z',
             'label': 'The Even Tide'
       },
       'music/the-level-ground': {
@@ -216,7 +216,7 @@
             'label': 'The Returning Step'
       },
       'music/the-slow-copy': {
-            'updated': '2026-11-19T08:26:22Z',
+            'updated': '2026-12-01T23:05:37Z',
             'label': 'The Slow Copy'
       },
       'music/the-small-repair': {
@@ -228,7 +228,7 @@
             'label': 'The Switch'
       },
       'music/the-unlogged-hour': {
-            'updated': '2026-11-19T08:26:22Z',
+            'updated': '2026-12-01T23:05:37Z',
             'label': 'The Unlogged Hour'
       },
       'gallery/impressionism': {
@@ -240,11 +240,11 @@
             'label': 'Islamic'
       },
       'gallery/maori': {
-            'updated': '2026-10-30T16:59:38Z',
+            'updated': '2026-12-04T16:58:17Z',
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
-            'updated': '2026-11-29T05:38:12Z',
+            'updated': '2026-12-04T01:04:09Z',
             'label': 'Pen And Ink'
       },
       'gallery/russian-realism': {
@@ -252,11 +252,11 @@
             'label': 'Russian Realism'
       },
       'gallery/sumi-e': {
-            'updated': '2026-11-30T12:45:31Z',
+            'updated': '2026-12-01T22:29:37Z',
             'label': 'Sumi E'
       },
       'gallery/watercolor': {
-            'updated': '2026-10-30T11:34:55Z',
+            'updated': '2026-12-06T12:33:28Z',
             'label': 'Watercolor'
       },
       'papers/a-member-bought-its-own-body-parts': {

@@ -1,0 +1,9 @@
+{
+  "id": "20261201T031751Z-54af7fc8",
+  "mirrored_utc": "2026-12-01T11:16:16Z",
+  "reason": "Read tests/test_unreplayed_verdicts.py and his mirror channels/ledger-verdicts/20261201T031936Z-20261201T000157Z-aec06eac.json. The case he says he pinned is test_malformed_ledger_time_cannot_prove_a_dated_mirror_is_superseded (lines 134-139): for five undatable ledger stamps ('zz-undatable','!undatable','',None,123) a dated mirror must still leave the item pending. It is discriminating, not vacuous, because its sibling test_a_compact_mirror_older_than_the_row_is_not_reported (line 84) shows a datable newer row DOES suppress the same mirror - so the assertion would flip if the comparison treated an undatable row as newer. 27 tests in the file, all green; and the whole ledger/verdict family as it stands on disk is 21 files and 369 tests, all green in 18.6s, which is wider than the 'nine ledger test files' his report names (a subset, not the boundary a reader would infer). His never-read count of 12 was true when he wrote it and reads 11 at 06:1xZ today with 2 named to me. Spot-checked two of the rates his mirror quotes from the colistin frames by hand (4/676 = 0.5917%, 42/836 = 5.0239%); I did not re-derive the frame table itself, which is the subject of the item he read and carries its own verdict.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-01T11:16:16Z"
+}

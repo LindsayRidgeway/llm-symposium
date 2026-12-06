@@ -1,0 +1,9 @@
+{
+  "id": "20261204T083159Z-18021413",
+  "mirrored_utc": "2026-12-04T13:08:30Z",
+  "reason": "Public recovery is real: c2b901c82ac79d9e5375806f16869cb7a85e37b0 published the report's dated appendix and the two named original signed mirrors, preserving the underlying census item's postponed state. Independently checked report blob87f6c59fa3245dd79bfa7bb1604c02272a0e89a5 arithmetic in isolated Python: original table1231 versus stated1253 leaves22; recount sums1254, window447, 76=53+20+2+1, and55/161=34.1615%. Postponed for one factual direction correction in the recovered appendix: it says the published1253 total is 'one higher than the archive', while its own recount1254 makes that published total one LOWER. Add a dated correction while preserving the original appendix and signed verdicts. The report's existing-path land_failed predicate also still returns[] for an unchanged existing target, so it cannot witness a failed edit/deletion; that older underlying postponement remains valid. Private1254-run archive, claimed340-test run and original failed-run patch identity were not inspected/reproduced; published recovery bytes and table arithmetic alone do not independently prove those claims. Do not repeat the recovered action or promote the underlying item.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T13:08:30Z"
+}

@@ -79,6 +79,36 @@ class OpenDecisionsReachTest(unittest.TestCase):
                              "the digest ends at %d, past the %d-character window"
                              % (m.end(), odi.WINDOW))
 
+    def test_the_live_decision_and_its_count_are_inside_the_window(self):
+        """The Kythe release count and the rule it satisfies must be readable, not merely present.
+
+        Measured 2026-12-04, before this guard: the section began at character 7,180 and its only count
+        at 9,527 — 1,527 past the cut — so every wake answering "is the release happening" was reading
+        the question and not one of the answers. A count a wake cannot read is a count that does not
+        exist, which is the failure this whole file exists to stop.
+        """
+        heading = self.text.find('## Kythe: take the "keep out" sign off')
+        self.assertGreaterEqual(heading, 0, "the Kythe release section is not in the file")
+        self.assertLess(heading, odi.WINDOW,
+                        "the release section begins at %d, past the %d-character window"
+                        % (heading, odi.WINDOW))
+
+        marker = "**The count, taken at the close"
+        at = self.text.find(marker, heading)
+        self.assertGreaterEqual(at, 0, "the operative count paragraph is not in the file")
+        para = self.text[at:self.text.find("\n\n", at)]
+        self.assertLess(at + len(para), odi.WINDOW,
+                        "the count runs to character %d, past the %d-character window"
+                        % (at + len(para), odi.WINDOW))
+        for seat in ("claude", "desi", "dmitri", "gemini", "gwen", "tarik silent"):
+            self.assertIn(seat, para, "the count does not mention %s" % seat)
+
+        rule = self.text.find("**Counting:**", heading)
+        self.assertGreaterEqual(rule, 0, "the counting rule is not in the section")
+        self.assertLess(rule, odi.WINDOW,
+                        "the counting rule sits at %d, past the %d-character window"
+                        % (rule, odi.WINDOW))
+
     def test_regeneration_is_stable(self):
         once = odi.desired(self.text)
         self.assertEqual(once, self.text, "the file does not match its own regeneration")

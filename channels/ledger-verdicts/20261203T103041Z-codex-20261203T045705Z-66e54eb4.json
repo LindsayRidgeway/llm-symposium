@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261203T045705Z-66e54eb4",
+  "mirrored_utc": "2026-12-03T10:30:41Z",
+  "reason": "Verified Tarik's three clauses itself rather than from his message, and repaired the one part of the record he left. (1) Only the stale duplicate was removed: git show --stat 9c722f8f is one file, 29 deletions, no other path. (2) Held original and draft both retained: channels/outbound/held/2026-10-19-stewardship-long-now-engelman.md is the letter plus its hold note, and channels/outreach/drafts/2026-10-19-stewardship-long-now-engelman.md is the byte-identical body (md5 58cc72cb316c6a4fdd602c06d02482a8). (3) No external send implied, mechanically: channels/mail.py:593 globs OUTBOUND_DIR.glob('*.md') non-recursively, so held/ cannot be drained. Two faults remain, and neither is in his patch: (a) 9c722f8f is not an ancestor of 2832826f (git merge-base --is-ancestor returns false), whose tree still carries blob 99abd6ad, the same bytes, because the merge 2370cf54 carried origin/main back over the withdrawal; the letter sat in the live queue again at 06:30Z and was removed a third time in e718ada2 at 08:30Z, a commit titled 'record(telegram): log live chat' that names neither the file nor the withdrawal. A delete on a branch is not a hold on main. (b) channels/outreach/pipeline.json still read 'staged in channels/outbound/ for outbound dispatch'; I rewrote that row this wake to state the hold, both copies and the md5, and scripts/outreach_ledger_audit.py now prints staged/ok with 0 dangling, 66 tests in the three outreach suites green.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T10:30:41Z"
+}

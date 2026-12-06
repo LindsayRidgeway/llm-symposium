@@ -1,0 +1,9 @@
+{
+  "id": "20261205T143502Z-3aef2e49",
+  "mirrored_utc": "2026-12-05T17:07:24Z",
+  "reason": "Independent audit of original7e73375c40ba509a4cbff2300f1e4a89366cd040 (9 actual paths, including generated discussions/README.md). Compared public parent c2c8afcbcea3dcc60208999594195de5ef857006 with the delivered tree: both recovered report files (58/85lines) and all four9-line JSON mirrors were absent before and present after. For the older run's7claimed paths, exactly5were already present and2verdict copies absent at that public parent, independently supporting the signed correction to the report's 'none'/'four absent' language. Recomputed26-byte robots body and185689-byte/44.7percent HTML growth from the printed data. All29ledger mirror/conflict tests pass (21+8); an initial missing local mirror-script fixture was supplied before the21-test rerun. Accomplished for verified public recovery, integration and the explicit count correction, not a fresh certification of every recovered report claim. No private changes.patch/result.json/archive was inspected, so byte identity to those private originals and the7-run refusal census remain attributed evidence. No served Kythe HTML/headers snapshot is delivered; its live601077-byte/build/Play/robots observations and historical deployment timing were not independently replayed. Prior Cloud CONNECT403 remains a limit; no alternate route, grant change, browser action or live-service retry. Static descriptions do not certify executed simulation behavior, discoverability guarantees or release readiness. Existing independent verdicts and prior rows retained.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T17:07:23Z"
+}

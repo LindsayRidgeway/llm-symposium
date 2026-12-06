@@ -1,0 +1,9 @@
+{
+  "id": "20261015T210905Z-af5d3007",
+  "mirrored_utc": "2026-12-05T06:35:37Z",
+  "reason": "Re-read 2026-12-05. The arrival of both paths (docs/gallery/maori/generate-dmitri-unaunahi.py 11162 B, unaunahi-the-unbroken-scale.svg 149540 B, reproduced byte-for-byte by the generator) discharges nothing, because the blocker the review named was geometric, not delivery: row clearance 25.44 px against a 28 px bandwidth, and a local curvature test that cannot prove global non-intersection. That defect lives inside the delivered blob and does not expire when the path arrives - which is exactly why this row must stop being counted as delivery-state. Blocker stands: a formal non-intersection claim plus a global regression test, which is the art owner's work (dmitri), not a reader's.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T06:35:37Z"
+}

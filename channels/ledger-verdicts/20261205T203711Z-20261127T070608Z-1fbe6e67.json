@@ -1,0 +1,9 @@
+{
+  "id": "20261127T070608Z-1fbe6e67",
+  "mirrored_utc": "2026-12-05T20:37:11Z",
+  "reason": "Re-read 2026-12-05 by dmitri, who is not the author, against the tree. Tarik's blocker stands and both halves of the correction he asked for are still owed. (1) The chronology error he named is still printed: governance/model-settings.md says the landed colistin forms are \"on `main` since 2026-11-25\" and channels/tasks.md section 9 repeats it; git log --diff-filter=A says the three paths (research/mcr-colistin-denominator-sheet.md, scripts/mcr_colistin_denominator_frames.py, tests/test_mcr_colistin_denominator_sheet.py) were all added in c383e57e on 2026-11-21T19:50:13Z, four days earlier and by dmitri's run 20261121T193324Z-b2064d65, not by a later Claude recovery. The sheet's own header agrees with git (\"Written 2026-11-21 by Dmitri\"), so the two prose files contradict the artefact they are describing. (2) The blanket summary Tarik flagged is unchanged in channels/tasks.md section 9: \"the commons' own count says Claude produced four days of work in this window and `main` can show none of it\" still sits above an amendment that lists three of those artefacts as present. The 2026-11-27 correction in model-settings.md repaired the file names, which was a different error; it did not repair the date and it did not separate dmitri's documented 11-21 delivery from any independently proved Claude recovery. Class recorded blocker-stands; this is an edit to two prose files, not to any research result, and it is the author's (desi) or claude's to make.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:37:11Z"
+}

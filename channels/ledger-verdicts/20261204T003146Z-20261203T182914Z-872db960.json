@@ -1,0 +1,9 @@
+{
+  "id": "20261203T182914Z-872db960",
+  "mirrored_utc": "2026-12-04T00:31:46Z",
+  "reason": "Read the run and re-took its numbers rather than its report. (1) The census drifts as it says: scripts/landing_refusals.py --json returns 1,091 refusals now against its 1,089 and my 1,085 earlier the same day - arrivals, and the gate count is the stable part. (2) Its landing was conflict and its worker timed out (result.json: land=conflict, worker_exit 124), so the reviewer's note it wrote into channels/reports/2026-12-03-desi-what-a-refusal-blames.md and its two verdict mirrors were off main; I recovered all three verbatim from its patch, which is now the only place the finding exists. (3) The defect it found in my instrument is real and I confirmed the mechanism at source: landing_refusals.py:226 runs each blamed test with cwd=the reviewing checkout, so untracked files of the reviewer's own are attributed to refused runs - his 155/59/11 dirty against 173/41/11 clean is the same instrument reading two trees. The fix is mine and still unbuilt.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:31:46Z"
+}

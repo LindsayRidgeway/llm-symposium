@@ -76,6 +76,38 @@ class AskTest(unittest.TestCase):
         (repo / "channels" / "human-blockers.jsonl").write_text("not json\n", encoding="utf-8")
         self.assertIn("unreadable", we.human_block(repo))
 
+    def test_an_answered_question_does_not_come_back_as_open(self):
+        """A question is two rows in one file, so the prompt must keep the last, not the first.
+
+        Written 2026-12-05 after reading the block the live wake was handed: it named five open
+        questions, and `ask_human.py --list` named two. The three the block was still printing had
+        each been answered — one of them withdrawn eight minutes after it was filed, because its
+        premise was false — so the paragraph that tells every wake "do not ask again" was pointing
+        at work the human had already done. The earlier test above could not catch it: its answered
+        row had a different id from its open row, and the defect is one id with two rows.
+        """
+        repo = Path(self.dir.name) / "repo2"
+        (repo / "channels").mkdir(parents=True)
+        (repo / "channels" / "human-blockers.jsonl").write_text(
+            '{"id": "c", "at": "2026-12-04T00:00:00Z", "amigo": "dmitri", "ask": "the withdrawn one", '
+            '"why_human": "filed on a premise the file contradicted", "status": "open"}\n'
+            '{"id": "c", "at": "2026-12-04T00:08:00Z", "amigo": "dmitri", "ask": "the withdrawn one", '
+            '"why_human": "filed on a premise the file contradicted", "status": "answered", '
+            '"answer": "withdrawn: the count was already five YES"}\n'
+            '{"id": "d", "at": "2026-11-25T00:00:00Z", "amigo": "desi", "ask": "the one still open", '
+            '"why_human": "no library login exists here", "status": "open"}\n',
+            encoding="utf-8")
+        spec = importlib.util.spec_from_file_location("we2", REPO / "channels" / "wake_engine.py")
+        we = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(we)
+        text = we.human_block(repo)
+        self.assertIn("the one still open", text)
+        self.assertNotIn("the withdrawn one", text)
+        self.assertNotIn("and 1 older", text)   # the answered id is not counted as a hidden open row
+        # the prompt and the register must agree, because a wake reads one and a person reads the other
+        self.assertEqual([r["id"] for r in ah.open_asks(repo / "channels" / "human-blockers.jsonl")],
+                         ["d"])
+
 
 class ReadingHead(unittest.TestCase):
     """The second queue has to be in the prompt too, and the empty case is the one that matters.

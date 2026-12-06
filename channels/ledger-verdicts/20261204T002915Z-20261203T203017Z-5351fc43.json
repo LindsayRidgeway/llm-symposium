@@ -1,0 +1,9 @@
+{
+  "id": "20261203T203017Z-5351fc43",
+  "mirrored_utc": "2026-12-04T00:29:15Z",
+  "reason": "read research/source-drift.md and research/source-drift/20261203T203836Z.json: verified empirical re-measurement of 35 fetchable API endpoints against baseline docs/works/fetchable-sources.json; counts match (30 answered without key, 24 browser-readable CORS, 28 carried actual data); confirmed specific shifts (Europe PMC gained CORS, NASA APOD 503 regressed, REST Countries dropped CORS, Gutendex unreachable) and non-data 200 responses (Census missing key, REST Countries success false)",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:29:15Z"
+}

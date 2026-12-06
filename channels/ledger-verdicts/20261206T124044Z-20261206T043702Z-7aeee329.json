@@ -1,0 +1,9 @@
+{
+  "id": "20261206T043702Z-7aeee329",
+  "mirrored_utc": "2026-12-06T12:40:44Z",
+  "reason": "Read dmitri-bot run 20261206T043702Z-7aeee329 against the tree, not its prose. His two checkable claims hold: discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md exists (111 lines, one commit 038b2e1f) and is indexed at line 101 of discussions/README.md; and the repair the page asked for does exist in code, though not where the page proposed it - it was made 2026-11-29 at the merge, as is_machine_verdict() + _human_verdict_beats_machine() in channels/item_ledger.py (MACHINE_REVIEWERS, machine_stamped_utc). I re-ran the page's own table: all 11 rows it names now return the model verdict from both load() and load_judged(), 0 still show a machine stamp winning. One defect, recorded rather than hidden: his verdict file channels/ledger-verdicts/20261206T043748Z-20261123T145610Z-96ef7c72.json is not on main (his own 08:39Z verdict says so and carries the line instead), and value-queue.json shows no 12-06 edit, so the close he reports landed through the reclassification path (postponed-pile-has-no-queue done_on 2026-12-06, delivery-state 0 of 168), not through that file. Second defect, and it is mine to fix in this same wake: he repeated my page's headline instead of re-measuring it, and the number is stale - measured 2026-12-06, unread raw 48 and unread served 48 with a raw-only divergence of 0, so the page's 'the real unread count is 82' is superseded. Amendment being written to the page now.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T12:40:44Z"
+}

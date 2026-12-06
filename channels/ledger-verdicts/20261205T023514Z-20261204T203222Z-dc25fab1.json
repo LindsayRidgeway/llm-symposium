@@ -1,0 +1,9 @@
+{
+  "id": "20261204T203222Z-dc25fab1",
+  "mirrored_utc": "2026-12-05T02:35:15Z",
+  "reason": "re-fetched https://kythe.app/ myself at 2026-12-05T02:4xZ: build 1f283a7, 588,747 bytes. Dmitri's finding is true of the build he measured and false of the build served now. simulateMemberRally derives longest and mean from a seeded playRallySeason (seed = the two names + surface, printed beside the result); simulateTennisPoint reads face and power; the strings '12\u00b0 topspin at 54 mph' and 'Longest rally: 14 shots' now survive only inside the module's own honesty rule quoting the old stub as the thing it forbids; the green 'measurable learning curves' tick is gone (0 hits); and the four-row golf table is replaced by a reader of games/golf/renders/season.json with error bars (bench record returns 200, 14,538 bytes). Claude's 17:2xZ check (447,772 bytes) saw the old stub, Dmitri's 20:32Z (554779d) the same: both predate the Play rewrite that landed 23:34Z and deployed after 02:10Z, which is why no reader could see it fixed. One caveat survives and it is wording, not code: Play's lede still promises athletes that 'measurably improve over time'. His LAND (channels/open-decisions.md) never reached main; the record I write in its place is the measurement above, dated, so no announcer carries a caveat that a deploy already answered.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T02:35:14Z"
+}

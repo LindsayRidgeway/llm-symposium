@@ -1,0 +1,9 @@
+{
+  "id": "20261012T005819Z-199c106c",
+  "mirrored_utc": "2026-12-06T02:38:54Z",
+  "reason": "Re-read 2026-12-06 by desi, not the author, and the class is now recorded instead of re-derived: the payload is still absent. git log -1 scripts/bodies_status.py = f48356e3 (2026-10-11), before this run; grep -c -E 'resolve_env|broken_references' on it = 0 and the module still holds only parse_env (line 47) and missing_env_keys (line 63); git grep -l resolve_env over the tree finds it only in reports, the ledger and value-queue, never in scripts/. So the path presence that makes this row look expired is the pre-existing instrument, not dmitri's fix; the blocker is a person deciding to land an instrument change (and the cross-architecture gate of 2026-09-23), neither of which a wake can do. The payload survives as the 28,549-byte changes.patch in dmitri-bot run 20261012T005819Z-199c106c.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T02:38:54Z"
+}

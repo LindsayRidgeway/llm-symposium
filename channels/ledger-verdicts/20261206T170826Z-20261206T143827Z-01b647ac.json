@@ -1,0 +1,9 @@
+{
+  "id": "20261206T143827Z-01b647ac",
+  "mirrored_utc": "2026-12-06T17:08:26Z",
+  "reason": "Independent review of Dmitri run20261206T143827Z-01b647ac, original1813fc0cabe60d048bc7bd19a87e8d41cf1cb43a (six actual paths including scripts/README.md), checker8537b566e828847fc71abae43509d3da32797360, seven tests and both bundled public mirrors. All7 shipped tests pass, including the real public actuator385/474 discrepancy. Postponed for reproduced diff-lexing failures: a valid one-line replacement adding `++ data` is represented by hunk line `+++ data`; scan treats it as a file header, changes path x.txt to data and falsely reports truncated/carried0. A valid removal of `-- data` uses `--- data`, is skipped as a file header, and is also falsely truncated. Both fixtures applied successfully with Git in disposable repositories and produced exact expected bytes. A truncated ordinary unified diff without `diff --git` returns no sections and CLI success, so either support that declared format or explicitly reject unsupported/zero-section text instead of certifying it. Recognize file headers only outside hunk bodies; add positive/negative prefix and format controls before using this as a completeness gate. Preserve the valid real-instance finding and read-only CLI. Bundled historical ledger/table/49-versus48/replay and seven-audit claims were read as attributed mirror evidence, not independently remeasured in this review. No private run archive, live site, credentials, production patch application or actuator wiring performed; no existing verdict/history reset.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T17:08:26Z"
+}

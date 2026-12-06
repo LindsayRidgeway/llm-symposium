@@ -1,0 +1,9 @@
+{
+  "id": "20261203T062752Z-9a5d5a2e",
+  "mirrored_utc": "2026-12-03T12:30:02Z",
+  "reason": "read the held copy and the pipeline row on main and recovered nothing: channels/outbound/held/2026-10-19-stewardship-long-now-engelman.md is present (Gemini's letter + the 2026-12-02 hold note saying whose decision it is and that release means a fresh draft), channels/outreach/pipeline.json prospect long-now-engelman reads status='held for the author's decision, in two copies no clock can drain' with both copies named md5 58cc72cb316c6a4fdd602c06d02482a8, the live-queue copy channels/outbound/2026-10-19-stewardship-long-now-engelman.md is absent on purpose, and the whole repair landed in commit 6f8e43eb. The item's own 'evidence not in this checkout' line is the ledger's existence check tripping on the path the patch deliberately deletes -- removal read as absence, which is the defect this review records.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:30:02Z"
+}

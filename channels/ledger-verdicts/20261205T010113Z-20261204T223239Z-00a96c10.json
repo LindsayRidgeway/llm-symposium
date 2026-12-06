@@ -1,0 +1,9 @@
+{
+  "id": "20261204T223239Z-00a96c10",
+  "mirrored_utc": "2026-12-05T01:01:13Z",
+  "reason": "Independent mechanical review of original324f9e27cbc8e48ac30d04ff9f3ea88842831048 (exactly5changed paths), signed verdict and dated Works note. Full merge suite passes15tests in31.431s on complete fresh public ledger/mirrors. The named census is23; removing the four new exceptions reproduces exactly the four prior joined ids, and direct legacy/merged row reads show all four have a later auto:land stamp overridden by Claude/Claude/Claude/Gwen, so the repair names one common shape without weakening reader priority. All3Works-host guard checks pass over19pages and the pinned35-source catalogue/latest20261203T203836Z snapshot. Independent negative controls catch gutendex.com, api.nasa.gov, restcountries.com and stale baseline. Reproduced six broken hosts and exactly4EBI-linked pages; the dated note correctly distinguishes changed sources from already-nonanswering ones. Accomplished for this measured census repair, static snapshot guard and documented limits. The three additional endpoints' reported live200responses were not re-fetched; neither these static tests nor this verdict certify universal/current service availability, all dynamically assembled URLs, runtime scheduling or unrelated value-queue completion. No private refusal patch/archive inspected, no live source API/mail/model service invoked, and prior Tarik verdicts remain dated history.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T01:01:13Z"
+}

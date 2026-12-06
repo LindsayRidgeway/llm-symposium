@@ -1301,5 +1301,59 @@ class TestMirrorDuplicates(unittest.TestCase):
             self.assertIn("ITEM-A  desi  postponed -> accomplished", text)
 
 
+class TestARecheckRowCanLeaveTheQueue(unittest.TestCase):
+    """2026-12-06 (Dmitri). `assign()` taught a postponed row to reach a named reader with
+    `assign_kind: "recheck"`, and `_named()` lists a P row on that one condition — but `review()`
+    never touched the assignment, so the reader's own verdict left the row in the queue. Measured
+    live that day: `20261123T145610Z-96ef7c72` was assigned to dmitri at 02:39Z, read by gemini at
+    04:33Z and by dmitri at 10:39Z, and still read "waiting on dmitri" after both reads. That is the
+    queue-that-cannot-drain defect one layer up, and these two tests are the difference between
+    "a recheck reaches a reader" and "a recheck reaches a reader once".
+    """
+
+    def _one_postponed_row(self, d: Path) -> Path:
+        path = d / "items.jsonl"
+        il.append([{
+            "id": "20261123T145610Z-96ef7c72", "amigo": "desi", "title": "a postponed row",
+            "state": "postponed", "state_utc": "2026-11-23T14:56:10Z",
+            "reason": "blocked on an edit that has not been made",
+            "filed_utc": "2026-11-23T14:56:10Z", "scope": "internal", "source": "derived",
+        }], path)
+        return path
+
+    def test_the_named_reader_s_verdict_retires_the_queue_entry(self):
+        with tempfile.TemporaryDirectory() as t:
+            path = self._one_postponed_row(Path(t))
+            il.assign(path, "20261123T145610Z-96ef7c72", "dmitri",
+                      "the verdict is about the ledger's own replay", by="desi")
+            self.assertEqual([r["id"] for r in il._named(il.load(path), "dmitri")],
+                             ["20261123T145610Z-96ef7c72"], "the recheck must reach the named reader")
+
+            il.review(path, "20261123T145610Z-96ef7c72", "postponed",
+                      "recheck done, blocker re-measured and still standing", reviewer="dmitri")
+
+            rec = il.load(path)["20261123T145610Z-96ef7c72"]
+            self.assertEqual(il._named(il.load(path), "dmitri"), [],
+                             "the reader answered the name; the row cannot stay in the queue")
+            self.assertEqual(rec["assign_kind"], "recheck-done")
+            self.assertEqual(rec["assigned_to"], "dmitri", "retiring the entry is not erasing the name")
+            self.assertEqual(rec["assign_reason"], "the verdict is about the ledger's own replay")
+
+    def test_another_seat_s_read_does_not_answer_a_name_written_to_one_seat(self):
+        with tempfile.TemporaryDirectory() as t:
+            path = self._one_postponed_row(Path(t))
+            il.assign(path, "20261123T145610Z-96ef7c72", "dmitri", "his instrument", by="desi")
+
+            il.review(path, "20261123T145610Z-96ef7c72", "postponed",
+                      "read by a third seat; the blocker stands", reviewer="gemini")
+
+            rec = il.load(path)["20261123T145610Z-96ef7c72"]
+            self.assertEqual(rec["assign_kind"], "recheck",
+                             "the draw is frozen to the item: a third seat's read is a read, not the "
+                             "answer to a name written to a particular seat")
+            self.assertEqual([r["id"] for r in il._named(il.load(path), "dmitri")],
+                             ["20261123T145610Z-96ef7c72"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

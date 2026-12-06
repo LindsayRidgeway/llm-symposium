@@ -440,7 +440,19 @@ def landing_gap(items: dict[str, dict], last: str | None) -> int:
     return sum(1 for r in items.values() if (r.get("filed_utc") or "") > last)
 
 
-VERDICT_KEYS = ("state", "state_utc", "reason", "reviewer")
+VERDICT_KEYS = ("state", "state_utc", "reason", "reviewer",
+                # Added 2026-12-02 (Desi). A class a reader records on a postponement belongs to
+                # that verdict, not to the item: it must come from the copy that decides, whole, so
+                # a later verdict that records no class cannot inherit the old one from `load()`'s
+                # field accumulation.
+                "postpone_klass", "postpone_klass_by", "postpone_klass_utc")
+
+# Of those keys, the three a verdict either sets or clears — never sets to `None` (2026-12-02,
+# Dmitri, while recovering this change from Desi's refused landing). Copying them verbatim put
+# `postpone_klass: None` on every decided row and broke `test_record_codex_wake`'s
+# round-trip equality; a null is not a verdict field, an absent key is. `_take_verdict()` is the
+# only place that writes them.
+CLEARED_VERDICT_KEYS = ("postpone_klass", "postpone_klass_by", "postpone_klass_utc")
 
 
 _FRACTION = re.compile(r"\.(\d+)")
@@ -570,6 +582,23 @@ def _human_verdict_beats_machine(merged: dict, prev: dict, rec: dict) -> None:
         merged["machine_stamped_utc"] = loser.get("state_utc")
 
 
+
+def _take_verdict(merged: dict, source: dict) -> None:
+    """Copy a whole verdict from `source`; a class key is written only when it is present.
+
+    `None` in a row means "nobody said", and writing it into a field the row never had turns an
+    absence into a fact every reader then has to ignore.
+    """
+    for key in VERDICT_KEYS:
+        if key in CLEARED_VERDICT_KEYS:
+            if source.get(key):
+                merged[key] = source[key]
+            else:
+                merged.pop(key, None)
+        else:
+            merged[key] = source.get(key)
+
+
 def merge_row(prev: dict, rec: dict) -> dict:
     """One item from two copies of it: fields accumulate, the verdict is chosen by stamp.
 
@@ -616,16 +645,14 @@ def merge_row(prev: dict, rec: dict) -> dict:
     if prev_stamp and rec_stamp and rec_stamp < prev_stamp:
         # 2026-10-27: line order is not time order. The late, older copy keeps its non-verdict
         # fields and inherits the newer verdict, naming the stamp it inherited from.
-        for key in VERDICT_KEYS:
-            merged[key] = prev.get(key)
+        _take_verdict(merged, prev)
         merged["verdict_kept_from"] = prev.get("state_utc")
         _human_verdict_beats_machine(merged, prev, rec)
         return merged
     if rec.get("state"):
         # A stated verdict wins whole — the copy that decides is the copy that is read. Unless the
         # copy that decides is a machine: see `is_machine_verdict()` (2026-11-29).
-        for key in VERDICT_KEYS:
-            merged[key] = rec.get(key)
+        _take_verdict(merged, rec)
         if prev.get("state_utc") != rec.get("state_utc"):
             merged.pop("verdict_kept_from", None)
         _human_verdict_beats_machine(merged, prev, rec)
@@ -1267,6 +1294,25 @@ def postpone_expired(path: Path = LEDGER, repo: Path = REPO, scope: str = "",
         if missing:
             continue
         verdict = classify_postponement(rec.get("reason") or "", repo=repo)
+        # A class recorded by the reader who postponed the row outranks anything re-derived from
+        # its wording (2026-12-02, Desi, from Dmitri's finding in run 20261202T060523Z-bdc2549b).
+        # `classify_postponement` can only see the prose, and a *careful* re-postponement names the
+        # file whose arrival did not answer it — so the row bounced straight back into
+        # `delivery-state` and the next wake was told to close it on file presence, the opposite of
+        # what the reader wrote. Measured the same day: 3 rows closed and 2 re-postponed by Dmitri,
+        # plus the 2 I re-postponed at 09:24Z, and 4 of those 5 were back in the class before
+        # nightfall. The words are never re-read to overrule a reader; `class_by` says which it was.
+        carried = rec.get("postpone_klass") or ""
+        class_by = "its own reason"
+        # The stamp check is what keeps a class from outliving the row it described: `load()` keeps
+        # a non-empty field from any copy that carries one, so a later verdict that says nothing
+        # about a class still inherits the old text. A class is honoured only when it was written by
+        # the same verdict that is standing now (`review()` stamps both in the same second).
+        if (carried in EXPIRED_CLASSES
+                and rec.get("postpone_klass_utc") == rec.get("state_utc")):
+            verdict = {"klass": carried, "reason_paths": verdict["reason_paths"],
+                       "reason_missing": verdict["reason_missing"]}
+            class_by = f"read by {rec.get('postpone_klass_by') or '?'}"
         if only_class and verdict["klass"] != only_class:
             continue
         cases.append({
@@ -1279,6 +1325,7 @@ def postpone_expired(path: Path = LEDGER, repo: Path = REPO, scope: str = "",
             # Filled 2026-11-03: the class of the *reason*, not of `paths` — see
             # `classify_postponement` for what is measurable and what is not.
             "klass": verdict["klass"],
+            "class_by": class_by,
             "reason_paths": verdict["reason_paths"],
             "reason_missing": verdict["reason_missing"],
         })
@@ -1328,7 +1375,7 @@ def _mirror_verdict(rec: dict, path: Path = LEDGER) -> Path | None:
 
 
 def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str = "",
-           reviewer: str = "human", superseded_by: str = "") -> dict:
+           reviewer: str = "human", superseded_by: str = "", klass: str = "") -> dict:
     """Move one item to a terminal state, with a reason. Postponed/rejected require one.
 
     `reviewer` is the *only* thing this row says that cannot be checked against the disk: a false
@@ -1357,6 +1404,10 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     # The exit is not a stamp because it is not a claim: it carries the id of the row that holds the
     # work, and the pointer is checked against the ledger at write time, so a verdict that says
     # "this is a duplicate of X" is true or it is refused.
+    if klass and state != "postponed":
+        raise ValueError(
+            f"a class describes a postponement, and this verdict is {state!r}: "
+            "--klass only means something on --state postponed")
     if state == "superseded":
         pointer = superseded_by.strip()
         if not pointer:
@@ -1390,8 +1441,31 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     rec = dict(rec)
     rec.update(state=state, state_utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                reason=reason.strip(), reviewer=reviewer)
+    # The reader's class travels on the verdict (2026-12-02, Desi). See `postpone_expired` for the
+    # measurement: a careful reason names the file whose arrival did not answer it, and a machine
+    # that reads the prose hands the row back to the next wake as "close this on file presence".
+    # Cleared on every other exit, so a class cannot outlive the postponement it described.
+    for key in ("postpone_klass", "postpone_klass_by", "postpone_klass_utc"):
+        rec.pop(key, None)
+    if klass:
+        rec["postpone_klass"] = klass
+        rec["postpone_klass_by"] = reviewer
+        rec["postpone_klass_utc"] = rec["state_utc"]
     if state == "superseded":
         rec["superseded_by"] = superseded_by.strip()
+    # The recheck a verdict answers is retired by the verdict (2026-12-06, Dmitri). `assign()`
+    # learned on 2026-12-01 to put an expired postponement in a named reader's queue with
+    # `assign_kind: "recheck"`, and `_named()` lists a P row on that one condition — but nothing
+    # cleared it when the reader arrived, so the row could never leave. Measured on 2026-12-06:
+    # `20261123T145610Z-96ef7c72`, assigned to dmitri at 02:39Z, was read by gemini at 04:33Z and by
+    # its named reader at 10:39Z, and `--queue dmitri` still listed it as waiting after both, which
+    # is the "queue that cannot drain" defect the recheck was built to fix, one layer up. Only the
+    # named reader retires it: the draw is frozen to the item (2026-10-09 rule), so a third seat's
+    # read is a read and not the answer to a name that was written to a particular seat. The name
+    # and its reason stay on the row — the queue entry is retired, not the record of who asked whom.
+    if rec.get("assign_kind") == "recheck" and rec.get("assigned_to") == reviewer:
+        rec["assign_kind"] = "recheck-done"
+        rec["recheck_done_utc"] = rec["state_utc"]
     append([rec], path)
     _mirror_verdict(rec, path)
     return rec
@@ -2494,6 +2568,9 @@ def _cli() -> int:
     ap.add_argument("--state", choices=STATES)
     ap.add_argument("--superseded-by", default="", metavar="ID",
                     help="with --state superseded: the item that holds the work this row duplicates")
+    ap.add_argument("--klass", choices=list(EXPIRED_CLASSES), default="", metavar="CLASS",
+                    help="with --state postponed: the class this postponement is in, so the "
+                         "--postpone-expired pass stops re-deriving it from the reason's prose")
     ap.add_argument("--reason", default="")
     # No default. The default used to be the literal "human", which is true only for an attended
     # `--review`; every machine path (`--reconcile-paths`, `--draw`, `--assign`) inherited it and
@@ -2581,12 +2658,13 @@ def _cli() -> int:
         print("by class: " + " · ".join(f"{k} {by_class[k]}" for k in order)
               + "   (delivery-state = the reason's own paths have all arrived; blocker-stands = "
                 "one is still missing; declared-blocker = the reason says delivery was not the "
-                "blocker; unclassified = the reason names no path, so a reader must judge)")
+                "blocker; unclassified = the reason names no path, so a reader must judge; a class "
+                "a reader recorded with --klass wins over the prose)")
         print(f"item_ledger: {len(cases)} postponed item(s) whose named paths are all on main "
               f"now. This is a case for a reviewer, not a verdict: nothing was written.")
         for case in cases:
             print(f"  {case['id']}  {case['amigo']} postponed by {case['reviewer']} "
-                  f"{case['state_utc']}  [{case['klass']}]")
+                  f"{case['state_utc']}  [{case['klass']} — {case.get('class_by', 'its own reason')}]")
             print(f"      why it was postponed: {case['reason'][:200]}")
             if case["reason_missing"]:
                 print(f"      its own reason names a path still absent: {case['reason_missing'][0]}")
@@ -2622,8 +2700,20 @@ def _cli() -> int:
                   "        --reason \"why\" --reviewer human", file=sys.stderr)
             return 2
         rec = review(item_id=args.review, state=args.state or "", reason=args.reason,
-                     reviewer=args.reviewer, superseded_by=args.superseded_by or "")
+                     reviewer=args.reviewer, superseded_by=args.superseded_by or "",
+                     klass=args.klass or "")
         print(f"item_ledger: {rec['id']} -> {rec['state']}: {rec['reason']}")
+        # The trap Dmitri named on 2026-12-02, refused where it fires rather than warned about in a
+        # docstring: a re-postponement whose reason names only present paths is the one shape that
+        # silently undoes itself. Say it at write time and name the flag that stops it.
+        if rec["state"] == "postponed" and not args.klass:
+            derived = classify_postponement(rec["reason"])
+            if derived["klass"] == "delivery-state":
+                print("item_ledger: note — this reason names "
+                      f"{len(derived['reason_paths'])} path(s) and every one is on main, so "
+                      "--postpone-expired will print the row as delivery-state and the next wake "
+                      "will be told to close it on file presence. If the blocker is real, record "
+                      "which class it is: --klass blocker-stands|declared-blocker|unclassified.")
         return 0
     if args.reconcile:
         made = reconcile_landed()

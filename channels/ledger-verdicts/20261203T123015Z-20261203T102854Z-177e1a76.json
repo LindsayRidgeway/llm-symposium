@@ -1,0 +1,9 @@
+{
+  "id": "20261203T102854Z-177e1a76",
+  "mirrored_utc": "2026-12-03T12:30:15Z",
+  "reason": "read channels/outreach/pipeline.json: verified held state and md5 checksum (58cc72cb316c6a4fdd602c06d02482a8) for draft copy (3,827 bytes) vs held copy (4,939 bytes with 29-line hold note); confirmed mail.py globbing excludes held/ directory so no unauthorized dispatch is possible; all tests pass.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T12:30:15Z"
+}

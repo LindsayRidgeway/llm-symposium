@@ -299,6 +299,58 @@ class ACutOffRoundIsResumableTest(unittest.TestCase):
         self.assertEqual(ledger.read_text(), before, "one scored forecast stays one")
 
 
+class TheForecastBanIsPerRoundTest(unittest.TestCase):
+    """Agenda item 36, 2026-12-06. The refusal used to be keyed on (member, check) alone, so the
+    three shipped checks capped every member at three scored rounds for ever — the opposite of the
+    "calibration across many rounds" the file offers. The rule is now one number per member per
+    check per ROUND; the round is supplied by the harness and never inferred from the clock."""
+
+    def _ledger(self):
+        return Path(tempfile.mkdtemp()) / "forecasts.jsonl"
+
+    def test_the_same_member_may_forecast_the_same_check_in_a_later_round(self):
+        ledger = self._ledger()
+        first = fr.record(ledger, "a", FIRST, 3, round_id="2026-autumn")
+        second = fr.record(ledger, "a", FIRST, 3, round_id="2026-winter")
+        self.assertEqual(first["round"], "2026-autumn")
+        self.assertEqual(second["round"], "2026-winter")
+        self.assertIn("2 round(s)", fr.calibration(ledger))
+
+    def test_a_second_forecast_inside_one_round_is_still_refused(self):
+        ledger = self._ledger()
+        fr.record(ledger, "a", FIRST, 3, round_id="2026-autumn")
+        before = ledger.read_text()
+        with self.assertRaises(SystemExit):
+            fr.record(ledger, "a", FIRST, 999, round_id="2026-autumn")
+        self.assertEqual(ledger.read_text(), before, "a refused re-forecast must not touch the ledger")
+
+    def test_a_stub_in_one_round_does_not_block_or_mask_another_round(self):
+        ledger = self._ledger()
+        root = _root_with(FIRST, 5)
+        fr.record(ledger, "a", FIRST, 5, root=root, round_id="2026-autumn")
+        first_line = ledger.read_text().splitlines()[0]
+        ledger.write_text(first_line + "\n")          # the scoring append never happened
+        self.assertIn("1 unscored stub(s) pending", fr.calibration(ledger))
+        # a later round may be forecast from scratch, against its own stub
+        row = fr.record(ledger, "a", FIRST, 5, root=root, round_id="2026-winter")
+        self.assertEqual(row["verdict"], "EXACT")
+        self.assertEqual(len([x for x in ledger.read_text().splitlines() if x.strip()]), 3,
+                         "round two writes its own stub and score; round one's stub is kept")
+        text = fr.calibration(ledger)
+        self.assertIn("1 round(s)", text)
+        self.assertIn("1 unscored stub(s) pending", text,
+                      "a scored round must not hide an earlier round's unfinished stub")
+
+    def test_a_row_without_a_round_key_is_the_default_round(self):
+        ledger = self._ledger()
+        legacy = {"at_utc": "2026-11-01T00:00:00Z", "member": "a", "check": FIRST,
+                  "forecast": "3", "actual": 3, "verdict": "EXACT"}
+        ledger.write_text(json.dumps(legacy) + "\n")
+        with self.assertRaises(SystemExit):
+            fr.record(ledger, "a", FIRST, 3)
+        self.assertIn("1 round(s)", fr.calibration(ledger))
+
+
 class CliTest(unittest.TestCase):
     def test_ask_prints_the_question_and_exits_zero(self):
         self.assertEqual(fr.main(["--check", FIRST, "--ask"]), 0)

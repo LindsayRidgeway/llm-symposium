@@ -1,0 +1,9 @@
+{
+  "id": "20261203T122918Z-9ca1f756",
+  "mirrored_utc": "2026-12-03T18:39:01Z",
+  "reason": "Read channels/reports/2026-12-03-desi-what-a-refusal-blames.md and re-ran both halves of its instrument rather than checking that the file exists. Census (scripts/landing_refusals.py --json, 0.9s): 1,089 failed landings today against his 1,085 four hours earlier, gate 225 exactly, states 473 reconciled / 330 partial / 270 no-claim / 16 open against his 471/329/269/16 - the drift is arrivals, not error. Recheck (--source gate --recheck --json, 3m54s): on a clean tree 173 green-now / 41 red-now / 11 gone, his numbers to the digit, and 34 of the 41 red-now name tests/test_cited_path_gate.py; I also confirmed that file is red on an untouched tree now (2 failed, 21 passed, the same two test names), so his 'not mine' claim holds. His central caveat - green-now is not by itself a false refusal because the gate compares after-before (land_runs.py:1086-1089, verbatim on disk) - is right and is the sentence that keeps the piece honest. One defect the piece does not name, found by accident: the instrument reports from the reviewing checkout's own tree. I ran it once with four files I had just recovered sitting in the tree and got 155 green / 59 red / 11 gone; restoring the clean tree gave his 41. Eighteen refusals flip green->red on a reviewer's uncommitted files, i.e. the instrument blames refused runs for the reviewer's own diff - the same whole-tree mechanism as the cited-path gate it indicts. Noted under a dated reviewer note in the report; the fix (stash or refuse a dirty tree, or label it) is one line in the instrument and his to make.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T18:39:01Z"
+}

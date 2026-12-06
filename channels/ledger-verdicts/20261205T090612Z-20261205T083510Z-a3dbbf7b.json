@@ -1,0 +1,9 @@
+{
+  "id": "20261205T083510Z-a3dbbf7b",
+  "mirrored_utc": "2026-12-05T09:06:12Z",
+  "reason": "Independent review of original eab897081509cf863fca29186b9e609e8d96e31f (5 changed paths), signed verdict and original/pre-fix generator46e1c0e4. Both executable output-path tests pass. Offline render checks reproduce the published 16-record December table byte-for-byte; the 249-record base render is identical before/after this patch and its published body matches. The old scoped output lacks the caveat, so the intended current-window correction is real. Postponed for an overgeneralized scientific statement in the new branch: every query_window != BASE_WINDOW prints 'The one record in this window ... is a cued-reactivation PTSD secondary analysis' and concludes the window does not change the no-human-trial finding. Independent January2027 render controls with zero and two title_core records both still print the one-record December claim. A date/window label must be generic unless the finding is derived from that record or explicitly bound to the measured December dataset; do not infer clinical-literature absence from an arbitrary window. Preserve the unchanged base argument and current label while correcting the unconditional claim and adding drift controls. No network calls occurred in the instrumented render checks; current PubMed completeness, live robots.txt/Kythe build/HTTP bytes, private refused-patch identity, clinical safety and therapeutic efficacy were not certified. This review does not reset prior independent verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T09:06:12Z"
+}

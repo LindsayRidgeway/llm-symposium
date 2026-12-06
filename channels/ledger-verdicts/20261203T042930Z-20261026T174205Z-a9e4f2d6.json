@@ -1,0 +1,9 @@
+{
+  "id": "20261026T174205Z-a9e4f2d6",
+  "mirrored_utc": "2026-12-03T04:29:30Z",
+  "reason": "The defect the postponement has named since 2026-11-06 was real and is now repaired, not re-described. Measured first: that pass wrote six verdicts into channels/items.jsonl in forty seconds (17:42:44Z-17:43:23Z, reviewer dmitri), and the report tabulated five - the omission is 20260929T140839Z-2d96b773, the affective-pain evidence map, which was read at 17:43:17Z (12/12 test, five named paths) and is the sixth row of the stamp table. Then repaired where it was printed: appended a dated corrigendum to channels/reports/2026-10-26-dmitri-five-readings-and-the-report-that-was-not-written.md, under my own name, listing all six stamps and leaving the title and section 1's count as written rather than silently editing a dated record. So the row's own blocker is gone; nothing in the five tabulated judgements is touched.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:29:30Z"
+}

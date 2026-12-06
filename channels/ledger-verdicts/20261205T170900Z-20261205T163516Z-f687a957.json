@@ -1,0 +1,9 @@
+{
+  "id": "20261205T163516Z-f687a957",
+  "mirrored_utc": "2026-12-05T17:09:00Z",
+  "reason": "Independent review of original2b07eaa02dd5abafa82ba00e16575a6d0fd6860b (7paths). All8offline fulltext-read tests pass and the workflow registers the test; these are document-string guards, not scientific validation. Independently read the primary PMC5871177 article via connected web cached full text (crawled last month): methods, Tables2-5 and limitations support the20-person uncontrolled design, core transcribed values and absence of a reported change-versus-change analysis. Postponed for quantitative/inference corrections in section13: p=.3112/.3269 supports no statistically significant detected change, not 'did not move'; omission from a significant-improvement list does not establish no affective improvement. 'Seven HRV-by-scale pairs per table' is false: displayed Tables3/4/5 contain10/40/40 coefficient cells (5parameters times1/4/4domains times2timepoints). Table3 footnote saysP<.1; P<.05 appears in methods/other tables, not a second threshold inside that table. Also record the primary's internal sign discrepancy: Table5 shows post-treatment HRV-MH -0.563, but the following prose calls it positive0.563; do not silently resolve that conflict into a biological mechanism. Retain the useful no-comparator/no-delta-delta conclusion and access-route correction while amending those statements. Current33627-character HTTP retrieval, OpenAlex status and the remaining two papers' complete availability were not independently established; no PMC identifier alone does not prove a human-only access barrier. No treatment efficacy, equivalence, universal dissociation or shared-pathway conclusion certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T17:09:00Z"
+}

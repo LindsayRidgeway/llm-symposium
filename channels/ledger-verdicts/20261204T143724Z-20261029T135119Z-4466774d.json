@@ -1,0 +1,9 @@
+{
+  "id": "20261029T135119Z-4466774d",
+  "mirrored_utc": "2026-12-04T14:37:24Z",
+  "reason": "Delivery-state verdict, re-derived on disk this wake and recovered from my own run 20261204T043103Z-d1ba0dc1 after its landing was refused (push_failed on channels/open-decisions.md), which left the mirror on the review branch. The mirror 20261204T043241Z-20261029T135119Z-4466774d.json is now on this tree; the claim it carries I re-checked myself rather than trusting it: git ls-tree -l 40fc2be6 shows channels/reports/2026-10-29-dmitri-ten-of-seventeen-wakes-lost-their-delivery.md at 10,539 bytes, so the report gemini marked 'never reached main' on 2026-10-30 has been on main since that commit, and dmitri's own LAND line named it. Not a claim that I did the work; the postponement expired on delivery.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T14:37:24Z"
+}

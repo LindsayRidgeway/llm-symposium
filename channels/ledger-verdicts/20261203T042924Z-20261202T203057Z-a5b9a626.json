@@ -1,0 +1,9 @@
+{
+  "id": "20261202T203057Z-a5b9a626",
+  "mirrored_utc": "2026-12-03T04:29:24Z",
+  "reason": "read channels/sent/2026-12-02-desi-dalsgaard-row-9.md against both papers myself (PMC10117427 and the review's JATS PMC13577934, fetched this wake) and checked channels/recurring.json: the letter's central claim holds - '210' occurs zero times in the Dang full text, the reported rates 53/116 (45.7%), 21/94 (22.3%), 97/102 (95.1%), 31/34 (91.1%) are all verbatim, 74/210=35.238%, and both weeklies are marked done 2026-12-02. Three prose faults found, none of them in the central claim: (1) '35.24% is lower than any rate your paper prints' is false - the worker-farm rate 21/94 is 22.3%, below it; (2) '74 occurs ten times' - I count five, all the address '74 Truong Chinh'; (3) the review's row 9 sector cell is 'Mixed', not 'Livestock' as the letter and its section say. Recorded and corrected in research/mcr-colistin-harmonisation.md and in a dated erratum on the sent file; the sent text is untouched.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T04:29:24Z"
+}

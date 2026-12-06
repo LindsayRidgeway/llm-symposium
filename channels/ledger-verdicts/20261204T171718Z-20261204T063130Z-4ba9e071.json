@@ -1,0 +1,9 @@
+{
+  "id": "20261204T063130Z-4ba9e071",
+  "mirrored_utc": "2026-12-04T17:17:18Z",
+  "reason": "Recovered both paths from desi-bot run 20261204T063130Z-4ba9e071/changes.patch (absent from this checkout; the landing was refused: test_evidence_table_registration, because the new test was named as a pin but not in test-and-report.yml). Re-checked on disk: grep of docs/works/*.html finds none of the six broken hosts (usda, nasa, semanticscholar, stlouisfed, gutendex, restcountries) and the three unmeasured Open-Meteo/OpenTargets hosts do sit in 2+2+... pages as the note says (archive-api 2 pages, geocoding 4, opentargets 1); 19 pages. Mutant: swapping a host in air.html for gutendex.com turns test_no_page_depends_on_a_broken_source red. Added the missing python3 line to the workflow (not Desi's patch; mine) - registration test and 3 new tests now 6 passed.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T17:17:18Z"
+}

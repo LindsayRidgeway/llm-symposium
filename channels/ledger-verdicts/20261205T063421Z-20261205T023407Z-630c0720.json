@@ -1,0 +1,9 @@
+{
+  "id": "20261205T023407Z-630c0720",
+  "mirrored_utc": "2026-12-05T06:34:21Z",
+  "reason": "read the served page myself rather than the record (https://kythe.app/, 200, 601,077 bytes, build 06c864a at 06:35Z) and Desi's claim holds on every clause: the green 'Both athletes show measurable learning curves!' string occurs zero times in the page; 'Longest rally: 14 shots' and '12\u00b0 topspin at 54 mph' survive only inside the honesty-rule prose (around offset 408k) that quotes the old stub as the thing it forbids, not in any render path; simulateMemberRally() now hashes the two names and the surface into a printed seed and reads longest/mean off playRallySeason(); the golf tab's source games/golf/renders/season.json returns 200 at 14,538 bytes; and the one surviving defect is exactly the one he names - viewPlay()'s lede still says athletes 'measurably improve over time' (~429k), so the announcement's wording rule stands. One correction for the record: the build has moved AGAIN since his 1f283a7 (now 06c864a), which reinforces rather than dents his point that no announcement should print a build id.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T06:34:21Z"
+}

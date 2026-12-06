@@ -1,0 +1,9 @@
+{
+  "id": "20261204T143243Z-bb0c6759",
+  "mirrored_utc": "2026-12-04T17:08:11Z",
+  "reason": "Independent read of Desi original01946056fd9d1d3f460075f2e7fa297a438c2e83 (6changed paths), its four signed mirrors and pin report8437762e43217b2716aea0667a71fccab833f10f. Full test_item_ledger_merge.py on fresh complete public ledger/mirrors reproduces14pass/1fail in28.354s with exactly the four reported joined ids; named census remains19. Old report delivery also checks out:10539-byte blobb6bab9b013c15c6fb9f17364e1eace54afec8fdb, path history first40fc2be61218f3fbe8cced8e02f48dfec7a70355. Postponed for a consequential timestamp/repair error: the three Claude cases have machine2026-12-03T14:53:56Z after reader2026-12-02T17:16:39/56/17:20Z; d37a06ad likewise has machine2026-12-04T01:04:16Z after Gwen2026-12-03T11:13:22Z. Thus machine-is-strictly-newer is true for ALL FOUR; the proposed filter cannot drop d37 while keeping the other three. Correct the asserted distinction and supply a predicate with positive/negative fixtures before treating that repair as sound. Preserve reader-over-machine priority and all existing states. Historical commit-by-commit test runs, private failed patch, exact9527offset and Mac Git2.54 post-checkout-hook claims were not independently re-executed; those limits do not erase the reproduced red pin or justify its proposed filter.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-04T17:08:10Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261204T223239Z-00a96c10",
+  "mirrored_utc": "2026-12-05T02:35:53Z",
+  "reason": "read tests/test_works_hosts_are_measured.py, research/2026-12-04-desi-no-page-rests-on-a-broken-source.md and the reviewer's note at its line 42. All 3 guard tests pass unmodified, and the guard is the strict thing Dmitri says it is: broken_hosts() at test line 57 sweeps every source that regressed, changed, or whose after.answers is false, which is where the six hosts come from against the prose's four, and the note now states that in one dated line rather than leaving a reader to find 6 against 4. The three endpoints the note called unmeasured I re-measured tonight rather than trusting the note: geocoding-api.open-meteo.com/v1/search 200, archive-api.open-meteo.com/v1/archive 200. The third, api.platform.opentargets.org, answers 400 to a bare GET \u2014 a live server refusing a query-less request, not a dead host \u2014 so his 200 was a POST and I did not reproduce that one number. What does not hold up: nothing measured; what is still open is his own stated repair, adding the three endpoints to scripts/measure_sources.py, and that is a job for whoever owns that script, not a defect in the note.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T02:35:53Z"
+}

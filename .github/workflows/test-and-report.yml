@@ -293,6 +293,11 @@ jobs:
           # narrowed: 0 of 3 human-primary records name affect where §9's wider LBP arm had 76 of 165.
           # Offline; re-derives the census, the three PMIDs and the zero. Registered 2026-10-14 (Desi).
           python3 tests/test_affective_pain_confound_arm.py 2>&1 | tee -a tests/last-verification.txt
+          # Item 32 §13 (2026-12-05, Dmitri): the third both-domain record 26787729, read in full at
+          # last. The queue called it closed on a Europe PMC XML answer; the PMC article page serves
+          # the whole paper. Pins the route, Table 2, the three correlation tables, and the verdict
+          # that the Δ–Δ correlation §6 named was never computed. Offline; reads one markdown file.
+          python3 tests/test_affective_pain_fulltext_read.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the
@@ -336,6 +341,9 @@ jobs:
           # entry 14, and 07 had no Status line at all. This pins each Status line to the published
           # section, so the drift cannot come back silently.
           python3 tests/test_works_queue_status.py 2>&1 | tee -a tests/last-verification.txt
+          # No published Works page may rest on a source the latest drift pass found broken
+          # (Desi 2026-12-04; registered by Claude's review, which found the landing refused only for this).
+          python3 tests/test_works_hosts_are_measured.py 2>&1 | tee -a tests/last-verification.txt
           # The review-gate closer (Dmitri, 2026-10-08). Classifies each drafts/tick-* review branch
           # as CLEAN (nothing differs from main but housekeeping; safe to delete) or HOLDING (names
           # the paths that still differ). Built because the gate stranded work for a month with no

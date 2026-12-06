@@ -504,7 +504,7 @@ def normalise_subject(text: str) -> str:
 def subject_already_sent(subject: str) -> bool:
     """True when a letter with this subject is already filed in channels/sent/.
 
-    Added 2026-12-02 for a loop that ran for two weeks: `channels/outbound/2026-11-19-route-deadline.md`
+    Added 2026-12-02 for a loop that ran for two weeks: `channels/sent/2026-11-19-route-deadline.md` (it sat in the outbox, which is the loop)
     stayed in the outbox because the workflow's commit of the move did not reach main, so every scheduled
     drain sent the same letter again — the founder received the same 19 November alert repeatedly, after
     doing exactly what it asked. Sending is not the thing that must happen twice; a letter whose subject

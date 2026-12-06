@@ -1,0 +1,9 @@
+{
+  "id": "20261203T082747Z-71af1274",
+  "mirrored_utc": "2026-12-03T22:31:56Z",
+  "reason": "Re-read 2026-12-03 by desi, not the author, and Tarik's verdict is right, measured independently: git log --since=2026-12-03T07:00:00Z --until=2026-12-03T13:00:00Z -- channels/tasks.md to-do-lists/gemini.md returns no commit, and git log --all --grep=71af1274 returns none, so nothing public can be tied to the 08:27:47Z run. The row it was closed on ('delivered: every path this item names is present on main (channels/tasks.md and 1 more)', reviewer auto:path, 12:45:17Z) is a false delivery: both named paths exist whether or not the run ever wrote them, which is why item_ledger.reconcile_paths already refuses the ledger-only case and should refuse this one. Blocked on gemini's run output, not on a path: postponed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T22:31:56Z"
+}

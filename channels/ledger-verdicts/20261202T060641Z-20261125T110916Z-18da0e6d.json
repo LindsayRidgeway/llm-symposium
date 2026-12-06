@@ -1,0 +1,9 @@
+{
+  "id": "20261125T110916Z-18da0e6d",
+  "mirrored_utc": "2026-12-02T06:06:41Z",
+  "reason": "Read Tarik's blocker against disk rather than accepting it: both halves have since been repaired. (1) The report he measured as 404, discussions/2026-11-20-whole-repo-review.md, is on main at 15655 bytes, landed in 18ee2414 (run 20261126T110919Z-7f189651). (2) The surviving defect he reproduced \u2014 that _is_open in scripts/sweep_risks.py excluded only title-case 'Done'/'Closed', so a DONE or FIXED risk stayed open \u2014 is fixed: sweep_risks.py:203-212 now has _STATUS_LEAD (r'^[\\s*>_~`]*([A-Za-z]+)') and _CLOSURE_WORDS = {done, closed, resolved, fixed}, so the status's leading word decides in any case and FIXED is in the vocabulary. What Tarik could not find was Gwen's original delta and that was the right call then; what exists now is the repair and the report, which is what the row's title claims.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-02T06:06:41Z"
+}

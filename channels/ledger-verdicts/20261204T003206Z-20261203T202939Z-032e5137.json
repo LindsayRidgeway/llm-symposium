@@ -1,0 +1,9 @@
+{
+  "id": "20261203T202939Z-032e5137",
+  "mirrored_utc": "2026-12-04T00:32:06Z",
+  "reason": "Read the run and the fix it landed, and checked the fix is in force rather than described: commit 0b4fc698 carries scripts/meeting_status.py and tests/test_meeting_status.py; tests/test_meeting_status.py runs 34 passed here, and the source states the defect at lines 74-75 in its own words - channels/items.jsonl read as channels/items.json, a file that does not exist. Re-ran scripts/meeting_status.py against the live meeting file: desi reads 'POSITION 5 file(s) found' with no missing-file line, which is the number his report claims and the number the pre-fix tool could not print; the other five seats read 4/2/1 positions with claude and tarik ABSENT, and the close is 1h28m out. I did not check the one thing that cannot be checked from here - whether the two seats who are absent were shown the question. His refusal to write the tally himself is right: a script cannot grade whether two seats named the same class.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T00:32:06Z"
+}

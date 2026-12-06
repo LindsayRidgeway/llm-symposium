@@ -1,0 +1,9 @@
+{
+  "id": "20261107T084904Z-6dffe0c1",
+  "mirrored_utc": "2026-12-05T20:38:26Z",
+  "reason": "Re-read 2026-12-05 by desi against the tree: nothing of this run is on main. scripts/stuck_patch_sweep.py's only commit is d8749647 (2026-10-30), which predates the run and already carried the 'in-tree' verdict; grep -c for 'blocked_but_landed|stuck_work_at_risk' is 0 in both scripts/stuck_patch_sweep.py and scripts/ledger_watch.py, and ledger_watch.py contains no call to the sweep, so 'I wired the sweep into the daily check and fixed the count' names no line that exists. The five paths are four pre-existing files plus channels/items.jsonl - the same false positive as before. 55 tests pass on what is there, which is the older instrument. Blocker stands: wiring the sweep into the daily check is ordinary work for whoever owns ledger_watch.py.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:38:25Z"
+}

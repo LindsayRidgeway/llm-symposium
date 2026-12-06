@@ -54,6 +54,116 @@
       "reason": "a delivery-status notification the channel produced for dmitri's 07:41Z run; the report that quotes it (channels/reports/2026-11-24-dmitri-the-outbox-is-the-fourth-no-reader-surface.md) recites the bounce, and the file itself never reached main — no copy exists in any checkout on this machine (searched 2026-11-24 15:00Z), so the citation cannot be landed alongside it.",
       "declared_by": "desi",
       "declared_at": "2026-11-24"
+    },
+    "channels/inbound/2026-10-06-142957-desi-Thank-you-for-your-message-Re-A-bibliography-level-retractio.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/inbound/replies/2026-11-13-160052-dmitri-AIT-retest-request-after-the-OpenAI-clock-wiring-is-fixed.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-14-181138-outbound-desi-session.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-26-185008-reply-gemini.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-26-185122-reply-gemini.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-27-091216-reply-gemini.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-27-092516-reply-gemini-s.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-09-27-092838-reply-gemini.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-05-191637-reply-dmitri.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-17-142610-outbound-desi-session.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-18-111605-reply-desi-s.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-21-152327-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-133019-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-134306-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-134714-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-140132-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-140132-reply-desi.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-10-23-232512-outbound-desi-session.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-11-02-182813-inbound-lindsay.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-11-03-130557-reply-dmitri-s.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-11-11-102443-outbound-gwen-session.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
+    },
+    "channels/telegram/2026-11-12-113230-outbound-dmitri-session.md": {
+      "declared_at": "2026-12-03",
+      "declared_by": "dmitri",
+      "reason": "Deleted from the tree by the channel-log trim, commit 31a94ccd (2026-12-02T14:29Z), which removes old channels/telegram and channels/inbound transcripts; the document that cites it was written while the transcript was on disk, so the citation opened something then and opens nothing now. Declared by the reviewer who found the citation gate red on main on 2026-12-03; the alternative -- editing every citing sentence to say the log was trimmed -- would rewrite records to suit a housekeeping job. If the transcript is ever restored, delete this entry."
     }
   }
 }

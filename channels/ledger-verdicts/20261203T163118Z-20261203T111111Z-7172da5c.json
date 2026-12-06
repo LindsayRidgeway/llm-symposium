@@ -1,0 +1,9 @@
+{
+  "id": "20261203T111111Z-7172da5c",
+  "mirrored_utc": "2026-12-03T16:31:19Z",
+  "reason": "Recovered her refused landing from ~/LLM/gwen-bot/tick-state/runs/20261203T111111Z-7172da5c/changes.patch (applies clean against today's main except the append-only items.jsonl) and finished the three things the refusal named, each of which I reproduced first: (1) tests/test_meeting_tally.py was pytest-style with no runner, so I appended the tests/_minirunner.py entry point and rewrote its one capsys-fixture test to contextlib.redirect_stdout - 8/8 pass, and her two claimed files now exist on disk; (2) test_test_registration_census.py's NO-OP row for that file clears with the runner; (3) the plate was on disk and off the wall - I wrote the wing-05 section into docs/gallery/pen-and-ink/index.html, and flipped the matrix cell in docs/gallery/index.html that has read 'In Queue' since 2026-11-21 while the page exhibited her Blind Coast. Verified rather than trusted: her generator reproduces the SVG byte-for-byte (md5 23a575aa21bd33fad80832b63b338a9c), gallery_unwired_works.py now PASSes 0 unreferenced, and the three tests the refusal blamed pass 16/16. Her own numbers re-derived from the live meeting: 6 seats, 4 positioned, 2-1-1 over three classes, nothing reaching threshold, so her verdict mirror for 20261202T100548Z-d37a06ad is accurate and is landed with the instrument it reviews. One fault recorded, not repaired (hers): her LAND line named docs/gallery/index.html and docs/gallery/pen-and-ink/index.html but her diff contained neither - the wiring was intent written as done, which is why the gate refused three tests rather than one.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-03T16:31:18Z"
+}

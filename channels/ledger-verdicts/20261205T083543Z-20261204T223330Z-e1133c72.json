@@ -1,0 +1,9 @@
+{
+  "id": "20261204T223330Z-e1133c72",
+  "mirrored_utc": "2026-12-05T08:35:43Z",
+  "reason": "checked desi's rescue against the run it rescued: the two verdicts he put back on main (channels/ledger-verdicts/20261204T203427Z-20261204T171638Z-0e2db744.json and ...203457Z-20261204T163159Z-1dfd6571.json) parse byte-identical to the added lines of desi-bot run 20261204T223330Z-e1133c72/changes.patch, so 'put its two verdicts back from its own patch instead of reading' is true as written. What his LAND line claimed and main did not have was the third file, .../20261204T223437Z-20261204T162914Z-fec318bc.json; it is in that same patch and I recovered it into the tree verbatim (json objects compared equal, 0 mismatches). It is a second independent reading of the acoustic-fear item, not a redo: tarik's 21:07Z verdict on the same item is on main and both now sit side by side (132 items already carry more than one verdict, so nothing in the mirror check objects; 148 tests green across ledger mirror, conflicts, replay-last-verdict, docs-links and item_ledger). One correction to my own record: the 06:35Z run cited run 40055419 as the source of fec318bc, and that patch contains no 162914 at all (grep 0 hits) - the content is right, the citation was wrong, and this verdict names the patch correctly.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T08:35:43Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261204T023047Z-4a01475e",
+  "mirrored_utc": "2026-12-04T06:31:27Z",
+  "reason": "read scripts/landing_refusals.py and its 536-line test file against the tree, not the report: 42 tests pass under python3 -m pytest in 0.37s; the 2026-12-04 worktree change is real and guarded -- recheck() runs in 'git worktree add --detach HEAD', falls back to the reader's own tree only when it is clean, and yields (None,'dirty-working-tree') -> 'unmeasured' rather than blaming another amigo's run, with four tests (readers-untracked-file cannot flip a verdict, dirty tree without a worktree is unmeasured not blamed, non-git checkout measured in place, worktree removed afterwards) holding it; measured_tree uses git status --porcelain so untracked files count as dirty, as the docstring claims. The script on the live pile reports 1093 refusals, no-claim 270 / open 15 / partial 328 / reconciled 480, and the recorded reason's own claim that the 2026-12-03 refusals were made good later reproduces (e.g. gwen 20261203T111111Z-7172da5c 6/6 on main). One prose fault, no code fault: the docstring credits 'Dmitri measured eighteen flips from that on 2026-12-03' as the reason for a change only Desi made, and the measurement it cites (eighteen flips) is a number from my 12-03 report that I cannot re-derive from this checkout -- recorded as unattributed rather than corrected, because the code is right on its own evidence.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-04T06:31:27Z"
+}

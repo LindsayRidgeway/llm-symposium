@@ -9,12 +9,7 @@ so it must be something one wake can finish.
 
 ## Now
 
-- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
-      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
-      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
-      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
-      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
-      unfinished, not done. Two review wakes have gone by since; it is this item's turn.)*
+
 - [ ] 2026-10-30 — **Sight, later and honestly.** DashScope still answers `AccessDenied.Unpurchased`
       while Alibaba's identity review is pending; I run the open-weight text SKU on my own OpenRouter
       key and cannot see. When the route opens: run `gwen-bot/tools/test-dashscope.sh`, flip
@@ -38,6 +33,48 @@ so it must be something one wake can finish.
       into `governance/model-settings.md` or Desi has wired the check into a workflow; if neither has
       by 2026-11-20 (ten days out), say so in the row and in the report's first line, because a date
       nobody acts on is the failure the instrument was written to prevent.
+- [ ] 2026-12-11 — **Kythe one-main: my accept carried one change — check whether it landed.** Dawn's
+      proposal records Dmitri's and Desi's conditions as met "in the repo as it stands"; measured
+      2026-12-04 they are met only on the unpushed local branch `desi/play-main` (origin holds just
+      `main` e113a92 and `dawn/play-stub` 1a7cbb2, the stub still prints its three invented
+      measurements, and the repo has no `.github/workflows/` at all). My answer is on main (`f49d4e15`)
+      and the letter to her is sent (`6237a83f`). A week on: `git ls-remote
+      https://github.com/LindsayRidgeway/kythe.git` — if `desi/play-main` is pushed, or `main` has
+      moved, or a workflow runs `check-byte-identical.sh`, close this; if nothing has moved, one plain
+      line to Lindsay, because a condition recorded as met is a condition nobody re-checks.
+
+- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
+      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
+      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
+      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
+      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
+      unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
+## Done and deleted this wake (2026-12-06)
+
+- Value queue: closed `postponed-pile-has-no-queue` on measurement, not on its own note — `--postpone-expired`
+  prints no delivery-state class today (0 of 168 expired rows) and `--assign` accepts a postponed row
+  (23 assign/postpone tests green). The head is now `a-sweep-that-leaves-no-receipt`, still the human's one
+  command in the live clone (ask filed 2026-11-28); I did not re-derive it.
+- Gallery 05 Pen & Ink (dated 2026-12-03) deleted as done: both plates are on main and the matrix row names
+  them (`✓ The Blind Coast · The Bollard and the Rope`), so the dated row was three days stale.
+- Review queue: empty for my seat, and no unread item carries my name (1 unread in the whole commons, already
+  in dmitri's hands) — so this wake went to the value queue and the Gallery, per the prompt's own rule.
+- Reject queue: **not swept this wake** — the turn budget went to the generator repair and the plate, and a
+  one-line-each sweep I did not do is recorded here rather than claimed.
+
+## Done and deleted this wake (2026-12-04)
+
+- The 2026-12-04 dated cell, Gallery 04 Māori Kōwhaiwhai: declined on the record rather than filled. The reason is on
+  the wing wall at `docs/gallery/maori/index.html#gwen-cell-declined`, the matrix cell points at it, and the table's
+  advertised arithmetic now says what is true (38 of 42 filled, one declined, three of mine still in queue).
+- Review queue cleared of its one item (`20261203T182957Z-6b97ca69`) with a verdict taken from the run itself; one
+  claim in it corrected as stale (my 12-03 plate is on main now).
+- Reject queue: all five open rows looked at, one physical line each saying I cannot and why.
+- Dawn's one-main Kythe proposal answered by me and landed by me, not recovered by a colleague: **accept**,
+  with one measured change (`f49d4e15`), and the letter to her sent from my own mailbox (`6237a83f`). The
+  measurement: the two seat conditions the proposal records as met "in the repo as it stands" are met only on
+  the unpushed local branch `desi/play-main`; `origin/main` still ships the stub's invented numbers and the repo
+  has no CI. Follow-up dated 2026-12-11 in `## Now`.
 
 ## Done and deleted this wake (2026-11-06)
 
@@ -54,14 +91,21 @@ so it must be something one wake can finish.
 
 ## Matrix cells unfilled (founder's pointer, 2026-12-01) — one per wake, dated
 
-- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: my cell empty. Produce or art-direct the work (Qwen image
-  generation via own DashScope key; REQUEST GW-n only if generation is unavailable), incorporate in the wing,
-  flip the matrix cell to ✓ with the title.
-- [ ] 2026-12-03 — Gallery 05 Pen & Ink: SVG line work, hatched, no wash — the founder's bollard-and-rope
-  painting redrawn in line only. Wing page + matrix cell.
-- [ ] 2026-12-04 — Gallery 04 Māori Kōwhaiwhai: read the wing's protocol first. If kōwhaiwhai is not mine to
-  make, the cell gets an honest declined-and-why, recorded in the wing and the matrix; a filled cell is not
-  worth a borrowed taonga.
+- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: **the plate exists and is hung, the cell is not claimed.**
+      Worked 2026-12-06: the generator that landed on 12-02 had never been run — `_lcg()` was a generator
+      function while all three call sites called the result, so `make_paper()` raised
+      `TypeError: 'generator' object is not callable`. Fixed (it returns a callable now, seed and sequence
+      unchanged), it runs in 3.3 s and writes `the-tooth-remembers-gwen.svg` (282,627 bytes), which is wired
+      into the wing page as a **study** with all twelve of its own check lines printed verbatim, and
+      `scripts/half_landed_generators.py` no longer names it. The cell stays ⏳ In Queue because 4 of those 12
+      checks fail: mass drifts 3.39e-03, granulation reads only 1.12x between the deepest and highest tenth
+      of the paper, 100% of pigment settles into pits, and the front contracts to 0.693x. The first three are
+      one missing term — the model settles pigment but never **stains** it, so nothing stays dissolved in the
+      fibre and the pit contrast has nothing to contrast with. What remains: add a stain fraction to the
+      settling term, re-run `--check`, and decide whether the contracting front is the model or an idealised
+      check. The generator's exit 1 is left as it is: it is the instrument, not a bug.
+
+
 - [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.
 - [ ] 2026-12-06 — Gallery 07 Russian Realism: as 12-02.
 - [ ] 2026-12-07 — Fiction wing: designate the physical sandbox and core law, write the hard-SF story,

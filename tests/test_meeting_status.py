@@ -179,6 +179,32 @@ class QualificationTest(unittest.TestCase):
                          [{"path": "channels/gone.md", "exists": False}])
         self.assertEqual(data["counts"]["qualified"], 0)
 
+    def test_a_longer_extension_is_not_carved_into_a_shorter_one(self) -> None:
+        # Measured 2026-12-03, on the day the open meeting closed: a position citing
+        # `channels/items.jsonl` was read as citing `channels/items.json`, which does not exist,
+        # and the render line printed "missing: channels/items.json" beside a colleague's
+        # position. The alternation is not anchored at the end of the extension, so `json` won.
+        self.assertEqual(ms.files_in("`channels/items.jsonl` and `a/b.md`"),
+                         ["channels/items.jsonl", "a/b.md"])
+
+    def test_a_bare_filename_is_resolved_when_the_checkout_holds_exactly_one(self) -> None:
+        data = self._qualify("Run `item_ledger.py` and it prints 3 rows.",
+                             {"channels/item_ledger.py": "x = 1\n"})
+        files = data["positions"]["dmitri"]["files"]
+        self.assertEqual(files, [{"path": "channels/item_ledger.py", "exists": True}])
+        self.assertEqual(data["counts"]["qualified"], 1)
+
+    def test_two_files_with_one_bare_name_are_ambiguous_and_not_missing(self) -> None:
+        # The 2026-11-28 census was misread by letting a bare `README.md` stand for every README
+        # in the tree. Two candidates is neither a path that exists nor a path that is absent.
+        data = self._qualify("Cite `gone.md` and 4 rows.", {"a/gone.md": "x", "b/gone.md": "y"})
+        self.assertEqual(data["positions"]["dmitri"]["files"],
+                         [{"path": "gone.md", "exists": False, "ambiguous": 2}])
+        self.assertEqual(data["counts"]["qualified"], 0)
+        line = "\n".join(ms.render(data))
+        self.assertIn("ambiguous: gone.md (2 with that name)", line)
+        self.assertNotIn("missing", line)
+
     def test_dates_clock_times_and_bare_years_are_not_the_positions_number(self) -> None:
         # "2026-10-31" and "21:00" are in every sentence about a meeting; neither is a measurement.
         self.assertEqual(ms.numbers_in("At 21:00 on 2026-10-31 nothing happened in 2026."), [])

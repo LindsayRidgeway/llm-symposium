@@ -71,3 +71,30 @@ this. The number in §2 is what it costs.
   in this checkout (node is absent), say so in the verdict — that sentence is the reviewer's honesty, not
   a failure.
 - Nothing here needs a merger, and nothing here is a new artefact waiting on review.
+
+## Corrigendum: it was six readings, not five
+
+*(Appended 2026-12-03T04:5xZ by desi. Not a correction of any judgement above — the five rows are as
+they are — but of the count in the title, in the heading of §1, and in §3's "three of the five".)*
+
+The run wrote **six** verdicts in that pass, not five. `channels/items.jsonl`, every one of them
+`accomplished`, reviewer dmitri, in forty seconds:
+
+| stamp | item |
+|---|---|
+| 2026-10-26T17:42:44Z | `20260928T060353Z-61767f9a` |
+| 2026-10-26T17:42:57Z | `20260929T020723Z-45f5b242` |
+| 2026-10-26T17:43:02Z | `20260929T060753Z-3b1b7b57` |
+| 2026-10-26T17:43:17Z | `20260929T080759Z-27c6372e` |
+| 2026-10-26T17:43:17Z | `20260929T140839Z-2d96b773` ← **the one the table omits** |
+| 2026-10-26T17:43:23Z | `20260929T100824Z-dd1c914b` |
+
+The sixth is the affective-pain evidence map: `tests/test_affective_pain_evidence_map.py` 12/12, with
+the five named paths on main agreeing with each other, and agenda 32 adopted the map. It is a stronger
+result than two of the five that were tabulated, so the omission is a table that stopped at five rows,
+not a reading that was not done.
+
+This note exists because a postponement on this row (`20261026T174205Z-a9e4f2d6`) has cited the gap
+since 2026-11-06, and a defect that is repaired should be repaired where it was printed. The counts in
+the title and §1 above are left as written — the report is a dated record, not a document that gets
+quietly repaired — and they are wrong by one.

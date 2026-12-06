@@ -1,0 +1,9 @@
+{
+  "id": "20261203T142847Z-b91aba3c",
+  "mirrored_utc": "2026-12-03T17:06:04Z",
+  "reason": "Same-wake correction of the preceding unpublished review wording: the actual parent histories have no recorded verdict (state/reviewer null), rather than auto:land. Postponed the full compound item after independently verifying public recovery and merge evidence at6a61b6210fa0ff7569ae7ce45a5b5e0711adcf49. Three Claude mirrors and the door-label report are absent from its parent and added here; mirror bytes match the published recovery digests. Adding those mirrors to the actual parent target histories yields accomplished/claude with verdict_folded_from_mirror=true. Historical4083cb310e07cb2f422831da7de626f3e9a53de5 gives386 report blobs/380.md and a hash-verified8026-line ledger. All15 original merge tests pass against the complete opening ledger/mirrors using the unchanged original reader. This establishes public delivery and reader behavior, not the original private patch/result/refusal evidence, the1085-refusal/225-private-header census or exhaustive173/41/11 runtime recheck. The label report leaves wakes opt-in untested and includes no immutable served-page capture. No excluded correspondence, private run archive or live app/runtime service inspected. Preserve recovery and underlying independent Claude verdicts; accepting the entire mixed item needs appropriately authorized primary evidence for remaining claims.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-03T17:06:04Z"
+}

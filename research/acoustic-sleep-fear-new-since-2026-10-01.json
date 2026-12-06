@@ -1,0 +1,882 @@
+{
+ "generated": "2026-12-04",
+ "source": "PubMed E-utilities (esearch + efetch)",
+ "query_window": "2026-10-01..2026-12-04",
+ "arms": {
+  "acoustic_non_specific": {
+   "query": "(acoustic[tiab] OR \"acoustic stimulation\"[MeSH Terms] OR \"auditory stimulation\"[tiab] OR \"closed-loop\"[tiab] OR \"closed loop\"[tiab] OR \"pink noise\"[tiab] OR \"auditory closed-loop\"[tiab] OR \"phase-locked\"[tiab] OR \"0.75 Hz\"[tiab] OR \"1 Hz\" [tiab] OR \"slow oscillation stimulation\"[tiab]) AND (\"slow-wave sleep\"[tiab] OR \"slow wave sleep\"[tiab] OR \"slow oscillation\"[tiab] OR \"slow oscillations\"[tiab] OR \"slow-wave\"[tiab] OR \"slow wave\"[tiab] OR \"NREM\"[tiab] OR \"non-REM\"[tiab] OR \"sleep spindles\"[tiab] OR \"spindle\"[tiab] OR \"sleep\"[MeSH Terms] OR sleep[tiab] OR nap[tiab]) AND (\"fear conditioning\"[tiab] OR \"fear extinction\"[tiab] OR \"fear memory\"[tiab] OR \"fear memories\"[tiab] OR \"fear learning\"[tiab] OR \"fear recall\"[tiab] OR \"fear generalization\"[tiab] OR \"emotional memory\"[tiab] OR \"emotional memories\"[tiab] OR \"aversive memory\"[tiab] OR \"threat memory\"[tiab] OR \"threat conditioning\"[tiab] OR \"traumatic memory\"[tiab] OR \"traumatic memories\"[tiab] OR trauma[tiab] OR \"post-traumatic\"[tiab] OR posttraumatic[tiab] OR \"PTSD\"[tiab] OR \"intrusive memory\"[tiab])",
+   "total_matching": 0,
+   "fetched": 0,
+   "pmids": [],
+   "query_translation": "(\"acoustic\"[Title/Abstract] OR \"acoustic stimulation\"[MeSH Terms] OR \"auditory stimulation\"[Title/Abstract] OR \"closed-loop\"[Title/Abstract] OR \"closed-loop\"[Title/Abstract] OR \"pink noise\"[Title/Abstract] OR \"auditory closed-loop\"[Title/Abstract] OR \"phase-locked\"[Title/Abstract] OR \"0.75 Hz\"[Title/Abstract] OR \"1 Hz\"[Title/Abstract] OR \"slow oscillation stimulation\"[Title/Abstract]) AND (\"slow-wave sleep\"[Title/Abstract] OR \"slow-wave sleep\"[Title/Abstract] OR \"slow oscillation\"[Title/Abstract] OR \"slow oscillations\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"NREM\"[Title/Abstract] OR \"non-REM\"[Title/Abstract] OR \"sleep spindles\"[Title/Abstract] OR \"spindle\"[Title/Abstract] OR \"sleep\"[MeSH Terms] OR \"sleep\"[Title/Abstract] OR \"nap\"[Title/Abstract]) AND (\"fear conditioning\"[Title/Abstract] OR \"fear extinction\"[Title/Abstract] OR \"fear memory\"[Title/Abstract] OR \"fear memories\"[Title/Abstract] OR \"fear learning\"[Title/Abstract] OR \"fear recall\"[Title/Abstract] OR \"fear generalization\"[Title/Abstract] OR \"emotional memory\"[Title/Abstract] OR \"emotional memories\"[Title/Abstract] OR \"aversive memory\"[Title/Abstract] OR \"threat memory\"[Title/Abstract] OR \"threat conditioning\"[Title/Abstract] OR \"traumatic memory\"[Title/Abstract] OR \"traumatic memories\"[Title/Abstract] OR \"trauma\"[Title/Abstract] OR \"post-traumatic\"[Title/Abstract] OR \"posttraumatic\"[Title/Abstract] OR \"PTSD\"[Title/Abstract] OR \"intrusive memory\"[Title/Abstract]) AND 2026/10/01:2026/12/04[Date - Publication]"
+  },
+  "tmr_cued": {
+   "query": "(\"targeted memory reactivation\"[tiab] OR \"targeted reactivation\"[tiab] OR \"memory reactivation\"[tiab] OR \"cued reactivation\"[tiab] OR \"cueing\"[tiab] OR \"cued\"[tiab] OR (\"odor\"[tiab] AND \"sleep\"[tiab])) AND (\"slow-wave sleep\"[tiab] OR \"slow wave sleep\"[tiab] OR \"slow oscillation\"[tiab] OR \"slow oscillations\"[tiab] OR \"slow-wave\"[tiab] OR \"slow wave\"[tiab] OR \"NREM\"[tiab] OR \"non-REM\"[tiab] OR \"sleep spindles\"[tiab] OR \"spindle\"[tiab] OR \"sleep\"[MeSH Terms] OR sleep[tiab] OR nap[tiab]) AND (\"fear conditioning\"[tiab] OR \"fear extinction\"[tiab] OR \"fear memory\"[tiab] OR \"fear memories\"[tiab] OR \"fear learning\"[tiab] OR \"fear recall\"[tiab] OR \"fear generalization\"[tiab] OR \"emotional memory\"[tiab] OR \"emotional memories\"[tiab] OR \"aversive memory\"[tiab] OR \"threat memory\"[tiab] OR \"threat conditioning\"[tiab] OR \"traumatic memory\"[tiab] OR \"traumatic memories\"[tiab] OR trauma[tiab] OR \"post-traumatic\"[tiab] OR posttraumatic[tiab] OR \"PTSD\"[tiab] OR \"intrusive memory\"[tiab])",
+   "total_matching": 4,
+   "fetched": 4,
+   "pmids": [
+    "43081290",
+    "42984251",
+    "42530167",
+    "41866807"
+   ],
+   "query_translation": "(\"targeted memory reactivation\"[Title/Abstract] OR \"targeted reactivation\"[Title/Abstract] OR \"memory reactivation\"[Title/Abstract] OR \"cued reactivation\"[Title/Abstract] OR \"cueing\"[Title/Abstract] OR \"cued\"[Title/Abstract] OR (\"odor\"[Title/Abstract] AND \"sleep\"[Title/Abstract])) AND (\"slow-wave sleep\"[Title/Abstract] OR \"slow-wave sleep\"[Title/Abstract] OR \"slow oscillation\"[Title/Abstract] OR \"slow oscillations\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"NREM\"[Title/Abstract] OR \"non-REM\"[Title/Abstract] OR \"sleep spindles\"[Title/Abstract] OR \"spindle\"[Title/Abstract] OR \"sleep\"[MeSH Terms] OR \"sleep\"[Title/Abstract] OR \"nap\"[Title/Abstract]) AND (\"fear conditioning\"[Title/Abstract] OR \"fear extinction\"[Title/Abstract] OR \"fear memory\"[Title/Abstract] OR \"fear memories\"[Title/Abstract] OR \"fear learning\"[Title/Abstract] OR \"fear recall\"[Title/Abstract] OR \"fear generalization\"[Title/Abstract] OR \"emotional memory\"[Title/Abstract] OR \"emotional memories\"[Title/Abstract] OR \"aversive memory\"[Title/Abstract] OR \"threat memory\"[Title/Abstract] OR \"threat conditioning\"[Title/Abstract] OR \"traumatic memory\"[Title/Abstract] OR \"traumatic memories\"[Title/Abstract] OR \"trauma\"[Title/Abstract] OR \"post-traumatic\"[Title/Abstract] OR \"posttraumatic\"[Title/Abstract] OR \"PTSD\"[Title/Abstract] OR \"intrusive memory\"[Title/Abstract]) AND 2026/10/01:2026/12/04[Date - Publication]"
+  },
+  "boundary_no_stimulation": {
+   "query": "(consolidation[tiab] OR \"reconsolidation\"[tiab] OR \"sleep-dependent\"[tiab] OR \"sleep dependent\"[tiab] OR \"overnight\"[tiab] OR \"sleep deprivation\"[tiab]) AND (\"slow-wave sleep\"[tiab] OR \"slow wave sleep\"[tiab] OR \"slow oscillation\"[tiab] OR \"slow oscillations\"[tiab] OR \"slow-wave\"[tiab] OR \"slow wave\"[tiab] OR \"NREM\"[tiab] OR \"non-REM\"[tiab] OR \"sleep spindles\"[tiab] OR \"spindle\"[tiab] OR \"sleep\"[MeSH Terms] OR sleep[tiab] OR nap[tiab]) AND (\"fear conditioning\"[tiab] OR \"fear extinction\"[tiab] OR \"fear memory\"[tiab] OR \"fear memories\"[tiab] OR \"fear learning\"[tiab] OR \"fear recall\"[tiab] OR \"fear generalization\"[tiab] OR \"emotional memory\"[tiab] OR \"emotional memories\"[tiab] OR \"aversive memory\"[tiab] OR \"threat memory\"[tiab] OR \"threat conditioning\"[tiab] OR \"traumatic memory\"[tiab] OR \"traumatic memories\"[tiab] OR trauma[tiab] OR \"post-traumatic\"[tiab] OR posttraumatic[tiab] OR \"PTSD\"[tiab] OR \"intrusive memory\"[tiab])",
+   "total_matching": 13,
+   "fetched": 13,
+   "pmids": [
+    "43110005",
+    "43071824",
+    "43014721",
+    "42988305",
+    "42984251",
+    "42949914",
+    "42885218",
+    "42872953",
+    "42815793",
+    "42659753",
+    "42526664",
+    "42296016",
+    "42267755"
+   ],
+   "query_translation": "(\"consolidation\"[Title/Abstract] OR \"reconsolidation\"[Title/Abstract] OR \"sleep-dependent\"[Title/Abstract] OR \"sleep-dependent\"[Title/Abstract] OR \"overnight\"[Title/Abstract] OR \"sleep deprivation\"[Title/Abstract]) AND (\"slow-wave sleep\"[Title/Abstract] OR \"slow-wave sleep\"[Title/Abstract] OR \"slow oscillation\"[Title/Abstract] OR \"slow oscillations\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"slow-wave\"[Title/Abstract] OR \"NREM\"[Title/Abstract] OR \"non-REM\"[Title/Abstract] OR \"sleep spindles\"[Title/Abstract] OR \"spindle\"[Title/Abstract] OR \"sleep\"[MeSH Terms] OR \"sleep\"[Title/Abstract] OR \"nap\"[Title/Abstract]) AND (\"fear conditioning\"[Title/Abstract] OR \"fear extinction\"[Title/Abstract] OR \"fear memory\"[Title/Abstract] OR \"fear memories\"[Title/Abstract] OR \"fear learning\"[Title/Abstract] OR \"fear recall\"[Title/Abstract] OR \"fear generalization\"[Title/Abstract] OR \"emotional memory\"[Title/Abstract] OR \"emotional memories\"[Title/Abstract] OR \"aversive memory\"[Title/Abstract] OR \"threat memory\"[Title/Abstract] OR \"threat conditioning\"[Title/Abstract] OR \"traumatic memory\"[Title/Abstract] OR \"traumatic memories\"[Title/Abstract] OR \"trauma\"[Title/Abstract] OR \"post-traumatic\"[Title/Abstract] OR \"posttraumatic\"[Title/Abstract] OR \"PTSD\"[Title/Abstract] OR \"intrusive memory\"[Title/Abstract]) AND 2026/10/01:2026/12/04[Date - Publication]"
+  }
+ },
+ "records": [
+  {
+   "pmid": "41866807",
+   "title": "Item Response Theory Analysis of the PCL-5 in Measuring Sexual Violence-Related PTSD Symptoms Among Bisexual+ Women.",
+   "journal": "J Child Sex Abus",
+   "year": "2026",
+   "abstract_plain": "Women with multi-gender attractions (i.e. bisexual+ women) experience alarmingly high rates of sexual violence (SV), which puts women at risk for posttraumatic stress disorder (PTSD). Bisexual+ women experience higher rates of PTSD compared to heterosexual and lesbian/gay people. The PTSD Checklist for DSM-5 (PCL-5) is a widely used self-report measure of PTSD symptoms. We conducted an item response theory (IRT) analysis to evaluate the item difficulty and discrimination of PCL-5 items in assessing PTSD symptoms related to adult SV among young bisexual+ women. We combined two samples of women: sample 1 participants were recruited via MTurk (N\u2009=\u2009267; Mage\u2009=\u200925.9, range 18-35; 82.4% White) and sample 2 participants recruited via online ads (N\u2009=\u2009133; Mage\u2009=\u200922.0, range 18-25, 85.0% White). Item difficulty and discrimination was evaluated using IRT with a graded response model. At clinically significant levels of PTSD, the most discriminating items were: flashbacks, nightmares, reckless behavior, inability to experience positive emotions, and intrusive memories, whereas the least discriminating items were: internal avoidance, hypervigilance, difficulty with sleep, external avoidance, and exaggerated startle response. The most difficult items were: reckless behavior, flashbacks, traumatic amnesia, nightmares, and irritability, whereas the least difficult items were: internal avoidance, cued emotional distress, external avoidance, hypervigilance, and strong negative emotions. Results suggest that symptoms related to flashbacks, nightmares, and reckless behavior are important for assessing clinically significant SV-related PTSD symptoms among young bisexual+ women, whereas symptoms related to internal and external avoidance and hypervigilance may be relatively less informative.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Stress Disorders, Post-Traumatic",
+    "Adult",
+    "Sex Offenses",
+    "Bisexuality",
+    "Adolescent",
+    "Young Adult",
+    "Psychometrics"
+   ],
+   "arms": [
+    "tmr_cued"
+   ],
+   "protocol": "tmr_cued",
+   "protocol_hits": {
+    "tmr_cued": {
+     "term": "cued",
+     "sentence": "The most difficult items were: reckless behavior, flashbacks, traumatic amnesia, nightmares, and irritability, whereas the least difficult items were: internal avoidance, cued emotional distress, external avoidance, hypervigilance, and strong negative emotions."
+    }
+   },
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "Item Response Theory Analysis of the PCL-5 in Measuring Sexual Violence-Related PTSD Symptoms Among Bisexual+ Women..",
+   "memory_type_term": "PTSD",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": false,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Item Response Theory Analysis of the PCL-5 in Measuring Sexual Violence-Related PTSD Symptoms Among Bisexual+ Women..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": {
+    "term": "startle",
+    "sentence": "At clinically significant levels of PTSD, the most discriminating items were: flashbacks, nightmares, reckless behavior, inability to experience positive emotions, and intrusive memories, whereas the least discriminating items were: internal avoidance, hypervigilance, difficulty with sleep, external avoidance, and exaggerated startle response."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42267755",
+   "title": "Sodium Oxybate Alters Sleep Architecture and Reduces Emotional Selectivity in Memory-Related Responses.",
+   "journal": "J Sleep Res",
+   "year": "2026",
+   "abstract_plain": "Sleep supports memory consolidation. Non-rapid eye movement (NREM) and rapid eye movement (REM) sleep have been proposed to support, respectively, declarative memory consolidation and the integration of the memory affective dimension. Here, we used sodium oxybate (SXB) to modify the NREM/REM proportion during one sleep night and assessed subsequent emotional memory retrieval and related neurophysiological underpinnings. In a double-blind, randomized, cross-over study, 19 healthy young men spent two monitored nights (SXB/placebo). Before sleep, participants encoded emotional and neutral pictures, followed by a recognition test the following afternoon during fMRI scanning. We hypothesized that modifying NREM/REM sleep balance would alter memory consolidation across behavioural, neural and physiological levels, leading to a desensitization to emotional stimuli. SXB increased NREM (percentage, delta power) and reduced REM sleep (percentage, theta power), without affecting sleep efficiency. Memory performance did not differ between conditions. However, autonomic responses were altered: pupil diameter increased selectively for neutral pictures after the SXB night. We demonstrated that this reduced emotion selectivity was associated with the SXB effect on REM sleep, with smaller REM reductions yielding larger differential pupillary responses. At the brain level, fMRI analyses indicated stronger responses in the amygdala, hippocampus, locus coeruleus and orbitofrontal cortex to emotional versus neutral stimuli after placebo, but not after the SXB night. Orbitofrontal responses correlated with REM sleep only in the placebo condition. No significant associations were found with NREM enhancement. Overall, these findings indicate that the NREM/REM balance and probably REM sleep, plays an important role in maintaining emotional selectivity during memory consolidation.",
+   "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Male",
+    "Emotions",
+    "Double-Blind Method",
+    "Young Adult",
+    "Magnetic Resonance Imaging",
+    "Cross-Over Studies",
+    "Sleep, REM",
+    "Sodium Oxybate",
+    "Memory Consolidation",
+    "Adult",
+    "Memory",
+    "Brain",
+    "Sleep",
+    "Electroencephalography",
+    "Polysomnography",
+    "Sleep Stages",
+    "Pupil"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "emotional memory",
+   "memory_type_sentence": "Here, we used sodium oxybate (SXB) to modify the NREM/REM proportion during one sleep night and assessed subsequent emotional memory retrieval and related neurophysiological underpinnings.",
+   "memory_type_term": "emotional memory",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Here, we used sodium oxybate (SXB) to modify the NREM/REM proportion during one sleep night and assessed subsequent emotional memory retrieval and related neurophysiological underpinnings.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "NREM",
+    "sentence": "Non-rapid eye movement (NREM) and rapid eye movement (REM) sleep have been proposed to support, respectively, declarative memory consolidation and the integration of the memory affective dimension."
+   },
+   "sleep_phase_named": true,
+   "autonomic": {
+    "term": "pupil",
+    "sentence": "However, autonomic responses were altered: pupil diameter increased selectively for neutral pictures after the SXB night."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42296016",
+   "title": "Do subjective and objective baseline sleep disturbances predict post-traumatic stress disorder treatment response? A secondary analysis of a randomized controlled trial.",
+   "journal": "Eur J Psychotraumatol",
+   "year": "2026",
+   "abstract_plain": "Background: Sleep disturbances are highly prevalent in individuals with post-traumatic stress disorder (PTSD) and might interfere with trauma-focused treatments by disrupting memory consolidation, extinction and safety learning. However, evidence on the impact of sleep deficits on PTSD treatments remains inconclusive.Objective: This study conducted a secondary analysis of a randomized controlled trial comparing cognitive processing therapy (CPT) and dialectical behaviour therapy for PTSD (DBT-PTSD) in women with PTSD. We examined whether subjective and objective baseline sleep disturbances predicted PTSD symptom reduction after up to 15 months of outpatient treatment, whether depression moderated this relationship, and whether effects differed for CPT and DBT-PTSD.Method: Sleep was assessed in n\u2009=\u2009178 women using actigraphy, sleep diaries, and the Pittsburgh sleep quality index (PSQI), applying linear mixed models for each sleep measure.Results: Subjective sleep disturbances as measured in the PSQI did not significantly predict overall treatment outcomes for PTSD (p\u2009=\u2009.140). Additionally, depressive symptoms did not moderate this relationship (p\u2009=\u2009.469), and the effect did not differ for CPT and DBT-PTSD (p\u2009=\u2009.086). The same was found for sleep diary and actigraphy assessments.Conclusions: These findings suggest that sleep disturbances do not hinder the effectiveness of long-term trauma-focused PTSD treatment in women with complex trauma presentations, implying that sleep-specific interventions may not be a prerequisite for initiating trauma-focused treatment in this population.",
+   "publication_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "mesh": [
+    "Humans",
+    "Stress Disorders, Post-Traumatic",
+    "Female",
+    "Sleep Wake Disorders",
+    "Cognitive Behavioral Therapy",
+    "Adult",
+    "Actigraphy",
+    "Treatment Outcome",
+    "Middle Aged",
+    "Depression"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "Do subjective and objective baseline sleep disturbances predict post-traumatic stress disorder treatment response?",
+   "memory_type_term": "traumatic",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Do subjective and objective baseline sleep disturbances predict post-traumatic stress disorder treatment response?",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "42526664",
+   "title": "IL-1\u03b2/IL-1R1 signaling mediates sleep deprivation-induced memory consolidation impairment and is a target for cognitive enhancement in male mice.",
+   "journal": "Brain Behav Immun",
+   "year": "2026",
+   "abstract_plain": "Sleep plays a critical role in memory consolidation; however, the precise molecular mechanisms linking sleep loss to cognitive impairment remain unclear. In this study, we show that even brief (4 h) sleep deprivation, when applied during the post-training consolidation window, selectively disrupts hippocampal-dependent memory in adult male mice, as evidenced by impairments in both novel object recognition and contextual fear conditioning. Proteomic profiling of hippocampal synaptosomes revealed a specific upregulation of interleukin-1 receptor type 1 (IL-1R1) following sleep deprivation. This was accompanied by a selective increase in the levels of its endogenous ligand IL-1\u03b2-but not IL-1\u03b1-in the hippocampus and serum. Direct intrahippocampal administration of IL-1\u03b2 recapitulated the memory deficits observed after sleep deprivation, whereas conditional deletion of IL-1R1 in hippocampal excitatory neurons completely prevented these impairments. Strikingly, systemic treatment with an anti-IL-1\u03b2 neutralizing antibody not only rescued sleep deprivation-induced memory dysfunction but also enhanced memory consolidation in non-sleep-deprived control animals, revealing a tonic inhibitory function of endogenous IL-1\u03b2 in memory processes. Our results identify IL-1\u03b2/IL-1R1 signaling as a pivotal mediator of sleep deprivation-induced memory impairment and highlight this pathway as a promising therapeutic target for enhancing cognitive resilience under conditions of inadequate sleep.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Sleep Deprivation",
+    "Male",
+    "Mice",
+    "Interleukin-1beta",
+    "Hippocampus",
+    "Signal Transduction",
+    "Cognitive Enhancement",
+    "Memory Consolidation",
+    "Memory Disorders",
+    "Receptors, Interleukin-1 Type I",
+    "Fear",
+    "Mice, Inbred C57BL",
+    "Memory",
+    "Recognition, Psychology"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "fear conditioning",
+   "memory_type_sentence": "In this study, we show that even brief (4 h) sleep deprivation, when applied during the post-training consolidation window, selectively disrupts hippocampal-dependent memory in adult male mice, as evidenced by impairments in both novel object recognition and contextual fear conditioning.",
+   "memory_type_term": "fear conditioning",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "reduce/extinguish",
+   "fear_outcome_sentence": "In this study, we show that even brief (4 h) sleep deprivation, when applied during the post-training consolidation window, selectively disrupts hippocampal-dependent memory in adult male mice, as evidenced by impairments in both novel object recognition and contextual fear conditioning.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [
+    "impair-",
+    "disrupt-"
+   ],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "42530167",
+   "title": "Distinct EEG Features and Sleep/Wake Behaviour Predict Anxiety Phenotypes in Mice.",
+   "journal": "J Sleep Res",
+   "year": "2026",
+   "abstract_plain": "Preoperative anxiety is a prevalent clinical problem linked to adverse surgical outcomes, including elevated pain, prolonged hospital stays and increased risk of postoperative delirium. Current assessments rely heavily on subjective measures, necessitating objective biomarkers. We investigated whether baseline electroencephalography (EEG) and sleep-wake profiles can predict anxiety levels in a mouse model. Fifty male C57BL/6N mice were implanted with EEG and electromyography (EMG) electrodes, recorded for 24\u2009h post-recovery before undergoing a cued fear-conditioning protocol. Six behavioural indices, capturing freezing during tone and intertone epochs in both conditioning and retrieval, were used in k-medoids clustering to classify mice into high-anxiety or low-anxiety groups. Comparative analysis revealed pronounced group differences in baseline sleep architecture. HA mice exhibited diminished rapid eye movement sleep (REMS) proportions and elevated NREMS in the dark period, alongside altered bout lengths. Spectral analysis underscored lower delta (0.5-2\u2009Hz) power in high-anxiety mice, with heightened eta/beta (~15-30\u2009Hz) activity during REMS suggesting aberrant cortical arousal. Moreover, high-anxiety mice showed significantly longer and higher-amplitude sleep spindles, reinforcing the interplay between disrupted sleep microstructure and enhanced anxiety-like responses. These findings illustrate that specific EEG and sleep-wake parameters prior to a conditioned stimulus can forecast distinct anxiety phenotypes in a widely used inbred mouse model. Although our study focuses on fundamental mechanisms in laboratory animals, this line of research may lead to objective markers of anxious behaviour susceptibility in broader contexts, potentially identifying individuals at higher risk for heightened anxiety in clinically relevant settings, for example, preoperative anxiety.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Animals",
+    "Male",
+    "Electroencephalography",
+    "Mice",
+    "Mice, Inbred C57BL",
+    "Anxiety",
+    "Wakefulness",
+    "Electromyography",
+    "Sleep",
+    "Phenotype",
+    "Behavior, Animal",
+    "Disease Models, Animal",
+    "Fear",
+    "Sleep Stages"
+   ],
+   "arms": [
+    "tmr_cued"
+   ],
+   "protocol": "tmr_cued",
+   "protocol_hits": {
+    "tmr_cued": {
+     "term": "cued",
+     "sentence": "Fifty male C57BL/6N mice were implanted with EEG and electromyography (EMG) electrodes, recorded for 24\u2009h post-recovery before undergoing a cued fear-conditioning protocol."
+    }
+   },
+   "memory_type": "none found",
+   "memory_type_sentence": null,
+   "memory_type_term": null,
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Distinct EEG Features and Sleep/Wake Behaviour Predict Anxiety Phenotypes in Mice..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "EEG",
+    "sentence": "Distinct EEG Features and Sleep/Wake Behaviour Predict Anxiety Phenotypes in Mice.."
+   },
+   "sleep_phase_named": true,
+   "autonomic": {
+    "term": "EMG",
+    "sentence": "Fifty male C57BL/6N mice were implanted with EEG and electromyography (EMG) electrodes, recorded for 24\u2009h post-recovery before undergoing a cued fear-conditioning protocol."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42659753",
+   "title": "Late sleep enhances fear extinction recall in posttraumatic stress disorder.",
+   "journal": "Psychiatry Res",
+   "year": "2026",
+   "abstract_plain": "Sleep disturbances are a key feature of posttraumatic stress disorder (PTSD) and is implicated in extinction (i.e., previously threatening stimuli are now safe) and safety (i.e., stimuli signalling absence of threat) memory consolidation. This study examined whether early sleep versus late sleep impacts extinction and safety recall, indexed by skin conductance response (SCR) and threat expectancy ratings, in trauma-exposed adults with and without likely PTSD. Seventy adults (M age 25.78 \u00b1 6.71 years; 32.86% with likely PTSD) completed a two-day fear conditioning paradigm. Following extinction learning, participants were assigned to sleep restricted to the first half of the night, the second half, or normal sleep, monitored via actigraphy. After a recovery night, participants returned for extinction and safety recall testing. Linear mixed-effect models revealed a significant time (late extinction, early recall) x sleep group (early, late, normal) x PTSD status (likely no PTSD, likely PTSD) interaction (p = .009, \u03b7p2 = 0.30). In likely PTSD, SCRs to the threat signal decreased following late sleep compared to normal sleep. At recall, both sleep restriction groups with likely PTSD had lower SCR towards the threat signal than normal sleep. No recall effects were found for threat expectancy ratings. These findings suggest that late sleep (which is rich in rapid eye movement sleep) may enhance extinction recall, and sleep restriction may have an unexpected protective effect in likely PTSD. However, the latter effect may reflect rebound of sleep during the recovery night. Further research using polysomnography is required to confirm these results.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Stress Disorders, Post-Traumatic",
+    "Extinction, Psychological",
+    "Fear",
+    "Adult",
+    "Female",
+    "Male",
+    "Mental Recall",
+    "Galvanic Skin Response",
+    "Young Adult",
+    "Sleep",
+    "Conditioning, Classical",
+    "Actigraphy"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "fear conditioning",
+   "memory_type_sentence": "Seventy adults (M age 25.78 \u00b1 6.71 years; 32.86% with likely PTSD) completed a two-day fear conditioning paradigm.",
+   "memory_type_term": "fear conditioning",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "strengthen/retain",
+   "fear_outcome_sentence": "Late sleep enhances fear extinction recall in posttraumatic stress disorder..",
+   "fear_strengthen_terms": [
+    "enhanc-"
+   ],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "polysomnograph-",
+    "sentence": "Further research using polysomnography is required to confirm these results."
+   },
+   "sleep_phase_named": true,
+   "autonomic": {
+    "term": "skin conductance",
+    "sentence": "This study examined whether early sleep versus late sleep impacts extinction and safety recall, indexed by skin conductance response (SCR) and threat expectancy ratings, in trauma-exposed adults with and without likely PTSD."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42815793",
+   "title": "Pre-sleep acute stress modulates sleep-dependent emotional memory.",
+   "journal": "Neurobiol Learn Mem",
+   "year": "2026",
+   "abstract_plain": "OBJECTIVES: Acute stress prior to bedtime significantly alters the subsequent sleep. Although sleep is crucial for consolidating newly acquired memories, the impact of pre-sleep stress remains unclear. This experimental study examined how acute stress induction before bedtime influences overnight consolidation of emotional and neutral memories. METHODS: 34 healthy adults (65% females, Mage\u00a0=\u00a025.76\u00a0years, SD\u00a0=\u00a03.35) were randomly assigned to stress (SC) or control (CC) conditions, using a virtual reality stress or control paradigm. Prior to manipulation, participants encoded emotional and neutral images, followed by recognition tasks immediately and the next morning. High-density overnight electroencephalogram (EEG) assessed sleep and salivary cortisol indexed pre-sleep stress responses. RESULTS: Pre-sleep stress was associated with longer slow-wave sleep duration, elevated high-frequency EEG power during both rapid (REMS) and non-rapid eye movement sleep (NREMS), and lower slow oscillation-spindle coupling. Memory retention was comparable between groups, but stress exposure interacted with EEG power in predicting memory outcomes. In the CC, greater low-frequency power during NREMS was associated with enhanced memory retention, whereas this association was absent in the SC. Effects were most pronounced over the central EEG derivations and were driven by the emotional material. Higher evening cortisol was independently associated with enhanced emotional memory retention. CONCLUSIONS: Acute pre-sleep stress modifies sleep oscillatory dynamics and alters sleep-dependent memory consolidation, particularly for emotional content. These findings suggest that pre-sleep situational context shapes overnight memory processing, challenging the premise that memory consolidation mechanisms operate independently of prior waking experiences.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Emotions",
+    "Stress, Psychological",
+    "Electroencephalography",
+    "Adult",
+    "Memory Consolidation",
+    "Hydrocortisone",
+    "Male",
+    "Sleep",
+    "Young Adult",
+    "Memory",
+    "Saliva",
+    "Recognition, Psychology"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "emotional memory",
+   "memory_type_sentence": "Pre-sleep acute stress modulates sleep-dependent emotional memory..",
+   "memory_type_term": "emotional memory",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Pre-sleep acute stress modulates sleep-dependent emotional memory..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "EEG",
+    "sentence": "High-density overnight electroencephalogram (EEG) assessed sleep and salivary cortisol indexed pre-sleep stress responses."
+   },
+   "sleep_phase_named": true,
+   "autonomic": {
+    "term": "cortisol",
+    "sentence": "High-density overnight electroencephalogram (EEG) assessed sleep and salivary cortisol indexed pre-sleep stress responses."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42872953",
+   "title": "Symptoms of anxiety are linked to N3 sleep and lower dissipation of slow-wave activity during nocturnal sleep.",
+   "journal": "Sleep",
+   "year": "2026",
+   "abstract_plain": "STUDY OBJECTIVES: Slow-wave sleep (SWS) is vital for brain health, memory, and emotional resilience. Slow-wave activity (SWA) reflects homeostatic sleep pressure, which dissipates across successive sleep cycles. Impaired SWA dissipation has been linked to depression. We examined whether reduced SWA dissipation is associated with symptoms of anxiety and depression in healthy conscripts. METHODS: Seventy conscripts (67 males, aged 18-24) undergoing compulsory military service participated in overnight polysomnography. SWA dissipation was assessed by comparing normalized delta (0.5-4.0\u00a0Hz) electroencephalogram power between first and third NREM sleep episodes. This was complemented by full spectral analysis of sleep stages. Psychological measures included Overall Anxiety Severity and Impairment Scale, Beck's Depression Inventory, and Epworth Sleepiness Scale. RESULTS: Conscripts with elevated anxiety (24%) exhibited weaker SWA dissipation and greater proportion of N3 sleep. Similarly, anxiety was negatively correlated with SWA dissipation and positively with proportion of N3. Additionally, conscripts with elevated anxiety but without elevated depressiveness had less REM sleep than those with both anxiety and depression, as well as those without symptoms. Findings related to sleepiness or depression without anxiety were limited. In full spectral analysis individuals with higher anxiety exhibited elevated alpha power during REM sleep, potentially reflecting cortical hyperarousal. CONCLUSIONS: Higher proportion of N3 sleep and lower SWA dissipation were associated with greater anxiety rather than depression. These findings highlight the importance of adequate SWS in emotion regulation. Impaired SWA dissipation may contribute to preservation of negative emotional memories during sleep. Another possibility is that hyperarousal increases need for recovery sleep.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "emotional memory",
+   "memory_type_sentence": "Impaired SWA dissipation may contribute to preservation of negative emotional memories during sleep.",
+   "memory_type_term": "emotional memories",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "reduce/extinguish",
+   "fear_outcome_sentence": "Symptoms of anxiety are linked to N3 sleep and lower dissipation of slow-wave activity during nocturnal sleep..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [
+    "lower-"
+   ],
+   "sleep_phase": {
+    "term": "slow-wave",
+    "sentence": "Symptoms of anxiety are linked to N3 sleep and lower dissipation of slow-wave activity during nocturnal sleep.."
+   },
+   "sleep_phase_named": true,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "42885218",
+   "title": "Emotional Processing in a Nap Paradigm: The Role of Sleep\u00a0Stages in Memory and Reactivity.",
+   "journal": "Psychophysiology",
+   "year": "2026",
+   "abstract_plain": "It is widely known that sleep has a role in modulating emotional processing. However, while sleep facilitates the consolidation of emotional memories, its influence on emotional reactivity remains unclear. Most prior work has not fully addressed emotional reactivity, often relying solely on subjective or physiological measures, nor has it disentangled the contribution of different sleep stages. Here, using a between-subjects design, we asked participants to complete two picture-based tasks assessing emotional memory and emotional reactivity before and after a manipulation condition (nap, N\u2009=\u200940; wake, N\u2009=\u200940), and again 2\u2009days later. Spontaneous variations in nap duration resulted in participants reaching REM sleep (REM group, N\u2009=\u200920) or not (No-REM group, N\u2009=\u200920). Emotional reactivity, assessed using an emotional picture task consisting of 28 images with different emotional contents (negative and neutral), was measured through subjective ratings and physiological responses (phasic cardiac response and skin conductance response). Sleep preserved memory performance relative to wakefulness, but after 2\u2009days, only negative images maintained a memory advantage in the Nap group; however, no differences emerged as a function of REM sleep occurrence during the nap. For emotional reactivity, subjective arousal decreased after sleep in the REM group, whereas valence ratings declined only after 2\u2009days. Physiologically, heart rate habituation was greater in the No-REM group. Together, these findings indicate that sleep fosters emotional memory consolidation while modulating reactivity in ways that diverge across subjective and physiological domains, with a decrease in subjective arousal ratings and an increase in phasic cardiac response. These findings, which should be interpreted in the context of the observed differences in participants' sleep architecture, highlight the complex role of sleep in emotional processing and underscore the need for standardized experimental paradigms.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Humans",
+    "Emotions",
+    "Male",
+    "Female",
+    "Young Adult",
+    "Adult",
+    "Memory",
+    "Sleep, REM",
+    "Galvanic Skin Response",
+    "Arousal",
+    "Sleep Stages",
+    "Heart Rate",
+    "Memory Consolidation"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "emotional memory",
+   "memory_type_sentence": "However, while sleep facilitates the consolidation of emotional memories, its influence on emotional reactivity remains unclear.",
+   "memory_type_term": "emotional memories",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": true,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Here, using a between-subjects design, we asked participants to complete two picture-based tasks assessing emotional memory and emotional reactivity before and after a manipulation condition (nap, N\u2009=\u200940; wake, N\u2009=\u200940), and again 2\u2009days later.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "REM",
+    "sentence": "Spontaneous variations in nap duration resulted in participants reaching REM sleep (REM group, N\u2009=\u200920) or not (No-REM group, N\u2009=\u200920)."
+   },
+   "sleep_phase_named": true,
+   "autonomic": {
+    "term": "skin conductance",
+    "sentence": "Emotional reactivity, assessed using an emotional picture task consisting of 28 images with different emotional contents (negative and neutral), was measured through subjective ratings and physiological responses (phasic cardiac response and skin conductance response)."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42949914",
+   "title": "Sleep-dependent DNA methylation remodeling in basolateral amygdala fear engrams.",
+   "journal": "Cell Rep",
+   "year": "2026",
+   "abstract_plain": "How sleep consolidates fear memories at the molecular level within individual engram neurons is unknown. Using activity-dependent tagging and sequencing, we profiled the DNA methylome and transcriptome of engram and non-engram nuclei from the basolateral amygdala (BLA) after contextual fear conditioning with and without post-learning sleep deprivation. Fear learning induces coordinated CpG and CpH DNA methylation remodeling specifically in engram neurons, with each showing unique temporal dynamics, revealing CpH methylation as a separate component of the engram's epigenetic signature. Interestingly, sleep deprivation partially reverses learning-induced methylation changes and impairs memory recall, indicating that sleep supports engram-specific epigenetic consolidation. Integrating the engram methylome with single-cell transcriptome profiling, we construct a multi-omic molecular atlas of the BLA fear engram and identify Mid1 as a learning- and sleep-regulated methylation target. BLA-wide and engram-specific Mid1 knockdown establishes its functional requirement for fear memory consolidation, providing an approach to identify behaviorally relevant epigenetic targets.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [
+    "Fear",
+    "Animals",
+    "DNA Methylation",
+    "Basolateral Nuclear Complex",
+    "Sleep",
+    "Male",
+    "Epigenesis, Genetic",
+    "Memory",
+    "Neurons",
+    "Mice, Inbred C57BL",
+    "Mice",
+    "Sleep Deprivation",
+    "Memory Consolidation"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "fear conditioning",
+   "memory_type_sentence": "Using activity-dependent tagging and sequencing, we profiled the DNA methylome and transcriptome of engram and non-engram nuclei from the basolateral amygdala (BLA) after contextual fear conditioning with and without post-learning sleep deprivation.",
+   "memory_type_term": "fear conditioning",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Sleep-dependent DNA methylation remodeling in basolateral amygdala fear engrams..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": {
+    "term": "amygdala",
+    "sentence": "Sleep-dependent DNA methylation remodeling in basolateral amygdala fear engrams.."
+   },
+   "autonomic_measured": true
+  },
+  {
+   "pmid": "42984251",
+   "title": "Preferential Improvement of Trauma-Related Distressing Dreams Following Traumatic Memory Reactivation in Severe PTSD: A Secondary Analysis of a Randomized Placebo-Controlled Trial.",
+   "journal": "J Sleep Res",
+   "year": "2026",
+   "abstract_plain": "Trauma-related distressing dreams are among the most frequent and persistent symptoms of posttraumatic stress disorder (PTSD). Propranolol has been proposed to modulate the reconsolidation of reactivated emotional memories through beta-adrenergic blockade, providing a rationale for its combination with traumatic memory reactivation procedures (TMRP). In this exploratory post hoc secondary analysis of the REDUCTRAUMA2 randomized double-blind placebo-controlled trial, we examined changes in distressing dreams severity during and after TMRP administered under propranolol or placebo in 66 patients with PTSD. Distressing dreams were assessed using item 2 of the PTSD Checklist-Specific (PCL-S). Distressing dreams severity decreased markedly following the intervention in the whole cohort, with large within-subject effects maintained up to 3 months. No significant differences were observed between propranolol and placebo. In the overall cohort, distressing dreams improved preferentially compared with the remaining PTSD symptoms at one-week and one-month follow-up. Subgroup analyses showed that this preferential improvement was sustained across all follow-up assessments in participants with severe PTSD at baseline, whereas no preferential effect was observed in the non-severe subgroup. Distribution-free RIDIT analyses yielded convergent findings. These exploratory findings suggest that trauma-related distressing dreams may represent a particularly treatment-responsive symptom dimension in PTSD, especially among patients with more severe symptomatology. No additional benefit of propranolol over placebo was observed; however, in the absence of a non-reactivation control condition, the specific contribution of TMRP to the observed improvement cannot be determined. Prospective studies using dedicated nightmare measures and appropriate control conditions are needed to confirm these findings. Trail Registration: ClinicalTrials.gov identifier: NCT01713556.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "arms": [
+    "boundary_no_stimulation",
+    "tmr_cued"
+   ],
+   "protocol": "tmr_cued",
+   "protocol_hits": {
+    "tmr_cued": {
+     "term": "memory reactivation",
+     "sentence": "Preferential Improvement of Trauma-Related Distressing Dreams Following Traumatic Memory Reactivation in Severe PTSD: A Secondary Analysis of a Randomized Placebo-Controlled Trial.."
+    }
+   },
+   "memory_type": "reconsolidation",
+   "memory_type_sentence": "Propranolol has been proposed to modulate the reconsolidation of reactivated emotional memories through beta-adrenergic blockade, providing a rationale for its combination with traumatic memory reactivation procedures (TMRP).",
+   "memory_type_term": "reconsolidation",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": true,
+   "title_sleep": false,
+   "title_fear": true,
+   "title_stim": true,
+   "title_core": true,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Preferential Improvement of Trauma-Related Distressing Dreams Following Traumatic Memory Reactivation in Severe PTSD: A Secondary Analysis of a Randomized Placebo-Controlled Trial..",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "42988305",
+   "title": "Repetitive blast TBI drives chronic sex-dependent paroxysmal motor behaviors and sleep disruption.",
+   "journal": "Exp Neurol",
+   "year": "2026",
+   "abstract_plain": "BACKGROUND: Repeated blast-induced traumatic brain injury (rbTBI) is a major cause of chronic neurological morbidity in military populations, with post-traumatic epilepsy (PTE) representing a significant long-term complication. While blast exposure is implicated in epileptogenesis and development of PTE, the direct effects of rbTBI on chronic seizure burden remains poorly understood. This study examined chronic paroxysmal motor behaviors of uncertain origin (PMBs), sleep outcomes, and neuropathology following rbTBI, incorporating sex as a biological variable. METHODS: Male and female Sprague Dawley rats underwent repeated blast exposure (~20\u202fpsi, 24-h intervals) or sham procedures using the McMillan Blast Device. Beginning 4\u202fmonths post-injury, animals were housed in piezoelectric sleep/seizure monitoring cages for longitudinal assessment of spontaneous PMBs, including myoclonic jerks, wet-dog shakes, and rapid circling/running, and sleep architecture (percent sleep, total sleep, bout length, and sleep-wake transitions) over a 4-week period. At 5\u202fmonths post-injury, animals were euthanized for immunohistochemical and western blot analysis of astrocytic end-feet expression (AQP4) and glial markers (GFAP, IBA1) in cortex, hippocampus, and corpus callosum. RESULTS: A high proportion of rbTBI animals (80%) developed PMBs, with males showing greater PMB prevalence, frequency, and burden than females. PMBs predominantly occurred during the dark period for both sexes after rbTBI. rbTBI produced chronic sex-specific, transient alterations in sleep architecture, with males showing increased weekly and light-period sleep alongside increased sleep consolidation (longer bout lengths, fewer transitions) from 4 to 5\u202fmonths post-rbTBI. Females showed a transient reduction in weekly sleep at 4\u202fmonths post-rbTBI. AQP4 expression was preserved across brain regions regardless of injury or PMB status, indicating chronic recovery of astrocytic end-feet vascular coverage after rbTBI. Hippocampal GFAP was selectively elevated in PMB-positive animals, while whole-brain GFAP protein was significantly increased in rbTBI animals overall, driven primarily by the female rbTBI group, independent of PMB burden. IBA1 expression was unaffected by injury or PMB status. CONCLUSION: rbTBI produces chronic PMBs and transient disruptions in chronic sleep architecture in male rbTBI animals. Hippocampal astrogliosis is linked to PMB in rbTBI animals and a broader increase in astrogliosis is observed in rbTBI animals, driven by the female rbTBI group. These findings demonstrate persistent sleep and astrocytic alterations alongside chronic paroxysmal motor behaviors after rbTBI, supporting a potential relationship to post-traumatic epileptogenesis.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "BACKGROUND: Repeated blast-induced traumatic brain injury (rbTBI) is a major cause of chronic neurological morbidity in military populations, with post-traumatic epilepsy (PTE) representing a significant long-term complication.",
+   "memory_type_term": "traumatic",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "BACKGROUND: Repeated blast-induced traumatic brain injury (rbTBI) is a major cause of chronic neurological morbidity in military populations, with post-traumatic epilepsy (PTE) representing a significant long-term complication.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "43014721",
+   "title": "[Epilepsy and Alcohol].",
+   "journal": "Brain Nerve",
+   "year": "2026",
+   "abstract_plain": "The association between alcohol consumption and epilepsy is both complex and clinically significant. Acute alcohol intake suppresses central nervous system activity, while abrupt cessation of chronic heavy drinking can trigger rebound neuronal hyperexcitability, resulting in alcohol withdrawal seizures. In patients with epilepsy, heavy or binge drinking may increase seizure risk, particularly when concurrent with sleep deprivation, poor antiseizure medication adherence, dehydration, nutritional disturbances, or metabolic abnormalities. Alcohol-related seizures must be distinguished from alcohol withdrawal seizures, seizures associated with underlying epilepsy, and acute symptomatic seizures attributable to other causes, such as head trauma, cerebrovascular disease, infection, and metabolic disturbances. Therefore, clinical assessments should consider the amount and pattern of alcohol consumption, interval between the last drink and seizure onset, withdrawal symptoms, seizure characteristics, epilepsy history, medication adherence, and other potential precipitants. Benzodiazepines are the mainstay of acute management for alcohol withdrawal seizures, with treatment aiming to control withdrawal syndrome and prevent severe complications, in addition to preventing recurrent seizures. Although heavy alcohol consumption is associated with an increased risk of seizures and epilepsy, evidence regarding the effects of low-level alcohol consumption remains limited. Individualized risk assessment and counseling are essential in clinical practice.",
+   "publication_types": [
+    "Journal Article",
+    "Review",
+    "English Abstract"
+   ],
+   "mesh": [
+    "Humans",
+    "Epilepsy",
+    "Alcohol Drinking",
+    "Alcohol Withdrawal Seizures",
+    "Ethanol",
+    "Anticonvulsants"
+   ],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "Alcohol-related seizures must be distinguished from alcohol withdrawal seizures, seizures associated with underlying epilepsy, and acute symptomatic seizures attributable to other causes, such as head trauma, cerebrovascular disease, infection, and metabolic disturbances.",
+   "memory_type_term": "trauma",
+   "abstract_present": true,
+   "is_review": true,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": false,
+   "title_sleep": false,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "Alcohol-related seizures must be distinguished from alcohol withdrawal seizures, seizures associated with underlying epilepsy, and acute symptomatic seizures attributable to other causes, such as head trauma, cerebrovascular disease, infection, and metabolic disturbances.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "43071824",
+   "title": "'Therapeutic potential of resveratrol against REM sleep deprivation-induced memory deficits: involvement of hippocampal BDNF and TrkB protein expression.",
+   "journal": "Nutr Neurosci",
+   "year": "2026",
+   "abstract_plain": "BACKGROUND: Sleep plays a crucial role in the formation and consolidation of memory, as well as in the regulation of memory-related protein expression. Sleep deprivation (SD) has detrimental effects on cognitive function. Resveratrol is a natural polyphenol with reported neuroprotective properties. This study investigated the effects of resveratrol on REM sleep deprivation-induced memory impairment and hippocampal BDNF and TrkB protein expression. METHODS: Fear conditioning assessed memory, while the multiple-platform apparatus induced rapid eye movement sleep deprivation (REM-SD). Beginning 24 h after training, rats underwent 6 h of REM-SD daily for four consecutive days. Resveratrol (10 or 40 mg/kg) was administered intraperitoneally immediately before or after REM-SD, according to treatment condition. Hippocampal tissue was collected for Western blot analysis of brain-derived neurotrophic factor (BDNF) and tropomyosin receptor kinase B (TrkB) protein expression. RESULTS: REM-SD impaired fear-memory performance, as reflected by reduced freezing and increased latency to freezing. Pre-treatment with 40 mg/kg resveratrol attenuated these REM-SD-induced behavioral impairments, whereas post-treatment with both 10 and 40 mg/kg showed protective effects. REM-SD also reduced hippocampal BDNF and TrkB protein expression, and treatment with 40 mg/kg resveratrol attenuated these reductions, restoring protein expression toward control levels. CONCLUSION: This study provided evidence that resveratrol attenuates REM-SD-induced fear memory impairment, and this effect is associated with the preservation of hippocampal BDNF and TrkB protein expression.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "fear conditioning",
+   "memory_type_sentence": "METHODS: Fear conditioning assessed memory, while the multiple-platform apparatus induced rapid eye movement sleep deprivation (REM-SD).",
+   "memory_type_term": "fear conditioning",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "fear term present, direction unstated",
+   "fear_outcome_sentence": "METHODS: Fear conditioning assessed memory, while the multiple-platform apparatus induced rapid eye movement sleep deprivation (REM-SD).",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [],
+   "sleep_phase": {
+    "term": "REM",
+    "sentence": "'Therapeutic potential of resveratrol against REM sleep deprivation-induced memory deficits: involvement of hippocampal BDNF and TrkB protein expression.."
+   },
+   "sleep_phase_named": true,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "43081290",
+   "title": "Stress and Wound Healing: Biopsychosocial Mechanisms Linking Neuroendocrine Dysregulation to Delayed Tissue Repair-A Narrative Review.",
+   "journal": "Pathophysiology",
+   "year": "2026",
+   "abstract_plain": "Stress is increasingly recognized as a clinically relevant modifier of tissue repair, yet its effects on wound healing cannot be explained by a single endocrine or immune pathway. Psychological distress, pain, surgical trauma, social adversity, sleep disruption, and chronic disease may converge on the hypothalamic-pituitary-adrenal (HPA) axis, sympathetic-adrenomedullary signaling, local neurocutaneous pathways, immune-cell function, redox balance, angiogenesis, fibroblast activity, extracellular-matrix turnover, and health-related behaviors. This narrative review examines the biopsychosocial mechanisms through which acute and chronic stress can delay wound healing and discusses the implications for surgical wounds, experimental wounds, and chronic non-healing wounds. A structured narrative search of PubMed, Scopus, and Web of Science and citation tracking of key reviews and primary studies was used, with emphasis on peer-reviewed human, translational, and mechanistic evidence relevant to stress biology and wound repair. Human studies consistently demonstrate that caregiving stress, academic examination stress, hostile interpersonal interactions, elevated perceived stress, and preoperative distress are associated with slower healing or dysregulated local wound mediators. Mechanistically, excessive or poorly regulated glucocorticoid signaling can suppress early pro-inflammatory cytokines, impair leukocyte trafficking, fibroblast proliferation, collagen deposition, angiogenesis, and re-epithelialization, whereas sympathetic activation and catecholamines can alter vascular tone and adrenergic signaling within the wound microenvironment. Stress also influences macrophage function, neuropeptide signaling, oxidative stress, pain, sleep, nutrition, treatment adherence, and social behavior. In chronic wounds, these pathways become bidirectional: the wound itself generates pain, odor, exudate, functional impairment, and social isolation, which can sustain psychological distress and neuroimmune dysregulation. Psychological and behavioral interventions, including relaxation with guided imagery, mindfulness-based approaches, expressive writing, and social support, show promising but heterogeneous effects and should be viewed as adjuncts rather than substitutes for evidence-based wound care. Integrating stress assessment and biopsychosocial management into wound-care pathways may improve recovery, particularly in patients with high psychological burden or chronic comorbidity.",
+   "publication_types": [
+    "Journal Article",
+    "Review"
+   ],
+   "mesh": [],
+   "arms": [
+    "tmr_cued"
+   ],
+   "protocol": "tmr_cued",
+   "protocol_hits": {
+    "tmr_cued": {
+     "term": "tone",
+     "sentence": "Mechanistically, excessive or poorly regulated glucocorticoid signaling can suppress early pro-inflammatory cytokines, impair leukocyte trafficking, fibroblast proliferation, collagen deposition, angiogenesis, and re-epithelialization, whereas sympathetic activation and catecholamines can alter vascular tone and adrenergic signaling within the wound microenvironment."
+    }
+   },
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "Psychological distress, pain, surgical trauma, social adversity, sleep disruption, and chronic disease may converge on the hypothalamic-pituitary-adrenal (HPA) axis, sympathetic-adrenomedullary signaling, local neurocutaneous pathways, immune-cell function, redox balance, angiogenesis, fibroblast activity, extracellular-matrix turnover, and health-related behaviors.",
+   "memory_type_term": "trauma",
+   "abstract_present": true,
+   "is_review": true,
+   "is_protocol": false,
+   "is_animal_subject": false,
+   "is_human_primary": false,
+   "title_sleep": false,
+   "title_fear": false,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "reduce/extinguish",
+   "fear_outcome_sentence": "Psychological distress, pain, surgical trauma, social adversity, sleep disruption, and chronic disease may converge on the hypothalamic-pituitary-adrenal (HPA) axis, sympathetic-adrenomedullary signaling, local neurocutaneous pathways, immune-cell function, redox balance, angiogenesis, fibroblast activity, extracellular-matrix turnover, and health-related behaviors.",
+   "fear_strengthen_terms": [],
+   "fear_reduce_terms": [
+    "disrupt-"
+   ],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  },
+  {
+   "pmid": "43110005",
+   "title": "Sleep deprivation enhances fear memory via sexually dimorphic disruption of microglial synaptic phagocytosis.",
+   "journal": "Brain Behav Immun",
+   "year": "2026",
+   "abstract_plain": "Posttraumatic stress disorder (PTSD) is a stress-related psychiatric disorder triggered by traumatic events, with core symptoms including hypervigilance and sleep disturbances. Impaired fear memory extinction is a prominent feature of PTSD, and sleep disturbances are considered a potential exacerbating factor. Microglia can eliminate synaptic components during memory extinction. However, the mechanisms linking sleep disturbances to fear memory remain unclear. In the present study, we found sleep deprivation (SD) led to a persistent enhancement of fear memory in female mice (on days 3, 7, 21), but only a transient enhancement in males (on day 3 only). SD increased the number of activated neurons and reduced microglial phagocytosis of PSD-95 in the hippocampal dentate gyrus (DG) in both sexes. However, SD downregulated C1q expression in microglia until day 21 in both sexes. Importantly, SD reduced hippocampal neurogenesis on day 3 in male mice, but not in females. Overexpression of C1QA in the female hippocampus restored microglial synaptic phagocytosis and prevented SD-induced fear memory enhancement. In male mice, memantine administration enhanced neurogenesis, increased microglial synaptic phagocytosis, and ameliorated the SD-induced fear memory enhancement. Our findings demonstrate that SD enhances fear memory via sexually dimorphic mechanisms: a C1q-dependent microglial phagocytic pathway in both sexes and a neurogenesis-dependent pathway specifically in males. These results provide new insights into the pathophysiology of PTSD and other sleep disorder-related psychiatric conditions, and highlight potential sex-specific therapeutic targets.",
+   "publication_types": [
+    "Journal Article"
+   ],
+   "mesh": [],
+   "arms": [
+    "boundary_no_stimulation"
+   ],
+   "protocol": "no_stimulation_boundary",
+   "protocol_hits": {},
+   "memory_type": "trauma / PTSD",
+   "memory_type_sentence": "Posttraumatic stress disorder (PTSD) is a stress-related psychiatric disorder triggered by traumatic events, with core symptoms including hypervigilance and sleep disturbances.",
+   "memory_type_term": "traumatic",
+   "abstract_present": true,
+   "is_review": false,
+   "is_protocol": false,
+   "is_animal_subject": true,
+   "is_human_primary": false,
+   "title_sleep": true,
+   "title_fear": true,
+   "title_stim": false,
+   "title_core": false,
+   "fear_outcome_direction": "both (ambiguous)",
+   "fear_outcome_sentence": "Sleep deprivation enhances fear memory via sexually dimorphic disruption of microglial synaptic phagocytosis..",
+   "fear_strengthen_terms": [
+    "enhanc-"
+   ],
+   "fear_reduce_terms": [
+    "disrupt-"
+   ],
+   "sleep_phase": null,
+   "sleep_phase_named": false,
+   "autonomic": null,
+   "autonomic_measured": false
+  }
+ ],
+ "tallies": {
+  "n_records": 16,
+  "n_abstract_missing": 0,
+  "n_human_primary": 8,
+  "n_animal_subject": 6,
+  "n_review": 2,
+  "n_protocol": 0,
+  "n_sleep_phase_named": 7,
+  "n_autonomic_measured": 7,
+  "n_sleep_phase_and_autonomic": 5,
+  "n_title_core": 1,
+  "n_title_core_human": 1,
+  "by_protocol": {
+   "tmr_cued": 4,
+   "no_stimulation_boundary": 12
+  },
+  "by_protocol_title_core": {
+   "tmr_cued": 1
+  },
+  "by_memory_type": {
+   "trauma / PTSD": 6,
+   "emotional memory": 4,
+   "fear conditioning": 4,
+   "none found": 1,
+   "reconsolidation": 1
+  },
+  "by_direction": {
+   "fear term present, direction unstated": 11,
+   "reduce/extinguish": 3,
+   "strengthen/retain": 1,
+   "both (ambiguous)": 1
+  },
+  "pmids_sleep_phase_and_autonomic": [
+   "42267755",
+   "42530167",
+   "42659753",
+   "42815793",
+   "42885218"
+  ]
+ },
+ "raw_path": "research/acoustic-sleep-fear-new-since-2026-10-01.json"
+}

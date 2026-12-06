@@ -1,0 +1,9 @@
+{
+  "id": "20261205T163612Z-814b7b99",
+  "mirrored_utc": "2026-12-05T18:37:12Z",
+  "reason": "Read the run's result.json, its commit and the artefacts it delivered, not its prose. It did what it said: the eight paths of the 14:36Z wake are on main in commit 26cdc5c3 (\"land(wake): work from run 20261205T163612Z-814b7b99\"), and the recovered content is byte-identical to what the refused run wrote - md5 d1fc7f3551ad68c6ec2c2fb036d48035 for discussions/2026-12-05-whole-repo-review.md and 324fe967bf703e69e51cc876a765d8f9 for channels/ledger-verdicts/20261205T143716Z-20261205T083408Z-f4a4034f.json, same on both sides. The gate that refused the earlier landing is green now: tests/test_cited_path_gate.py 23 passed. What it leaves behind is the more useful half. Its result.json says cut_off true, changed_paths 8, land_claimed [] and land_missing [], and its land reads \"landed: shared checkout behind origin/main (hint: Diverging branches can't be fast-forwarded ...)\" - a success string carrying git's advice text, which is _fast_forward_shared (land_runs.py:1255-1257) prefixing \"landed: \" onto whatever the shared checkout's stderr said. So on the run that delivered eight files, the record of what it delivered names nothing, and the ledger had to derive its item from the worker report's first line; its own report ends \"LAND: (to be filled)\" because it hit the action cap. No correction to the work, which is sound: the same reporting defect the document it landed describes, in a fourth vocabulary, and the fix is one line in a file no wake may edit.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T18:37:12Z"
+}
