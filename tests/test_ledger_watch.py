@@ -626,5 +626,28 @@ class TheSuiteReportIsReadAsAStatementAboutOneCommit(unittest.TestCase):
         self.assertEqual(rep, ["no report"])
 
 
+class RunLabel(unittest.TestCase):
+    """Who ran this check: a clock or a person. Measured 2026-12-06 from `~/LLM/ledger-watch.log`:
+    sixteen consecutive daily runs signed "manual session", every one of them the 07:45 launchd job.
+    """
+
+    def test_a_dry_run_says_so_whatever_the_terminal(self):
+        self.assertEqual(lw.run_label(True, True), "dry run")
+        self.assertEqual(lw.run_label(True, False), "dry run")
+
+    def test_a_scheduled_run_is_not_called_a_manual_session(self):
+        self.assertEqual(lw.run_label(False, False), "scheduled")
+
+    def test_a_person_at_a_terminal_is_still_a_manual_session(self):
+        self.assertEqual(lw.run_label(False, True), "manual session")
+
+    def test_the_label_reaches_the_first_line_of_the_message(self):
+        m = lw.measure(dt.datetime.now(dt.timezone.utc))
+        text = lw.message(m, None, "yesterday", {}, True, ["nothing to explain"],
+                   lw.run_label(False, False))
+        self.assertTrue(text.splitlines()[0].endswith("(scheduled)."),
+                        "the scheduled label did not reach the header: %r" % text.splitlines()[0])
+
+
 if __name__ == "__main__":
     unittest.main()

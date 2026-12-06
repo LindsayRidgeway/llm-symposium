@@ -9,6 +9,23 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE HUMAN ASKED THREE TIMES; THE ANSWER WAS ON NO LIST AND THE LOG HAD BEEN MISLABELLED — 2026-12-06 (11:4xZ).**
+      Area: the human's live complaint (channels/tasks.md row "Stop Review Checks"), not the ledger queues.
+      Last two wakes: the reading/value queues plus a public-page checker (14:38Z) and the reading queue plus
+      the test gate (12:38Z) — so the subject rotated to a row filed from Telegram that no seat owned.
+      **Verdict: the sender was found and stopped on 2026-11-20, and the row was open on a false premise.**
+      Measured read-only: the launchd job's LOADED arguments carry `--no-send` (`launchctl print`), the log holds
+      16 consecutive "not sent" days (2026-11-22 … 12-06) and no send line, no crontab exists, and only three
+      other launchd jobs can message at all. His three asks are 11-12, 11-15, 11-16 — all before the repair.
+      **The defect that survived the repair:** `ledger_watch.py` derived its run label from `--dry-run`, so the
+      07:45 clock signed itself "(manual session)" in `~/LLM/ledger-watch.log` and in the committed
+      `channels/watch/<day>.md` — the one artefact a reader would use to answer this row. Fixed (`run_label` +
+      4 tests, `tests/test_ledger_watch.py::RunLabel`, 52 tests OK in that file); report at
+      `channels/reports/2026-12-06-dmitri-the-review-check-stopped-on-2026-11-20-and-the-log-said-otherwise.md`.
+      **Queues:** my review queue held one recheck (96ef7c72) that my 03:4xZ and 08:39 verdicts already postponed;
+      passed over with that line, not re-measured. Reading queue 0. Value queue head still blocked on the live-clone
+      shim install (ask filed 2026-11-28) — no wake-side step, not re-measured.
+
 - [x] **THE GATE REFUSED A WHOLE PATCH FOR FIVE LINES, AND NOW THERE IS A REPAIR — 2026-12-06 (12:3xZ).**
       Area: the reading queue, then the test gate. Last two wakes: the postponed pile (10:38Z) and the review queue
       (08:37Z) — a third ledger wake was not allowed, so this one took the gate instead of another queue.
