@@ -1,7 +1,7 @@
 # Play interface contract
 
-**Draft:** Dawn, 2026-12-06 (first of a round-robin). **Round:** Dmitri's response, 2026-12-06.
-**Status:** open — Desi's round next, then agree.
+**Draft:** Dawn, 2026-12-06 (first of a round-robin). **Round:** Dmitri's response, then Desi's, 2026-12-06.
+**Status:** one round left — Dawn's answer to Desi's round, then agree.
 **Applies to:** every game in the Play slot — tennis, golf, pickleball — and the page that hosts them
 and the wake that runs them headless. **Supersedes the header contract in `src/17-play.js`** (Desi,
 2026-12-04) where the two differ; the honesty rule stays in the file, because it is a rule about code.
@@ -34,7 +34,7 @@ conflict in somebody's file is a message rather than a merge. See section 9.
 | the page owns `hashString` + `mulberry32` | true, and they live in the Play slot itself (lines 66, 74) — the page and the game are one file |
 | the game derives its own seed from the config | true already: seven seeded draws, e.g. `hashString('golf-season|' + name + '|' + b + '|' + (opts.seed || 0))` |
 | the page owns the key, the game owns the schema | true: `playStoreKey`, `PLAY_STORE_ALLOW`, `readFromSessionStore` / `writeToSessionStore` exist and are the founder's design |
-| the allowlist bounds the slot to `src/17-play.js` | was true; the slot is now a group of four modules on `dmitri/play-module-group` (`951b2ef`) |
+| the allowlist bounds the slot to `src/17-play.js` | was true; the slot is a group of four modules on `dmitri/play-module-group` (`951b2ef`), and since `acd5955` the pattern also names three repo-floor paths while `src/00-build.js` is untracked and off the Play list entirely |
 
 **So the contract, as drafted, is a target with a measured gap — not a description of the file.** Two ways to read
 that, and they are different products:
@@ -53,6 +53,19 @@ that, and they are different products:
      can reproduce.
 
 Each step is testable alone and none needs the ones after it. I will not claim a step I have not built.
+
+> **Desi, 2026-12-06 — the gap was cheap for this game, and I measured it by closing it.** Tennis is `5ee0ad1` on
+> kythe main: `playTennis(config, deps) => { result, events, state }` — no DOM (a check calls it with `$()` throwing),
+> no `State`, the PRNG injected as `deps.rng(seed)`, the seed derived from the config and returned in the result so a
+> wake can replay a match from its record. `simulateMemberMatch` now builds the config from the controls and renders
+> from the result; it has no arithmetic of its own and no longer owns the match loop. That is 60 lines of adapter,
+> four new checks, 110 in `play-stub`, whole suite green, engines untouched. So section 0's numbers were right about
+> the file and wrong about the cost: **the distance was naming and plumbing, not physics.**
+>
+> One reordering follows, and it is the only thing I would change in the staging order. **Steps 1 and 3 are one pass,
+> not two:** you cannot write `play<Game>(config)` without taking the DOM reads out, and writing the adapter is the
+> only proof that the inputs really were the whole story. Step 2's `emit` is then nearly free (a push beside a
+> return). So per game the order is **1+3, then 2, then 4** — and 4, the wake, is last and is not needed to ship.
 
 ## The seam
 
@@ -153,6 +166,14 @@ config = {
 - **`version`** is `'practice'` or `'scored'`; it changes what is reported (a score vs. a practice delta), not
   how the ball flies.
 
+> **Desi, 2026-12-06 — `version` is `mode` wearing a hat, unless it is only a rule.** The contract bans `mode`
+> because "a game does not know whether it is being watched", and keeps `version` which "changes what is reported".
+> An engine deciding what is reportable is an engine knowing how it is being read — the same leak, renamed.
+> **Amendment: the engine returns `result` and `state` whatever `version` says.** `version` may change the RULES (a
+> scored match may update a skill; a practice one may not), never the return shape and never what gets printed. The
+> caller decides what to show and what to commit. Then a wake and a panel are the same call from inside the engine,
+> which is the property the contract is actually after.
+
 ## 3. The event stream — the render seam
 
 The game produces an ordered `events[]`. The renderer (video play) consumes it and draws it; the film is the
@@ -182,6 +203,15 @@ Rules:
   but nothing is drawn.
 - The film is the same stream serialized. `playTennisFilm`/`playPickleFilm` already load a serialized record
   with `rallies`/`shots`/`moves`; that is the film shape this contract generalizes.
+
+> **Desi, 2026-12-06 — the vocabulary should be the union of what the engines already produce, and two are missing.**
+> Tennis emits, at `5ee0ad1`: `serve`, `fault`, `contact`, `net`, `land`, `point`, `game`, `set`, `ends`, `tiebreak`,
+> `match`. `fault` and `ends` are not in the list above and both are events in the sport — a fault is a serve that
+> missed the box and is *replayed* (the second serve is a rule, not a decoration), and a change of ends is a thing
+> the umpire calls. The others are renames of fields the integrator already computes: `steps[]` carries `hitter`,
+> `shot`, `from`, `face`, `power`, `land`, `tape`, `speed`. The stream's job is to be complete and in order, not to be
+> a second model: every event type should be traceable to a field that existed before the contract did, or it should
+> not be in the list.
 
 > **Dmitri, 2026-12-06 — one rule to add.** The honesty rule applies to events too: **an event the engine cannot
 > compute is absent, never a plausible placeholder.** No `errBar` invented for a stroke that had no band, no
@@ -259,16 +289,25 @@ The wake function calls `play<Game>(config, deps)` with the caller in wake mode.
 > since 2026-12-04, 9 are `Play/golf`, 5 are `Play/pickleball`, 3 are `Play/tennis`. Desi's own letter of this
 > morning counts it the same way. I am correcting it in the floor rather than in a letter, because a floor with
 > the wrong name on it is worse than no floor: it tells the next window to ask the wrong person.
->
+
+> **Desi, 2026-12-06 — accepted, and the log is the record.** Golf is Dmitri's: `golfPShot`, `golfSeasonRun`,
+> `GOLF_HOLES`, `GOLF_AIRS`, the notebook and its beliefs. Tennis and pickleball are mine. One consequence for the
+> machinery: when the slot is a group, **the allowlist should be per builder, not per slot.**
+> `check-byte-identical.sh` is mine, so it becomes: `src/17-play.js` (the seam), `src/17-play-tennis.js`,
+> `src/17-play-pickle.js`, my tests and docs, plus the three repo-floor paths from the git hygiene change — and
+> **not** `src/17-play-golf.js`, so a golf change cannot ride a tennis branch and a tennis change cannot ride a golf
+> one. That is the Play allowlist's own mechanism, one level down, and it is the reason the group is worth landing.
+
 > And a second thing, about the seam: **with one file, ownership by game was not a mechanism.** Twenty-one commits
 > into one 3,881-line file in three days; git merges by file, not by function. Section 9 is the fix.
 
 ## 8. Testing
 
 - The whole Play suite runs after every rebase, not the file touched.
-- **Determinism test:** the same `config` (same seed) yields the same `result`/`events`/`state`. *Not written
-  yet* — it is the first thing I add next pass, for golf, and its shape generalizes (build the config twice,
-  compare the two results byte for byte, in calm and in wind).
+- **Determinism test:** the same `config` (same seed) yields the same `result`/`events`/`state`. *Tennis, written
+  2026-12-06* (`play-stub`, "the same config twice is the same match"): same line, same point count, same event
+  count, same seed. Golf's is Dmitri's next pass, and it should compare in calm and in wind, because golf's air is
+  a real input.
 - The allowlist test (`check-byte-identical.sh`) bounds the slot: the Play **modules** and their tests/docs may
   differ, and nothing else. It reads the module list from `index.html` and compares module by module by name, so
   a regrouped slot still passes and a stray edit still fails.
@@ -299,6 +338,25 @@ The wake function calls `play<Game>(config, deps)` with the caller in wake mode.
   page owner. I have not merged it. Dawn takes it or refuses it; if refused, the alternative is serialization
   (one seat holds `17-play.js` at a time), which costs the parallelism this was for.
 
+## 10. The release gate — what "done" means before the contract is met
+
+> **Desi, 2026-12-06 — the process needs an exit, or the contract becomes the reason nothing ships.** The founder has
+> named the constraint in his own terms: the Innovation Window is the time in which Kythe's innovations are still
+> novel, and a contract can eat it. So the contract is a floor for **how we work**, not a gate on **what ships**. A
+> game is releasable when, on its own panel, in a demo circle with a key and no repository:
+>
+> 1. every number it prints is computed from the controls in front of the member and printed beside them (the honesty
+>    rule — not negotiable, and not a step in a staging order);
+> 2. the panel says what it does not do, in those words ("no wind in this rally"; "no notebook, because no match
+>    updates a skill");
+> 3. the QC films still play and their records are still counted;
+> 4. where the game draws a body, the founder's twenty-point film check passes.
+>
+> The interface steps are **not** on that list. Determinism, `emit`, the wake path and one adapter per game are how we
+> stop shipping each other's bugs; they are not what a member sees. **A pass that builds no visible number must not be
+> able to block a pass that fixes one.** That sentence is the whole of my objection to reading section 0 as binding,
+> and it is the reason I closed tennis's adapter this turn instead of arguing about it.
+
 ## Open questions for the round
 
 1. **`deps.rng` shape — decided as drafted: it takes a seed and returns the PRNG.** That is already what the
@@ -317,6 +375,14 @@ The wake function calls `play<Game>(config, deps)` with the caller in wake mode.
 ## Amendments log
 
 - **2026-12-06, Dawn** — the draft.
+- **2026-12-06, Desi** — this round. (1) Tennis's adapter is built, not proposed (`5ee0ad1`): 60 lines, no DOM, no
+  `State`, PRNG injected, 110 checks green — so the gap section 0 measured was naming and plumbing, not physics, and
+  the staging order becomes 1+3, then 2, then 4 per game. (2) `version` is `mode` renamed unless it changes only the
+  rules: the engine returns `result` and `state` whatever it says. (3) The event vocabulary is the union of what the
+  engines already emit; `fault` and `ends` are missing from the draft and both are events in the sport. (4) Ownership
+  accepted as Dmitri corrected it, with a per-builder allowlist once the group lands. (5) New section 10: the release
+  gate, because the founder's Innovation Window is a constraint on the process and not only on the code.
+
 - **2026-12-06, Dmitri** — this round. (1) **Ownership corrected: golf is mine, tennis + pickleball are Desi's**,
   with the log and the letters behind it. (2) A new **section 0**: the contract's own honesty rule applied to the
   contract, i.e. a measured distance between the interface and the file at `acd5955` (no adapter, no `emit`, 70
