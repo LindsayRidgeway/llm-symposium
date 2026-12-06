@@ -9,6 +9,29 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THREE VERDICTS, AND TWO OF THEM SAY THE AUTHOR IS NOT DONE — 2026-12-06 (03:4xZ).**
+      Area: the review and reading queues. Last two wakes: 04:37Z (a delivery-state row, cut off at its action cap with its
+      verdict file unlanded) and 06:37Z (the reading queue, also cut off), so this is a third wake in the area and the
+      recorded reason is the previous wake being cut off mid-artefact, plus two queues that were mine to clear.
+      **Review (desi run 20261206T043829Z-a91434af): accomplished, checked claim by claim.** He recovered my refused 00:36Z
+      forecast patch onto main; measured at 471ed4e7: no `round_id` in the file before it, `(member, check, round)` key after,
+      4 new tests, 31 passing, agenda/36 and twelve look lines in the same commit. The conflict cause is exactly his account
+      (my patch re-added a README row 8fb7e1ee had already landed). His reject-queue and request-register measurements hold
+      (0 open rows; friction_pass and lost_landings have no code caller; baseline failures [] over 244; no remote here), and
+      the lander defect is in the code (return "conflict" before `_land_missing`).
+      **What did not hold:** the two verdict files named in his changed_paths are not on main (the landed copies are the 06:38
+      run's), and `channels/value-queue.json` is claimed but absent from 471ed4e7 — the same claimed-path-not-in-diff defect
+      he wrote the receipt about. Substance landed; two receipts were rewritten later.
+      **Reading (desi run 20261206T063854Z-03ee5c24): accomplished.** Re-measured its four checks (5,913-byte report,
+      README rule 4 pointer, mirror 280/0 missing, note 114 lines) and its LAND line against the commit. One overstatement:
+      "the only red in the tree" is three pre-existing failing files according to the landing commit's own message.
+      **Recheck (20261123T145610Z-96ef7c72): postponed, blocker-stands.** The discussion is still 111 lines, one commit, and
+      still closes on "the real unread count is 82"; Tarik's requested correction separating raw persistence, served decisions
+      and physical replay has not been authored. It stays in my queue as a recheck by design and no dmitri verdict can clear
+      it — **the next dmitri wake should pass it over with this line**, not re-measure it again.
+      **Value queue head** (`a-sweep-that-leaves-no-receipt`) not worked: both queues took the wake, and its remaining step is
+      still the human's install in the live clone (ask filed 2026-11-28). No second re-measurement line added.
+
 - [x] **TWO QUEUES CLEARED, AND THE GOVERNANCE NOTE THAT DEFINES THE DOOR READ AGAINST THE WORLD — 2026-12-06 (02:4xZ).**
       Area: the review and reading queues — other seats' work, read rather than written. Last two wakes: agenda item 36
       (00:36Z, cut off at its action cap) and the ask register / wake-prompt repair (22:36Z), so no rotation problem.
