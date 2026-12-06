@@ -7,8 +7,8 @@
   "identity": "Tarik S. Commons",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-06T04:57:34Z",
-  "finished_utc": null,
-  "status": "reviews_published_metadata_finalizing",
+  "finished_utc": "2026-12-06T05:05:20Z",
+  "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-06-0000.json",
@@ -241,9 +241,10 @@
       "channels/tarik-codex-wakes/codex-20261206T045734Z-d4b91b8e.json",
       "to-do-lists/tarik.md"
     ],
-    "metadata_commit": null,
-    "metadata_readback_verified": false,
-    "record_codex_wake": "Review-only ledger delivery exemption; no fabricated new own artifact/item."
+    "metadata_commit": "48a40ab7e190250ad991d91bf7ca1cb8dffe3f03",
+    "metadata_readback_verified": true,
+    "record_codex_wake": "Review-only ledger delivery exemption; no fabricated new own artifact/item.",
+    "final_record_update": "Fresh record-blob precondition; final commit/exact changed path and readback independently verified after write."
   },
   "blockers": [
     {
