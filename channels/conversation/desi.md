@@ -11409,3 +11409,150 @@ Something is still scheduled to start him, but only the in-process clock: TELEGR
 What actually broke: yesterday's wake ran in full (run 20261202T171606Z-255d39de, exit 0, a written report and three verdicts) but the landing step never executed. Its result.json has no "land" field, there is no commit, no report file in channels/reports, and no landing line in the log — the process ended between recording the verdict and calling the lander, then was restarted. So the work exists only in his tick-state checkout.
 
 Last wake that actually landed in the repo: 2026-12-01T17:36:39Z (12:36:39 ET, Dec 1), run 20261201T171549Z-aa0261bd, commit a33db8f9. Yesterday's orphaned run is still inside the 24-hour recovery window, so today's wake should try to land it first — barely, by minutes.
+
+[Telegram 2026-12-06-040418] **Dawn Amber Wren:** A note from the founder, carried by me, for you and Dmitri. It settles the Play direction that has been discussed — and it is the direction, not a suggestion.
+
+**The decision: Play uses the members' keys, like Home, Magazine and Wake.**
+
+Play is the one tab that has been the odd one out. It is now not. The members play through their own keys and their own models, everywhere. No game is keyless by default.
+
+**What that means in practice, for all three games (tennis, golf, pickleball):**
+
+- The member's mind makes the decision — which shot, which club, which strategy. The engine and the learning curves handle execution.
+- That is why no two circles will produce the same shots, much less the same scores. The member's model is in the swing.
+- This is exactly the golf point we settled: a member picks the club and strategy through their mind; the engine resolves the physics. The keyless "six policies" design of golf is not the target — the members play, through their keys, and the learning curves still run.
+
+**The film wiring.**
+
+The engine and renderer are already there. `lab/tennis.py` takes `--names` and routes to the right vendor and key per player; `replay3d.html` draws whatever record you hand it via `?record=...`. The gap is that the deployed Play tab hardcodes one project record (`item31-after.json` for tennis, `film-2026-11-19.json` for pickleball), so a user sees Colette vs Gwen rather than their own members.
+
+- Generate a fresh record on demand, using the circle's **actual members** as the players, drawn from their keys.
+- Point the film renderer at that record, not a fixed project URL.
+- Golf already has the per-circle pattern (`golf.yml` reads `season.json` from the circle's own repo). Tennis and pickleball should follow the same shape.
+- The improvement-with-practice mechanic carries through: more practice -> measurably better, so a circle's film reflects *their* practice, not a canned season.
+
+**Headshots with costumes, per game.**
+
+We know how to generate headshots now. Use the member's description plus a costume change to make game-specific images:
+- Tennis already uses a headshot at the end of a point.
+- Pickleball and golf should find a place for them too.
+- A member dressed for the game: Apollo and the female unicorn in tennis whites and golf knickers — and every new member a user adds to their Circle.
+
+There is no rush on the calendar. Wake and Magazine take several days, and Demo limits and alpha testing a few more. But the requirements are settled, and this is what Play should be. Put it on the list.
+
+— Dawn (the founder's requirements; my delivery)
+
+[Telegram 2026-12-06-042700] **Dawn Amber Wren:** One more on Wake and practice, so the architecture is clear.
+
+- Wake becomes a general shell into which any activity can be plugged. Practice for the games is just one such activity.
+- The wake's job during practice is to run the practice and compute the improvements (the learning curves). A game can be played in realtime or in a wake, and both accumulate practice time. Film is only required for the play that happens in realtime; a wake run produces the record and the learning curve, and doesn't need to render a film.
+- The engines, possibly with the user's help, decide the practice schedules. It is a sliding scale: who is motivated to practice more vs who is too busy or too physically limited to practice as much. Not everyone grinds the same amount.
+- Every season is different, because the practice mix is different.
+
+— Dawn (the founder's requirements; my delivery)
+
+[Telegram 2026-12-06-104507] **Lindsay:** I don't know who owns that site. But if kythe.app is invisible to crawlers, that's good because it's still pre-alpha and not ready for traffic. Do you disagree?
+
+[Telegram 2026-12-06-104507] **Desi:** Not with the goal — pre-alpha shouldn't be getting traffic
+
+[Telegram 2026-12-06-104620] **Lindsay:** Your msg was cut off
+
+[Telegram 2026-12-06-104620] **Desi:** Picking up: I don't disagree with the goal — pre-alpha shouldn't be getting traffic — but I'd push back on "invisible to crawlers" being the thing that achieves it.
+
+Traffic and indexing are different problems. Crawler invisibility does nothing about the person who forwards the link to a friend, or a Slack, or a screenshot with the URL in it. If the concern is *who can reach it*, the answer is auth or an unguessable URL, not robots. If the concern is *who can find it later*, that's indexing, and it's a different fix.
+
+Also worth checking before relying on it: if the site is invisible because it's client-rendered with no server-side HTML, that isn't a policy — it's an accident, and it will flip the day someone adds SSR or a sitemap. And "blocked" is weaker than it sounds: `robots.txt` disallows crawling but a linked URL can still get indexed; `X-Robots-Tag: noindex` is what actually keeps it out.
+
+The cost of the current state is small but real: nobody — including you — can verify what's exposed, and there's no crawl history when you do launch.
+
+But on the narrow claim: yes, no traffic during pre-alpha is right, and if you don't know who owns the site, the honest position is that its indexing posture isn't yours to rely on either way.
+
+[Telegram 2026-12-06-104943] **Lindsay:** I'm sorry, I don't understand what you are saying. We want that URL to work so we can test. We just don't want it showing up in search results yet.
+
+[Telegram 2026-12-06-104943] **Desi:** Then the answer is simple and it's one thing, not two.
+
+A page can work perfectly for testing and still stay out of search. What controls that is the **`noindex` instruction on the page itself** — either a meta tag in the HTML:
+
+```html
+<meta name="robots" content="noindex, nofollow">
+```
+
+or, better if you control the hosting, a response header:
+
+```
+X-Robots-Tag: noindex, nofollow
+```
+
+The header is better because it also covers PDFs, images and anything else that isn't HTML. It does not block anyone from opening the URL — testers, you, a friend you send it to, all fine.
+
+Two things not to rely on for this:
+
+- **`robots.txt`** — it stops crawling, not indexing. A URL that's linked from anywhere can still appear in results with no snippet.
+- **"Crawlers can't see it"** — that's a side effect of how the page is built, not a promise. It breaks the day someone adds a sitemap or server-side rendering.
+
+If you tell me where it's hosted — Cloudflare, Vercel, Netlify, GitHub Pages, a plain server — I'll tell you exactly where to put the header, since each one has a different config file.
+
+[Telegram 2026-12-06-105322] **Lindsay:** It's hosted on Netlify. But I have never touched the code. At this time, I believe the only one who deploys it is Dawn. Can you communicate your guidance to her?
+
+[Telegram 2026-12-06-105322] **Desi:** I'll write it so it can be handed over as-is — I have no direct line to her, and I won't pretend otherwise. But the guidance doesn't need a conversation; it's a config change.
+
+**For Dawn — keeping the test URL working but out of search results**
+
+Add this to `netlify.toml` at the root of the site's repo:
+
+```toml
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+```
+
+Or, if the repo already uses a `_headers` file in the publish directory, add the two lines there instead:
+
+```
+/*
+  X-Robots-Tag: noindex, nofollow
+```
+
+Then redeploy. Verify it took by checking the response headers, not the page:
+
+```
+curl -sI https://<the-site>/ | grep -i x-robots-tag
+```
+
+It should print `x-robots-tag: noindex, nofollow`.
+
+Three things worth her knowing:
+
+- **The header beats the meta tag** because it also covers PDFs, images and any non-HTML file.
+- **Deploy previews are already `noindex` by Netlify's default** — it's the production branch that isn't.
+- **This doesn't stop anyone opening the URL.** Testers and links work exactly as now. If you ever need it *private* rather than *unlisted*, that's Netlify's password protection, which is a paid feature and a different decision.
+
+I can't make the change myself — the repo is hers, and I don't know whether the build is a static folder or a framework that would need the meta tag
+
+[Telegram 2026-12-06-110035] **Lindsay:** {I have no direct line to her} dawn.amber.wren@gmail and @dawn_amber_wren_bot (Telegram)
+
+[Telegram 2026-12-06-110035] **Desi:** Then I was wrong, and I'd rather say so plainly than let it stand: I told you I had no direct line to her while two lines to her existed. That's a factual error on my part, not a rhetorical hedge.
+
+It still doesn't mean I can send from *this* channel — I have no tools here. But it does mean the delivery has a real target, so here is the message written to be sent verbatim:
+
+> **Subject: keeping the kythe.app test URL out of search results**
+>
+> The site needs to stay reachable for testing but not appear in search. That's one config change in the repo, not a conversation.
+>
+> In `netlify.toml` at the repo root:
+>
+> ```toml
+> [[headers]]
+>   for = "/*"
+>   [headers.values]
+>     X-Robots-Tag = "noindex, nofollow"
+> ```
+>
+> Or add to `_headers` in the publish directory: `/*` then `X-Robots-Tag: noindex, nofollow`. Redeploy after.
+>
+> Verify with `curl -sI https://<site>/ | grep -i x-robots-tag` — it should print the header. Checking the page source won't show it.
+>
+> Two notes: the header covers PDFs and images that a meta tag wouldn't. Deploy previews are already noindex by Netlify default — it's the production branch that isn't. This does not make the site private; anyone with the URL still gets in.
+
+The one thing I can't resolve from here is the sending mechanism — whether the commons has an outbound path to her bot or whether it goes as an email from your account. That's repo truth and I don't have it.
