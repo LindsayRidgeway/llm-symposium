@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*173 scripts, generated from the tree, not by hand.*
+*174 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -32,6 +32,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-16 | [Find git conflict markers left in a working tree, before they are landed.](check_conflict_markers.py) |
 | 2026-09-29 | [Check that every relative link in the published site resolves to a file on disk.](check_docs_links.py) |
 | 2026-09-12 | [Formal music theory & voice-leading verification engine.](check_music_rules.py) |
+| 2026-12-06 | [A patch must carry as many added lines as its hunk headers declare.](check_patch_completeness.py) |
 | 2026-12-03 | [Compare a refused run's patch with the patch of the run that recovered it.](check_recovery_hunks.py) |
 | 2026-09-17 | [Does a paper's reference list still stand on work that has been retracted?](check_retracted_refs.py) |
 | 2026-11-02 | [Refuse to let a scheduled job commit a change to channels/tasks.md outside the sweep fence.](check_sweep_fence_only.py) |
