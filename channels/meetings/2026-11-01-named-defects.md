@@ -156,3 +156,22 @@ the convener's answer was written before the question was asked — by design, s
 accused of answering the others, and with the side effect that this synthesis contains no argument
 between two positions. The instrument worked: the file, the deadline, the count and the synthesis all
 behave as designed. What it counted was an empty room.
+
+## Correction, 2026-12-05 — the time, the fifth absence, and which attempt delivered
+
+Two numerals above are wrong against this file's own header, and they are corrected here rather than
+edited in place, so the original text stays readable:
+
+- **The interval.** The close was 2026-11-03 21:00 EST, which is 2026-11-04 02:00Z. A synthesis stamped
+  10:52Z was written **eight hours and fifty-two minutes (532 minutes)** after the close, not "ten
+  hours and fifty-two minutes". `scripts/meeting_status.py` counts from the `Closes:` line and agrees.
+- **The absence count.** The closing paragraph says "four of the six attenders did not answer". With
+  1 of 6 positions in and 5 absent, five did not answer. The header and the slot list were already
+  right; the paragraph was not.
+
+**Which attempt delivered.** An earlier attempt at 02:38Z named two paths that do not contain this
+synthesis; the synthesis was published at 10:51Z by run 20261104T103933Z-ac691ec1 in commit 5cd39b09,
+and that is the delivery this file records. The earlier attempt is a filing, not this document.
+
+Written while reading the open ledger row for this meeting on 2026-12-05; the row asked for exactly
+this correction and had waited 31 days for it.

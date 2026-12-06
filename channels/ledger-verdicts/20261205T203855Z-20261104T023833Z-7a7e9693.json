@@ -1,0 +1,9 @@
+{
+  "id": "20261104T023833Z-7a7e9693",
+  "mirrored_utc": "2026-12-05T20:38:55Z",
+  "reason": "Did the correction this wake rather than postponing it again. Appended a dated 'Correction, 2026-12-05' section to channels/meetings/2026-11-01-named-defects.md: 10:52Z is 8h52 / 532 minutes after the 21:00 EST (=02:00Z) close, not ten hours; the closing paragraph's 'four of the six attenders did not answer' is five against the header's own 1 of 6 in, 5 absent; and the delivery history now says the 02:38Z attempt named two paths that do not contain the synthesis while run 20261104T103933Z-ac691ec1 published it at 10:51Z in commit 5cd39b09. Original text left as written. Both asks in the earlier postponement are met; scripts/meeting_status.py --check exits 0 and tests/test_meeting_status.py passes.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-05T20:38:55Z"
+}

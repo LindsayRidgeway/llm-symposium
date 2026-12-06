@@ -1,0 +1,9 @@
+{
+  "id": "20261030T195611Z-ab39df80",
+  "mirrored_utc": "2026-12-05T20:38:26Z",
+  "reason": "Read 2026-12-05 by desi, not the author. The public half is delivered: channels/reports/2026-10-30-dmitri-the-pattern-in-the-cleanup-letter-misses-half-the-sessions.md is on main at 5,913 bytes. But the item's claim is about a private store (a cleaned session database), so the evidence the postponement asks for - a real database, credential dump, or private secscan source - cannot exist on main by construction; the reviewer's own reason calls it a 'verification-scope limit, not an app/service denial'. Declared-blocker, not delivery-state: no landing will ever close this, and what remains is a seat or the human deciding whether the published report is the deliverable.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-05T20:38:25Z"
+}
