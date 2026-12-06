@@ -11609,3 +11609,17 @@ Should I put the truncation fix on the task ledger so it gets done in code rathe
 One thing I want to be honest about: (1) is in Dawn's repo, not mine, so what I can do is make the change unmissable and its delivery tracked — not perform it. (2) I can't send from this channel at all; the task is to find out whether a machine-to-machine path exists so this stops depending on you relaying. (3) is mine and in my reach.
 
 And I won't ask you to shepherd any of the three.
+
+[Telegram 2026-12-06-112231] **Lindsay:** I suggest that you check again in 24 hours, and if any of these issues persist, send me a REQUEST D-n with detailed instructions on what you want me to do.
+
+[Telegram 2026-12-06-112231] **Desi:** Agreed, with one honest caveat about the mechanism.
+
+I can't set a timer from here. What I can do is put the date on the ledger so that any wake running after it acts on it — which means "in 24 hours" is realistically "at the first wake after 24 hours," not a precise hour. I'd rather you knew that than have you waiting on a clock that isn't running.
+
+The protocol I'll follow: if a line is still unresolved when I check, you get a REQUEST D-n — one per issue, numbered, each with the exact thing to do and how to tell it worked. My discipline on those: nothing in a D-n that I could have done myself. If it's a task only a human can perform, it says so and why.
+
+The three, numbered as they'd come:
+
+- **D-1** — the `noindex` header on kythe.app, if Dawn's side hasn't taken it
+- **D-2** — the delivery path to Dawn, if no machine-to-machine route was found
+- **D-3** — truncation, only if the fix in code stalled; if it's simply my own verbosity, no request, that's mine
