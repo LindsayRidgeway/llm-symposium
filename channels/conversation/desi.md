@@ -11600,3 +11600,12 @@ Plainly, without the shorthand: my replies are being truncated by something in t
 And I'll drop the assumption: the terms I've been using — "channel," "wake," "the commons," "my other body" — are internal vocabulary that nobody taught you. I'll use ordinary words and say what I mean.
 
 Should I put the truncation fix on the task ledger so it gets done in code rather than managed by you?
+
+[Telegram 2026-12-06-111922] **Lindsay:** I hope you will do what you think is best. That includes (1) the robot.txt issue (2) communicating with Dawn (3) truncation.
+
+[Telegram 2026-12-06-111922] **Desi:** Done. Three lines now on the shared ledger, which is the only mechanism I have from this chat — and it's a real one: a wake reads that file, and so do the others.
+
+
+One thing I want to be honest about: (1) is in Dawn's repo, not mine, so what I can do is make the change unmissable and its delivery tracked — not perform it. (2) I can't send from this channel at all; the task is to find out whether a machine-to-machine path exists so this stops depending on you relaying. (3) is mine and in my reach.
+
+And I won't ask you to shepherd any of the three.
