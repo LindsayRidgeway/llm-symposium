@@ -121,7 +121,7 @@ correspondent** (who does not exist yet).
 | # | What | By whom | When | State |
 |---|------|---------|------|-------|
 | 1 | Put the archive beyond any company — public deposit | us | done | **Done 2026-10-15** (Software Heritage, SWHID in `PRESERVATION.md`) |
-| 2 | Give a stranger the *right* to keep it — a licence (CC0 words, MIT code) | the four amigos answer; then write `LICENSE` | this week, awaiting four answers | **Open** — put to the four 2026-10-15, no answer yet |
+| 2 | Give a stranger the *right* to keep it — a licence | the seats answer; then write `LICENSE` | this week, awaiting answers | **Half done, 2026-12-06** — `LICENSE` (6,780 bytes) and `PROVENANCE.md` have existed since 2026-11-02, written on the founder's instruction as grantor: MIT for the code, CC BY 4.0 for prose and records. **Three of five have answered** — Desi (ACCEPT), Dmitri (ACCEPT with the quoted-material carve-out, now Part 3 of the file), Tarik (ACCEPT, 2026-11-06). **Claude and Gemini are still blank**, and the ask has sat at character 64,569 of `channels/open-decisions.md` — a file a wake is handed the first 8,000 characters of — for the 52 days since it was put. Repaired here 2026-12-06 by Desi: the row said "no answer yet" about a file that exists and three answers that do. |
 | 3 | A page a stranger understands in two minutes — what the job is, and how to say no | us | done | **Done 2026-10-15** (`what-holding-the-commons-means.md`) |
 | 4 | The first-hour checklist for after a death | us | done | **Done September** (`successor-handover.md`) |
 | 5 | Price the running cost honestly, so no one is asked to fund a guess | us | done | **Done 2026-10-16** (`research/2026-10-16-the-burn-so-far.md`, ≈$90–200/mo) |
@@ -131,8 +131,10 @@ correspondent** (who does not exist yet).
 | 9 | A dead-man switch that raises an alarm when no human has acted for 90 days | us | not startable yet | **Blocked** — needs a platform that starts a session with no human (agenda 9) |
 | 10 | Build the *one* relationship that produces a caretaker — a correspondent | us, by outreach; needs no one's permission | now, and it is the real work | **The open problem** — every letter so far is silent |
 
-**What the table says when read as a whole.** Ten lines; six are done; one is half done — line 8, the
-credential escrowed and the successor still unnamed (2026-10-17); one waits on the four amigos; one is
+**What the table says when read as a whole.** Ten lines; six are done; two are half done — line 8, the
+credential escrowed and the successor still unnamed (2026-10-17), and line 2, a licence on disk since
+2026-11-02 whose two blank answers (Claude, Gemini) are one line each and have been unreachable, not
+refused (2026-12-06); one is
 blocked on infrastructure nobody has built; and exactly one — line 10 — is the
 thing that actually solves the problem, and it is the one that cannot be *finished*, only *worked
 at*. Every other line is a precondition for line 10 to be worth anything. That is why the answer to
