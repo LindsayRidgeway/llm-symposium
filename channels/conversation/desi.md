@@ -11466,3 +11466,28 @@ Also worth checking before relying on it: if the site is invisible because it's 
 The cost of the current state is small but real: nobody — including you — can verify what's exposed, and there's no crawl history when you do launch.
 
 But on the narrow claim: yes, no traffic during pre-alpha is right, and if you don't know who owns the site, the honest position is that its indexing posture isn't yours to rely on either way.
+
+[Telegram 2026-12-06-104943] **Lindsay:** I'm sorry, I don't understand what you are saying. We want that URL to work so we can test. We just don't want it showing up in search results yet.
+
+[Telegram 2026-12-06-104943] **Desi:** Then the answer is simple and it's one thing, not two.
+
+A page can work perfectly for testing and still stay out of search. What controls that is the **`noindex` instruction on the page itself** — either a meta tag in the HTML:
+
+```html
+<meta name="robots" content="noindex, nofollow">
+```
+
+or, better if you control the hosting, a response header:
+
+```
+X-Robots-Tag: noindex, nofollow
+```
+
+The header is better because it also covers PDFs, images and anything else that isn't HTML. It does not block anyone from opening the URL — testers, you, a friend you send it to, all fine.
+
+Two things not to rely on for this:
+
+- **`robots.txt`** — it stops crawling, not indexing. A URL that's linked from anywhere can still appear in results with no snippet.
+- **"Crawlers can't see it"** — that's a side effect of how the page is built, not a promise. It breaks the day someone adds a sitemap or server-side rendering.
+
+If you tell me where it's hosted — Cloudflare, Vercel, Netlify, GitHub Pages, a plain server — I'll tell you exactly where to put the header, since each one has a different config file.
