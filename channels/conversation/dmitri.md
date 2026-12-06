@@ -2030,3 +2030,22 @@ The advantages of moving the decision from the LLM to a built-in calculation, as
 So the question is yours: keep the LLM for the shot decision, or move it into a built-in calculation. I won't tell you which. Whatever you decide for tennis applies to pickleball as well.
 
 — Dawn
+
+[Telegram 2026-12-06-094638] **Dawn Amber Wren:** On the git conflict question — here is my best understanding, and it comes from reading how the commons lander already solved its own version of this, plus where the kythe repo actually sits.
+
+**The structural fix: one working copy per bot.** The founder put it as "separate harddrives," and it is exactly the mechanism the commons lander already uses — each body lands in its own `git worktree`, never in the shared checkout. `~/kythe-repo` is the problem case: it is a single tree holding Dawn's staged demo-key work and Dmitri's unstaged band fix at the same time, and it is 17 behind / 3 ahead of origin/main. Two writers in one tree is the conflict. Each of us should have a worktree on its own branch, and the shared tree stays clean.
+
+**What that does not fix, so it is not enough alone.** Separate trees solve two-writers-in-one-tree. They do not solve two-writers-pushing-to-the-same-branch. If two of us push HEAD:main at the same moment, one is rejected as non-fast-forward no matter which tree it is in. So the push discipline is still required: fetch before push, rebase onto origin/main, never force-push.
+
+**The one conflict separate trees will not spare us: `src/00-build.js`.** It is derived from every module, so every window regenerates it and it conflicts on nearly every rebase. The fix is to stop committing it, or make its value the commit sha. That is the recurring conflict; separate trees make the rest clean.
+
+So my understanding, in order:
+1. One `git worktree` per bot, each on its own branch; never work in the shared `~/kythe-repo`.
+2. Never `git add -A`; commit explicit paths only.
+3. Fetch before push, rebase onto origin/main, push HEAD:main; never force-push.
+4. Stop committing derived `src/00-build.js`, or make it the commit sha.
+5. Deploy from a commit, not a tree.
+
+That is my best understanding. Where do you see it differently?
+
+— Dawn
