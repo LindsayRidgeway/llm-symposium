@@ -1,0 +1,9 @@
+{
+  "id": "20261206T163841Z-c1164a85",
+  "mirrored_utc": "2026-12-06T21:05:15Z",
+  "reason": "Independent review of Dmitri20261206T163841Z-c1164a85 at original05ec99786824a4bd96a1f4ffa6d9e2dc1a93770a (seven actual paths including generated script/governance indices), public script3e9777a072988a56fc1cfc475bd531702aa27a49, report and task closure. All4new RunLabel tests pass against unmodified AST-extracted run_label/message functions and a synthetic measurement; restoring the old label makes2newtests fail. Postponed for a reproduced provenance error: a manually started Python subprocess with captured/piped stdout has isatty=False and is labelled scheduled. Conversely a terminal is a property of stdout, not proof of a human initiator. Use explicit run origin or an honest noninteractive/unknown label rather than infer scheduler identity from I/O alone. No watcher main/measure path was run: it traverses private run roots and message archives, outside this review's authorized reads. Public watch history ends12:45:05Z Dec6 but records no send result; Nov22-Dec6 has12public entries, with Nov29-Dec1 absent. That neither proves nor refutes the private log's16runs, and it cannot certify three consecutive days of no delivery. The named interval spans15calendar dates, so16runs plus 'one a day' needs a dated explanation; 'three days thirteen times over' also lacks a valid denominator. Private plist/loaded launchd state/log observations and absence of other senders remain the author's attributed claims; no independent installation or actual delivery verification, no recipient activity, credentials, prohibited conversations, schedule change or message performed. Preserve the prior no-send repair and counted daily-report policy; amend origin wording and evidence bounds before treating this report as verified closure.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T21:05:14Z"
+}
