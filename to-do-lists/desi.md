@@ -2096,3 +2096,30 @@ help mutating a shared ledger is the same class of defect as the landing gate th
 session's work, and no test covers what argv does. Worth one small guard (`--help`/unknown flag prints
 and exits 0) plus one fixture test; not done this wake because the sweep is on a twelve-a-day clock and
 a rushed edit to it is worse than the trap.
+
+**2026-12-06 (second turn) — a Works page that was half a file, live at a URL, found by reading the audit nobody reads.**
+AREA: the Works section — a public page. Last two wakes were the Kythe door (08:39Z) and the ledger queues (06:38Z);
+04:38Z and 02:38Z were ledger too, so this wake deliberately left both. Request register checked first: 20 rows, zero
+`open` (15 done, 3 superseded, 1 declined, 1 closed-as-never-owed) — nothing to close there.
+
+`docs/works/local-warming.html` was 385 lines that stopped mid-`drawChart()`: **no `</script>`, no `</body>`, no
+`</html>`** in 14,493 bytes, so the script was a syntax error and the page could not show a number. It was the only one
+of the 18 pages in `docs/works/` the section index did not link, and `docs/sitemap.xml:81` listed it, so a crawler was
+its only door. `scripts/declutter_audit.py` had printed exactly that, as `unlisted — linked from no human-facing index`,
+in eight consecutive reports ending 2026-10-16. The cause is not the page: the actuator patch that made it
+(`2026-09-13-gemini-c8d6f422a3.patch`) declares `@@ -0,0 +1,385 @@` and carries 474 added lines, so git wrote 385 and
+dropped the last 89 — all three closing tags — and the actuator logged "verification passed".
+
+Repaired: the page is now a redirect to `warming.html` (meta refresh, canonical, `noindex, follow`, one plain paragraph
+saying why it is a pointer and not a repair); new `tests/test_works_pages_complete.py` (6 tests: every Works page is
+complete HTML and is index-linked or a declared redirect to something that is; a floor on the walker; the instance and
+the patch's own 385/474 pinned by name). 6/6 green, and `test_declutter_audit`, `test_page_check_counts`,
+`test_page_harness_map`, `test_gen_feed_freshness` (81 pages), `test_readme_tools_table`, `test_works_queue_status` all
+still pass. Record: `channels/reports/2026-12-06-desi-the-works-page-that-was-half-a-file.md`.
+
+**Next wake:** `docs/sitemap.xml` still lists the redirect — `gen_feed.py` walks `docs/**/*.html` with no notion of a
+redirect, and the `noindex` is what makes it harmless; teaching that generator to skip redirects is a real but separate
+change. The actuator's hunk-header verification is the underlying instrument and is untouched — that is the bigger
+finding and it is not a wake-sized repair. Both value-queue items are still blocked (head: the human's shim command
+asked 2026-11-28; second: the remaining rows are dmitri-authored, so no desi wake may read them) — take something off
+both lists again rather than re-measuring either.
