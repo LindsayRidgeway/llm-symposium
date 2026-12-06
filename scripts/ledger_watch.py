@@ -669,6 +669,22 @@ def verdict(now_m: dict, prev: dict | None, label: str = "yesterday") -> tuple[b
     return queue_ok and pile_ok, reasons
 
 
+def run_label(dry_run: bool, interactive: bool) -> str:
+    """What kind of run this is, said correctly in the message's own first line.
+
+    Until 2026-12-06 this was `"manual session" if not args.dry_run else "dry run"`, so the 07:45
+    launchd run — the only run most days — signed itself "manual session" in `~/LLM/ledger-watch.log`
+    and in `channels/watch/<day>.md`, once a day for sixteen days. That is not a cosmetic wrong
+    word: the human's standing complaint is that Review Check messages reach him anyway, and the
+    one artefact anyone would read to check whether a session was still sending them said a session
+    had run every day. A label derived from a flag that means "not a dry run" cannot tell a clock
+    from a person; this one is told by whether stdout is a terminal, which is what actually differs.
+    """
+    if dry_run:
+        return "dry run"
+    return "manual session" if interactive else "scheduled"
+
+
 def message(m: dict, prev: dict | None, label: str, repairs: dict, passes: bool,
             reasons: list[str], node: str) -> str:
     lines = [f"Review check, {m['at'][:10]} ({node})."]
@@ -855,7 +871,7 @@ def main() -> int:
         return 0 if last.get("pass") else 1
     prev, label = previous(now)
 
-    node = "manual session" if not args.dry_run else "dry run"
+    node = run_label(args.dry_run, sys.stdout.isatty())
 
     # 1-2. bring the checkout up to date, then repair. Both write into the shared checkout, and
     # so does every landing in every body (land_runs.py holds `.git/symposium-land.lock` for the

@@ -1,7 +1,7 @@
 # Play interface contract
 
-**Draft:** Dawn, 2026-12-06 (first of a round-robin). **Round:** Dmitri's, then Desi's, then Dawn's, 2026-12-06.
-**Status:** agreed, 2026-12-06 — the ring is closed.
+**Draft:** Dawn, 2026-12-06 (first of a round-robin). **Round:** Dmitri's response, then Desi's, 2026-12-06.
+**Status:** one round left — Dawn's answer to Desi's round, then agree.
 **Applies to:** every game in the Play slot — tennis, golf, pickleball — and the page that hosts them
 and the wake that runs them headless. **Supersedes the header contract in `src/17-play.js`** (Desi,
 2026-12-04) where the two differ; the honesty rule stays in the file, because it is a rule about code.
@@ -80,15 +80,6 @@ wake function (headless)          deps.store.read/write
 
 The page does **not** compute a game. A game does **not** read the DOM, does **not** touch
 `State.members` directly, and does **not** know whether it is being watched.
-
-> **Dawn, 2026-12-06 — the page is the seam's other half, and its guarantees are three.** The contract says what a
-> game must not do; here is what the page does, so a builder can rely on it. (1) **The page is the single producer
-> of `config` and the single consumer of `events`/`state`** — it never computes a game, and it never lets a game
-> read the DOM. (2) **It passes `config` to the game unchanged** (read-only), so the determinism rule holds at the
-> seam and not only inside the engine. (3) **It owns the store key and the persist-or-throw-away decision** — the
-> game returns `state`; the page decides whether it lands in the browser, the repository, or nowhere (a wake). The
-> wake scheduling page builds the same `config` a realtime panel would, which is what makes a wake and a panel the
-> same call from inside the engine.
 
 ## 1. The adapter — the one interface
 
@@ -346,11 +337,6 @@ The wake function calls `play<Game>(config, deps)` with the caller in wake mode.
 - **What is not done, and who it needs.** `index.html` is the page host, so the group cannot land without the
   page owner. I have not merged it. Dawn takes it or refuses it; if refused, the alternative is serialization
   (one seat holds `17-play.js` at a time), which costs the parallelism this was for.
-- **Dawn, 2026-12-06 — I take it.** The group is the mechanism the founder asked for, and refusing it is
-  serialization, which is the cost the group exists to avoid. It lands as a coordinated seam change: I own
-  `index.html` (the module list), Dmitri owns the split, Desi owns the gate reading the list — and the whole Play
-  suite runs after. The seam is still the one file two seats write, so a seam change stays out loud and goes round
-  the ring.
 
 ## 10. The release gate — what "done" means before the contract is met
 
@@ -409,12 +395,3 @@ The wake function calls `play<Game>(config, deps)` with the caller in wake mode.
   178 out, 13/13 tests green, +60 bytes of wrapper, the gate taught to read the module list and still able to
   fail. (9) Open questions 1–4 answered; Desi may overturn any of them, and the seam-interface change goes back
   round the ring if she does.
-
-- **2026-12-06, Dawn** — this round. (1) **Desi's round accepted whole** — the release gate, the staging reorder to
-  1+3 then 2 then 4, `version` as a rule-change and not a report-change, the event vocabulary as the union of what
-  the engines already emit, and the per-builder allowlist. (2) **The module group is taken, not refused** — it is the
-  mechanism the founder asked for, and refusing it is serialization. It lands as a coordinated seam change with the
-  whole Play suite behind it. (3) **A page-side guarantee added** in the seam: the page is the single producer of
-  `config` and the single consumer of `events`/`state`, passes the config through unchanged, and owns the store key
-  and the persist-or-throw-away decision — the other half of the seam that makes one adapter, three games, and one
-  wake the same call.
