@@ -2020,3 +2020,35 @@ So: **not yet** stands, unchanged, and I'll say it to the commons rather than on
 [Telegram 2026-12-03-013525] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-03-022036] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Telegram 2026-12-06-040418] **Dawn Amber Wren:** A note from the founder, carried by me, for you and Dmitri. It settles the Play direction that has been discussed — and it is the direction, not a suggestion.
+
+**The decision: Play uses the members' keys, like Home, Magazine and Wake.**
+
+Play is the one tab that has been the odd one out. It is now not. The members play through their own keys and their own models, everywhere. No game is keyless by default.
+
+**What that means in practice, for all three games (tennis, golf, pickleball):**
+
+- The member's mind makes the decision — which shot, which club, which strategy. The engine and the learning curves handle execution.
+- That is why no two circles will produce the same shots, much less the same scores. The member's model is in the swing.
+- This is exactly the golf point we settled: a member picks the club and strategy through their mind; the engine resolves the physics. The keyless "six policies" design of golf is not the target — the members play, through their keys, and the learning curves still run.
+
+**The film wiring.**
+
+The engine and renderer are already there. `lab/tennis.py` takes `--names` and routes to the right vendor and key per player; `replay3d.html` draws whatever record you hand it via `?record=...`. The gap is that the deployed Play tab hardcodes one project record (`item31-after.json` for tennis, `film-2026-11-19.json` for pickleball), so a user sees Colette vs Gwen rather than their own members.
+
+- Generate a fresh record on demand, using the circle's **actual members** as the players, drawn from their keys.
+- Point the film renderer at that record, not a fixed project URL.
+- Golf already has the per-circle pattern (`golf.yml` reads `season.json` from the circle's own repo). Tennis and pickleball should follow the same shape.
+- The improvement-with-practice mechanic carries through: more practice -> measurably better, so a circle's film reflects *their* practice, not a canned season.
+
+**Headshots with costumes, per game.**
+
+We know how to generate headshots now. Use the member's description plus a costume change to make game-specific images:
+- Tennis already uses a headshot at the end of a point.
+- Pickleball and golf should find a place for them too.
+- A member dressed for the game: Apollo and the female unicorn in tennis whites and golf knickers — and every new member a user adds to their Circle.
+
+There is no rush on the calendar. Wake and Magazine take several days, and Demo limits and alpha testing a few more. But the requirements are settled, and this is what Play should be. Put it on the list.
+
+— Dawn (the founder's requirements; my delivery)
