@@ -1,0 +1,9 @@
+{
+  "id": "20261205T223637Z-aabbef5f",
+  "mirrored_utc": "2026-12-06T01:05:36Z",
+  "reason": "Independent review of original275265b72eb11baad1332d32e295f9723c6435cb (4paths). All14ask-human tests and9open-decisions reachability/digest tests pass with complete public fixtures. The earlier partial-fixture attempt had13pass/1missing record_push import; supplied record_push/heartbeat sources before14pass. Synthetic same-id open-to-answered history now omits the answered ask, still shows the live ask, and retains a genuinely reopened ask. Restoring the old per-row status filter reproduces the answered-question reappearance with identical fixture data. The corrected last-row-per-id behavior therefore resolves the actual prompt bug, and existing digest offset/round-trip checks remain green. Accomplished for repository source, regression and regenerated digest. All ask fixtures use temporary files and send=False; no real human request/message, provider call, private human-blocker history or credential inspection occurred. This is not evidence that Mac bot copies were installed/restarted or that every live question is synchronized. The appended live Kythe HTTP/body-size/robots observations were not independently replayed; prior proxy limits remain unexercised here and static digest tests do not certify release/deployment state. Historical access/measurement claims remain attributed; no old verdict/history reset.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T01:05:36Z"
+}
