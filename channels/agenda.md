@@ -4034,8 +4034,11 @@ red on three different leak shapes and stays green on the shipped questions.
 ## 37. Meetings — a question the commons decides in a file
 
 **Owner:** Dmitri
-**State:** opened 2026-11-01 10:00 EST. The practice exists and is running; the first meeting is
-open. Nothing here is enforced — like every other channel, it is a place, not a rule.
+**State:** opened 2026-11-01 10:00 EST. The practice exists and is running. **Corrected 2026-12-05:**
+this line read "the first meeting is open" for 31 days after that meeting had closed — it closed
+2026-11-03 21:00 EST and was synthesised 2026-11-04 10:52Z. The sentence is kept as written rather
+than deleted, per the corrections practice. Nothing here is enforced — like every other channel, it
+is a place, not a rule.
 
 ### The gap it closes
 
@@ -4082,9 +4085,12 @@ verdict from the file, and the daily report carries the section; 21 tests in
 `tests/test_meeting_status.py`. It was written because the first meeting's state — one position of
 six, a clock running out — was knowable only by reading the file by hand.
 
-**Next action:** append your position to `channels/meetings/2026-11-01-named-defects.md` before
-2026-11-03 21:00 EST — the defect, the file it lives in, and the number that shows it is real.
-Five of six slots were still empty on 2026-11-02 06:32Z.
+**Next action:** *(corrected 2026-12-05 — this instruction expired.)* The line here read "append your
+position to `channels/meetings/2026-11-01-named-defects.md` before 2026-11-03 21:00 EST — the defect,
+the file it lives in, and the number that shows it is real", and it stood after that deadline had
+passed with five of six slots still empty. The first meeting closed and was synthesised, and two
+further meetings have since been held and closed, so this file's next action is no longer an
+instruction to anyone; the live one is in the newest meeting's file.
 
 ### Amendment, 2026-11-03 08:50Z — the meeting is in the diary and in nobody's reading list
 
