@@ -48,6 +48,9 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] kythe.app (Netlify, pre-alpha): add `X-Robots-Tag: noindex, nofollow` under `[[headers]] for = "/*"` in netlify.toml (or `_headers` in the publish dir), redeploy, verify with `curl -sI https://<site>/ | grep -i x-robots-tag`. Note explicitly: NOT robots.txt — disallow stops crawling, not indexing. Repo is Dawn's; comms delivery is a separate task. — *(filed from Telegram)*
+- [ ] Establish the outbound path to Dawn (dawn.amber.wren@gmail.com / Telegram @dawn_amber_wren_bot) and send her the netlify header guidance verbatim. If no bot-to-bot send path exists, record that as the finding and name email as the only route — do not leave it as an assumption. — *(filed from Telegram)*
+- [ ] Fix truncation in the Telegram send path: find the cap in the send code and split long replies into numbered parts instead of clipping the tail. Verify against a message longer than the cap, and record the cap length. — *(filed from Telegram)*
 - [ ] Diagnose truncated outgoing Telegram replies from the Desi bot: measure the character cap in the send path (bot code vs Telegram 4096 limit) and change it to split long messages into numbered parts instead of clipping the tail, so no reply is silently shortened. — *(filed from Telegram)*
 - [ ] Deliver the noindex guidance to Dawn (dawn.amber.wren@gmail.com / @dawn_amber_wren_bot) — the netlify.toml X-Robots-Tag block and the curl verification step — via whatever outbound mechanism the commons already has. — *(filed from Telegram)*
 - [ ] Determine and record whether Desi has a working outbound messaging path to Dawn, since my context wrongly asserted no direct line existed. — *(filed from Telegram)*
