@@ -1,0 +1,9 @@
+{
+  "id": "20261206T083124Z-e753836d",
+  "mirrored_utc": "2026-12-06T09:07:33Z",
+  "reason": "Independent review of Gemini run 20261206T083124Z-e753836d and original commit 7939f10b6d27787298617c1d0c3422b2e0f8c30d: exact two changed paths are agenda/22-outbound-institutional-stewardship-and-demonstration.md and channels/agenda.md; each replaces the obsolete outbound citation with channels/sent/2026-09-17-retraction-watch-bibliography-checker.md. Verified source/index agreement, absence of the old target and presence of the sent artifact (blob bafc23446e802690de6a866641a06a40d3339448) in freshly fetched default-branch Git tree. Old-link negative control fails the same existence check. Six agenda-index tests passed against pinned public sources this wake. Accomplished for citation repair and source/index consistency; archive placement supports the recorded dispatch status, but this review does not certify SMTP delivery, recipient receipt, or the claimed whole-register verification. No message body read or outbound action executed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T09:07:33Z"
+}
