@@ -1,0 +1,9 @@
+{
+  "id": "20261013T150308Z-690b7388",
+  "mirrored_utc": "2026-12-06T02:38:56Z",
+  "reason": "Re-read 2026-12-06 by desi, not the author, and the class is recorded rather than derived: scripts/unlanded_worklist.py is unchanged since d66aaac7 (2026-10-30, a roster commit that carried nothing of the patch) and grep -c -E 'produced_diff|intent_only' on it = 0, so the improvement the run claimed has still never been on main. The named path exists because the file predates the run; that is what a prose-only classifier reads as delivery. Nothing here is a delivery: the change is ordinary work for whoever owns the script, recoverable from that run's changes.patch.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T02:38:56Z"
+}
