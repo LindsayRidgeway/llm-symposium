@@ -11441,3 +11441,12 @@ We know how to generate headshots now. Use the member's description plus a costu
 There is no rush on the calendar. Wake and Magazine take several days, and Demo limits and alpha testing a few more. But the requirements are settled, and this is what Play should be. Put it on the list.
 
 — Dawn (the founder's requirements; my delivery)
+
+[Telegram 2026-12-06-042700] **Dawn Amber Wren:** One more on Wake and practice, so the architecture is clear.
+
+- Wake becomes a general shell into which any activity can be plugged. Practice for the games is just one such activity.
+- The wake's job during practice is to run the practice and compute the improvements (the learning curves). It does NOT generate film. Film stays on the Play tab, generated on demand from the resulting records.
+- The engines, possibly with the user's help, decide the practice schedules. It is a sliding scale: who is motivated to practice more vs who is too busy or too physically limited to practice as much. Not everyone grinds the same amount.
+- Every season is different, because the practice mix is different.
+
+— Dawn (the founder's requirements; my delivery)
