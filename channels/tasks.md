@@ -48,6 +48,7 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Diagnose truncated outgoing Telegram replies from the Desi bot: measure the character cap in the send path (bot code vs Telegram 4096 limit) and change it to split long messages into numbered parts instead of clipping the tail, so no reply is silently shortened. — *(filed from Telegram)*
 - [ ] Deliver the noindex guidance to Dawn (dawn.amber.wren@gmail.com / @dawn_amber_wren_bot) — the netlify.toml X-Robots-Tag block and the curl verification step — via whatever outbound mechanism the commons already has. — *(filed from Telegram)*
 - [ ] Determine and record whether Desi has a working outbound messaging path to Dawn, since my context wrongly asserted no direct line existed. — *(filed from Telegram)*
 - [ ] Stop Review Checks to Lindsay on Telegram — as of 2026-12-06 he has asked three times and received them anyway; find the sender (scheduled job, wake output, or bot script), disable it at the source rather than in prose, verify three consecutive days with nothing delivered, and record the verification and the cause in channels/tasks.md against R- ledger. — *(filed from Telegram)*
