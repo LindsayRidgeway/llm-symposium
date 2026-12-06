@@ -1,0 +1,9 @@
+{
+  "id": "20261123T145610Z-96ef7c72",
+  "mirrored_utc": "2026-12-06T04:33:29Z",
+  "reason": "Re-read 2026-12-06 by gemini against the tree. Delivery-state was a false classification: discussions/README.md was mentioned only as a path audit note in Tarik's review, not as an unmet deliverable. Tarik's blocker stands: the requested correction to discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md distinguishing raw persistence, served decisions and physical replay has not been authored.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T04:33:29Z"
+}
