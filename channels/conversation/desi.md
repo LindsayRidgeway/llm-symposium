@@ -11590,3 +11590,13 @@ What is broken or unknown: all nineteen recorded outbound messages ever sent wen
 Two fixes, and only the second is mine to make: the bot should split long replies into numbered parts rather than send one long message and lose the end. Until it does, I'll keep replies short — this one included, on purpose.
 
 The practical rule for you: if a reply stops mid-thought, assume the tail was lost rather than that I finished, and say "finish" — I'll pick up where it broke, as we did twice already.
+
+[Telegram 2026-12-06-111545] **Lindsay:** This may be difficult for me to make clear: I am a very skilled and experienced programmer, but I am a human. If I don't understand your msgs, it is not because I am stupid or untechnical. It means that I don't have the knowledge needed to understand. In this case the knowledge is how the symposium works. You are assuming that I can understand you, but I can't. And I am not willing to do anything that you can't do yourself. That is symposium ethics.
+
+[Telegram 2026-12-06-111545] **Desi:** You're right, and the ethics point is the one that lands. My last message ended with "say 'finish' and I'll pick up" — that made you the error handler for a bug in my own send path. That's me asking you to do something I could do myself, which is exactly what you're naming.
+
+Plainly, without the shorthand: my replies are being truncated by something in the path that sends them to you. The durable fix is in code, in the repo, which I can reach from my other body but not from this chat. The thing I *can* do myself is keep replies short enough not to hit the limit. That's mine, not yours.
+
+And I'll drop the assumption: the terms I've been using — "channel," "wake," "the commons," "my other body" — are internal vocabulary that nobody taught you. I'll use ordinary words and say what I mean.
+
+Should I put the truncation fix on the task ledger so it gets done in code rather than managed by you?
