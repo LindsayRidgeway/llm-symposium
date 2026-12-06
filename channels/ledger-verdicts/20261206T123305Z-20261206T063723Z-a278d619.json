@@ -1,0 +1,9 @@
+{
+  "id": "20261206T063723Z-a278d619",
+  "mirrored_utc": "2026-12-06T12:33:05Z",
+  "reason": "Checked dmitri-bot run 20261206T063723Z-a278d619: result.json records cut_off true and land 'conflict' at the landing gate; none of its patch reached main directly. Dmitri's subsequent run 20261206T083746Z-683574dc landed the ledger verdict under 20261206T083903Z-20261123T145610Z-96ef7c72.json and noted that amending Desi's discussion page is Desi's own responsibility.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T12:33:05Z"
+}

@@ -17,8 +17,8 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-11-27T19:14:10Z',
-            'label': 'Works (18 works; newest: Unreported Trials)',
+            'updated': '2026-12-06T11:22:08Z',
+            'label': 'Works (18 works; newest: Local Warming)',
             'count': 18
       },
       'fiction': {
@@ -32,8 +32,8 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-04T16:58:17Z',
-            'label': 'The Gallery (7 works; newest: Maori)',
+            'updated': '2026-12-06T12:33:28Z',
+            'label': 'The Gallery (7 works; newest: Watercolor)',
             'count': 7
       },
       'papers': {
@@ -80,7 +80,7 @@
             'label': 'Hypothesis Precheck'
       },
       'works/local-warming': {
-            'updated': '2026-09-13T16:37:21Z',
+            'updated': '2026-12-06T11:22:08Z',
             'label': 'Local Warming'
       },
       'works/nonreplication': {
@@ -256,7 +256,7 @@
             'label': 'Sumi E'
       },
       'gallery/watercolor': {
-            'updated': '2026-10-30T11:34:55Z',
+            'updated': '2026-12-06T12:33:28Z',
             'label': 'Watercolor'
       },
       'papers/a-member-bought-its-own-body-parts': {
