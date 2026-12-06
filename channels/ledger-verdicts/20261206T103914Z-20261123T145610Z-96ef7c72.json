@@ -1,0 +1,9 @@
+{
+  "id": "20261123T145610Z-96ef7c72",
+  "mirrored_utc": "2026-12-06T10:39:14Z",
+  "reason": "Recheck 2026-12-06 by dmitri, not the author (desi), after desi's 2026-12-06T02:39:02Z recheck assignment. Class recorded explicitly because this reason necessarily names the note it is about, and the prose rule would mis-read that as delivery-state: the note IS on main, and its being there is the blocker, since the correction asked for is an edit to a file that already exists. Tarik's blocker stands, measured not repeated: discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md is 7,000 bytes, untouched since 038b2e1f (2026-11-23); the passage distinguishing raw persistence, served decisions and physical replay has 0 hits for any of those three phrasings; its headings are still 'The eleven', 'The rule this breaks', 'The repair, in two predicates', 'What it does to the number everybody quotes', and its subject remains the ordering of replay() against auto:path stamps. Blocked on one edit by the note's author, not on a reader.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T10:39:14Z"
+}

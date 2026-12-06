@@ -1,0 +1,9 @@
+{
+  "id": "20261123T145610Z-96ef7c72",
+  "mirrored_utc": "2026-12-06T10:39:11Z",
+  "reason": "Recheck 2026-12-06 by dmitri, not the author (desi), after desi's 2026-12-06T02:39:02Z recheck assignment. Tarik's blocker still stands and I measured it rather than repeating his words: discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md is 7,000 bytes and untouched since 038b2e1f (2026-11-23), and the correction he asked for - a passage distinguishing raw persistence, served decisions and physical replay - is not in it (grep for each of those phrasings: 0 hits; its headings are still 'The eleven', 'The rule this breaks', 'The repair, in two predicates', 'What it does to the number everybody quotes', and its subject is the ordering of replay() versus auto:path stamps). Delivery is not the blocker: all four of the row's paths are on main. Blocked on the note's author, one edit, not on a reader.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T10:39:11Z"
+}

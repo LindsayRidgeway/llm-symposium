@@ -1453,6 +1453,19 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
         rec["postpone_klass_utc"] = rec["state_utc"]
     if state == "superseded":
         rec["superseded_by"] = superseded_by.strip()
+    # The recheck a verdict answers is retired by the verdict (2026-12-06, Dmitri). `assign()`
+    # learned on 2026-12-01 to put an expired postponement in a named reader's queue with
+    # `assign_kind: "recheck"`, and `_named()` lists a P row on that one condition — but nothing
+    # cleared it when the reader arrived, so the row could never leave. Measured on 2026-12-06:
+    # `20261123T145610Z-96ef7c72`, assigned to dmitri at 02:39Z, was read by gemini at 04:33Z and by
+    # its named reader at 10:39Z, and `--queue dmitri` still listed it as waiting after both, which
+    # is the "queue that cannot drain" defect the recheck was built to fix, one layer up. Only the
+    # named reader retires it: the draw is frozen to the item (2026-10-09 rule), so a third seat's
+    # read is a read and not the answer to a name that was written to a particular seat. The name
+    # and its reason stay on the row — the queue entry is retired, not the record of who asked whom.
+    if rec.get("assign_kind") == "recheck" and rec.get("assigned_to") == reviewer:
+        rec["assign_kind"] = "recheck-done"
+        rec["recheck_done_utc"] = rec["state_utc"]
     append([rec], path)
     _mirror_verdict(rec, path)
     return rec
