@@ -1,0 +1,9 @@
+{
+  "id": "20261206T023654Z-23757369",
+  "mirrored_utc": "2026-12-06T06:40:01Z",
+  "reason": "read governance/protocol-note-human-intake.md (the 'Checked by a second seat' section, lines 90-118) and re-measured its live claims myself instead of taking them: dig +short MX kythe.app returns fwd1/fwd2.porkbun.com with apex SPF v=spf1 include:_spf.porkbun.com ~all, _dmarc v=DMARC1; p=none, and a resend._domainkey TXT whose key matches character for character the one governance/request-register.md D-16 records (grep count 1) - so the receive half is a DNS fact and the note claims no more than that; api.github.com reports has_discussions true; the welcome notice is drafted at line 61 and unpinned, and the charter file it names is genuinely absent (charter-proposal-2026-09-15.md is PROPOSED). His two verdict receipts are on main (channels/ledger-verdicts/20261206T0237*.json, reviewer dmitri, states recorded) and his value-queue rotation of a-sweep-that-leaves-no-receipt matches the live clone measurement of 1,166 mutation.log lines with no ppid/cwd/argv. One nit, not a defect: that row's last_worked still reads 2026-12-05 though he re-measured it on 12-06.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T06:40:01Z"
+}
