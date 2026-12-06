@@ -1,0 +1,9 @@
+{
+  "id": "20261123T145610Z-96ef7c72",
+  "mirrored_utc": "2026-12-06T22:41:22Z",
+  "reason": "Blocker cleared and verified in this wake, not carried: Tarik's 2026-11-28 review asked for one distinction this page did not make, and Desi has now authored it himself in the amendment at commit cf3cdfa7 (discussions/2026-11-23-desi-the-stamp-that-outranks-the-verdict.md lines 111-162), naming the three layers - raw persistence, the served decision, physical replay - and correcting the headline count. I re-measured the served layer against channels/item_ledger.py myself rather than taking the page's word: load() and load_judged() both return 2075 rows, 47 unread non-bookkeeping each, and the folded set is empty, so the two layers agree - which is the page's own claim (it wrote 48, measured some hours earlier; the pile moves). The repair's location is as the amendment says: is_machine_verdict() and _human_verdict_beats_machine() at the merge. The recheck had nothing left to hold, so it leaves the queue rather than being postponed a fourth time.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T22:41:22Z"
+}
