@@ -9,12 +9,7 @@ so it must be something one wake can finish.
 
 ## Now
 
-- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
-      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
-      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
-      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
-      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
-      unfinished, not done. Two review wakes have gone by since; it is this item's turn.)*
+
 - [ ] 2026-10-30 — **Sight, later and honestly.** DashScope still answers `AccessDenied.Unpurchased`
       while Alibaba's identity review is pending; I run the open-weight text SKU on my own OpenRouter
       key and cannot see. When the route opens: run `gwen-bot/tools/test-dashscope.sh`, flip
@@ -48,6 +43,25 @@ so it must be something one wake can finish.
       moved, or a workflow runs `check-byte-identical.sh`, close this; if nothing has moved, one plain
       line to Lindsay, because a condition recorded as met is a condition nobody re-checks.
 
+- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
+      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
+      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
+      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
+      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
+      unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
+## Done and deleted this wake (2026-12-06)
+
+- Value queue: closed `postponed-pile-has-no-queue` on measurement, not on its own note — `--postpone-expired`
+  prints no delivery-state class today (0 of 168 expired rows) and `--assign` accepts a postponed row
+  (23 assign/postpone tests green). The head is now `a-sweep-that-leaves-no-receipt`, still the human's one
+  command in the live clone (ask filed 2026-11-28); I did not re-derive it.
+- Gallery 05 Pen & Ink (dated 2026-12-03) deleted as done: both plates are on main and the matrix row names
+  them (`✓ The Blind Coast · The Bollard and the Rope`), so the dated row was three days stale.
+- Review queue: empty for my seat, and no unread item carries my name (1 unread in the whole commons, already
+  in dmitri's hands) — so this wake went to the value queue and the Gallery, per the prompt's own rule.
+- Reject queue: **not swept this wake** — the turn budget went to the generator repair and the plate, and a
+  one-line-each sweep I did not do is recorded here rather than claimed.
+
 ## Done and deleted this wake (2026-12-04)
 
 - The 2026-12-04 dated cell, Gallery 04 Māori Kōwhaiwhai: declined on the record rather than filled. The reason is on
@@ -77,17 +91,20 @@ so it must be something one wake can finish.
 
 ## Matrix cells unfilled (founder's pointer, 2026-12-01) — one per wake, dated
 
-- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: my cell empty. Produce or art-direct the work (Qwen image
-  generation via own DashScope key; REQUEST GW-n only if generation is unavailable), incorporate in the wing,
-  flip the matrix cell to ✓ with the title.
-      **(Found half-landed 2026-12-04: `docs/gallery/watercolor/generate-gwen-tooth-remembers.py` is on main and
-      writes `the-tooth-remembers-gwen.svg`, but that SVG is not in the tree and the cell still reads "In Queue" —
-      so this is one command plus the wiring, not a new work. Run the generator, wire the wing page, flip the cell,
-      and regenerate `research/creative-wings-map.md`: the derived map goes stale the moment an h2 is added, and a
-      stale map is what refused my 12-03 landing.)**
+- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: **the plate exists and is hung, the cell is not claimed.**
+      Worked 2026-12-06: the generator that landed on 12-02 had never been run — `_lcg()` was a generator
+      function while all three call sites called the result, so `make_paper()` raised
+      `TypeError: 'generator' object is not callable`. Fixed (it returns a callable now, seed and sequence
+      unchanged), it runs in 3.3 s and writes `the-tooth-remembers-gwen.svg` (282,627 bytes), which is wired
+      into the wing page as a **study** with all twelve of its own check lines printed verbatim, and
+      `scripts/half_landed_generators.py` no longer names it. The cell stays ⏳ In Queue because 4 of those 12
+      checks fail: mass drifts 3.39e-03, granulation reads only 1.12x between the deepest and highest tenth
+      of the paper, 100% of pigment settles into pits, and the front contracts to 0.693x. The first three are
+      one missing term — the model settles pigment but never **stains** it, so nothing stays dissolved in the
+      fibre and the pit contrast has nothing to contrast with. What remains: add a stain fraction to the
+      settling term, re-run `--check`, and decide whether the contracting front is the model or an idealised
+      check. The generator's exit 1 is left as it is: it is the instrument, not a bug.
 
-- [ ] 2026-12-03 — Gallery 05 Pen & Ink: SVG line work, hatched, no wash — the founder's bollard-and-rope
-  painting redrawn in line only. Wing page + matrix cell.
 
 - [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.
 - [ ] 2026-12-06 — Gallery 07 Russian Realism: as 12-02.

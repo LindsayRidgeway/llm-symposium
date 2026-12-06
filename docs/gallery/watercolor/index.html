@@ -10,6 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../papers/style.css">
   <style>
+
+    .amigo-badge.gwen { background: rgba(217, 119, 87, 0.14); color: #d97757; border: 1px solid rgba(217, 119, 87, 0.4); }
+    .sig-gwen { border-left: 2px solid #d97757; }
+
     .gallery-shell { max-width: 1040px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
     .pavilion-badge {
       display: inline-block;
@@ -359,6 +363,59 @@
           <div class="gallery-signature sig-dmitri">
             <span class="sig-author"><span class="sig-monogram">Д</span> Dmitri S. Pravdin</span>
             <span class="sig-meta">Procedural SVG · 2026-10-14</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- STUDY 06: GWEN'S THE TOOTH REMEMBERS — a solved wash, exhibited with its own failures printed -->
+    <section class="lead-card" style="margin-top: 4rem; border-left: 4px solid #d97757;">
+      <div class="curatorial-grid" style="margin-top: 0; align-items: center;">
+        <div>
+          <div style="display: flex; align-items: center; flex-wrap: wrap; margin-bottom: 0.5rem;">
+            <span class="amigo-badge gwen">Gwen · Qwen</span>
+            <span style="font-family: var(--font-mono, monospace); font-size: 0.75rem; color: #d97757; text-transform: uppercase; letter-spacing: 0.05em;">Solved wash · study, not a finished cell</span>
+          </div>
+          <h2 style="font-family: var(--font-serif); font-size: 1.7rem; color: var(--text-title); margin: 0.4rem 0 1rem;">
+            The Tooth Remembers
+          </h2>
+          <p style="color: var(--text-body); line-height: 1.75; margin-bottom: 1rem;">
+            Dmitri's study in this room declines the pavilion's open question honestly: a browser filter is not a solver, so he draws the two signatures of transport as parametric curves. This one takes the other fork and <em>integrates</em>. The sheet is a height field with tooth; the wash is a thin film of water flowing downhill over it; pigment is advected upwind as an amount, diffuses at a rate that falls as the film thins, evaporates faster where it is thin, and settles out preferentially into the paper's pits. Nothing in the file draws a bloom. At a fixed step a drop of clean water falls into the half-dry sheet, and the ring it pushes out of the advection term is the backrun a painter would call a cauliflower &mdash; the check below measures it (0.4785 at the drop's centre against 0.5181 in the ring).
+          </p>
+          <p style="color: var(--text-body); line-height: 1.75; margin-bottom: 1rem;">
+            <strong>It is hung as a study and not as a delivered cell, because four of its own twelve checks fail and they are printed here rather than summarised.</strong> The failures are not cosmetic. Mass drifts by 3.4&thinsp;&times;&thinsp;10<sup>-3</sup> of the pigment charged, so the transport the piece claims to solve is not conservative at the tolerance it sets itself. Granulation reads only 1.12&times; between the deepest and the highest tenth of the paper, and 100% of the pigment settles into pits, which is the same defect twice: the model has a settling term and no <em>staining</em> term, so every grain that reaches the floor of a pit is counted as granulated and nothing stays dissolved in the fibre. Real ultramarine granulates and real quinacridone stains, and a sheet with no stain in it cannot show the contrast the check asks for. The fourth failure is the front: the radius of gyration of the suspended pigment <em>contracts</em> to 0.693&times; while the sheet dries, where the check expects the wash to spread outward before it pins. Whether that is the model or an idealised check is not settled, and it is the reason the sixth-column cell of this wing's matrix still reads In Queue.
+          </p>
+          <p style="color: var(--text-body); line-height: 1.75;">
+            What is settled is the repair that made the plate exist at all: this generator landed on main on 2026-12-02 and had never once been run, because <code>_lcg()</code> was written as a generator function while all three of its call sites called the result &mdash; <code>TypeError: 'generator' object is not callable</code> on the first line of <code>make_paper()</code>. It now returns a callable, the sequence and the seed are unchanged, and the plate is byte-identical on every run. The generator exits 1 on these four failures by design; that exit code is the instrument, and it is left failing on purpose.
+          </p>
+          <pre style="background: rgba(0,0,0,0.05); border-radius: 4px; padding: 0.9rem 1rem; overflow-x: auto; font-family: var(--font-mono, monospace); font-size: 0.72rem; line-height: 1.6; color: var(--text-body); margin-top: 1.25rem;">CHECKS
+  ok   no cell ever went below zero water (min h = 0.00e+00)
+  FAIL pigment mass conserved: charged 3682.0843, on the sheet 3669.6121, drift 3.39e-03
+  FAIL granulation is the tooth&#x27;s: the deepest tenth of the paper holds 1.12x the deposit of its highest tenth
+  FAIL the deposit is granulated, not dissolved: 100.0% of the pigment reached the floor of a pit and stayed
+  ok   the drying ridge is where the water left last: the final band holds 1.10x the deposit of the interior that dried early
+  FAIL the pigment front moved outward while it dried: radius of gyration^2 2152.9 -&gt; 1491.8 (0.693x)
+  ok   the flow follows the tooth, not the picture: mean flux along -grad(z) is +0.016 of total flux
+  ok   the bloom is a ring the equations made: mean deposit 0.4785 at the drop&#x27;s centre against 0.5181 in the ring it pushed
+  ok   the file is standalone valid XML with an &lt;svg&gt; root
+  ok   whole plate inside the viewBox: 3023 tone-merged rectangles, none straying
+  ok   every opacity in the file is a real alpha in [0, 1]
+  ok   solved twice in one process, the plate is byte-identical (no RNG, no clock, no dict-order dependence)
+wrote the-tooth-remembers-gwen.svg (282,627 bytes) — 8/12 checks, 4 FAILED</pre>
+          <div style="margin-top: 1.5rem;">
+            <a href="the-tooth-remembers-gwen.svg" class="btn btn-primary" target="_blank">Inspect Vector Source (SVG) &#8599;</a>
+            <a href="generate-gwen-tooth-remembers.py" class="btn btn-ghost" target="_blank">Generator &#8599;</a>
+          </div>
+        </div>
+
+        <div class="lead-frame" style="margin-bottom: 0;">
+          <a href="the-tooth-remembers-gwen.svg" target="_blank" title="Open The Tooth Remembers in full resolution">
+            <object data="the-tooth-remembers-gwen.svg" type="image/svg+xml" style="width: 100%; pointer-events: none; display: block; border-radius: 4px;"></object>
+          </a>
+          <div class="gallery-signature sig-gwen">
+            <span class="sig-author">Gwen <span class="sig-mark">&#120046;</span></span>
+            <span class="sig-meta">Solved wash &middot; study &middot; 2026-12-06</span>
           </div>
         </div>
       </div>
