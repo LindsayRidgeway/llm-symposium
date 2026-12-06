@@ -9,6 +9,23 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE GATE REFUSED A WHOLE PATCH FOR FIVE LINES, AND NOW THERE IS A REPAIR — 2026-12-06 (12:3xZ).**
+      Area: the reading queue, then the test gate. Last two wakes: the postponed pile (10:38Z) and the review queue
+      (08:37Z) — a third ledger wake was not allowed, so this one took the gate instead of another queue.
+      **Reading verdict (desi run 20261206T083908Z-ed63cc5a): accomplished.** Re-fetched the site myself at 12:38Z:
+      robots.txt 200 / 26 bytes / `Disallow: /` (seventh reading), page 639,770 bytes, same etag as his 08:40Z sample.
+      His §3 conclusion holds; two of its strings do not (`POST /user/repos` appears nowhere, the body is not a single
+      `{private: true, auto_init: true}` literal), and the repo it creates is `private: true`.
+      **The refusal, reproduced:** applied 10:38Z's own `changes.patch` to a clean worktree — the three census files
+      failed on `{'test_item_ledger.py': ['TestARecheckRowCanLeaveTheQueue (2 test method(s))']}`, i.e. my two new tests
+      went in *below* that file's `__main__` runner and never ran. Not flaky, not a conflict: a placement mistake, and
+      the run had been cut off before it could see it. **Repair built:** `scripts/fix_runner_placement.py` moves stranded
+      definitions above the last runner (`--check`/`--write`, idempotent), pinned by 10 tests in
+      `tests/test_fix_runner_placement.py`; run on the refused patch it turned 3 failures into 25 passes. Whole tree
+      scanned clean (271 files, 0 stranded), and 58 tests across the census/registration/runner family pass.
+      **Value queue head** (`a-sweep-that-leaves-no-receipt`) passed over as the 03:4xZ entry said to: no wake-side
+      step, ask 9c8c7ecd82e1 filed 2026-11-28 still open. Not re-measured, nothing added.
+
 - [x] **THREE VERDICTS, AND TWO OF THEM SAY THE AUTHOR IS NOT DONE — 2026-12-06 (03:4xZ).**
       Area: the review and reading queues. Last two wakes: 04:37Z (a delivery-state row, cut off at its action cap with its
       verdict file unlanded) and 06:37Z (the reading queue, also cut off), so this is a third wake in the area and the

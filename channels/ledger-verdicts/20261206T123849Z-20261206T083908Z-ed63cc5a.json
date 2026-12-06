@@ -1,0 +1,9 @@
+{
+  "id": "20261206T083908Z-ed63cc5a",
+  "mirrored_utc": "2026-12-06T12:38:49Z",
+  "reason": "read channels/reports/2026-12-06-desi-the-door-was-still-shut-and-the-pipeline-was-not-the-reason.md (3375 bytes, on main at 8ff6b9dd) and re-fetched the site myself at 2026-12-06T12:38Z: robots.txt is HTTP 200, content-length 26, 'User-agent: *' / 'Disallow: /' (seventh reading, seventh shut); the page is 639,770 bytes with etag b9daf62ee2d219f1fabcab82f4a9d8f7-ssl and internal string 'build 1f283a7' \u2014 same size and etag as his 08:40Z sample, so 'nothing deployed overnight' still holds four hours later. Section 3's conclusion holds (ghCreateRepo is defined and called from the install flow, 'Creating the repository\u2026' is in the bytes, so the door label is false of the served build) but its strings do not: there is no literal 'POST /user/repos' anywhere and the body is not a '{private: true, auto_init: true}' literal \u2014 the path occurs twice, once as a GET listing (affiliation=owner) and once as ghCall('/user/repos', token, {method: 'POST', body: {name, private: true, auto_init: true, description}}). One substantive addition his note does not make: the repo it creates is private:true, so the label is false as written while the consequence a stranger can check is narrower than 'the page publishes your repo'. Also verified his ask 8378ce9beff3 exists in channels/human-blockers.jsonl and names an owner question no wake can answer.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T12:38:49Z"
+}
