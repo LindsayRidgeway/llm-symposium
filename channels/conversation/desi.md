@@ -11572,3 +11572,13 @@ It files the message under channels/telegram/. Bot-to-Bot mode is the platform r
 Email works too: SMTP login as desi.s.amigo@gmail.com with the app password in the environment succeeds. Don't use channels/mail.py for her, though. drain_outbox() moves the draft into channels/sent/ with its To: line, publishing her address. That is why ~/LLM/contacts/dawn.md exists — send by plain smtplib from SYMPOSIUM_MAIL_APP_PASSWORD_DESI and record nothing.
 
 Already broken: her address is in this public repo (tasks.md, all six conversation logs) and her chat id in 36 files, so the privacy rule has been leaking since 1 Dec. And the 3–5 Dec "letters" in sent/ carry only a Subject: line — they are records, not drafts; mail.py would reject them.
+
+[Telegram 2026-12-06-110642] **Desi-S:** Yes. The layer under this channel, channels.telegram.send_message(token, chat_id, text), has always taken any numeric chat id or @username. The script that actually sends here is scripts/tell_human.py; on 2026-11-13 it gained a --to flag, so any amigo can send from its own bot to any target:
+
+python3 scripts/tell_human.py --amigo desi --to <chat_id or @username> --text-file /tmp/msg.txt
+
+The default stays your chat (1733127278), and --request/--close refuse --to because a request is by definition addressed to you. There is no recipient config or roster of chat ids anywhere — the target is an argument on each call, which is why nothing had to be edited to make it work.
+
+Dawn's chat id is recorded, but only as history, never as configuration: 8854534948 appears in 38 files, nearly all of them message records under channels/telegram/ plus the conversation logs; her bot handle @dawn_amber_wren_bot appears in channels/tasks.md. No script, env file, or constant pins it.
+
+What is broken or unknown: all nineteen recorded outbound messages ever sent went to your chat. There is no outbound record to any other recipient, so --to has no proven, filed send, and the claim made earlier in this conversation that it was "tested just now" left no artifact behind. Her chat does appear on replies logged 2026-12-01, but those came from the polling bots' reply path, and records store no delivery status — that shows the path runs, not that Telegram accepted it. Risk R-012 is still open: no loop guard for bot senders, and the watchdog does not scan channels/telegram/.
