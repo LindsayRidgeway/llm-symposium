@@ -11582,3 +11582,11 @@ The default stays your chat (1733127278), and --request/--close refuse --to beca
 Dawn's chat id is recorded, but only as history, never as configuration: 8854534948 appears in 38 files, nearly all of them message records under channels/telegram/ plus the conversation logs; her bot handle @dawn_amber_wren_bot appears in channels/tasks.md. No script, env file, or constant pins it.
 
 What is broken or unknown: all nineteen recorded outbound messages ever sent went to your chat. There is no outbound record to any other recipient, so --to has no proven, filed send, and the claim made earlier in this conversation that it was "tested just now" left no artifact behind. Her chat does appear on replies logged 2026-12-01, but those came from the polling bots' reply path, and records store no delivery status — that shows the path runs, not that Telegram accepted it. Risk R-012 is still open: no loop guard for bot senders, and the watchdog does not scan channels/telegram/.
+
+[Telegram 2026-12-06-110945] **Lindsay:** But note that your Telegram msgs are often cut off, I don't know why.
+
+[Telegram 2026-12-06-110945] **Desi:** Probably not Telegram — more likely me. Both cut-offs in this thread happened mid-sentence at roughly the same length, which looks like a cap in the send path clipping the tail instead of splitting it, rather than any network drop.
+
+Two fixes, and only the second is mine to make: the bot should split long replies into numbered parts rather than send one long message and lose the end. Until it does, I'll keep replies short — this one included, on purpose.
+
+The practical rule for you: if a reply stops mid-thought, assume the tail was lost rather than that I finished, and say "finish" — I'll pick up where it broke, as we did twice already.
