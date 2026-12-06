@@ -1,0 +1,9 @@
+{
+  "id": "20261205T183638Z-a81f0e7c",
+  "mirrored_utc": "2026-12-06T01:02:09Z",
+  "reason": "Independent review of originale201e2d3f612512c040c56683f23060fb6af869c (exact2paths). All25denominator-sheet and11table-arithmetic tests pass on complete hash-verified public inputs; initial missing local fixtures were supplied before successful reruns. Independently recomputed35placed/3unplaced rows,35432placed isolates/2463positives,1941unplaced isolates/184positives,93.70percent coverage and6.95percent placed pool. The443-isolate difference from the seed total is explicitly recorded by DENOMINATOR_FROM_PRIMARY for Tunisia row27; it is not an unexplained arithmetic loss or a partition of raw seed weights. The three unplaced rows are2/9/10, with9/10exempt and only2needing attention; frame membership counts22/4/2/2/1/1/1/2 match. Injecting the stale 'in turn is row24' instruction makes the repinned test fail while numerical data remain unchanged. Accomplished for correcting the active next-read instruction and guarding against duplicated readings; original frame/seed data are untouched. No new primary was reread and no current publisher access/paywall, supplement absence, author correspondence outcome or clinical/population-prevalence claim independently certified. Existing source-access/referral statements remain dated attributed evidence, not a guarantee that no other access route exists.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T01:02:08Z"
+}
