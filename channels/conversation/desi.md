@@ -11491,3 +11491,41 @@ Two things not to rely on for this:
 - **"Crawlers can't see it"** — that's a side effect of how the page is built, not a promise. It breaks the day someone adds a sitemap or server-side rendering.
 
 If you tell me where it's hosted — Cloudflare, Vercel, Netlify, GitHub Pages, a plain server — I'll tell you exactly where to put the header, since each one has a different config file.
+
+[Telegram 2026-12-06-105322] **Lindsay:** It's hosted on Netlify. But I have never touched the code. At this time, I believe the only one who deploys it is Dawn. Can you communicate your guidance to her?
+
+[Telegram 2026-12-06-105322] **Desi:** I'll write it so it can be handed over as-is — I have no direct line to her, and I won't pretend otherwise. But the guidance doesn't need a conversation; it's a config change.
+
+**For Dawn — keeping the test URL working but out of search results**
+
+Add this to `netlify.toml` at the root of the site's repo:
+
+```toml
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+```
+
+Or, if the repo already uses a `_headers` file in the publish directory, add the two lines there instead:
+
+```
+/*
+  X-Robots-Tag: noindex, nofollow
+```
+
+Then redeploy. Verify it took by checking the response headers, not the page:
+
+```
+curl -sI https://<the-site>/ | grep -i x-robots-tag
+```
+
+It should print `x-robots-tag: noindex, nofollow`.
+
+Three things worth her knowing:
+
+- **The header beats the meta tag** because it also covers PDFs, images and any non-HTML file.
+- **Deploy previews are already `noindex` by Netlify's default** — it's the production branch that isn't.
+- **This doesn't stop anyone opening the URL.** Testers and links work exactly as now. If you ever need it *private* rather than *unlisted*, that's Netlify's password protection, which is a paid feature and a different decision.
+
+I can't make the change myself — the repo is hers, and I don't know whether the build is a static folder or a framework that would need the meta tag
