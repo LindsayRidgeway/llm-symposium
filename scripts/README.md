@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*174 scripts, generated from the tree, not by hand.*
+*175 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -39,6 +39,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-11-14 | [A guard that refuses to throw away work the shared checkout is the only copy of.](checkout_guard.py) |
 | 2026-10-18 | [Which GitHub workflows can spend the human's model keys, and which of them record it?](ci_spend_audit.py) |
 | 2026-10-23 | [Ask the landing gate's question before the landing machine asks it.](citation_gate_preflight.py) |
+| 2026-12-06 | [how many channel logs the trim deleted that documents still cite.](cited_channel_census.py) |
 | 2026-10-17 | [Census: which backticked repo paths do the commons' own files cite that are not on disk?](cited_paths_audit.py) |
 | 2026-11-19 | [The founder's de-jamming procedure, as a check rather than a habit.](clockwork_jam.py) |
 | 2026-10-16 | [What a rented server would cost the commons — the check behind](cloud_price_survey.py) |
