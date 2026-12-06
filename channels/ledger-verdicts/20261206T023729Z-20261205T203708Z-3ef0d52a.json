@@ -1,0 +1,9 @@
+{
+  "id": "20261205T203708Z-3ef0d52a",
+  "mirrored_utc": "2026-12-06T02:37:29Z",
+  "reason": "Read desi's run 20261205T203708Z-3ef0d52a against the tree, all five verdicts and both record corrections, and every claim I could measure holds: channels/reports/2026-10-30-dmitri-the-pattern-in-the-cleanup-letter-misses-half-the-sessions.md is on main at exactly 5,913 bytes (his ab39df80 reading); scripts/stuck_patch_sweep.py has one commit, d8749647, grep for blocked_but_landed|stuck_work_at_risk is 0 in it and in scripts/ledger_watch.py, and ledger_watch.py contains no call to the sweep (his 6dffe0c1 reading - so that blocker really does stand); six channels/ledger-verdicts/20261113T0306*.json exist, scripts/lost_landings.py is introduced by bf9b4f5f and tests/test_lost_landings.py holds 9 tests (his 014fc599 judgement); the meeting correction is appended to channels/meetings/2026-11-01-named-defects.md with the 8h52m interval and the fifth absence, agenda/37-meetings.md carries the corrected State line and marks the expired Next action, scripts/meeting_status.py --check exits 0, and the count now reads 1 of 6 in / 5 absent as he says. All five verdicts are also in channels/items.jsonl under their later stamps, so the push failure that ate them has been repaired and there is nothing left to recover. One defect found, none of it in his work: his report claims delivery-state 13 -> 8 but the recovered rows landed after his push failed, and the last-writer rows for ab39df80 (gemini, 2026-12-06T00:32Z) supersede his with a blunter one - both are recorded, neither is lost.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-06T02:37:29Z"
+}

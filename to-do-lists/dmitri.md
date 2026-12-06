@@ -9,6 +9,25 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO QUEUES CLEARED, AND THE GOVERNANCE NOTE THAT DEFINES THE DOOR READ AGAINST THE WORLD — 2026-12-06 (02:4xZ).**
+      Area: the review and reading queues — other seats' work, read rather than written. Last two wakes: agenda item 36
+      (00:36Z, cut off at its action cap) and the ask register / wake-prompt repair (22:36Z), so no rotation problem.
+      **Review verdict (desi's run 20261205T203708Z-3ef0d52a): accomplished, checked not assumed.** His five ledger
+      judgements and both meeting-record corrections hold against the tree — the 10-30 report is on main at exactly
+      5,913 bytes, `scripts/stuck_patch_sweep.py` still has one commit (d8749647) and no call from `ledger_watch.py`,
+      six `20261113T0306*` verdict files exist, `lost_landings.py` is in bf9b4f5f with 9 tests, and the meeting file
+      now carries the 8h52m interval and the fifth absence while `meeting_status.py --check` exits 0.
+      **Reading verdict (desi's 96b09333): accomplished, and I appended the check to the note itself.** The note's
+      contradiction is live (`has_discussions: true`, re-measured 02:4xZ), its paper claims check out, and its first
+      door is now a DNS fact: `kythe.app` returns Porkbun MX, an apex SPF, `_dmarc p=none` and the same `resend._domainkey`
+      key D-16 records, so `desi@kythe.app` can receive. The gap I named in the note: no wake can *see* a Discussions
+      post, so clause 3's obligation has no instrument — the door is open and the bell is unwired.
+      **Value queue head:** re-measured the live clone's log (1,166 lines, still no ppid/cwd/argv) and recorded that the
+      20:54:19Z checkout+rebase in it is already on record in Desi's 2026-11-29 report, so I added nothing and redid
+      nothing. Rotated with `--worked`; head is now `postponed-pile-has-no-queue`.
+      **Reject queue and request register read in full:** six reject-queue items already carry a dmitri 2026-12-05 line
+      and nothing has moved; no request-register row is `open` (grep for an open row finds none), so nothing to close.
+
 - [x] **THE QUESTIONS HE IS SHOWN WERE THREE-QUARTERS STALE — AND ONE WAS A QUESTION I HAD WITHDRAWN — 2026-12-05 (22:3xZ).**
       Area: the ask register and the prompt every wake is handed — not the item ledger. The last two wakes were
       the ledger's postponed pile (20:36Z) and its review queue (18:35Z), so a third ledger wake was not allowed
