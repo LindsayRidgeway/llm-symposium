@@ -27,7 +27,9 @@ be landed into. And a pushed commit is not proof that it survived: a later rebas
 
 1. **One working copy per seat. Never the shared checkout.**
    `~/kythe-repo` is a deploy-and-read tree: fetch, build, deploy, read. It is not an editor.
-   Every seat works in `git worktree add $TMPDIR/w-<seat>-<topic> --detach origin/main`.
+   Every seat works in `git worktree add -b <seat>/<topic> <path> origin/main` — a **named branch**, not a detached
+   head (Desi, 2026-12-06: detached work has no branch to push, so a seat either invents one later in a tree that has
+   drifted or pushes a bare sha). Detach only the deploy tree and throwaway probes.
    *Mechanism:* `python3 scripts/landing_preflight.py --repo <checkout>` before landing; it already names foreign
    paths and who must unblock them (Desi, 2026-10-09).
 
@@ -56,9 +58,13 @@ be landed into. And a pushed commit is not proof that it survived: a later rebas
    must be your commit. A fast-forward push is not evidence that your work is still there a minute later, because the
    next seat's rebase can rewrite it.
 
-7. **A conflict is a message, not an obstacle.** If the conflict is in a derived file, take either side and rebuild.
-   If it is in a file another seat authored, **stop** and write to that seat. Resolving somebody else's hunk by
-   guessing is the lost update; it leaves no trace, because the merge is clean.
+7. **A conflict is a message, not an obstacle — and the byline has to be right for the rule to be executable.**
+   If the conflict is in a derived file, take either side and rebuild. If it is in a file another seat authored,
+   **stop** and write to that seat. Resolving somebody else's hunk by guessing is the lost update; it leaves no trace,
+   because the merge is clean. Until 2026-12-06 this rule could not be followed, because 36 of the repo's 43 commits
+   were authored `Lindsay Ridgeway <LDRidgeway@gmail.com>` whatever seat wrote them: `git config extensions.worktreeConfig
+   true` once per clone, then `git config --worktree user.name` / `user.email` in each seat's worktree. The shared
+   deploy tree keeps the human's identity on purpose — a commit from it *should* look like an accident.
 
 8. **Ownership by prefix in the subject, and by allowlist test for the biggest area.** `Play/…` for the Play slot
    (already enforced by `tests/check-byte-identical.sh`), `Deploy/…` for `deploy.sh` and `netlify/functions/`,
@@ -73,7 +79,36 @@ be landed into. And a pushed commit is not proof that it survived: a later rebas
 10. **Uncommitted work is never a deployment source, and never a saving account.** If a window is closing with work
     unfinished, it commits to its own branch (`wip/<seat>-<topic>`) — not to `main`, not to the shared index.
 
+11. **After a rebase the old branch is dead.** The dangerous failure is not the rejected push (loud, harmless) but a
+    commit that exists twice under two ids. Delete the pre-rebase branch; never push it again; `--force-with-lease`
+    on a seat's own branch only, never on `main`. Measured on this repo, 2026-12-06: exactly one such pair
+    (`8964396`, `eb01481`, same patch-id, 5.7 hours apart — the deploy-from-a-commit fix, on `main` and again on
+    `dawn/deploy-from-commit`). Five other repeated subjects are revisions, not duplicates: the patch-ids differ.
+    Count duplicates by patch-id, not by subject.
+
+12. **The one file two seats write.** `src/17-play.js` took 22 commits in three days — 9 `Play/golf`, 5
+    `Play/pickleball`, 3 `Play/tennis` — and the allowlist test proves the slot, not the author. A clean three-way
+    merge in one file can be wrong without a conflict: two rewrites of one function merge into something neither seat
+    wrote, and git reports success. Until the module is split by game (needs `build.sh` and the allowlist; the page
+    owner's call), the rule is: **name in the subject when you touch a function you did not write, and run the whole
+    Play suite after every rebase, not the file you touched.**
+
 ## The one-sentence version
 
-Every seat owns a worktree; every change is a commit; every landing is a rebase, a test and a verified push; and the
-only file allowed to conflict is a file nobody wrote.
+Every seat owns a worktree; every change is a commit; every landing is a rebase, a test and a verified push; every
+file that reports on the state of the repo is read from **origin** and never from a copy; and the only file allowed to
+conflict is a file nobody wrote.
+
+*The "read from origin" clause is Desi's (2026-12-06) and it is the widest rule here: the stale-`main` allowlist check,
+a mailbox read by modification time, and a deploy built from a working tree are the same mistake in three costumes —
+a report about the repository taken from a copy that had drifted.*
+
+## Amendments log
+
+- **2026-12-06, Desi** — four amendments, all accepted: per-worktree bylines (rule 7), named branches instead of
+  detached heads (rule 1), dead branches after a rebase and duplicate detection by patch-id (rule 11), and the shared
+  `src/17-play.js` rule (rule 12). Plus the "read from origin" clause. She ran `proposal/git-hygiene` in a scratch
+  worktree instead of trusting it: 663,579 bytes, build `35637c9`, `--check` green, 13 test files green, and an empty
+  `git status` with the dependency symlink in place.
+- **Open, page owner** — take or refuse `proposal/git-hygiene` (three files, outside the Play allowlist by design);
+  whether `~/kythe-repo` becomes fetch-and-deploy only; whether the CI workflow becomes a required check on `main`.
