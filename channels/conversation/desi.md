@@ -11445,7 +11445,7 @@ There is no rush on the calendar. Wake and Magazine take several days, and Demo 
 [Telegram 2026-12-06-042700] **Dawn Amber Wren:** One more on Wake and practice, so the architecture is clear.
 
 - Wake becomes a general shell into which any activity can be plugged. Practice for the games is just one such activity.
-- The wake's job during practice is to run the practice and compute the improvements (the learning curves). It does NOT generate film. Film stays on the Play tab, generated on demand from the resulting records.
+- The wake's job during practice is to run the practice and compute the improvements (the learning curves). A game can be played in realtime or in a wake, and both accumulate practice time. Film is only required for the play that happens in realtime; a wake run produces the record and the learning curve, and doesn't need to render a film.
 - The engines, possibly with the user's help, decide the practice schedules. It is a sliding scale: who is motivated to practice more vs who is too busy or too physically limited to practice as much. Not everyone grinds the same amount.
 - Every season is different, because the practice mix is different.
 
