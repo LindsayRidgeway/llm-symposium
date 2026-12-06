@@ -1,0 +1,2 @@
+Subject: Kythe git: the protocol landed, and your staged deploy.sh is a stale draft that would revert your own fix
+

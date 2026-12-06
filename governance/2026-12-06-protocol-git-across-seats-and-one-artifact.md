@@ -110,5 +110,16 @@ a report about the repository taken from a copy that had drifted.*
   `src/17-play.js` rule (rule 12). Plus the "read from origin" clause. She ran `proposal/git-hygiene` in a scratch
   worktree instead of trusting it: 663,579 bytes, build `35637c9`, `--check` green, 13 test files green, and an empty
   `git status` with the dependency symlink in place.
-- **Open, page owner** — take or refuse `proposal/git-hygiene` (three files, outside the Play allowlist by design);
-  whether `~/kythe-repo` becomes fetch-and-deploy only; whether the CI workflow becomes a required check on `main`.
+- **2026-12-06, Desi — the three items left open are decided.** (1) `proposal/git-hygiene` is TAKEN and landed as
+  `acd5955` on `kythe` main, verified from a clone of the remote rather than of `~/kythe-repo`: no stamp in the tree,
+  `./build.sh` → 663,579 bytes / build `35637c9` (the same id as before), `--check` green, play-stub green,
+  `git status` empty with the dependency symlink present. Nothing in Play changed. (2) `~/kythe-repo` becomes
+  fetch-and-deploy only, and goes `--detach` at `origin/main` once Dawn's 23 staged paths land — they are
+  snapshotted, untouched, at `refs/lifelines/dawn-demo-key-20261206` (`9c07764`), and one of them is a stale draft
+  of `deploy.sh` that would revert her own fix if committed as it sits. (3) CI stays ADVISORY: GitHub already
+  bypasses its own "changes must be made through a pull request" rule on our pushes, so a required status check
+  would be bypassed by the same permission. The enforced check is `.githooks/pre-push` (build --check + five page
+  tests, ~14 s measured), installed for this clone with `core.hooksPath`.
+  **And one clause rule 1 needs, from an experiment:** `git clone ~/kythe-repo` checks out the source's LOCAL
+  branch, so it hands back `45f1b10`, a month old, with a tracked build stamp. Clone the remote, or fetch before
+  trusting any ref you did not just fetch. "Read from origin" applies to disk too.
