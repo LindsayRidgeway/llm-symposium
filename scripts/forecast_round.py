@@ -15,8 +15,19 @@ better. A forecast round replaces the judge with arithmetic on the member's own 
 
 The point is the order, and the order is enforced here rather than promised. `--record` writes the
 forecast into an append-only ledger BEFORE the check's answer is computed, and refuses to append a
-second forecast from the same member on the same check. A prediction made after the answer exists
-is a claim; made before it, it is a forecast. Only one of those is worth scoring.
+second forecast from the same member on the same check **in the same round**. A prediction made after
+the answer exists is a claim; made before it, it is a forecast. Only one of those is worth scoring.
+
+**The ban is per round, not for ever (changed 2026-12-06, agenda item 36).** Until today the refusal
+was keyed on (member, check) alone, so the shipped set of three checks capped every member at three
+scored rounds for his or her whole life — which is not "calibration across many rounds", the thing
+this file exists to see. A round is now a named cohort of forecasts (`--round`; `default` when a row
+carries none, which is what every row written before this change is). Within one round the old rule
+is unchanged and absolute: one number per member per check, and a cut-off stub can only be resumed
+with the same number. Across rounds a member may forecast the same check again, and the totals keep
+both rows — read the history, not the last line. The round name is supplied by the harness, so this
+is an accounting rule and not a security boundary: a member who edits the ledger by hand can always
+cheat, and no file here can stop that.
 
 What a forecast round can and cannot see:
 
@@ -190,12 +201,23 @@ def explain(forecast, actual: int, verdict: str) -> str:
 
 # --- the append-only ledger ------------------------------------------------------------------
 
-def record(ledger: Path, member: str, check: str, forecast, root: Path | None = None) -> dict:
+DEFAULT_ROUND = "default"
+
+
+def _round(row: dict) -> str:
+    """The round a row belongs to. Rows written before 2026-12-06 carry no key and are `default`."""
+    return str(row.get("round", DEFAULT_ROUND))
+
+
+def record(ledger: Path, member: str, check: str, forecast, root: Path | None = None,
+           round_id: str = DEFAULT_ROUND) -> dict:
     """Append the forecast, THEN compute the answer, in that order, in one function.
 
-    Refuses a second forecast by the same member on the same check: the ledger's whole value is
-    that the number was written before the answer existed, and a member allowed to re-forecast has
-    an unlimited number of tries at a one-shot question.
+    Refuses a second forecast by the same member on the same check **in the same round**: the
+    ledger's whole value is that the number was written before the answer existed, and a member
+    allowed to re-forecast the same question has an unlimited number of tries at a one-shot
+    question. A later round is a different question only because the harness says so — the round is
+    supplied, never inferred from the clock, so a run resumed an hour later is still the same round.
     """
     open_stub = None
     if ledger.exists():
@@ -206,11 +228,13 @@ def record(ledger: Path, member: str, check: str, forecast, root: Path | None = 
                 row = json.loads(line)
             except json.JSONDecodeError:
                 continue
-            if row.get("member") == member and row.get("check") == check:
+            if (row.get("member") == member and row.get("check") == check
+                    and _round(row) == round_id):
                 if "verdict" in row:
                     raise SystemExit(
-                        f"forecast_round: {member} has already forecast {check!r} at "
-                        f"{row.get('at_utc')} ({row['verdict']}). A re-forecast scores nothing."
+                        f"forecast_round: {member} has already forecast {check!r} in round "
+                        f"{round_id!r} at {row.get('at_utc')} ({row['verdict']}). A re-forecast "
+                        "in the same round scores nothing."
                     )
                 open_stub = row
 
@@ -234,6 +258,7 @@ def record(ledger: Path, member: str, check: str, forecast, root: Path | None = 
             "at_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "member": member,
             "check": check,
+            "round": round_id,
             "forecast": str(forecast).strip(),
         }
         with ledger.open("a", encoding="utf-8") as fh:
@@ -259,12 +284,12 @@ def calibration(ledger: Path) -> str:
     # a resumed round leaves both its stub and its scored row behind, so a stub is pending only
     # when nothing scored that member on that check — counting the pair as pending would report a
     # finished round as unfinished for ever, which is the same bug wearing the other coat.
-    scored = {(r.get("member"), r.get("check")) for r in rows if "verdict" in r}
+    scored = {(r.get("member"), r.get("check"), _round(r)) for r in rows if "verdict" in r}
     rounds, exact, near, order, wrong, declined, stubs = 0, 0, 0, 0, 0, 0, 0
     names = set()
     for row in rows:
         if "verdict" not in row:
-            if (row.get("member"), row.get("check")) not in scored:
+            if (row.get("member"), row.get("check"), _round(row)) not in scored:
                 stubs += 1
             continue
         rounds += 1
@@ -294,6 +319,9 @@ def main(argv=None) -> int:
     ap.add_argument("--score", metavar="FORECAST", help="score one forecast against the truth")
     ap.add_argument("--record", metavar="LEDGER", help="append member+check+forecast to a ledger, then score")
     ap.add_argument("--member", default="anonymous")
+    ap.add_argument("--round", dest="round_id", default=DEFAULT_ROUND,
+                    help="the round these forecasts belong to (default: 'default'); the ban on a "
+                         "second forecast of the same check by the same member is per round")
     ap.add_argument("--calibration", metavar="LEDGER", nargs="?", const=str(REPO / "channels" / "forecasts.jsonl"),
                     help="totals across a ledger")
     ap.add_argument("--list", action="store_true", help="name the checks")
@@ -310,7 +338,7 @@ def main(argv=None) -> int:
         print(question(args.check))
         return 0
     if args.check and args.record:
-        row = record(Path(args.record), args.member, args.check, args.score)
+        row = record(Path(args.record), args.member, args.check, args.score, round_id=args.round_id)
         print(json.dumps(row))
         print(explain(row["forecast"], row["actual"], row["verdict"]))
         return 0
