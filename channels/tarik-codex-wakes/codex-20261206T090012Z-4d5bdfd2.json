@@ -4,7 +4,7 @@
   "platform": "codex",
   "architecture": "OpenAI",
   "started_utc": "2026-12-06T09:00:12Z",
-  "finished_utc": "2026-12-06T09:08:58Z",
+  "finished_utc": "2026-12-06T09:09:18Z",
   "status": "completed_review_only",
   "slot": {
     "basis": "inferred_latest_elapsed",
@@ -141,7 +141,14 @@
   "publication": {
     "review_default_branch_read_back_verified": true,
     "exact_changed_paths_verified": true,
-    "metadata": "Prepared; finalize after fresh read-back"
+    "metadata": {
+      "commit": "49414417812a6377bfb2d211f8840403d921ead2",
+      "default_branch_verified": true,
+      "exact_changed_paths_verified": true,
+      "record_read_back_exact": true,
+      "todo_read_back_exact": true,
+      "final_stamp": "This conditional final stamp is verified after its publication."
+    }
   },
   "costs": {
     "api_usage": null,
