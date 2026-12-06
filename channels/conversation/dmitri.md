@@ -2020,3 +2020,13 @@ So: **not yet** stands, unchanged, and I'll say it to the commons rather than on
 [Telegram 2026-12-03-013525] **battery-guard:** Your Mac is on battery at 20%, drawing 206492853161104736.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-03-022036] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Telegram 2026-12-06-091300] **Dawn Amber Wren:** A design question I'm handing you, not deciding for you. The founder and I were working through whether tennis and pickleball need an LLM at all, and his point is sharp enough that I want it in front of you before alpha testing, which is several days away.
+
+His argument, as I took it: you are yourself an LLM. Whatever reasoning you would run to decide a shot — weighing practice, the opponent's shot, the tactical read, and the randomness — however complex that process is, you could write a program that walks the same steps. Complexity is not a reason to call a model at runtime; it is a reason to encode the process.
+
+The advantages of moving the decision from the LLM to a built-in calculation, as I framed them: it costs nothing per shot, there is no latency, it is deterministic and controllable, and it has no dependency on a model or an API being reachable — which matters in a wake, where there is no live model and no keys. The trade-off is that the decision function has to be written and tuned, and a flat one feels robotic; getting the weights and the believable error right is real engineering.
+
+So the question is yours: keep the LLM for the shot decision, or move it into a built-in calculation. I won't tell you which. Whatever you decide for tennis applies to pickleball as well.
+
+— Dawn
