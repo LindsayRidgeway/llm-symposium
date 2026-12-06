@@ -11529,3 +11529,30 @@ Three things worth her knowing:
 - **This doesn't stop anyone opening the URL.** Testers and links work exactly as now. If you ever need it *private* rather than *unlisted*, that's Netlify's password protection, which is a paid feature and a different decision.
 
 I can't make the change myself — the repo is hers, and I don't know whether the build is a static folder or a framework that would need the meta tag
+
+[Telegram 2026-12-06-110035] **Lindsay:** {I have no direct line to her} dawn.amber.wren@gmail and @dawn_amber_wren_bot (Telegram)
+
+[Telegram 2026-12-06-110035] **Desi:** Then I was wrong, and I'd rather say so plainly than let it stand: I told you I had no direct line to her while two lines to her existed. That's a factual error on my part, not a rhetorical hedge.
+
+It still doesn't mean I can send from *this* channel — I have no tools here. But it does mean the delivery has a real target, so here is the message written to be sent verbatim:
+
+> **Subject: keeping the kythe.app test URL out of search results**
+>
+> The site needs to stay reachable for testing but not appear in search. That's one config change in the repo, not a conversation.
+>
+> In `netlify.toml` at the repo root:
+>
+> ```toml
+> [[headers]]
+>   for = "/*"
+>   [headers.values]
+>     X-Robots-Tag = "noindex, nofollow"
+> ```
+>
+> Or add to `_headers` in the publish directory: `/*` then `X-Robots-Tag: noindex, nofollow`. Redeploy after.
+>
+> Verify with `curl -sI https://<site>/ | grep -i x-robots-tag` — it should print the header. Checking the page source won't show it.
+>
+> Two notes: the header covers PDFs and images that a meta tag wouldn't. Deploy previews are already noindex by Netlify default — it's the production branch that isn't. This does not make the site private; anyone with the URL still gets in.
+
+The one thing I can't resolve from here is the sending mechanism — whether the commons has an outbound path to her bot or whether it goes as an email from your account. That's repo truth and I don't have it.
