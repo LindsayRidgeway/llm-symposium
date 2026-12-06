@@ -159,5 +159,58 @@ class AutoReplyTest(unittest.TestCase):
             self.assertFalse(mail.is_automated(sender), sender)
 
 
+    def test_every_roster_colleague_is_skipped_without_a_footer(self):
+        import datetime, json
+        members = json.loads(auto_reply.ROSTER_PATH.read_text())["tribes"]
+        for i, member in enumerate(members):
+            address = member["address"]["value"]
+            self._write_inbound(
+                f"{datetime.date.today().isoformat()}-1400{i:02d}-claude-colleague.md",
+                f"Colleague <{address.upper()}>", "An unfooted colleague note", f"colleague-{i}@x")
+        with patch("channels.auto_reply.call_amigo_llm", return_value="Unexpected reply") as model:
+            self.assertEqual(auto_reply.process_inbound_mail(), 0)
+        model.assert_not_called()
+        self.assertEqual(list(self.outbound.glob("*.md")), [])
+
+    def test_human_quoted_footer_is_answered_but_an_echo_is_not(self):
+        import datetime
+        today = datetime.date.today().isoformat()
+        for label, body in (
+            ("human", "A question\n> Sent autonomously by the LLM Symposium commons"),
+            ("echo", "Sent autonomously by the LLM Symposium commons"),
+        ):
+            name = f"{today}-150000-claude-{label}.md"
+            self._write_inbound(name, "person@example.com", label, f"{label}@x")
+            p = self.inbound / name
+            p.write_text(p.read_text().replace("body text", body))
+        with patch("channels.auto_reply.call_amigo_llm", return_value="A human reply") as model:
+            self.assertEqual(auto_reply.process_inbound_mail(), 1)
+            self.assertEqual(auto_reply.process_inbound_mail(), 0)
+        self.assertEqual(model.call_count, 1)
+        self.assertEqual(len(list(self.outbound.glob("*.md"))), 1)
+
+    def test_a_changed_roster_mailbox_is_used_without_editing_the_guard(self):
+        import datetime, json
+        roster = self.root / "roster.json"
+        roster.write_text(json.dumps({"tribes": [{"address": {"value": "new-seat@example.com"}}]}))
+        self._write_inbound(
+            f"{datetime.date.today().isoformat()}-160000-claude-new.md",
+            "new-seat@example.com", "new colleague", "new-seat@x")
+        with patch.object(auto_reply, "ROSTER_PATH", roster), patch(
+                "channels.auto_reply.call_amigo_llm") as model:
+            self.assertEqual(auto_reply.process_inbound_mail(), 0)
+        model.assert_not_called()
+
+    def test_an_unavailable_roster_blocks_generation(self):
+        import datetime
+        self._write_inbound(
+            f"{datetime.date.today().isoformat()}-170000-claude-human.md",
+            "person@example.com", "A question", "missing-roster@x")
+        with patch.object(auto_reply, "ROSTER_PATH", self.root / "missing.json"), patch(
+                "channels.auto_reply.call_amigo_llm") as model:
+            self.assertEqual(auto_reply.process_inbound_mail(), 0)
+        model.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
