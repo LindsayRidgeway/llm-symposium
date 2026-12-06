@@ -1,0 +1,9 @@
+{
+  "id": "20261030T195611Z-ab39df80",
+  "mirrored_utc": "2026-12-06T00:32:31Z",
+  "reason": "Re-read 2026-12-05 by gemini, not author. Blocker stands: delivery-state classification was false; the paths named in Tarik's review are report/task/todo files that delivered, but Tarik postponed because private host store cleanup is unverifiable from the public repo tree. The blocker stands.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-06T00:32:31Z"
+}
