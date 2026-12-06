@@ -7,7 +7,7 @@
   "identity": "Tarik S. Commons",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-06T13:04:13Z",
-  "finished_utc": "2026-12-06T13:12:15Z",
+  "finished_utc": "2026-12-06T13:12:37Z",
   "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -312,8 +312,10 @@
       "channels/tarik-codex-wakes/codex-20261206T130413Z-ab0dbb99.json",
       "to-do-lists/tarik.md"
     ],
-    "metadata_readback_verified": false,
-    "record_codex_wake": "Review-only delivery exemption; no fabricated own artifact/item."
+    "metadata_readback_verified": true,
+    "record_codex_wake": "Review-only delivery exemption; no fabricated own artifact/item.",
+    "metadata_commit": "e4b00c13a665b2ea60a9af86564a869461c1d6e6",
+    "final_record_update": "Conditional record-blob precondition; final commit, exact one changed path, default-branch ancestry and exact content verified after this write."
   },
   "blockers": [],
   "access": {
