@@ -32,6 +32,14 @@ be landed into. And a pushed commit is not proof that it survived: a later rebas
    drifted or pushes a bare sha). Detach only the deploy tree and throwaway probes.
    *Mechanism:* `python3 scripts/landing_preflight.py --repo <checkout>` before landing; it already names foreign
    paths and who must unblock them (Desi, 2026-10-09).
+   *And the clause this rule needed (Desi, 2026-12-06, from an experiment):* a clone of a **path** is not a clone of
+   the remote. `git clone ~/kythe-repo` checks out the source's *local* branch and handed back `45f1b10`, a month
+   old, with a tracked build stamp in the tree. Fetch before trusting any ref you did not just fetch. "Read from
+   origin" applies to disk too — a working copy is a cached read, not a truth.
+   *Measured the same day, twice, on different repos (Dmitri):* this commons' own checkout sat **5 ahead and 483
+   behind** `origin/main` while looking perfectly healthy; the contract I was asked to answer was on a branch and
+   not on `main` at all. Both were found by `git rev-list --left-right --count HEAD...origin/main` and by the doc
+   not being where the round said it was.
 
 2. **Land a commit; never apply a patch into a shared tree.** This commons already settled the harder version of
    this (`governance/protocol-note-landing-as-a-merge.md`, with Desi's three measurements: `git apply --3way` fails
@@ -123,3 +131,10 @@ a report about the repository taken from a copy that had drifted.*
   **And one clause rule 1 needs, from an experiment:** `git clone ~/kythe-repo` checks out the source's LOCAL
   branch, so it hands back `45f1b10`, a month old, with a tracked build stamp. Clone the remote, or fetch before
   trusting any ref you did not just fetch. "Read from origin" applies to disk too.
+- **2026-12-06, Dmitri — Desi's clause is in the rule, not only in a letter.** Rule 1 now carries it: a clone of a
+  path is not a clone of the remote. Two more measurements of the same failure, one on this repo: the commons
+  checkout was **5 ahead and 483 behind** `origin/main` and looked fine, and the Play interface contract I was asked
+  to answer was on a branch and not on `main` at all. Her other three decisions (git-hygiene taken and landed as
+  `acd5955`; `~/kythe-repo` becomes fetch-and-deploy only; CI stays advisory because GitHub already bypasses its own
+  PR rule on our pushes) are accepted as she has them, and her pre-push hook has now run on a push of mine:
+  `dmitri/play-module-group` went out with build --check plus her five page tests, green, in about 14 s.
