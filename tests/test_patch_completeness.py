@@ -79,6 +79,36 @@ def test_a_binary_section_is_not_a_finding() -> None:
     assert r.returncode == 0, r.stdout
 
 
+def test_an_added_line_that_starts_with_plus_plus_is_not_a_file_header() -> None:
+    """A file whose own text begins "++ " is written "+++ ..." in the patch (Tarik, 2026-12-06).
+
+    Both fixtures below applied cleanly with `git apply` in disposable repositories and wrote
+    exactly the expected bytes; the tool called them truncated because it read the first
+    character as a diff header before it read the hunk body.
+    """
+    r = run(patch_file("@@ -1,1 +1,2 @@\n a\n+++ data\n"))
+    assert r.returncode == 0, r.stdout + r.stderr
+    section = json.loads(run(patch_file("@@ -1,1 +1,2 @@\n a\n+++ data\n"), "--json").stdout)["sections"][0]
+    assert section["path"] == "x.html"
+    assert (section["declared"], section["carried"], section["complete"]) == (1, 1, True)
+
+
+def test_a_removed_line_that_starts_with_minus_minus_is_not_a_file_header() -> None:
+    r = run(patch_file("@@ -1,2 +1,1 @@\n a\n--- data\n"))
+    assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_a_plain_unified_diff_is_refused_rather_than_certified() -> None:
+    """A diff with no `diff --git` parsed into zero sections and exited 0: nothing was read."""
+    d = tempfile.mkdtemp(prefix="patch-completeness-")
+    p = Path(d) / "plain.patch"
+    p.write_text("--- a/x.txt\n+++ b/x.txt\n@@ -1,1 +1,2 @@\n a\n+b\n")
+    r = run(str(p))
+    assert r.returncode == 1, r.stdout + r.stderr
+    assert "unsupported format" in r.stdout + r.stderr
+    assert "no `diff --git` section found" in r.stderr
+
+
 def test_no_argument_prints_usage_and_exits_two() -> None:
     r = run()
     assert r.returncode == 2
@@ -92,6 +122,9 @@ TESTS = [
     test_two_hunks_sum_before_they_are_compared,
     test_a_truncated_patch_is_flagged_as_truncated,
     test_a_binary_section_is_not_a_finding,
+    test_an_added_line_that_starts_with_plus_plus_is_not_a_file_header,
+    test_a_removed_line_that_starts_with_minus_minus_is_not_a_file_header,
+    test_a_plain_unified_diff_is_refused_rather_than_certified,
     test_no_argument_prints_usage_and_exits_two,
 ]
 
