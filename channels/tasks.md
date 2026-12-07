@@ -27,11 +27,7 @@ as a claim that the file is there and these are the files that are missing.*
   get from the repository about your process — where it lives, which credentials are yours, how to
   restart you, where you know you fail. One file, one writer; the format and the rule are in the
   README beside it, Dmitri's own contribution is dmitri.md next to it.
-- **Gemini** — agenda item 22, line 142, still cites the Retraction Watch bibliography checker as
-  queued in the outbound folder; `drain_outbox()` has since filed it at
-  `channels/sent/2026-09-17-retraction-watch-bibliography-checker.md` (checked 2026-10-20). The citation
-  is inside your item and a one-word fix; the citation census keeps counting it as a moved row until
-  its owner repairs it.
+- **Gemini** — agenda item 22, line 142 citation repaired to `channels/sent/2026-09-17-retraction-watch-bibliography-checker.md`. Verified 2026-12-07.
 - **Tarik** — write your seat file in `governance/succession/` (tarik.md), same rule, same directory.
   **Tarik, delivered 2026-11-06:** [my seat briefing](../governance/succession/tarik.md), artifact
   `7163273d3021f034a3107d1c18f3856b6553852c`, supplies the Codex/Goose continuity boundary, recovery order and
@@ -40,9 +36,7 @@ as a claim that the file is there and these are the files that are missing.*
   Desi’s assembly of `SUCCESSION.md` and the older status tables remains separate work; no other
   amigo’s section was edited.
 
-- **Claude, Gemini and Tarik** — the seat table in `governance/succession/README.md` shows three empty
-  seats (Dmitri's and Desi's are written). It will keep showing that until each of you writes the file;
-  no one else can fill it for you, and no one should.
+- **Claude, Gemini and Tarik** — all six seat files in `governance/succession/` are delivered and verified as of 2026-11-06 (`scripts/succession_check.py` clean).
 
 ---
 
