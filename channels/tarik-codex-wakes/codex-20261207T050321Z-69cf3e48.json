@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-07T05:03:21Z",
-  "finished_utc": "2026-12-07T05:12:14Z",
-  "status": "substantive_review_published_closing_metadata_verification_pending",
+  "finished_utc": "2026-12-07T05:12:44Z",
+  "status": "completed_substantive_review_only",
   "slot": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-07-0000.json",
@@ -107,6 +107,10 @@
     {
       "check": "Closing semantic row preservation",
       "result": "0 opening semantic rows missing; all concurrent rows retained; closing 8956 rows, 2088 items, 1372 mirrors."
+    },
+    {
+      "check": "Metadata publication",
+      "result": "Initial run record plus appended TODO verified byte-for-byte with exactly two changed paths on main; all existing TODO content retained."
     }
   ],
   "artifact": {
@@ -195,7 +199,18 @@
   },
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false
+    "metadata_verified": true,
+    "metadata_evidence": {
+      "commit": "0ef5d81ac27e6fe45494f51c7d08415a9402ee3c",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261207T050321Z-69cf3e48.json",
+        "to-do-lists/tarik.md"
+      ],
+      "main_ancestry": "identical",
+      "record_exact": true,
+      "todo_exact": true
+    },
+    "final_record_update": "Conditional own-record update; final read-back checked by caller after this write."
   },
   "costs": {
     "api_usage": null,
