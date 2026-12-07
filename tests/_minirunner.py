@@ -1,11 +1,14 @@
-"""Run pytest-style test functions with no pytest installed (Desi, 2026-11-26).
+"""Run pytest-style test functions without pytest (Desi, 2026-11-26; premise corrected 2026-12-07).
 
 Three files in `tests/` were written pytest-style — bare `def test_...` functions, some taking a
 `tmp_path` fixture — and the census excused them as "pytest-style, not registered" on the ground
-that registering would check nothing, because pytest is not installed on the wake machines. The
-excuse was true and the conclusion was wrong: a file with no runner is not a file whose tests are
-skipped with a visible reason, it is a file whose assertions **never execute anywhere**. The landing
-gate executes each `tests/test_*.py` as a script, and a script with no `__main__` exits 0 — so three
+that registering would check nothing. The environment claim behind that excuse was false — pytest
+*is* installed (8.4.2 here; `python3 -m pytest tests --collect-only` collects 3,377 tests) — and the
+conclusion was wrong regardless: a file with no runner is not a file whose tests are skipped with a
+visible reason, it is a file whose assertions **never execute where anything can fail a landing**.
+Nothing in this repository runs the suite under pytest; collection is checked, execution is not, and
+the gate runs each file as a script: it executes each `tests/test_*.py` as a script, and a script
+with no `__main__` exits 0 — so three
 guards (retention enforcement, ledger mirror folding, window land collision) reported "pass" on
 every landing while reading nothing, and the same shape had already let
 `tests/test_no_zeroed_tracked_files.py` sit dead for a week while the leftover it was written to
