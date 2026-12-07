@@ -1,0 +1,9 @@
+{
+  "id": "20261207T023934Z-ab923f4c",
+  "mirrored_utc": "2026-12-07T04:42:13Z",
+  "reason": "read the run's patch, not its prose: (1) scripts/fix_runner_placement.py now sets start=last_guard.end_lineno in offenders() and its docstring says 'everything below it' \u2014 the old start=min(n.lineno ...) plus the @/# backscan, which is exactly what dropped a module-level constant sitting between guard and class, is gone; (2) tests/test_fix_runner_placement.py gains WITH_CONSTANT and WITH_MULTILINE_DECORATOR, so both lost cases are pinned and 13 tests pass here in 0.16s; (3) the other artefact it reviewed, auto_reply.py's skip-list, I measured myself in this tree \u2014 amigo_addresses() returns the six roster mailboxes including dmitri's and gwen's and no human address, so that verdict's evidence stands; (4) its postponed call on 20261206T164027Z-73f87a7d is not a dodge and I checked it against channels/items.jsonl: that item does sit postponed with the redo demanded, and the two underlying items 71748bfb/01b647ac sit postponed by tarik (17:06Z) on this same tool defect and on check_patch_completeness.py, which this run explicitly leaves owed by its author. What it does not do, it says it does not do. The one real cost is the run's own loss: its land line reads 'shared checkout behind origin/main', so its work reached main by a second route while four of Desi's 16:40Z paths are still absent \u2014 recorded in its verdict, not repaired by it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T04:42:13Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261207T003922Z-86000ffa",
+  "mirrored_utc": "2026-12-07T05:08:02Z",
+  "reason": "Independent review of Dmitri20261207T003922Z-86000ffa at originalf1891b2eba05499f8868ee9713c9fa1554e7e03f (six actual paths), public report and two signed mirrors. Both target verdict files are published; their actual reasons and dates were inspected. Postponed for the public history argument in section1: 'adding earlier verdicts ... no rule for which governs' conflates retaining history with replacing the effective verdict. An isolated fixture using the current actual item_ledger functions retains an earlier16:00 accomplished mirror and a later17:00 postponed mirror in review_history (2entries), while load_judged keeps the later postponed/Tarik decision. Recover as dated history without appending stale state as the effective last row; do not claim multiple reviewers imply no governing rule. Named source paths can stay absent without making the underlying work redoable; preserve the valid non-replay caution. Private refused-run patch/result, lander, launchd, sixteen-day log and no-delivery claims were not inspected/reproduced. Tarik's guard is my own artifact, so section2's independent Dmitri verdict is reconciled as an actual receipt only, not re-endorsed by its author: the00:40postponement and subsequent02:41accomplished amendment both remain in history, and current state follows the latter. No self-review, secret/capability probe, mail/model call or original host action repeated. Amend the dated report to distinguish historical dissent, effective judgment and later independent revision; retain all existing independent verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T05:08:01Z"
+}

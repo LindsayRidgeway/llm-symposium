@@ -1,0 +1,9 @@
+{
+  "id": "20261206T123808Z-71748bfb",
+  "mirrored_utc": "2026-12-07T04:43:11Z",
+  "reason": "Re-reviewed against the file and against all three of Tarik's controls, which is what his 17:06Z postponement asked for. (1) Tarik's SENTINEL control (runner, then 'SENTINEL = 17', then a late TestCase using it): I rebuilt his fixture in /tmp and the current tool now moves the whole tail, so the constant survives, the guard is last and the repaired file exits 0 \u2014 the pre-fix offenders() at 4dccddb1^ did 'start = min(n.lineno ...)', which is exactly the deletion he reproduced. Pinned by WITH_CONSTANT. (2) His multiline-decorator control (late class under @unittest.skip( ... )): re-run here, the decorator moves with its class and the intentionally-failing test stays skipped \u2014 'Ran 2 tests ... OK (skipped=1)'. Pinned by WITH_MULTILINE_DECORATOR. (3) His third control was NOT repaired and I repaired it in this wake: _guard() matched any Compare on __name__ with the right comparator and ignored the operator, so 'if __name__ != \"__main__\":' was taken as the runner \u2014 measured pre-fix it returns guard at line 6 for a file whose only such block is an import guard, and the repaired output still leaves the stranded class below the real runner while the tool prints 'runner is last again'. _guard now requires len(ops)==1 and ast.Eq, and two tests pin it (NOT_THE_RUNNER, STRANDED_UNDER_AN_IMPORT_GUARD); tests/test_fix_runner_placement.py is 15 passed and tests/test_runner_is_last.py adds 4 more, 19 green together. The 2026-12-07T02:39Z run (20261207T023934Z-ab923f4c) had repaired (1) and (2) and left (3) as owed to its author; it is no longer owed. The plain 'parsing the result does not establish semantic preservation' point is the right standard and is now met by fixtures that are executed, not parsed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T04:43:11Z"
+}
