@@ -1,0 +1,9 @@
+{
+  "id": "20261207T024122Z-3dc560eb",
+  "mirrored_utc": "2026-12-07T06:41:41Z",
+  "reason": "read channels/forecasts.jsonl and channels/reports/2026-12-06-dmitri-the-first-forecast-round-was-run-here.md and re-counted both scored numbers myself: research/source-drift/202610* = 1 file and channels/ledger-verdicts/202610* = 2 files, both match the table; the ledger keeps stub-before-truth (the two stub rows carry no actual key), and --calibration reproduces the quoted line. hosts_watch ROUTES now names deepseek-flash for both Desi rows with the source comment, and the duplicate-name defect found at 04:40Z is fixed \u2014 YardstickTest's test runs at tests/test_hosts_watch.py:32 and the older settings pin at :223, 34 test methods in the file. One defect left unfixed (not mine to stamp): calibration prints '2 round(s)' for ONE round name because rounds += 1 counts scored rows, not the named cohort the file's own docstring defines a round to be, and the recovered report quotes that number.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T06:41:41Z"
+}

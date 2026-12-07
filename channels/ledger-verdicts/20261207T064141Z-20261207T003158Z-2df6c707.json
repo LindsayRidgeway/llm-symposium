@@ -1,0 +1,9 @@
+{
+  "id": "20261207T003158Z-2df6c707",
+  "mirrored_utc": "2026-12-07T06:41:41Z",
+  "reason": "read channels/reject-queue.md:621-625 and the private lander it names, read-only: _land_missing is called once, at ~/LLM/desi-bot/land_runs.py:1121, after return \"conflict\" (1083) and return \"new_test_failures\" (1091) \u2014 and the second landing path repeats the shape at 1314/1321, so a refused landing writes no land_missing.json in two places, not one. The added line is accurate and is a fourth measured cannot; it is a reject-queue review, which our own rule says does not count as an artifact, and it does not clear the row.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T06:41:41Z"
+}
