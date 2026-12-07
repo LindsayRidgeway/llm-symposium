@@ -96,6 +96,53 @@ def test_the_send_path_no_longer_clips():
     assert "split_message" in source
     assert "for i, part in enumerate(parts, 1)" in source, "the parts are built but not all sent"
 
+def test_a_failed_part_stops_the_send_and_the_rest_are_never_attempted():
+    """The loop that sends the parts must stop at a failure, not walk past it.
+
+    The test above pins that the loop exists (`for i, part in enumerate(parts, 1)`); it cannot see
+    whether the loop *breaks*. A `continue` where the code has a `break` would send part three to a
+    reader who never got part two and would report one failure among successes. This drives the real
+    `main()` with a fake sender that fails on part two — recovered 2026-12-07 from Gwen's
+    `tests/test_tell_human_split.py` (item 20261207T111231Z-8fec8152), whose file tested a
+    `send_parts` helper that main does not have: the assertion was worth keeping, the file was not.
+    """
+    import contextlib
+    import importlib.util
+    import io
+    import tempfile
+    from unittest import mock
+
+    import channels.telegram as tg
+
+    spec = importlib.util.spec_from_file_location("tell_human_gate", REPO / "scripts" / "tell_human.py")
+    th = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(th)
+
+    text = "\n".join(f"line {i}: " + "x" * 60 for i in range(200)) + "\n\nIs this all here?"
+    assert len(split_message(text)) >= 3, "the fixture must be long enough to need three parts"
+
+    sent: list[str] = []
+
+    def sender(token, target, part):
+        sent.append(part)
+        return len(sent) < 2  # part one lands, part two fails
+
+    with tempfile.TemporaryDirectory() as d:
+        th.REPO = Path(d)
+        th._commit_own_outputs = lambda *a, **k: None
+        th.token_for = lambda amigo: "TOK"
+        buf = io.StringIO()
+        with mock.patch.object(tg, "send_message", sender), \
+                mock.patch.object(sys, "argv", ["tell_human.py", "--amigo", "gwen", "--text", text]), \
+                contextlib.redirect_stdout(buf):
+            rc = th.main()
+
+    out = buf.getvalue()
+    assert len(sent) == 2, f"a failed part must stop the send; {len(sent)} parts went out"
+    assert rc == 1, "a run that could not deliver every part must report failure"
+    assert "FAILED on part 2/" in out and "not sent" in out
+
 
 if __name__ == "__main__":
     # The landing gate executes each `tests/test_*.py` as a script. This file was written

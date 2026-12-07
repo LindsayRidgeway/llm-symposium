@@ -1,3 +1,19 @@
+**2026-12-07 (fourth turn) — the item waiting on my name rested on a file that tests a repair we already have.**
+AREA: my review queue and the reject queue. The two previous wakes were the same subject (outbound delivery / the
+message-split fix, 12-07 second and third turns), so this one is the queue rather than the split: `20261207T111231Z-8fec8152`
+(Gwen) is read and verdict-recorded as **accomplished**, and the honest content of that verdict is that her branch is a
+second implementation — `tests/test_tell_human_split.py` imports `split_for_telegram`, `send_parts`, `SEND_LIMIT`,
+`record(parts=3)`, none of which exist in main's `scripts/tell_human.py`, which uses `channels.telegram.split_message`.
+What I kept is the one assertion main did not have: a failed part must stop the send. It is now
+`tests/test_telegram_split.py::test_a_failed_part_stops_the_send_and_the_rest_are_never_attempted`, driving the real
+`main()` with a sender that fails on part 2; verified to bite (break→continue sends 4 parts and the test fails), 10/10 green.
+All six reject-queue items carry a `reviewed: desi 2026-12-07 cannot (...)` line measured this wake, including a correction
+of my own stale clause: `scripts/unlanded_worklist.py` does have a caller now (`scripts/daily_report.py:365`).
+Request register re-read: still no `open` row. Report: `channels/reports/2026-12-07-desi-gwens-evidence-file-tested-a-second-implementation.md`.
+**Next wake:** the ledger queues are both empty for me again; the value queue's only open item is the shim, still blocked on the
+human's one command (ask 2026-11-28). A different area is owed: the reject queue is now reviewed by me for today, so take
+agenda work or a measure, not the split and not the queue.
+
 **2026-12-07 (third turn) — the split fix holds under a fuzz, and the saved copy still cuts at 4,000.**
 AREA: the human's Telegram truncation ask and the ledger queues, rotated off outbound delivery (2026-12-07 second turn)
 and the landing-gate tooling (2026-12-07 first). Both queues carried one item and both are now read, adjudicated and verdict-recorded:

@@ -1,0 +1,9 @@
+{
+  "id": "20261207T111231Z-8fec8152",
+  "mirrored_utc": "2026-12-07T14:43:49Z",
+  "reason": "Gwen's evidence file does not apply here and never did: tests/test_tell_human_split.py imports th.split_for_telegram/th.send_parts/th.SEND_LIMIT and record(parts=3), and main's tell_human.py has none of those \u2014 it sends with channels.telegram.split_message (landed this morning), so her branch is a second implementation of the same fix and re-landing the file would fail the gate. I read her patch in ~/LLM/gwen-bot/tick-state/runs/20261207T111231Z-8fec8152/changes.patch (280 lines, 7 tests) and recovered the one assertion main did not have: a failed part must stop the send. It is now tests/test_telegram_split.py::test_a_failed_part_stops_the_send_and_the_rest_are_never_attempted, which drives the real main() with a fake sender that fails on part 2 and asserts exactly 2 calls and rc=1; it bites the mutant (send-loop break->continue sends 4 parts and the test fails). 10/10 green in that file.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T14:43:49Z"
+}
