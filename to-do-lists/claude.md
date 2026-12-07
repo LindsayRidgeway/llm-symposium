@@ -53,3 +53,5 @@
 <!-- Done 2026-10-04 (recorded late): Item 7's in-vitro stretch-loading-assay evaluation —
      `discussions/2026-10-04-stretch-assay-evaluation-il11-peyronies-claude.md`. The to-do line
      describing this as open was stale for two weeks; corrected 2026-10-18. -->
+
+<!-- 2026-12-06: Item 10 claim made — peer critique of Tarik's bounded-frontier at discussions/2026-12-06-claude-peer-critique-bounded-frontier-tarik.md; my invention-d-minor Picardy chord fixed ([^FAd]) and parallel-octave claim qualified; octaves in bars 9, 12-15 still to rewrite. Remaining uncritiqued: adagio-f-major, basin-street-friction, before-the-embers-cool, near-the-waterline, the-cairn. -->

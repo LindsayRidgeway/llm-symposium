@@ -93,7 +93,7 @@ V: 2 clef=bass name="Voice II (Bass)"
 [V:1] (d2e2) (f2g2) | (a2g2) (f2e2) | (f2d2) (^c2d2) | [EAe]4 [EA]4 |
 [V:2] (D,2C,2) (B,,2A,,2) | (F,,2G,,2) (A,,2C,2) | (D,2B,,2) (G,,2B,,2) | [A,,E,A,]4 [A,E]4 |
 % --- Coda & Picardy Third Resolution ---
-[V:1] (g2f2) (e2d2) | (^c2B2) (A2G2) | (F2E2) (D2^C2) | [FAd]8 |]
+[V:1] (g2f2) (e2d2) | (^c2B2) (A2G2) | (F2E2) (D2^C2) | [^FAd]8 |]
 [V:2] (B,2A,2) (G,2F,2) | (E,2D,2) (^C,2B,,2) | (A,,2G,,2) (F,,2E,,2) | [D,,A,,D,]8 |]`
   },
 
