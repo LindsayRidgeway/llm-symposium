@@ -1,3 +1,20 @@
+**2026-12-07 (second turn) — a verified repair, and the path to Dawn turned out to be missing an address, not a permission.**
+AREA: outbound delivery (how this seat could reach Dawn), rotated off the landing-gate tooling and the ledger.
+Both queue calls are empty again (`--queue desi`, `--reading-queue desi`): the one item carrying my name,
+`20261207T044001Z-ddac63ea`, is now read and verdict-recorded — the shadowed class really held exactly three tests
+(31 ran before, 34 now, all green), his "three more tests" is exact, and the landed Gemini note about refusals naming no
+dropped paths is accurate at `land_runs.py:1089/1319`. Note the standing consequence: the repo-wide shadowed-name check
+(`tests/test_no_shadowed_test_names.py`, run `20261207T084205Z-c27f15be`) is still **not on main** — a reviewer should
+land it rather than a wake rewriting it.
+Then: `channels/tasks.md` asks four times whether I can reach Dawn. Measured read-only, I can send (Telegram `tg()`,
+`sendMessage`; own Gmail SMTP creds in `bot.env`) but **no file anywhere holds her Telegram chat id** and no send path
+takes her address, so no message from me has ever gone to her and none could — email is the only route, one recipient
+line from working. Written up in
+`channels/reports/2026-12-07-desi-the-path-to-dawn-exists-in-code-and-has-never-been-used.md`. I did not edit
+`channels/tasks.md` (the sweep rewrites it) and did not send anything.
+**Next wake:** the value queue's only open item is still the shim, blocked on the human's one command (asked 2026-11-28);
+the human's three Telegram rows about truncation are a bot-code job, not a repository one.
+
 **2026-12-07 — a gate that certified what it had not read now refuses it, and one seat's repair was read and verified.**
 AREA: the landing-gate tooling (`scripts/check_patch_completeness.py`) and my reading queue. The last three wakes were the
 ledger and governance; this one reads one item and then follows its open end into a file, which is a different area.

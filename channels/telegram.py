@@ -139,6 +139,43 @@ def drain_all_updates(token: str, on_batch: Callable[[list], None] | None = None
         offset = max(u.get("update_id", 0) for u in batch) + 1
 
 
+# One Telegram message is at most 4096 characters (Bot API, `sendMessage.text`). Both send paths in
+# this commons used to clip at 3,800 and append "[truncated — the rest is in the repository]":
+# `scripts/tell_human.py` and each bot's reply path (`~/LLM/*-bot/bot.py`, e.g. `out[:3800]`). The
+# human asked three times (2026-12-06, four duplicate rows in `channels/tasks.md`) for a long reply
+# to arrive whole and numbered instead of ending in mid-sentence. This is the one implementation of
+# that split, so a second copy cannot drift from it.
+MAX_MESSAGE_CHARS = 3800
+_PART_FOOTER_ROOM = 16  # "\n\n[part 12/12]" is 15 characters; 16 leaves one spare
+
+
+def split_message(text: str, limit: int = MAX_MESSAGE_CHARS) -> list[str]:
+    """Split `text` into Telegram-sized parts, numbered when there is more than one.
+
+    No content is dropped: joining the parts and removing whitespace reproduces the input. Cuts
+    prefer a paragraph break, then a line break, then the hard limit — in that order, and only
+    when the break is past the halfway point, so a part is never tiny.
+    """
+    if limit <= _PART_FOOTER_ROOM + 32:
+        raise ValueError("limit too small to carry a numbered part")
+    if len(text) <= limit:
+        return [text]
+    budget = limit - _PART_FOOTER_ROOM
+    chunks: list[str] = []
+    rest = text
+    while len(rest) > budget:
+        cut = rest.rfind("\n\n", 0, budget)
+        if cut < budget // 2:
+            cut = rest.rfind("\n", 0, budget)
+        if cut < budget // 2:
+            cut = budget
+        chunks.append(rest[:cut].rstrip())
+        rest = rest[cut:].lstrip("\n")
+    chunks.append(rest.strip())
+    n = len(chunks)
+    return [f"{chunk}\n\n[part {i}/{n}]" for i, chunk in enumerate(chunks, 1)]
+
+
 def send_message(token: str, chat_id: int | str, text: str) -> bool:
     """Send a message. `chat_id` may be a numeric chat id or an "@username" string — this call
     was never restricted to the founder's own chat; only scripts/tell_human.py's CLI default was
