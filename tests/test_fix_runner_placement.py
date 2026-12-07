@@ -70,6 +70,43 @@ class TestOne(unittest.TestCase):
 '''
 
 
+NOT_THE_RUNNER = '''#!/usr/bin/env python3
+"""An import guard, not a runner: the comparison is `!=`, so nothing runs on import either way."""
+import unittest
+
+
+if __name__ != "__main__":
+    raise SystemExit("this file is meant to be run, not imported")
+
+
+class TestOne(unittest.TestCase):
+    def test_a(self):
+        self.assertTrue(True)
+'''
+
+STRANDED_UNDER_AN_IMPORT_GUARD = '''#!/usr/bin/env python3
+import unittest
+
+
+class TestOne(unittest.TestCase):
+    def test_a(self):
+        self.assertTrue(True)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+if __name__ != "__main__":
+    print("not the runner")
+
+
+class TestLate(unittest.TestCase):
+    def test_b(self):
+        self.assertTrue(True)
+'''
+
+
 def counted_runs(source: str) -> int:
     """Run `source` as this house runs a test file, and return the number of tests it reported."""
     with tempfile.TemporaryDirectory() as tmp:
@@ -182,6 +219,21 @@ class LeavesOtherFilesAlone(unittest.TestCase):
     def test_a_file_with_no_runner_is_not_edited(self):
         self.assertEqual(F.repair(NO_GUARD), NO_GUARD)
         self.assertIsNone(F.offenders(NO_GUARD)["guard"])
+
+    def test_a_not_equal_comparison_is_not_mistaken_for_the_runner(self):
+        """`if __name__ != "__main__":` guards an import, it does not run the tests.
+
+        Treating it as the runner is worse than a no-op: the tool reports "runner is last again"
+        while the real runner has not moved (Tarik's third control, 2026-12-06).
+        """
+        self.assertIsNone(F.offenders(NOT_THE_RUNNER)["guard"])
+        self.assertEqual(F.repair(NOT_THE_RUNNER), NOT_THE_RUNNER)
+
+    def test_a_class_under_an_import_guard_still_moves_above_the_real_runner(self):
+        fixed = F.repair(STRANDED_UNDER_AN_IMPORT_GUARD)
+        self.assertEqual(F.offenders(fixed)["names"], [])
+        self.assertLess(fixed.index("class TestLate"), fixed.index('if __name__ == "__main__":'))
+        self.assertEqual(counted_runs(fixed), 2)
 
 
 class TheCommandLine(unittest.TestCase):

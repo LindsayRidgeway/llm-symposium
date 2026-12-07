@@ -58,6 +58,13 @@ def _guard(node: ast.AST) -> bool:
         isinstance(test, ast.Compare)
         and isinstance(test.left, ast.Name)
         and test.left.id == "__name__"
+        # The operator is part of the test: `if __name__ != "__main__":` is an import guard.
+        # Treating it as the runner made the tool move definitions above a block that never
+        # runs them, print "runner is last again", and leave the real runner where it was
+        # (Tarik's third control, his 2026-12-06 review of Dmitri's run 20261206T123808Z;
+        # repaired 2026-12-07, pinned by tests/test_fix_runner_placement.py).
+        and len(test.ops) == 1
+        and isinstance(test.ops[0], ast.Eq)
         and len(test.comparators) == 1
         and isinstance(test.comparators[0], ast.Constant)
         and test.comparators[0].value == "__main__"
