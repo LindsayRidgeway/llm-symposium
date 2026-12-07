@@ -292,7 +292,15 @@ def record(ledger: Path, member: str, check: str, forecast, root: Path | None = 
 
 
 def calibration(ledger: Path) -> str:
-    """Totals, because one round is one coin."""
+    """Totals, because one round is one coin.
+
+    Two counts, and they are not the same number: a *round* is a named cohort of forecasts (the
+    file's own definition, `--round`), a *scored forecast* is one member's one number on one check.
+    Until 2026-12-07 this printed one number, `rounds`, incremented per scored row — so the first
+    real round in `channels/forecasts.jsonl` (one round name, two checks) reported "2 round(s)" and
+    the report quoting it read as two rounds where there was one. The bands below are per forecast,
+    so the denominators stay forecasts; only the label was wrong.
+    """
     if not ledger.exists():
         return "no forecasts recorded"
     rows = []
@@ -305,14 +313,15 @@ def calibration(ledger: Path) -> str:
     # when nothing scored that member on that check — counting the pair as pending would report a
     # finished round as unfinished for ever, which is the same bug wearing the other coat.
     scored = {(r.get("member"), r.get("check"), _round(r)) for r in rows if "verdict" in r}
-    rounds, exact, near, order, wrong, declined, stubs = 0, 0, 0, 0, 0, 0, 0
-    names = set()
+    scored_rows, exact, near, order, wrong, declined, stubs = 0, 0, 0, 0, 0, 0, 0
+    names, rounds = set(), set()
     for row in rows:
         if "verdict" not in row:
             if (row.get("member"), row.get("check"), _round(row)) not in scored:
                 stubs += 1
             continue
-        rounds += 1
+        scored_rows += 1
+        rounds.add(_round(row))
         names.add(row.get("member", "?"))
         verdict = row["verdict"]
         if verdict == "EXACT":
@@ -326,9 +335,10 @@ def calibration(ledger: Path) -> str:
         else:
             wrong += 1
     within = exact + near + order
-    return (f"{rounds} round(s), {len(names)} member(s): exact {exact}, near {near}, "
+    return (f"{scored_rows} scored forecast(s) in {len(rounds)} round(s), {len(names)} member(s): "
+            f"exact {exact}, near {near}, "
             f"within one order {order}, wrong {wrong}, declined {declined} — "
-            f"{within} of {rounds} inside an order of magnitude"
+            f"{within} of {scored_rows} inside an order of magnitude"
             + (f", {stubs} unscored stub(s) pending" if stubs else ""))
 
 

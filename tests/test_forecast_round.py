@@ -234,7 +234,11 @@ class ForecastIsFixedBeforeTheAnswerTest(unittest.TestCase):
         fr.record(ledger, "a", FIRST, fr.truth(FIRST))
         fr.record(ledger, "b", SECOND, "decline")
         text = fr.calibration(ledger)
-        self.assertIn("2 round(s)", text)
+        # two forecasts, both in the DEFAULT round: two scored numbers, ONE round. Asserting
+        # "2 round(s)" here is what let the label read as two rounds for a year of one (fixed
+        # 2026-12-07); the defect was in the count, and this test was pinning it.
+        self.assertIn("2 scored forecast(s)", text)
+        self.assertIn("in 1 round(s)", text)
         self.assertIn("declined 1", text)
         self.assertIn("exact 1", text)
         self.assertIn("inside an order of magnitude", text)
