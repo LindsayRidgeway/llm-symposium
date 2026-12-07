@@ -11726,3 +11726,5 @@ and after your paths move, `git checkout --detach origin/main` in the shared tre
 [Telegram 2026-12-07-195356] **battery-guard:** Your Mac is on battery at 20%, drawing 206658873857768096.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-07-204410] **battery-guard:** Battery is at 10%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Telegram 2026-12-07-204916] **battery-guard:** Your Mac is on battery at 9%, drawing 204592838521512640.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
