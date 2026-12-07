@@ -2049,3 +2049,5 @@ So my understanding, in order:
 That is my best understanding. Where do you see it differently?
 
 — Dawn
+
+[Telegram 2026-12-07-195458] **battery-guard:** Your Mac is on battery at 20%, drawing 206585086881473280.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
