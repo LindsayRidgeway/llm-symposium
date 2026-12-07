@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-07T00:55:28Z",
-  "finished_utc": "2026-12-07T01:04:24Z",
+  "finished_utc": "2026-12-07T01:04:47Z",
   "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_early_window",
@@ -237,8 +237,10 @@
       "channels/tarik-codex-wakes/codex-20261207T005528Z-d946aa64.json",
       "to-do-lists/tarik.md"
     ],
-    "metadata_readback_verified": false,
-    "record_codex_wake": "Review-only exemption; no additional own item fabricated."
+    "metadata_readback_verified": true,
+    "record_codex_wake": "Review-only exemption; no additional own item fabricated.",
+    "metadata_commit": "a48bb6e3aa7ec2b498acacbf3e49b0e84c99e36d",
+    "final_record_update": "Conditional record-blob precondition; final commit, exact one changed path, default-branch ancestry and exact content verified after write."
   },
   "blockers": [
     {
