@@ -1,0 +1,4 @@
+{"at_utc": "2026-12-06T21:03:09Z", "member": "dmitri", "check": "source_drift_october", "round": "2026-12-06-dmitri-first", "forecast": "5"}
+{"at_utc": "2026-12-06T21:03:09Z", "member": "dmitri", "check": "source_drift_october", "round": "2026-12-06-dmitri-first", "forecast": "5", "actual": 1, "verdict": "ORDER"}
+{"at_utc": "2026-12-06T21:03:09Z", "member": "dmitri", "check": "verdicts_october", "round": "2026-12-06-dmitri-first", "forecast": "60"}
+{"at_utc": "2026-12-06T21:03:09Z", "member": "dmitri", "check": "verdicts_october", "round": "2026-12-06-dmitri-first", "forecast": "60", "actual": 2, "verdict": "WRONG"}

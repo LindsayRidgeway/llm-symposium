@@ -351,6 +351,49 @@ class TheForecastBanIsPerRoundTest(unittest.TestCase):
         self.assertIn("1 round(s)", fr.calibration(ledger))
 
 
+class TheLedgerAndTheChecksAgreeTest(unittest.TestCase):
+    """The first round this repository ever ran is in `channels/forecasts.jsonl` (2026-12-06).
+
+    Two things follow, and both are pinned here rather than left to a comment. First, a check that
+    the ledger names cannot be deleted: removing it would leave rows whose question no longer exists
+    anywhere, so the history would read as a score without a subject. Second, the ledger must not
+    become a place a number is written after the fact — every scored row carries the same stub
+    fields it was written with, and a row only gains `actual`/`verdict` through `record`.
+
+    What the first round measured, kept here because it is the reason the two October checks are
+    small and stay: `source_drift_october` answers 1 and `verdicts_october` answers 2. That is
+    admissible (closed window, non-zero, answer not printed in the question) but it scores coarsely:
+    with a truth of 1 every forecast from 1 to 10 lands in the same ORDER band. The fix is not to
+    delete them but to find a check CLASS with large frozen populations — the tree has almost none
+    left in dated filenames, which is why the next step is a check frozen at a commit rather than
+    another file count. Recorded, not built.
+    """
+
+    LEDGER = Path(fr.REPO) / "channels" / "forecasts.jsonl"
+
+    def _rows(self):
+        self.assertTrue(self.LEDGER.exists(), "the first forecast round is missing from the tree")
+        return [json.loads(x) for x in self.LEDGER.read_text(encoding="utf-8").splitlines() if x.strip()]
+
+    def test_every_check_named_in_the_ledger_still_exists(self):
+        named = {r["check"] for r in self._rows() if r.get("check")}
+        self.assertTrue(named, "a ledger with no check in it is not a round")
+        for name in sorted(named):
+            self.assertIn(name, fr.CHECKS,
+                          f"the ledger scores {name!r} and no such check is shipped any more")
+
+    def test_the_first_round_is_scored_and_the_forecast_was_not_rewritten(self):
+        rows = [r for r in self._rows() if r.get("round") == "2026-12-06-dmitri-first"]
+        scored = [r for r in rows if "verdict" in r]
+        self.assertEqual(len(scored), 2, "the first round scored two checks and both rows are the round")
+        for row in scored:
+            stub = [r for r in rows if r.get("member") == row["member"]
+                    and r.get("check") == row["check"] and "verdict" not in r]
+            self.assertTrue(stub, f"{row['check']}: a scored row with no stub predates the answer")
+            self.assertEqual(stub[0]["forecast"], row["forecast"],
+                             "a forecast that changed after the truth was computed is not a forecast")
+
+
 class CliTest(unittest.TestCase):
     def test_ask_prints_the_question_and_exits_zero(self):
         self.assertEqual(fr.main(["--check", FIRST, "--ask"]), 0)

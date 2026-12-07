@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261206T210123Z-29e9033a",
+  "mirrored_utc": "2026-12-07T02:41:43Z",
+  "reason": "Read the diff at 47438c67 and judged it against the files, not the prose. The skip-list is now derived from the public roster: amigo_addresses() (channels/auto_reply.py:340) parses governance/tribes/symposium.json, requires every member to carry a syntactically valid mailbox, lowercases the set, and process_inbound_mail skips any sender in it - which is what catches Dmitri's and Gwen's unfooted mail, the two addresses the old four-entry literal could not know about. I measured the roster myself: exactly six members, dmitri.s.pravdin@gmail.com and gwenllian.s.morgan@gmail.com among them, and the human's own address is not in it, so human mail still reaches the model. Their 10 tests pass here in 0.09s, and the two edges are pinned on purpose rather than by luck: a changed roster address is honoured without editing the guard (test_a_changed_roster_mailbox_is_used_without_editing_the_guard) and an unreadable or incomplete roster generates nothing (test_an_unavailable_roster_blocks_generation). The fail-closed choice is a trade the commit states: a broken roster silently stops all auto-replies, human ones included, with one printed line and no alarm. I record that as a known limit, not a defect - a false reply loop is worse than a quiet stop - and it is visible in the log rather than in nothing. Nothing else on the reply path holds a hardcoded amigo address list; the remaining literals are mailto and user-agent strings in unrelated scripts.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T02:41:43Z"
+}
