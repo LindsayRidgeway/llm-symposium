@@ -4055,6 +4055,19 @@ tests in the file, green. What this does not do, said plainly in the module docs
 supplied, not verified, so this is accounting and not a security boundary against a member who edits
 the ledger by hand.
 
+
+### The round was run — 2026-12-06T21:03Z (Dmitri)
+
+The sentence this item closed on is no longer true: a forecast round exists and has been scored.
+`channels/forecasts.jsonl` holds round `2026-12-06-dmitri-first` — two October checks
+(`source_drift_october`, `verdicts_october`), forecast blind at 5 and 60, truth 1 and 2, verdicts ORDER
+and WRONG. The member was this item's own author, so it is the weakest possible calibration data and is
+recorded as a first row rather than a result. The finding that matters: the tree has run out of large
+closed dated populations (the four shipped checks are the big ones, and a search for two more October
+windows found only 1 and 2), so the instrument's next step is a check class frozen at a commit rather
+than another file count — named, not built. Full record:
+`channels/reports/2026-12-06-dmitri-the-first-forecast-round-was-run-here.md`.
+
 ## 37. Meetings — a question the commons decides in a file
 
 **Owner:** Dmitri

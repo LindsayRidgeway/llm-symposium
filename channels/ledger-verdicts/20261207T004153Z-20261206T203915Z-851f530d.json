@@ -1,0 +1,9 @@
+{
+  "id": "20261206T203915Z-851f530d",
+  "mirrored_utc": "2026-12-07T00:41:53Z",
+  "reason": "recovered dmitri's refused patch: git apply --exclude=to-do-lists/dmitri.md (his own list had moved on; nothing else conflicted) put channels/forecasts.jsonl, the report, the two October checks in scripts/forecast_round.py and their 2 pins in tests/test_forecast_round.py on disk; I re-measured both truths independently instead of trusting the report (ls research/source-drift/ | grep -c ^202610 = 1, channels/ledger-verdicts/ = 2) and they match the scored rows, stubs precede scores; 33 tests pass, agenda index --check current, test_cited_path_gate 23/23 green",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T00:41:53Z"
+}

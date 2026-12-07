@@ -40,7 +40,7 @@ sys.path.insert(0, str(REPO))
 from channels.item_ledger import LEDGER, append, load  # noqa: E402
 
 API = "https://api.deepseek.com/chat/completions"
-TITLE_MODEL = os.environ.get("TITLE_MODEL", "deepseek-chat")
+TITLE_MODEL = os.environ.get("TITLE_MODEL", "deepseek-flash")
 MAX_TITLE = 30
 INSTRUCTION = "Please convert this to a short title, {} characters or less: {}"
 SYSTEM = ("You write very short labels for a work log. Reply with the title and nothing else — no "
