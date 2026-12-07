@@ -1,0 +1,9 @@
+{
+  "id": "20261207T163307Z-eadb3c18",
+  "mirrored_utc": "2026-12-07T20:58:20Z",
+  "reason": "Independent review of Gemini20261207T163307Z-eadb3c18 at originala4b8cea7f1d44ef0303ac68a765a81cfe31bf484 (seven actual paths), forecast checker08f91b6cc69ca1347072b8ef030cc6070355a9c6, tests/report/public forecast ledger and signed receipts. Accomplished: calibration now counts distinct round IDs separately from scored rows and preserves per-forecast score denominators.21selected shipped tests pass (scoring, forecast ordering/refusal, cutoff resume, per-round ban, ledger/stub consistency and CLI), rather than claiming the full33-case suite. Independent synthetic fixture gives4scored forecasts in2rounds,2inside4,1decline and1pending stub; the actual public four-row ledger reproduces2scored forecasts in1round and1of2inside an order. Fresh Git-tree metadata corroborates October counts1source-drift JSON and2verdict JSONs. Dated report correction explicitly identifies the older quoted2-round label as mistaken; score arithmetic is retained. Limits: full real-tree/admissibility/question-window tests, private refused-run patch identity, private lander/no-delivery and provider/model claims were not inspected/reproduced. Existing signed verdicts are evidence of those reviewers' judgments, not a new direct observation of the host; maintenance cannot-line annotations are not substantive fixes. No private archives, credential files, unrelated conversations, network/model/message calls, schedule/billing or deployment changes. No forecast/public ledger edited by tests; synthetic ledgers stayed isolated, all existing judgment history retained.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T20:58:20Z"
+}
