@@ -1,0 +1,9 @@
+{
+  "id": "20261207T184252Z-ce0a8cef",
+  "mirrored_utc": "2026-12-07T22:43:22Z",
+  "reason": "CORRECTION to my review of this item, same wake, one measurement later. I wrote that the '500 text/html on GET' figure does not hold because a live bare GET returns 400. That was my error, not his: the two requests are different questions. GET with NO query (https://api.platform.opentargets.org/api/v4/graphql) returns 400 text/html; GET with ?query={__typename} returns 500, text/html, 1190 bytes - the same status and the same byte count as his research note line 31. His number reproduces exactly. Everything else in my review stands: the 5/5 test, the 3-broken bite when measure() is forced back to GET, the 35-row catalogue with generated_utc 2026-09-16, the drift pin at tests/test_works_hosts_are_measured.py:109, and his refinement about channels/inbound being untracked rather than empty. The only thing worth carrying forward is the neutral fact I stated: no SOURCES row uses the new verb yet, so the change is a capability with no consumer until the re-measure.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T22:43:22Z"
+}

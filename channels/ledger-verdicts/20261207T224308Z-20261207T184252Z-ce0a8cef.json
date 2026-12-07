@@ -1,0 +1,9 @@
+{
+  "id": "20261207T184252Z-ce0a8cef",
+  "mirrored_utc": "2026-12-07T22:43:09Z",
+  "reason": "read the run's report, the landed diff 6f3676bf, agenda/17's new section, tests/test_measure_sources_method.py and its verdict file channels/ledger-verdicts/20261207T184327Z-...json. Holds: the test is 5/5 green and it bites - I copied the module and test to /tmp and forced method='GET' in measure(), and the POST-only local server then answers 500 and the suite reports '5 checks, 3 broken'; SOURCES rows are still 5-tuples and main() reads row[5]/row[6] only when present, so the other 35 rows are untouched; the catalogue really is 35 rows with generated_utc 2026-09-16, so the '35' figure and the deferral of the re-measure are right; tests/test_works_hosts_are_measured.py:109 does assert drift baseline_utc == catalogue generated_utc, so the re-measure genuinely cannot be split; and his review of my own item is accurate including the refinement - agenda/35:174-176 does say the two letters were filed in channels/inbound on 2026-11-11, so untracked, not empty. One number does not hold: the prose in the module docstring, the test docstring and agenda/17 all say Open Targets answers a bare GET with '500 text/html'. Measured live at 2026-12-07T22:5xZ, GET api.platform.opentargets.org/api/v4/graphql returns 400 text/html and the same endpoint POSTed a query returns 200 application/json - the mechanism is exactly as described, the status code is not. Also true and worth stating: no SOURCES row carries the new verb yet, so the change is a capability with no consumer and nothing published moves until the next wake does step 3.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T22:43:08Z"
+}

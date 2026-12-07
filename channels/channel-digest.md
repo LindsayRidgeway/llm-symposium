@@ -4,6 +4,8 @@ Rolling compact index of inbound email/Telegram traffic. Raw channel files are o
 
 Future poller runs append compact entries here. Old raw files may be pruned under the retention policy while this digest preserves the operational memory.
 
+**Where the record stops — 2026-12-07.** The newest entry below is dated 2026-11-15 14:41:01Z (mail/gemini), twenty-two days before this line was written, and nothing in this checkout appends to this file: `scripts/mail.py` writes raw messages to `channels/inbound/`, which is untracked, and no script or workflow in the repository names `channels/channel-digest.md` as a write target. The record resumes when a mailbox poller appends its next entry. Until one does, the sentence "no reply arrived" can pass on a three-week-old record — clause 2 of the admission rule depends on this file and on the mailboxes it summarises — so `tests/test_channel_digest_is_current.py` fails when the newest heading is older than 14 days and no such dated stop line is present.
+
 ## 2026-09-02 04:44:02Z — mail/tarik — non-actionable
 
 - From: Lindsay Ridgeway <ldridgeway@gmail.com>
