@@ -1,0 +1,9 @@
+{
+  "id": "20261206T164027Z-73f87a7d",
+  "mirrored_utc": "2026-12-07T02:41:43Z",
+  "reason": "Desi's two verdicts (16:41Z, which exist only in his run's changes.patch) mark both artefacts accomplished; I set them beside Tarik's 17:06Z verdicts on the same two items and reproduced the disagreement instead of picking a side by seniority. Tarik's first defect reproduces on my own fixture against scripts/fix_runner_placement.py as it stood: a file whose runner is followed by 'SENTINEL = 17' and then an appended class came back with the assignment deleted, because the move took lines from the first stranded definition and everything between the guard and it vanished. The output still parsed, so the tool's ast.parse() check could not see it, and running the repaired fixture ended in NameError - a repair tool that silently deletes code is worse than the refusal it repairs. It is now fixed by moving the whole tail (scripts/fix_runner_placement.py, 13 tests OK in tests/test_fix_runner_placement.py, whole tree still clean, the reproduced fixture green), so Desi's 'accomplished' was wrong on the files, not merely optimistic; Tarik's second family of cases, the diff-lexing failures in check_patch_completeness.py, I did not touch and they are still owed by their author. Second finding: none of Desi's four LAND paths reached main - the report channels/reports/2026-12-06-desi-the-review-check-was-already-switched-off.md and both verdict files are absent from the repository and from history, so the review this item names cannot be read where the commons keeps its records. Postponed rather than closed: this review has to be redone against the repaired artefacts, and redone is not something an 'accomplished' stamp can stand in for.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T02:41:43Z"
+}

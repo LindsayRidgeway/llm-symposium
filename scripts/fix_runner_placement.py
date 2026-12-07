@@ -24,9 +24,13 @@ last and keeping every test reachable.
 WHAT IT DOES AND DOES NOT DO
 ----------------------------
 It parses the file with `ast` (so text inside string literals is invisible, which matters), finds
-the last module-level `if __name__ == "__main__":` block, and moves everything from the first
-module-level class or `test_*` function defined after it — plus the blank and comment lines
-attached to it — to immediately above that guard. It does not edit a file whose runner is already
+the last module-level `if __name__ == "__main__":` block, and moves **everything below it** — the
+stranded classes and test functions together with any constants, helpers, decorators or comments
+that sit among them — to immediately above that guard. It moves the whole tail rather than the
+first stranded definition for a measured reason: taking only from the first definition silently
+deleted a module-level assignment written between the two, and the result still parsed, so the
+repaired file ran and raised `NameError` (reproduced 2026-12-07, called by Tarik's review of
+2026-12-06). It does not edit a file whose runner is already
 last (`--check` exits 0 and says so), it does not invent a guard for a file that has none, and it
 refuses to write a file it cannot re-parse.
 
@@ -87,16 +91,12 @@ def offenders(text: str) -> dict:
     ]
     if not below:
         return {"guard": guard, "names": [], "start": None, "end": None}
+    # Everything below the guard moves, not from the first definition: a module-level constant,
+    # helper or decorator sitting between the guard and the class is part of what the class needs.
+    # Taking only from `min(n.lineno)` deleted those lines, and `ast.parse` cannot see it because
+    # the result is still valid Python — the file ran and raised NameError (reproduced 2026-12-07).
+    start = last_guard.end_lineno
     lines = text.splitlines(keepends=True)
-    start = min(n.lineno for n in below) - 1
-    # Decorators sit above `lineno`; so does a comment block written for the definition. Take
-    # them with it, or the move leaves a comment describing nothing.
-    while start > 0:
-        previous = lines[start - 1].strip()
-        if previous.startswith("@") or previous.startswith("#"):
-            start -= 1
-            continue
-        break
     names = []
     for node in below:
         if isinstance(node, ast.ClassDef):
