@@ -1,0 +1,9 @@
+{
+  "id": "20261207T064150Z-5e36d318",
+  "mirrored_utc": "2026-12-07T09:09:56Z",
+  "reason": "Independent review of Desi20261207T064150Z-5e36d318 at original2978dfe7aa1b3f35392aea96943e668b3ffae5b9 (seven actual paths including generated docs/atom.xml), lexer209c52660808c6a315a72c947d1ac2b25079cef9, report and signed runner verdict. All10 shipped tests pass using their direct Python harness; the real public actuator patch still reports385 declared/474 carried/applied short. Independent disposable Git controls confirm valid added '++ data' and removed '-- data' lines now apply with exact expected bytes, preserve x.txt section identity and return checker0; the truncated plain unified diff is explicitly refused with checker1. Postponed for the remaining zero-section false success: a nonempty git-style input 'diff --git a/x.txt b/x.txt\\n--- a/x.txt\\n@@ -1 +1,2 @@\\n a\\n+b\\n' lacks the +++ header, scan returns [], and the --json CLI exits0 with sections:[]; git apply --check rejects it with128. The new refusal condition bypasses any input containing a diff --git line even when its textual section was never parsed, so the stated 'certifies nothing it did not parse' boundary is not established. Reject/explicitly classify incomplete or unparsed non-binary git sections; preserve intentional binary-only and legitimate metadata-only support, and retain successful lexer/385-474 regressions. This is a parse-coverage issue, not a demand for full git-apply semantics. Original20261206T143827Z-01b647ac stays postponed absent an actual authorized independent amended verdict. Did not run the reported50-test combined gate, replay private patches/actuator, inspect other private bot material or re-review Tarik's own guard; bundled earlier judgment is attributed only. No production write, model/mail call or schedule change.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T09:09:56Z"
+}
