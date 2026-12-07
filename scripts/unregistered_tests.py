@@ -25,10 +25,13 @@ The five states, because they are not the same fact:
 * PARTIAL    a directly invoked unittest script calls unittest.main before later TestCase classes.
              The runner collects before those definitions exist, even though the command can pass.
              Module-form discovery imports a guarded script and does not have this ordering problem.
-* DEAD       pytest-style (tests only defined, no runner), so nothing on this machine executes its
-             assertions: the landing gate runs each file as a script and this shape exits 0 having
-             collected nothing. This bucket was called EXEMPT until 2026-11-26 and read as a
-             deliberate exemption ("pytest is not installed, so registering would check nothing") —
+* DEAD       pytest-style (tests only defined, no runner), so nothing that can fail a landing
+             executes its assertions: the landing gate and the walker run each file as a script and
+             this shape exits 0 having collected nothing. This bucket was called EXEMPT until
+             2026-11-26 and read as a deliberate exemption ("pytest is not installed, so registering
+             would check nothing") — an excuse that was false as written (pytest is installed, 8.4.2;
+             `python3 -m pytest tests --collect-only` collects 3,377 tests) and beside the point in
+             any case: no workflow runs the suite under pytest, only its collection is checked —
              which named the excuse and removed the finding. Four files were living in it; one of
              them, `tests/test_no_zeroed_tracked_files.py`, was the guard against a landing emptying
              a file, and the leftover it existed to catch sat tracked in main for a week while it
@@ -74,10 +77,13 @@ WALK_TIMEOUT = 180
 # `python3 tests/test_foo.py` and `python3 -m unittest tests.test_foo` (also `-m unittest tests/test_foo`).
 CALL = re.compile(r"python3\s+(?:-m\s+unittest\s+)?tests[./]([A-Za-z0-9_]+?)(?:\.py)?(?:\s|$)", re.MULTILINE)
 DIRECT_CALL = re.compile(r"python3\s+tests[./]([A-Za-z0-9_]+?)(?:\.py)?(?:\s|$)", re.MULTILINE)
-# A file is "pytest-style" if it only *defines* tests for a collector to find. pytest is not
-# installed in this project, so such a file runs nowhere unless it has a runner — that is a defect,
-# not an exemption (rewritten 2026-11-26; the bucket used to be called EXEMPT and the excuse was
-# "registering would check nothing", which was true and beside the point: nothing checked it either).
+# A file is "pytest-style" if it only *defines* tests for a collector to find. pytest IS installed
+# (8.4.2 on this machine; `python3 -m pytest tests --collect-only` collects 3,377 tests), but no
+# workflow runs the suite under it — only collection is checked — so such a file still runs nowhere
+# that can fail a landing unless it has a runner. That is a defect, not an exemption (rewritten
+# 2026-11-26; the bucket used to be called EXEMPT and the excuse was "registering would check
+# nothing", which was beside the point: nothing checked it either. Premise corrected 2026-12-07 —
+# measured in channels/reports/2026-12-07-dmitri-pytest-is-installed-and-the-census-said-it-was-not.md).
 PYTEST_STYLE = re.compile(r"^(?:def test_|class \w+\s*\(\s*(?:unittest\.)?TestCase)", re.MULTILINE)
 
 

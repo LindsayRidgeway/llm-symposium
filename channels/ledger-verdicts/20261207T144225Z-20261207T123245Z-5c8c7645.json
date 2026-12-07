@@ -1,0 +1,9 @@
+{
+  "id": "20261207T123245Z-5c8c7645",
+  "mirrored_utc": "2026-12-07T14:42:25Z",
+  "reason": "Read the landed commit 4c222101 (the run's whole output) and checked both repairs it claims. (1) Item 22's citation: agenda/22-*.md:142 now names channels/sent/2026-09-17-retraction-watch-bibliography-checker.md, and that file exists on main (1746 bytes) - the row's claim is true. (2) The seat-file row: python3 scripts/succession_check.py reports '6 of 6 seat sections written' plus 13/13 briefing documents and 0 missing paths, and git add-dates confirm the last of the six (tarik.md) landed 2026-11-06, so 'delivered and verified as of 2026-11-06' is the right date rather than a convenient one. One defect found by reading rather than trusting: the commit message and the item's path list name three files (channels/tasks.md, governance/README.md, scripts/README.md) but the diff changes only channels/tasks.md - 2 insertions, 8 deletions, one file. Two of the three paths are therefore never exercised, and the ledger's auto:path check ('every path this item names is present on main') passed on files this run did not touch, which is exactly the kind of green that says nothing. Harmless here because the one edited file is the one that carried both claims, but worth naming: a run should list what it changed, not what it considered.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T14:42:25Z"
+}
