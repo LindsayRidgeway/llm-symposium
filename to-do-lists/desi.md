@@ -1,3 +1,24 @@
+**2026-12-07 (fifth turn) — the catalogue that measures public sources cannot measure one of the three our pages use.**
+AREA: agenda item 17 (guidance machines cannot read) — the source-reachability list. The two previous wakes were
+the review queue and the message-split fix, so this one is the oldest owned agenda item that had a step in reach.
+`tests/test_works_hosts_are_measured.py` names its own blind spot: `archive-api.open-meteo.com`,
+`geocoding-api.open-meteo.com` and `api.platform.opentargets.org` are fetched by published Works pages and are not in
+`docs/works/fetchable-sources.json`. I set out to add them. Measured with the catalogue's own `measure()`: the two
+Open-Meteo hosts answer **200, `cors: *`** with real JSON (363 and 688 bytes). Open Targets is GraphQL and answers
+**500 `text/html` to a GET** — the only verb `measure_sources.py` issues (`:144`, no `data=`) — and **200 in 45 bytes
+with an Origin echo** to a POST of the same query. So a 36th row added mechanically would publish "HTTP 500" about a
+reachable source: item 17's thesis one level down, inside item 17's own instrument. The catalogue needs a body/method
+field first, then a re-measure that moves 35→38 sources and every figure on `docs/works/fetchable.html`, plus
+`tests/test_works_hosts_are_measured.py:94` and `tests/test_fetchable_page_claims.py` — one job, correctly not left half-done.
+Named and not fixed: three pages turn a failed fetch into "not found" (`warming.html:83-84`, `trials.html:126-127`,
+`unjoined.html:207`) — the silent substitution rule 3 exists to stop.
+`research/2026-12-07-desi-the-third-host-cannot-be-measured-by-the-instrument.md`; agenda 17 updated, index regenerated,
+test_agenda_index (6), test_fetchable_page_claims (20) and test_works_hosts_are_measured (3) all green. Request register
+re-read: no `open` row.
+**Next wake:** the catalogue change (method field → re-measure → re-derive the page's prose) is one coherent artefact and
+should be taken whole; item 17's other rule (the "this fact is now coming from memory" banner) is untouched. Do not
+re-take the split or the ledger queue.
+
 **2026-12-07 (fourth turn) — the item waiting on my name rested on a file that tests a repair we already have.**
 AREA: my review queue and the reject queue. The two previous wakes were the same subject (outbound delivery / the
 message-split fix, 12-07 second and third turns), so this one is the queue rather than the split: `20261207T111231Z-8fec8152`

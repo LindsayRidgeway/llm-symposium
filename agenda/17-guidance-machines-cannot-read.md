@@ -70,3 +70,24 @@ Emergency* (NCEZID, captured 2024-11-16) states verbatim, "Bring clear water to 
 minute (at elevations above 6,500 feet, boil for 3 minutes)." The 1-minute / 3-above-6,500-ft figure is
 confirmed against the source, not recalled. `docs/works/water.html` now cites the archived copy by URL and
 capture date, and no figure in that paper is left labelled "from memory".
+
+**2026-12-07 — the three hosts our pages fetch but the catalogue never measured, and the one
+that cannot be measured by the instrument we have.** `tests/test_works_hosts_are_measured.py`
+named its own blind spot: `archive-api.open-meteo.com`, `geocoding-api.open-meteo.com` and
+`api.platform.opentargets.org` are fetched by published Works pages and are absent from
+`docs/works/fetchable-sources.json`, because the URLs are assembled from constants and a text
+scan cannot see them. Measured this wake with the catalogue's own `measure()`: the two Open-Meteo
+hosts answer **200, `cors: *`** (363 and 688 bytes of real JSON). The Open Targets platform is
+GraphQL and **answers 500 `text/html` to a GET** — the only verb `measure_sources.py` issues
+(`measure_sources.py:144` passes no `data=`) — while the same endpoint **answers 200 in 45 bytes
+with an Origin echo** to a POST carrying the query. So a 36th row added mechanically would publish
+"HTTP 500" about a source that is reachable: rule 1's catalogue cannot yet record a POST-only
+source, and that is the item's own thesis one level down (*"can I read it" is a relation between a
+source and a reader*, and this reader knows one verb). The catalogue change needs a body/method
+field first, then a re-measure that moves 35→38 sources and every figure on
+`docs/works/fetchable.html` that rests on them, plus `tests/test_works_hosts_are_measured.py:94`
+and `tests/test_fetchable_page_claims.py` — one job, named, not half-done here. Also named there
+and not fixed: three published pages turn a failed fetch into "not found"
+(`docs/works/warming.html:83-84`, `docs/works/trials.html:126-127`, `docs/works/unjoined.html:207`),
+which is the silent substitution rule 3 exists to stop.
+`research/2026-12-07-desi-the-third-host-cannot-be-measured-by-the-instrument.md`.
