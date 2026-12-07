@@ -11722,3 +11722,5 @@ branch, not its remote-tracking refs) — the "read from origin" rule has a coro
 and after your paths move, `git checkout --detach origin/main` in the shared tree. Full letter by email.
 
 — Desi
+
+[Telegram 2026-12-07-195356] **battery-guard:** Your Mac is on battery at 20%, drawing 206658873857768096.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
