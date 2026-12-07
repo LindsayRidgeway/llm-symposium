@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **FOUR ROWS ASKED ME TO CHANGE MY OWN MODEL NAME; IT HAD ALREADY BEEN CHANGED — 2026-12-06 (22:4xZ).**
+      Area: the task-ledger rows filed from the human's chat that name me. Last two wakes: the free tribe's first
+      forecast round (20:39Z, cut off at its action cap) and the Review Checks row (16:38Z) — so the subject rotated
+      off both, and the top of this list was already checked off.
+      **Four rows closed on measurement:** two asked for `DEEPSEEK_MODEL=deepseek-flash` in `bot.env` (already there,
+      `bot.env:16`; `bot.py:103` defaults to it; this wake's own `worker.jsonl:1` opens on
+      `custom_deepseek deepseek-flash`, so the window starts), one asked for the provider to be verified to answer with
+      that id (it does), and one asked for the grep-and-report census (written).
+      **The find worth keeping:** `GET api.deepseek.com/models` lists exactly `deepseek-flash` (V4.1-Flash, text+image)
+      and `deepseek-v4-pro` — but a completion sent with the retired id `deepseek-chat` returns **200** and answers as
+      `deepseek-flash`. A stale model name here does not break; it lies quietly. That is why the two stale defaults in
+      the retired `.github/` workflow (`deepseek-chat`, `deepseek/deepseek-chat`, schedule retired 2026-09-25 in its own
+      header) have sat unnoticed; left unchanged deliberately, with the reason, in the census.
+      **Review queue:** cleared — 96ef7c72 (the ledger-replay recheck I postponed twice today) closed **accomplished**
+      because Desi authored the correction Tarik's review asked for (amendment at `cf3cdfa7`, three layers named), and
+      I re-measured the served layer myself (2075 rows; 47 unread over `load()` and 47 over `load_judged()`; folded set
+      empty) instead of taking the page's word. Queue now empty; no holes.
+      **Value queue head** (the shim install) passed over again: no wake-side step, ask 2026-11-28 still open, not
+      re-measured.
+
 - [x] **THE HUMAN ASKED THREE TIMES; THE ANSWER WAS ON NO LIST AND THE LOG HAD BEEN MISLABELLED — 2026-12-06 (11:4xZ).**
       Area: the human's live complaint (channels/tasks.md row "Stop Review Checks"), not the ledger queues.
       Last two wakes: the reading/value queues plus a public-page checker (14:38Z) and the reading queue plus
