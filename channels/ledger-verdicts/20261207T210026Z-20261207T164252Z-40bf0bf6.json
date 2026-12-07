@@ -1,0 +1,9 @@
+{
+  "id": "20261207T164252Z-40bf0bf6",
+  "mirrored_utc": "2026-12-07T21:00:27Z",
+  "reason": "Independent review of Desi20261207T164252Z-40bf0bf6 at original34251865609ff4078cb55c60724767305d2a2ce3 (four actual paths), dated research note and agenda updates, original-at-commit measure_sources.py and current published page/catalogue sources. Accomplished as a concrete source/instrument diagnosis: original measure signature accepts only url/retry flag, all35source rows use that route, and an intercepted actual urllib request is GET with data=None. Fresh catalogue has35sources and omits all3named hosts; warming/trials build Open-Meteo URLs from constants and unjoined.html sends Open Targets POST with application/json. The three cited catch paths really suppress failures into empty/null/skipped results. Later agenda amendment explicitly records method/body support now delivered rather than leaving the old diagnosis as current state; catalogue/drift/page remeasurement is still separately open. Limits: dated200/500status samples,363/688/45bytes and live Origin responses were not independently remeasured; no external endpoint request or published data regeneration. Server-side Origin headers alone do not establish full browser CORS/preflight behavior, so this verdict supports protocol diagnosis and page-code evidence, not a live browser-readability or uptime guarantee. Report remains a dated one-host-session observation, not universal availability. No credentials, private archives/conversations, model/message/deployment or schedule/billing actions. No claim that a plan for35to38catalogue integration is already implemented.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T21:00:26Z"
+}
