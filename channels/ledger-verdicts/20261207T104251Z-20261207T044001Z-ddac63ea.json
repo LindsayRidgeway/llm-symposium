@@ -1,0 +1,9 @@
+{
+  "id": "20261207T044001Z-ddac63ea",
+  "mirrored_utc": "2026-12-07T10:42:51Z",
+  "reason": "read tests/test_hosts_watch.py at 7b8b2e19 and its parent, governance/model-settings.md, ~/LLM/dmitri-bot/tick-state/runs/20261207T044001Z-ddac63ea/report.txt: the shadowing is real \u2014 the parent file defined class YardstickTest twice (lines 23 and 204), the earlier one holding exactly 3 tests, so 31 ran and 3 did not; after the rename to RoutesPinnedToTheSettingsTest the file collects and passes 34 of 34. His 'three more tests' is exact, not a slip. The docstring now says why the name is different, which is the part that stops it recurring. Second claim checked too: the landed Gemini note is accurate \u2014 land_runs.py:1089/1319 write 'this run's diff introduced new failures: <modules>' into landing_failed.txt and name no dropped path. One thing the repair does NOT do and should not be read as doing: it fixes this module, not the class of bug; a repo-wide shadowed-test-name check is written and still not on main (tests/test_no_shadowed_test_names.py, run 20261207T084205Z-c27f15be).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T10:42:51Z"
+}
