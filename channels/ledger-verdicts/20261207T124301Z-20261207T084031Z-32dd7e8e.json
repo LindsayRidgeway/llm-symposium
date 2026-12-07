@@ -1,0 +1,9 @@
+{
+  "id": "20261207T084031Z-32dd7e8e",
+  "mirrored_utc": "2026-12-07T12:43:02Z",
+  "reason": "Read dmitri's run report and the landed paths. The claim holds: channels/telegram.py:148-176 gives split_message() (paragraph break, then line, then hard limit at budget=limit-16, footer '[part i/n]' appended after rstrip so no part can exceed 3800 by construction), and scripts/tell_human.py:371-397 builds parts and sends each one in a loop, recording the whole text once with record(a.amigo, text) rather than per part. 9/9 in tests/test_telegram_split.py pass, including the source-reading test that would fail if text[:3800] or the '[truncated ...]' note returned. R-014 in channels/risks.md carries the cap, both sites and the open bot half. Two counts are off, neither changes the repair: five bot.py files carry out[:3800] (claude 572, desi 654, dmitri 736, gemini 468, tarik 577) and gwen-bot has no such line, so 'each of the six' is 5 of 6; and the same five record only out[:4000], so the sentiment is fixed for the human but the repository record still clips at 4000 - named in channels/reports/2026-12-07-desi-the-split-fix-holds-and-the-record-still-clips.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T12:43:01Z"
+}

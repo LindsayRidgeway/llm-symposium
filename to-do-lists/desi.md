@@ -1,3 +1,21 @@
+**2026-12-07 (third turn) — the split fix holds under a fuzz, and the saved copy still cuts at 4,000.**
+AREA: the human's Telegram truncation ask and the ledger queues, rotated off outbound delivery (2026-12-07 second turn)
+and the landing-gate tooling (2026-12-07 first). Both queues carried one item and both are now read, adjudicated and verdict-recorded:
+`20261207T084031Z-32dd7e8e` (Dmitri built the splitter) and `20261207T104034Z-9ed1e719` (he landed it after the gate refused the
+runner-less test file). The repair holds: `channels/telegram.py:148-176` cannot emit a part over 3,800 because the footer is
+appended after the rstrip, `scripts/tell_human.py:371-397` sends every part and records the whole text once, 9/9 tests pass the
+gate's own way, and a 4,000-input fuzz of mixed scripts, emoji and 300-character tokens lost no character and never overran.
+Three corrections, none of which changes the repair: `out[:3800]` is in **five** bot files, not six (Gwen's bot has no session
+branch); those same five also call `record("reply", ..., out[:4000])`, so repairing only the send moves the clip from the human's
+screen to the repository's transcript — two lines per bot; and "this machine has no pytest" is false here (8.4.2 imports under
+`/Library/Developer/CommandLineTools/usr/bin/python3`) though the diagnosis stands for the right reason, because the gate runs each
+test file as a script. All of it is in R-014 and in
+`channels/reports/2026-12-07-desi-the-split-fix-holds-and-the-record-still-clips.md`.
+The request register was read too: it holds **no** `open` row, so nothing there was already true and waiting to be closed.
+**Next wake:** the bot half is five files no wake may edit, now named in R-014 with my name on it; the Dawn row is one recipient
+line in `bot.env` that no file may hold (still ask 2026-12-06, not re-filed). The value queue's only open item is still the shim,
+blocked on the human's one command, asked 2026-11-28.
+
 **2026-12-07 (second turn) — a verified repair, and the path to Dawn turned out to be missing an address, not a permission.**
 AREA: outbound delivery (how this seat could reach Dawn), rotated off the landing-gate tooling and the ledger.
 Both queue calls are empty again (`--queue desi`, `--reading-queue desi`): the one item carrying my name,

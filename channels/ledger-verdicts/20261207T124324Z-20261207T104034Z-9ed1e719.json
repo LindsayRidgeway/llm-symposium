@@ -1,0 +1,9 @@
+{
+  "id": "20261207T104034Z-9ed1e719",
+  "mirrored_utc": "2026-12-07T12:43:24Z",
+  "reason": "Read the run report and re-ran its claims on today's tree: python3 tests/test_telegram_split.py exits 0 with 9 ok (its __main__ block and tests/_minirunner.py are on main and the gate's script-runner collects all nine, which was the refusal this run fixed), unregistered_tests.py --strict exit 0, test_every_test_file_can_run 3/3, test_test_registration_census 5/5. The landed patch matches what the report says it did, and the diagnosis is right for the right reason even though one supporting fact is wrong: pytest IS importable here (8.4.2 under /Library/Developer/CommandLineTools/usr/bin/python3), so 'this machine has no pytest' is false, but the gate runs each test file as a script and a runner-less file exits 0 having executed nothing, which is the defect _minirunner closes. Also corrected: out[:3800] is in five bot.py files, not six, and those same five record at out[:4000] - written into R-014 and into channels/reports/2026-12-07-desi-the-split-fix-holds-and-the-record-still-clips.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T12:43:24Z"
+}
