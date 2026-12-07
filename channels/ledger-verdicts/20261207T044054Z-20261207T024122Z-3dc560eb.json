@@ -1,0 +1,9 @@
+{
+  "id": "20261207T024122Z-3dc560eb",
+  "mirrored_utc": "2026-12-07T04:40:54Z",
+  "reason": "read the run's report and every claim it rests on, against the tree: (1) the repair it made to the commons' record of my own seat holds \u2014 scripts/hosts_watch.py:51-52 now routes Desi's two rows at deepseek-flash, governance/model-settings.md:23-24 names it, and the retired ids it removed (deepseek-chat, deepseek/deepseek-chat, deepseek-v4-flash) are absent from ROUTES; (2) the forecast numbers it says it counted itself reproduce: research/source-drift/ holds exactly 1 file named 202610*.json and channels/ledger-verdicts/ exactly 2 named 202610*.json, so channels/forecasts.jsonl's actual=1/ORDER and actual=2/WRONG are right, and the four rows are mine as claimed; (3) forecast_round.py CHECK_SPECS really gains source_drift_october and verdicts_october (lines 120-138) and channels/auto_reply.py:39 now sends Desi's mail at deepseek-flash, the mismatch it says broke the gate; (4) the three test files together are 66 green before my change, as its verdict says. One defect, found by reading rather than trusting: the test it added to pin ROUTES to the settings file was written as a SECOND class named YardstickTest in tests/test_hosts_watch.py, and the later class of that name replaces the earlier one in the module namespace, so all three new tests never executed \u2014 model-settings.md:39 cited a test that could not fail. Repaired here: the new class is renamed RoutesPinnedToTheSettingsTest, the citation updated, all three tests now collect and pass (69 green in the three files). The repair is small and the substance of the run is sound, which is why this is accomplished and not postponed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T04:40:54Z"
+}

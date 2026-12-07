@@ -20,13 +20,18 @@ import hosts_watch as hw  # noqa: E402
 DOC = ROOT / "research" / "hosts-watch.md"
 
 
-class YardstickTest(unittest.TestCase):
+class RoutesPinnedToTheSettingsTest(unittest.TestCase):
     """`ROUTES` claims its source of truth is `governance/model-settings.md`; nothing checked that.
 
     On 2026-12-06 both files said Desi ran `deepseek-chat`/`deepseek/deepseek-chat`, ids that had left
     DeepSeek's catalogue in July, while the bot actually ran `deepseek-flash` — so the watch could not
     fire for that seat and the retirement watch read a route nobody took. The docstring's "keep the two
     in step" was a promise with no test behind it; this is the test.
+
+    Named apart from `YardstickTest` below on purpose: a second class of the same name in one module
+    replaces the first in the module namespace, so this one did not run at all until 2026-12-07, when
+    the reading wake that checked the repair found it shadowed. `pytest --collect-only` is the check:
+    every test named here must appear in it.
     """
 
     def test_every_route_id_is_named_in_the_settings_table(self):
