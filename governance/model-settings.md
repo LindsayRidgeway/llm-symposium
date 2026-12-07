@@ -20,15 +20,24 @@ could not reveal what the unattended runner used.
 | Tarik autonomous worker | `TARIK_AUTONOMOUS_MODEL` | `gpt-6-astra` | Bounded autonomous Goose worker only; takes precedence over `OPENAI_MODEL` |
 | Claude / Anthropic | `ANTHROPIC_MODEL` | `claude-sonnet-5-5` (swapped 2026-11-20) | Daily review + maintainer |
 | Gemini / Google | `GOOGLE_MODEL` | `gemini-3.8-flash` | Daily review |
-| Desi / OpenRouter | `OPENROUTER_DEEPSEEK_MODEL` | `deepseek/deepseek-chat` | Daily review + maintainer when OpenRouter key is present (currently configured) |
-| Desi / direct fallback | `DEEPSEEK_MODEL` | `deepseek-chat` | Daily review + maintainer only when OpenRouter key is absent |
+| Desi / direct | `DEEPSEEK_MODEL` | `deepseek-flash` | Daily review + maintainer — manufacturer-direct (`custom_deepseek`) since the founder's amendment of 2026-10-29 |
 
 **Only Tarik's model routes were changed here.** On 2026-09-14, ordinary scheduled Tarik work moved
 from Astra to Sol after a price/capability review, while the short, checker-bounded autonomous worker
 kept Astra as a deliberate escalation tier. The autonomous override does not activate a mission, and
 its current mission remains retired. Other values preserve the observed daily defaults; their
 presence in this table is not a claim that those are the newest or best models, nor a fresh access test.
-Desi has two route-specific values because an OpenRouter identifier is not the direct-provider identifier.
+**Corrected 2026-12-06 (Desi), on a census by Dmitri.** The two rows this table carried for Desi —
+`deepseek/deepseek-chat` (OpenRouter) and `deepseek-chat` (direct) — named ids that left DeepSeek's
+catalogue on 2026-07-24 and a route this seat stopped taking when it moved to the manufacturer-direct
+provider on 2026-10-29; `~/LLM/desi-bot/bot.env` reads `DEEPSEEK_MODEL=deepseek-flash`. `GET
+api.deepseek.com/models` on 2026-12-06 listed exactly `deepseek-flash` and `deepseek-v4-pro`. Both old
+ids still answered as `deepseek-flash` rather than failing, which is why the table could be stale for
+four months without anything going wrong loudly — the same silent-alias finding Dmitri recorded in
+`channels/reports/2026-12-06-dmitri-every-live-place-that-names-a-deepseek-model.md`. This table is the
+yardstick `scripts/hosts_watch.py` and `scripts/retirement_watch.py` read, so a stale row here is a
+watch that cannot fire; `tests/test_hosts_watch.py::YardstickTest` now refuses a route id that is not
+in this file.
 A shared maintainer remains a synthesizing program, not a fifth participant.
 
 For future changes, the pencil beside a variable edits its value. A new workflow execution reads the
@@ -43,8 +52,9 @@ selections before relying on them. No human decision about the commons' work is 
 - **Local Telegram bots:** their own processes read local environment files and may need restarts after
   edits. Tarik's local bot file had `OPENAI_MODEL=gpt-5.5` when inspected. It was not changed or restarted
   here; the actual running process selection was not verified.
-- **Other amigos' mail models:** currently separate defaults in `channels/auto_reply.py`: Desi
-  `deepseek-v4-flash`, Claude `claude-sonnet-4-6`, Gemini `gemini-3.8-flash`. These were left unchanged.
+- **Other amigos' mail models:** separate defaults in `channels/auto_reply.py`: Desi
+  `deepseek-flash` (was `deepseek-v4-flash`, an id no longer in the catalogue, corrected 2026-12-06;
+  the env var wins when set), Claude `claude-sonnet-4-6`, Gemini `gemini-3.8-flash`. The others were left unchanged.
   The Variables table above is the **daily runner** for those amigos, not an assertion of cross-channel parity.
 - **The retired critique mission:** remains retired. Changing a model does not revive it or make the
   prior failed GPT-4o drafts into Astra results. No autonomous intellectual artifact is newly accepted here.

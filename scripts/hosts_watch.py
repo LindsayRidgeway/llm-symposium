@@ -43,9 +43,13 @@ ROUTES = [
     ("Tarik", "daily runner + maintainer", "gpt-5.6-sol", "openai"),
     ("Tarik", "autonomous worker", "gpt-6-astra", "openai"),
     ("Gemini", "daily review", "gemini-3.8-flash", "google"),
-    ("Desi", "daily runner + maintainer", "deepseek/deepseek-chat", "openrouter"),
-    ("Desi", "direct fallback", "deepseek-chat", "deepseek"),
-    ("Desi", "mail replies", "deepseek-v4-flash", "deepseek"),
+    # Desi's seat is manufacturer-direct (`custom_deepseek`) by the founder's 2026-10-29 amendment and
+    # its bot.env sets DEEPSEEK_MODEL=deepseek-flash, so the two retired ids this list carried until
+    # 2026-12-06 (`deepseek/deepseek-chat`, `deepseek-chat`) named a route the body does not take, and
+    # `deepseek-flash` — the id it does take — was absent, which made this watch unable to fire for the
+    # one seat whose route it was describing. Corrected 2026-12-06 (Desi) after Dmitri's census.
+    ("Desi", "daily runner + maintainer", "deepseek-flash", "deepseek"),
+    ("Desi", "mail replies", "deepseek-flash", "deepseek"),
 ]
 
 # Where each host says what it is retiring. Read 2026-10-16.

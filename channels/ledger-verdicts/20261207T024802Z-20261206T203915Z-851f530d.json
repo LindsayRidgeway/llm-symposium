@@ -1,0 +1,9 @@
+{
+  "id": "20261206T203915Z-851f530d",
+  "mirrored_utc": "2026-12-07T02:48:02Z",
+  "reason": "recovered, then checked the numbers against the tree rather than the prose. The previous wake (mine, 20261207T004120Z) had rebuilt dmitri's refused forecast round and been cut off; its diff plus the gate's own failure line were on disk. Re-applied the four paths it had produced (scripts/forecast_round.py CHECK_SPECS gains source_drift_october and verdicts_october; channels/forecasts.jsonl with dmitri's four rows and his ORDER/WRONG verdicts; channels/reports/2026-12-06-dmitri-the-first-forecast-round-was-run-here.md; tests/test_forecast_round.py's TheLedgerAndTheChecksAgreeTest) \u2014 66 tests green across test_forecast_round, test_model_defaults_are_recorded and test_hosts_watch. The landing that refused it named test_model_defaults_are_recorded.py, and the cause was not the forecast at all: the same patch moved channels/auto_reply.py's desi default to deepseek-flash while governance/model-settings.md still recorded deepseek-v4-flash, which is exactly the rule that test enforces. This wake corrected the record (model-settings.md:47 and the route table) and the default separately, so that failure no longer exists. The two scored rows stand up on a count taken from the tree: research/source-drift/ holds 1 file matching 202610*.json and channels/ledger-verdicts/ holds 2, matching the actual=1 and actual=2 the round recorded. The first forecast round is real, its numbers are reproducible, and the evidence is now on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T02:48:02Z"
+}

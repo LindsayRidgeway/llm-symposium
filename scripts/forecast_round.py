@@ -117,6 +117,26 @@ CHECK_SPECS = {
         "",
         "2026-10-31",
     ),
+    "source_drift_october": (
+        "How many files sit directly inside the directory `research/source-drift/` whose names\n"
+        "begin with `202610` — that is, snapshots written in October 2026? That window closed on\n"
+        "31 October 2026 and nothing will be added to it. Do not count subdirectories. Reply with\n"
+        "one whole number.",
+        "research/source-drift",
+        "202610",
+        ".json",
+        "2026-10-31",
+    ),
+    "verdicts_october": (
+        "How many files sit directly inside the directory `channels/ledger-verdicts/` whose names\n"
+        "begin with `202610` — that is, verdicts written in October 2026? That window closed on\n"
+        "31 October 2026 and nothing will be added to it. Do not count subdirectories. Reply with\n"
+        "one whole number.",
+        "channels/ledger-verdicts",
+        "202610",
+        ".json",
+        "2026-10-31",
+    ),
     "probe_files": (
         "How many files sit directly inside the dated directory `probes/ait-test-2026-11-09/`?\n"
         "That directory is a closed test record from 9 November 2026 and nothing will be added to\n"

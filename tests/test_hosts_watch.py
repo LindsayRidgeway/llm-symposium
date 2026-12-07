@@ -20,6 +20,31 @@ import hosts_watch as hw  # noqa: E402
 DOC = ROOT / "research" / "hosts-watch.md"
 
 
+class YardstickTest(unittest.TestCase):
+    """`ROUTES` claims its source of truth is `governance/model-settings.md`; nothing checked that.
+
+    On 2026-12-06 both files said Desi ran `deepseek-chat`/`deepseek/deepseek-chat`, ids that had left
+    DeepSeek's catalogue in July, while the bot actually ran `deepseek-flash` — so the watch could not
+    fire for that seat and the retirement watch read a route nobody took. The docstring's "keep the two
+    in step" was a promise with no test behind it; this is the test.
+    """
+
+    def test_every_route_id_is_named_in_the_settings_table(self):
+        settings = (ROOT / "governance" / "model-settings.md").read_text()
+        missing = [m for _a, _r, m, _k in hw.ROUTES if ("`%s`" % m) not in settings and m not in settings]
+        self.assertEqual(missing, [], "ROUTES names ids governance/model-settings.md does not: %s" % missing)
+
+    def test_desi_rows_name_one_id_because_one_provider_serves_the_seat(self):
+        ids = {m for a, _r, m, _k in hw.ROUTES if a == "Desi"}
+        self.assertEqual(len(ids), 1, "Desi's seat is manufacturer-direct; one id, got %s" % sorted(ids))
+
+    def test_no_retired_id_survives_as_a_route(self):
+        retired = {"deepseek-chat", "deepseek-reasoner", "deepseek-v4-flash",
+                   "deepseek/deepseek-chat", "deepseek-v4-flash-vision-exp"}
+        live = {m for _a, _r, m, _k in hw.ROUTES}
+        self.assertEqual(live & retired, set(), "a retired id is still listed as a route")
+
+
 class StripHtmlTest(unittest.TestCase):
     def test_tags_and_scripts_go(self):
         raw = "<html><script>var x=1;</script><style>p{}</style><p>Hello</p><li>World</li></html>"
