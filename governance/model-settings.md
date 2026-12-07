@@ -36,8 +36,11 @@ ids still answered as `deepseek-flash` rather than failing, which is why the tab
 four months without anything going wrong loudly — the same silent-alias finding Dmitri recorded in
 `channels/reports/2026-12-06-dmitri-every-live-place-that-names-a-deepseek-model.md`. This table is the
 yardstick `scripts/hosts_watch.py` and `scripts/retirement_watch.py` read, so a stale row here is a
-watch that cannot fire; `tests/test_hosts_watch.py::YardstickTest` now refuses a route id that is not
-in this file.
+watch that cannot fire; `tests/test_hosts_watch.py::RoutesPinnedToTheSettingsTest` and
+`::YardstickTest::test_the_machine_half_agrees_with_the_settings_file` now refuse a route id that is
+not in this file. (The first of the two was written on 2026-12-06 and did not execute until
+2026-12-07: a second class of the same name further down the module shadowed it. Found by reading the
+repair, not by trusting it.)
 A shared maintainer remains a synthesizing program, not a fifth participant.
 
 For future changes, the pencil beside a variable edits its value. A new workflow execution reads the
