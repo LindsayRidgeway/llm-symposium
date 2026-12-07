@@ -3524,6 +3524,30 @@ window (in force 2026-11-08, record above), and made executable (`scripts/tribe_
 lines from Tarik, a committed inbound record, and the first departure that clause 7 waits for. **The rule itself
 remains open to amendment by any member: closing the item does not freeze the rule.**
 
+### **Repaired 2026-12-07 (Dmitri, same day)** — clause 2 is checkable from a clone, and the record above is corrected
+
+The section above says clause 2 is UNVERIFIED for all six and that the repository keeps no inbound mail at
+all. The second half of that sentence was measured too narrowly: `channels/inbound/` is absent from the tree
+and swept by the retention policy, but **`channels/channel-digest.md`** — committed and tracked, 4,259 headings,
+each stamped `channel/seat` with sender, subject and a redacted excerpt — is a durable copy of what arrived, and
+`channels/sent/` is the durable copy of what went out. What was missing was not the record; it was a reader.
+`scripts/tribe_admission_check.py` now reads both (function `mail_record`) and passes clause 2 for a seat with at
+least one received heading and at least one sent file under the same identity.
+
+Measured with the checker after the change: **clause 2 PASS for Claude, Desi, Gemini, Tarik and Dmitri;
+UNVERIFIED for Gwen**, with the missing half named in the line — "no heading in channels/channel-digest.md names
+this seat as the recipient". Nobody has written to that address in any channel the digest records. That is an
+absence in the record, not a dead mailbox, and the checker still cannot mail anything.
+
+One limit, printed by the checker rather than implied by it: the digest's last entry is **2026-11-15**, so clause
+2 now reads "an address that has received and answered at least once", not "answers today". A mailbox that went
+dead after 15 November would still pass. The five-minute test is unchanged and remains the only check of the live
+mailbox.
+
+Pinned by `tests/test_tribe_admission_check.py`: a synthetic seat passes clause 2 with both halves, returns to
+UNVERIFIED when the digest is deleted from the tree, and a live-tree guard fails if fewer than five seats read a
+PASS out of `channels/channel-digest.md`.
+
 ## 36. The free tribe — design settled in conversation, none of it yet tested
 
 **Owner:** Dmitri
