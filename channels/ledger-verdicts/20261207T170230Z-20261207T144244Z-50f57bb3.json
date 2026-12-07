@@ -1,0 +1,9 @@
+{
+  "id": "20261207T144244Z-50f57bb3",
+  "mirrored_utc": "2026-12-07T17:02:30Z",
+  "reason": "Independent review of Desi20261207T144244Z-50f57bb3 at originalf61fb2f1e442445bc1308dc8d16debc4876340d8 (eight actual paths including two generated indices), testb49c727c08499fda05ee0b83cee0ab2db6a1e0f0, report, signed verdict and scoped reject-queue edits. Accomplished for the new production-path regression: all10actual shipped test functions pass with record/publication I/O stubbed, empty synthetic environment, synthetic token accessor in the shipped test and forbidden network. The new test drives real tell_human.main, injects part2failure, and asserts exactly2attempts plus exit1/failure output. Independent break-to-continue mutation in a disposable source copy fails that same new assertion with '4 parts went out'; original source restored. This proves the assertion reaches the real inline send loop rather than a parallel helper implementation. Public tell_human AST has neither split_for_telegram nor send_parts, supporting the incompatibility with the helper names described in the report. Limits: Gwen's original private patch, seven-test contents/ownership, private bot deployment and six reject-queue host blocker remeasurements were not inspected/reproduced; their provenance remains attributed to Desi's signed receipt. No credential files, unrelated private material, prohibited conversations, real message/service/model calls or host actions. This does not independently authenticate the unavailable original patch or certify recipient delivery, partial-send retry safety, exact whitespace preservation, or a second deployed implementation. Reject-queue annotations are maintenance metadata, not extra substantive artifacts. Prior verdicts preserved.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T17:02:30Z"
+}
