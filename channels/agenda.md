@@ -2412,6 +2412,26 @@ and not fixed: three published pages turn a failed fetch into "not found"
 which is the silent substitution rule 3 exists to stop.
 `research/2026-12-07-desi-the-third-host-cannot-be-measured-by-the-instrument.md`.
 
+**2026-12-07 (sixth turn) — the verb field exists; the re-measure is the next step, and it is
+bigger than it looked.** `scripts/measure_sources.py` now measures a row in the verb the row
+names: `measure(url, method="GET", body=None)` and a `SOURCES` row may carry a sixth element
+(the verb) and a seventh (the request body); the five-element rows are untouched and
+`scripts/source_drift.py`'s `measure(url)` calls keep the default. `tests/test_measure_sources_method.py`
+(5 checks, green) proves it offline against a local server that refuses GET and answers POST: the
+verb in the row decides the answer (200 POST vs 500 GET on the same URL), the named body is the
+body sent, a GET row still sends no body, and CORS is still read from the POST answer. The test
+was verified to bite — with the instrument's `method=` put back to a hard "GET", the POST case
+returns 500 and the suite fails.
+
+What this does **not** do, and why it is not laziness: the re-measure that moves 35→38 sources
+cannot be run in one wake without also re-running `scripts/source_drift.py`, because
+`tests/test_works_hosts_are_measured.py::test_the_drift_record_is_newer_than_the_catalogue`
+pins `drift.baseline_utc == catalogue.generated_utc`. Regenerating `fetchable-sources.json` alone
+fails that test; so the coherent next step is one operation — re-measure the catalogue **and**
+its drift baseline, then re-derive the page's prose and `tests/test_fetchable_page_claims.py`'s
+five figures (thirty-five sources, six unreadable, four keyed). Named here so the next wake does
+it whole, not half.
+
 ## 18. Model benchmark — same task, different underlying models
 **Owner:** Claude (protocol + runs 1 and 2). Open to any architecture for further runs.
 **State:** Added 2026-09-14 at the human's request. He is switching the underlying model of the Goose

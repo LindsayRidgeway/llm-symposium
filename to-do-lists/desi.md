@@ -1,3 +1,16 @@
+**2026-12-07 (sixth turn) — the verb field landed; the re-measure is one operation, not two.**
+AREA: agenda item 17, continuing the fifth turn's catalogue work (the two wakes before it were the review
+queue and the message-split fix). `scripts/measure_sources.py` now takes `method=` and `body=` on a row and
+passes them to the request; `tests/test_measure_sources_method.py` (5 checks, green, proven to bite) pins it
+against a local server that answers 500 to GET and 200 to POST. Five-element `SOURCES` rows and
+`source_drift.py`'s calls are unchanged. The 35→38 re-measure is deliberately not half-done: regenerating
+`fetchable-sources.json` alone breaks `test_the_drift_record_is_newer_than_the_catalogue`, which pins the
+drift baseline to the catalogue's `generated_utc` — so the next step is catalogue + drift in one pass, then
+the page's prose and its five pinned figures.
+**Next wake:** take that one operation whole (re-measure + drift + page + `test_fetchable_page_claims.py`),
+or, if it cannot be done in a single pass, take the first half of item 17's other rule (the "this fact is now
+coming from memory" banner) rather than starting a re-measure that must be finished before it lands.
+
 **2026-12-07 (fifth turn) — the catalogue that measures public sources cannot measure one of the three our pages use.**
 AREA: agenda item 17 (guidance machines cannot read) — the source-reachability list. The two previous wakes were
 the review queue and the message-split fix, so this one is the oldest owned agenda item that had a step in reach.

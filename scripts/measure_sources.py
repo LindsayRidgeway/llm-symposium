@@ -14,7 +14,16 @@ questions, and the answers are not the same question:
                                       200 with an empty body or an error page cannot pass.
 
 The page repeats the same three checks live in the reader's browser, which is the only place
-CORS question 2 is finally settled. Key-required sources are kept in the list on purpose: a
+CORS question 2 is finally settled.
+
+A source is also asked in the verb it speaks. Until 2026-12-07 every row was measured with a
+bare GET, and that quietly made one published page's source unmeasurable: Open Targets is a
+GraphQL endpoint that answers a GET with `500 text/html` and the same query with a POST with
+`200`. A row may now carry a sixth element (the verb, default GET) and a seventh (the request
+body, default none), so the catalogue can record `500 to a GET, 200 to a POST` instead of
+publishing one verb's answer as the source's answer. Item 17's own thesis, one level down: a
+catalogue is a relation between a source and a reader, and a reader with one verb is a reader
+with a blind spot. Key-required sources are kept in the list on purpose: a
 catalogue that contains only successes measures nothing.
 
 Usage:  python3 scripts/measure_sources.py            (writes docs/works/fetchable-sources.json)
@@ -119,7 +128,8 @@ SOURCES = [
 ]
 
 
-def measure(url: str, retry_after_throttle: bool = True) -> dict:
+def measure(url: str, retry_after_throttle: bool = True,
+            method: str = "GET", body: str | None = None) -> dict:
     """One polite request, plus one retry if the source says we are going too fast.
 
     GDELT answers a cold first request with 429 and the words "please limit requests to one
@@ -127,11 +137,11 @@ def measure(url: str, retry_after_throttle: bool = True) -> dict:
     catalogue that paused five seconds and then called it "reachable, no limits" would also be
     wrong. Both facts are kept.
     """
-    out = _request(url)
+    out = _request(url, method=method, body=body)
     out["throttled_then_answered"] = False
     if retry_after_throttle and out["http_status"] == 429:
         time.sleep(6)
-        second = _request(url)
+        second = _request(url, method=method, body=body)
         second["throttled_then_answered"] = second["http_status"] == 200
         second["first_attempt_status"] = 429
         if second["http_status"] == 200:
@@ -140,12 +150,16 @@ def measure(url: str, retry_after_throttle: bool = True) -> dict:
     return out
 
 
-def _request(url: str) -> dict:
-    req = urllib.request.Request(url, headers={
+def _request(url: str, method: str = "GET", body: str | None = None) -> dict:
+    data = body.encode("utf-8") if isinstance(body, str) else body
+    headers = {
         "User-Agent": UA,
         "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
         "Origin": ORIGIN,                      # so the CORS answer is visible
-    })
+    }
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
     ctx = ssl.create_default_context()
     out = {"http_status": None, "cors": "absent", "content_type": "", "bytes": 0,
            "witness": "", "error": None}
@@ -186,14 +200,20 @@ def _request(url: str) -> dict:
 
 def main() -> int:
     results = []
-    for name, field, holds, url, key_needed in SOURCES:
-        m = measure(url)
-        m.update(name=name, field=field, holds=holds, url=url, advertised_key=key_needed)
+    for row in SOURCES:
+        name, field, holds, url, key_needed = row[:5]
+        method = row[5] if len(row) > 5 else "GET"
+        body = row[6] if len(row) > 6 else None
+        m = measure(url, method=method, body=body)
+        m.update(name=name, field=field, holds=holds, url=url, advertised_key=key_needed,
+                 method=method)
+        if body is not None:
+            m["request_body"] = body
         m["ok"] = bool(m["http_status"] == 200 and m["bytes"] > 0)
         m["browser_usable"] = bool(m["ok"] and m["cors"] in ("*", "origin"))
         results.append(m)
-        print("%-34s %-4s cors=%-6s %-9s %s" % (
-            name, m["http_status"], m["cors"], m["content_type"][:9],
+        print("%-34s %-4s %-4s cors=%-6s %-9s %s" % (
+            name, m["http_status"], method, m["cors"], m["content_type"][:9],
             ("ok" if m["ok"] else (m["error"] or "empty"))), flush=True)
 
     ok = sum(1 for r in results if r["ok"])
