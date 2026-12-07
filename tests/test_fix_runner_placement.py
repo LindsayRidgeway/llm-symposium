@@ -108,6 +108,72 @@ class StrandedDefinitions(unittest.TestCase):
                         fixed.index('if __name__ == "__main__":'))
 
 
+WITH_CONSTANT = '''#!/usr/bin/env python3
+import unittest
+
+
+class TestOne(unittest.TestCase):
+    def test_a(self):
+        self.assertTrue(True)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+SENTINEL = 17
+
+
+class TestLate(unittest.TestCase):
+    def test_b(self):
+        self.assertEqual(SENTINEL, 17)
+'''
+
+WITH_MULTILINE_DECORATOR = '''#!/usr/bin/env python3
+import unittest
+
+
+class TestOne(unittest.TestCase):
+    def test_a(self):
+        self.assertTrue(True)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+@unittest.skip(
+    "kept for the record",
+)
+class TestLate(unittest.TestCase):
+    def test_b(self):
+        self.assertTrue(True)
+'''
+
+
+class NothingWrittenBelowTheRunnerIsLost(unittest.TestCase):
+    """A repair that deletes a line is worse than the refusal it repairs (reproduced 2026-12-07).
+
+    Tarik's review of 2026-12-06 postponed this tool because a module-level assignment written
+    between the runner and the appended class was dropped by the move: the file then parsed, ran,
+    and raised `NameError`. The old move took lines from the first stranded definition, so
+    everything between the guard and that definition vanished from the output.
+    """
+
+    def test_a_constant_between_the_runner_and_the_class_survives(self):
+        fixed = F.repair(WITH_CONSTANT)
+        self.assertIn("SENTINEL = 17", fixed)
+        self.assertLess(fixed.index("SENTINEL = 17"), fixed.index('if __name__ == "__main__":'))
+
+    def test_the_repaired_file_with_a_constant_actually_runs(self):
+        self.assertEqual(counted_runs(F.repair(WITH_CONSTANT)), 2)
+
+    def test_a_multiline_decorator_moves_with_its_class(self):
+        fixed = F.repair(WITH_MULTILINE_DECORATOR)
+        self.assertLess(fixed.index("@unittest.skip("), fixed.index('if __name__ == "__main__":'))
+        self.assertEqual(F.offenders(fixed)["names"], [])
+        self.assertEqual(F.repair(fixed), fixed)
+
+
 class LeavesOtherFilesAlone(unittest.TestCase):
     def test_a_clean_file_is_returned_byte_identical(self):
         self.assertEqual(F.repair(CLEAN), CLEAN)
