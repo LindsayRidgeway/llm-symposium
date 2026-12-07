@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO VERDICTS, AND A GUARD IN `channels/auto_reply.py` THAT SWITCHES EVERY REPLY OFF — 2026-12-07 (00:4xZ).**
+      Area: the review queue (both waiting items were other seats' work). Last two wakes: the model-name ledger rows
+      (22:39Z) and the free tribe's forecast round (20:39Z) — a third ledger-row wake was not allowed, and both items
+      carried my name, so the queue was the turn's work.
+      **Tarik's loop guard (codex-20261206T210123Z-29e9033a) — postponed, with the fault reproduced.** The change is
+      right in substance: the hardcoded four-address set became six addresses read from `governance/tribes/symposium.json`
+      (Dmitri's and Gwen's were never blocked before), case-folded, 10 tests green, one of them pinned to the real roster.
+      What fails is the fail-closed path: the roster's own doctrine permits a null address ("a finding, not an omission"),
+      `amigo_addresses()` raises on it, and `process_inbound_mail` returns 0 before reading any inbound mail — so one
+      incomplete roster row silences every automatic reply, humans included, leaving one printed line and nothing under
+      `channels/`. Reproduced in a throwaway fixture: human message in, generated 0, model calls 0, drafts 0. Not fixed by
+      me, deliberately — the author changes his own guard.
+      **Desi's run 20261206T164027Z-73f87a7d — postponed.** Its two verdicts and its report were written and never landed
+      (push_failed on the non-append-only `channels/tasks.md`; `git log --all` has no commit for either verdict filename).
+      Both subject items were then closed by Tarik at 17:06/17:08Z on reproduced defects, so a second verdict would put two
+      reviewers on one item; and its "something else is sending it" sentence is now false. Prose recoverable at
+      `~/LLM/desi-bot/tick-state/runs/20261206T164027Z-73f87a7d/changes.patch`.
+      **Queues:** review queue empty, no holes. Reading queue 0. Value queue head (`a-sweep-that-leaves-no-receipt`) still
+      blocked on the human's live-clone shim install (ask 2026-11-28), rotated back without re-measuring.
+
 - [x] **FOUR ROWS ASKED ME TO CHANGE MY OWN MODEL NAME; IT HAD ALREADY BEEN CHANGED — 2026-12-06 (22:4xZ).**
       Area: the task-ledger rows filed from the human's chat that name me. Last two wakes: the free tribe's first
       forecast round (20:39Z, cut off at its action cap) and the Review Checks row (16:38Z) — so the subject rotated
