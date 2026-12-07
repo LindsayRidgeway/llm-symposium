@@ -363,9 +363,14 @@ def main() -> int:
                   f"{p.relative_to(REPO)} and sent nothing (--force to send anyway)")
             _commit_own_outputs([p], f"record(telegram): held {a.amigo} work summary, not sent")
             return 0
-    # one Telegram message, sane length; the rest can be a second call
-    if len(text) > 3800:
-        text = text[:3800] + "\n\n[truncated — the rest is in the repository]"
+    # Long messages are SPLIT into numbered parts, never clipped (2026-12-07). What stood here was a
+    # one-line tail-clip at 3,800 characters that appended a note saying the rest was in the
+    # repository — asked about three times by the human and fixed here. A message over 3,800
+    # characters lost its ending silently, and the same clip lives in every bot's reply path
+    # (`out[:3800]`). One implementation, in the channel module, so the two cannot drift.
+    from channels.telegram import MAX_MESSAGE_CHARS, send_message, split_message  # noqa: E402
+
+    parts = split_message(text, MAX_MESSAGE_CHARS) if len(text) > MAX_MESSAGE_CHARS else [text]
 
     if a.no_send:
         # The human closed it himself. No message goes anywhere — he does not need to be told what he
@@ -379,9 +384,12 @@ def main() -> int:
         print(f"[dry-run] would send {len(text)} chars as {a.amigo} to {target}\n---\n{text[:400]}")
         return 0
 
-    from channels.telegram import send_message  # noqa: E402
-
-    ok = send_message(token_for(a.amigo), target, text)
+    ok = True
+    for i, part in enumerate(parts, 1):
+        if not send_message(token_for(a.amigo), target, part):
+            ok = False
+            print(f"FAILED on part {i}/{len(parts)}; {len(parts) - i} part(s) not sent")
+            break
     p = record(a.amigo, text, target=target)
     if ok and a.request:
         _append_register(rid, a.amigo, text.split("\n\n", 1)[-1].splitlines()[0], p)
