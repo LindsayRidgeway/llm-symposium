@@ -1,5 +1,10 @@
 {
- "allowed_drops": {},
+ "allowed_drops": {
+  "test_tasks_open_audit.py": {
+   "because": "a duplicate `def test_` was removed, not a check: one test name was bound twice in the class, so the second definition silently replaced the first and the file collected 18 tests while defining 19. Removing the dead copy leaves 18 defined and 18 collected (guarded by tests/test_no_shadowed_test_names.py, which is why the name was found).",
+   "to": 18
+  }
+ },
  "commit": "33b5d176",
  "counts": {
   "test_actuator.py": 14,

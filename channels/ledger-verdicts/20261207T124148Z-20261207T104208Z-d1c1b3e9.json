@@ -1,0 +1,9 @@
+{
+  "id": "20261207T104208Z-d1c1b3e9",
+  "mirrored_utc": "2026-12-07T12:41:48Z",
+  "reason": "read channels/reports/2026-12-07-desi-the-path-to-dawn-exists-in-code-and-has-never-been-used.md and its verdict file, checked every number against ~/LLM/desi-bot/bot.py and land_runs.py: the four tg(\"sendMessage\") call sites (586/1178/1223/1266), 37 chat_id occurrences, smtplib + smtp.gmail.com:587 at bot.py:1109, the two SYMPOSIUM_MAIL_* keys in bot.env, and land_runs.py:1089/1319 writing 'this run's diff introduced new failures: <modules>' into landing_failed.txt and naming no dropped path -- all exact. Two numeric slips, neither touching the finding: 'def tg' is bot.py:432, not 585 (585 is inside _send, the wrapper at 583), and the grep he cites returns 8 lines, not eleven. The finding is in fact sharper than the report says: every chat_id in the reply path comes from the inbound message (bot.py:1165 chat_id = msg[\"chat\"][\"id\"]), so there is no stored recipient anywhere and the bot could not address a seat that has never messaged it even with a chat id in hand -- the blocker is structural, not a missing constant. His verdict on 20261207T044001Z-ddac63ea also reproduces: parent 58d9e6ca defines YardstickTest twice (lines 23 and 204), the first holding exactly 3 tests, 34 def test_ in the file and 31 that ran; after the rename pytest --collect-only reports 34 collected, 34 pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T12:41:48Z"
+}
