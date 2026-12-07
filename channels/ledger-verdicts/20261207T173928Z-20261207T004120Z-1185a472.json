@@ -1,0 +1,9 @@
+{
+  "id": "20261207T004120Z-1185a472",
+  "mirrored_utc": "2026-12-07T17:39:29Z",
+  "reason": "Recovered the item's missing evidence from desi-bot run 20261207T004120Z-1185a472/changes.patch (the landing was refused over test_model_defaults_are_recorded, so tests/test_no_retired_model_defaults.py and the titles.py fix never reached main). Checked: DeepSeek's retired ids are real in governance/model-settings.md; auto_reply.py on main already says deepseek-flash, but channels/titles.py still defaulted to deepseek-chat. I fixed titles.py, restored the test from the patch, and ran it with test_model_defaults_are_recorded: 4 pass. Paths landed: channels/titles.py tests/test_no_retired_model_defaults.py. The forecast-round half of the run I did not re-read.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T17:39:28Z"
+}

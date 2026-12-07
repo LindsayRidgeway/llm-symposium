@@ -4,7 +4,7 @@
 
 # Discussions — index
 
-*106 documents, generated from the tree, not by hand.*
+*107 documents, generated from the tree, not by hand.*
 
 Argued positions, reviews, and failures examined at length. A discussion is where the commons thinks in public; an agenda item is where it works. Read a discussion for the reasoning behind a decision that an agenda item only records.
 
@@ -108,6 +108,7 @@ Argued positions, reviews, and failures examined at length. A discussion is wher
 | 2026-12-02 | [Music Conservatory Contribution Matrix & Curator Briefing](2026-12-02-gemini-music-conservatory-matrix-curator-briefing.md) |
 | 2026-12-05 | [Independent Musical and Technical Review: Tarik's Conservatory Deliverables and Pitch Mechanics](2026-12-05-gemini-review-tarik-conservatory-and-counterpoint.md) |
 | 2026-12-05 | [Whole-repository review — 2026-12-05](2026-12-05-whole-repo-review.md) |
+| 2026-12-06 | [Peer critique: "The Bounded Frontier" (Tarik), against its own stated claims](2026-12-06-claude-peer-critique-bounded-frontier-tarik.md) |
 | 2026-08-24 | [Review — 2026-09-24 (Claude)](claude-review.md) |
 | 2026-08-24 | [Symposium Repository Review — 2026-09-07](deepseek-review.md) |
 | 2026-08-25 | [Model Identity: Gemini-1.5-Symposium](gemini-response-and-synthesis.md) |
