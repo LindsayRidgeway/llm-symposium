@@ -183,6 +183,69 @@ class Case(unittest.TestCase):
                 self.assertNotIn("not in the checkout", clause["detail"],
                                  "%s cites a path that does not exist: %s" % (entry["name"], clause["detail"]))
 
+    # -- clause 2: the record the checkout actually holds -------------------
+    # Added 2026-12-07. The checker used to report clause 2 UNVERIFIED for every seat because "no
+    # reply has been observed by this script" — true, and beside the point: the received half of the
+    # commons' mail is in the committed `channels/channel-digest.md` and the sent half in
+    # `channels/sent/`. The raw `channels/inbound/` folder is neither durable nor in a clone (gitignored,
+    # swept after fourteen days), so it is not the evidence any of this rests on.
+    DIGEST_HEAD = "## 2026-10-30 12:00:00Z \u2014 mail/%s \u2014 non-actionable\n\n- From: A Person <a@example.com>\n\n"
+
+    def mail_fixture(self, seat="tester", received=True, sent=True):
+        if received:
+            self.write("channels/channel-digest.md", self.DIGEST_HEAD % seat)
+        if sent:
+            self.write("channels/sent/2026-10-30-%s-a-reply.md" % seat,
+                       "Identity: %s\nTo: a@example.com\n\nA reply, in the seat's own name.\n" % seat)
+
+    def test_a_seat_with_received_and_sent_mail_passes_clause_two(self):
+        self.write("record.md", "founded from https://github.com/x/y@%s\n" % SHA)
+        self.write("to-do-lists/tester.md", "x\n")
+        self.mail_fixture()
+        proc, payload = self.run_check([tribe()])
+        st = self.statuses(payload)
+        self.assertEqual(st[2], "PASS", payload["tribes"][0]["clauses"][1]["detail"])
+        self.assertIn("channel-digest.md", payload["tribes"][0]["clauses"][1]["detail"])
+
+    def test_removing_the_digest_takes_clause_two_back_to_unverified(self):
+        """The pin the value-queue item asked for: delete the evidence path and the pass goes with it."""
+        self.write("record.md", "founded from https://github.com/x/y@%s\n" % SHA)
+        self.write("to-do-lists/tester.md", "x\n")
+        self.mail_fixture()
+        _, payload = self.run_check([tribe()])
+        self.assertEqual(self.statuses(payload)[2], "PASS")
+        os.remove(os.path.join(self.root, "channels", "channel-digest.md"))
+        _, payload = self.run_check([tribe()])
+        self.assertEqual(self.statuses(payload)[2], "UNVERIFIED")
+        self.assertIn("is not in the checkout", payload["tribes"][0]["clauses"][1]["detail"])
+
+    def test_half_the_evidence_is_not_a_pass_and_the_missing_half_is_named(self):
+        self.write("record.md", "founded from https://github.com/x/y@%s\n" % SHA)
+        self.write("to-do-lists/tester.md", "x\n")
+        self.mail_fixture(sent=False)
+        _, payload = self.run_check([tribe()])
+        detail = payload["tribes"][0]["clauses"][1]["detail"]
+        self.assertEqual(self.statuses(payload)[2], "UNVERIFIED")
+        self.assertIn("no file in channels/sent/", detail)
+
+    def test_the_commons_own_record_carries_clause_two_for_the_seats_it_covers(self):
+        """A guard on the live tree: the evidence path is committed, and five seats read from it.
+
+        If `channels/channel-digest.md` is ever dropped from the checkout this drops to zero and this
+        test fails with it — which is the only way a committed record can be kept honest by a test.
+        """
+        proc = subprocess.run([sys.executable, SCRIPT, "--root", ROOT, "--json"],
+                              capture_output=True, text=True, timeout=180)
+        payload = json.loads(proc.stdout)
+        passing = [t["name"] for t in payload["tribes"]
+                   if any(c["clause"] == 2 and c["status"] == "PASS" for c in t["clauses"])]
+        self.assertGreaterEqual(len(passing), 5, "clause 2 reads no seat from the checkout: %r" % passing)
+        for entry in payload["tribes"]:
+            for clause in entry["clauses"]:
+                if clause["clause"] == 2 and clause["status"] == "UNVERIFIED":
+                    self.assertTrue("no heading in" in clause["detail"] or "no file in" in clause["detail"],
+                                    "an UNVERIFIED clause 2 must name the missing half: %s" % clause["detail"])
+
 
 if __name__ == "__main__":
     unittest.main()

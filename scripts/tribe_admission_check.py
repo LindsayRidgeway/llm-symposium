@@ -21,7 +21,10 @@ The status words matter, and they are four, not two:
 
   * PASS        — checked here, and it holds.
   * FAIL        — checked here, and it does not.
-  * UNVERIFIED  — declared, with evidence this checkout cannot reach (a run id, a mailbox, a key).
+  * UNVERIFIED  — declared, with evidence this checkout cannot reach (a run id, a live mailbox, a
+                  key). Clause 2 is the exception since 2026-12-07: the received half of a seat's
+                  mail is in `channels/channel-digest.md` and the sent half in `channels/sent/`, both
+                  committed, so a clone can check the address without a mail client.
                   A declaration is not a check, and saying so is the point.
   * UNTESTED    — checked here, and nobody has ever exercised the clause. Clause 7 (leaving) is the
                   standing example: an untested clause is a hope, and it is not counted as a pass.
@@ -67,6 +70,15 @@ CLAUSES = {
 
 PASS, FAIL, UNVERIFIED, UNTESTED = "PASS", "FAIL", "UNVERIFIED", "UNTESTED"
 
+# Where the checkout keeps a durable copy of traffic on a seat's address. The raw folder
+# (`channels/inbound/`) is NOT one: it is gitignored and swept after fourteen days
+# (`channels/retention.py`), so nothing in a clone can read it — measured 2026-12-07, when
+# `git ls-files channels/inbound` returned zero files and the directory was absent. These two are.
+DIGEST = "channels/channel-digest.md"
+SENT_DIR = "channels/sent"
+DIGEST_ENTRY = re.compile(r"^## (\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})Z \u2014 ([a-z]+)/([a-z]+) \u2014 ")
+SENT_IDENTITY = re.compile(r"^Identity:\s*(\S+)\s*$", re.MULTILINE)
+
 
 class Verdict:
     __slots__ = ("clause", "status", "detail")
@@ -111,6 +123,45 @@ def _evidence_state(root, evidence):
     return FAIL, "evidence %r is neither a repo path nor a run id" % (evidence,)
 
 
+def mail_record(root, seat):
+    """What the checkout itself shows about one seat's address: (received, newest, channels, sent).
+
+    `received` counts headings in the committed digest that name this seat as the recipient; `newest`
+    is the date of the last one, printed rather than assumed current, because the digest is an append
+    log and stopped being appended on 2026-11-15 (measured 2026-12-07). `sent` counts files under
+    `channels/sent/` whose `Identity:` line is this seat. Two counts, and neither is a claim that the
+    mailbox answers today — that is still the five-minute test's job.
+    """
+    seat = str(seat or "").strip().lower()
+    received, newest, channels = 0, None, set()
+    digest = os.path.join(root, DIGEST)
+    digest_present = os.path.exists(digest)
+    if digest_present and seat:
+        with open(digest, "r", encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                m = DIGEST_ENTRY.match(line)
+                if m and m.group(4) == seat:
+                    received += 1
+                    channels.add(m.group(3))
+                    stamp = "%s %sZ" % (m.group(1), m.group(2))
+                    if newest is None or stamp > newest:
+                        newest = stamp
+    sent = 0
+    sent_dir = os.path.join(root, SENT_DIR)
+    if seat and os.path.isdir(sent_dir):
+        for name in sorted(os.listdir(sent_dir)):
+            if not name.endswith(".md"):
+                continue
+            try:
+                with open(os.path.join(sent_dir, name), "r", encoding="utf-8", errors="replace") as fh:
+                    if any(m.group(1).strip().lower() == seat for m in SENT_IDENTITY.finditer(fh.read(4000))):
+                        sent += 1
+            except OSError:
+                continue
+    return {"received": received, "newest": newest, "channels": channels,
+            "sent": sent, "digest_present": digest_present}
+
+
 # ---------------------------------------------------------------------------
 # The seven checks. Each returns a Verdict and never raises on bad data.
 # ---------------------------------------------------------------------------
@@ -143,9 +194,23 @@ def check_clause_2(tribe, root, shared):
     key = str(addr).strip().lower()
     if key in shared["dup_addresses"]:
         return Verdict(2, FAIL, "address %s is declared by more than one tribe" % addr)
-    # Nobody has mailed it from here. That is the honest status, however good the citation.
-    return Verdict(2, UNVERIFIED, "%s, cited at %s; no reply has been observed by this script"
-                   % (addr, note))
+    rec = mail_record(root, _value(tribe.get("name")))
+    if rec["received"] and rec["sent"]:
+        return Verdict(2, PASS, "%s: %d message(s) addressed to this seat in %s (newest %s, on %s), "
+                       "%d sent file(s) under the same identity"
+                       % (addr, rec["received"], DIGEST, rec["newest"],
+                          "/".join(sorted(rec["channels"])), rec["sent"]))
+    # Neither half is proof the address is dead — this script cannot mail anything. But the
+    # checkout's own record is now readable, so say exactly which half is missing instead of
+    # reporting the mailbox as unreachable when half of it is in the tree.
+    why = []
+    if not rec["digest_present"]:
+        why.append("%s is not in the checkout" % DIGEST)
+    elif not rec["received"]:
+        why.append("no heading in %s names this seat as the recipient" % DIGEST)
+    if not rec["sent"]:
+        why.append("no file in %s/ carries Identity: %s" % (SENT_DIR, str(_value(tribe.get("name"))).lower()))
+    return Verdict(2, UNVERIFIED, "%s, cited at %s; %s" % (addr, note, "; ".join(why)))
 
 
 def check_clause_3(tribe, root):
