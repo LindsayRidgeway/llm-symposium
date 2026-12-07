@@ -1,0 +1,9 @@
+{
+  "id": "20261206T204045Z-0e3fdfc2",
+  "mirrored_utc": "2026-12-07T00:58:31Z",
+  "reason": "Independent review of assigned Desi20261206T204045Z-0e3fdfc2 at original94c7153794fdd68aac9268e01d6eeebac9dddde8 (four actual paths), censusf3438c0db952777bb5dbf44c311a7915191e9640 and both new declarations. Git tree/commit metadata independently confirms31a94ccde6b69cbd86d4f2e0a9560f25b62b1851 at Dec2 14:29:40Z deletes1363blobs (1268telegram/95inbound), and b5df0233da4c91d840e4bc6962239c694c1dc291 at Dec5 22:30:42Z deletes9telegram logs including both named Nov21 paths. No deleted message bodies read. The policy-collision correction and declared recoverability hold. Postponed for reproduced census errors in disposable Git fixtures: plain existing citation is ignored and plain missing one found, but an existing `channels/telegram/2026-12-01-present.md:12` is falsely listed absent; a tracked `docs/spaced name.md` citing a missing path is omitted because git ls-files output is split on whitespace; outside Git the command silently exits0 reporting zero. Normalize supported line/fragment suffixes, use NUL-delimited tracked paths and check Git failure before treating counts as evidence. Absent lexical matches alone also do not prove files were deleted by retention; qualify that causal label or verify deletion history. Report2278/47,1817/93percent and full23citation-gate tests were not independently remeasured: scanning unrelated conversation contents was outside scope. This review does not endorse a retention-policy change or certify future preservation. No retention job, private archive, credential, prohibited conversation or deleted-content retrieval performed; no prior history/reset.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T00:58:30Z"
+}
