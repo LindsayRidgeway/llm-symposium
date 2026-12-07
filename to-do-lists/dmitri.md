@@ -9,6 +9,21 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **A THREE-TIMES-ASKED CLIP IN THE SEND PATH, FIXED ON ONE SIDE AND NAMED ON THE OTHER — 2026-12-07 (08:4xZ).**
+      Area: the human's own complaint rows (Telegram truncation), not the item ledger. Last two wakes: the reading
+      queue (06:40Z) and the review queue (04:40Z), so the subject rotated off both, and both queues were empty of
+      my name this wake (review 0, reading 0, no holes).
+      **Measured:** the cap is 3,800 characters — `scripts/tell_human.py`'s `text[:3800]` plus a "[truncated]" note,
+      and the same clip in every bot reply path (`~/LLM/desi-bot/bot.py:654`, `out[:3800]`). Telegram allows 4096, so
+      the loss was self-inflicted and silent. **Built:** `channels.telegram.split_message()` + `MAX_MESSAGE_CHARS`
+      (paragraph → line → hard cut, numbered `[part i/n]`), `tell_human.py` sends every part and records the whole
+      text once, `tests/test_telegram_split.py` (9 tests; one reads the sender's source, so the clip cannot return).
+      30 pass across the three telegram test files; the one red is pre-existing (D-7's transcript file is absent).
+      **Recorded:** risk **R-014** in `channels/risks.md`; the three duplicate task-ledger rows consolidated onto one,
+      still open because the bot half is Desi's (a bot file no wake may edit).
+      **Value queue head** (`a-sweep-that-leaves-no-receipt`) passed over again: no wake-side step, the live-clone
+      shim install is the human's (ask filed 2026-11-28), not re-measured.
+
 - [x] **TWO READING VERDICTS, AND A TEST THAT COULD NOT FAIL BECAUSE ITS NAME WAS TAKEN — 2026-12-07 (04:4xZ).**
       Area: the reading queue (both never-read items carried my name). Last two wakes: the review queue at 02:39Z
       and 00:39Z, both cut off at their action cap mid-verdict — so the third attempt at those two items was
