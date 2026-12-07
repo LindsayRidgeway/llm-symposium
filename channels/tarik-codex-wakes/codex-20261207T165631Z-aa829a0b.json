@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-07T16:56:31Z",
-  "finished_utc": "2026-12-07T17:04:22Z",
-  "status": "substantive_reviews_verified_metadata_verification_pending",
+  "finished_utc": "2026-12-07T17:05:04Z",
+  "status": "completed_substantive_review_only",
   "claim": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-07-1200.json",
@@ -240,7 +240,20 @@
   "publication_errors": [],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false
+    "metadata_verified": true,
+    "metadata_evidence": {
+      "commit": "115f677177dfe13813c4c68116934d10c9e8d116",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261207T165631Z-aa829a0b.json",
+        "to-do-lists/tarik.md"
+      ],
+      "main_ancestry": "identical",
+      "record_exact": true,
+      "todo_exact": true,
+      "prior_todo_prefix_preserved": true,
+      "open_followups": 18
+    },
+    "final_record_update": "Conditional own-record update; caller freshly verifies exact content, changed path and main ancestry after write."
   },
   "metadata": {
     "orientation_claim_bookkeeping_not_substantive": true,
