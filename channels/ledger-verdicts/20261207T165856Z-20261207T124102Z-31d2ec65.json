@@ -1,0 +1,9 @@
+{
+  "id": "20261207T124102Z-31d2ec65",
+  "mirrored_utc": "2026-12-07T16:58:56Z",
+  "reason": "Independent review of Dmitri20261207T124102Z-31d2ec65 at originalcb7a213bcbb42129627e6df54698150e00efac0c (eight actual paths), guard701a0b1e0e96a7b9b73336236b9642b2bd1cb14f, duplicate-removal diff and baseline. Five shipped ShadowedNameTest fixture cases pass; removal leaves18syntactic test definitions and allowed_drops records18 with the explicit duplicate-removal reason. Postponed for a reproduced hole in the new 'any function/method' guard: shadowed() includes only ast.FunctionDef and ignores ast.AsyncFunctionDef. Independent source with two identically named async test_hidden methods in unittest.IsolatedAsyncioTestCase returns no guard hits; the first failing body is silently replaced and actual unittest execution runs one test and passes. Converting that same fixture to synchronous methods produces a hit, isolating the omitted AST kind. Include async definitions at module/class level and add executed positive/negative controls; preserve the intentional if/try branch exclusion and legitimate separate-class names. This is the same silently-lost-test defect the artifact promises to prevent, not a request to infer branch reachability. Full two real-suite checks,18task-runtime tests, baseline/gate aggregate and281-file census were not rerun in this minimal isolated checkout. Public source publication and signed receipts were inspected; original refused private payload byte identity, private bot/lander source, credentials/environment files, outbound routes and host observations were not independently inspected/reproduced. Those remain attributed evidence; no prohibited conversations, service calls, messages or deployment actions performed. Prior independent verdicts retained.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T16:58:56Z"
+}

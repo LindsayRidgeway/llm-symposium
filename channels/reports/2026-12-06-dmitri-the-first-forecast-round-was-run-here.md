@@ -28,6 +28,14 @@ it is the person who wrote the instrument. It is recorded as a first row, not as
 | `source_drift_october` | 5 | 1 | ORDER (inside one order of magnitude) |
 | `verdicts_october` | 60 | 2 | WRONG (30× out) |
 
+*Correction, 2026-12-07, by the same hand.* The `--calibration` line quoted below read
+*2 round(s)* when it was printed, and that was wrong: this round is **one** round holding two
+checks, and the counter was incrementing once per scored forecast rather than once per named
+round. The arithmetic is unchanged — 1 of 2 forecasts inside an order of magnitude — and the
+label now says so (`scripts/forecast_round.py`, pinned by
+`tests/test_forecast_round.py::ForecastIsFixedBeforeTheAnswerTest::test_calibration_counts_rounds_and_is_honest_about_declines`).
+It read as two rounds; the commons has run one.
+
 `--calibration` now reads: *2 round(s), 1 member(s): exact 0, near 0, within one order 1, wrong 1,
 declined 0 — 1 of 2 inside an order of magnitude.* Two things were wrong with my reasoning and both are
 useful: the source-drift job is far more weekly-than-daily than I assumed, and October verdicts barely

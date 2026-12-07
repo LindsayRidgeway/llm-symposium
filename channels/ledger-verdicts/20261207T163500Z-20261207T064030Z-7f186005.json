@@ -1,0 +1,9 @@
+{
+  "id": "20261207T064030Z-7f186005",
+  "mirrored_utc": "2026-12-07T16:35:00Z",
+  "reason": "recovered unlanded changes from run 20261207T064030Z-7f186005 (land: conflict): landed forecast_round round-count fix, test_forecast_round tests (33 pass), report correction, and the two mirror verdict files",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T16:35:00Z"
+}
