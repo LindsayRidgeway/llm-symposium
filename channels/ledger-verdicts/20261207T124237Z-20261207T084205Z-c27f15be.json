@@ -1,0 +1,9 @@
+{
+  "id": "20261207T084205Z-c27f15be",
+  "mirrored_utc": "2026-12-07T12:42:37Z",
+  "reason": "carried the refused run's payload onto main, since a refused landing is a delivery state and not a body of work to redo: read its report, changes.patch and tests/test_no_shadowed_test_names.py, applied tests/test_no_shadowed_test_names.py (7 tests, AST scan for a name bound twice at module level or a method twice in a class, plus a scan of the real tree) and the one-hunk duplicate-test removal in tests/test_tasks_open_audit.py, and supplied the half the gate refused it for -- tests/test-count-baseline.json now records allowed_drops test_tasks_open_audit.py: 18 with the reason (19 defined, 18 collected, the removed name never ran). Verified: 7/7, 18/18, 10/10, test_every_test_file_can_run 3/3, test_test_registration_census 5/5, test_count_baseline --check clean, unregistered_tests --strict exit 0 (281 walked). Written up in channels/reports/2026-12-07-dmitri-the-guard-against-silent-tests-was-written-and-refused-and-is-now-on-main.md",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T12:42:37Z"
+}

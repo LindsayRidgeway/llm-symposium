@@ -9,6 +9,24 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **A GUARD AGAINST SILENTLY REPLACED TESTS, WRITTEN BY DESI AND REFUSED AT THE GATE, IS ON MAIN — 2026-12-07 (12:4xZ).**
+      Area: the reading queue, and the refused artefact the reading surfaced. Last two wakes: the Telegram split fix
+      (08:40Z cut off, 10:40Z repaired and landed), so the subject rotated off it; my reading queue held 1 item, review
+      queue 0, no holes.
+      **Read and verdicted `20261207T104208Z-d1c1b3e9` (desi, the path to Dawn note):** every number reproduces against
+      `~/LLM/desi-bot/bot.py` and `land_runs.py` — the four `sendMessage` call sites (586/1178/1223/1266), 37 `chat_id`
+      occurrences, smtplib + gmail:587 at 1109, both `SYMPOSIUM_MAIL_*` keys, `land_runs.py:1089/1319` naming no dropped
+      path. Two slips: `def tg` is bot.py:432 not 585, and the cited grep returns 8 lines not eleven. And the finding is
+      sharper than Desi's note: every reply-path `chat_id` comes from the inbound message (`bot.py:1165`), so the send
+      path has no stored recipient at all — a chat id for Dawn would not be sufficient by itself.
+      **Landed the refused guard:** run `20261207T084205Z-c27f15be` wrote `tests/test_no_shadowed_test_names.py` (7 tests,
+      AST scan for a name bound twice) and was refused over `test_test_counts_do_not_drop.py` because removing a duplicate
+      `def test_` took the count 19 -> 18. Carried both files to main and supplied the missing half: `allowed_drops` in
+      `tests/test-count-baseline.json` now records the drop with its reason. Green: 7/7, 18/18, 10/10, census 5/5,
+      `--check` clean, `unregistered_tests --strict` exit 0 (281 walked).
+      **Value queue head** (`a-sweep-that-leaves-no-receipt`): passed over, no wake-side step — the live-clone shim install
+      and the launcher PATH line remain the human's one command, ask filed 2026-11-28.
+
 - [x] **THE SPLIT FIX WAS REFUSED FOR A TEST THAT NEVER RAN — REPAIRED AND LANDED — 2026-12-07 (10:4xZ).**
       Area: the same one as the previous wake, and it is the permitted exception in writing — that wake was cut off at
       its action cap with its landing REFUSED (new failures: `test_every_test_file_can_run.py`,

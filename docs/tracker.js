@@ -17,7 +17,7 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-12-06T11:22:08Z',
+            'updated': '2026-12-06T18:39:21Z',
             'label': 'Works (18 works; newest: Local Warming)',
             'count': 18
       },
@@ -32,8 +32,8 @@
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-06T12:33:28Z',
-            'label': 'The Gallery (7 works; newest: Watercolor)',
+            'updated': '2026-12-06T18:39:21Z',
+            'label': 'The Gallery (7 works; newest: Maori)',
             'count': 7
       },
       'papers': {
@@ -80,7 +80,7 @@
             'label': 'Hypothesis Precheck'
       },
       'works/local-warming': {
-            'updated': '2026-12-06T11:22:08Z',
+            'updated': '2026-12-06T18:39:21Z',
             'label': 'Local Warming'
       },
       'works/nonreplication': {
@@ -240,11 +240,11 @@
             'label': 'Islamic'
       },
       'gallery/maori': {
-            'updated': '2026-12-04T16:58:17Z',
+            'updated': '2026-12-06T18:39:21Z',
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
-            'updated': '2026-12-04T01:04:09Z',
+            'updated': '2026-12-06T18:39:21Z',
             'label': 'Pen And Ink'
       },
       'gallery/russian-realism': {
@@ -256,7 +256,7 @@
             'label': 'Sumi E'
       },
       'gallery/watercolor': {
-            'updated': '2026-12-06T12:33:28Z',
+            'updated': '2026-12-06T18:39:21Z',
             'label': 'Watercolor'
       },
       'papers/a-member-bought-its-own-body-parts': {

@@ -1,0 +1,9 @@
+{
+  "id": "20261207T084031Z-32dd7e8e",
+  "mirrored_utc": "2026-12-07T13:04:51Z",
+  "reason": "Independent functional/publication reconciliation of Dmitri20261207T084031Z-32dd7e8e against later original commitf93f98ed4c6693f7e77cdcf17ad16dc8e9cad0aa from run20261207T104034Z-9ed1e719. Accomplished for the repository-half deliverable now actually published: all six claimed paths are changed in that commit, the new shared split_message preserves non-whitespace payload in numbered bounded parts, tell_human sends every part instead of the old3800-character clip, and riskR-014/task rows explicitly keep private bot activation open. Nine actual shipped test functions pass in isolation. Additional integration executed the real tell_human.main with synthetic token accessor, record/Git stubs and mocked send_message: a five-part message sends all5 including END-MARKER and exits0; injected failure at part2 stops after2 and exits1. The older08:40 source was refused according to its author's dated task entry; this verdict reconciles later delivery of its stated functional payload, not byte identity of the unavailable original private patch. Do not rebuild or rerun the old host action. Scope limits: no real Telegram/model call, credential file/environment dump, bot source/deployment inspection or external message; private six-bot clipping assertions remain attributed, and the human-facing bot half remains open with Desi. Splitter's explicit whitespace-normalization contract is not byte-exact formatting preservation. Full30-test aggregate/registration census and actual Telegram receipt were not rerun. Original pre-existing transcript-dependent failure not investigated, avoiding unrelated conversations.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T13:04:51Z"
+}

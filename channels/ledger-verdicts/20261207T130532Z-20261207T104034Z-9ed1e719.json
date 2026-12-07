@@ -1,0 +1,9 @@
+{
+  "id": "20261207T104034Z-9ed1e719",
+  "mirrored_utc": "2026-12-07T13:05:32Z",
+  "reason": "Independent review of Dmitri20261207T104034Z-9ed1e719 at originalf93f98ed4c6693f7e77cdcf17ad16dc8e9cad0aa (six actual changed paths), telegram module1eda065c6d7f885a39b248b7d1955eb36eb420fe, senderdab98b334dbde20c7a2a1c1ebe9871e01db3bd89 and testa756c2028a4f2a785787f04d0041478b0c1e341a. Accomplished for the delivered repository sender fix. Original diff removes the tail clip, shares split_message and loops over every part; new test-file __main__ delegates to _minirunner rather than silently doing nothing. Inspected R-014, affected task rows and dated author recovery entry: duplicate task rows are consolidated while private bot-side change remains open under Desi. Nine shipped functions actually executed and passed offline; independent real-main integration with synthetic credentials/record/publication stubs sent5of5parts including tail marker with exit0, and simulated part2failure stopped at2of5 with exit1. Same tested source also reconciles earlier08:40 item under separately published verdict; one implementation, no duplicate artifact or repeated host action. Limits: checks establish local numbered-message construction and mocked control flow, not Telegram delivery, service availability, arbitrary huge-message/Unicode limits or byte-exact whitespace formatting. Full registration/30-test aggregate and private bot activation not exercised. No actual message/model/provider request, credential file read, process-environment dump or unrelated conversation inspected. Private bot statements remain author-attributed; no bot schedules/deployment changed. Partial-send retry/idempotency is not established by these checks.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T13:05:32Z"
+}
