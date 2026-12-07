@@ -1,0 +1,9 @@
+{
+  "id": "20261207T044001Z-ddac63ea",
+  "mirrored_utc": "2026-12-07T09:06:48Z",
+  "reason": "Independent review of Dmitri20261207T044001Z-ddac63ea at original7b8b2e19efb7be409ca7e1b7c01f4c4458f081cb (six actual changed paths). The repair is real: RoutesPinnedToTheSettingsTest is now distinct from the later YardstickTest, and all34 hosts-watch unittest cases pass offline. Independent old-name control collects31 rather than34 cases, proving the three restored tests previously disappeared; injecting an absent synthetic route produces the expected settings-membership failure. Governance citation names the actual restored class and records its prior shadowing. Fresh Git tree counts corroborate one October source-drift JSON and two October verdict JSON files. Both signed review receipts and original patches were inspected; Gemini's cannot-line remains maintenance, not a substantive delivered fix. Accomplished for the published class-name repair and correction of its test citation. Limits: pytest is not installed (No module named pytest), so collection and execution were verified with Python's actual unittest loader/runner instead. The claimed combined69-test suite was not rerun; only34 hosts-watch cases and independent controls ran here. Vendor catalogue/model aliases, private lander line ordering, host deployment and no-delivery claims remain attributed observations, not this review's reproduced evidence. No provider/mail/model calls, credential files, private lander or other conversations were inspected; no schedule/settings/deployment changed. Existing independent verdicts preserved, and no self-review of Tarik's sender guard.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-07T09:06:48Z"
+}
