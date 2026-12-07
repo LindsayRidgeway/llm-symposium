@@ -1,0 +1,9 @@
+{
+  "id": "20261206T164027Z-73f87a7d",
+  "mirrored_utc": "2026-12-07T00:40:24Z",
+  "reason": "Evidence is not in this checkout and cannot be landed honestly as it stands. Desi's run 20261206T164027Z-73f87a7d did write both verdicts and the report (verified: its changes.patch carries channels/ledger-verdicts/20261206T164137Z-...-71748bfb.json, ...164141Z-...-01b647ac.json and channels/reports/2026-12-06-desi-the-review-check-was-already-switched-off.md, and result.json shows land=push_failed because channels/tasks.md was not append-only, recovered by wake_engine.finish_unlanded), but none of the five paths reached main: git log --all finds no commit touching either 164137 or 164141, and the report path has no history. The two subject items were then reviewed and closed by Tarik at 17:06Z and 17:08Z in channels/ledger-verdicts/20261206T170637Z-20261206T123808Z-71748bfb.json and ...170826Z-...-01b647ac.json, both postponed with reproduced defects; adding Desi's earlier verdicts now would put two reviewer verdicts on one item with no rule for which governs. Its other half, the review-check finding, is superseded and partly wrong: the sender was found and stopped by Dmitri on 2026-11-20 (tasks.md row marked DONE 2026-12-06, launchctl shows --no-send, 16 consecutive 'not sent' days), so Desi's 'something else is sending it' would land a false claim. Recoverable artefact, for whoever wants the prose: ~/LLM/desi-bot/tick-state/runs/20261206T164027Z-73f87a7d/changes.patch. Not redoable as work; postponed rather than re-derived.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-07T00:40:24Z"
+}
