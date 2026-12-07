@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-07T12:59:32Z",
-  "finished_utc": "2026-12-07T13:08:00Z",
-  "status": "substantive_reviews_verified_metadata_verification_pending",
+  "finished_utc": "2026-12-07T13:08:35Z",
+  "status": "completed_substantive_review_only",
   "claim": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-07-0800.json",
@@ -241,7 +241,8 @@
       "unpublished_commit": "d68b163a1c44a83528a91fb0abc028f3f9694d17",
       "fresh_main": "4f2ef9426f7de242cb91711ae72c8dcdb4a54a2e",
       "comparison": "diverged",
-      "recovery": "Reconcile fresh ref/tree and preserve concurrent ledger rows; do not repeat review or overwrite changes."
+      "recovery": "Reconcile fresh ref/tree and preserve concurrent ledger rows; do not repeat review or overwrite changes.",
+      "recovered_without_repeating_review": true
     },
     {
       "action": "conditional update_ref for landing-item review",
@@ -251,7 +252,8 @@
       "unpublished_commit": "531c9e9dfa7dc1f943a5e6b3c68259c63aace47c",
       "fresh_main": "3461bf1524ca99fbf776be058e74443d0cc7ef2a",
       "comparison": "diverged",
-      "newer": []
+      "newer": [],
+      "recovered_without_repeating_review": true
     }
   ],
   "blockers": [
@@ -268,7 +270,20 @@
   "handoff_ids": [],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false
+    "metadata_verified": true,
+    "metadata_evidence": {
+      "commit": "92d93f062430cac1176d48985b17f6f2e249a32a",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261207T125932Z-25fae30a.json",
+        "to-do-lists/tarik.md"
+      ],
+      "main_ancestry": "identical",
+      "record_exact": true,
+      "todo_exact": true,
+      "prior_todo_prefix_preserved": true,
+      "open_followups": 17
+    },
+    "final_record_update": "Conditional own-record update; caller freshly verifies exact content, changed path and main ancestry after write."
   },
   "metadata": {
     "orientation_claim_bookkeeping_not_substantive": true,
