@@ -37,6 +37,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 WARMING = ROOT / "docs" / "works" / "warming.html"
 TRIALS = ROOT / "docs" / "works" / "trials.html"
 HARNESS = ROOT / "tests" / "validate_warming_page.mjs"
+UNJOINED = ROOT / "docs" / "works" / "unjoined.html"
+WORKS = ROOT / "docs" / "works"
 
 
 def find_node() -> str | None:
@@ -109,6 +111,59 @@ class TrialsPage(_Page, unittest.TestCase):
         self.assertIn("That is a failure to reach the service, not a finding about", code)
         # the unguarded sentence survives only in the else branch of the same ternary
         self.assertIn(': "That place could not be found, so the search ran without one.', code)
+
+
+class UnjoinedPage(unittest.TestCase):
+    """The same defect in a third shape, found and fixed on 2026-12-08.
+
+    `unjoined.html` caught a failed Open Targets GraphQL query with `catch { return; }`, silently
+    dropped that gene from the drug list, and — if every query failed — printed "No drug targets
+    found among the implicated genes — try a better-studied disease". Nothing was found because
+    nothing was asked. The failed queries are now counted, and an empty list branches on the count.
+    """
+
+    def setUp(self):
+        self.code = UNJOINED.read_text(encoding="utf-8")
+
+    def test_a_failed_target_query_is_counted_and_not_silently_dropped(self):
+        self.assertIn("let targetLookupFailed = 0, targetLookupAsked = 0;", self.code)
+        self.assertIn("catch { targetLookupFailed++; return; }", self.code)
+
+    def test_an_empty_drug_list_branches_on_the_failure_count(self):
+        tail = self.code[self.code.index("if (!ROWS.length) {"):]
+        self.assertRegex(tail, r"targetLookupFailed\s*\?",
+                         "the empty-list branch does not ask whether the lookup failed")
+        self.assertIn("not a finding about the disease", tail)
+        # the bare sentence survives, but only as the else branch of that ternary
+        self.assertIn(': "No drug targets found among the implicated genes', tail)
+
+
+# Every Works page that fetches from the browser, with the verdict on its failure path. A page that
+# is neither listed here nor repaired above fails the inventory test below: the point of the test is
+# that a ninth fetching page cannot be added without someone reading what it says when a request dies.
+PAGES_ALREADY_DISTINGUISHING = {
+    "air.html": "a thrown request or HTTP error reaches 'Could not fetch the air quality: <reason> ... if you are offline or a blocker is stopping them'; a zero-result geocoder answer keeps the separate 'Nothing matched' branch (read 2026-12-08)",
+    "recalls.html": "every failure ends in 'Something failed: <reason>'; a count that fails is carried as {error} rather than as zero (read 2026-12-08)",
+    "retraction.html": "per-source failures are carried as __failed and printed as 'could not be reached ... missing rather than blank' (read 2026-12-08)",
+    "nonreplication.html": "one fetch, and its failure is printed as 'The request failed: <reason>' (read 2026-12-08)",
+    "unreported-trials.html": "an unread paper index renders 'this column is unread, not empty' (read 2026-12-08)",
+    "fetchable.html": "loads a published JSON file; failure prints 'The measurements could not be loaded (<reason>)' (read 2026-12-08)",
+}
+PAGES_WITH_A_REPAIR = {"warming.html", "trials.html", "unjoined.html"}
+
+
+class EveryFetchingPageIsAccountedFor(unittest.TestCase):
+    def test_no_works_page_fetches_without_a_verdict_on_its_failure_path(self):
+        fetching = {p.name for p in WORKS.glob("*.html")
+                    if "fetch(" in p.read_text(encoding="utf-8")
+                    or "XMLHttpRequest" in p.read_text(encoding="utf-8")}
+        known = set(PAGES_ALREADY_DISTINGUISHING) | PAGES_WITH_A_REPAIR
+        self.assertEqual(fetching - known, set(),
+                         "a Works page fetches from a browser and no reading of its failure path is "
+                         "recorded: add it to PAGES_ALREADY_DISTINGUISHING with what it says, or "
+                         "repair it and add it to PAGES_WITH_A_REPAIR")
+        self.assertEqual(known - fetching, set(),
+                         "a page listed here no longer fetches anything; the list has drifted")
 
 
 class HarnessRuns(unittest.TestCase):

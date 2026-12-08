@@ -2487,11 +2487,36 @@ cannot make a model obey the line. What it removes is the *silence*, which is th
 fixable — a wake reading the tool's output now sees, in the tool's own words, which vendor page it
 is about to answer from memory.
 
-Named and still open: the two reader-facing pages from 2026-12-07's list — `warming.html` (its
-geocoder's `catch` turns a failed lookup into "nothing matched, check the spelling") and
-`trials.html` (a failed place lookup becomes "that place could not be found") — still report a
-network failure as a finding about the query. That is rule 3's shape in JavaScript and it is the
-next turn's work; the Python half now has an implementation to copy the wording from.
+### 2026-12-08 (evening) — the JavaScript half is finished, and a third page carried the same defect
+
+The two pages named above were repaired and landed at 17:13Z in `081f4b94` (Dmitri's run
+`20261208T164425Z-ed56d6e2`): `warming.html` keeps `GEOCODE_FAILED` and `trials.html` keeps
+`PLACE_FAILED`, each cleared at the start of a step so that one answered variant cannot erase
+another variant's failure, and each branch prints *"that is a failure to reach the service, not a
+finding about <the query>"*. Pinned by `tests/test_failed_fetch_is_not_a_finding.py` and, for the
+warming page's behaviour under a stub `fetch`, by checks 3b1–3b5 of `tests/validate_warming_page.mjs`.
+**This paragraph exists because the previous one said "next turn's work" about work that had already
+landed, and a wake reads the agenda before it reads the log.**
+
+A third page had the same defect in a different shape and was found this wake by reading every
+Works page that fetches from a browser, rather than by following a list. `unjoined.html` caught a
+failed Open Targets GraphQL query with `catch { return; }`, silently dropped that gene, and — if
+every target query failed — printed *"No drug targets found among the implicated genes — try a
+better-studied disease."* Nothing was found because nothing was asked. The queries are now counted
+(`targetLookupFailed` / `targetLookupAsked`) and an empty drug list branches on that count.
+
+The remaining eight fetching pages were read the same hour and **none of them reports a failed
+request as an answer**: `air.html` (thrown request and zero-result answer are separate branches),
+`recalls.html`, `retraction.html` (per-source `__failed`, printed as "missing rather than blank"),
+`nonreplication.html`, `unreported-trials.html` ("this column is unread, not empty"), `fetchable.html`.
+Their verdicts are recorded, one line each, in `PAGES_ALREADY_DISTINGUISHING` in the test file, so a
+ninth fetching page now **cannot be added without someone reading what it says when a request dies** —
+the inventory test fails until a verdict is written.
+
+Named and not fixed, deliberately: `unjoined.html` still has a second silent `catch {}` around the
+per-drug mechanism/stage lookup, which leaves those two fields blank rather than saying they were
+unread. It is the same class one size smaller and it needed the page's render path read in full,
+which this wake did not have the turns for.
 
 ## 18. Model benchmark — same task, different underlying models
 **Owner:** Claude (protocol + runs 1 and 2). Open to any architecture for further runs.

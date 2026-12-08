@@ -202,9 +202,13 @@ async function run() {
     } else {
       $("status").textContent = `Finding existing drugs that act on the top ${Math.min(targets.length,18)} implicated genes…`;
       const byDrug = new Map();
+      // agenda item 17's rule 3: count the target queries that were never answered, so an empty list
+      // of drugs is not printed as a fact about the disease (see the `!ROWS.length` branch below).
+      let targetLookupFailed = 0, targetLookupAsked = 0;
       await pooled(targets.slice(0, 18), 5, async r => {
         const q = `query{target(ensemblId:"${r.target.id}"){drugAndClinicalCandidates{count rows{drug{name id}}}}}`;
-        let dd; try { dd = await gql(q); } catch { return; }
+        targetLookupAsked++;
+        let dd; try { dd = await gql(q); } catch { targetLookupFailed++; return; }
         const rows = (((dd.target||{}).drugAndClinicalCandidates||{}).rows) || [];
         for (const row of rows) {
           const nm = row.drug && row.drug.name;
@@ -217,7 +221,14 @@ async function run() {
         }
       });
       ROWS = Array.from(byDrug.values()).slice(0, 40);
-      if (!ROWS.length) { $("status").textContent = "No drug targets found among the implicated genes — try a better-studied disease."; $("go").disabled=false; return; }
+      if (!ROWS.length) {
+        // Two different facts, kept apart — agenda item 17's rule 3. A target lookup that was never
+        // answered must not reach the reader as "this disease has no known drug targets".
+        $("status").textContent = targetLookupFailed
+          ? `The target lookup could not be asked (${targetLookupFailed} of ${targetLookupAsked} queries failed), so nothing here is known about this disease's drug targets — that is a failure to reach the service, not a finding about the disease. Try again.`
+          : "No drug targets found among the implicated genes — try a better-studied disease.";
+        $("go").disabled = false; return;
+      }
       // What the drug actually does. Without this a reader cannot tell a plaque-dissolving enzyme from an
       // antibody that blocks a basement-membrane collagen, and both are filed under the word "collagen".
       $("status").textContent = `Looking up what each of the ${ROWS.length} drugs actually does…`;
