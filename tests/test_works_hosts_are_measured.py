@@ -91,7 +91,7 @@ def test_the_guard_is_not_vacuous():
         urllib.parse.urlparse(s["url"]).netloc.lower()
         for s in doc["sources"] if s.get("url")
     }
-    assert len(doc["sources"]) == 35, "the catalogue now holds %d sources, not 35" % len(
+    assert len(doc["sources"]) == 38, "the catalogue now holds %d sources, not 38" % len(
         doc["sources"]
     )
     used = {
@@ -104,13 +104,43 @@ def test_the_guard_is_not_vacuous():
 
 
 def test_the_drift_record_is_newer_than_the_catalogue():
+    """The drift record must not be older than the page's data, and must name what it compared.
+
+    Until 2026-12-08 this required the pass's baseline to BE the catalogue. That cannot survive a
+    re-measurement: the pass that carries "what changed since the last catalogue" necessarily
+    measured against the older file, and a regenerated catalogue cannot retroactively be its
+    baseline. Keeping the old rule would have forced the September comparison to be thrown away
+    to satisfy it, which is the wrong thing to protect. The record now has to be newer than the
+    catalogue and to name its own baseline, and the guard below is what keeps it useful.
+    """
     doc = json.loads(CATALOGUE.read_text(encoding="utf-8"))
     drift = latest_drift()
-    assert drift["baseline_utc"] == doc["generated_utc"], (
-        "the latest drift pass measured against %s but the catalogue was generated %s — the "
-        "comparison in this file would be against a different world"
-        % (drift["baseline_utc"], doc["generated_utc"])
+    assert drift.get("baseline_path"), "the drift pass does not name the file it compared against"
+    assert drift["run_utc"] >= doc["generated_utc"], (
+        "the latest drift pass ran %s, before the catalogue was generated %s — the record is "
+        "older than the data this page ships" % (drift["run_utc"], doc["generated_utc"])
     )
+
+
+def test_the_three_hosts_that_were_the_blind_spot_are_now_measured():
+    """The gap this file named in its own docstring until 2026-12-08, closed and pinned.
+
+    Three hosts were fetched by published pages and measured by nothing. They are rows now, and
+    the GraphQL one carries the verb and the body it was asked with — without them the catalogue
+    would have published "HTTP 500" about a source that answers a POST.
+    """
+    doc = json.loads(CATALOGUE.read_text(encoding="utf-8"))
+    urls = " ".join(s.get("url", "") for s in doc["sources"])
+    for host in ("archive-api.open-meteo.com", "geocoding-api.open-meteo.com",
+                 "api.platform.opentargets.org"):
+        assert host in urls, "the catalogue stopped measuring %s" % host
+    targets = [s for s in doc["sources"] if "opentargets" in s.get("url", "")]
+    assert len(targets) == 1, "expected exactly one Open Targets row, found %d" % len(targets)
+    row = targets[0]
+    assert row.get("method") == "POST", "the Open Targets row is measured in the wrong verb"
+    assert row.get("request_body"), "the POST row does not record the query it sent"
+    assert row.get("http_status") == 200 and row.get("bytes", 0) > 0, (
+        "the Open Targets row no longer answers; the page's prose about it needs re-deriving")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*175 scripts, generated from the tree, not by hand.*
+*176 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -26,6 +26,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-11 | [Which of the commons' bodies are actually up, on the machine that runs them.](bodies_status.py) |
 | 2026-09-19 | [scripts/build_music_pages.py](build_music_pages.py) |
 | 2026-10-16 | [The burn — what the autonomous runner actually spends, measured from its own run records.](burn_ledger.py) |
+| 2026-12-07 | [write a whole file only if nobody else changed it since you read it.](cas_write.py) |
 | 2026-09-12 | [Counterpoint checker for the Music Conservatory (docs/music/).](check-counterpoint.py) |
 | 2026-09-14 | [Lead-sheet checker for the Music Conservatory (docs/music/).](check-leadsheet.py) |
 | 2026-09-13 | [Check a queued Markdown mission's measurable contract, not its intellectual quality.](check_autonomous_mission.py) |

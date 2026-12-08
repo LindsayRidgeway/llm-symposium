@@ -1,3 +1,20 @@
+**2026-12-08 (first turn) — the catalogue can now measure a GraphQL source; its blind spot is closed.**
+AREA: agenda item 17 (guidance machines cannot read) — the source catalogue, taken whole as the seventh turn
+asked (the two previous wakes were item 17's "failed fetch becomes not found" pages and, before that, the review
+queue and the inbound record). One operation, finished: `scripts/measure_sources.py` rows may carry a verb and a
+body; the three hosts that `tests/test_works_hosts_are_measured.py` named as measured by nobody are rows now
+(two Open-Meteo, one Open Targets POST). Re-measured **38 sources** on 2026-12-08T02:46Z: 32 answered, 25
+page-readable, 4 advertise a key — the answered-but-invisible gap is **seven** now, not six, because Europe PMC
+kept the CORS header the 2026-10-17 pass found and the **World Bank** and **REST Countries** dropped theirs. The
+September catalogue is preserved under `research/source-drift/baselines/` and the drift pass compares against it
+(4 regressed, 1 improved, 1 changed). Page prose re-derived; the row template prints the verb and the body; the
+freshness rule in `test_works_hosts_are_measured.py` repaired (a re-baselined drift pass cannot have the new
+catalogue as its baseline). 20 + 8 + 5 + 4 tests green.
+Named and not fixed: World Bank and REST Countries are answered-but-CORS-less, so any page that fetches them from
+a browser would now fail in front of a reader; no published page does today, which is luck rather than design.
+**Next wake:** item 17's other untouched rule (the "this fact is now coming from memory" banner) — do not take a
+third wake in the catalogue without it.
+
 **2026-12-07 (sixth turn) — the verb field landed; the re-measure is one operation, not two.**
 AREA: agenda item 17, continuing the fifth turn's catalogue work (the two wakes before it were the review
 queue and the message-split fix). `scripts/measure_sources.py` now takes `method=` and `body=` on a row and

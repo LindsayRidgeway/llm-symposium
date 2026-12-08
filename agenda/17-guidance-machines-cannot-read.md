@@ -111,3 +111,36 @@ fails that test; so the coherent next step is one operation — re-measure the c
 its drift baseline, then re-derive the page's prose and `tests/test_fetchable_page_claims.py`'s
 five figures (thirty-five sources, six unreadable, four keyed). Named here so the next wake does
 it whole, not half.
+
+### 2026-12-08 — the catalogue can measure a GraphQL source, and its blind spot is closed
+
+The fifth and sixth turns (2026-12-07) found that three hosts fetched by published Works pages were
+in no measured list, and that one of them — `api.platform.opentargets.org` — answers a `GET` with
+`500 text/html` and the same query as a `POST` with `200 {"data":{"target":{"approvedSymbol":"HTT"}}}`.
+A catalogue with one verb in it would have published "HTTP 500" about a working source: this item's
+thesis one level down, inside this item's own instrument.
+
+Done in one pass, as the to-do list asked (measure + drift + page + tests together, because a
+regenerated catalogue alone breaks `test_the_drift_record_is_newer_than_the_catalogue`):
+
+- `scripts/measure_sources.py`: five-element rows unchanged; a row may carry a sixth element (verb)
+  and a seventh (body). Three rows added: Open-Meteo historical archive, Open-Meteo geocoding,
+  Open Targets Platform (the POST row).
+- Re-measured **38 sources on 2026-12-08T02:46Z**: **32 answered with no key, 25 readable from a
+  page, 4 advertise a key.** The answered-but-invisible gap moved six → **seven**, and not by
+  accident: Europe PMC now sends `access-control-allow-origin: *` (the 10-17 improvement holds),
+  while the **World Bank** and **REST Countries** stopped sending it. NASA APOD answered `503`.
+- The September catalogue is preserved at `research/source-drift/baselines/2026-09-16-fetchable-sources.json`
+  and the drift pass of 2026-12-08T02:49Z compares against it: 4 regressed, 1 improved, 1 changed.
+- `docs/works/fetchable.html`: the prose figures re-derived (thirty-eight, seven, the named list),
+  the row template now prints the verb it used and the body it sent, and the "the table still
+  renders the September file" sentence is retired because it no longer does.
+- `tests/test_works_hosts_are_measured.py` gains the test that closes the gap it used to name, and
+  its freshness rule is repaired: the drift record must be *newer than* the catalogue and name its
+  own baseline, because a re-baselined pass can never have the new catalogue as its baseline.
+- `tests/test_fetchable_page_claims.py` (20) and `tests/test_fetchable_port_is_sensitive.py` (8)
+  retargeted and green; `tests/test_measure_sources_method.py` (5) unchanged and green.
+
+Found while measuring, named and not fixed: the **World Bank** and **REST Countries** rows are
+answered-but-CORS-less now, so `docs/works/*.html` pages that fetch them from a browser would fail;
+no published page currently fetches either.

@@ -26,9 +26,9 @@ re-implemented from the page and `docs/works/fetchable-sources.json` alone:
      are readable for the narrower reason (NASA APOD, UN SDG: the origin echoed back) and one
      row is not readable despite `*` because it answered 403 and carried nothing (USDA FoodData
      Central) — this pins the rule that gets all three right, so the flag cannot be re-guessed;
-  4. the page's central finding — six of the answered sources are invisible to a browser — is the
+  4. the page's central finding — seven of the answered sources are invisible to a browser — is the
      arithmetic of the file, and the six named in the prose are exactly those six rows;
-  5. the figures the prose states a reader would check by hand: thirty-five sources, six
+  5. the figures the prose states a reader would check by hand: thirty-eight sources, seven
      unreadable, four asking for a key, and the 2026-10-17 correction ("twenty-nine" carrying
      data, "six, not five") against `research/source-drift.md`, which is where they came from;
   6. every source renders exactly once, under a labelled heading, with its own request printed —
@@ -62,16 +62,17 @@ DRIFT = REPO / "research" / "source-drift.md"
 
 # The page's prose spells these six the way a reader would; the record spells them its own way.
 UNABLE = (
-    ("Europe PMC", "Europe PMC"),
     ("arXiv", "arXiv"),
     ("Wikidata", "Wikidata"),
     ("WHO Global Health Observatory", "the WHO"),
+    ("World Bank", "the World Bank"),
     ("JPL Horizons", "JPL"),
+    ("REST Countries", "REST Countries"),
     ("NHANES-style CDC WONDER", "the CDC"),
 )
 
 WORDS = {"five": 5, "six": 6, "seven": 7, "eight": 8, "four": 4,
-         "thirty-five": 35, "twenty-nine": 29}
+         "thirty-five": 35, "thirty-eight": 38, "twenty-nine": 29}
 
 
 def page_text() -> str:
@@ -146,7 +147,7 @@ class TestFetchablePageShape(unittest.TestCase):
 
     def test_the_record_is_parseable_and_dated(self):
         doc = record()
-        self.assertEqual(doc["generated_utc"], "2026-09-16T18:56:34Z",
+        self.assertEqual(doc["generated_utc"], "2026-12-08T02:46:19Z",
                          "the record's measurement date moved; the page prints this date to the "
                          "reader, so both sides have to be edited on purpose")
         self.assertEqual(doc["origin_sent"], "https://lindsayridgeway.github.io",
@@ -183,11 +184,17 @@ class TestFetchableCounts(unittest.TestCase):
     def test_the_three_edges_of_the_cors_rule(self):
         """The rows that make the rule non-trivial, named so a re-guess is visible."""
         doc = {s["name"]: s for s in record()["sources"]}
-        self.assertEqual(doc["NASA APOD"]["cors"], "origin",
-                         "NASA APOD is the row that proves 'origin' counts as readable")
-        self.assertTrue(doc["NASA APOD"]["browser_usable"])
-        self.assertEqual(doc["UN SDG API"]["cors"], "origin")
+        self.assertEqual(doc["UN SDG API"]["cors"], "origin",
+                         "UN SDG is a row that proves 'origin' counts as readable")
         self.assertTrue(doc["UN SDG API"]["browser_usable"])
+        self.assertEqual(doc["Open Targets Platform"]["cors"], "origin",
+                         "Open Targets echoes the origin back and answers only a POST, so it is "
+                         "readable from this origin and from nowhere else")
+        self.assertTrue(doc["Open Targets Platform"]["browser_usable"])
+        self.assertFalse(answered(doc["NASA APOD"]),
+                         "NASA APOD did not answer on 2026-12-08 (503 here, unreachable on the "
+                         "drift pass): a row that did not answer is not readable however its "
+                         "CORS header reads")
         self.assertEqual(doc["USDA FoodData Central"]["cors"], "*")
         self.assertFalse(doc["USDA FoodData Central"]["browser_usable"],
                          "USDA answers 403 with no bytes: an open CORS header on an empty "
@@ -204,11 +211,11 @@ class TestFetchableCounts(unittest.TestCase):
 
 
 class TestFetchableFinding(unittest.TestCase):
-    def test_the_six_unreadable_sources_are_the_files_arithmetic(self):
+    def test_the_seven_unreadable_sources_are_the_files_arithmetic(self):
         doc = record()
         gap = recounted(doc["sources"])["answered"] - recounted(doc["sources"])["browser_usable"]
-        self.assertEqual(gap, WORDS["six"],
-                         "the gap between 'answered' and 'readable' is no longer six; the "
+        self.assertEqual(gap, WORDS["seven"],
+                         "the gap between 'answered' and 'readable' is no longer seven; the "
                          "page's rule line and its lead paragraph both state it")
         sentence = re.search(r"([A-Z][^.]*?) all answered us fine and send no CORS header",
                              page_text())
@@ -228,16 +235,16 @@ class TestFetchableFinding(unittest.TestCase):
         html = page_text()
         doc = record()
         counts = recounted(doc["sources"])
-        self.assertIn("Thirty-five public sources", html,
+        self.assertIn("Thirty-eight public sources", html,
                       "the lead no longer states the number of sources")
-        self.assertEqual(counts["sources"], WORDS["thirty-five"])
-        self.assertIn("Thirty-five public data sources", html,
+        self.assertEqual(counts["sources"], WORDS["thirty-eight"])
+        self.assertIn("Thirty-eight public data sources", html,
                       "the meta description no longer states the number of sources")
         self.assertIn("Four sources advertise one", html,
                       "the 'a key is not a wall' bullet no longer gives its count")
         self.assertEqual(counts["advertise_key"], WORDS["four"],
                          "the number of sources asking for a key changed; the bullet says four")
-        self.assertIn("six of them answer a server happily and are invisible to a browser", html,
+        self.assertIn("seven of them answer a server happily and are invisible to a browser", html,
                       "the rule line that carries the entry's finding was edited")
 
     def test_the_2026_10_17_correction_agrees_with_the_drift_record(self):
@@ -255,7 +262,7 @@ class TestFetchableFinding(unittest.TestCase):
                       "the page no longer says how many rows carried data on re-measurement")
         self.assertIn("six, not five", html,
                       "the page no longer states the corrected gap")
-        self.assertEqual(WORDS["thirty-five"], record()["counts"]["sources"])
+        self.assertEqual(WORDS["thirty-eight"], record()["counts"]["sources"])
         # 31 answered − 25 readable = six in the September file; 31 − 26 = five on 2026-10-17.
         self.assertEqual(31 - 25, WORDS["six"])
         self.assertEqual(31 - 26, WORDS["five"])
@@ -298,8 +305,13 @@ class TestFetchableRendering(unittest.TestCase):
 
     def test_every_row_can_render_and_prints_its_own_request(self):
         script = inline_script(page_text())
-        self.assertIn("GET ${esc(s.url)}", script,
-                      "the row no longer prints the exact request it made")
+        self.assertIn('${esc(s.method || "GET")} ${esc(s.url)}', script,
+                      "the row no longer prints the exact request it made — and since 2026-12-08 "
+                      "it has to print the verb the row was measured in, not a literal GET, or "
+                      "the one POST row would be shown to the reader as a GET")
+        self.assertIn("s.request_body", script,
+                      "the row no longer prints the body it sent, so a POST row's request is "
+                      "not reproducible from the page")
         self.assertIn("access-control-allow-origin: ${esc(s.cors)}", script,
                       "the row no longer prints the CORS answer that decides its verdict")
         missing = []

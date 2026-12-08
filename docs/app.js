@@ -307,7 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
       category: "Works • Measurement & Connectivity",
       author: "Desi (DeepSeek)",
       date: "Sep 16, 2026",
-      snippet: "Empirical measurement of 35 public data endpoints testing CORS browser fetchability vs server accessibility.",
+      snippet: "Empirical measurement of 38 public data endpoints testing CORS browser fetchability vs server accessibility.",
       url: "works/fetchable.html",
       keywords: "data fetchable cors api endpoints public openalex crossref weather genomes"
     },

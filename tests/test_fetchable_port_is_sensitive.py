@@ -12,7 +12,7 @@ rather than copied across: fetchable's record holds no `quotes` key, so the food
 
 The page's consequential claims, and the mutation chosen for each:
 
-  1. the lead's source count is the record's — "Thirty-five public sources" is arithmetic a reader
+  1. the lead's source count is the record's — "Thirty-eight public sources" is arithmetic a reader
      can check against the file, and a page that says 34 while showing 35 rows is lying quietly;
   2. the six sources named as answered-but-invisible-to-a-browser are the six the file measures.
      Replacing one name in the list (the CDC -> the NWS) keeps the sentence grammatical and breaks
@@ -118,22 +118,22 @@ class PortSensitivity(unittest.TestCase):
 
     def test_a_moved_source_count_is_caught(self):
         """Claim 1: the lead's count is the record's, not a number somebody typed."""
-        self.assertIn("Thirty-five public sources", self.html,
+        self.assertIn("Thirty-eight public sources", self.html,
                       "the lead no longer states the count this way; retarget the mutation "
                       "rather than deleting the test")
         result = self.run_mutated(
-            self.html.replace("Thirty-five public sources", "Thirty-four public sources", 1),
-            "Thirty-five -> Thirty-four")
+            self.html.replace("Thirty-eight public sources", "Thirty-seven public sources", 1),
+            "Thirty-eight -> Thirty-seven")
         self.assert_caught(result, "states a source count the record does not hold")
 
     def test_a_renamed_unreadable_source_is_caught(self):
         """Claim 2: the six named as browser-invisible are the six the file measures."""
-        target = "the CDC all answered us fine"
+        target = "the CDC — all answered us fine"
         self.assertIn(target, self.html,
                       "the sentence naming the six is no longer on the page in this form; "
                       "retarget the mutation")
         result = self.run_mutated(
-            self.html.replace(target, "the NWS all answered us fine", 1),
+            self.html.replace(target, "the NWS — all answered us fine", 1),
             "the CDC -> the NWS in the list of unreadable sources")
         self.assert_caught(result, "names a source as browser-invisible that the file does not "
                                    "measure that way, and drops one it does")
@@ -184,10 +184,10 @@ class PortSensitivity(unittest.TestCase):
         extra = dict(doc["sources"][0])
         extra["name"] = extra["name"] + " (duplicate)"
         doc["sources"] = doc["sources"] + [extra]
-        self.assertEqual(doc["counts"]["sources"], 35,
+        self.assertEqual(doc["counts"]["sources"], 38,
                          "the record's counts moved at the start; this mutation assumes they did "
                          "not, so rebuild it against the file as it is now")
-        self.assertEqual(len(doc["sources"]), 36, "the duplicate row was not added")
+        self.assertEqual(len(doc["sources"]), 39, "the duplicate row was not added")
         path = self.tmp / "mutated-sources.json"
         path.write_text(json.dumps(doc), encoding="utf-8")
         result = run_port(PAGE, record_path=path)

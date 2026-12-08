@@ -69,6 +69,9 @@ SOURCES = [
      "https://rest.ensembl.org/info/ping?content-type=application/json", False),
     ("NHANES-style CDC WONDER", "health", "US population health statistics (query form, not API)",
      "https://wonder.cdc.gov/", False),
+    ("Open Targets Platform", "health", "Drug targets and disease associations (GraphQL)",
+     "https://api.platform.opentargets.org/api/v4/graphql", False, "POST",
+     '{"query": "{ target(ensemblId: \\"ENSG00000197386\\") { approvedSymbol } }"}'),
 
     # --- scholarly record ---
     ("Crossref", "scholarly", "DOIs and metadata for 150M+ published works",
@@ -87,6 +90,14 @@ SOURCES = [
      "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m", False),
     ("Open-Meteo air quality", "earth", "PM2.5, ozone and pollen by coordinate",
      "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=52.52&longitude=13.41&current=pm2_5", False),
+    # The three rows below were the catalogue's own blind spot until 2026-12-08: published Works
+    # pages fetch these hosts, and `tests/test_works_hosts_are_measured.py` named them as measured
+    # by nobody. Two are ordinary GETs; Open Targets is GraphQL and answers a GET with 500 — the
+    # reason the catalogue grew a verb field.
+    ("Open-Meteo historical archive", "earth", "Past weather, hour by hour, back to 1940",
+     "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-01-01&end_date=2024-01-02&daily=temperature_2m_max", False),
+    ("Open-Meteo geocoding", "earth", "Turn a place name into coordinates",
+     "https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=1", False),
     ("USGS earthquakes", "earth", "Every instrumentally recorded earthquake",
      "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=1", False),
     ("US National Weather Service", "earth", "US forecasts and alerts (a User-Agent is required)",
