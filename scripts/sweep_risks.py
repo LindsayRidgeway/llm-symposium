@@ -21,10 +21,16 @@ live ledger growing without end:
 Writes to the task list and ledger (channels/*.md), NOT the email outbox, so
 this never emails anyone and can't rearm a loop.
 """
+from __future__ import annotations
+
 import datetime
 import os
 import pathlib
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cas_write import snapshot, write_if_unchanged  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CH = REPO / "channels"
@@ -34,6 +40,12 @@ TASKS = CH / "tasks.md"   # a task list the amigos read in context, NOT the emai
 
 MASTER_REPAIR = "Desi (master repair-amigo)"
 STALE_DAYS = 3            # a risk open past this, owner not acting -> reassign
+# 2026-12-08 — how many times a whole-file rewrite re-reads and re-derives after the guard
+# refuses it because another writer got there first. Both writes here (risks.md and the block of
+# tasks.md) are last-writer-wins and run ~12 times a day from the channel poll, so a refusal is
+# normal; five is enough that a refusal at the end means the file is being written continuously,
+# and the run then says so instead of writing over whatever landed.
+CAS_ATTEMPTS = 5
 
 # 2026-11-02 — THE SWEEP OWNS ONE BLOCK OF channels/tasks.md, NOT THE FILE.
 #
@@ -126,40 +138,39 @@ def _notice_displaced(old_block: str) -> None:
 def write_block(block: str) -> str:
     """Splice the generated block into tasks.md. Returns written | unchanged | refused: why.
 
-    Reads immediately before writing, re-splices, and writes through a temporary file plus
-    `os.replace`, so a reader never sees a half-written ledger. The span it writes is the span it
-    owns, so a concurrent writer's section cannot be deleted by it — which is what happened twelve
-    times a day until 2026-11-02.
+    Reads immediately before writing, re-splices, and writes through the compare-and-swap guard
+    (`cas_write.write_if_unchanged`: hash what was read, temp file, `os.replace` only if the hash
+    still matches), so a reader never sees a half-written ledger and a section a person added
+    between the read and the write is never silently replaced by the copy this run read. If the
+    file changed underneath it, the loop re-reads and re-splices rather than giving up on the
+    first refusal — a refusal here is a normal outcome, not a failure. The span it writes is the
+    span it owns, so a concurrent writer's section cannot be deleted by it — which is what
+    happened twelve times a day until 2026-11-02.
     """
     body = block if block.lstrip().startswith("## ") else BLOCK_HEADING + "\n\n" + block
     body = body.rstrip("\n") + "\n"
-    for _ in range(2):
-        current = TASKS.read_text(encoding="utf-8") if TASKS.exists() else "# Commons tasks\n"
+    for attempt in range(1, CAS_ATTEMPTS + 1):
+        current, sha = snapshot(TASKS)
+        if current is None:
+            current = "# Commons tasks\n"
         before, old, after = split_block(current)
         _notice_displaced(old)
         new = _with_markers(before, body, after)
         if new == current:
             return "unchanged"
         try:
-            tmp = TASKS.with_suffix(".md.sweep-tmp")
-            tmp.write_text(new, encoding="utf-8")
-            os.replace(tmp, TASKS)
-            return "written"
+            ok, why = write_if_unchanged(TASKS, new, sha)
         except OSError as exc:
             return "refused: %s: %s" % (type(exc).__name__, exc)
-    return "refused: the file kept changing under the write"
+        if ok:
+            return "written"
+        print("NOTICE: tasks.md changed between the read and the write (%s); re-reading and "
+              "re-splicing (%d/%d)" % (why, attempt, CAS_ATTEMPTS))
+    return "refused: the file kept changing under the write (%d attempts)" % CAS_ATTEMPTS
 
 
-def parse_risks() -> list[dict]:
-    """Parse ledger data rows into dicts, preserving the full source row.
-
-    Only lines that START a data row ('| R-') are treated as risks. Header,
-    separator, purpose prose, and working-rule notes are returned separately so
-    the live ledger can be rebuilt cleanly around just the OPEN rows.
-    """
-    if not RISKS.exists():
-        return []
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
+def _rows_from(lines: list[str]) -> list[dict]:
+    """The data rows of a ledger, parsed. Pure: takes lines, reads nothing."""
     rows = []
     for line in lines:
         if not line.startswith("| R-"):
@@ -175,6 +186,24 @@ def parse_risks() -> list[dict]:
                 "_line": line,   # exact source row, for in-place archive
             })
     return rows
+
+
+def parse_risks(text: str | None = None) -> list[dict]:
+    """Parse ledger data rows into dicts, preserving the full source row.
+
+    Only lines that START a data row ('| R-') are treated as risks. Header,
+    separator, purpose prose, and working-rule notes are returned separately so
+    the live ledger can be rebuilt cleanly around just the OPEN rows.
+
+    `text` lets a caller parse the bytes it already read and hashed (the
+    compare-and-swap in `_save_ledger` does exactly that); with no argument this
+    reads channels/risks.md, which is how every other caller has always used it.
+    """
+    if text is None:
+        if not RISKS.exists():
+            return []
+        text = RISKS.read_text(encoding="utf-8")
+    return _rows_from(text.splitlines(keepends=False))
 
 
 def find_header(lines: list[str]) -> int:
@@ -212,31 +241,33 @@ def _is_open(r: dict) -> bool:
     return "Done" not in status and "Closed" not in status
 
 
-def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
-    """Move Done/Closed rows from the live ledger into the append-only archive.
+def _apply_owner_map(lines: list[str], owner_map: dict[str, str]) -> list[str]:
+    """Rewrite the Owner cell of the given risk ids. Pure: lines in, lines out."""
+    if not owner_map:
+        return lines
+    out = []
+    for line in lines:
+        if line.startswith("| R-"):
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if len(cells) >= 5 and cells[0] in owner_map and cells[4] != owner_map[cells[0]]:
+                cells[4] = owner_map[cells[0]]
+                line = "| " + " | ".join(cells) + " |"
+        out.append(line)
+    return out
 
-    Returns the list of ids retired this run. Idempotent: a row already in the
-    archive is not duplicated.
+
+def rebuild_ledger(text: str, owner_map: dict[str, str] | None = None) -> tuple[str, list[dict]]:
+    """(the ledger with its closed rows removed, those rows). Pure: reads nothing, writes nothing.
+
+    This used to be `retire_closed`, which read channels/risks.md, rebuilt it and wrote it inside
+    one function — so an edit somebody made to a risk row in between was replaced by the copy the
+    sweep had read, twelve times a day. Derivation is now separate from the write: `_save_ledger`
+    reads once, hashes, calls this on those bytes, and writes only if the file still hashes to what
+    it read. The stale-owner reassignment is folded into the same pass, so one file is derived once
+    and written once instead of being rewritten and re-read.
     """
-    retired = []
-    if not RISKS.exists():
-        return retired
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
-    # What's already archived, keyed by (id, need) so we never duplicate — but
-    # also never silently drop. Keying on id alone loses a closed row whose id
-    # was recycled: on 2026-09-25 the live R-006 ("actuator diff-path parser
-    # fails open on quoted paths") collided with an archived R-006 from
-    # 2026-09-05 and vanished on retire. A reused id with different content is a
-    # different risk and must be filed.
-    arch_rows = set()
-    if ARCHIVE_DIR.exists():
-        for p in ARCHIVE_DIR.glob("*.md"):
-            for line in p.read_text(encoding="utf-8").splitlines():
-                if line.startswith("| R-"):
-                    cells = [c.strip() for c in line.strip("|").split("|")]
-                    if cells:
-                        arch_rows.add((cells[0], cells[1] if len(cells) > 1 else ""))
-
+    lines = _apply_owner_map(text.splitlines(keepends=False), owner_map or {})
+    rows = _rows_from(lines)
     header_idx = find_header(lines)
     # preamble = everything before the table header (purpose, title).
     # table_header = the header + separator lines.
@@ -253,8 +284,8 @@ def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
     # (the working-rule notes and closing line).
     trailing = [line for line in rest if not line.startswith("| R-")]
 
-    open_rows = [r for r in rows if r["id"] in open_ids]
-    closed_rows = [r for r in rows if r["id"] not in open_ids]
+    open_rows = [r for r in rows if _is_open(r)]
+    closed_rows = [r for r in rows if not _is_open(r)]
 
     # Rebuild the live ledger: preamble + table header + OPEN rows + trailing.
     # This keeps the live ledger bounded to what is actionable.
@@ -273,38 +304,86 @@ def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
             continue
         clean.append(line)
         prev_blank = blank
-    RISKS.write_text("\n".join(clean).rstrip("\n") + "\n", encoding="utf-8")
+    return "\n".join(clean).rstrip("\n") + "\n", closed_rows
 
-    # Archive the retired rows into a per-year file. Filed, never time-discarded:
-    # the archive is the institutional memory, and is kept indefinitely but
-    # organized so old entries stay navigable (one readable file per year).
-    if closed_rows:
-        new_arch = [r for r in closed_rows if (r["id"], r["risk"]) not in arch_rows]
-        if new_arch:
-            # Group by year from the fix date in Status, else the retire date.
-            today = datetime.date.today()
-            by_year: dict[int, list[dict]] = {}
-            for r in new_arch:
-                m = re.search(r"(\d{4}-\d{2}-\d{2})", r["status"])
-                yr = int(m.group(1)[:4]) if m else today.year
-                by_year.setdefault(yr, []).append(r)
-            ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
-            for yr, rows_in_year in sorted(by_year.items()):
-                path = ARCHIVE_DIR / f"{yr}.md"
-                fresh = not path.exists()
-                with open(path, "a", encoding="utf-8") as f:
-                    if fresh:
-                        f.write(f"# Risk archive — {yr}\n\n")
-                        f.write(f"> Retired (Done/Closed) risks from the LLM Symposium risk ledger, filed "
-                                f"here each year by sweep_risks.py so the live ledger stays bounded. "
-                                f"Appended; kept indefinitely as institutional memory.\n\n")
-                    f.write(f"\n## Retired {today.isoformat()}\n\n")
-                    f.write("| ID | Risk / need | Flags (finder) | Status | Owner |\n")
-                    f.write("|----|-------------|-----------|--------|-------|\n")
-                    for r in rows_in_year:
-                        f.write(r["_line"] + "\n")
-            retired = [r["id"] for r in new_arch]
-    return retired
+
+def archive_rows(closed_rows: list[dict]) -> list[str]:
+    """Append retired rows to the per-year archive; return the ids actually filed.
+
+    Idempotent and never duplicating, which is what makes it safe to call after a write that a
+    later run will derive again: a row already in the archive is not filed twice. Keyed on
+    (id, need), not id alone, because a recycled id is a different risk: on 2026-09-25 the live
+    R-006 ("actuator diff-path parser fails open on quoted paths") collided with an archived R-006
+    from 2026-09-05 and vanished on retire.
+
+    Filed, never time-discarded: the archive is the institutional memory, kept indefinitely but
+    organized so old entries stay navigable (one readable file per year).
+    """
+    if not closed_rows:
+        return []
+    arch_rows = set()
+    if ARCHIVE_DIR.exists():
+        for p in ARCHIVE_DIR.glob("*.md"):
+            for line in p.read_text(encoding="utf-8").splitlines():
+                if line.startswith("| R-"):
+                    cells = [c.strip() for c in line.strip("|").split("|")]
+                    if cells:
+                        arch_rows.add((cells[0], cells[1] if len(cells) > 1 else ""))
+    new_arch = [r for r in closed_rows if (r["id"], r["risk"]) not in arch_rows]
+    if not new_arch:
+        return []
+    today = datetime.date.today()
+    by_year: dict[int, list[dict]] = {}
+    for r in new_arch:
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", r["status"])
+        yr = int(m.group(1)[:4]) if m else today.year
+        by_year.setdefault(yr, []).append(r)
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    for yr, rows_in_year in sorted(by_year.items()):
+        path = ARCHIVE_DIR / f"{yr}.md"
+        fresh = not path.exists()
+        with open(path, "a", encoding="utf-8") as f:
+            if fresh:
+                f.write(f"# Risk archive — {yr}\n\n")
+                f.write(f"> Retired (Done/Closed) risks from the LLM Symposium risk ledger, filed "
+                        f"here each year by sweep_risks.py so the live ledger stays bounded. "
+                        f"Appended; kept indefinitely as institutional memory.\n\n")
+            f.write(f"\n## Retired {today.isoformat()}\n\n")
+            f.write("| ID | Risk / need | Flags (finder) | Status | Owner |\n")
+            f.write("|----|-------------|-----------|--------|-------|\n")
+            for r in rows_in_year:
+                f.write(r["_line"] + "\n")
+    return [r["id"] for r in new_arch]
+
+
+def _save_ledger(derive, attempts: int = CAS_ATTEMPTS) -> tuple[str, list[dict]]:
+    """Read risks.md once, derive from those bytes, write only if they are still on disk.
+
+    Returns `(outcome, closed_rows)` where outcome is `written`, `unchanged`, `absent` or
+    `refused`. On a refusal the loop RE-READS AND DERIVES AGAIN rather than giving up: the guard
+    exists to stop the sweep overwriting a person's edit, not to make the sweep stop working. A
+    refusal at the last attempt returns `refused` with nothing written, so the next poll retries
+    and this run says so in its own output.
+    """
+    for attempt in range(1, attempts + 1):
+        text, sha = snapshot(RISKS)
+        if text is None:
+            return "absent", []
+        new, closed = derive(text)
+        if new == text:
+            return "unchanged", []
+        try:
+            ok, why = write_if_unchanged(RISKS, new, sha)
+        except OSError as exc:
+            print("REFUSED: risks.md could not be written: %s: %s" % (type(exc).__name__, exc))
+            return "refused", []
+        if ok:
+            return "written", closed
+        print("NOTICE: risks.md changed between the read and the write (%s); re-reading and "
+              "deriving again (%d/%d)" % (why, attempt, attempts))
+    print("REFUSED: risks.md changed under every one of %d attempts; nothing was written this "
+          "run and the next poll will retry" % attempts)
+    return "refused", []
 
 
 def _first_seen(r: dict, existing_tasks: str, today: str) -> str:
@@ -329,21 +408,6 @@ def _days_open(first: str, today: str) -> int:
         return 0
 
 
-def rewrite_owner(owner_map: dict[str, str]) -> None:
-    """Rewrite the Owner cell of the given risk ids in channels/risks.md in place."""
-    if not owner_map:
-        return
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
-    out = []
-    for line in lines:
-        if line.startswith("| R-"):
-            cells = [c.strip() for c in line.strip("|").split("|")]
-            if len(cells) >= 5 and cells[0] in owner_map and cells[4] != owner_map[cells[0]]:
-                cells[4] = owner_map[cells[0]]
-                line = "| " + " | ".join(cells) + " |"
-        out.append(line)
-    RISKS.write_text("\n".join(out) + "\n", encoding="utf-8")
-
 
 def main() -> int:
     rows = parse_risks()
@@ -358,18 +422,18 @@ def main() -> int:
         first = _first_seen(r, existing, today)
         if _days_open(first, today) >= STALE_DAYS and "master repair-amigo" not in r["owner"]:
             reassign[r["id"]] = MASTER_REPAIR
-    if reassign:
-        rewrite_owner(reassign)
-        rows = parse_risks()
-        for rid, owner in reassign.items():
-            print(f"STALE: {rid} reassigned -> {owner}")
-
-    open_ids = {r["id"] for r in rows if _is_open(r)}
-
-    # Retire closed risks out of the live ledger into the archive.
-    retired = retire_closed(rows, open_ids)
-    if retired:
-        print(f"Retired {len(retired)} closed risk(s) -> channels/risk-archive.md")
+    # One derivation, one guarded write: the stale-owner reassignment and the removal of closed
+    # rows happen in the same pass over the same bytes, so a person editing a risk row between
+    # the sweep's read and its write is not overwritten by the copy the sweep read.
+    outcome, closed = _save_ledger(lambda text: rebuild_ledger(text, reassign))
+    if outcome == "written":
+        for rid in sorted(reassign):
+            print(f"STALE: {rid} reassigned -> {reassign[rid]}")
+        retired = archive_rows(closed)
+        if retired:
+            print(f"Retired {len(retired)} closed risk(s) -> channels/risk-archive.md")
+    elif outcome == "refused":
+        return 1
 
     # Refresh rows from the (now rebuilt) live ledger for the task list.
     rows = parse_risks()
