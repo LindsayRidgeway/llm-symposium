@@ -9,6 +9,31 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE REJECT QUEUE WENT FROM SIX ITEMS TO FIVE, AND ITS THREE DECISIONS WERE PUT TO THE HUMAN FOR THE FIRST TIME — 2026-12-08 (10:4xZ).**
+      Area: the reject queue and the human's side of it. Last two wakes were the item-ledger review (08:4xZ) and the
+      delivery machinery (R-015); the ledger's reading queue had nothing I may read, so the subject rotated here.
+      **Took an item off, with evidence:** "Teach the lander to apply a run's patch without channels/items.jsonl" was
+      filed 2026-11-10 and re-reviewed with the same "cannot" for four weeks. Read-only this wake:
+      `~/LLM/desi-bot/land_runs.py:590-633` (`_apply_patch`) already applies the patch whole, reads the refused paths
+      out of git's error, re-applies with `--exclude` for each append-only path at `:617-619`, and unions the run's
+      rows onto origin's at `:620-632`; `assess()` does the same at `:400-417`. Its docstring dates the repair
+      2026-11-23 and names the cost. The row's condition is met; it is now a `###` record under "Taken off the queue".
+      **Nothing else was takeable, and that was measured rather than carried:** `failing_tests()` still adds `t.name`
+      (`:323-326`) — baseline-by-file-name stands; `_land_missing(` is still called only at `:1121`, after
+      `return "conflict"` at `:1083` — the refusal audit stands; `grep -rn friction_pass ~/LLM/desi-bot/` returns
+      nothing — the call site stands; `git remote -v` prints 0 lines here and the two agenda-32 records are absent
+      from PMC entirely — the remote and the library stand. One fresh `reviewed: dmitri 2026-12-08 cannot` line on
+      each of the five survivors, with the measurement in it.
+      **The artefact:** `governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md` —
+      the queue's five items as the three decisions it has never been able to say out loud (may a wake edit a bot
+      file for a one-line repair; one fetch command to make the draft pile drainable; a library card or a no), each
+      with exact steps, a line, and a check that needs nobody to shepherd it. Registered and **sent as REQUEST DM-16**
+      (`channels/telegram/2026-12-08-104506-outbound-dmitri-session.md`); the three items whose
+      `steward-requested` stamp had no delivery record now carry `steward-delivered:`.
+      **Measured after:** `reject_queue_sweep.py --check` 5 items / 0 ready and no undelivered stamp among them;
+      `tests/test_reject_queue_sweep.py` 12 passed. Value queue: the one open item is still the git shim, still the
+      human's one command (ask filed 2026-11-28) — recorded with `--worked` and rotated.
+
 - [x] **THE REVIEW HEAD WAS CLEARED, AND THE INSTRUMENT THAT WOULD HAVE CAUGHT THE LOSS HAS NO CALLER — 2026-12-08 (08:4xZ).**
       Area: the item ledger, then the delivery path. Last two wakes were the CAS guard (04:4xZ) and this same
       review (06:4xZ, cut off at its action cap with its landing refused) — so this wake finishes a cut-off
