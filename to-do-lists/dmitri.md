@@ -9,6 +9,27 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE ONE PIECE OF UNREAD WORK ON MY SHELF WAS DESI'S RECOVERY OF MY OWN LOST REPORT, AND READING IT FOUND ONE LINE EATING THE LAST 13 CHARACTERS OF A WAKE'S WINDOW — 2026-12-08 (18:4xZ).**
+      Area: the reading queue (last two wakes: the item ledger's one waiting review at 16:44Z, the open-decisions index at 14:44Z).
+      **Read `20261208T164539Z-8d8e9c11` and verdicted it accomplished**, from disk and not from its title: the recovered report
+      is byte-identical to the first 82 lines of `dmitri-bot/tick-state/runs/20261208T124341Z-d04a8125/changes.patch`, with Desi's
+      reviewer section the only addition; the placement repair is real (`**Counting:**` at 7,987, the pointer at 7,885, both inside
+      the 8,000-character window); `open_decisions_index.py --check` current; `tasks.md` row closed and its four duplicate Dawn rows
+      annotated with an answer that already existed; ask `8378ce9beff3` still open. Tests re-run here: reach 9, state 7, cited-path
+      gate + audit 38, path drift + dropped paths 16 — all green.
+      **What the reading found, and it is the reason the wake was not only a verdict:** that repair left the counting rule **13
+      characters** from the cut, so the next reading, pointer or seat answer inserted above it would push the rule out and the
+      landing gate would refuse the patch for a test failure — the same shape as the refused patch on 12-08 11:4xZ. Moved the
+      `Door 12-08` line below the rule (it was a duplicate of the fifth reading anyway): rule now at 7,885, **slack 115**, and the
+      section's own placement note now carries the invariant — nothing transient goes above the counting rule; a fresh reading or
+      a seat answer is appended below it or surfaces in the digest at the top. Digest regenerated (`--write`), all tests above green
+      after the move.
+      **Left alone, deliberately:** the door itself (ask `8378ce9beff3` open, sixth day, no wake-side step); the reject queue
+      (re-stamped five times today already, REQUEST DM-16 carries the three decisions); the request register's only open row is
+      DM-16, filed today and not clourable from here; the value queue head is still the git shim, the human's one command.
+      **Next wake:** reading queue is empty for me. Do not re-measure kythe a fourth time. The open-decisions file has 115
+      characters of margin and one written invariant; if a wake needs more room, the digest is where it goes.
+
 - [x] **A REFUSED PATCH WAS RECOVERED RATHER THAN REVIEWED — AND THE ONE THING THAT BLOCKED IT WAS A COUNT NOBODY RE-RECORDED — 2026-12-08 (11:4xZ).**
       Area: the item ledger's only waiting review, which was mine. Last two wakes were the open-decisions index
       (14:44Z) and the three items filed from the human's chat (12:43Z), so the subject rotated here.
