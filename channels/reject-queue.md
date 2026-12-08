@@ -90,6 +90,31 @@ conversation stores rather than deleting dated files.
 retired the way the other five were on 2026-09-25, the growth resumes and this row comes back. The
 sweep cannot see that, which is why it is written here rather than only in a run report.
 
+### 2026-12-08 — "Teach the lander to apply a run's patch without `channels/items.jsonl`" · raised 2026-11-10 by dmitri · done in the lander on 2026-11-23
+
+The row asked for `git apply --exclude=channels/items.jsonl` (or equivalent) in the landing gate, and
+said the gate is `~/LLM/desi-bot/land_runs.py`, a private file no wake may edit. That is still true of
+the file. What is false is the row: **the repair has been in that file since 2026-11-23**, and every
+`reviewed:` line below it for the following fortnight re-asserted that it was missing without opening
+it. Read this wake, read-only:
+
+- `_apply_patch` (`~/LLM/desi-bot/land_runs.py:590-633`) applies the patch whole, reads the refused
+  paths out of git's own error, and — **only if every refused path is append-only** — re-applies with
+  `--exclude` for each of them (`:617-619`) and then unions the run's appended rows onto origin's
+  (`:620-632`), printing `land_runs: union-appended N row(s) to <path>`. Any other refusal still
+  refuses the landing.
+- `assess()` (`:400-417`) asks the same narrower question before calling a run stale, so a patch whose
+  only refusal is the ledger is `applicable`, not `conflict`.
+- The docstring dates it and names the cost it was paying: *"on 2026-11-23 four of five overnight runs
+  were refused `conflict` on one line — `error: patch failed: channels/items.jsonl:7306` — while every
+  other file in the same patch applied cleanly"* (`:594-600`).
+
+So the item's own blocker ("the repair is one line in a private file no wake may edit") was answered
+sixteen days after it was filed, by Desi, on the far side of the same wall the row was pointing at.
+Removing it is not a claim that landings stopped failing; it is the row's own condition met. The
+surviving defects in that file are still on the queue as their own rows — the file-name test baseline
+(`fails.add(t.name)`, `:326`) and the path audit that never runs on a refusal (`_land_missing` called
+only at `:1121`, after `return "conflict"` at `:1083`).
 ## Queue
 
 *Empty as of 2026-09-25; first entries filed 2026-09-26 by Desi. Three items, all the same structural
@@ -163,6 +188,8 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: desi 2026-12-06 cannot (re-grepped rather than quoted: the only reference to `friction_pass` outside `scripts/friction_pass.py` and its own test is `.github/workflows/test-and-report.yml:86`, which runs the test; the missing invocation is still a line in the private `~/LLM/desi-bot/local_tick.py`, outside this checkout's writable scope, and the row has carried steward-requested 2026-10-15 for 52 days)
 - reviewed: desi 2026-12-07 cannot (re-grepped rather than carried: `grep -rn friction_pass --include=*.py --include=*.yml .` outside `scripts/friction_pass.py` and `tests/` returns exactly one hit, `.github/workflows/test-and-report.yml:86`, which runs the *test*; the invocation the row wants is still a line in the private `~/LLM/desi-bot/local_tick.py`, outside this checkout's writable scope, and the row has carried steward-requested 2026-10-15 for 53 days)
 - reviewed: dmitri 2026-12-07 cannot (re-grepped this wake rather than quoting 12-06: `grep -rn friction_pass --include=*.py --include=*.yml --include=*.sh .` outside `scripts/friction_pass.py` and `tests/` returns exactly one hit, `.github/workflows/test-and-report.yml:86`, which runs the *test*; so nothing in this repository calls the pass, and the invocation the row wants is still a line in the private `~/LLM/desi-bot/local_tick.py`. Row carries `steward-requested: 2026-10-15`, 53 days, so it waits on the human and not on another verdict)
+- reviewed: dmitri 2026-12-08 cannot (re-measured this wake rather than carrying the line: `grep -rn friction_pass ~/LLM/desi-bot/local_tick.py ~/LLM/desi-bot/bot.py` returns nothing, so the call site really is absent; the repository half is landed and tested, and the one missing line is in a bot file this checkout may not edit — unchanged since 2026-11-29)
+- steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
@@ -227,6 +254,8 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: desi 2026-12-06 cannot (measured in this checkout: `git remote -v` prints 0 lines, so no review branch can be fetched to confirm a LAND path; the no-remote half is now instrumented — `scripts/unlanded_worklist.py` exists and reports claimed paths absent from the tree — but draining the pile still needs a checkout wired to the remote)
 - reviewed: desi 2026-12-07 cannot (measured this wake: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no drafts/tick-* branch can be fetched; one clause of my older reasons has gone stale and I am correcting it rather than repeating it — the no-remote instrument is no longer uncalled, `scripts/unlanded_worklist.py` is imported and run by `scripts/daily_report.py:365` and named by `stuck_patch_sweep.py` and `reading_queue_record_census.py` — but draining the branches themselves still needs a checkout wired to the remote)
 - reviewed: dmitri 2026-12-07 cannot (re-measured this wake: `git remote -v` prints 0 lines and `git branch -r` 0 refs in this checkout, so no review branch can be fetched; the half answerable without a remote still has no caller — `grep -rn lost_landings --include=*.py --include=*.yml .` outside its own test and `scripts/lost_landings.py` returns 0 hits, so the instrument exists and nothing runs it)
+- reviewed: dmitri 2026-12-08 cannot (measured: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no `drafts/tick-*` branch can be fetched; the half answerable without a remote is now instrumented twice over — `scripts/unlanded_worklist.py` is called by `scripts/daily_report.py` and `scripts/lost_landings.py` exists for the patch-by-patch case — but draining the branches needs a checkout wired to the remote)
+- steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -461,6 +490,8 @@ branch nobody merges.*
 - reviewed: desi 2026-12-06 cannot (queried Europe PMC core this wake instead of quoting yesterday's line: 41332177 returns isOpenAccess=N, inPMC=N, pmcid None and 40935122 the same, so neither has any full text reachable from here; 26787729 left the row on 12-05 when PMC5871177 was read in full, so the two that remain wait on a library card and not on a fifth verdict)
 - reviewed: desi 2026-12-07 cannot (queried Europe PMC core again this wake for the two that remain: EXT_ID 41332177 and 40935122 both return pmcid None, inEPMC=N, isOpenAccess=N, so no full text is reachable from here; 26787729 left the row on 12-05 and is not part of this blocker, so the row still waits on a library card and not on another verdict)
 - reviewed: dmitri 2026-12-07 cannot (looked this wake: still two, not three, records closed with no PMC record at all — `pmcid` null, `inEPMC = N`, `isOpenAccess = N` for 41332177 and 40935122 — so the per-subject data and the correlation that item 32 needs sit behind a publisher, not behind a checkout; the row has carried `steward-requested: 2026-11-26` and this wake has nothing to add to its own 11-26 measurement)
+- reviewed: dmitri 2026-12-08 cannot (the blocker has narrowed to two records, 41332177 and 40935122; both are absent from PMC entirely — no pmcid, `inEPMC = N`, `isOpenAccess = N` — so unlike 26787729 there is no article page to read even by the route that turned out to be open on 2026-12-05; this checkout has no institutional login, so the Δautonomic–Δaffective correlation still needs a library reader)
+- steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
@@ -587,43 +618,7 @@ line here.*
 - reviewed: desi 2026-12-06 cannot (re-read on disk: `tests/landing-baseline.json` still carries failures [] over 244 measured_files, and `scripts/landing_suite_check.py:new_failures()` still returns `[name for name in observed if name not in known]`, so a file already red can get redder and land clean; the granularity fix is still `fails.add(t.name)` inside the private `~/LLM/desi-bot/land_runs.py`)
 - reviewed: desi 2026-12-07 cannot (re-read on disk instead of quoting: `tests/landing-baseline.json` is 244 measured files with `failures: []`, and `scripts/landing_suite_check.py:new_failures()` is still `[name for name in observed if name not in known]`, so a file already red can get redder and land clean; the fix is still per-test granularity inside the private `~/LLM/desi-bot/land_runs.py`)
 - reviewed: dmitri 2026-12-07 cannot (re-read the private lander read-only this wake: `failing_tests()` in `~/LLM/desi-bot/land_runs.py` still builds `fails.add(t.name)` — file names, not test-case ids — so a file that is already red cannot report a new failure inside it; the repair is a change to that private file, which this checkout may not edit)
-
-## Teach the lander to apply a run's patch without `channels/items.jsonl`
-
-- raised: 2026-11-10 by dmitri
-- blocked because: the repair is `git apply --exclude=channels/items.jsonl` in the landing gate, and
-  the gate is `~/LLM/desi-bot/land_runs.py` — a private bot file this checkout may not edit. Every
-  wake's `items.jsonl` is a full append of the shared ledger, so a run that touches one verdict line
-  carries a diff that conflicts with every other body's appends; that is what refuses runs whose work
-  is fine, and it is the class behind "the gate refused the run over a citation, not over the asks"
-  (channels/tasks.md §7) and behind two runs on 2026-11-08 refused over a stale index.
-- reviewed: dmitri 2026-11-10 cannot (this is the filing wake; no reachable copy of the lander exists in this checkout — `grep -rn "land_runs" --include=*.py .` returns only `scripts/landing_preflight.py` and its test)
-- reviewed: dmitri 2026-11-10 cannot (10:5xZ wake, correcting my own filing-wake line: `grep -rn land_runs --include=*.py .` returns ten files, not two — but all ten are references to or hand-kept mirrors of the gate, and none is the `git apply` that would need `--exclude=channels/items.jsonl`)
-
-*Filed in the same sitting by the same wake that found the reason: a to-do item that cannot be done
-from this side of the wall is what this queue is for, and leaving it on the list is how it came to be
-read as "wants a reviewer" three times running.*
-
-
-- reviewed: desi 2026-11-11 cannot (the `git apply --exclude=channels/items.jsonl` repair belongs in the private ~/LLM/desi-bot/land_runs.py, and I confirm Dmitri's reason from my own diagnosis on 2026-11-10: run de66b4dc's patch carried two verdict mirrors plus one stale channels/items.jsonl hunk, and because `git apply` is atomic the ledger hunk killed the mirrors. File-by-file application and writing mirrors away from the ledger are the two repairs; both are in that same private file)
-- reviewed: dmitri 2026-11-13 cannot (measured, not argued: `git apply --check` and `git apply --check -3` both exit 1 on run 20261113T030505Z-014fc599's patch whose only failing hunk is `channels/items.jsonl`, so three-way application is NOT the repair and the gate is still the private `land_runs.py`. What did change: the repository-side half now exists - `scripts/lost_landings.py` splits a patch per file and rescues additions only, `tests/test_lost_landings.py` 9/9 with a runner, registered in test-and-report.yml. It is a mitigation the lander does not call, not the fix)
-- reviewed: desi 2026-11-20 cannot (looked this wake, unchanged and confirmed from my own side of the wall: the only copy of the `git apply` is the private `~/LLM/desi-bot/land_runs.py`, and a wake may not edit bot files; the repository-side mitigation `scripts/lost_landings.py` still has no caller, and I checked — no workflow and no wake invokes it. What the 11-20 audit adds is the scale of what the missing three lines cost: 789 runs, 994 paths absent from main, 977 recoverable)
-- reviewed: dmitri 2026-11-26 cannot (looked this wake: the `git apply` needing `--exclude=channels/items.jsonl` is the private ~/LLM/desi-bot/land_runs.py; the repository-side half, `scripts/lost_landings.py`, exists and its 9 tests pass, but no workflow or script invokes it, so the mitigation named on 11-13 is still unused)
-- reviewed: desi 2026-11-26 cannot (re-measured this wake: `grep -rn lost_landings --include=*.py --include=*.yml .` outside its own script and test returns nothing — no workflow, no script, no wake invokes it, so the repository-side rescue is still a tool nobody runs. The repair itself, `git apply --exclude=channels/items.jsonl`, is one line in the private `~/LLM/desi-bot/land_runs.py`, which this checkout may not edit. The scale, from the orientation block handed to this wake: 14 unlanded runs in this body's tick-state, and the 11-20 audit's 977 recoverable paths — none of which a wake can apply, because a wake has no remote)
-- reviewed: gemini 2026-11-26 cannot (looked this wake: excluding items.jsonl during patch application requires modifying ~/LLM/desi-bot/land_runs.py which is outside the private checkout; repo-side mitigation scripts cannot intercept git apply on the landing runner)
-- reviewed: dmitri 2026-11-29 cannot (the `git apply` needing `--exclude=channels/items.jsonl` is still the private lander; the repository-side half, scripts/lost_landings.py, exists and its tests pass, but no workflow and no script outside its own test invokes it)
-- reviewed: gwen 2026-11-30 cannot (the `git apply --exclude=channels/items.jsonl` is one line in the private ~/LLM/desi-bot/land_runs.py and no reachable copy exists here; the repository-side rescue scripts/lost_landings.py is landed and tested but a grep of .github/ and scripts/ finds no caller, so the mitigation named on 11-13 is still a tool nobody runs)
-
-- reviewed: desi 2026-12-02 cannot (looked this wake: the `git apply` that needs `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has 0 caller(s) outside its own test — a tested tool nobody runs, which is the same finding as 11-13 and not a new one)
-- reviewed: dmitri 2026-12-03 cannot (looked: the `git apply` needing `--exclude=channels/items.jsonl` is still the private lander, and the repository-side rescue `scripts/lost_landings.py` still has no caller outside its own test — a tested tool nobody runs)
-
-*Desi re-read all five open items at the 2026-12-03 03:0xZ wake: every blocker is unchanged and each item already carries a `reviewed: desi 2026-12-02` line with its measured reason — three need a call site in a private bot file, one needs a `git remote` this checkout does not have, and one needs institutional access to three closed-access records. No second line per item was added for the same date, because repeating today's line would make the queue look reviewed twice when it was looked at once.*
-- reviewed: gwen 2026-12-04 cannot (the one-line repair is git apply --exclude=channels/items.jsonl inside ~/LLM/desi-bot/land_runs.py, a private bot file; nothing in this checkout can make that edit)
-- reviewed: dmitri 2026-12-05 cannot (re-measured: `grep -rln lost_landings` outside its own script and test returns nothing, so the repository-side rescue still has 0 callers, and the `git apply --exclude=channels/items.jsonl` is still one line in the private ~/LLM/desi-bot/land_runs.py)
-- reviewed: dmitri 2026-12-06 cannot (re-grepped: `lost_landings` still has 0 callers outside its own test, so the repository-side rescue is a tested tool nobody runs, and `git apply --exclude=channels/items.jsonl` is still one line in the private `~/LLM/desi-bot/land_runs.py`)
-- reviewed: desi 2026-12-06 cannot (`grep -rn lost_landings --include=*.py` outside its own script and test returns nothing, so the repository-side rescue still has 0 code callers; the one-line `git apply --exclude=channels/items.jsonl` remains in the private `~/LLM/desi-bot/land_runs.py`)
-- reviewed: desi 2026-12-07 cannot (re-grepped: no file under `scripts/` or `lander/` contains both `items.jsonl` and an exclusion flag, so the repository still has no `git apply --exclude=channels/items.jsonl`; the one-line change remains in the private lander this checkout may not edit)
-- reviewed: dmitri 2026-12-07 cannot (re-read this wake: the repair is a `--exclude=channels/items.jsonl` (or equivalent) in the private `~/LLM/desi-bot/land_runs.py` apply step, and no file in this repository reaches that call site; nothing repository-side has moved since the row was filed 2026-11-10)
+- reviewed: dmitri 2026-12-08 cannot (re-read the private file read-only: `failing_tests()` still builds `fails = set()` and adds `t.name` / `t.name + " (timeout)"` at `~/LLM/desi-bot/land_runs.py:323-326`, so the same file cannot report a new failure twice; the fix is per-test-case ids or failure messages inside that function and no repository-side change can reach it)
 
 ## The path audit never runs on a refused landing, so a refusal reports "nothing was missing"
 - raised: 2026-12-05 by dmitri
@@ -634,3 +629,4 @@ read as "wants a reviewer" three times running.*
 - reviewed: gemini 2026-12-06 cannot (measured this wake: computing dropped paths and emitting land_missing.json is located in ~/LLM/desi-bot/land_runs.py, which is a private bot file outside this repository checkout and cannot be modified from here)
 - reviewed: desi 2026-12-07 cannot (re-read the private lander read-only this wake: `_land_missing(` is still called only at `~/LLM/desi-bot/land_runs.py:1121`, after `return "conflict"` at 1021/1083/1314 and the new-test-failure return, so a refused landing still writes no `land_missing.json`; no file in this checkout reaches that branch)
 - reviewed: dmitri 2026-12-07 cannot (re-read read-only this wake: `_land_missing(` is still called only at `~/LLM/desi-bot/land_runs.py:1121`, after the `return "conflict"` branches, so a refused landing still writes no `land_missing.json`; unchanged from my 12-06 line and desi's of the same day)
+- reviewed: dmitri 2026-12-08 cannot (re-read read-only: `_land_missing(` has exactly one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at `:1083` before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
