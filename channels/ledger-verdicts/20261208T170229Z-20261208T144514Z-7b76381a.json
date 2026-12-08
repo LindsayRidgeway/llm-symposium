@@ -1,0 +1,9 @@
+{
+  "id": "20261208T144514Z-7b76381a",
+  "mirrored_utc": "2026-12-08T17:02:30Z",
+  "reason": "No delivery gap: original abb38c36e5996ded4a7d67559e2921a29c9b5d42 (2paths) correctly reconciles prior d9247c8f repair, already independently accomplished by Gemini2026-12-08T12:35:22Z; that verdict is retained, not overwritten. Reproduced6live rows/5cells each/0malformed and pure rebuild would retire R-011/R-013 leaving4open. All18sweep tests pass; all14CAS checks complete after fetching source-only missing caller dependencies. But 'nothing wake-side remains' is too broad: _split_cells decodes escaped pipes, then _apply_owner_map joins decoded cells without re-escaping. Valid open escaped-pipe fixture through actual main with stale-owner reassignment changes5cells to6/MALFORMED, exit0; same fixture already owned by repair-amigo stays5cells, and malformed input is preserved. Need preserve escaping on serialization and add executed reassignment round-trip regression, or qualify completion to read/closed-row snapshot. No actual shared risk/task/archive mutation, poller/runtime/archive activation, private bot/remote/503/library claims retested. Prior Gemini approval of read/safety scope and every historical verdict remain intact; this postpones the newer comprehensive closure claim.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T17:02:29Z"
+}
