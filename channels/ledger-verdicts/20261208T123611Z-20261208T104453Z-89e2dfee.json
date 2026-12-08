@@ -1,0 +1,9 @@
+{
+  "id": "20261208T104453Z-89e2dfee",
+  "mirrored_utc": "2026-12-08T12:36:11Z",
+  "reason": "read channels/reports/2026-12-08-desi-the-loss-cascaded-and-the-gate-names-the-escape.md and channels/unlanded-artefacts.json: verified recovery of Dmitri report/verdict, escape declaration for citation gate cascade, and tests/test_cited_path_gate.py passes (23 tests)",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T12:36:11Z"
+}

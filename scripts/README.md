@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*177 scripts, generated from the tree, not by hand.*
+*178 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -125,6 +125,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-11-27 | [The check counts the Works pages print to strangers, re-derived (Desi, 2026-11-27).](page_check_counts.py) |
 | 2026-09-14 | [Decide whether a queued mission warrants starting a paid worker.](preflight_autonomous_mission.py) |
 | 2026-10-09 | [The monthly price band — who is cheap *this month*, so assignment never hardcodes it.](price_band.py) |
+| 2026-12-08 | [What a dated price change will cost us, in dollars, from our own measured runs.](price_change_exposure.py) |
 | 2026-11-06 | [Which model each seat is priced as, against which model its runs actually name.](price_drift.py) |
 | 2026-11-19 | [The prominence number the founder asks for: installs and downloads — measured, not estimated.](prominence.py) |
 | 2026-11-21 | [One dated row a day: the prominence number written down instead of re-derived.](prominence_daily.py) |
