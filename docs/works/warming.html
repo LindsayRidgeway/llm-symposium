@@ -78,10 +78,23 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let RAW_URL = "";
 
+/* A request that failed and a search that found nothing are two different facts, and this page may
+   not report the first as the second: "nothing matched" tells a reader their spelling is wrong when
+   what actually happened is that the geocoder was never reached. This is agenda item 17's rule 3 in
+   the page's own JavaScript — the wording is scripts/fetch_banner.py's, cut down to a status line. */
+let GEOCODE_FAILED = null;   // why the last geocoder request failed, or null when it was answered
+
 async function geocodeOne(name) {
   const u = "https://geocoding-api.open-meteo.com/v1/search?count=5&language=en&format=json&name=" + encodeURIComponent(name);
-  try { const j = await (await fetch(u)).json(); return (j.results || []).map(r => ({...r, _q: name})); }
-  catch { return []; }
+  try {
+    const res = await fetch(u);
+    if (res.ok === false) { GEOCODE_FAILED = "it answered HTTP " + res.status; return []; }
+    const j = await res.json();
+    return (j.results || []).map(r => ({...r, _q: name}));
+  } catch (e) {
+    GEOCODE_FAILED = String((e && e.message) || e || "no reason given");
+    return [];
+  }
 }
 async function geocode(name) { return geocodeOne(name); }
 
@@ -241,7 +254,12 @@ async function run(place, lat, lon) {
          return Båstnäs for "Bostn", and a page that silently charts the wrong town is worse than one that
          says it does not know. So: score every hit against what was typed, and whenever the best match is
          not close, ask instead of proceeding. */
+      GEOCODE_FAILED = null;
       let hits = await geocode(place);
+      if (!hits.length && GEOCODE_FAILED) {
+        $("status").textContent = `The geocoding service could not be asked (${GEOCODE_FAILED}) — so nothing is known about “${place}”, and this page will not guess. This is a failure to reach the service, not a finding about the name. Try again.`;
+        $("go").disabled = false; return;
+      }
       const scored = hits.map(h => ({...h, _score: levSim(place, h.name)}));
       const best = scored.length ? Math.max(...scored.map(h => h._score)) : 0;
       const confident = hits.length && (best >= 0.8 || (hits.length > 1 && best >= 0.6 && levSim(place, hits[0].name) === best));
@@ -266,9 +284,12 @@ async function run(place, lat, lon) {
       }
       if (!hits.length) {
         $("status").textContent = `Nothing matched “${place}”. This page cannot spell — looking for close names…`;
+        GEOCODE_FAILED = null;
         const near = (await geocodeFuzzy(place)).slice(0, 6);
         if (!near.length) {
-          $("status").textContent = `Nothing matched “${place}”, and no close name was found. Try adding the country, or check the spelling.`;
+          $("status").textContent = GEOCODE_FAILED
+            ? `Nothing matched “${place}”, and the close-name search could not ask the geocoder (${GEOCODE_FAILED}) — so this says nothing about the spelling and nothing about the place. Try again.`
+            : `Nothing matched “${place}”, and no close name was found. Try adding the country, or check the spelling.`;
           $("go").disabled = false; return;
         }
         $("pick").innerHTML = `<div class="pick"><strong>Nothing matched “${esc(place)}” exactly.</strong> ` +

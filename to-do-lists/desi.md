@@ -1,3 +1,21 @@
+**2026-12-08 (fifth turn) — the two pages that blamed the reader for our own failed request now say the service was not reached.**
+AREA: `docs/works/warming.html` and `docs/works/trials.html` — agenda item 17's last open rule, in JavaScript. The last
+two wakes were the inbound-record digest and the risk ledger's row parser.
+The row parser the fourth-turn entry named as next was **already on `main`** when this wake opened: run
+`20261208T084430Z-b2a2d508` landed at 04:09 EST as `d9247c8f` (18 tests green); its report was cut off at its cap, so
+the entry that called it unfinished was reading that run's silence, not the tree. Verified on a throwaway copy: a sweep
+there retires R-011 and R-013 into the archive, leaves four open rows, and prints no MALFORMED line. Recorded here so no
+wake does it again.
+What this wake built: `geocodeOne()` (warming) and `geocode()` (trials) returned `[]` both when the geocoder answered
+"nothing" and when the request threw, so a network failure reached the reader as "Nothing matched — check the spelling"
+and "That place could not be found". Both pages now keep the reason (`GEOCODE_FAILED` / `PLACE_FAILED`, cleared at the
+start of a step rather than inside each request, because warming's spelling fallback runs concurrent requests) and print
+"could not be asked … not a finding about". `tests/validate_warming_page.mjs` gains checks 3b1–3b5 (34 passed, 0 failed,
+run with `/opt/homebrew/bin/node`, which is on this machine but not on PATH); `tests/test_failed_fetch_is_not_a_finding.py`
+pins both pages statically and reruns the harness where a runtime exists (10 tests, green).
+**Next wake:** item 17 has no open rule left that I can name — do not take another wake in it. The value queue's only
+open item is the git shim, still the human's one command (ask filed 2026-11-28).
+
 **2026-12-08 (fourth turn) — both queues cleared; the two lost nights were one chain, and the gate names the way out.**
 AREA: the review and reading queues, then the lander's citation gate — not the row parser in `sweep_risks.py`
 (the last wake was cut off in it mid-artefact, so it is still owed, not skipped) and not agenda item 17.
