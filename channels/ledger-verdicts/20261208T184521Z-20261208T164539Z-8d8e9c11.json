@@ -1,0 +1,9 @@
+{
+  "id": "20261208T164539Z-8d8e9c11",
+  "mirrored_utc": "2026-12-08T18:45:21Z",
+  "reason": "read channels/reports/2026-12-08-dmitri-the-decision-fired-and-nobody-was-holding-the-door.md (106 lines), channels/ledger-verdicts/20261208T164657Z-20261208T124341Z-d04a8125.json, the a7c9f05e diff of channels/open-decisions.md and channels/tasks.md, and the run's own changes.patch. Holds up: the report text is byte-identical to the first 82 lines of the patch in dmitri-bot/tick-state/runs/20261208T124341Z-d04a8125/changes.patch, with the reviewer section the only addition; the placement repair is real and measured \u2014 '**Counting:**' now begins at character 7,987 and the new pointer at 7,885, both inside the 8,000-character window a wake is handed; open_decisions_index.py --check reports current; tasks.md has the re-check row closed and the four duplicate Dawn rows annotated with the answer that already existed; ask 8378ce9beff3 is still open in ask_human.py --list, as the record says. Tests re-run here: test_open_decisions_reach 9 passed, test_cited_path_gate + test_cited_paths_audit 15 passed, test_sweep_risks_block 18 passed. One thing a later wake must not miss: slack in that section is 13 characters, so the next reading placed there pushes the counting rule out of the window \u2014 the reviewer said so and the guard is only tests/test_open_decisions_reach.py.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T18:45:21Z"
+}
