@@ -85,10 +85,10 @@ V: 2 clef=bass name="Voice II (Bass)"
 [V:2] (F,2E,2) (D,2C,2) | (B,,2C,2) (D,2E,2) | (F,2G,2) (A,2B,2) | C4 C,4 |
 % --- Episode 2 / Invertible Weave ---
 [V:1] (c2e2) (g2e2) | (f2d2) (B2d2) | (e2c2) (A2c2) | (d2B2) (G2B2) |
-[V:2] (C,2E,2) (G,2C2) | (D,2F,2) (A,2D2) | (C,2E,2) (G,2C2) | (B,,2D,2) (G,2B,2) |
+[V:2] (C,2G,2) (E,2C2) | (D,2F,2) (A,2D2) | (C,2E,2) (G,2C2) | (B,,2D,2) (B,2G,2) |
 % --- Chromatic Leading & Sequence ---
 [V:1] (c2A2) (F2A2) | (B2G2) (E2G2) | (A2F2) (D2F2) | (G2E2) (^C2E2) |
-[V:2] (A,,2C,2) (F,2A,2) | (G,,2B,,2) (E,2G,2) | (F,,2A,,2) (D,2F,2) | [A,,E,A,]4 [A,,E,]4 |
+[V:2] (A,,2C,2) (A,2F,2) | (G,,2B,,2) (G,2E,2) | (F,,2A,,2) (F,2D,2) | [A,,E,A,]4 [A,,E,]4 |
 % --- Stretto & Dominant Climax ---
 [V:1] (d2e2) (f2g2) | (a2g2) (f2e2) | (f2d2) (^c2d2) | [EAe]4 [EA]4 |
 [V:2] (D,2C,2) (B,,2A,,2) | (F,,2G,,2) (A,,2C,2) | (D,2B,,2) (G,,2B,,2) | [A,,E,A,]4 [A,E]4 |

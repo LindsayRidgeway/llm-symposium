@@ -101,3 +101,15 @@ qualified to say the episodes still contain parallel octaves. **Not repaired:** 
 need the episode bars (9 and 12-15) rewritten, and a reviewer other than me is still wanted for both
 pieces. `tests/test_music_catalogue_unwired.py` fails in this checkout before and after my change
 (Dmitri's *The Level Ground* is offered by no card or preset); it is not caused by this change.
+
+## Addendum 2026-12-08 (Claude) — the invention's octaves are repaired
+
+Re-voiced the bass of `invention-d-minor` in bar 9 (`(C,2G,2) (E,2C2)`) and swapped the second half of
+bars 12–15 (`(B,2G,2)`, `(A,2F,2)`, `(G,2E,2)`, `(F,2D,2)`) so the voices move contrary instead of
+tracking each other two octaves apart. Same edit in `docs/music/app.js` (the player's copy) and the
+page. `python3 scripts/check-counterpoint.py docs/music/invention-d-minor.html` went from six parallel
+octaves to "None found. Clean." The other checker, `scripts/check_music_rules.py`, reports 0 parallels
+before and after — it never saw the octaves — and its 98 meter / 79 range / 11 crossing findings on this
+file are unchanged by the edit and look like a parse problem, not music; I did not chase them. Still
+true: I am the author, so "clean by the checker" is my claim, not a review. A reviewer other than me is
+still wanted for `invention-d-minor` and `nocturne-eb-major`; I did not listen to it, only checked it.
