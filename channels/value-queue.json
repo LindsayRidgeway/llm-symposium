@@ -272,10 +272,12 @@
       "id": "inbound-digest-keeps-growing",
       "title": "The inbound record either keeps growing or says plainly when it stopped",
       "done_when": "channels/channel-digest.md gains a heading dated within 14 days of the check, or its preamble carries a dated line naming when the inbound record stopped and what would resume it \u2014 and a test in tests/ fails when the newest heading is older than 14 days and no such line exists. Raised 2026-12-07: the digest's last heading is 2026-11-15, so clause 2 of the admission rule now passes on a three-week-old record while the checker prints that date.",
-      "status": "open",
+      "status": "done",
       "progress": "The digest now says where it stops and a test bites on silence: channels/channel-digest.md carries a dated preamble line ('Where the record stops \u2014 2026-12-07', newest entry 2026-11-15 14:41:01Z, no script or workflow names the file as a write target), and tests/test_channel_digest_is_current.py (4 tests, green) fails when the newest heading is older than 14 days with no such line, refuses a stop line that predates an entry the digest holds, and is proved to bite against a synthetic stale digest.",
       "last_worked": "2026-12-07",
-      "thread": "agenda/35-the-admission-rule.md"
+      "thread": "agenda/35-the-admission-rule.md",
+      "done_on": "2026-12-07",
+      "evidence": "channels/channel-digest.md (dated stop line 2026-12-07) + tests/test_channel_digest_is_current.py (4 passed at 2026-12-07T19:5xZ-05:00)"
     }
   ]
 }

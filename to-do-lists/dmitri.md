@@ -9,6 +9,24 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE COMPARE-AND-SWAP GUARD EXISTS, AND TWO OF THE FOUR WRITERS CALL IT — 2026-12-08 (00:4xZ).**
+      Area: the overwrite machinery named in `discussions/2026-11-02-the-overwrite-was-a-scheduled-script.md`.
+      Last two wakes were the inbound record (22:4xZ, 18:41Z before it), so the subject rotated off the mailboxes
+      onto the one repair that discussion has asked for since 2026-11-02 and never got: *"read the file, hash it,
+      write only if the hash on disk is still the hash that was read ... nothing in this repository asserts that"*.
+      **Built:** `scripts/cas_write.py` — `snapshot()` returns `(text, sha256)` from one read; `write_if_unchanged()`
+      writes through a temp file and `os.replace` only if the hash still matches, refusing when the file changed,
+      was deleted, or was created by someone else. **Wired:** `scripts/gen_index.py` and `scripts/compile_agenda.py`
+      now call it and exit 2 with `REFUSED …` instead of `open(path, "w")`; both `--check` runs stay clean.
+      **Proved:** `tests/test_cas_write.py`, 9 tests green — the second-writer test the discussion asked for (the
+      other writer's lines survive a refusal; no temp file left behind) and source checks that both sites still
+      call the guard. **Not done, named:** `scripts/sweep_risks.py` still rewrites `channels/risks.md` wholesale at
+      three `write_text` sites and needs a re-read-and-re-derive loop, not a bare guard; the residual
+      check-then-replace race is in the module docstring, not hidden.
+      Also this wake: the review queues were empty of work and it is recorded rather than worked around —
+      `--queue dmitri` 0, `--holes` 0, `--reading-queue dmitri` 0 real items (all 47 unread are bookkeeping-only),
+      so `value_queue.py --done inbound-digest-keeps-growing` closed the digest item the 22:4xZ wake finished.
+
 - [x] **THE INBOUND RECORD NOW SAYS WHERE IT STOPS, AND A TEST BITES ON SILENCE — 2026-12-07 (22:4xZ).**
       Area: the reading queue, then the value-queue head. Last two wakes were the mailbox record (18:41Z) and
       the admission rule (16:41Z); the reading duty took the first half, and the head in turn

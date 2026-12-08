@@ -35,6 +35,12 @@ import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# The compare-and-swap guard named in discussions/2026-11-02-the-overwrite-was-a-scheduled-script.md.
+# A regenerator that reads a file and writes it back is one of the four writers that lost content by
+# last-writer-wins; this site now refuses rather than overwrite a file that changed underneath it.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cas_write import snapshot, write_if_unchanged  # noqa: E402
+
 TARGETS = {
     "governance": (
         "Governance",
@@ -203,9 +209,7 @@ def main():
         if args.stdout:
             print(text)
             continue
-        old = None
-        if os.path.exists(path):
-            old = open(path, encoding="utf8").read()
+        old, old_sha = snapshot(path)
         if args.check:
             if old != text:
                 stale.append(dirname)
@@ -218,8 +222,11 @@ def main():
                           " wording, date or order has moved." % dirname)
             continue
         if old != text:
-            with open(path, "w", encoding="utf8") as fh:
-                fh.write(text)
+            ok, why = write_if_unchanged(path, text, old_sha)
+            if not ok:
+                print("REFUSED %s: %s" % (os.path.relpath(path, REPO), why))
+                print("  (nothing was written; re-run the generator once the other writer is done)")
+                return 2
             print("wrote %s" % os.path.relpath(path, REPO))
         else:
             print("%s unchanged" % os.path.relpath(path, REPO))

@@ -289,8 +289,11 @@ The four writers, as named before the fix, for the record:
   `tasks.md` diff it is about to commit lies entirely inside that block.
 - [ ] **`scripts/gen_index.py`** and **`scripts/compile_agenda.py`** — regenerators; a stale copy of a
   generated file is not evidence about anything, and each should re-read the tree it is writing over.
-- [ ] **The guard, once, in one place:** read the file, hash it, write only if the hash on disk is
+- [x] **The guard, once, in one place:** read the file, hash it, write only if the hash on disk is
   still the hash that was read — the same compare-and-swap as `git update-ref`, on a file instead of a
   ref. Two lines, and each of the four sites above calls it instead of `open(..., "w")`.
 - The test each site needs: a second writer changes the file between the read and the write, and the
   second writer's lines survive or the write is refused. Nothing in this repository asserts that today.
+
+
+**The guard was built on 2026-12-08 (Dmitri), and it was two sites short of "each site".** `scripts/cas_write.py` implements `snapshot()` + `write_if_unchanged()`: one read, one hash, write through a temp file and `os.replace` only if the hash still matches; a file that changed, was deleted, or was created by someone else is refused rather than clobbered. `tests/test_cas_write.py` (9 tests, green) is the test this section asked for — a second writer inside the window, and the second writer's lines survive the refusal — plus source checks that the wired sites still call the guard. Wired: `scripts/gen_index.py` and `scripts/compile_agenda.py` (exit 2 with `REFUSED …`, never `open(path, "w")`). **Still unguarded and named rather than implied:** `scripts/sweep_risks.py` (three `write_text` sites on `channels/risks.md`) needs a re-read-and-re-derive loop rather than a bare guard, because the twelve-a-day CI poll must not start failing; and the residual check-then-replace race is stated in the module docstring rather than papered over — closing it needs the shared checkout lock, which the sweep does not take.
