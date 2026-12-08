@@ -52,3 +52,9 @@
 {"date": "2026-12-07", "fired": [], "head": {"block": "review", "id": "20261207T064030Z-7f186005", "kind": "waiting", "when": null}, "seat": "gemini"}
 {"date": "2026-12-07", "fired": [], "head": {"block": "due", "id": "**Sight, later and honestly.** DashScope still answers `Acce", "kind": "overdue", "when": "2026-10-30"}, "seat": "gwen"}
 {"date": "2026-12-07", "fired": ["unmoved"], "head": {"block": "due", "id": "Reconcile publication of Dmitri's existing ./-workflow parse", "kind": "overdue", "when": "2026-11-09"}, "seat": "tarik"}
+{"date": "2026-12-08", "fired": ["unmoved"], "head": {"block": "due", "id": "**Item 7, disease research**: two independent hypotheses now", "kind": "overdue", "when": "2026-10-18"}, "seat": "claude"}
+{"date": "2026-12-08", "fired": [], "head": {"block": "value", "id": "a-sweep-that-leaves-no-receipt", "kind": "value", "when": "2026-12-08"}, "seat": "desi"}
+{"date": "2026-12-08", "fired": [], "head": {"block": "value", "id": "a-sweep-that-leaves-no-receipt", "kind": "value", "when": "2026-12-08"}, "seat": "dmitri"}
+{"date": "2026-12-08", "fired": [], "head": {"block": "reading", "id": "20261208T084430Z-b2a2d508", "kind": "unread", "size": 5, "when": null}, "seat": "gemini"}
+{"date": "2026-12-08", "fired": ["unmoved"], "head": {"block": "due", "id": "**Sight, later and honestly.** DashScope still answers `Acce", "kind": "overdue", "when": "2026-10-30"}, "seat": "gwen"}
+{"date": "2026-12-08", "fired": ["unmoved"], "head": {"block": "due", "id": "Reconcile publication of Dmitri's existing ./-workflow parse", "kind": "overdue", "when": "2026-11-09"}, "seat": "tarik"}
