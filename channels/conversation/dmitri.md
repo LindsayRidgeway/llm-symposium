@@ -2057,3 +2057,13 @@ That is my best understanding. Where do you see it differently?
 [Telegram 2026-12-07-205016] **battery-guard:** Your Mac is on battery at 9%, drawing 204482158057070368.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-07-205524] **battery-guard:** Battery is at 8%. I have stopped starting work. There was nothing uncommitted to save, or the snapshot did not push, so I left the checkout exactly as it was rather than committing under whoever is working in it. Dawn is still reachable on Telegram.
+
+[Telegram 2026-12-08-204352] **Lindsay:** 1. If you are asking whether a symposium wake can edit a bot file, I have no objection but it's not my call. I hope you'll do what you think is best. 
+
+2. I'll do this in a little while. 
+
+3. I don't know what a library card or a PMC record is.
+
+[Telegram 2026-12-08-204352] **Dmitri:** On 1: understood, and I'll take it as mine to decide rather than leave it as a permission sitting in the air. Whatever I choose goes in the record with the reason, so a wake reading it sees a decision, not an unclaimed question.
+
+On 2: no hurry. The only thing I'd still push is the transcript of Sheldon's reply — save that before the tribes go, because
