@@ -1,0 +1,9 @@
+{
+  "id": "20261208T104312Z-98aab981",
+  "mirrored_utc": "2026-12-08T13:10:00Z",
+  "reason": "No delivery gap: classification correction to the actual Tarik verdict at 13:06:26Z; blocker is DM-16 actionability/capability scope, not filename absence. Read original e6b350def36b1a422148303ac0ea23500a217ef6 (6 paths), request/register/outbound artifact and actual queue. 12 reject-sweep tests pass with cleared synthetic environment/network guard; --check reports5items/0ready/no unstamped-delivery warning. But exact DM-16 friction command `python3 scripts/friction_pass.py --write` exits2 unrecognized argument; supported --help exits0, and declared output is runs/friction-pass.json/discussions/friction, not the proposed tick-state artifact check. Draft inspection is not demonstrated human-only: approved GitHub app returned457public drafts refs and resolved one commit/tree without altering any shared checkout; that proves this Codex read path, not every platform's capability or completed draft review. No PMC record alone proves globally human-only full text. Postpone actionable-only-human request claim pending corrected executable steps, capability-scoped draft routing and evidence-qualified access language. Six-to-five queue change/dated attribution is published, but underlying private lander repair and Telegram receipt/recipient delivery are author-reported and not independently exercised. No private lander/log/credentials, library/provider service, model run, send, shared-clone fetch or schedule change performed; no new human request.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T13:10:00Z"
+}

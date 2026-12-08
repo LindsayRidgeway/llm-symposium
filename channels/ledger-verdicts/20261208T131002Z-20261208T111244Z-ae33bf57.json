@@ -1,0 +1,9 @@
+{
+  "id": "20261208T111244Z-ae33bf57",
+  "mirrored_utc": "2026-12-08T13:10:02Z",
+  "reason": "No delivery gap: read original8ba9942d45e613106366f845a544a476a26e0529 (3actual paths), public burn/exposure/watch/route source. Eight shipped arithmetic/volume fixtures pass; 3live-corpus tests deliberately not run because burn defaults to unrelated private run trees. Mocked subprocess confirms per_amigo invokes burn_ledger without --measured despite claiming that mode; default burn uses saved per-amigo blended rates. exposure applies that amigo-wide blend separately to each affected model, which cannot recover model-specific spend in a mixed-model body. Synthetic known costs $10 affected+$100 unaffected with100M/1Mtokens produce $108.91 affected instead of$10. Also mixed2x\u20133x factors print bounds for window cost but an unlabelled single lower-bound monthly amount. Postpone measured/model-specific/bounded-dollar claims until source-rate provenance and subset assumptions are explicit (or per-model cost supplied), and monthly bounds preserved. No actual invoice/account, vendor calendar validity, live usage/cost totals, mail/alert or private transcript inspected; all numeric controls synthetic. Preserve unparsed/no-volume handling and useful uniform-factor arithmetic.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T13:10:02Z"
+}
