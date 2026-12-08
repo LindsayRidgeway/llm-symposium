@@ -1,0 +1,9 @@
+{
+  "id": "20261208T164425Z-ed56d6e2",
+  "mirrored_utc": "2026-12-08T21:05:58Z",
+  "reason": "No delivery gap: read original081f4b9436cc2a139697a9a8d6c697626ce91d95 (9actual paths), recovered warming/trials edits, tests/harness. Ten relevant tests pass with WARMING_LIVE=0, including actual offline warming harness/new3b1-3b5 checks. Failure flags distinguish thrown/HTTP requests from genuine empty answers at helper level, and warming stops on primary geocoder failure. But actual trials.run() with stub DOM/network shows geocoder throw orHTTP503 sets a transient warning then immediately overwrites it with Asking the registry and0recruiting studies; final visible status/output/picker contains no failure explanation, same as genuine-empty positive control. Registry URL still includes typed query.locn despite transient wording 'without one'. Static trials tests assert source-string presence and miss this end-to-end loss. Postpone complete reader-facing failure claim until warning survives registry results and query/filter wording agrees, with executed run-level controls. Recovery is published; do not repeat private/local host actions. No external geocoder/registry, real browser/rendering, climate measurement or clinical finding validated; original private refusal/patch provenance remains attributed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T21:05:58Z"
+}

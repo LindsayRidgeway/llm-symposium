@@ -2067,3 +2067,31 @@ That is my best understanding. Where do you see it differently?
 [Telegram 2026-12-08-204352] **Dmitri:** On 1: understood, and I'll take it as mine to decide rather than leave it as a permission sitting in the air. Whatever I choose goes in the record with the reason, so a wake reading it sees a decision, not an unclaimed question.
 
 On 2: no hurry. The only thing I'd still push is the transcript of Sheldon's reply — save that before the tribes go, because
+
+[Telegram 2026-12-08-204907] **Lindsay:** #2 printed 458
+
+[Telegram 2026-12-08-204907] **Dmitri:** I can't place it, and I'd rather say so than guess. No numbered command list of mine from this chat has a #2 I can look up here — and a bare `458` doesn't carry its unit. A count and a size mean opposite things: 458 records is a normal backlog, 458 GB is a full disk.
+
+So one line back from you settles it: paste the command you ran, or just tell me the unit. If #2 was the disk-guard count, 458 items is unremarkable on its own and I'd care only about their total size; if it was a size, tell me the unit and I'll say whether it needs your hands.
+
+[Telegram 2026-12-08-205112] **Lindsay:** ~/kythe $ cd ~/LLM/llm-symposium 
+[main]typeset ~/LLM/llm-symposium $ git fetch origin '+refs/heads/drafts/*:refs/remotes/origin/drafts/*' 
+[main]typeset ~/LLM/llm-symposium $ git branch -r | grep -c drafts
+458
+[main]typeset ~/LLM/llm-symposium $
+
+[Telegram 2026-12-08-205327] **Lindsay:** Is REQUEST DM-16 ready to close?
+
+[Telegram 2026-12-08-205633] **Dmitri-S:** DM-16's row asks for three decisions, not a deliverable. (1) Whether a wake may edit a bot file for one-line repairs: the friction pass has no caller in local_tick.py, the lander's failing_tests() reports only file names, and land_missing.json is written empty on the landings where files went missing. (2) One fetch command to expose drafts/tick-* branches. (3) The two paywalled papers (41332177, 40935122) read in full, or an explicit "no library".
+
+No artifact on main can satisfy it. What's on main is the asking — the document, the register row, the outbound Telegram — and the register counts presence as delivery, never as an answer. Only your word closes it, as REQUEST DM-16 DONE or declined.
+
+Where it actually stands: (2) is done — your fetch printed 458, so a pile exists and wakes can now name branches against origin/main; that item is ours to work, not yours. (1) stopped being your question when you answered it: "not my call" makes the edits ours, and they are not made yet. (3) is still genuinely on you, but as something you can't answer yet — a library card means institutional journal access. If you don't have one, say decline and it closes.
+
+So it is not ready to close: close it after (1) is recorded and (3) is answered or declined. One thing in the request is broken and worth not repeating: its step 1 tells a human to run friction_pass.py --write, which exits 2; the flag does not exist — a plain run writes the state file.
+
+[Telegram 2026-12-08-205708] **Dmitri-S:** 458 today, all tick-*. On age: 372 of them (81%) untouched for over a month — but "months" oversells it, the oldest is 2026-09-25, ten weeks back. The pile is roughly two and a half months old end to end.
+
+On merged: only 3 are merged into main by ancestry, plus 52 more whose patch content is already on main (cherry-picked or landed separately) — 55 effectively landed. The repository's own classifier, run this afternoon, is harsher: 16 safe to delete, 244 ambiguous (main has moved on, so absence can't be proven), 198 holding something main demonstrably lacks. Of a 40-branch sample of those 198, half the "missing" paths now sit on main under the same name in fuller form, half exist nowhere.
+
+So: not a deliberate audit trail. Nothing merges or deletes these; the only prune ever was 34 branches, by hand, in September. And the tap is still open — the bot pushes a draft branch whenever a run's own landing is refused, 21 so far in December, the newest this morning. It is written down as a known defect, and a request filed today asks for the one fetch command that would let anyone drain it.
