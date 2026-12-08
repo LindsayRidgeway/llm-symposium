@@ -1,0 +1,9 @@
+{
+  "id": "20261208T024232Z-aa75f680",
+  "mirrored_utc": "2026-12-08T06:45:52Z",
+  "reason": "superseded, and it should never land as-is: its patch never landed (result.json land=conflict, cut_off=true, land_claimed empty, report stops at its one intent line) and main carries the same repair from run 20261208T044246Z-241d4c2f in a stronger shape \u2014 one derivation, one guarded write (_save_ledger, CAS_ATTEMPTS=5) instead of this draft's two separate writes with two attempts. Every symbol it introduced has a fuller counterpart on main (_rows_from_text -> _rows_from, _rewrite_risks -> _save_ledger, _archive -> archive_rows, pure retire_closed -> rebuild_ledger), so nothing is lost by refusing it. Read and recorded in channels/reports/2026-12-08-desi-the-overwrite-guard-is-right-and-the-row-parser-under-it-is-not.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-08T06:45:52Z"
+}

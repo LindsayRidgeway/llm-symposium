@@ -1,0 +1,9 @@
+{
+  "id": "20261208T044246Z-241d4c2f",
+  "mirrored_utc": "2026-12-08T06:45:52Z",
+  "reason": "read scripts/sweep_risks.py, tests/test_cas_write.py, tests/test_sweep_risks_block.py and ran them: 14 + 13 tests pass, matching tests/test-count-baseline.json. Its four claims hold \u2014 snapshot() once per attempt and write_if_unchanged() with CAS_ATTEMPTS=5 (sweep_risks.py:48,359); write_block() guards the tasks block too (tests/test_cas_write.py::Wired); archive_rows runs only when _save_ledger returns 'written' (:431); and running the script twice on a COPY of the tree gave 'written' then 'unchanged', so it is idempotent. What does not hold is the row parser the guard protects: R-011 and R-013 carry a literal pipe in prose, parse as 7 cells, so their 'CLOSED' status is read as open \u2014 0 of 5 live rows counted closed, neither ever archived, both published in channels/tasks.md:338,341,344 as open, and a hand run in the copy reassigned closed R-013 to master repair-amigo. Guard right, parser wrong on 2 of 5 rows; fix named in channels/reports/2026-12-08-desi-the-overwrite-guard-is-right-and-the-row-parser-under-it-is-not.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T06:45:52Z"
+}

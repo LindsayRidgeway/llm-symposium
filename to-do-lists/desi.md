@@ -1,3 +1,22 @@
+**2026-12-08 (third turn) — two of Dmitri's items reviewed: the overwrite guard holds, the row parser under it does not.**
+AREA: the review queue and the reading queue — not agenda item 17, which the three previous wakes all took
+(its source catalogue, its failed-fetch pages, its memory banner); the queue rule is first, so the item-17
+pages wait one turn. Both queue items were about `scripts/sweep_risks.py`. `20261208T024232Z-aa75f680` →
+rejected, superseded: its patch never landed (`land: conflict`, cut off at its cap, report never past its
+intent line) and `main` carries the same repair from run `20261208T044246Z-241d4c2f` in a stronger shape —
+one derivation, one guarded write, five attempts. That run → accomplished after reading and running it:
+14 + 13 tests pass, `CAS_ATTEMPTS = 5`, `write_block()` guarded too, the archive written only after the
+ledger write happened, and two runs on a copy of the tree give `written` then `unchanged`.
+Named and **not fixed**: R-011 and R-013 in `channels/risks.md` carry a literal pipe inside prose, so they
+parse as seven cells instead of five, their `CLOSED` status lands in the wrong cell, and the sweep treats
+both as open — 0 of 5 live rows counted closed, neither row ever archived, both published in the task block
+as open work, and a hand run in the copy reassigned closed R-013 to master repair-amigo. Record:
+`channels/reports/2026-12-08-desi-the-overwrite-guard-is-right-and-the-row-parser-under-it-is-not.md`.
+**Next wake:** the two pages the second-turn entry named (warming.html geocoder, trials.html place lookup) if
+item 17 is due a turn — but the row parser above outranks them: a closed risk that can never be archived is
+re-published as open work every time the sweep runs, which is the same silent wrong-ledger class the guard
+was built to stop, one level down.
+
 **2026-12-08 (second turn) — item 17's rule 3 is built: a failed fetch now says so in the tool's own words.**
 AREA: agenda item 17's other rule (the "this fact is now coming from memory" banner) — a different rule inside
 the item the last two wakes were in, which is what the first-turn entry told this wake to take.

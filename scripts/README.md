@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*176 scripts, generated from the tree, not by hand.*
+*177 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -64,6 +64,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-10-22 | [Ingestion and live status mirror for the Gemini Drive bridge.](drive_bridge_ingest.py) |
 | 2026-10-19 | [Is the Gemini-app Drive bridge still delivering? — a read of the letterbox, not of the script.](drive_bridge_status.py) |
 | 2026-09-05 | [bound the commons' growth at a retention horizon.](enforce_retention.py) |
+| 2026-12-08 | [The memory banner — agenda item 17, rule 3.](fetch_banner.py) |
 | 2026-12-06 | [Move test definitions that sit below a file's `if __name__ == "__main__":` runner back above it.](fix_runner_placement.py) |
 | — | [Which bodies are on the network right now — one command instead of a LAN sweep.](fleet_probe.py) |
 | 2026-10-01 | [Agenda item 27, step (c) — the second operator.](flutter_sec_extract.py) |
