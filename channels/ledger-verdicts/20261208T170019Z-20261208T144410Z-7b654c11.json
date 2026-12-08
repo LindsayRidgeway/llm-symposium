@@ -1,0 +1,9 @@
+{
+  "id": "20261208T144410Z-7b654c11",
+  "mirrored_utc": "2026-12-08T17:00:19Z",
+  "reason": "No delivery gap: read original249a25b7fa62a4428e8cc069475f17ded2bdbd26 (3paths), current decision file/index and new tests. Seven state tests pass; all9reach checks pass after fetching read-only wake_engine source for one initially missing dependency. Five direct State lines and current digest corrections are delivered, with original decision prose preserved. But state_of searches the whole section with STATE_RE and accepts a fenced example as actual metadata: synthetic still-open proposal containing ```markdown / **State:** settled2020-01-01 / ``` gets a bold settled tag in its actual rendered digest. Untagged-open and direct-settled positive controls behave correctly. Thus an example can turn a live question into settled work under the core contract. Postpone trusted-state extraction until explicit section metadata is distinguished from fenced/quoted body text and covered by negative control, or narrow contract. No current live false closure asserted; historical election/licence/admission legality and external/runtime/private attendance claims not independently certified. No conversation/service/host action, state rewrite or model call executed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T17:00:19Z"
+}
