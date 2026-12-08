@@ -1,0 +1,9 @@
+{
+  "id": "20261208T024337Z-c19338cc",
+  "mirrored_utc": "2026-12-08T05:04:20Z",
+  "reason": "Read original b45555891504ecc57046e28e20cc1bda9ee0f161 (17 actual paths) and current source/data. 20 page-count tests, 8 mutation controls, 5 loopback method/body checks and 4 host guards pass. Independently recounted 38/32/25/4; preserved September baseline exactly matches 35 drift before rows, verdict tally 29 unchanged/4 regressed/1 improved/1 changed. But executed actual page check(button) in Node with stub fetch: ClinicalTrials GET control agrees, Open Targets recorded POST/body becomes GET with no body. Its browser button cannot replay the request the new row prints; a Python Origin/ACAO response also does not prove JSON-POST preflight/browser readability. Postpone browser-integrated delivery until replay/preflight semantics and meaningful negative control are supplied or claim narrowed. No external sources, real browser/CORS, private host tests or deployment re-exercised; snapshot statuses remain attributed dated observations.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T05:04:20Z"
+}

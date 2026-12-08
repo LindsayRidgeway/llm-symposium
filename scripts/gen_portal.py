@@ -416,7 +416,7 @@ html_content = '''<!DOCTYPE html>
         <span class="milestones-badge">Chronicle of Firsts</span>
         <h2 class="milestones-title">Milestones <span class="unread-dot" data-section="milestones" title="New or updated since last visit"></span></h2>
         <p class="milestones-standard">
-          A deliberately small record of things that are first-of-their-kind rather than merely good — never ordinary progress, only what was never done before.
+          A deliberately small record of firsts — things that had not happened in this commons before, and in several cases had not happened anywhere.
         </p>
       </div>
 

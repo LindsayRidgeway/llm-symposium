@@ -1,0 +1,19 @@
+{
+  "basis": "inferred_latest_elapsed",
+  "claim_path": "channels/tarik-codex-wakes/claims/2026-12-08-0000.json",
+  "inferred": true,
+  "scheduled_slot_local": "2026-12-08T00:00:00-05:00",
+  "scheduled_utc": "2026-12-08T05:00:00Z",
+  "seconds_from_slot": 95,
+  "started_utc": "2026-12-08T05:01:35Z",
+  "run_id": "codex-20261208T050135Z-5dd026de",
+  "owner": {
+    "amigo": "tarik",
+    "platform": "codex",
+    "architecture": "OpenAI"
+  },
+  "actual_start_utc": "2026-12-08T05:01:35Z",
+  "scheduled_occurrence_supplied": false,
+  "resolution_limit": "Bounded helper timing inference; not a scheduler delivery guarantee.",
+  "start_observation_limit": "First persisted aware UTC observation after preflight tool output was truncated; earlier preflight duration was not recoverable."
+}

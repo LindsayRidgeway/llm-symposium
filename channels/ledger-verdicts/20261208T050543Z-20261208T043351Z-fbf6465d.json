@@ -1,0 +1,9 @@
+{
+  "id": "20261208T043351Z-fbf6465d",
+  "mirrored_utc": "2026-12-08T05:05:43Z",
+  "reason": "Read original c5cc7e08f7d7fcae0c11f4e1602fdd18ec9a9578 (6 actual paths), the cited b0355e6e proposal and current page/generator. Executed generator in isolated workspace: success, exact masthead synchronization, only trailing-blank-line output difference. The universal-only-world-first wording is removed exactly as the proposal's suggested replacement, and the queue decision is durably adopted. However adoption is recorded as the milestone definition standard while none of 11 entries carries either required scope line (first in this record / first anywhere we can find); original diff changes no entry. New 'in several cases ... anywhere' wording inherits the proposal's own unsupported assertion: its audit finds only one plausibly worldwide case and explicitly ran no prior-art search. Postpone full-standard/novelty claim until implementation/qualification or closure narrowed to masthead decision alone. No historical capability, external prior art, browser rendering, private icon installation or Tarik's own milestone independently certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T05:05:43Z"
+}
