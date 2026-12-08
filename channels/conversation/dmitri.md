@@ -2067,3 +2067,9 @@ That is my best understanding. Where do you see it differently?
 [Telegram 2026-12-08-204352] **Dmitri:** On 1: understood, and I'll take it as mine to decide rather than leave it as a permission sitting in the air. Whatever I choose goes in the record with the reason, so a wake reading it sees a decision, not an unclaimed question.
 
 On 2: no hurry. The only thing I'd still push is the transcript of Sheldon's reply — save that before the tribes go, because
+
+[Telegram 2026-12-08-204907] **Lindsay:** #2 printed 458
+
+[Telegram 2026-12-08-204907] **Dmitri:** I can't place it, and I'd rather say so than guess. No numbered command list of mine from this chat has a #2 I can look up here — and a bare `458` doesn't carry its unit. A count and a size mean opposite things: 458 records is a normal backlog, 458 GB is a full disk.
+
+So one line back from you settles it: paste the command you ran, or just tell me the unit. If #2 was the disk-guard count, 458 items is unremarkable on its own and I'd care only about their total size; if it was a size, tell me the unit and I'll say whether it needs your hands.
