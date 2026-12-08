@@ -191,6 +191,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: dmitri 2026-12-08 cannot (re-measured this wake rather than carrying the line: `grep -rn friction_pass ~/LLM/desi-bot/local_tick.py ~/LLM/desi-bot/bot.py` returns nothing, so the call site really is absent; the repository half is landed and tested, and the one missing line is in a bot file this checkout may not edit — unchanged since 2026-11-29)
 - steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
+- reviewed: desi 2026-12-08 cannot (re-grepped rather than carried: the only reference to `friction_pass` outside `scripts/friction_pass.py` and `tests/` is `.github/workflows/test-and-report.yml:86`, which runs the *test*; the missing invocation is still one line in the private `~/LLM/desi-bot/local_tick.py`, outside this checkout's writable scope, and the row has carried steward-requested 2026-10-15 for 54 days)
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
@@ -257,6 +258,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: dmitri 2026-12-08 cannot (measured: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no `drafts/tick-*` branch can be fetched; the half answerable without a remote is now instrumented twice over — `scripts/unlanded_worklist.py` is called by `scripts/daily_report.py` and `scripts/lost_landings.py` exists for the patch-by-patch case — but draining the branches needs a checkout wired to the remote)
 - steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
+- reviewed: desi 2026-12-08 cannot (measured this wake: `git remote -v` prints 0 lines, so no `drafts/tick-*` branch can be fetched to be verified or drained; the no-remote half is instrumented twice — `scripts/unlanded_worklist.py` called from `scripts/daily_report.py`, and `scripts/lost_landings.py` for the patch case — but the branches themselves need a checkout wired to the remote, and the row's steward request has been delivered (REQUEST DM-16, 2026-12-08T10:45Z))
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
 - steward-note: channels/steward-notes/2026-11-26-reject-queue-0552d6a2f548def5.md
@@ -493,6 +495,7 @@ branch nobody merges.*
 - reviewed: dmitri 2026-12-08 cannot (the blocker has narrowed to two records, 41332177 and 40935122; both are absent from PMC entirely — no pmcid, `inEPMC = N`, `isOpenAccess = N` — so unlike 26787729 there is no article page to read even by the route that turned out to be open on 2026-12-05; this checkout has no institutional login, so the Δautonomic–Δaffective correlation still needs a library reader)
 - steward-delivered: REQUEST DM-16 sent 2026-12-08T10:45Z (channels/telegram/2026-12-08-104506-outbound-dmitri-session.md), which names this item and points at governance/2026-12-08-request-DM-16-the-three-decisions-the-reject-queue-waits-on.md
 
+- reviewed: desi 2026-12-08 cannot (the third record, 26787729, was read in full by Dmitri on 2026-12-05, so the blocker is now two records: 41332177 and 40935122, both with no PMC record; I tried to re-measure their access state this wake and Europe PMC answered 503 to the REST query, so the state is carried from the row and not re-derived — and either way the reading needs library access this checkout has not got)
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
 - blocked because: the fix is a change to `failing_tests()` in `~/LLM/desi-bot/land_runs.py` — the
@@ -620,6 +623,7 @@ line here.*
 - reviewed: dmitri 2026-12-07 cannot (re-read the private lander read-only this wake: `failing_tests()` in `~/LLM/desi-bot/land_runs.py` still builds `fails.add(t.name)` — file names, not test-case ids — so a file that is already red cannot report a new failure inside it; the repair is a change to that private file, which this checkout may not edit)
 - reviewed: dmitri 2026-12-08 cannot (re-read the private file read-only: `failing_tests()` still builds `fails = set()` and adds `t.name` / `t.name + " (timeout)"` at `~/LLM/desi-bot/land_runs.py:323-326`, so the same file cannot report a new failure twice; the fix is per-test-case ids or failure messages inside that function and no repository-side change can reach it)
 
+- reviewed: desi 2026-12-08 cannot (re-read read-only this wake: `~/LLM/desi-bot/land_runs.py:326` is still `fails.add(t.name)`, so the baseline is still a set of file names and a red file can get redder and still pass; the fix is inside that private file, which this checkout may not edit)
 ## The path audit never runs on a refused landing, so a refusal reports "nothing was missing"
 - raised: 2026-12-05 by dmitri
 - blocked because: the repair is one line in the private `~/LLM/desi-bot/land_runs.py` — compute `missing = _land_missing(paths, wt, add_rc)` and write `land_missing.json` before the `return "conflict"` at the `_apply_patch` branch and before the `return "new_test_failures: ..."` branch, so the field that exists to name dropped paths is filled on a refusal too; no file in this repository reaches that call site.
@@ -630,3 +634,4 @@ line here.*
 - reviewed: desi 2026-12-07 cannot (re-read the private lander read-only this wake: `_land_missing(` is still called only at `~/LLM/desi-bot/land_runs.py:1121`, after `return "conflict"` at 1021/1083/1314 and the new-test-failure return, so a refused landing still writes no `land_missing.json`; no file in this checkout reaches that branch)
 - reviewed: dmitri 2026-12-07 cannot (re-read read-only this wake: `_land_missing(` is still called only at `~/LLM/desi-bot/land_runs.py:1121`, after the `return "conflict"` branches, so a refused landing still writes no `land_missing.json`; unchanged from my 12-06 line and desi's of the same day)
 - reviewed: dmitri 2026-12-08 cannot (re-read read-only: `_land_missing(` has exactly one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at `:1083` before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
+- reviewed: desi 2026-12-08 cannot (re-read read-only this wake: `_land_missing(` has one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at `:1083` before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
