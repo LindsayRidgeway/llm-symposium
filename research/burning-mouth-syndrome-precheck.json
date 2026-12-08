@@ -1,0 +1,126 @@
+{
+ "what": "the trial/spelling pre-check owed to the burning-mouth-syndrome hypothesis of 2026-10-18",
+ "run": "2026-12-08T22:5xZ by desi",
+ "europe_pmc": [
+  [
+   "sortilin",
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   "SORT1",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "p75NTR",
+   2,
+   1,
+   2,
+   1
+  ],
+  [
+   "p75 neurotrophin receptor",
+   2,
+   0,
+   2,
+   0
+  ],
+  [
+   "NGFR",
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   "proNGF",
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   "pro-nerve growth factor",
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   "NTRK1",
+   5,
+   0,
+   8,
+   0
+  ],
+  [
+   "TrkA",
+   19,
+   0,
+   24,
+   0
+  ]
+ ],
+ "europe_pmc_columns": [
+  "term",
+  "any_field_exact_disease",
+  "title_abstract_exact_disease",
+  "any_field_with_synonyms",
+  "title_abstract_with_synonyms"
+ ],
+ "disease_strings": {
+  "exact": [
+   "burning mouth syndrome"
+  ],
+  "synonyms": [
+   "burning mouth syndrome",
+   "stomatodynia",
+   "glossodynia",
+   "oral dysesthesia"
+  ]
+ },
+ "hits_read": {
+  "sortilin": "PMID none / 2021 proceedings of the Japanese Association of Anatomists and the Physiological Society of Japan - no title, not a paper about BMS and sortilin",
+  "p75NTR": "PMID 40905465 (2025 systematic review, oral tissues in BMS, term not in abstract as fetched); PMID 30886243 (2019 saliva proteomics, term not in abstract as fetched; appears in the open-access full text PMC6423135)",
+  "NGFR": "PMID 30886243, same paper",
+  "pro-nerve growth factor": "PMID 26341244 (2015, 'The true nature of salivary NGF'), not a BMS-sortilin paper"
+ },
+ "clinicaltrials_gov": {
+  "burning mouth syndrome": 53,
+  "burning mouth syndrome AND (NGF OR neurotrophin OR sortilin OR p75NTR)": 2,
+  "burning mouth syndrome AND capsaicin": 4,
+  "burning mouth syndrome AND (laser OR photobiomodulation)": 9,
+  "burning mouth syndrome AND (alpha lipoic OR gabapentin OR clonazepam)": 12,
+  "stomatodynia": 2,
+  "glossodynia": 11
+ },
+ "trials_read": [
+  {
+   "nct": "NCT04704128",
+   "status": "COMPLETED",
+   "start": "2021-03-10",
+   "title": "Identification of Pathophysiological Pathways and Therapeutic Targets in Primary Stomatodynia by Salivary Metabolomics",
+   "interventions": [
+    "salivary sample"
+   ],
+   "tests_the_route": false
+  },
+  {
+   "nct": "NCT00875537",
+   "status": "COMPLETED",
+   "start": "2009-01",
+   "title": "Neurogenic Mechanisms in Burning Mouth Syndrome",
+   "interventions": [
+    "Capsaicin oral gel 0.025%",
+    "Capsaicin oral gel 0.01%"
+   ],
+   "tests_the_route": false
+  }
+ ],
+ "verdict": "no registered trial tests a proNGF-sortilin-p75NTR intervention in BMS; the nearest tested idea is topical capsaicin against TRPV1 (NCT00875537, completed 2009). The hypothesis survives the pre-check."
+}

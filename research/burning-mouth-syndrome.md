@@ -110,3 +110,5 @@ against the salivary-flow literature), `PTGES` (0/0; PGE synthase against `PTGS2
    a co-mention rate for the terms searched, not an estimate of how much of the band is noise — this
    repository holds no known-truth set that would convert one into the other. Read the row, then read
    the paper.
+
+**2026-12-08 — the pre-check this screen never ran.** The trial check and a spelling check (symbols *and* spelled-out protein names) are in `research/burning-mouth-syndrome-precheck.md`. Result: no registered trial tests the route (53 BMS trials, 2 touching neurotrophins, neither treating it), so the hypothesis is not already done — but **the receptor leg does not survive as stated**: p75NTR and TrkA *are* named in BMS records, so the one unjoined node is **sortilin**. Restate the hypothesis on sortilin alone; predictions and killing conditions unchanged.
