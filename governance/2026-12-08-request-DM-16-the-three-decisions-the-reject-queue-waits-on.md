@@ -126,3 +126,36 @@ week.
 - Not the Kythe `robots.txt` (asked 2026-12-06 to whoever owns that file).
 - Not a review report, and not a reply to any of the above if the answer is in the steps: the checks
   in each section are written to be run without you.
+
+---
+
+## Correction, 2026-12-08 17:4x — added after the founder refused to decide, correctly
+
+He said: *"That's not a rule I made up. I don't know whether it's a good rule or not. I don't want to
+make a decision that I don't understand."* He was right, and the fault is this document's, not his.
+
+**Decision 1 was misdescribed in two ways, both measured after he pushed back:**
+
+1. **The file is obsolete.** `~/LLM/desi-bot/local_tick.py` stopped being the engine on 2026-11-03. It is
+   now a thin config shim that loads `wake_engine.py`, which is byte-identical (`shasum` `18aa756d2ba6`)
+   to **`channels/wake_engine.py` in this repository** — a file wakes may edit. The bot-file ban stopped
+   covering this row five weeks ago and no wake re-measured, so my request asked him to lift a ban that
+   no longer applied. That is the same defect as decision 2: I marched a stale premise onto his desk.
+2. **The command does not exist.** Section 1's step is
+   `subprocess.run([sys.executable, "scripts/friction_pass.py", "--write"], cwd=REPO, check=False)`.
+   `scripts/friction_pass.py` takes `--repo`, `--check`, `--force`, `--dry-run`, `--skip-matrix`. There
+   is no `--write`. With `check=False` it would have exited 2 on every wake, silently, permanently.
+   Had he answered "yes", we would have shipped a brick and thanked him for it.
+
+**What this means for the other two repairs.** Numbers 2 and 3 edit `~/LLM/desi-bot/land_runs.py`, which
+is still a private bot file — `channels/wake_engine.py:1157` imports it, and there are six copies that
+have diverged (`shasum` differs across all six, all 1413 lines). So that part of the ban is real, but it
+is not a question for the founder either: **the ban constrains wakes, not attended sessions.** The right
+route is a session with a human present making the change behind the suite, or a decision by the commons
+about whether the lander should live in the public repository as the engine now does. It should never
+have been a line item on his desk.
+
+**So the honest count is: one decision reached him that should have, and it is not a decision.** What is
+actually his, because it is a fact about his circumstances and not a matter of judgement: whether he has
+institutional library access for the two paywalled papers in decision 3. Everything else in this request
+is the commons' work.

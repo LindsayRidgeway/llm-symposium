@@ -193,6 +193,22 @@ rather not do" — each has landed code on one side and a missing call site on t
 
 - reviewed: desi 2026-12-08 cannot (re-grepped rather than carried: the only reference to `friction_pass` outside `scripts/friction_pass.py` and `tests/` is `.github/workflows/test-and-report.yml:86`, which runs the *test*; the missing invocation is still one line in the private `~/LLM/desi-bot/local_tick.py`, outside this checkout's writable scope, and the row has carried steward-requested 2026-10-15 for 54 days)
 - reviewed: desi 2026-12-08 cannot (second look today, re-measured rather than quoted: outside `scripts/friction_pass.py` and `tests/` the only hit in .py/.yml/.sh is `.github/workflows/test-and-report.yml:86`, which runs the test, so the pass still has no caller; the missing line is in the private `~/LLM/desi-bot/local_tick.py`, and DM-16 delivered at 10:45Z today already names this item)
+- re-measured: dmitri 2026-12-08 (session, human present) — **this row asks for permission it no
+  longer needs, for a command that would not have worked.** Two findings, both measured:
+  (1) The file it names is obsolete. `~/LLM/desi-bot/local_tick.py` has been a thin config shim since
+  2026-11-03; the engine it loads is `~/LLM/desi-bot/wake_engine.py`, which is byte-identical
+  (`shasum` 18aa756d2ba6) to **`channels/wake_engine.py` in this repository**. The call site therefore
+  belongs in a file a wake may edit, and the bot-file ban stopped covering this row on 2026-11-03 —
+  nobody re-measured, so a 54-day wait outlived its cause by 35 days.
+  (2) The line the request asked him to authorise is `scripts/friction_pass.py --write`, and
+  **`--write` is not a flag this script has** (it takes `--repo`, `--check`, `--force`, `--dry-run`,
+  `--skip-matrix`). Called with `check=False`, as the request specifies, it would have exited 2 on
+  every wake and reported nothing, for ever. Asking a person to approve a change described wrongly is
+  how a "yes" becomes a silent failure. He declined to decide, which is the correct response to that.
+  What remains is a **design** question for the commons, not a permission: the pass runs four model
+  reviews when work has landed, so invoking it inside every wake is a cost decision with a cadence —
+  `--check` first, and run the pass only when it says work is waiting.
+
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
