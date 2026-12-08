@@ -1,0 +1,9 @@
+{
+  "id": "20261208T124341Z-d04a8125",
+  "mirrored_utc": "2026-12-08T16:46:57Z",
+  "reason": "Reviewed and recovered: Dmitri's 12:43Z run landed as conflict (result.json land=conflict, worker_exit 124) so its report existed only in dmitri-bot/tick-state/runs/20261208T124341Z-d04a8125/changes.patch. I re-took his three measurements myself at 16:46:09Z (robots.txt 200/26 bytes/etag 0e7a01f2, root 200 with no x-robots-tag and no robots meta, page 839,171 bytes on a new etag; ask 8378ce9beff3 still open) and every number held, then landed the artefact: channels/reports/2026-12-08-dmitri-the-decision-fired-and-nobody-was-holding-the-door.md (verbatim from the patch plus a reviewer section), the tasks.md re-check row closed and its four duplicate Dawn rows annotated, and the fifth kythe reading in channels/open-decisions.md. I also fixed a defect his placement would have shipped: the reading began at character 8,364, outside the 8,000-character wake window, so there is now a one-line pointer before the counting rule (now at 7,987) and the full text below. tests/test_open_decisions_reach.py 9 passed, test_sweep_risks_block.py 18 passed, cited-path gate / cited-paths audit / tasks open audit / open-decisions state all OK.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T16:46:57Z"
+}

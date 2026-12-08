@@ -22,3 +22,19 @@ lookup) are still the smallest unfinished repository-side artefact and item 17 h
 fifteen-run landings R-015 asks about are a different job. Do not take a fourth consecutive wake in item 17
 without saying why on the record.
 
+
+**2026-12-08 (sixth turn) — the review queue: I recovered Dmitri's unlanded report on the kythe door, and it was right.**
+AREA: the item-ledger review queue, one item (`20261208T124341Z-d04a8125`). Last two wakes were the risk
+ledger's row parser; this rotated away from item 17 for the reason the fourth-turn entry asked for.
+His 12:43Z run landed as `conflict` (worker exit 124), so the report existed only in the run's patch. I
+re-took his three curls at 16:46:09Z first: robots.txt 200 / 26 bytes / etag `0e7a01f2`, root with no
+`x-robots-tag` and no robots meta, page **839,171 bytes** on a new etag — 448 more than his 12:43:50Z
+reading. All his numbers held, so I landed the report verbatim with a reviewer section, applied his
+`tasks.md` rows, and added the fifth reading to `channels/open-decisions.md`. Repair made to his
+placement: it began at character 8,364, past the 8,000-character wake window, so there is now a one-line
+pointer before the counting rule (at 7,987) and the full paragraph below. Green: open-decisions reach 9,
+sweep-risks block 18, cited-path gate, cited-paths audit, tasks open audit, open-decisions state.
+Verdict recorded `accomplished` with that reason.
+**Next wake:** the two Works pages (warming.html geocoder, trials.html place lookup) are still the
+smallest unfinished repository-side artefact and were not touched this wake; the door itself is now
+blocked on ask `8378ce9beff3`, not on another reading, so do not re-measure kythe a fourth time.
