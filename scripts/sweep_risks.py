@@ -25,6 +25,10 @@ import datetime
 import os
 import pathlib
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cas_write import snapshot, write_if_unchanged  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CH = REPO / "channels"
@@ -159,9 +163,18 @@ def parse_risks() -> list[dict]:
     """
     if not RISKS.exists():
         return []
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
+    return _rows_from_text(RISKS.read_text(encoding="utf-8"))
+
+
+def _rows_from_text(text: str) -> list[dict]:
+    """The same parse as `parse_risks`, on bytes the caller already holds.
+
+    Separate from the file so a derivation and the write it leads to describe the same bytes: the
+    guard in `_rewrite_risks` compares the hash of the text it derived from with the hash on disk,
+    and that claim is only true if no second read happened in between.
+    """
     rows = []
-    for line in lines:
+    for line in text.splitlines(keepends=False):
         if not line.startswith("| R-"):
             continue
         cells = [c.strip() for c in line.strip("|").split("|")]
@@ -212,31 +225,15 @@ def _is_open(r: dict) -> bool:
     return "Done" not in status and "Closed" not in status
 
 
-def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
-    """Move Done/Closed rows from the live ledger into the append-only archive.
+def retire_closed(text: str) -> tuple[str, list[dict]]:
+    """Derive the live ledger with its Done/Closed rows removed.
 
-    Returns the list of ids retired this run. Idempotent: a row already in the
-    archive is not duplicated.
+    Returns `(new_text, closed_rows)`. Pure: it writes nothing, so the caller can hold the text it
+    derived from and that text's hash together, which is what the compare-and-swap needs. Archiving
+    is `_archive`, and it runs only once the write has actually happened.
     """
-    retired = []
-    if not RISKS.exists():
-        return retired
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
-    # What's already archived, keyed by (id, need) so we never duplicate — but
-    # also never silently drop. Keying on id alone loses a closed row whose id
-    # was recycled: on 2026-09-25 the live R-006 ("actuator diff-path parser
-    # fails open on quoted paths") collided with an archived R-006 from
-    # 2026-09-05 and vanished on retire. A reused id with different content is a
-    # different risk and must be filed.
-    arch_rows = set()
-    if ARCHIVE_DIR.exists():
-        for p in ARCHIVE_DIR.glob("*.md"):
-            for line in p.read_text(encoding="utf-8").splitlines():
-                if line.startswith("| R-"):
-                    cells = [c.strip() for c in line.strip("|").split("|")]
-                    if cells:
-                        arch_rows.add((cells[0], cells[1] if len(cells) > 1 else ""))
-
+    lines = text.splitlines(keepends=False)
+    rows = _rows_from_text(text)
     header_idx = find_header(lines)
     # preamble = everything before the table header (purpose, title).
     # table_header = the header + separator lines.
@@ -253,8 +250,8 @@ def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
     # (the working-rule notes and closing line).
     trailing = [line for line in rest if not line.startswith("| R-")]
 
-    open_rows = [r for r in rows if r["id"] in open_ids]
-    closed_rows = [r for r in rows if r["id"] not in open_ids]
+    open_rows = [r for r in rows if _is_open(r)]
+    closed_rows = [r for r in rows if not _is_open(r)]
 
     # Rebuild the live ledger: preamble + table header + OPEN rows + trailing.
     # This keeps the live ledger bounded to what is actionable.
@@ -273,11 +270,31 @@ def retire_closed(rows: list[dict], open_ids: set[str]) -> list[str]:
             continue
         clean.append(line)
         prev_blank = blank
-    RISKS.write_text("\n".join(clean).rstrip("\n") + "\n", encoding="utf-8")
+    new_text = "\n".join(clean).rstrip("\n") + "\n"
+    return new_text, closed_rows
 
-    # Archive the retired rows into a per-year file. Filed, never time-discarded:
-    # the archive is the institutional memory, and is kept indefinitely but
-    # organized so old entries stay navigable (one readable file per year).
+
+def _archive(closed_rows: list[dict]) -> list[str]:
+    """Append retired rows to the per-year archive; returns the ids newly filed.
+
+    Filed, never time-discarded: the archive is the institutional memory, and is kept indefinitely but
+    organized so old entries stay navigable (one readable file per year). Idempotent: a row already in
+    the archive is not filed twice — keyed on (id, need) rather than id alone, because a recycled id
+    with different content is a different risk and must be filed.
+    """
+    retired: list[str] = []
+    # What's already archived, keyed on (id, need) so we never duplicate — but also never silently
+    # drop. Keying on id alone loses a closed row whose id was recycled: on 2026-09-25 the live R-006
+    # ("actuator diff-path parser fails open on quoted paths") collided with an archived R-006 from
+    # 2026-09-05 and vanished on retire.
+    arch_rows = set()
+    if ARCHIVE_DIR.exists():
+        for p in ARCHIVE_DIR.glob("*.md"):
+            for line in p.read_text(encoding="utf-8").splitlines():
+                if line.startswith("| R-"):
+                    cells = [c.strip() for c in line.strip("|").split("|")]
+                    if cells:
+                        arch_rows.add((cells[0], cells[1] if len(cells) > 1 else ""))
     if closed_rows:
         new_arch = [r for r in closed_rows if (r["id"], r["risk"]) not in arch_rows]
         if new_arch:
@@ -329,11 +346,40 @@ def _days_open(first: str, today: str) -> int:
         return 0
 
 
-def rewrite_owner(owner_map: dict[str, str]) -> None:
-    """Rewrite the Owner cell of the given risk ids in channels/risks.md in place."""
+def _rewrite_risks(transform, label: str) -> str:
+    """Apply `transform(text) -> new_text` to the ledger, only if nobody else changed it.
+
+    Derivation and write are separate on purpose. The first attempt reads the file, derives the new
+    text, and writes it only if the hash on disk is still the hash it read; if another writer got
+    there first, the whole derivation is re-run against the new bytes, because the alternative —
+    writing text derived from a stale read — deletes their row. That is not hypothetical: this script
+    rebuilds channels/risks.md wholesale and the channel poll runs it about twelve times a day while
+    wakes write to the same file.
+
+    A second refusal is reported rather than retried forever: the next poll, two hours later, is the
+    retry. Returns one of "written", "written after another writer changed the file", "unchanged",
+    "absent", "refused: <why>".
+    """
+    why = ""
+    for attempt in (1, 2):
+        text, sha = snapshot(str(RISKS))
+        if text is None:
+            return "absent"
+        new = transform(text)
+        if new == text:
+            return "unchanged"
+        ok, why = write_if_unchanged(str(RISKS), new, sha)
+        if ok:
+            return "written" if attempt == 1 else "written after another writer changed the file"
+        print(f"NOTICE: {label} refused on attempt {attempt}: {why}")
+    return "refused: " + why
+
+
+def _owner_rewritten(text: str, owner_map: dict[str, str]) -> str:
+    """The ledger text with the Owner cell of the named risk ids replaced."""
     if not owner_map:
-        return
-    lines = RISKS.read_text(encoding="utf-8").splitlines(keepends=False)
+        return text
+    lines = text.splitlines(keepends=False)
     out = []
     for line in lines:
         if line.startswith("| R-"):
@@ -342,11 +388,12 @@ def rewrite_owner(owner_map: dict[str, str]) -> None:
                 cells[4] = owner_map[cells[0]]
                 line = "| " + " | ".join(cells) + " |"
         out.append(line)
-    RISKS.write_text("\n".join(out) + "\n", encoding="utf-8")
+    return "\n".join(out) + "\n"
 
 
 def main() -> int:
-    rows = parse_risks()
+    text, _ = snapshot(str(RISKS))
+    rows = _rows_from_text(text) if text else []
     today = datetime.date.today().isoformat()
     existing = TASKS.read_text(encoding="utf-8") if TASKS.exists() else ""
 
@@ -359,20 +406,33 @@ def main() -> int:
         if _days_open(first, today) >= STALE_DAYS and "master repair-amigo" not in r["owner"]:
             reassign[r["id"]] = MASTER_REPAIR
     if reassign:
-        rewrite_owner(reassign)
-        rows = parse_risks()
+        outcome = _rewrite_risks(lambda t: _owner_rewritten(t, reassign), "owner rewrite")
+        print(f"risks.md owner rewrite: {outcome}")
+        text, _ = snapshot(str(RISKS))
+        rows = _rows_from_text(text) if text else []
         for rid, owner in reassign.items():
             print(f"STALE: {rid} reassigned -> {owner}")
 
-    open_ids = {r["id"] for r in rows if _is_open(r)}
+    # Retire closed risks out of the live ledger into the archive. The archive is written only when
+    # the ledger write actually happened, so a refusal cannot file a row that is still live.
+    closed: list[dict] = []
 
-    # Retire closed risks out of the live ledger into the archive.
-    retired = retire_closed(rows, open_ids)
+    def _retire(t: str) -> str:
+        new_text, closed_rows = retire_closed(t)
+        closed[:] = closed_rows
+        return new_text
+
+    outcome = _rewrite_risks(_retire, "retire closed rows")
+    print(f"risks.md retire: {outcome}")
+    retired = _archive(closed) if outcome.startswith("written") else []
     if retired:
-        print(f"Retired {len(retired)} closed risk(s) -> channels/risk-archive.md")
+        print(f"Retired {len(retired)} closed risk(s) -> channels/risk-archive/")
+    elif closed:
+        print(f"{len(closed)} closed risk(s) already archived")
 
     # Refresh rows from the (now rebuilt) live ledger for the task list.
-    rows = parse_risks()
+    text, _ = snapshot(str(RISKS))
+    rows = _rows_from_text(text) if text else []
     open_rows = [r for r in rows if _is_open(r)]
 
     if open_rows:

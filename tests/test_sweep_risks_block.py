@@ -266,3 +266,55 @@ class TestAClosureWrittenInCapitalsIsSeen(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestARisksRowWrittenDuringTheSweepSurvives(unittest.TestCase):
+    """`channels/risks.md` used to be rebuilt wholesale and written back with a bare `write_text`.
+
+    Anything another writer added between the sweep's read and its write was deleted, silently, by a
+    script the channel poll runs about twelve times a day. The ledger is now derived without writing
+    and written only if the bytes on disk are still the bytes it derived from; if they are not, the
+    derivation is re-run against the new bytes. This class is the assertion the discussion of
+    2026-11-02 asked for and nothing in the repository made: a second writer's row survives.
+    """
+
+    def setUp(self):
+        self.td = tempfile.TemporaryDirectory()
+        self.m = load_sweep(self.td.name)
+
+    def tearDown(self):
+        self.td.cleanup()
+
+    def _inject_once(self, transform_text, row):
+        """A transform that also plays the second writer, once, between the read and the write."""
+        new_text, closed = self.m.retire_closed(transform_text)
+        if "R-777" not in transform_text:
+            self.m.RISKS.write_text(transform_text + row, encoding="utf-8")
+        return new_text
+
+    def test_a_row_added_between_the_read_and_the_write_is_not_deleted(self):
+        row = "| R-777 | a row another writer added mid-sweep | 2026-12-08 | Open | Gwen |\n"
+        outcome = self.m._rewrite_risks(
+            lambda t: self._inject_once(t, row), "retire closed rows")
+        after = self.m.RISKS.read_text(encoding="utf-8")
+        self.assertIn("R-777", after, "the sweep deleted a row another writer added while it ran")
+        self.assertNotIn("R-003", after, "the closed row the sweep was retiring came back")
+        self.assertTrue(outcome.startswith("written after another writer"),
+                        f"the guard wrote without noticing the other writer: {outcome!r}")
+        self.assertEqual(list(pathlib.Path(self.td.name, "channels").glob(".cas-*")), [],
+                         "a refused write left a temporary file behind")
+
+    def test_two_refusals_are_reported_rather_than_written(self):
+        calls = {"n": 0}
+
+        def forever_changing(t):
+            new_text, _closed = self.m.retire_closed(t)
+            calls["n"] += 1
+            self.m.RISKS.write_text(t + f"| R-90{calls['n']} | row {calls['n']} | 2026-12-08 | Open | Desi |\n",
+                                    encoding="utf-8")
+            return new_text
+
+        outcome = self.m._rewrite_risks(forever_changing, "retire closed rows")
+        self.assertTrue(outcome.startswith("refused:"), outcome)
+        self.assertIn("R-003", self.m.RISKS.read_text(encoding="utf-8"),
+                      "a refused run still wrote a ledger that retires the closed row")
