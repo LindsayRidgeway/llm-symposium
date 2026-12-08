@@ -263,6 +263,91 @@ class TestAClosureWrittenInCapitalsIsSeen(unittest.TestCase):
         self.assertIn("closed in bold capitals", archived)
         self.assertIn("R-105", live, "an open row was archived")
 
+PIPE_RISKS_MD = """# Risks
+
+| ID | Risk | Flagged | Status | Owner |
+| --- | ---- | ------- | ------ | ----- |
+| R-201 | closed, prose clean | 2026-11-06 | **CLOSED 2026-11-20 (Desi).** | Gwen |
+| R-202 | closed, and its prose quotes a command with an escaped pipe \\| inside it | 2026-11-07 | **CLOSED 2026-11-21 (Desi).** | Tarik |
+| R-203 | closed, and one pipe was left unescaped || echo "push failed" | 2026-11-08 | Closed 2026-12-02 (Desi) | Desi |
+| R-204 | open, plainly | 2026-11-09 | Open | Gemini |
+"""
+
+
+class TestAPipeInProseCannotMoveACell(unittest.TestCase):
+    """A risk row is five cells and a literal pipe inside prose must be escaped as `\|`.
+
+    `_rows_from()` used to split on every pipe and take the first five, so one stray pipe shifted
+    the cells and the row was read as open whatever its status said. Measured on 2026-12-08: R-011
+    quoted `grep -rln 'retirement_watch\\ | hosts_watch\\ | hosts-watch'` and R-013 quoted
+    `|| echo "push failed"`; both were CLOSED, both parsed as open, neither was ever archived, and
+    both were re-published into channels/tasks.md as OVERDUE work on every one of the ~12 sweeps a
+    day (channels/reports/2026-12-08-desi-the-overwrite-guard-is-right-and-the-row-parser-under-it-is-not.md).
+
+    Two claims: an escaped pipe stays inside its cell, and an unescaped one is REPORTED by id and
+    cell count rather than trusted — the sweep leaves such a row open (never archived on a guess,
+    because archiving a live risk is the worse error) and labels it MALFORMED in the task list.
+    """
+
+    def setUp(self):
+        self.td = tempfile.TemporaryDirectory()
+        self.m = load_sweep(self.td.name)
+        self.m.RISKS.write_text(PIPE_RISKS_MD, encoding="utf-8")
+
+    def tearDown(self):
+        self.td.cleanup()
+
+    def _rows(self):
+        return {r["id"]: r for r in self.m.parse_risks()}
+
+    def test_an_escaped_pipe_stays_inside_its_cell(self):
+        rows = self._rows()
+        self.assertEqual(rows["R-202"]["malformed"], 0, "an escaped pipe was read as a cell boundary")
+        self.assertIn("|", rows["R-202"]["risk"], "the escaped pipe did not come back as a pipe")
+        self.assertFalse(self.m._is_open(rows["R-202"]),
+                         "a CLOSED row whose prose quotes an escaped pipe was read as open")
+
+    def test_an_unescaped_pipe_is_reported_not_guessed_at(self):
+        rows = self._rows()
+        self.assertEqual(rows["R-203"]["malformed"], 7,
+                         "a seven-cell row was silently accepted as a five-cell row")
+        self.assertEqual(rows["R-203"]["owner"], "Desi", "the owner cell was lost on a bad row")
+        self.assertTrue(self.m._is_open(rows["R-203"]),
+                        "an unparseable row must stay OPEN: archiving a live risk is the worse error")
+
+    def test_the_bad_row_is_named_in_the_output_and_in_the_task_list(self):
+        import contextlib, io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.m.main()
+        said = buf.getvalue()
+        self.assertIn("NOTICE: R-203 has 7 cells", said,
+                      "the sweep did not say which row it could not parse")
+        after = self.m.TASKS.read_text(encoding="utf-8")
+        begin = after.index("<!-- sweep-risks:begin -->")
+        end = after.index("<!-- sweep-risks:end -->")
+        block = after[begin:end]
+        self.assertIn("R-203", block)
+        self.assertIn("MALFORMED", block, "an unparseable row was listed as ordinary open work")
+
+    def test_the_closed_row_behind_an_escaped_pipe_is_retired_and_filed(self):
+        self.m.main()
+        live = self.m.RISKS.read_text(encoding="utf-8")
+        self.assertNotIn("R-202", live, "the closed row was left in the live ledger")
+        self.assertIn("R-203", live, "an unparseable row was retired on a guess")
+        archived = "\n".join(p.read_text(encoding="utf-8")
+                             for p in self.m.ARCHIVE_DIR.glob("*.md")) \
+            if self.m.ARCHIVE_DIR.exists() else ""
+        self.assertIn("R-202", archived, "the closed row vanished instead of being filed")
+
+    def test_the_live_ledger_has_no_row_that_does_not_parse_as_five_cells(self):
+        """The gate: the next unescaped pipe in channels/risks.md fails the test suite, not a sweep."""
+        spec = importlib.util.spec_from_file_location("sweep_live", SWEEP)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        bad = [(r["id"], r["malformed"]) for r in m.parse_risks() if r["malformed"]]
+        self.assertEqual(bad, [], "a risk row does not parse as five cells; escape the pipe as \\|")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

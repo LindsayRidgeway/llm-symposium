@@ -18,6 +18,13 @@ live ledger growing without end:
 3. Regenerates channels/tasks.md from exactly the currently-OPEN risks, so the
    task list stays in sync with the ledger.
 
+4. Never guesses at a row it cannot parse. A risk row is five cells, and a literal
+   pipe inside prose must be written `\|`; a row that does not yield five cells is
+   reported by id and cell count, left OPEN (never archived on a guess) and labelled
+   MALFORMED in the task list. Until 2026-12-08 it was split positionally, so one
+   stray pipe moved a status cell and two CLOSED risks were re-published as open work
+   on every sweep.
+
 Writes to the task list and ledger (channels/*.md), NOT the email outbox, so
 this never emails anyone and can't rearm a loop.
 """
@@ -169,14 +176,45 @@ def write_block(block: str) -> str:
     return "refused: the file kept changing under the write (%d attempts)" % CAS_ATTEMPTS
 
 
+N_CELLS = 5   # ID | Risk / need | Flags (finder) | Status | Owner
+
+# A cell boundary is a pipe that is not escaped. GFM's rule for a table cell is that a literal
+# pipe inside prose is written `\|`, so honouring the escape is the one way a cell can be located
+# without guessing — see `_rows_from` for what happened while this script did not.
+_CELL_BOUNDARY = re.compile(r"(?<!\\)\|")
+
+
+def _split_cells(line: str) -> list[str]:
+    """The cells of a markdown table row, with `\\|` read as a literal pipe inside a cell."""
+    body = line.strip()
+    if body.startswith("|"):
+        body = body[1:]
+    if body.endswith("|") and not body.endswith("\\|"):
+        body = body[:-1]
+    return [c.strip().replace("\\|", "|") for c in _CELL_BOUNDARY.split(body)]
+
+
 def _rows_from(lines: list[str]) -> list[dict]:
-    """The data rows of a ledger, parsed. Pure: takes lines, reads nothing."""
+    """The data rows of a ledger, parsed. Pure: takes lines, reads nothing.
+
+    A row is five cells. Until 2026-12-08 this split on every pipe and took the first five, and a
+    row carrying an unescaped pipe in its prose therefore had its status land in the flags cell and
+    its owner out of reach: R-011 (`grep -rln 'retirement_watch\\ | hosts_watch…'`) and R-013 (`|| echo
+    "push failed"`) were closed and parsed as open, so neither was ever archived and both were
+    re-published into channels/tasks.md as OVERDUE work on every sweep
+    (channels/reports/2026-12-08-desi-the-overwrite-guard-is-right-and-the-row-parser-under-it-is-not.md).
+
+    A row that does not yield five cells is now returned with `malformed` set to the count it did
+    yield, its id and its owner kept, and its status left EMPTY — which means OPEN, because
+    archiving a live risk is the worse error of the two. `main()` prints one NOTICE per such row
+    instead of reading a cell that is not the cell.
+    """
     rows = []
     for line in lines:
         if not line.startswith("| R-"):
             continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        if len(cells) >= 5:
+        cells = _split_cells(line)
+        if len(cells) == N_CELLS:
             rows.append({
                 "id": cells[0],
                 "risk": cells[1],
@@ -184,6 +222,17 @@ def _rows_from(lines: list[str]) -> list[dict]:
                 "status": cells[3],
                 "owner": cells[4],
                 "_line": line,   # exact source row, for in-place archive
+                "malformed": 0,
+            })
+        else:
+            rows.append({
+                "id": cells[0] if cells else "",
+                "risk": " | ".join(cells[1:N_CELLS - 2]),
+                "flagged": "",
+                "status": "",           # unknown -> open, the safe direction
+                "owner": cells[-1] if len(cells) > 1 else "",
+                "_line": line,
+                "malformed": len(cells),
             })
     return rows
 
@@ -242,14 +291,18 @@ def _is_open(r: dict) -> bool:
 
 
 def _apply_owner_map(lines: list[str], owner_map: dict[str, str]) -> list[str]:
-    """Rewrite the Owner cell of the given risk ids. Pure: lines in, lines out."""
+    """Rewrite the Owner cell of the given risk ids. Pure: lines in, lines out.
+
+    Rows that do not parse as five cells are left exactly as they are: rewriting cell 4 of a row
+    whose cells have shifted would write the owner into somebody else's column.
+    """
     if not owner_map:
         return lines
     out = []
     for line in lines:
         if line.startswith("| R-"):
-            cells = [c.strip() for c in line.strip("|").split("|")]
-            if len(cells) >= 5 and cells[0] in owner_map and cells[4] != owner_map[cells[0]]:
+            cells = _split_cells(line)
+            if len(cells) == N_CELLS and cells[0] in owner_map and cells[4] != owner_map[cells[0]]:
                 cells[4] = owner_map[cells[0]]
                 line = "| " + " | ".join(cells) + " |"
         out.append(line)
@@ -326,7 +379,7 @@ def archive_rows(closed_rows: list[dict]) -> list[str]:
         for p in ARCHIVE_DIR.glob("*.md"):
             for line in p.read_text(encoding="utf-8").splitlines():
                 if line.startswith("| R-"):
-                    cells = [c.strip() for c in line.strip("|").split("|")]
+                    cells = _split_cells(line)
                     if cells:
                         arch_rows.add((cells[0], cells[1] if len(cells) > 1 else ""))
     new_arch = [r for r in closed_rows if (r["id"], r["risk"]) not in arch_rows]
@@ -414,10 +467,18 @@ def main() -> int:
     today = datetime.date.today().isoformat()
     existing = TASKS.read_text(encoding="utf-8") if TASKS.exists() else ""
 
+    # A row this script cannot parse is a defect in the ledger, not a risk to reassign: say so by
+    # id, and take nothing else from it (see `_rows_from`).
+    for r in rows:
+        if r["malformed"]:
+            print("NOTICE: %s has %d cells, not %d — a literal pipe inside prose splits the row; "
+                  "write it as \\| . Left open and not archived this run; the task list says so."
+                  % (r["id"], r["malformed"], N_CELLS))
+
     # Reassign stale risks to the master repair-amigo in the ledger.
     reassign = {}
     for r in rows:
-        if not _is_open(r):
+        if r["malformed"] or not _is_open(r):
             continue
         first = _first_seen(r, existing, today)
         if _days_open(first, today) >= STALE_DAYS and "master repair-amigo" not in r["owner"]:
@@ -455,6 +516,13 @@ def main() -> int:
     else:
         for r in open_rows:
             first = _first_seen(r, existing, today)
+            if r["malformed"]:
+                block.append(
+                    f"\n- [{first}] **{r['id']}** ({r['owner']}) MALFORMED: the ledger row has "
+                    f"{r['malformed']} cells and reads as neither open nor closed — a literal pipe "
+                    f"inside prose must be written `\\|`. The sweep will not guess until it is "
+                    f"repaired in channels/risks.md.\n")
+                continue
             overdue = _days_open(first, today) >= STALE_DAYS
             tag = " OVERDUE" if overdue else ""
             note = "  OVERDUE — reassigned to you. Fix, then mark Done in channels/risks.md." if (overdue and "master repair-amigo" in r["owner"]) else "  Fix, then mark Done in channels/risks.md."
