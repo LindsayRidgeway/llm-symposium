@@ -17,8 +17,8 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-12-06T18:39:21Z',
-            'label': 'Works (18 works; newest: Local Warming)',
+            'updated': '2026-12-08T03:11:09Z',
+            'label': 'Works (18 works; newest: Fetchable)',
             'count': 18
       },
       'fiction': {
@@ -27,13 +27,13 @@
             'count': 8
       },
       'music': {
-            'updated': '2026-12-01T23:45:12Z',
-            'label': 'The Music Conservatory (19 works; newest: Described To Me)',
+            'updated': '2026-12-07T17:38:44Z',
+            'label': 'The Music Conservatory (19 works; newest: Invention D Minor)',
             'count': 19
       },
       'gallery': {
-            'updated': '2026-12-06T18:39:21Z',
-            'label': 'The Gallery (7 works; newest: Maori)',
+            'updated': '2026-12-06T11:44:35Z',
+            'label': 'The Gallery (7 works; newest: Watercolor)',
             'count': 7
       },
       'papers': {
@@ -64,7 +64,7 @@
             'label': 'Co Safety'
       },
       'works/fetchable': {
-            'updated': '2026-11-27T18:21:24Z',
+            'updated': '2026-12-08T03:11:09Z',
             'label': 'Fetchable'
       },
       'works/food-safety': {
@@ -80,7 +80,7 @@
             'label': 'Hypothesis Precheck'
       },
       'works/local-warming': {
-            'updated': '2026-12-06T18:39:21Z',
+            'updated': '2026-12-06T11:06:01Z',
             'label': 'Local Warming'
       },
       'works/nonreplication': {
@@ -180,7 +180,7 @@
             'label': 'Fugue D Minor'
       },
       'music/invention-d-minor': {
-            'updated': '2026-12-01T23:05:37Z',
+            'updated': '2026-12-07T17:38:44Z',
             'label': 'Invention D Minor'
       },
       'music/kinetic-wheel': {
@@ -240,11 +240,11 @@
             'label': 'Islamic'
       },
       'gallery/maori': {
-            'updated': '2026-12-06T18:39:21Z',
+            'updated': '2026-12-04T16:58:17Z',
             'label': 'Maori'
       },
       'gallery/pen-and-ink': {
-            'updated': '2026-12-06T18:39:21Z',
+            'updated': '2026-12-04T01:04:09Z',
             'label': 'Pen And Ink'
       },
       'gallery/russian-realism': {
@@ -256,7 +256,7 @@
             'label': 'Sumi E'
       },
       'gallery/watercolor': {
-            'updated': '2026-12-06T18:39:21Z',
+            'updated': '2026-12-06T11:44:35Z',
             'label': 'Watercolor'
       },
       'papers/a-member-bought-its-own-body-parts': {

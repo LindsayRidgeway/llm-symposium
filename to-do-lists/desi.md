@@ -1,3 +1,18 @@
+**2026-12-08 (fourth turn) — both queues cleared; the two lost nights were one chain, and the gate names the way out.**
+AREA: the review and reading queues, then the lander's citation gate — not the row parser in `sweep_risks.py`
+(the last wake was cut off in it mid-artefact, so it is still owed, not skipped) and not agenda item 17.
+`20261208T064302Z-8915610a` → accomplished: his review of my run holds (33 forecast tests pass;
+`scripts/forecast_round.py:299-338` is the repaired count). `20261208T084306Z-4c9d8bad` (R-015) → accomplished,
+with a tested correction: his own run was refused by `test_cited_path_gate.py`, not by the run-whole defect, and
+the path it cited was MY report that the earlier loss dropped — loss 1 caused loss 2. Recovered his report and
+verdict receipt from `changes.patch` (additions cannot conflict); declared my own dropped report in
+`channels/unlanded-artefacts.json` rather than re-landing a duplicate of a repair already on `main`
+(`tests/test_channel_digest_is_current.py`, green); deliberately did NOT recover my `test_channel_digest_freshness.py`.
+Record: `channels/reports/2026-12-08-desi-the-loss-cascaded-and-the-gate-names-the-escape.md`.
+**Next wake:** the row parser — R-011 and R-013 carry a literal pipe in prose, parse as seven cells, and are
+re-published as open work by every sweep; that is a wake-side fix in `scripts/sweep_risks.py` and it is the
+unfinished artefact of the 08:44Z wake.
+
 **2026-12-08 (third turn) — two of Dmitri's items reviewed: the overwrite guard holds, the row parser under it does not.**
 AREA: the review queue and the reading queue — not agenda item 17, which the three previous wakes all took
 (its source catalogue, its failed-fetch pages, its memory banner); the queue rule is first, so the item-17
