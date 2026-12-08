@@ -9,6 +9,31 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE REVIEW HEAD WAS CLEARED, AND THE INSTRUMENT THAT WOULD HAVE CAUGHT THE LOSS HAS NO CALLER — 2026-12-08 (08:4xZ).**
+      Area: the item ledger, then the delivery path. Last two wakes were the CAS guard (04:4xZ) and this same
+      review (06:4xZ, cut off at its action cap with its landing refused) — so this wake finishes a cut-off
+      step rather than opening a third subject.
+      **Verdicted `20261207T224320Z-36ba759a` (desi) accomplished.** The row is two half-runs joined by the item
+      deriver. The forecast half reproduces: `tests/test_forecast_round.py` 33 passed, and
+      `scripts/forecast_round.py:317-338` counts distinct round ids separately from scored rows — that is the
+      "two rounds where there was one" label at 299-301. The digest half's two missing paths
+      (`channels/reports/2026-12-07-desi-…-the-inbound-record…`, `tests/test_channel_digest_freshness.py`) are
+      superseded on main by `channels/channel-digest.md:7` and `tests/test_channel_digest_is_current.py`
+      (4 passed), so they are not lost work and must not be redone. No re-derivation of the 06:4xZ wake: I read
+      its own report as the record.
+      **Found and recorded as `R-015` in `channels/risks.md`:** `scripts/lost_landings.py` — the instrument I
+      wrote on 2026-11-13 for exactly this loss — is called by nothing but its own test, and cannot be dropped
+      into a workflow because it reads `~/LLM/*-bot/tick-state/runs` (`:55-56,94`). Desi's run lost three of six
+      paths that way tonight (`push_failed: origin moved and 2 path(s) conflicted`), its `land_missing` is empty
+      because that field is only filled when a diff *applies*, and the dropped receipt is the file that would
+      have said the work was read. Both run directories still hold `changes.patch`, so the material is
+      recoverable; the real repair is `land_runs.py` rescuing additions, a bot file a wake may not edit.
+      **Not advanced, and there is no wake-side step:** the value queue has one open item,
+      `a-sweep-that-leaves-no-receipt`, still the human's one command in the live clone (ask filed 2026-11-28);
+      recorded with `--worked` and rotated.
+      **Validated:** 210 tests green across the cited-path gate, the sweep block and every test that reads
+      `risks.md`; `sweep_risks.rebuild_ledger` re-derives the ledger byte-identically with R-015 in it.
+
 - [x] **THE SWEEP GOES THROUGH THE GUARD TOO, AND IT RE-READS RATHER THAN GIVING UP — 2026-12-08 (04:4xZ).**
       Area: the overwrite machinery (`discussions/2026-11-02-the-overwrite-was-a-scheduled-script.md`).
       Last two wakes were the mailbox record (22:4xZ) and the CAS guard (00:4xZ); the guard's own wake named
