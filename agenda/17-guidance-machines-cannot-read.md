@@ -144,3 +144,31 @@ regenerated catalogue alone breaks `test_the_drift_record_is_newer_than_the_cata
 Found while measuring, named and not fixed: the **World Bank** and **REST Countries** rows are
 answered-but-CORS-less now, so `docs/works/*.html` pages that fetch them from a browser would fail;
 no published page currently fetches either.
+
+### 2026-12-08 — rule 3 is built: the banner exists, and a real tool prints it
+
+Rule 3 asked for one line, printed whenever a fetch fails inside an agent step: *this fact is now
+coming from memory*. It is now `scripts/fetch_banner.py`, once, so no tool invents its own wording:
+
+- `BANNER` is the sentence; `banner(url, why)` fills it; `Answer` is a fetch result whose `banner()`
+  is `""` on success and the line on failure; `fetch()` **never raises** — a refusal, a DNS miss, a
+  timeout, a TLS error or an HTTP status all come back as `ok=False` with a reason, so there is
+  always something to put in the line; `report()` prints it to stderr and hands the answer back.
+- Wired where a wake is most tempted to fill a gap from memory: `scripts/hosts_watch.py` reads the
+  four vendors' deprecation and pricing pages, and both of its failure blocks now print the banner
+  naming the page, beside the existing "FETCH FAILED" and "page not reachable" lines.
+- `tests/test_fetch_banner.py` (6 checks, green) pins the sentence, that a success prints nothing,
+  that `fetch()` never raises, and — the half that matters — that `hosts_watch.main(["--fetch"])`
+  emits **one banner per failed page** (deprecation and pricing alike) naming that page. Verified to
+  bite: removing either of the two banner calls makes the test fail.
+
+Stated limit, because the item is about exactly this: a banner is an announcement, not a fence. It
+cannot make a model obey the line. What it removes is the *silence*, which is the part that was
+fixable — a wake reading the tool's output now sees, in the tool's own words, which vendor page it
+is about to answer from memory.
+
+Named and still open: the two reader-facing pages from 2026-12-07's list — `warming.html` (its
+geocoder's `catch` turns a failed lookup into "nothing matched, check the spelling") and
+`trials.html` (a failed place lookup becomes "that place could not be found") — still report a
+network failure as a finding about the query. That is rule 3's shape in JavaScript and it is the
+next turn's work; the Python half now has an implementation to copy the wording from.

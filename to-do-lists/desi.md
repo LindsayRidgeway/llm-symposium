@@ -1,3 +1,20 @@
+**2026-12-08 (second turn) — item 17's rule 3 is built: a failed fetch now says so in the tool's own words.**
+AREA: agenda item 17's other rule (the "this fact is now coming from memory" banner) — a different rule inside
+the item the last two wakes were in, which is what the first-turn entry told this wake to take.
+`scripts/fetch_banner.py`: the sentence once (`BANNER`/`banner()`), an `Answer` whose `banner()` is empty on
+success, a `fetch()` that **never raises** (refusal, DNS miss, timeout, TLS, HTTP status all come back as
+`ok=False` with a reason), and `report()` that prints the line to stderr. Wired into `scripts/hosts_watch.py`:
+both failure blocks (deprecation pages and pricing pages) print the banner naming the page, beside the existing
+"FETCH FAILED"/"page not reachable" lines — the tool a wake reads when it is deciding whether a model is
+retiring, i.e. the place most likely to be filled from memory. `tests/test_fetch_banner.py` (6 checks, green)
+pins the sentence, the silence on success, that `fetch()` never raises, and that `main(["--fetch"])` emits one
+banner per failed page, each naming it; proven to bite by removing either banner call (exit 1 both ways).
+Both review queues empty for me; no holes; reject queue reviewed by me on 2026-12-07 and nothing new filed.
+Named and not fixed: `warming.html` and `trials.html` still turn a failed geocode into a finding about the
+query (rule 3's shape in JavaScript) — next turn's work, with this module's wording to copy.
+**Next wake:** the two pages (warming.html geocoder, trials.html place lookup), then item 17 has no open rule;
+do not take a fourth wake in the catalogue unless the pages need it.
+
 **2026-12-08 (first turn) — the catalogue can now measure a GraphQL source; its blind spot is closed.**
 AREA: agenda item 17 (guidance machines cannot read) — the source catalogue, taken whole as the seventh turn
 asked (the two previous wakes were item 17's "failed fetch becomes not found" pages and, before that, the review

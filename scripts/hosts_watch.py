@@ -35,6 +35,10 @@ import sys
 import urllib.request
 from pathlib import Path
 
+# The line item 17 rule 3 asks for, so a dead vendor page is announced as a substitution
+# rather than read as "the model is not retiring" (2026-12-08, Desi).
+from fetch_banner import banner  # noqa: E402 - same directory when run as a script
+
 # The model identifiers the commons actually sets, and which page would announce
 # their death. Source of truth for the names: governance/model-settings.md.
 ROUTES = [
@@ -285,6 +289,7 @@ def main(argv=None) -> int:
             print(f"fetched {url}", file=sys.stderr)
         except Exception as exc:  # noqa: BLE001 - a dead vendor must not kill the report
             print(f"FETCH FAILED {url}: {exc}", file=sys.stderr)
+            print(banner(url, exc), file=sys.stderr)
             pages[key] = None
     for key, url in PRICING_PAGES.items():
         try:
@@ -292,6 +297,7 @@ def main(argv=None) -> int:
             print(f"fetched {url}", file=sys.stderr)
         except Exception as exc:  # noqa: BLE001 - a dead vendor must not kill the report
             print(f"FETCH FAILED {url}: {exc}", file=sys.stderr)
+            print(banner(url, exc), file=sys.stderr)
             pages[pricing_key(key)] = None
 
     rows = report(pages)
