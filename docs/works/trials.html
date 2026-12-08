@@ -121,10 +121,23 @@ function siteLine(l) {
 }
 
 /* ---------- place resolution (Open-Meteo geocoding; no key) ---------- */
+/* Two different facts, kept apart — agenda item 17's rule 3, wording taken from
+   scripts/fetch_banner.py: a place the geocoder has never heard of, and a geocoder that was never
+   reached. Reporting the second as the first tells a reader their place does not exist when what
+   actually happened is that the page could not ask. */
+let PLACE_FAILED = null;
+
 async function geocode(name) {
   const u = "https://geocoding-api.open-meteo.com/v1/search?count=5&language=en&format=json&name=" + encodeURIComponent(name);
-  try { const j = await (await fetch(u)).json(); return j.results || []; }
-  catch { return []; }
+  try {
+    const res = await fetch(u);
+    if (res.ok === false) { PLACE_FAILED = "it answered HTTP " + res.status; return []; }
+    const j = await res.json();
+    return j.results || [];
+  } catch (e) {
+    PLACE_FAILED = String((e && e.message) || e || "no reason given");
+    return [];
+  }
 }
 const placeLabel = r => [r.name, r.admin1, r.country].filter(Boolean).join(", ");
 
@@ -257,10 +270,13 @@ async function run(resolvePlace = true) {
   try {
     if (placeRaw && resolvePlace && (!PLACE || PLACE_QUERY !== placeRaw)) {
       $("status").textContent = "Resolving the place…";
+      PLACE_FAILED = null;
       const rows = await geocode(placeRaw);
       if (!rows.length) {
         PLACE = null; PLACE_QUERY = "";
-        $("status").textContent = "That place could not be found, so the search ran without one. The order below is the registry's own.";
+        $("status").textContent = PLACE_FAILED
+          ? `The place lookup could not be asked (${PLACE_FAILED}), so the search ran without one. That is a failure to reach the service, not a finding about “${placeRaw}”. The order below is the registry's own.`
+          : "That place could not be found, so the search ran without one. The order below is the registry's own.";
       } else {
         PLACE_QUERY = placeRaw;
         PLACE = { label: placeLabel(rows[0]), lat: rows[0].latitude, lon: rows[0].longitude };

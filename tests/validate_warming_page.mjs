@@ -61,7 +61,7 @@ const fetchStub = async (u) => { lastFetchUrl = u; return fetchImpl(u); };
 
 let api;
 try {
-  const capture = "return { variants, levSim, dice, annualMeans, decadeMeans, chart, render };";
+  const capture = "return { variants, levSim, dice, annualMeans, decadeMeans, chart, render, geocodeOne, geocodeFailure: () => GEOCODE_FAILED, geocodeReset: () => { GEOCODE_FAILED = null; } };";
   api = new Function("document", "fetch", "location", code + "\n" + capture)(document, fetchStub, location);
 } catch (e) {
   console.log("  FAIL the page's inline script did not even evaluate: " + e.message);
@@ -90,6 +90,27 @@ ok(api.variants("Bostn").every(v => v.length >= 3),
 // edit-distance ranking beats bigram overlap on the case the page names in its comment
 ok(api.levSim("Bostn", "Boston") > api.levSim("Bostn", "Bost"),
    "levSim(Bostn,Boston) > levSim(Bostn,Bost) — the longer correct name wins");
+
+// --- 3b. a failed request is not reported as a place that does not exist (item 17, rule 3) ---
+// The page used to return an empty array from both "the geocoder answered and knew nothing" and
+// "the request threw", so a network failure was printed to the reader as "Nothing matched — check
+// the spelling": a finding about their query in place of a fact about our fetch. Same failure shape
+// as scripts/fetch_banner.py's subject, in JavaScript.
+fetchImpl = async () => { throw new Error("network down"); };
+ok((await api.geocodeOne("Boston")).length === 0, "3b1 a failed geocode yields no hits");
+ok(api.geocodeFailure() === "network down", "3b2 a thrown request records WHY it failed", String(api.geocodeFailure()));
+fetchImpl = async () => ({ ok: false, status: 503, json: async () => ({}) });
+await api.geocodeOne("Boston");
+ok(/HTTP 503/.test(String(api.geocodeFailure())), "3b3 an HTTP error is recorded as an HTTP error", String(api.geocodeFailure()));
+fetchImpl = async () => ({ ok: true, json: async () => ({ results: [] }) });
+api.geocodeReset();   // the page clears the flag at the start of a step, not inside each request
+await api.geocodeOne("Nowhere");
+ok(api.geocodeFailure() === null, "3b4 a request that was answered and found nothing records NO failure",
+   String(api.geocodeFailure()));
+fetchImpl = async () => ({ ok: true, json: async () => ({ results: [{ name: "Boston", latitude: 42.36, longitude: -71.06 }] }) });
+api.geocodeReset();
+const real = await api.geocodeOne("Boston");
+ok(real.length === 1 && api.geocodeFailure() === null, "3b5 a successful lookup still returns its hits and records no failure");
 
 // --- 4. decadeMeans: grouping and the >=6-year filter ----------------------------------------
 const rows = [];

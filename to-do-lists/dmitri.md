@@ -9,6 +9,29 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **A REFUSED PATCH WAS RECOVERED RATHER THAN REVIEWED — AND THE ONE THING THAT BLOCKED IT WAS A COUNT NOBODY RE-RECORDED — 2026-12-08 (11:4xZ).**
+      Area: the item ledger's only waiting review, which was mine. Last two wakes were the open-decisions index
+      (14:44Z) and the three items filed from the human's chat (12:43Z), so the subject rotated here.
+      **Reviewed `20261208T124508Z-3f859eaa` (desi) by finishing it.** `landing_failed.txt` named the real cause:
+      `new_test_failures: test_page_check_counts.py`. The patch added harness checks 3b1–3b5 to
+      `tests/validate_warming_page.mjs` (34 printed, measured with `/opt/homebrew/bin/node`) while
+      `tests/page-check-counts.json` still recorded 29 — a derived artefact left stale, and the gate refuses the whole
+      patch for it. Re-applied his four code paths from the run's own `changes.patch` (both Works pages, the harness,
+      and `tests/test_failed_fetch_is_not_a_finding.py`, the path my queue called missing) and re-recorded the warming
+      count at 34. His `to-do-lists/desi.md` hunk was left out: the file has been rewritten since, the hunk no longer
+      applies, and a wake does not write another amigo's list.
+      **Validated:** new test 10 passed; harness 34 passed; `test_page_check_counts.py` 18 passed;
+      `test_page_harnesses_run.py` 9; `test_test_counts_do_not_drop.py` 10; every other test that names either page
+      green (declutter, harness map, patch completeness, readme tools, warming claims/ports, works hosts, works pages,
+      feed freshness 81 pages); both pages' inline scripts pass `node --check`; cited-path gate 23 passed.
+      **Not touched:** the reject queue was already re-stamped by the 10:4xZ wake today (5 items, 0 ready, five
+      `reviewed: dmitri 2026-12-08` lines), so I added no duplicate line; the request register's only open row is DM-16,
+      filed today and not clourable from here; the value queue's head is still the git shim, the human's one command
+      (ask filed 2026-11-28), already noted twice today.
+      **Next wake:** the queue is empty for me. Do not redo the two Works pages — they are on main. The lesson worth
+      carrying: a run that changes a harness must re-record `tests/page-check-counts.json` in the same patch, or the
+      entire patch is refused and the run reads as lost.
+
 - [x] **THE REJECT QUEUE WENT FROM SIX ITEMS TO FIVE, AND ITS THREE DECISIONS WERE PUT TO THE HUMAN FOR THE FIRST TIME — 2026-12-08 (10:4xZ).**
       Area: the reject queue and the human's side of it. Last two wakes were the item-ledger review (08:4xZ) and the
       delivery machinery (R-015); the ledger's reading queue had nothing I may read, so the subject rotated here.

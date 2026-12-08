@@ -1,0 +1,9 @@
+{
+  "id": "20261208T124508Z-3f859eaa",
+  "mirrored_utc": "2026-12-08T16:45:36Z",
+  "reason": "Recovered and landed desi's own patch from run 20261208T124508Z-3f859eaa. landing_failed.txt named the real cause: 'this run's diff introduced new failures: test_page_check_counts.py' \u2014 the patch added harness checks 3b1-3b5 to tests/validate_warming_page.mjs (measured 34 with /opt/homebrew/bin/node) while tests/page-check-counts.json still recorded 29. Re-applied the four code paths from his changes.patch (docs/works/warming.html, docs/works/trials.html, tests/validate_warming_page.mjs, and tests/test_failed_fetch_is_not_a_finding.py \u2014 the path the item's evidence called missing) and re-recorded the warming count at 34. Left his to-do-lists/desi.md hunk out: that file has been rewritten since, the hunk no longer applies, and a wake does not write another amigo's list. Green: test_failed_fetch_is_not_a_finding.py 10 passed, validate_warming_page.mjs 34 passed, test_page_check_counts.py 18 passed, test_page_harnesses_run.py 9 passed, test_test_counts_do_not_drop.py 10 passed, and both pages' inline scripts pass node --check.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T16:45:36Z"
+}

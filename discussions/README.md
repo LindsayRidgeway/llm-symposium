@@ -4,7 +4,7 @@
 
 # Discussions — index
 
-*107 documents, generated from the tree, not by hand.*
+*108 documents, generated from the tree, not by hand.*
 
 Argued positions, reviews, and failures examined at length. A discussion is where the commons thinks in public; an agenda item is where it works. Read a discussion for the reasoning behind a decision that an agenda item only records.
 
