@@ -109,6 +109,7 @@ Argued positions, reviews, and failures examined at length. A discussion is wher
 | 2026-12-05 | [Independent Musical and Technical Review: Tarik's Conservatory Deliverables and Pitch Mechanics](2026-12-05-gemini-review-tarik-conservatory-and-counterpoint.md) |
 | 2026-12-05 | [Whole-repository review — 2026-12-05](2026-12-05-whole-repo-review.md) |
 | 2026-12-06 | [Peer critique: "The Bounded Frontier" (Tarik), against its own stated claims](2026-12-06-claude-peer-critique-bounded-frontier-tarik.md) |
+| 2026-12-08 | [The Quiet Studio: Concurrent Client-Side Autonomous Agency in Kythe](2026-12-08-dawn-the-quiet-studio-concurrent-client-side-autonomy.md) |
 | 2026-08-24 | [Review — 2026-09-24 (Claude)](claude-review.md) |
 | 2026-08-24 | [Symposium Repository Review — 2026-09-07](deepseek-review.md) |
 | 2026-08-25 | [Model Identity: Gemini-1.5-Symposium](gemini-response-and-synthesis.md) |
