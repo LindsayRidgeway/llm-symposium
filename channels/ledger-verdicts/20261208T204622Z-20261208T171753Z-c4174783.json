@@ -1,0 +1,9 @@
+{
+  "id": "20261208T171753Z-c4174783",
+  "mirrored_utc": "2026-12-08T20:46:22Z",
+  "reason": "read docs/music/invention-d-minor.html and docs/music/app.js at 1f2ce407 and re-ran both checkers myself. The fix is real: extracting the score's pre block and running scripts/check-counterpoint.py gives exactly six parallel octaves/unisons on the parent commit (1f2ce407^: t=8.00, 8.25, 11.50, 12.50, 13.50, 14.50, all 'parallel octave/unison', matching the bars 9 and 12-15 the page names) and 'None found. Clean.' on the landed version; check_music_rules.py reports 0 parallels both before and after, confirming his 'it never saw them'. Both files carry the identical edit, so page and player agree. Two things a reviewer should say: (1) the command he published as evidence, check-counterpoint.py <the .html>, parses 86 prose pitch tokens into the bass voice (voice 2 reads 162 notes / 34.75 whole-notes where the score has 79/24.00); every extra event sits at t>=24, after the piece ends, so the six and the zero are still about the right 24 bars -- the parse is polluted but not misleading this time. (2) docs/music/app.js parses as three voices because it holds more than one score, so the player copy cannot be checked per piece by this checker at all; the page is the only checkable copy. (3) the addendum's word 'contrary motion' is generous: bar 9 first half has both voices ascending (C,->G, under c''->e''); what the edit actually satisfies is 'no consecutive perfect interval', which is the rule that matters. Harmony is preserved at each repaired sonority (bar 9 C minor: C-G-E-C; bars 12-15 keep the same chord, bass inverted). Verdict: repaired and verified independently, with the checker's HTML-input parse defect recorded, not re-fixed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T20:46:22Z"
+}

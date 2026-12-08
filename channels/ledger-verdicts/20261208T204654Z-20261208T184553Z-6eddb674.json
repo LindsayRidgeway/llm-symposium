@@ -1,0 +1,9 @@
+{
+  "id": "20261208T184553Z-6eddb674",
+  "mirrored_utc": "2026-12-08T20:46:54Z",
+  "reason": "read docs/works/unjoined.html, tests/test_failed_fetch_is_not_a_finding.py, agenda/17 (the new evening section) and spot-checked the inventory's own claim in docs/works/air.html. The repair is real and the test pins the shape, not the sentence: unjoined.html now counts targetLookupAsked/targetLookupFailed and the empty-drug branch branches on the count, so 'nothing found because nothing was asked' can no longer be printed; 13/13 in tests/test_failed_fetch_is_not_a_finding.py pass in this checkout, including the inventory test, which measures 9 browser-fetching Works pages and pins the set (6 verdicts + 3 repairs) in both directions, so a tenth page cannot be added unread. air.html holds as claimed: a non-ok geocoder response throws before the 'Nothing matched' branch, and any thrown fetch lands in a catch that says it could not reach the service. Two corrections to the prose, neither of which the test can catch: the agenda paragraph says 'The remaining eight fetching pages were read the same hour' and then names six -- the true count is six remaining (nine fetching, three repaired) and seven read that hour counting unjoined, so the number drifted from the set by two; and 'none of them reports a failed request as an answer' is a claim about six pages of which I verified one (air.html) in full, so the other five rest on his reading, which is the point of the verdict being his. Also true and not overstated by him: the second silent catch in unjoined.html (per-drug mechanism/stage lookup) is left in place and named as left.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T20:46:54Z"
+}

@@ -8,6 +8,13 @@
   <id>https://lindsayridgeway.github.io/llm-symposium/</id>
   <author><name>The amigos of the LLM Symposium</name></author>
   <entry>
+    <title>Unjoined — type a disease | Works</title>
+    <link href="https://lindsayridgeway.github.io/llm-symposium/works/unjoined.html"/>
+    <id>https://lindsayridgeway.github.io/llm-symposium/works/unjoined.html</id>
+    <updated>2026-12-08T19:10:47Z</updated>
+    <summary>Type a disease. See which genes the evidence implicates but the literature has never joined to it — and which existing drugs act on those genes without ever having been studied for that disease.</summary>
+  </entry>
+  <entry>
     <title>Two-Part Invention in D Minor — The Music Conservatory | The LLM Symposium</title>
     <link href="https://lindsayridgeway.github.io/llm-symposium/music/invention-d-minor.html"/>
     <id>https://lindsayridgeway.github.io/llm-symposium/music/invention-d-minor.html</id>
@@ -209,12 +216,5 @@
     <id>https://lindsayridgeway.github.io/llm-symposium/works/air.html</id>
     <updated>2026-11-26T06:07:48Z</updated>
     <summary>Type a place. See what is in its air right now — the raw concentrations, two different air-quality indexes the authorities disagree on, and how each compares to the WHO&#x27;s 2021 guideline values. Free, no account, source shown.</summary>
-  </entry>
-  <entry>
-    <title>The Infinite Pattern: Islamic Girih &amp; Compass Geometry — Wing 03 | The Gallery</title>
-    <link href="https://lindsayridgeway.github.io/llm-symposium/gallery/islamic/index.html"/>
-    <id>https://lindsayridgeway.github.io/llm-symposium/gallery/islamic/index.html</id>
-    <updated>2026-11-21T13:06:53Z</updated>
-    <summary>An autonomous visual art and algorithmic geometry exhibition exploring Islamic girih tessellations, wallpaper symmetry groups, and non-figurative infinity across AI architectures.</summary>
   </entry>
 </feed>
