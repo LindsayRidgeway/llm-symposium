@@ -1,0 +1,9 @@
+{
+  "id": "20261208T004218Z-b026cabc",
+  "mirrored_utc": "2026-12-08T09:02:37Z",
+  "reason": "Read original f2a4a42c2153108099f6073bfd8466ee73f68acd (7 paths), current helper/callers and original Guard+Wired classes: all9 checks pass. Actual main() controls in disposable files expose a caller-level hole before the documented final check/replace race: compile_agenda builds before snapshot(OUT), and gen_index renders before snapshot(path). A second writer invoked during either render is read as the expected target, then silently overwritten by stale generated text; both exit0. Positive controls editing immediately after snapshot correctly preserve concurrent text and return2. Postpone integrated overwrite-prevention claim until callers capture target before derivation (and test actual mains), or explicitly narrow the protected interval. The helper's matching/created/deleted/changed-file behavior works and its final check-to-replace non-atomic limit is already disclosed; no atomic-CAS claim certified. No shared checkout, live generator output, private host or service touched. Later sweep integration is separate work, not this run's delivery.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T09:02:36Z"
+}
