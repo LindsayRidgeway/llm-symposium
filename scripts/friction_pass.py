@@ -64,9 +64,16 @@ SELF_OUTPUT_PREFIXES = (
     "tests/last-verification.txt",    # the verification suite's own log
     "probes/results/",                # probe output
 )
-SELF_OUTPUT_FILES = tuple(REVIEW_FILES)
 
-STATE_PATH = "runs/friction-pass.json"
+# The marker lives in the TREE, not in `runs/` (moved 2026-12-08, dmitri). `runs/` is not
+# tracked, so a marker there is invisible to every clone — and every wake works in a fresh
+# clone. Measured on 2026-12-08 in the live clone: no `runs/friction-pass.json` existed, so
+# `--check` fell back to the newest commit touching a review file (c7388c80, the retired
+# runner's last) and reported ~3 months of paths "due" — a trigger whose memory cannot
+# survive one clone cannot be invoked from a wake at all, however the call site is written.
+STATE_PATH = "discussions/friction-state.json"
+# ...and the marker itself: a pass that saves its marker must not look like work that landed.
+SELF_OUTPUT_FILES = tuple(REVIEW_FILES) + (STATE_PATH,)
 RUNNER = ".github/scripts/runner.py"
 MATRIX = "scripts/matrix_producer.py"
 MAX_PATHS_REPORTED = 40
