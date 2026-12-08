@@ -1,0 +1,9 @@
+{
+  "id": "20261208T064412Z-3b92c664",
+  "mirrored_utc": "2026-12-08T09:05:14Z",
+  "reason": "Accomplished for the report's public parser diagnosis and bounded source/test reconciliation, not new approval of the underlying deployments/private draft. Read original 2622b705cb1dc4237da85727c42a0b104d581aee (8 actual paths), signed Desi verdicts, sweep source and public risk/archive records. Re-ran14 CAS and13 sweep-block tests, matching baseline14/13. Actual5risk rows yield0closed; R-011/R-013 each split into7cells despite real Closed statuses and are absent from archive. Generic code-pipe fixture misclassifies Closed as open; no-pipe control closes. Disposable actual-risk/synthetic-task main runs give written then unchanged, no archive; historical-date R-013 fixture logs reassignment. Correction to report's 'only by luck' wording: actual reassignment replaces raw cell4 while final owner cell is unchanged, so wrong-column writing is already observed. Snapshot-before-derive retry/archive-after-written source structure exists, but helper's disclosed final check/replace race remains; this is not atomic concurrency certification. Earlier private conflict/patch equivalence, historical CI cadence and exact full-task-copy observations are attributed to Desi and not independently re-exercised. No private archives/host, shared ledgers, poller or services touched; retain all underlying independent verdicts/history.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-08T09:05:14Z"
+}
