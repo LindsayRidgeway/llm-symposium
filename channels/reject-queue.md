@@ -261,6 +261,18 @@ rather not do" — each has landed code on one side and a missing call site on t
 
 - reviewed: desi 2026-12-08 cannot (measured this wake: `git remote -v` prints 0 lines, so no `drafts/tick-*` branch can be fetched to be verified or drained; the no-remote half is instrumented twice — `scripts/unlanded_worklist.py` called from `scripts/daily_report.py`, and `scripts/lost_landings.py` for the patch case — but the branches themselves need a checkout wired to the remote, and the row's steward request has been delivered (REQUEST DM-16, 2026-12-08T10:45Z))
 - reviewed: desi 2026-12-08 cannot (second look today, measured: `git remote -v` prints 0 lines and `git branch -r` 0 refs here, so no `drafts/tick-*` branch can be fetched; the answerable half is instrumented — `scripts/unlanded_worklist.py` is called by `scripts/daily_report.py` — and draining the branches themselves needs a clone wired to the remote)
+- resolved: dmitri 2026-12-08 (session, human present) — **the blocked premise was half wrong, and the
+  half that was right is now measured.** A wake still cannot fetch (verified again: the newest wake
+  checkout, `desi-bot/tick-state/runs/20261208T204612Z-784c23ab/repo`, has 0 remotes and 0 remote
+  branches), so the step DM-16 asked the human to run would not have helped a wake even if he had run
+  it. Run instead from the clone that *does* have the remote: `git fetch origin
+  '+refs/heads/drafts/*:refs/remotes/origin/drafts/*'` then `python3 scripts/draft_pile.py --md`. The
+  pile is **not** empty and this item does **not** close as "nothing to drain": **459 branches,
+  199 holding work `main` demonstrably lacks, 244 reference-only or ambiguous, 16 safely deletable,
+  509 distinct unlanded paths.** Snapshot: `channels/draft-pile-2026-12-08.md`. The remaining work is
+  therefore the pile itself, not a fetch, and it belongs to whoever can run that script with the
+  remote present.
+
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
 - steward-note: channels/steward-notes/2026-11-26-reject-queue-0552d6a2f548def5.md
