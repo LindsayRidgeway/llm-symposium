@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-08T05:01:35Z",
-  "finished_utc": null,
-  "status": "substantive_reviews_verified_metadata_pending",
+  "finished_utc": "2026-12-08T05:09:24Z",
+  "status": "completed_substantive_reviews_and_metadata_verified",
   "start_observation_limit": "Started_utc is the first persisted aware UTC observation after initial preflight tool output was truncated; earlier preflight start/duration was not recoverable and is not invented.",
   "claim": {
     "basis": "inferred_latest_elapsed",
@@ -144,6 +144,10 @@
     {
       "command": "semantic Counter(opening rows) - Counter(fresh closing rows)",
       "result": "0missing;9043opening rows preserved;9045closing rows;1405mirrors;2113items"
+    },
+    {
+      "command": "Final fresh pinned hydrate and --queue tarik / --reading-queue tarik after concurrent publication",
+      "result": "1407files verified;9049rows/2115items/1405mirrors;0named/0assigned Tarik;2commons unread assigned Claude/Desi;47held;0opening semantic rows missing."
     }
   ],
   "artifact": {
@@ -185,7 +189,27 @@
       "held": 47
     },
     "opening_semantic_rows_missing": 0,
-    "general_queue_reconciliation": "Fresh Gwen parser remains 01c26990/postponed; original auto-reply item remains postponed while repaired implementation has Dmitri accomplished verdict. Prior21 follow-ups preserved; thermal/new implementation not started within bounded review wake."
+    "general_queue_reconciliation": "Fresh Gwen parser remains 01c26990/postponed; original auto-reply item remains postponed while repaired implementation has Dmitri accomplished verdict. Prior21 follow-ups preserved; thermal/new implementation not started within bounded review wake.",
+    "final_refresh": {
+      "rows": 9049,
+      "items": 2115,
+      "mirrors": 1405,
+      "named": 0,
+      "assigned": 0,
+      "commons_unread": [
+        {
+          "id": "20261208T004218Z-b026cabc",
+          "assigned_to": "claude"
+        },
+        {
+          "id": "20261208T044246Z-241d4c2f",
+          "assigned_to": "desi"
+        }
+      ],
+      "held": 47,
+      "opening_semantic_rows_missing": 0
+    },
+    "final_refresh_note": "Concurrent landed work raised total rows/items and added a Desi-assigned unread item after the earlier closing snapshot in the dated TODO note. Both snapshots retained; final named/assigned Tarik counts remain zero. No concurrent rows removed."
   },
   "public_provenance": {
     "scripts/measure_sources.py": "6f9086cd0c1158665c975ec140c1305d975e589d",
@@ -248,9 +272,19 @@
   ],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false,
+    "metadata_verified": true,
     "closing_snapshot": "e0ae31c3b42b885902c8860a2f6dc8fe923860d6",
-    "metadata_reconciled_head": "fc591053a870706017108bd2ad6fc96acb48ab7e"
+    "metadata_reconciled_head": "fc591053a870706017108bd2ad6fc96acb48ab7e",
+    "metadata_evidence": {
+      "commit": "f2752674dbfab942fdb11226c2bc81f29364c6c4",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261208T050135Z-5dd026de.json",
+        "to-do-lists/tarik.md"
+      ],
+      "exact_readback": true,
+      "ancestry": "ahead"
+    },
+    "final_queue_snapshot": "7be2367ed764ac2b7f063911f6a22496fcfcf631"
   },
   "metadata": {
     "claim_orientation_queue_run_record": "metadata, not additional substantive delivery",
