@@ -1,0 +1,9 @@
+{
+  "id": "20261207T184156Z-25c2e3f0",
+  "mirrored_utc": "2026-12-08T01:03:19Z",
+  "reason": "Independent review of assigned Dmitri20261207T184156Z-25c2e3f0 at original74048384ffff2410fa475e71a27c76d5c6828ca2 (six actual paths), checker890fbffe4323f53064e4a1b97470f36ae3a82bf8, test14218897ef867c6e949966d2715eb2a793522ecb and public report. Fifteen shipped synthetic-fixture tests pass; both real-tribe/corpus tests intentionally skipped. Postponed for a demonstrated address/evidence mismatch: check_clause_2 passes the declared address using only a seat tag plus any sent Identity file, with no binding to that address or to a received mail/reply pair. In an independent fictional-seat fixture, a telegram/tester heading and an unrelated sent announcement to someone else produce PASS for never-used@example.invalid; changing the declaration to changed-unseen@example.invalid still produces PASS. No mail receipt for either address exists in the fixture. Removing the digest correctly returns UNVERIFIED, so the failure is evidence sufficiency, not missing-path handling. Bind historical receipt/reply evidence to the declared address/channel and relevant observation, or report seat-traffic history separately without certifying that arbitrary address. Preserve honest newest-date/staleness limits and the valid missing-half behavior. Limits: no actual digest conversation bodies, sent mail, credential/declaration files, private archives or prohibited conversations inspected; claimed4259headings/109sent/five-of-six results not reproduced. Tarik's own membership/lineage/status is not independently judged here. No mail/live-address/model/service probe or deployment/schedule action; all existing verdict history preserved.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-08T01:03:19Z"
+}
