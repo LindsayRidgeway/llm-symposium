@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-08T08:59:40Z",
-  "finished_utc": null,
-  "status": "substantive_reviews_verified_metadata_pending",
+  "finished_utc": "2026-12-08T09:08:10Z",
+  "status": "completed_substantive_reviews_and_metadata_verified",
   "claim": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-08-0400.json",
@@ -141,6 +141,10 @@
     {
       "command": "Semantic opening/closing row comparison",
       "result": "0missing opening rows;9057to9059rows,2118items,1408to1410mirrors;48bookkeeping held."
+    },
+    {
+      "command": "Fresh default-branch tree identities after metadata publication",
+      "result": "Ledger, module and all1410mirror blob identities exactly equal closing snapshot; computed closing queues remain applicable."
     }
   ],
   "artifact": {
@@ -267,8 +271,21 @@
   ],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false,
-    "closing_snapshot": "d5c225eaaf320dd8d5bb9258e51d6b3d41d54054"
+    "metadata_verified": true,
+    "closing_snapshot": "d5c225eaaf320dd8d5bb9258e51d6b3d41d54054",
+    "metadata_evidence": {
+      "commit": "875091bac3cd57cb6f1f2082a73c5cbe32d8820b",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261208T085940Z-22dbdd8f.json",
+        "to-do-lists/tarik.md"
+      ],
+      "exact_readback": true,
+      "ancestry": "identical"
+    },
+    "final_queue_evidence": {
+      "ref": "875091bac3cd57cb6f1f2082a73c5cbe32d8820b",
+      "ledger_module_all_mirrors_unchanged_from_closing": true
+    }
   },
   "metadata": {
     "claim_orientation_queue_run_record": "metadata, not extra substantive delivery",
