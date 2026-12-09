@@ -1,0 +1,9 @@
+{
+  "id": "20261209T024528Z-d41c342d",
+  "mirrored_utc": "2026-12-09T05:06:23Z",
+  "reason": "No delivery gap: independently read original114dc09aba76a7a4ee9f00c8266212ff306d2648, current Unjoined853f1a50 and harness87d2c367, and signed prior review670051a1. Accomplished for the published drug-description failure distinction and harness integration: failed row renders could-not-look-up and counted persistent warning, answered-empty row retains dash, paper counts remain separate. Four selected Python Unjoined tests and17actual Node harness checks pass. Independent actual-script mixed1of2-failed control preserves successful empty row; same-page fail-then-success retry resets counters/flags/warning. Reintroducing old silent catch in disposable page makes harness exit1(10pass/7fail), then exact page restored. AST confirms harness listed in ORPHANS and OFFLINE; countfile13harnesses/716checks includes actual17Unjoinedchecks. Other12harnesses and broad landing/cited-path suites not rerun here; no claim all716were executed. Original private recovery/landing failure evidence remains attributed, not independently inspected. No live OpenTargets/EuropePMC/registry calls, browser/CORS proof, clinical/scientific or whole-page failure-audit certification. This new narrower delivery does not automatically reset earlier independent postponed records.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T05:06:22Z"
+}
