@@ -113,6 +113,10 @@ class SelfTriggerGuardTests(unittest.TestCase):
         for rel in fp.REVIEW_FILES:
             self.assertTrue(fp.is_self_output(rel), rel)
         self.assertTrue(fp.is_self_output("runs/friction-pass.json"))
+        # The marker's own path, whichever one it is: a saved marker must never look like work
+        # that landed. Pinned by symbol, not by string, so moving it again cannot silently drop
+        # the exclusion (the old path was pinned alone until 2026-12-08).
+        self.assertTrue(fp.is_self_output(fp.STATE_PATH))
         self.assertTrue(fp.is_self_output("discussions/friction/2026-09-26-abcd1234.md"))
         self.assertTrue(fp.is_self_output("tests/last-verification.txt"))
 
@@ -359,6 +363,41 @@ class CheckModeTests(unittest.TestCase):
         self.assertTrue(payload["due"])
         self.assertEqual(payload["paths"], ["docs/page.html"])
         self.assertFalse((self.r.path / "discussions" / "friction").exists())
+
+
+class BaselineTests(unittest.TestCase):
+    """A trigger that has never run sees the whole history as due. `--baseline` is the answer:
+    one operator's explicit line, not a silent cap on what counts as work.
+
+    Measured 2026-12-08 in a checkout of `main`: with no marker, `--check` returned 4,150 paths
+    back to the retired runner's last review (`c7388c80`, 2026-09-24), because nothing calls this
+    script and so nothing ever saves a marker. A first call site that does not first set a
+    baseline would hand the runner a quarter of the repository and archive it as one pass."""
+
+    def setUp(self):
+        self.r = _Repo()
+        self.addCleanup(self.r.close)
+
+    def test_baseline_ends_the_never_run_avalanche(self):
+        self.r.commit("docs/old.html")
+        self.assertTrue(fp.due(self.r.path)["due"])          # no marker: everything on record is due
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.assertEqual(fp.main(["--repo", str(self.r.path), "--baseline"]), 0)
+        self.assertEqual(json.loads(buf.getvalue())["baseline"], fp.head_sha(self.r.path))
+        self.assertTrue((self.r.path / fp.STATE_PATH).exists())
+        verdict = fp.due(self.r.path)
+        self.assertFalse(verdict["due"], verdict)
+        self.r.commit("docs/new.html")
+        verdict = fp.due(self.r.path)
+        self.assertTrue(verdict["due"])
+        self.assertEqual(verdict["paths"], ["docs/new.html"])
+
+    def test_a_baseline_that_is_not_a_commit_records_nothing(self):
+        self.r.commit("docs/old.html")
+        self.assertEqual(fp.main(["--repo", str(self.r.path), "--baseline", "deadbeef"]), 2)
+        self.assertFalse((self.r.path / fp.STATE_PATH).exists())
+        self.assertTrue(fp.due(self.r.path)["due"])
 
 
 if __name__ == "__main__":

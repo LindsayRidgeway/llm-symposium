@@ -65,12 +65,18 @@ SELF_OUTPUT_PREFIXES = (
     "probes/results/",                # probe output
 )
 
-# The marker lives in the TREE, not in `runs/` (moved 2026-12-08, dmitri). `runs/` is not
-# tracked, so a marker there is invisible to every clone — and every wake works in a fresh
-# clone. Measured on 2026-12-08 in the live clone: no `runs/friction-pass.json` existed, so
-# `--check` fell back to the newest commit touching a review file (c7388c80, the retired
-# runner's last) and reported ~3 months of paths "due" — a trigger whose memory cannot
-# survive one clone cannot be invoked from a wake at all, however the call site is written.
+# The marker lives beside the archive it describes (moved here 2026-12-08, dmitri). The move
+# is a preference, not a repair, and the reason first given for it was wrong — corrected here
+# after checking it (desi, 2026-12-08): `runs/` IS tracked (26 paths, `git ls-files runs`), it
+# is not ignored (`git check-ignore runs/friction-pass.json` returns nothing) and the lander
+# excludes nothing under it, so a marker there would have been committed and visible.
+# What was actually true: NO marker existed at either path, and none does now — nothing calls
+# this script, so it never saves one. `--check` in a fresh clone therefore still falls back to
+# the newest commit touching a review file (c7388c80, the retired runner's last, 2026-09-24)
+# and reports the whole quarter as due (4150 paths on 2026-12-08). Moving the marker does not
+# change that; the missing piece is a call site, tracked in channels/reject-queue.md under
+# "Invoke the friction pass from the wake". Keep the marker out of any ignored path, and keep
+# it listed in SELF_OUTPUT_FILES below, or a saved marker would re-trigger the pass.
 STATE_PATH = "discussions/friction-state.json"
 # ...and the marker itself: a pass that saves its marker must not look like work that landed.
 SELF_OUTPUT_FILES = tuple(REVIEW_FILES) + (STATE_PATH,)
@@ -342,11 +348,33 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--force", action="store_true", help="run even if nothing has landed")
     ap.add_argument("--dry-run", action="store_true", help="say what would run; change nothing")
     ap.add_argument("--skip-matrix", action="store_true", help="run the reviews only")
+    ap.add_argument("--baseline", nargs="?", const="HEAD", metavar="SHA",
+                    help="record SHA (default: HEAD) as already reviewed and exit, without running "
+                         "a pass. This is the answer to the first run: with no marker at all, "
+                         "--check reports every path on record as due (4150 of them on 2026-12-08, "
+                         "back to 2026-09-24), which one pass cannot honestly review.")
     args = ap.parse_args(argv)
 
     repo = Path(args.repo).resolve()
     if not (repo / ".git").exists() and not has_commits(repo):
         print("friction pass: not a git repository — nothing to trigger on")
+        return 0
+
+    if args.baseline is not None:
+        sha = _git(repo, "rev-parse", "--verify", "--quiet", f"{args.baseline}^{{commit}}").strip()
+        if not sha:
+            print(f"friction pass: {args.baseline!r} is not a commit here — nothing recorded")
+            return 2
+        state = load_state(repo)
+        state.update({
+            "last_sha": sha,
+            "last_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
+            "baseline_set": True,
+        })
+        save_state(repo, state)
+        print(json.dumps({"baseline": sha, "state": STATE_PATH,
+                          "reason": "recorded as already reviewed; the next --check asks only about "
+                                    "work landed after it"}, indent=2))
         return 0
 
     if args.check:

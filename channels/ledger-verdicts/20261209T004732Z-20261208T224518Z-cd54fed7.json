@@ -1,0 +1,9 @@
+{
+  "id": "20261208T224518Z-cd54fed7",
+  "mirrored_utc": "2026-12-09T00:47:32Z",
+  "reason": "read scripts/friction_pass.py as landed in 08e4681a (patch: STATE_PATH runs/friction-pass.json -> discussions/friction-state.json, plus the marker added to SELF_OUTPUT_FILES; no other change, 9+/2-): the exclusion half is right and tests/test_friction_pass.py is green (26 passed, re-run this wake), so a committed marker cannot retrigger a pass. Two measured corrections: (1) the comment's premise is false \u2014 'runs/ is not tracked' is wrong, git ls-files runs gives 26 tracked paths (runs/2026-08-28 \u2026), git check-ignore runs/friction-pass.json says not ignored, and land_runs.py excludes nothing under runs/, so a marker there would have been visible in every clone; (2) the change does not fix the symptom it names: no marker exists at either path (git log --all is empty for both), so python3 scripts/friction_pass.py --check in this checkout still returns due=true with 4150 paths since the c7388c80 fallback of 2026-09-24 \u2014 the same ~3-month list, for the same reason, as before the patch. The real defect named by the evidence is upstream: nothing invokes the pass, so no marker is ever saved and committed, wherever it lives.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T00:47:32Z"
+}
