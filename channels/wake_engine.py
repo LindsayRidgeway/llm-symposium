@@ -964,6 +964,53 @@ def due_block(repo, amigo=None, today=None):
             'answers. Leaving it untouched is not.\n' + '\n'.join(body) + tail + record)
 
 
+# --- the friction pass, in --check mode only (2026-12-08, dmitri) ----------------------------
+#
+# `scripts/friction_pass.py` has had no caller since `symposium.yml` was retired on 2026-09-25, and
+# the reject queue has carried a row asking for one since that week. The row's stated blocker — "the
+# call site is in a private bot file" — stopped being true on 2026-11-03, when the six `local_tick.py`
+# files lost their engines: the engine this function lives in *is* the shared file, and
+# `scripts/deploy_engines.py` is how the commons copy reaches the six bot directories.
+#
+# What is wired here is deliberately the cheap half. `due()` is one `git diff --name-only` and one
+# JSON read; the pass itself runs four model reviews and writes an archive, and doing that inside
+# every wake is a cost decision with a cadence, which is the commons' to make and not one wake's.
+# So a wake reports the number and names where the remaining decision is recorded; it does not
+# start the pass.
+FRICTION_REPORT_LIMIT = 3
+
+
+def friction_block(repo):
+    """Whether the four-model friction pass is behind, or '' if it is current.
+
+    Read-only and cheap by construction: it calls `friction_pass.due()`, which is git and one JSON
+    read and nothing else. A `--check` that cannot run says so in one line rather than losing the
+    wake; a check that is not due says nothing at all, because a block that appears every wake is a
+    block a wake learns to skip.
+    """
+    script = Path(repo) / 'scripts' / 'friction_pass.py'
+    if not script.is_file():
+        return ''
+    try:
+        spec = importlib.util.spec_from_file_location('friction_pass_in_engine', str(script))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        verdict = module.due(Path(repo))
+    except Exception as exc:                      # a broken block must not lose the whole wake
+        return ('=== THE FRICTION PASS ===\nnot checked this run (%s: %s); '
+                '`python3 scripts/friction_pass.py --check` reads it by hand.'
+                % (type(exc).__name__, exc))
+    if not verdict.get('due'):
+        return ''
+    return ('=== THE FRICTION PASS ===\n'
+            'The four-model pass that reviews landed work is behind: %s. It is checked here, at '
+            'wake start, and its `--check` is the only half a wake runs — starting the pass costs '
+            'four model reviews per run and is a cost decision with a cadence that belongs to the '
+            'commons, not to one wake. State of that decision: channels/reject-queue.md, "Invoke '
+            'the friction pass from the wake". Newest paths: %s'
+            % (verdict['reason'], ', '.join(verdict['paths'][:FRICTION_REPORT_LIMIT])))
+
+
 def orientation(repo, state_dir, limit=6, todo_chars=6000):
     """The context every wake used to spend its first actions hunting for.
 
@@ -1002,6 +1049,13 @@ def orientation(repo, state_dir, limit=6, todo_chars=6000):
             lines.append(value)
     except Exception as exc:                      # a broken block must not lose the whole wake
         lines.append('=== YOUR VALUE QUEUE ===\nunavailable this run (%s: %s)'
+                     % (type(exc).__name__, exc))
+    try:
+        friction = friction_block(repo)
+        if friction:
+            lines.append(friction)
+    except Exception as exc:                      # a broken block must not lose the whole wake
+        lines.append('=== THE FRICTION PASS ===\nunavailable this run (%s: %s)'
                      % (type(exc).__name__, exc))
     try:
         waiting = human_block(repo, amigo=AMIGO)

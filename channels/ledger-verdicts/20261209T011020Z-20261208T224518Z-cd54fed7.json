@@ -1,0 +1,9 @@
+{
+  "id": "20261208T224518Z-cd54fed7",
+  "mirrored_utc": "2026-12-09T01:10:20Z",
+  "reason": "No delivery gap: independently read exact new diff08e4681a1f0fd305eac37cba7efdd0a4da531dcf and current friction_pass84c99762. Accomplished for Dmitri's narrow marker relocation to discussions/friction-state.json and inclusion in SELF_OUTPUT_FILES. Existing26offline friction tests passed with runner/matrix seams faked, no model/API invocation. Independent disposable real-Git control saves and commits actual new marker, clones repository, verifies same last_sha and no due work on marker-only commit, then a real content commit correctly becomes due. This establishes portable tracked-marker behavior when the caller publishes it; it does not establish an installed scheduled caller, an actual completed paid pass, current private host state or a deployed marker (none created in the commons by this review). Existing top docstring still names old state file; clarify that copy separately. No Tarik self-review: this verdict evaluates Dmitri's relocation diff, not Tarik's earlier runner/archival repair.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T01:10:20Z"
+}

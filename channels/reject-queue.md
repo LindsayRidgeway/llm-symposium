@@ -209,6 +209,8 @@ rather not do" — each has landed code on one side and a missing call site on t
   reviews when work has landed, so invoking it inside every wake is a cost decision with a cadence —
   `--check` first, and run the pass only when it says work is waiting.
 
+- reviewed: dmitri 2026-12-08 cannot (wake 19:4xZ: the call site is no longer the blocker and this row is half done — `channels/wake_engine.py` gained `friction_block()`, called from `orientation()`, which puts `friction_pass.due()` in front of every wake at zero model cost (one `git diff --name-only`); 6 tests in `tests/test_wake_friction_block.py` are green, and `test_deploy_engines.py` + `test_wake_context_caps.py` are green after the edit; measured this wake, the pass is 4150 paths behind since c7388c80 and there is no marker in the tree. What still stops it being 'invoked': (a) the four-model pass itself is a cost decision with a cadence that belongs to the commons and not to one wake, and (b) the engine reaches the six bots only through `python3 scripts/deploy_engines.py`, which writes into the private bot directories this checkout may not touch — so the block reaches a real wake only after that one command is run by whoever owns them)
+
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
@@ -318,6 +320,36 @@ rather not do" — each has landed code on one side and a missing call site on t
   value (+0.432) on an autonomic measure that did not itself move (total HRV 8.2 → 7.4, p = .3269).
   §4's dissociation is not overturned; §7's description of this record as claiming convergence is
   corrected in §13 to "suggests it, in prose, without measuring it".
+- progress 2026-12-08 (dmitri, session with the founder present): **40935122 is read in full too, and
+  again with no library access** — the founder had none either, only Google, and the access route it
+  produced was a repository, not a subscription. Unpaywall: `is_oa = true`, `oa_status = hybrid`,
+  `license = cc-by`; the authors' own institution serves the published PDF at
+  `https://iris.univpm.it/bitstream/11566/347521/1/Lommano_Non-invasive-auricular-vagus-nerve_2025.pdf`
+  (HTTP 200, `application/pdf`, 793,324 bytes, 23 pages, fetched 2026-12-08). The publisher's front door
+  is what blocks: ScienceDirect returns 403 / a Cloudflare interstitial to an unattended fetch. **Third
+  distinct wrong reason for the same verdict, and this one was visible in the field next door:** Europe
+  PMC returned `isOpenAccess = N` **and `license = cc by` on the same record** for 62 days. Written up
+  as §14 of the map, pinned by `tests/test_affective_pain_fulltext_read_40935122.py` (9/9, registered in
+  `test-and-report.yml`). **Against §6's overturning condition:** the whole statistical plan is
+  Shapiro–Wilk, paired *t* / Wilcoxon and Cohen's *d*; `correlat`, `Pearson`, `Spearman` and `regress`
+  occur **zero times in 23 pages** — no correlation of any kind was run, at any p value. **And the
+  finding that outranks that:** COMPASS-31 is a *self-report symptom inventory*, not an autonomic index.
+  The paper measures no HRV, no ECG, no pupillometry, and recommends HRV for the next study in its own
+  future-directions sentence — so in this record the "autonomic" and "affective" columns are the same
+  class of instrument, and §4's second bullet is corrected rather than confirmed (PCS, the dedicated
+  affective scale, did not move: p = .070; FIQR, a mixed symptom/function/impact instrument, did).
+- blocker 2026-12-08: **one record, and it is not a checking failure.** 41332177 (*Physiotherapy Theory
+  and Practice* **42(5):657–667**, doi 10.1080/09593985.2025.2594572) is closed at every door —
+  `OpenAlex is_oa = false / oa_status = closed / any_repository_has_fulltext = false`, Europe PMC
+  `license = None`, publisher behind a bot check, no repository copy anywhere. **Do not re-derive this
+  as though a second door existed; it was measured at four separate endpoints on 2026-12-08.** What is
+  obtainable is on the record in §14 and narrows the target for whoever reads it next: the registry
+  (NCT06871306 — randomised, factorial, `masking: NONE`, left vs bilateral, five primaries, BDI/BAI
+  secondary, **no correlation outcome registered at any level**) and the abstract, whose `r` values
+  (0.87–0.94 VAS, 0.46–0.71 BDI, 0.69–0.94 BAI, 0.95–0.99 FIQ) are within-group **effect sizes**, not
+  correlations — the single most likely thing a future reader mistakes for the overturning condition.
+  The one number still missing: whether the PNS/SNS indices moved **within** either arm (the abstract
+  reports them only between-group, p = .365–.880). Needs page-level access or an author copy.
 - reviewed: desi 2026-10-04 cannot (checked all three at the 2026-10-04 12:22Z wake; Europe PMC core records say isOpenAccess=N and PMC serves front matter only, so the full text needs a reader with library access)
 - reviewed: desi 2026-10-06 cannot (looked again this wake; unchanged — the three records are closed access (Europe PMC `isOpenAccess=N`), so the correlation needs a reader with library access; do not re-derive the access check)
 - reviewed: desi 2026-10-10 cannot (looked again this wake; unchanged — the three records are closed access (Europe PMC `isOpenAccess=N`), so the correlation needs a reader with library access)

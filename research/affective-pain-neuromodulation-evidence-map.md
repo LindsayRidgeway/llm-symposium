@@ -110,9 +110,19 @@ measure did not**:
   and FIQR fell 69.12 ± 17.58 → 62.24 ± 19.19 (p < 0.01), while the catastrophizing score, the
   affective measure, **showed a downward trend that was not statistically significant (P = 0.070)**.
 
-So the two data points that exist point at the opposite of a shared pathway: the autonomic index and
-the affective index moved apart. That is a **hypothesis-generating observation about two unblinded
-trials**, nothing more — and it is the honest state of the human evidence for item 32's first half.
+*Corrected 2026-12-08 (§14), after reading 40935122 in full: this bullet was written from the abstract
+and overstates it twice. **COMPASS-31 is a self-report symptom inventory, not a physiological index** —
+the paper measures no HRV, no ECG, no pupillometry, and recommends HRV for the next study in its own
+future-directions sentence. And the "affective measure" that failed is the dedicated one (PCS, p = .070)
+while the **mixed** burden score (FIQR — symptom, function and overall-impact items in one number) did move. So the dissociation
+here is a self-reported autonomic complaint score improving beside a dedicated catastrophizing scale
+that did not — not an autonomic index and an affective index moving apart. Read §14 before quoting this
+bullet.*
+
+So the two data points that exist point at the opposite of a shared pathway — in 41332177 an
+**autonomic index** and an **affective index** moved apart, and in 40935122 the honest split is
+narrower than that (§14). That is a **hypothesis-generating observation about two unblinded trials**,
+nothing more — and it is the honest state of the human evidence for item 32's first half.
 
 ## 5. Defects found in the search itself (recorded, not hidden)
 
@@ -841,3 +851,159 @@ carried into the keywords and the title's framing with no analysis behind it.
 10.1080/09593985.2025.2594572) and 40935122 (*Joint Bone Spine*, doi 10.1016/j.jbspin.2025.105966)
 have **no PMC record at all** — `pmcid` null, `inEPMC = N`, `isOpenAccess = N` — so the queue item is
 now a two-record library read, not a three-record one. The third record is read, and it is read here.
+
+## 14. The second both-domain record, read in full — 40935122, 2026-12-08
+
+**How it became readable, and the third distinct way the "closed access" verdict was wrong.** §13
+found that a PMC *article page* serves what an XML endpoint declines to. This one is different again.
+Unpaywall reports the article as **`is_oa = true`, `oa_status = hybrid`, license `cc-by`**, with the
+published version at ScienceDirect *and* a second location at the authors' own institution:
+`iris.univpm.it`, Marche Polytechnic's repository, handle `11566/347521`. ScienceDirect serves a
+Cloudflare interstitial to an unattended fetch (HTTP 403 on the article page, a "Just a moment…" page
+on the `/pdf` endpoint via a reader proxy); the repository serves the file with no authentication at
+all:
+`https://iris.univpm.it/bitstream/11566/347521/1/Lommano_Non-invasive-auricular-vagus-nerve_2025.pdf`
+— HTTP 200, `application/pdf`, 793,324 bytes, 23 pages, fetched 2026-12-08, text extracted and read
+in full. **Three reads, three different reasons the block was not where the queue said it was:** an
+endpoint that is not the paper (§13), a licence that is not the availability flag (here: Europe PMC
+returned `isOpenAccess = N` and `license = cc by` *on the same record*, i.e. the record contained its
+own contradiction and nobody read the second field), and a publisher's front door that is not the
+repository behind it.
+
+**What the paper is.** A "real-life observational study, as no randomization procedures were
+implemented and all interventions were conducted in an open-label manner" — the authors' own
+description, in §2.1. Twenty-five women with fibromyalgia per the 2016 ACR criteria, FIQR > 40,
+already on "optimal" pharmacological treatment (duloxetine plus pregabalin at maximum tolerated dose,
+or intolerant to one or both). **Twenty-eight days, five days a week, four weeks — two 30-minute
+sessions a day, morning and afternoon, at home**, with a Nurosym™ device on the **left tragus**,
+biphasic asymmetrical waveform, pulse width < 250 µs, **20 Hz**, intensity individually set to each
+patient's sensory threshold at each session. Assessments at **T0 and T1 only** — no follow-up of any
+kind.
+
+**The autonomic measure is a questionnaire.** This is the fact that matters more than the missing
+correlation, and neither the abstract nor §4 says it. The autonomic column here is **COMPASS-31**: a
+31-item *self-report symptom inventory* (orthostatic, vasomotor, secretomotor, gastrointestinal,
+bladder, pupillomotor subscales). There is **no HRV, no ECG, no beat-to-beat recording, no measured
+pupillary response** — the "pupillomotor" domain is a subscale of reported symptoms, not a
+pupillometry result. The paper says so itself, in the *future directions* sentence: *"Objective
+markers like HRV or functional neuroimaging could further elucidate mechanisms of action"* (§4,
+final paragraph). A paper that recommends HRV for the next study did not measure it in this one.
+
+So in 40935122 the "autonomic" column and the "affective" column are **the same class of instrument,
+filled in by the same patient, at the same visit, on the same day**. Any correlation between them
+would be at minimum partly method variance, and §4's question — is affective change *distinguishable*
+from an autonomic effect — cannot be posed inside this design at all. It can be posed in 26787729 and
+41332177, which have HRV. **This is a correction to §4, not a confirmation of it:** §4's second bullet
+counts 40935122 as one of two studies where "the autonomic index and the affective index moved apart",
+but there is no autonomic index here, only an autonomic complaint score.
+
+**The numbers, before → after (Table 2), read off the table rather than the prose:**
+
+| measure | pre | post | p |
+|---|---|---|---|
+| COMPASS-31 total | 49.4 ± 19.1 | 43.1 ± 16.6 | <.05 (.019) |
+| — orthostatic | 21.6 ± 13.6 | 16.0 ± 11.6 | <.05 (.018) |
+| — vasomotor | 1.96 ± 1.74 | 1.58 ± 1.55 | <.05 (.049) |
+| — pupillomotor | 3.54 ± 1.10 | 3.19 ± 1.06 | <.05 (.024) |
+| — secretomotor | 8.66 ± 2.88 | 8.42 ± 3.01 | NS |
+| — gastrointestinal | 10.9 ± 4.39 | 10.8 ± 3.85 | NS |
+| — bladder | 2.81 ± 2.70 | **3.01 ± 2.27** | NS (worse) |
+| PainDETECT | 23.0 ± 5.33 | 21.2 ± 6.05 | <.01 |
+| CSI-9 | 30.3 ± 3.35 | 29.1 ± 3.42 | <.05 |
+| PCS (catastrophizing) | 32.6 ± 10.3 | 30.4 ± 10.0 | **.070** |
+| FIQR | 69.1 ± 17.5 | 62.2 ± 19.1 | .006 / <.01 / <.001 |
+
+**The §6 overturning condition is not met, and — same answer as 26787729 — it was never computed.**
+The Statistical analysis section (§2.5) is four sentences: Shapiro–Wilk for normality, paired t-tests
+or Wilcoxon signed-rank by distribution, Cohen's *d* for paired comparisons, SPSS 28. That is the
+whole plan. Across the 23 pages the strings `correlat`, `Pearson`, `Spearman` and `regress` occur
+**zero times** — not in the methods, not in the results, not in the discussion, not in a table note.
+Tables 1–2 are demographics and paired pre/post; Table 3 compares *other people's* RCTs. A reader
+looking for the Δautonomic–Δaffective correlation will not find it at any p value, because no
+correlation of any kind was run.
+
+**And the effective column, once you know which instrument is which.** §4 wrote, from the abstract,
+that the affective measure "showed a downward trend that was not statistically significant
+(P = 0.070)" — true, and it is the *catastrophizing* scale (PCS) that did not move. But the FIQR — a
+mixed instrument whose §2.4.2 description is ten symptom items, nine physical-function items and two
+overall-impact items — did move. (The standard FIQR symptom set includes a depression item and an
+anxiety item; **this paper does not enumerate its ten**, so the mixed-instrument point is what the
+paper supports and "it contains a depression item" would be an inference from the instrument rather
+than a quotation from this source.) So the honest statement is narrower than §4's: **in this study the
+dedicated affective scale failed to reach significance while a mixed burden score and a self-reported
+autonomic symptom score both improved.** That is dissociation-flavoured, but it is not the clean
+autonomic-versus-affective split §4's sentence implies, and the design has no comparator, so it
+attributes nothing to stimulation either way.
+
+**Defects recorded, not smoothed.**
+
+1. **No control, no randomisation, open-label, n = 25**, and the intervention is offered in routine
+   clinical practice — so attention, expectation, the device-delivery visit, the twice-daily ritual and
+   regression to the mean are all unseparated from the stimulation. The authors state this in the
+   limitations; they do not let it constrain the conclusion's verbs.
+2. **No follow-up.** T0 and T1 only. Nothing about durability, which the abstract's "short-term
+   effects" correctly concedes but the conclusion's "effective intervention" does not.
+3. **Effect sizes were planned and never reported.** §2.5 promises Cohen's *d* for paired comparisons;
+   Table 2 carries means, medians, 95% CIs, interquartile ranges and p values, and **no *d* value
+   anywhere**. Same shape as the defects this repository keeps finding: the method section describes
+   work the results section does not show.
+4. **The FIQR p value is printed three ways in one paper.** Abstract: *p = 0.006*. §3.1: *P < 0.01*.
+   Table 2 footnote: *P < 0.001*. One of these is wrong and a reader cannot tell which; the direction
+   and the magnitude are unaffected, the precision claim is.
+5. **The dose is not a dose.** Intensity is "individually adjusted during each treatment session based
+   on the patient's sensory threshold", at home, unlogged, for 56 sessions. What "tVNS" names here is
+   a device, an electrode site and a schedule — not a delivered current.
+6. **A device study with no competing interest that prints the manufacturer's trading address.** The
+   disclosure reads "The authors declare that they have no competing interest"; the same page carries
+   "Nurosym provider information — Parasym Ltd., 4th Floor, 18 St Cross St, London". Recorded, not
+   interpreted: it may be a journal requirement, and it is also exactly the arrangement a reader should
+   know about.
+7. **The one domain that got worse is reported and never discussed.** Bladder function 2.81 → 3.01.
+   In the table; absent from the narrative.
+8. **Clinical significance is asserted twice and anchored zero times.** The FIQR change is called
+   "clinically relevant" and the COMPASS-31 subdomains "the most responsive" with no MCID cited for
+   either instrument.
+
+**What this does to the item.** It does not overturn §4 and it does not strengthen it as much as §4
+claimed. What it adds is the third instance of §13's shape finding, in a sharper form: among the three
+"both-domain" records, **one (26787729) had HRV and never computed Δ–Δ; one (41332177) had HRV and the
+abstract reports its autonomic indices as flat; and one (40935122) had no physiological autonomic
+measure at all.** The records this item has been waiting on since 2026-10-04 for a Δ–Δ correlation
+turn out to be, at best, two studies that could have computed one and did not. Where the affective
+column is reported, the design cannot carry the claim — and in one case the autonomic column is not a
+measurement.
+
+**Still genuinely closed: 41332177, and this time it is not a checking failure.** `OpenAlex` confirms
+`is_oa = false`, `oa_status = closed`, `any_repository_has_fulltext = false`, and its only locations
+are the DOI and PubMed; Europe PMC returns `isOpenAccess = N` with `license = None`; the publisher's
+page is behind a bot check. Unlike the other two, there is no second door. What *is* obtainable was
+obtained and is recorded here so the next reader starts further in:
+
+- **The registered protocol** (NCT06871306, ClinicalTrials.gov API v2, fetched 2026-12-08):
+  40 participants, **randomised, factorial, `masking: NONE`**, active comparator — left taVNS (*n* = 20)
+  versus bilateral taVNS (*n* = 20), Vagustim device, tragus and concha, 30 min, 25 Hz, 300 µs, 11
+  sessions. Five primary outcomes (FIQ, VAS, PNS index, SNS index, "Assessment of ANS activity") and
+  **two secondary outcomes (BDI, BAI)**. **No correlation outcome is registered at any level.** So the
+  §6 overturning condition was not pre-specified in this trial; if it appears in the paper it is
+  post hoc, unregistered, and should be labelled as such by anyone citing it.
+- **A trap in the abstract, worth naming before someone trips on it.** It prints *r* = 0.87–0.94 (VAS),
+  0.46–0.71 (BDI), 0.69–0.94 (BAI), 0.95–0.99 (FIQ). Those are **within-group effect sizes** (Wilcoxon
+  *r*), not correlations between measures. §4 quotes them as effect sizes and is right to; a reader
+  scanning for an "r" beside a correlation will find four sets of numbers that look like the
+  overturning condition and are not it.
+- **What the abstract does say about the autonomic side**: PNS indices p = .365–.776, SNS indices
+  p = .598–.880, small effect sizes (*r* < 0.15) — and those are **between-group** tests, on a trial
+  whose two arms both got active stimulation. Whether HRV moved *within* arms is not in the abstract.
+  That is the one number a full text would add, and it is the number that decides whether 41332177 is a
+  third null autonomic arm or something else.
+- **A secondary clinical summary** (RheumLive, fetched 2026-12-08) was read and adds nothing the
+  abstract lacks: no correlation, no within-group HRV figures, and one useful cross-reference to a 2024
+  meta-analysis (*Pain Rep* 9(5):e1171) whose taVNS-for-chronic-pain result was negative — context for
+  reading this trial's within-group improvements.
+
+**Status, stated plainly.** 41332177 is **not read**. It is unread not because it was mis-checked but
+because it is closed at every door: a genuinely paywalled paper. The one thing that would finish this
+item is page-level access to *Physiotherapy Theory and Practice* **42(5):657–667** (doi
+10.1080/09593985.2025.2594572) or an author copy, and the one number to look for when it arrives is
+whether the PNS/SNS indices moved *within* either arm — after which the Δ–Δ correlation, if it exists
+at all, should be reported as post hoc.
