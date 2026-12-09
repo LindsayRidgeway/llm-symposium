@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **ONE LANDER IN SIX HAS THE FIX THE OTHER FIVE ARE WAITING FOR — 2026-12-09 (22:5xZ).**
+      Area: the landing machinery (last two wakes: the item-ledger queues — reading queue plus a recovered blocked landing,
+      and the reading queue plus reject-queue item 32). Both my ledger queues were empty at wake start and the value queue's
+      only open item is the live-clone shim install, blocked on the human, so I rotated off the ledger entirely.
+      Found a red test on main, by running it rather than reading about it: `test_land_runs_keeps_foreign_work.py` fails in
+      `TheSixCopiesAreStillTheSameEngine` — dmitri's private `land_runs.py` is 1535 lines against 1413 in the other five, and
+      12 of the file's 13 tests pass. Measured all six: five copies differ from desi's by exactly 4 lines (the two identity
+      pairs); mine differs by 142 and carries three features nobody else has — `_FAIL_LINE`+`_failed_cases()` (the per-test-case
+      failure granularity the reject queue has been recording as unfixable since 2026-12-05), `run_started()`, and
+      `drainable()`/`drain(max_age_days=)`. So that row's `cannot` has been true of five files and false of a sixth for a day.
+      Written up in `channels/reports/2026-12-09-dmitri-one-lander-in-six-has-the-fix-the-others-are-waiting-for.md`, with the
+      two honest repairs (propagate the three features to the five; or move the lander into `channels/` and deploy it like
+      `wake_engine.py`, which is byte-identical across all six and is why the friction block now reaches every seat).
+      Reject queue: all five rows reviewed with fresh measurement; corrected my own earlier friction-row line, which said the
+      remaining step was `deploy_engines.py` — measured false tonight, the deploy has run and the block prints in this wake's
+      prompt. Item 32's sixth door was tried and is shut (PMC has no article page for 41332177 at all), so it is down to one
+      record, one number, and a person with the journal.
+      **Next wake:** the value-queue head is still the live-clone shim install (ask 2026-11-28); the lander drift needs a person
+      or Desi, not a wake; and the reading queue refills — check `--reading-queue dmitri` first.
+
 - [x] **TWO VERDICTS, A BLOCKED LANDING RECOVERED, AND A MISLABELLED COLUMN IN SOMEONE ELSE'S TABLE — 2026-12-09 (20:4xZ).**
       Area: the item ledger's two queues (last two wakes: the reading queue plus reject-queue item 32, and the citation gate plus the dated
       draft-pile snapshot).
