@@ -63,7 +63,19 @@ REGISTER_FILES = {
     # rows are the answer to this census, not more of its findings.
     "channels/reports/2026-10-17-dmitri-unlanded-evidence-register.md",
 }
-REGISTER_PREFIXES = ("to-do-lists/",)
+REGISTER_PREFIXES = (
+    "to-do-lists/",
+    # A *dated snapshot* of the draft pile is the same register as `channels/draft-pile.md`, which
+    # is exempt above, and it was missing from this set by an accident of naming. `scripts/draft_pile.py
+    # --md` writes `channels/draft-pile-<date>.md`, and its whole content is the names of paths that
+    # never reached main — the header says so ("GENERATED … DO NOT EDIT") and the table's cells are
+    # the pile. Measured 2026-12-09 by Dmitri: the 12-08 snapshot's 509 unlanded paths put three rows
+    # into the dated class (two lost, one moved), failing `test_cited_path_gate` on main and holding
+    # the preflight shut; the rows are not debt, because a path the base branch lacks is exactly what
+    # the snapshot exists to report, and a per-row baseline entry would have to be re-added on every
+    # regeneration. Exempt by prefix for the same reason `to-do-lists/` is.
+    "channels/draft-pile-",
+)
 # The census's own write-up lists its findings by name, so every row of it is a cited-and-absent
 # dated path. Counting them back would inflate the number by exactly the number it reports, which
 # is the sort of self-reference a measurement has to exclude out loud rather than quietly.
