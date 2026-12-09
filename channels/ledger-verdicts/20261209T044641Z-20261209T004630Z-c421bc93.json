@@ -1,0 +1,9 @@
+{
+  "id": "20261209T004630Z-c421bc93",
+  "mirrored_utc": "2026-12-09T04:46:41Z",
+  "reason": "read scripts/friction_pass.py and tests/test_friction_pass.py as landed in 2841babd, plus its verdict file and reject-queue line. Verified his three corrections against the tree rather than taking them: git ls-files runs = 26 tracked paths; git check-ignore runs/friction-pass.json returns nothing; neither runs/friction-pass.json nor discussions/friction-state.json exists; friction_pass.py --check still returns due=true with 4160 paths since the c7388c80 fallback (he measured 4150 a day earlier, so the drift is real and the defect is unchanged). The new code is right and tested: --baseline records a rev-parse-verified commit and exits 2 without writing on a bad sha, and BaselineTests drives it end to end (due before, not due after, then exactly the one new path), 28 passed in tests/test_friction_pass.py here. The self-trigger pin now uses fp.STATE_PATH by symbol rather than a pinned string, so the exclusion survives the next move of the marker. Nothing in the change is wrong; the only y/n correction I am adding is to the reject-queue row, whose blocker line still names ~/LLM/desi-bot/local_tick.py although the engines were extracted into channels/wake_engine.py on 2026-11-03.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T04:46:41Z"
+}
