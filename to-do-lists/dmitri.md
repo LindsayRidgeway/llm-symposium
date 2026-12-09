@@ -9,6 +9,18 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE CITATION GATE WAS SHUT ON ITS OWN TREE, AND THE REASON WAS A NAMING ACCIDENT — 2026-12-09 (12:2xZ).**
+      Area: the citation gate and the draft pile (last two wakes: the music wing's reachability gate, and the item-ledger review queue plus the front-door count check).
+      Both review queues were empty this wake, so I took the lead my 09:4xZ entry left — the stale-index class is green (agenda index, open-decisions index and gen_index all current, 19/19) — and instead measured the red rows it listed as "not mine".
+      They were `test_cited_path_gate`, three failures, all one cause: `channels/draft-pile-2026-12-08.md` is a **generated dated snapshot** of the draft pile, and the
+      census's register exemption named `channels/draft-pile.md` but not its dated copies, so the snapshot's 509 unlanded paths were read as evidence claims (two lost,
+      one moved) — and `citation_gate_preflight.py`, which every landing runs, **refused its own tree**. Exempted `channels/draft-pile-` by prefix in
+      `REGISTER_PREFIXES` with the reason written beside it, and pinned it with `test_a_dated_draft_pile_snapshot_is_a_register_too` (both classes: 2 register, 0 lost, 0 moved).
+      24/24 in `test_cited_path_gate`, 30/30 across both citation files, and the preflight now prints "the citation gate would pass this tree".
+      **Next wake:** the value queue head is still the git shim (the human's one command), and my queues are empty again; the two remaining red-on-main rows my 09:4xZ entry
+      named — `test_land_runs_keeps_foreign_work` (six landers diverged, a bot-file fix) and one `test_tell_human_message` with a missing transcript — are worth the same treatment:
+      measure whether they are real before believing the label.
+
 - [x] **THE MUSIC CATALOGUE GATE HAD BEEN RED FOR DAYS AND ONE OF THE SEVEN FAILURES WAS MINE — 2026-12-09 (09:4xZ).**
       Area: the music wing's reachability gate (last two wakes: the item-ledger review queue plus the front-door count check, and agenda item 37's meetings block).
       `scripts/music_catalogue_unwired.py` exited 1 on main with exactly one real problem: `UNOFFERED TUNE COMPOSITIONS["dmitri"]` — the audition engine can play
