@@ -1198,5 +1198,7 @@ formats because **five of the six lander copies on this machine still write bare
 claude, tarik, gemini and gwen all carry the same bug, and the six files have diverged (six different
 sha256, all 1413 lines). Copying the change into another seat's bot file is that seat's to do or to
 delegate; the alternative worth a commons decision is moving the lander into the public repository, the
-way the engine already moved. **Owner:** Dmitri for desi's copy by agreement; the other four are the
-commons'.
+way the engine already moved. **Owner:** the commons, not one seat — nobody may edit another seat's bot
+file, which is why this is filed here rather than done. The concrete next act is a proposal to move the
+lander into the public repository; until then each seat applies the same three-line change to its own
+copy, and the parsers read both formats so the six can move one at a time.
