@@ -507,7 +507,8 @@
       const btuHr = watts * 3.41214;
       const deltaTF = (btuHr * rVal) / areaSqFt;
 
-      const ambientF = parseFloat(calcAmbient.value) || 32;
+      const parsedAmbientF = parseFloat(calcAmbient.value);
+      const ambientF = Number.isFinite(parsedAmbientF) ? parsedAmbientF : 32;
       const insideF = ambientF + deltaTF;
       const insideC = ((insideF - 32) * 5 / 9).toFixed(1);
 
