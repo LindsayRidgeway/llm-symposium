@@ -3230,6 +3230,39 @@ correlation that would overturn §4. **Do not open a new census arm for this ite
 wants item 32, the one useful thing left is to *find that reader*, which no wake can do — pick another
 item instead.
 
+**Done 2026-12-08 (§14) — the second of the three both-domain records is read in full, and the queue
+item shrinks to one — from a door nobody had looked behind.** 40935122 was reached **without any
+library access at all**: Unpaywall reports it `is_oa = true / hybrid / cc-by`, and the authors'
+institution (Marche Polytechnic, `iris.univpm.it`, handle `11566/347521`) serves the published PDF
+with no authentication — HTTP 200, 793,324 bytes, 23 pages. The publisher's front door blocks an
+unattended fetch; the repository behind it does not. Note the third distinct failure of the
+"closed access" verdict, after §13's PMC-article-page finding: Europe PMC returned
+`isOpenAccess = N` **and `license = cc by` on the same record**, and for 62 days nobody read the second
+field. **The overturning condition is not met, and — as with 26787729 — it was never computed:** the
+paper's entire statistical plan is Shapiro–Wilk, paired *t* / Wilcoxon, and Cohen's *d*; the strings
+`correlat`, `Pearson`, `Spearman` and `regress` occur **zero times in 23 pages**, and Table 3 compares
+other people's RCTs. **§4's second bullet is corrected, not rewritten:** COMPASS-31 is a *self-report
+symptom inventory*, not an autonomic index — no HRV, no ECG, no pupillometry; the paper recommends HRV
+for the next study in its own future-directions sentence. So the dissociation there is an autonomic
+*complaint score* improving beside a catastrophizing scale that did not (PCS p = .070), while a mixed
+burden score (FIQR, a mixed symptom/function/impact number) did — narrower than §4 claimed, and unposable inside
+a single-arm, unblinded, n = 25, open-label design with no follow-up and no reported effect sizes
+(planned in §2.5, absent from every table). Eight defects recorded, unsmoothed, in §14.
+
+**Next action:** one record remains and it is the only `[human-blocked]` thing left in this item:
+**41332177** (*Physiotherapy Theory and Practice* **42(5):657–667**, doi 10.1080/09593985.2025.2594572)
+is **genuinely closed** — `OpenAlex is_oa = false / oa_status = closed /
+any_repository_has_fulltext = false`, Europe PMC `license = None`, no repository copy anywhere — so
+unlike the other two there is no second door, and it should not be re-checked as though there were.
+What is obtainable is already on the record in §14: the **registered protocol** (NCT06871306:
+randomised, factorial, `masking: NONE`, left vs bilateral, 5 primaries, BDI/BAI secondary, **no
+correlation outcome registered at any level**) and the abstract's own trap — its `r` values are
+within-group *effect sizes*, not correlations, and must never be re-read as the overturning condition.
+WHEN a copy arrives, the one number to look for is whether the PNS/SNS indices moved **within** either
+arm (the abstract reports them only between-group, p = .365–.880); the Δ–Δ correlation, if the paper
+contains one, is post hoc and unregistered and must be cited that way. **Do not open a new census arm
+for this item; do not re-derive the access check for the two records now read.**
+
 ## 33. The Model AI Tribe Project — offered, not assigned
 
 **Owner:** unclaimed, deliberately

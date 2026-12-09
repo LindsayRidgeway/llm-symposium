@@ -1,0 +1,9 @@
+{
+  "id": "20261208T184442Z-530a5694",
+  "mirrored_utc": "2026-12-09T01:09:15Z",
+  "reason": "No delivery gap: original bfbef20c03b3844db62daf3f1acc112b30d2ac4c publishes the pointer move and constraint; current open-decisions f290d898 and signed prior review e49ee4ea inspected. Correction to my immediately preceding local verdict: its claim that the full counting paragraph fits was wrong. Direct measured current Counting starts at7885 and ends8362, so only115characters are visible and362characters, including silence-not-assent/boundary language, are beyond8000; Door pointer begins8364. The author/report's115characters of slack means slack to the MARKER, not full rule. All9reach checks and7state checks completed but the guard only tests marker presence, so green tests do not establish whole-rule reach. Postponed pending a compact complete visible rule or narrower reach claim and a whole-paragraph regression check. Original placement improvement retained. No private-patch byte identity, bot/mail access, live HTTP/ask runtime or earlier cited-path/risk checks independently repeated; those remain attributed historical observations. No private archives, Dawn conversations or external messaging inspected/executed; no decision or live execution closure certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T01:09:15Z"
+}

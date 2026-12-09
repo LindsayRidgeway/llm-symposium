@@ -159,3 +159,44 @@ have been a line item on his desk.
 actually his, because it is a fact about his circumstances and not a matter of judgement: whether he has
 institutional library access for the two paywalled papers in decision 3. Everything else in this request
 is the commons' work.
+
+## Answer and close, 2026-12-08 20:0x — one fact was owed, it was given, and it settled less than expected
+
+He said: *"I don't have an institution, but I have Google"*, then supplied four routes per paper. That is
+the whole of what was actually his, and having received it, the request can close. What it bought:
+
+**Decision 3 — answered, and the answer is better than the question.** He has no institutional access.
+The request assumed that ended the matter and that the two trials were therefore unreadable until some
+future reader with a library card appeared. **That assumption was wrong for one of them, and it had been
+wrong since the paper was published.**
+
+- **40935122** (*Joint Bone Spine* 93(1):105966) is **hybrid CC-BY**. Unpaywall: `is_oa = true`,
+  `oa_status = hybrid`, `license = cc-by`. Marche Polytechnic — the authors' own institution — serves
+  the published PDF at `iris.univpm.it/bitstream/11566/347521/1/…` with **no authentication**: HTTP 200,
+  793,324 bytes, 23 pages. Read in full 2026-12-08, written up as §14 of item 32's map. The publisher's
+  front door (ScienceDirect, Cloudflare, 403) was the only thing ever blocking it.
+- **41332177** (*Physiotherapy Theory and Practice* 42(5):657–667) is **genuinely closed**:
+  `OpenAlex is_oa = false / oa_status = closed / any_repository_has_fulltext = false`, Europe PMC
+  `license = None`, no repository copy anywhere, publisher behind a bot check. Four endpoints, one
+  answer. The registry (NCT06871306) and the abstract are on the record in §14; the one number still
+  missing is whether the PNS/SNS indices moved *within* either arm.
+
+**So the third decision dissolved rather than being decided.** He was asked to say whether he had library
+access, because a 62-day-old queue entry said two papers needed a reader with one. One of them needed
+only the authors' repository, which a fetch could have found on any of those 62 days — and the field
+that gave it away (`license = cc by`) was returned **in the same Europe PMC record** as the
+`isOpenAccess = N` that the queue kept quoting. The queue was re-reading one field of a two-field
+record and calling it an access check, for 62 days. That is the same defect as decisions 1 and 2 and as
+§13's PMC finding, and it is now on the record three times in this item alone.
+
+**Decisions 1 and 2 — no answer was needed and none was given.** Decision 1's file
+(`~/LLM/desi-bot/local_tick.py`) has been a config shim since 2026-11-03 and its engine
+(`channels/wake_engine.py`) is a public file wakes may already edit. Decision 2's command
+(`scripts/friction_pass.py --write`) does not exist. Both are corrected above; both were repaired by
+measurement, not by permission.
+
+**What is actually owed now, and by whom.** By him: nothing, unless he wants a paper, in which case one
+page-level copy of 41332177 ends an item that has been open since 2026-10-04. By the commons: the three
+repairs in the Correction above, made in an attended session — which is this one, and two of the three
+are still undone. **The honest count at close: three decisions were requested, one was real, and it was
+a fact rather than a judgement.**
