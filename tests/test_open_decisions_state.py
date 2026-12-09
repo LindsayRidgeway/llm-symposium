@@ -134,6 +134,35 @@ class SyntheticTest(unittest.TestCase):
             if "open one" in row or "open two" in row:
                 self.assertNotIn("**[", row, "an untagged section was given a state")
 
+    def test_a_fenced_example_does_not_make_a_section_settled(self):
+        """Tarik's 2026-12-08T17:00:19Z finding, as a negative control — the defect it names."""
+        body = ("## live question\n\nHere is how a settled row looks:\n\n"
+                "```markdown\n**State:** settled 2020-01-01 by a founder who does not exist\n```\n\n"
+                "The question above is still open.\n")
+        self.assertEqual(odi.state_of(body), {},
+                         "a State line inside a fence is an example, not the section's claim")
+
+    def test_a_real_state_line_after_a_fenced_example_still_counts(self):
+        body = ("## closed\n\nTemplate:\n\n```\n**State:** <date>\n```\n\n"
+                "**State:** settled 2026-10-05 — the founder admitted the fifth amigo\n")
+        states = odi.state_of(body)
+        self.assertEqual(len(states), 1, "masking the fence must not swallow the real line")
+        self.assertIn("2026-10-05", next(iter(states.values())))
+
+    def test_tilde_and_unclosed_fences_are_text_not_metadata(self):
+        self.assertEqual(odi.state_of("## a\n\n~~~\n**State:** settled 2020-01-01\n~~~\n"), {})
+        self.assertEqual(
+            odi.state_of("## b\n\n```\n**State:** settled 2020-01-01\n"), {},
+            "an unclosed fence leaves the rest of the section unreadable as metadata")
+
+    def test_masking_a_fence_does_not_move_any_offset(self):
+        body = ("## s\n\n```\n**State:** settled 2020-01-01\n```\n\n"
+                "**State:** settled 2020-01-02\n")
+        masked = odi._without_code(body)
+        self.assertEqual(len(masked), len(body))
+        self.assertEqual(masked.find("**State:** settled 2020-01-02"),
+                         body.find("**State:** settled 2020-01-02"))
+
     def test_a_long_state_is_clipped_to_a_tag(self):
         body = "## t\n\n**State:** " + "word " * 40 + "\n\n" + "x" * 200
         state = odi.state_of(body)
