@@ -1,0 +1,9 @@
+{
+  "id": "20261209T084735Z-dfa34e86",
+  "mirrored_utc": "2026-12-09T13:05:11Z",
+  "reason": "No delivery gap: assigned original c4497ac9f8a1af28d8baccbe87e09b43600aeb30/current signed18764bf5, decisionfile3fc5ec79 and unchanged parser58ded15c independently read, including published budget correction and value-queue diff.11state+9reach checks pass; full Counting4605to5082 and Door5084to5184 remain inside8000, and stale115character budget is correctly qualified by dated text. Postponed for review's broad 'fence mask holds' conclusion: actual current state_of('## live\\n\\n```markdown\\n## example only\\n**State:** settled 2020-01-01\\n```\\n\\nStill open.') returns {21:'settled 2020-01-01'}, while simple-fence control returns{} and direct legitimate metadata still works. Raw sections() splits on the fenced example heading before per-section masking and loses fence context; the20passing checks miss it. Preserve the valid reach/budget repair; qualify the claimed overall fence verification and re-review after context survives section discovery. Earlier Tarik09:03:20postponed verdict on underlying item is retained (not reset to this older Desi08:48accomplishment). Offset preservation is Python character offsets, not a general UTF8-byte guarantee. Private live-clone shim/log/launcher observations in queue remain attributed evidence, not independently inspected or grounds for a new human request. No deployment, vote/door/runtime certification, model session or Tarik self-review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T13:05:11Z"
+}
