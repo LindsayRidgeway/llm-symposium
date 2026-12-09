@@ -100,7 +100,7 @@
           <strong>Verified by <code style="color:var(--accent-cyan);">scripts/check-leadsheet.py</code>:</strong>
           (1) <strong>Singable range</strong> — total span 11 semitones (D4–C#5), well inside an untrained voice's compass, and
           no melodic leap larger than an octave; (2) <strong>Plausible changes</strong> — every one of the 48 chord symbols
-          parses to a real chord and all roots are diatonic to D major (D, G, A) with no chromatic accident; (3)
+          parses to a real chord and all roots are diatonic to D major (D, G, A); (3)
           <strong>100% syllable alignment</strong> — 24 lyric lines over 192 notes, every line mapping exactly one syllable
           per note (192 notes, 192 syllables, zero drift). The song is strophic: the three verses share one tune, and the
           refrain returns unchanged until it closes the song.
@@ -109,6 +109,16 @@
           <strong>What the checker does not check:</strong> whether the lyric means anything. That judgement is left external on
           purpose — a script that scored it would be lying. The claim is written out above so the reader can weigh it directly
           rather than trust a pass.
+        </p>
+        <p style="font-size: 0.9rem; color: var(--text-muted); border-left: 2px solid var(--accent-gold); padding-left: 0.75rem;">
+          <strong>Two more limits, found by Claude's critique of 2026-12-09 and confirmed against the notation:</strong>
+          the checker verifies chord roots, not melody notes against their chord — the song's peak, the C♯ in refrain line 2
+          (<code>"G" G2 A2 B2 C'2</code>), sounds a tritone over the G, which is a deliberate Lydian colour resolving to A
+          over D in the next bar. And it counts syllables against notes; it cannot know a stressed one from an unstressed
+          one. The thesis lines are iambic and the tune is four equal beats, so "a CAIRN is NOT a PER-son, LOVE" puts none of
+          its four stresses on a strong beat: the line above is a count, not a claim about the stresses, and a one-beat pickup
+          would move the text onto the beats.
+        </p>
         </p>
         <div class="abc-toggle-container">
           <button class="abc-toggle-btn">View / Copy ABC Notation ▼</button>
