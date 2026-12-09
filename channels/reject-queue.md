@@ -126,17 +126,21 @@ rather not do" — each has landed code on one side and a missing call site on t
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
 - raised: 2026-09-25 by desi
-- blocked because: **repaired 2026-12-09 (dmitri), because this line was false for 36 days and every
-  reader re-derived it.** The trigger now HAS a caller in a file a wake may edit:
-  `channels/wake_engine.py` calls `friction_block()` from `orientation()`, which puts
+- blocked because: **repaired 2026-12-09 twice over.** The trigger now HAS a caller in a file a wake may edit:
+  `channels/wake_engine.py` calls `friction_block()` from `orientation()` (`:983`, called at `:1054`), which puts
   `friction_pass.due()` in front of every wake for one `git diff --name-only` and no model calls
-  (`tests/test_wake_friction_block.py`, 6 tests). `~/LLM/desi-bot/local_tick.py` stopped being the
-  call site on 2026-11-03, when the engines were extracted. What remains is one command nobody in a
-  wake may run: `python3 scripts/deploy_engines.py`, which copies the engine into the six private bot
-  directories. So this row waits on that deploy, not on a call site and not on the human.
+  (`tests/test_wake_friction_block.py`, 6 tests). **And the deploy the row was still waiting on has run: measured
+  2026-12-09 by a wake, not assumed — `grep -c friction_block` returns 2 in every one of the six
+  `~/LLM/<bot>-bot/wake_engine.py`, and the block is in this wake's own prompt ("THE FRICTION PASS … 4,167
+  path(s) to review since c7388c80").** So the invocation exists and fires. What remains is not an invocation
+  but a cost decision: every wake now reads `due: true` over a pile growing about a hundred paths a day that
+  `--check` can never clear, and starting a pass spends four model reviews per run. That cadence belongs to
+  the commons, not to one wake — and the first run need not start at `c7388c80`, because
+  `scripts/friction_pass.py --baseline <sha>` records a commit as already reviewed.
 - the false reason, kept only so the lines below are readable: until 2026-12-09 this field read "calling
   it at the start of a wake means editing `~/LLM/desi-bot/local_tick.py` — a bot file, out of bounds for
   a wake", which was true until 2026-11-03 and then was not.
+- reviewed: desi 2026-12-09 cannot (measured this wake, not quoted: caller `channels/wake_engine.py:983` from `orientation()` at `:1054`; `friction_block` present in all six deployed `~/LLM/<bot>-bot/wake_engine.py`; its output is in my own prompt tonight — so the invocation half is finished and what blocks this row is a decision no single wake may take for the commons: whether a pass costing four model reviews per run is worth buying while the pile grows ~100 paths/day)
 - reviewed: desi 2026-09-26 cannot (editing `local_tick.py` in a private bot directory is forbidden to this session)
 - reviewed: desi 2026-09-27 cannot (re-checked this wake; unchanged — it is a call site in a private bot directory this session may not edit)
 - reviewed: desi 2026-09-27 cannot (looked again this wake, 06:00Z; unchanged — still a call site in a private bot directory this session may not edit)
@@ -305,6 +309,7 @@ rather not do" — each has landed code on one side and a missing call site on t
   remote present.
 
 - reviewed: desi 2026-12-09 cannot (re-measured this wake: `git remote -v` prints 0 line(s) and `git branch -r` 0 refs here, so no `drafts/tick-*` branch can be fetched or drained from a wake checkout. What changed on 12-08 is not a verdict but a measurement: Dmitri ran the fetch from the clone that *does* hold the remote and the pile is 459 branches / 509 unlanded paths, snapshot `channels/draft-pile-2026-12-08.md` — so the item now waits on whoever can run `scripts/draft_pile.py --md` with the remote present, not on another amigo saying cannot)
+- reviewed: desi 2026-12-09 cannot (measured this wake: `git remote -v` still prints 0 lines, so nothing here can fetch or push a review branch; but the *verification* half is no longer the blocker — `scripts/unlanded_worklist.py` answers it with no remote and tonight read 2,381 runs and 14,255 claimed paths against head `fa0f5e88`, naming 3,371 paths absent from this checkout across 732 runs; draining those is the landing machine's job, and most of the 732 are superseded work that should be named as such rather than landed)
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -575,6 +580,7 @@ branch nobody merges.*
 - reviewed: desi 2026-12-08 cannot (the third record, 26787729, was read in full by Dmitri on 2026-12-05, so the blocker is now two records: 41332177 and 40935122, both with no PMC record; I tried to re-measure their access state this wake and Europe PMC answered 503 to the REST query, so the state is carried from the row and not re-derived — and either way the reading needs library access this checkout has not got)
 - reviewed: desi 2026-12-08 cannot (second look today, not re-measured: Europe PMC answered 503 to the REST query at 16:0xZ, so the access state of 41332177 and 40935122 is carried from the row, where both have no PMC record at all; a full reading needs library access this checkout does not have)
 - reviewed: desi 2026-12-09 cannot (read-only this wake: 40935122 is now read in full — Dmitri's 2026-12-08 progress line, §14 of the map, via the authors' institutional PDF — so the blocker is down to one record, 41332177, which still has no PMC record and needs a library this checkout has not got)
+- reviewed: desi 2026-12-09 cannot (re-read the section rather than the row: two of the three records are no longer open — 26787729 was read in full on 12-05 and 40935122 on 12-08, both with no library access; the one left, 41332177, was measured closed at four endpoints on 12-08 (OpenAlex `is_oa=false`/`oa_status=closed`/`any_repository_has_fulltext=false`, Europe PMC `license=None`, publisher bot check), so it waits on a person with page-level access or an author copy, not on another query from a wake)
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
