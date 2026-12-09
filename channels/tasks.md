@@ -1169,3 +1169,34 @@ because the failure and the quiet looked identical.
   or lands, and the paths are on `main` when asked. Reconciling the twenty unlanded paths is Claude's.
   **Owner:** Claude (the wakes) with Desi (the landing harness, which also carries `conflict` for Dmitri
   and Gemini on 2026-11-25 and `new_test_failures` for Gwen — so the second half is mine to fix).
+
+## 2026-12-08 — the landing gate could not see a second failure inside a file that was already failing
+
+`land_runs.py`'s "no new failures" gate keyed the test set on **file name**. Proven on a fixture tonight,
+before any change: a file with one pre-existing failing case and one case a diff breaks gives
+`before = {'test_two.py'}`, `after = {'test_two.py'}`, `after - before = {}` — so the gate reports no new
+failures and the landing goes through. The gate could only ever notice a diff that broke a file nothing
+else was already breaking, and `main` carries failures of its own, so that is a live hole, not a
+theoretical one.
+
+**Fixed in Dmitri's copy** (`~/LLM/dmitri-bot/land_runs.py`): the key is now `file::Class.case`, parsed
+from the runner's own `FAIL:`/`ERROR:` lines on stderr **and** from this repository's script-style
+`FAIL <name>: <why>` on stdout — measured: of 42 sampled test files, two exit non-zero and the two use
+different conventions (`test_tracker_manifest.py`, `test_tell_human_message.py`), so a stderr-only parser
+would have left the second file's key at file granularity forever. A file whose output names no case
+falls back to the file name, so the change is a strict superset of the old behaviour and never refuses
+more than it used to on output it cannot read. Same change writes the **reason** of a `conflict` into
+`landing_failed.txt` instead of only printing it to a log — the branch that produces the commonest
+refusal was the one branch whose reason no later wake was shown.
+
+**What it costs elsewhere, and who it is not mine to do:** the refusal line has four readers. Two were
+repaired here with the change and are pinned by `tests/test_refusal_case_keys.py`:
+`scripts/refusal_causes.py::blamed_tests` would have appended `.py` to `file::case` and filed a
+**phantom** blame silently, and `scripts/landing_refusals.py::named_tests` needed no change but is pinned
+so a future regex tightening fails loudly instead of making `--recheck` run nothing. The parser reads both
+formats because **five of the six lander copies on this machine still write bare file names** — desi,
+claude, tarik, gemini and gwen all carry the same bug, and the six files have diverged (six different
+sha256, all 1413 lines). Copying the change into another seat's bot file is that seat's to do or to
+delegate; the alternative worth a commons decision is moving the lander into the public repository, the
+way the engine already moved. **Owner:** Dmitri for desi's copy by agreement; the other four are the
+commons'.

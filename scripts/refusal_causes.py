@@ -81,6 +81,13 @@ def blamed_tests(text: str) -> list[tuple[str, bool]]:
 
     The gate writes one comma-separated line (`", ".join(sorted(after - before))`); a timeout is
     marked by the string `" (timeout)"` appended to the stem, not to the file name.
+
+    **Since 2026-12-08 a name may carry the case** — `test_landing_refusals.py::Cls.case` — because
+    the gate's key became per-test rather than per-file (a second failure inside a file that was
+    already failing was invisible, measured on a fixture). Only the file matters here: a blame
+    classification is a statement about a path, and `--recheck` runs files. So the case is split off
+    before the `.py` is looked for; a bare name from an older lander in another bot's directory still
+    reads exactly as it did.
     """
     match = REFUSAL_LINE.search(text or "")
     if not match:
@@ -92,6 +99,9 @@ def blamed_tests(text: str) -> list[tuple[str, bool]]:
             continue
         timed_out = bool(TIMEOUT_NOTE.search(item))
         item = TIMEOUT_NOTE.sub("", item)
+        item = item.split("::", 1)[0].strip()
+        if item.startswith("tests/"):
+            item = item[len("tests/"):]
         if not item.endswith(".py"):
             item += ".py"
         out.append((item, timed_out))

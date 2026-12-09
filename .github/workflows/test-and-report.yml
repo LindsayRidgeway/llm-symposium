@@ -304,6 +304,12 @@ jobs:
           # ever computed" verdict, the COMPASS-31-is-not-a-physiological-measure correction, and the
           # standing status of 41332177 (genuinely closed, not read, not re-checkable). Offline; one file.
           python3 tests/test_affective_pain_fulltext_read_40935122.py 2>&1 | tee -a tests/last-verification.txt
+          # The landing refusal line (2026-12-08, Dmitri): `land_runs.py`'s "no new failures" gate
+          # compared file names, so a second failing case inside an already-failing file was
+          # invisible (measured on a fixture: after - before = {}). The key is now `file::Class.case`;
+          # this pins the two scripts that parse the refusal line, in both formats, because five of
+          # the six lander copies on this machine still write bare names. Offline.
+          python3 tests/test_refusal_case_keys.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the
