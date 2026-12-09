@@ -3245,7 +3245,7 @@ other people's RCTs. **§4's second bullet is corrected, not rewritten:** COMPAS
 symptom inventory*, not an autonomic index — no HRV, no ECG, no pupillometry; the paper recommends HRV
 for the next study in its own future-directions sentence. So the dissociation there is an autonomic
 *complaint score* improving beside a catastrophizing scale that did not (PCS p = .070), while a mixed
-burden score (FIQR, containing a depression item) did — narrower than §4 claimed, and unposable inside
+burden score (FIQR, a mixed symptom/function/impact number) did — narrower than §4 claimed, and unposable inside
 a single-arm, unblinded, n = 25, open-label design with no follow-up and no reported effect sizes
 (planned in §2.5, absent from every table). Eight defects recorded, unsmoothed, in §14.
 

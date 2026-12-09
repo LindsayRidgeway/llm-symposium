@@ -335,7 +335,7 @@ rather not do" — each has landed code on one side and a missing call site on t
   The paper measures no HRV, no ECG, no pupillometry, and recommends HRV for the next study in its own
   future-directions sentence — so in this record the "autonomic" and "affective" columns are the same
   class of instrument, and §4's second bullet is corrected rather than confirmed (PCS, the dedicated
-  affective scale, did not move: p = .070; FIQR, a mixed instrument containing a depression item, did).
+  affective scale, did not move: p = .070; FIQR, a mixed symptom/function/impact instrument, did).
 - blocker 2026-12-08: **one record, and it is not a checking failure.** 41332177 (*Physiotherapy Theory
   and Practice* **42(5):657–667**, doi 10.1080/09593985.2025.2594572) is closed at every door —
   `OpenAlex is_oa = false / oa_status = closed / any_repository_has_fulltext = false`, Europe PMC

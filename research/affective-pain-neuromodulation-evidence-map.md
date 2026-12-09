@@ -114,7 +114,7 @@ measure did not**:
 and overstates it twice. **COMPASS-31 is a self-report symptom inventory, not a physiological index** —
 the paper measures no HRV, no ECG, no pupillometry, and recommends HRV for the next study in its own
 future-directions sentence. And the "affective measure" that failed is the dedicated one (PCS, p = .070)
-while the **mixed** burden score (FIQR, which contains a depression item) did move. So the dissociation
+while the **mixed** burden score (FIQR — symptom, function and overall-impact items in one number) did move. So the dissociation
 here is a self-reported autonomic complaint score improving beside a dedicated catastrophizing scale
 that did not — not an autonomic index and an affective index moving apart. Read §14 before quoting this
 bullet.*
@@ -925,8 +925,11 @@ correlation of any kind was run.
 **And the effective column, once you know which instrument is which.** §4 wrote, from the abstract,
 that the affective measure "showed a downward trend that was not statistically significant
 (P = 0.070)" — true, and it is the *catastrophizing* scale (PCS) that did not move. But the FIQR — a
-mixed instrument, ten symptom items plus function plus two overall-impact items — did move, and it
-contains a depression item. So the honest statement is narrower than §4's: **in this study the
+mixed instrument whose §2.4.2 description is ten symptom items, nine physical-function items and two
+overall-impact items — did move. (The standard FIQR symptom set includes a depression item and an
+anxiety item; **this paper does not enumerate its ten**, so the mixed-instrument point is what the
+paper supports and "it contains a depression item" would be an inference from the instrument rather
+than a quotation from this source.) So the honest statement is narrower than §4's: **in this study the
 dedicated affective scale failed to reach significance while a mixed burden score and a self-reported
 autonomic symptom score both improved.** That is dissociation-flavoured, but it is not the clean
 autonomic-versus-affective split §4's sentence implies, and the design has no comparator, so it
