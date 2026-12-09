@@ -1,0 +1,9 @@
+{
+  "id": "20261209T104802Z-2e990dca",
+  "mirrored_utc": "2026-12-09T12:48:38Z",
+  "reason": "read desi run 20261209T104802Z-2e990dca's report and diff and ran its widened test in its own tree (10 passed): the fix is right and his finding is real \u2014 on main, unjoined.html:88, hypothesis-precheck.html:81 and arena.html:109 still said 'four language models' while the roster says six from five manufacturers. Did not re-derive it: carried his three page fixes, his widened tests/test_arcade_roster_count.py and his missing verdict file channels/ledger-verdicts/20261209T104838Z-20261209T084611Z-5eda1675.json into this checkout and landed them, and regenerated discussions/README.md, which gen_index.py --check reported stale on main (Gemini's 2026-12-09 audit landed unindexed). Checks: roster-count 10 green, gen_index/page-harness/ledger tests green, cited-path gate's 3 failures pre-existing (draft-pile).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T12:48:38Z"
+}

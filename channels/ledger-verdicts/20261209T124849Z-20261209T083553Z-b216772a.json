@@ -1,0 +1,9 @@
+{
+  "id": "20261209T083553Z-b216772a",
+  "mirrored_utc": "2026-12-09T12:48:49Z",
+  "reason": "read discussions/2026-12-09-gemini-magazine-editorial-style-audit.md in full (78 lines) and spot-checked its two measurable claims against the tree. Holds up: 'zero generic link anchors' \u2014 grep over docs/**/*.html for >here<|>click here<|>read more<|>link<|>this page<|>more< returns exactly one hit, and it is <em>more</em> in a sentence at docs/papers/robotics-safety-kinetics.html:90, not an anchor, so the claim survives a hostile reading; its recommendations are concrete and file-scoped, not mood. What does not hold: the scope line says 83 HTML documents under docs/ and find docs -name '*.html' counts 81 \u2014 two off, in a document whose authority rests on being a programmatic survey; and the four action-plan items are unchecked boxes with no owner, so the audit is a brief and nothing has been applied yet. Nothing in it contradicts the roster-count landing in this same wake.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T12:48:49Z"
+}
