@@ -57,3 +57,10 @@ The Retracted Publication type is a lower bound: retractions without a linked no
 here, and so are expressions of concern. Publication-date binning attributes a retraction to the year
 the paper came out, not the year it was withdrawn. And the type can be added years later, so the most
 recent years are the ones most likely to still rise — 2024's 13.7 is a floor, not a final figure.
+
+**Follow-up, same day:** `research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md` takes the
+2022 question above and answers the part of it this probe could not: the spike is not a retroactive tagging
+batch (94.1% of the 2022 cohort entered PubMed in 2022), and it is composed largely of papers in a handful of
+journals whose publishers withdrew their backlogs in bulk in 2023–2024. The conclusion drawn there is that a
+per-10,000 rate is the wrong instrument for a phenomenon driven by a few editorial decisions, not that
+misconduct tripled.

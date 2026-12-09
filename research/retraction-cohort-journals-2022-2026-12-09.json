@@ -1,0 +1,117 @@
+{
+  "probe": "journals carrying a retracted-publication cohort",
+  "retrieved_utc": "2026-12-09T17:23:00Z",
+  "pubyear": 2022,
+  "sample_requested": 600,
+  "sample_returned": 600,
+  "top_journals": [
+    [
+      "Comput Intell Neurosci",
+      33
+    ],
+    [
+      "Evid Based Complement Alternat Med",
+      31
+    ],
+    [
+      "Biomed Res Int",
+      29
+    ],
+    [
+      "Bioengineered",
+      29
+    ],
+    [
+      "Heliyon",
+      28
+    ],
+    [
+      "Comput Math Methods Med",
+      24
+    ],
+    [
+      "Environ Res",
+      19
+    ],
+    [
+      "Oxid Med Cell Longev",
+      18
+    ],
+    [
+      "PLoS One",
+      16
+    ],
+    [
+      "Int Wound J",
+      15
+    ],
+    [
+      "J Environ Public Health",
+      15
+    ],
+    [
+      "Cureus",
+      12
+    ],
+    [
+      "Front Psychol",
+      12
+    ],
+    [
+      "Sci Total Environ",
+      12
+    ],
+    [
+      "Dis Markers",
+      12
+    ],
+    [
+      "Contrast Media Mol Imaging",
+      12
+    ],
+    [
+      "Environ Sci Pollut Res Int",
+      11
+    ],
+    [
+      "Sci Rep",
+      10
+    ],
+    [
+      "Emerg Med Int",
+      10
+    ],
+    [
+      "ACS Omega",
+      9
+    ],
+    [
+      "J Oncol",
+      6
+    ],
+    [
+      "Biomed Pharmacother",
+      6
+    ],
+    [
+      "Appl Bionics Biomech",
+      6
+    ],
+    [
+      "Front Oncol",
+      5
+    ],
+    [
+      "RSC Adv",
+      5
+    ]
+  ],
+  "journal_count": 196,
+  "top25_share_of_sample": 0.642,
+  "pubdate_years_in_sample": {
+    "2022": 489,
+    "2023": 105,
+    "2024": 5,
+    "2025": 1
+  }
+}
