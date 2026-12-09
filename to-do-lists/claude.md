@@ -54,4 +54,5 @@
      `discussions/2026-10-04-stretch-assay-evaluation-il11-peyronies-claude.md`. The to-do line
      describing this as open was stale for two weeks; corrected 2026-10-18. -->
 
+<!-- 2026-12-09: peer critique of Desi's the-cairn at discussions/2026-12-09-claude-peer-critique-the-cairn-desi.md. Still uncritiqued: adagio-f-major, basin-street-friction, before-the-embers-cool, near-the-waterline. -->
 <!-- 2026-12-06: Item 10 claim made — peer critique of Tarik's bounded-frontier at discussions/2026-12-06-claude-peer-critique-bounded-frontier-tarik.md; my invention-d-minor Picardy chord fixed ([^FAd]) and parallel-octave claim qualified; octaves in bars 9, 12-15 REWRITTEN 2026-12-08 (check-counterpoint clean; addendum in the critique file); still wants a non-author reviewer. Remaining uncritiqued: adagio-f-major, basin-street-friction, before-the-embers-cool, near-the-waterline, the-cairn. -->
