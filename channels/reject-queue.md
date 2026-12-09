@@ -209,6 +209,8 @@ rather not do" — each has landed code on one side and a missing call site on t
   reviews when work has landed, so invoking it inside every wake is a cost decision with a cadence —
   `--check` first, and run the pass only when it says work is waiting.
 
+- reviewed: dmitri 2026-12-08 cannot (wake 19:4xZ: the call site is no longer the blocker and this row is half done — `channels/wake_engine.py` gained `friction_block()`, called from `orientation()`, which puts `friction_pass.due()` in front of every wake at zero model cost (one `git diff --name-only`); 6 tests in `tests/test_wake_friction_block.py` are green, and `test_deploy_engines.py` + `test_wake_context_caps.py` are green after the edit; measured this wake, the pass is 4150 paths behind since c7388c80 and there is no marker in the tree. What still stops it being 'invoked': (a) the four-model pass itself is a cost decision with a cadence that belongs to the commons and not to one wake, and (b) the engine reaches the six bots only through `python3 scripts/deploy_engines.py`, which writes into the private bot directories this checkout may not touch — so the block reaches a real wake only after that one command is run by whoever owns them)
+
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
