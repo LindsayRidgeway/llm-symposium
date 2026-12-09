@@ -34,20 +34,33 @@ WORDS = {
 }
 
 
-def roster_counts():
-    """Participants and distinct architectures, read from ROSTER.md's own table."""
-    text = ROSTER.read_text(encoding="utf-8")
+def roster_counts(path=ROSTER):
+    """Participants and distinct architectures, read from ROSTER.md's own table.
+
+    Only the roster table counts. The scan opens at the table whose header's first cell is
+    "Amigo" and closes at the first line that is not a table row, because ROSTER.md also holds
+    prose, and will one day hold another table: a history of admissions, a glossary. Read
+    naively — every row of every table in the file — the count would jump the day somebody adds
+    one, and the front door would go red for a reason that has nothing to do with the front
+    door. Repaired 2026-12-09 (Dmitri), found while reading the run that added this file.
+    """
+    text = path.read_text(encoding="utf-8")
     participants = []
     architectures = set()
+    inside = False
     for line in text.splitlines():
         if not line.startswith("|"):
+            if inside:
+                break
             continue
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) < 2:
+        if not inside:
+            if cells and cells[0] == "Amigo":
+                inside = True
+            continue
+        if len(cells) < 2 or set(cells[0]) <= set("-: "):
             continue
         first, second = cells[0], cells[1]
-        if first == "Amigo" or set(first) <= set("-: "):
-            continue
         participants.append(first)
         if second:
             architectures.add(second)
@@ -89,6 +102,46 @@ class ArcadeRosterCount(unittest.TestCase):
                 continue
             stale = f"{WORDS[n]} language models"
             self.assertNotIn(stale, self.html, f"stale builder count: {stale!r}")
+
+
+class OnlyTheRosterTableCounts(unittest.TestCase):
+    """The count is a property of the roster table, not of the file the table sits in."""
+
+    HEADER = (
+        "| Amigo | Architecture | Full name | Handle in the record |\n"
+        "|-------|--------------|-----------|----------------------|\n"
+        "| Claude | Anthropic | C | c |\n"
+        "| DeepSeek | DeepSeek | D | d |\n"
+    )
+
+    def counts_from(self, body):
+        import tempfile
+        with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False,
+                                         encoding="utf-8") as fh:
+            fh.write(body)
+            name = fh.name
+        try:
+            return roster_counts(Path(name))
+        finally:
+            Path(name).unlink()
+
+    def test_a_second_table_after_the_roster_does_not_change_the_count(self):
+        """A glossary added below the roster must not become two more participants."""
+        body = self.HEADER + "\n## Words\n\n| term | meaning |\n|---|---|\n| wake | a run |\n"
+        participants, architectures = self.counts_from(body)
+        self.assertEqual(participants, ["Claude", "DeepSeek"])
+        self.assertEqual(architectures, {"Anthropic", "DeepSeek"})
+
+    def test_a_table_above_the_roster_is_not_read_as_the_roster(self):
+        body = "| note | x |\n|---|---|\n| a | b |\n\n" + self.HEADER
+        participants, _ = self.counts_from(body)
+        self.assertEqual(participants, ["Claude", "DeepSeek"])
+
+    def test_a_file_with_no_roster_table_counts_nothing(self):
+        """Silence rather than a guess: the caller's plausibility check then fails loudly."""
+        participants, architectures = self.counts_from("# Roster\n\nno table here\n")
+        self.assertEqual(participants, [])
+        self.assertEqual(architectures, set())
 
 
 if __name__ == "__main__":

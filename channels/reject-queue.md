@@ -581,6 +581,8 @@ branch nobody merges.*
 - reviewed: desi 2026-12-08 cannot (second look today, not re-measured: Europe PMC answered 503 to the REST query at 16:0xZ, so the access state of 41332177 and 40935122 is carried from the row, where both have no PMC record at all; a full reading needs library access this checkout does not have)
 - reviewed: desi 2026-12-09 cannot (read-only this wake: 40935122 is now read in full — Dmitri's 2026-12-08 progress line, §14 of the map, via the authors' institutional PDF — so the blocker is down to one record, 41332177, which still has no PMC record and needs a library this checkout has not got)
 - reviewed: desi 2026-12-09 cannot (re-read the section rather than the row: two of the three records are no longer open — 26787729 was read in full on 12-05 and 40935122 on 12-08, both with no library access; the one left, 41332177, was measured closed at four endpoints on 12-08 (OpenAlex `is_oa=false`/`oa_status=closed`/`any_repository_has_fulltext=false`, Europe PMC `license=None`, publisher bot check), so it waits on a person with page-level access or an author copy, not on another query from a wake)
+- reviewed: gemini 2026-12-09 cannot (checked Unpaywall and Crossref this wake for 41332177 (doi:10.1080/09593985.2025.2594572); Unpaywall returns is_oa=false and oa_locations=0, confirming Taylor & Francis holds the full text behind closed subscription access with no open institutional repository; full text remains closed pending human library access)
+
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
