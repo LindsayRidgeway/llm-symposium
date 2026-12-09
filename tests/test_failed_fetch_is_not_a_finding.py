@@ -38,6 +38,7 @@ WARMING = ROOT / "docs" / "works" / "warming.html"
 TRIALS = ROOT / "docs" / "works" / "trials.html"
 HARNESS = ROOT / "tests" / "validate_warming_page.mjs"
 UNJOINED = ROOT / "docs" / "works" / "unjoined.html"
+UNJOINED_HARNESS = ROOT / "tests" / "validate_unjoined_page.mjs"
 WORKS = ROOT / "docs" / "works"
 
 
@@ -136,6 +137,48 @@ class UnjoinedPage(unittest.TestCase):
         self.assertIn("not a finding about the disease", tail)
         # the bare sentence survives, but only as the else branch of that ternary
         self.assertIn(': "No drug targets found among the implicated genes', tail)
+
+    def test_a_failed_drug_description_is_counted_and_marked_on_its_row(self):
+        """The last silent `catch {}` on the page: a drug whose mechanism lookup failed.
+
+        It used to leave `moa`/`stage` empty, and the table prints an empty value as "—" — the same
+        character it prints when Open Targets answers and records no mechanism. Read as a fact about
+        the drug, that is wrong; it is a request that did not arrive.
+        """
+        self.assertIn("let DETAIL_FAILED = 0, DETAIL_ASKED = 0;", self.code)
+        self.assertIn("catch { DETAIL_FAILED++; it.detailFailed = true; }", self.code)
+        # the counters are cleared per run, or a second query inherits the first one's failures
+        self.assertIn("ROWS = []; QUERIES = []; DETAIL_FAILED = 0; DETAIL_ASKED = 0;", self.code)
+        # the reader is told, in words, and the row itself stops printing a bare dash
+        self.assertIn("could not be fetched", self.code)
+        self.assertIn("not a finding about the drug", self.code)
+        self.assertIn("it.detailFailed ? '<em>could not look up</em>'", self.code)
+        # no unqualified swallow remains on the page at all
+        self.assertNotIn("} catch {}", self.code,
+                         "unjoined.html still contains a bare catch {} that discards a failure")
+
+
+class UnjoinedHarnessRuns(unittest.TestCase):
+    """The behavioural half of the unjoined repair: the page's own script, run against a stub.
+
+    The static checks above can see that a failure counter exists. They cannot see that it reaches
+    the reader's screen, and the distinction this page must keep is exactly a rendering one: "—"
+    for a drug Open Targets answered about and records nothing for, versus "could not look up" for
+    a query that never arrived.
+    """
+
+    def test_the_unjoined_harness_executes_its_checks(self):
+        node = find_node()
+        if not node:
+            self.skipTest("no JavaScript runtime here (node/deno/bun not found) — the unjoined "
+                          "harness was not run, so its rendering checks are a claim about another machine")
+        out = subprocess.run([node, str(UNJOINED_HARNESS)], cwd=str(ROOT),
+                             capture_output=True, text=True, timeout=180)
+        self.assertEqual(out.returncode, 0, out.stdout[-3000:] + out.stderr[-2000:])
+        self.assertRegex(out.stdout, r"\d+ passed, 0 failed")
+        for label in ("still prints a dash", "the description could not be looked up",
+                      "counts the failures", "not a fact about the drug"):
+            self.assertIn(label, out.stdout, f"the unjoined harness did not check: {label}")
 
 
 # Every Works page that fetches from the browser, with the verdict on its failure path. A page that
