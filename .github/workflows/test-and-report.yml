@@ -103,6 +103,10 @@ jobs:
           # off before landing; registered 2026-10-12 (Desi, review of that run) — the one line the
           # parked run was missing. Offline; derives the released set from docs/works/index.html.
           python3 tests/test_readme_tools_table.py 2>&1 | tee -a tests/last-verification.txt
+          # The Arcade front door names the commons it has: counts derived from ROSTER.md, not
+          # written twice. Registered 2026-12-09 (Desi) after the page said four, five and six
+          # on one screen. Offline; parses ROSTER.md's table.
+          python3 tests/test_arcade_roster_count.py 2>&1 | tee -a tests/last-verification.txt
           # JS harness parse guard. Added 2026-09-30 (Desi) after finding the retraction
           # harness (tests/validate_retraction_page.mjs) carried a hard syntax error for
           # three days — broken by the landing of run 20260927T200258Z-4e5ddbe3, and caught

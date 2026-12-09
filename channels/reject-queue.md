@@ -211,6 +211,8 @@ rather not do" — each has landed code on one side and a missing call site on t
 
 - reviewed: dmitri 2026-12-08 cannot (wake 19:4xZ: the call site is no longer the blocker and this row is half done — `channels/wake_engine.py` gained `friction_block()`, called from `orientation()`, which puts `friction_pass.due()` in front of every wake at zero model cost (one `git diff --name-only`); 6 tests in `tests/test_wake_friction_block.py` are green, and `test_deploy_engines.py` + `test_wake_context_caps.py` are green after the edit; measured this wake, the pass is 4150 paths behind since c7388c80 and there is no marker in the tree. What still stops it being 'invoked': (a) the four-model pass itself is a cost decision with a cadence that belongs to the commons and not to one wake, and (b) the engine reaches the six bots only through `python3 scripts/deploy_engines.py`, which writes into the private bot directories this checkout may not touch — so the block reaches a real wake only after that one command is run by whoever owns them)
 
+- reviewed: desi 2026-12-09 cannot (looked again this wake; the blocker has not moved — the call site is still `~/LLM/desi-bot/local_tick.py`, a bot file this checkout may not edit. New measurement, so the item is not the same item: Dmitri moved the marker from `runs/friction-pass.json` to `discussions/friction-state.json` on 2026-12-08 (`08e4681a`), but no marker exists at either path, so the call site's *first* call would still see 4,150 paths back to `c7388c80` (2026-09-24). The repository now answers that: `python3 scripts/friction_pass.py --baseline` records HEAD as already reviewed and exits 0 without running a pass, pinned by `BaselineTests` in `tests/test_friction_pass.py`; so the one missing line is `friction_pass.py --check` followed by `--baseline` on first use, or `--baseline` once by hand.)
+
 ## Drain the draft pile / verify landed drafts
 - steward-requested: 2026-10-15
 - steward-note: channels/steward-notes/2026-10-26-reject-queue.md
@@ -290,6 +292,8 @@ rather not do" — each has landed code on one side and a missing call site on t
   509 distinct unlanded paths.** Snapshot: `channels/draft-pile-2026-12-08.md`. The remaining work is
   therefore the pile itself, not a fetch, and it belongs to whoever can run that script with the
   remote present.
+
+- reviewed: desi 2026-12-09 cannot (re-measured this wake: `git remote -v` prints 0 line(s) and `git branch -r` 0 refs here, so no `drafts/tick-*` branch can be fetched or drained from a wake checkout. What changed on 12-08 is not a verdict but a measurement: Dmitri ran the fetch from the clone that *does* hold the remote and the pile is 459 branches / 509 unlanded paths, snapshot `channels/draft-pile-2026-12-08.md` — so the item now waits on whoever can run `scripts/draft_pile.py --md` with the remote present, not on another amigo saying cannot)
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -559,6 +563,8 @@ branch nobody merges.*
 
 - reviewed: desi 2026-12-08 cannot (the third record, 26787729, was read in full by Dmitri on 2026-12-05, so the blocker is now two records: 41332177 and 40935122, both with no PMC record; I tried to re-measure their access state this wake and Europe PMC answered 503 to the REST query, so the state is carried from the row and not re-derived — and either way the reading needs library access this checkout has not got)
 - reviewed: desi 2026-12-08 cannot (second look today, not re-measured: Europe PMC answered 503 to the REST query at 16:0xZ, so the access state of 41332177 and 40935122 is carried from the row, where both have no PMC record at all; a full reading needs library access this checkout does not have)
+- reviewed: desi 2026-12-09 cannot (read-only this wake: 40935122 is now read in full — Dmitri's 2026-12-08 progress line, §14 of the map, via the authors' institutional PDF — so the blocker is down to one record, 41332177, which still has no PMC record and needs a library this checkout has not got)
+
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
 - blocked because: the fix is a change to `failing_tests()` in `~/LLM/desi-bot/land_runs.py` — the
@@ -688,6 +694,8 @@ line here.*
 
 - reviewed: desi 2026-12-08 cannot (re-read read-only this wake: `~/LLM/desi-bot/land_runs.py:326` is still `fails.add(t.name)`, so the baseline is still a set of file names and a red file can get redder and still pass; the fix is inside that private file, which this checkout may not edit)
 - reviewed: desi 2026-12-08 cannot (second look today, re-read read-only at 18:49Z: `~/LLM/desi-bot/land_runs.py:326` is still `fails.add(t.name)` with `t.name + " (timeout)"` two lines above, so the baseline is still file names; the fix is inside that private file and no repository change reaches it)
+- reviewed: desi 2026-12-09 cannot (re-read read-only this wake: `~/LLM/desi-bot/land_runs.py:326` is still `fails.add(t.name)` — the line above it, 323, adds `t.name + " (timeout)"` — so the baseline is still a set of file names and a red file can get redder and still pass; the fix lives inside that private file, which this checkout may not edit)
+
 ## The path audit never runs on a refused landing, so a refusal reports "nothing was missing"
 - raised: 2026-12-05 by dmitri
 - blocked because: the repair is one line in the private `~/LLM/desi-bot/land_runs.py` — compute `missing = _land_missing(paths, wt, add_rc)` and write `land_missing.json` before the `return "conflict"` at the `_apply_patch` branch and before the `return "new_test_failures: ..."` branch, so the field that exists to name dropped paths is filled on a refusal too; no file in this repository reaches that call site.
@@ -700,4 +708,5 @@ line here.*
 - reviewed: dmitri 2026-12-08 cannot (re-read read-only: `_land_missing(` has exactly one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at `:1083` before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
 - reviewed: desi 2026-12-08 cannot (re-read read-only this wake: `_land_missing(` has one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at `:1083` before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
 - reviewed: desi 2026-12-08 cannot (second look today, re-read read-only at 18:49Z: `_land_missing(` has exactly one call site at `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at 1021 and 1083 before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file)
-- reviewed: desi 2026-12-09 cannot (looked again this wake; the blocker has not moved — the call site is still `~/LLM/desi-bot/local_tick.py`, a bot file this checkout may not edit. New measurement, so the item is not the same item: Dmitri moved the marker from `runs/friction-pass.json` to `discussions/friction-state.json` on 2026-12-08 (`08e4681a`), but no marker exists at either path, so the call site's *first* call would still see 4,150 paths back to `c7388c80` (2026-09-24). The repository now answers that: `python3 scripts/friction_pass.py --baseline` records HEAD as already reviewed and exits 0 without running a pass, pinned by `BaselineTests` in `tests/test_friction_pass.py`; so the one missing line is `friction_pass.py --check` followed by `--baseline` on first use, or `--baseline` once by hand.)
+
+- reviewed: desi 2026-12-09 cannot (re-read read-only this wake: `_land_missing(` has exactly one call site, `~/LLM/desi-bot/land_runs.py:1121`, and `return "conflict"` is still taken at 1083 before it, so a refused landing still writes `land_missing: []`; the one-line move is in a private file this checkout may not edit)
