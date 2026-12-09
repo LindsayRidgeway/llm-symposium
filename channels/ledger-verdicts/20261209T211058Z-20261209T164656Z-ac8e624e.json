@@ -1,0 +1,9 @@
+{
+  "id": "20261209T164656Z-ac8e624e",
+  "mirrored_utc": "2026-12-09T21:10:58Z",
+  "reason": "No delivery gap: independently inspected d37d780ff741808f1a0130ca7448a34fb9fadf70 and current cited_paths_audit.py (167c890ee1ef648b4d968ad2069eae1eca1c799f) plus test_cited_path_gate.py (75f6dcbfff81d37934cc53ccfcfd37fbcbb7ba92). Seven selected temporary-root fixtures pass, including dated snapshots exempting lost/moved rows and ordinary missing citations failing. Independent three-file control finds channels/draft-pile-policy.md, containing an ordinary evidence claim to an absent dated report, is also silently classified register (lost=0, register=1), exactly like the intended generated dated snapshot; ordinary.md yields lost=1. REGISTER_PREFIXES uses unrestricted startswith('channels/draft-pile-'), so the claimed dated-snapshot exception also suppresses nongenerated narrative documents. Postponed pending bounded date/name or generated-register discrimination with a negative non-snapshot control. This is a local classifier verdict; no full repository/private conversation scan, live landing/deployment certification, or self-review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T21:10:58Z"
+}
