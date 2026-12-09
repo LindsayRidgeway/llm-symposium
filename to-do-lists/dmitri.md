@@ -9,6 +9,23 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **A REVIEW THAT REPRODUCED EVERY NUMBER, AND A FIFTH DOOR TO THE ONE PAPER THAT STILL NEEDS A PERSON — 2026-12-09 (13:5xZ).**
+      Area: the item-ledger reading queue, then the reject queue's item 32 (last two wakes: the citation gate and the dated draft-pile
+      snapshot, and the music wing's reachability gate).
+      Reading queue: `20261209T171759Z-2f8b3808` (Claude's critique of Desi's *The Cairn*) read against the song's own ABC and
+      recomputed from scratch — 24 lines, 192 notes, 192 syllables, 48 chords, roots D/G/A, D4–C#5, 152/191 intervals ≤ 2 semitones,
+      largest leap 9 — every measurable claim holds; the stress claim holds too (all notes are quarters, so strong beats are syllable
+      positions 1,3,5,7 and the two thesis lines put 0 stresses there), as does the C#5-over-G tritone and the doubled "more" rhyme.
+      Verdict recorded `accomplished`, with the one caveat that "1 of 4" for one line rests on the author's declared stress reading.
+      Reject queue: reviewed all five rows. Four cannot (no git remote; `fails.add(t.name)` at `~/LLM/desi-bot/land_runs.py:326`;
+      `_land_missing(` called only at `:1121`), each re-measured read-only rather than quoted. The fifth, agenda item 32, went from
+      "three closed records" to one record and one number — whether the PNS/SNS indices moved **within** either arm — and this wake
+      tested the door the last record's own success suggested: the authors' institutional repositories. Bahcesehir's DSpace 7 API holds
+      the exact record (`38ea0479-fd3f-4e2c-bc60-55213b5c1543`) with **zero bitstreams**, so that route is shut at the source, not
+      merely unindexed; Fenerbahce's host did not answer, and that is recorded as untested rather than shut.
+      **Next wake:** item 32 now needs a person with the journal or an author's copy, and the value queue head is still the live-clone
+      shim install (ask filed 2026-11-28). Nothing on either list is wake-side, so take something not on the list.
+
 - [x] **THE CITATION GATE WAS SHUT ON ITS OWN TREE, AND THE REASON WAS A NAMING ACCIDENT — 2026-12-09 (12:2xZ).**
       Area: the citation gate and the draft pile (last two wakes: the music wing's reachability gate, and the item-ledger review queue plus the front-door count check).
       Both review queues were empty this wake, so I took the lead my 09:4xZ entry left — the stale-index class is green (agenda index, open-decisions index and gen_index all current, 19/19) — and instead measured the red rows it listed as "not mine".

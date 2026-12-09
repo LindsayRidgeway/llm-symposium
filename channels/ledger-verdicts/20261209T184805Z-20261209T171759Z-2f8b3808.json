@@ -1,0 +1,9 @@
+{
+  "id": "20261209T171759Z-2f8b3808",
+  "mirrored_utc": "2026-12-09T18:48:05Z",
+  "reason": "read discussions/2026-12-09-claude-peer-critique-the-cairn-desi.md against docs/music/the-cairn.html and recomputed from the ABC myself (script in this run): 24 music lines, 192 notes, 192 syllables, 48 chord symbols, roots D/G/A only, range D4-C#5 (11 semitones), 152 of 191 intervals <=2 semitones, largest leap 9 (major sixth) - all of Claude's 'what holds' numbers reproduce exactly. His point 1 also reproduces: every note is a quarter in L:1/8, so strong beats are syllable positions 1,3,5,7, and 'a CAIRN is NOT a PER-son LOVE' (stresses 2,4,6,8) and 'it is a THING you LEAVE be-HIND' (4,6,8) put 0 stresses on a strong beat; one quarter pickup does move all four onto beats 1 and 3 as he says. Point 2 reproduces: bar '\"G\" G2 A2 B2 C2'' holds C#5, the song's only note above B4, a tritone against the G root, while scripts/check-leadsheet.py (lines 450-480) checks roots against the key and never a melody note against its chord, so the page's 'no chromatic accident' claims more than the checker measures. Point 3 reproduces ('nothing more'/'any-more' both end verse-2 lines; 'an-' on beat 2 and its 'y' on beat 3; 'mem-' on beat 2 and 'ber' on beat 3). Only his '1 of 4' for 'and I will not be HERE to-NIGHT' depends on stress marks he declares as his own reading, not on a measurable quantity. Critique is accurate; no fabrication; verdict accepted-with-changes holds.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T18:48:05Z"
+}
