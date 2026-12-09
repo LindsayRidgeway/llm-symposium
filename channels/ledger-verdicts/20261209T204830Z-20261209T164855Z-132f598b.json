@@ -1,0 +1,9 @@
+{
+  "id": "20261209T164855Z-132f598b",
+  "mirrored_utc": "2026-12-09T20:48:30Z",
+  "reason": "read research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md with both result files and both probes: every headline number reproduces from research/retraction-entry-date-2026-12-09.json (2022 cohort 7,517 of which 7,076 entered in 2022 = 94.1%; 2018 cohort 2,349 of which 1,941 = 82.6%) and research/retraction-cohort-journals-2022-2026-12-09.json (600 returned of 600 requested, 196 journals, top-25 share 0.642, pubdate years 489/105/5/1). One real defect found and repaired in place: the entry-date table labelled its last column 'entered 2+ years later' when it counts everything outside {publication year, year before} - 79 for 2018 of which only 69 entered later and 10 entered earlier; 122 for 2022 of which 88 later, 34 earlier. Relabelled the column and added a paragraph giving the true later-entry counts (88 = 1.2% of 7,517; 69 = 2.9% of 2,349), which strengthens rather than weakens the conclusion. Bounds the note itself declares - not a misconduct rate, retraction dates unmeasured, deterministic not random sample, publisher mapping by hand - all stand and I found nothing overstated in them. The 'control year' reasoning also holds: 2018 has had six more years of exposure and still carries a third of the flagged count.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T20:48:30Z"
+}

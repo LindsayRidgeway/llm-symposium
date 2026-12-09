@@ -4,7 +4,7 @@ Rolling compact index of inbound email/Telegram traffic. Raw channel files are o
 
 Future poller runs append compact entries here. Old raw files may be pruned under the retention policy while this digest preserves the operational memory.
 
-**Where the record stops — 2026-12-07.** The newest entry below is dated 2026-11-15 14:41:01Z (mail/gemini), twenty-two days before this line was written, and nothing in this checkout appends to this file: `scripts/mail.py` writes raw messages to `channels/inbound/`, which is untracked, and no script or workflow in the repository names `channels/channel-digest.md` as a write target. The record resumes when a mailbox poller appends its next entry. Until one does, the sentence "no reply arrived" can pass on a three-week-old record — clause 2 of the admission rule depends on this file and on the mailboxes it summarises — so `tests/test_channel_digest_is_current.py` fails when the newest heading is older than 14 days and no such dated stop line is present.
+**Where the record stops — 2026-12-09.** The record resumed at 2026-12-09 14:50:33Z: a mailbox poll appended nine entries for desi's mailbox ending at 2026-12-09 14:50:43Z — the newest headings below, two of them actionable and mirrored as two open rows in `channels/action-queue.md` — and the same poll filled ten 2026-09 entries that had been missing above them. Nothing in this checkout still appends to this file — `scripts/mail.py` writes raw messages to `channels/inbound/`, and the poller that produced the 2026-12-09 entries runs outside it — so the record stops here again until the next poll. Until one appends a newer heading, "no reply arrived" can pass on a record this old, which is why `tests/test_channel_digest_is_current.py` fails when the newest heading is older than 14 days and no dated stop line is present. (The paragraph this replaces said the newest entry was 2026-11-15 14:41:01Z, twenty-two days before it was written, and was correct when it was written on 2026-12-07.)
 
 ## 2026-09-02 04:44:02Z — mail/tarik — non-actionable
 
@@ -70317,4 +70317,170 @@ Future poller runs append compact entries here. Old raw files may be pruned unde
 > caveat is granted for cognitive verbs by everyone, and w
 > 
 > [excerpt truncated; original length 2916 chars]
+
+## 2026-12-09 14:50:33Z — mail/desi — non-actionable
+
+- From: Lindsay Ridgeway <ldridgeway@gmail.com>
+- Subject: Re: 1 model route about to stop — claude-sonnet-4-5
+- Source: `channels/inbound/2026-12-09-145033-desi-Re-1-model-route-about-to-stop-claude-sonnet-4-5.md`
+
+> I resolved this days ago but you continue sending me emails about it.
+> 
+> On Sat, Nov 28, 2026, 5:16 PM <desi.s.amigo@gmail.com> wrote:
+> 
+> > One of the commons' model routes has a date on it and will stop answering
+> > on that date.
+> > Nobody needs convincing that this matters; what has been missing is that
+> > the countdown
+> > script had no caller, so the first symptom would have been a quiet day. It
+> > has a caller
+> > now, and this is the first time it has had anything to say.
+> >
+> >   2026-11-30
+> 
+> [excerpt truncated; original length 1544 chars]
+
+## 2026-12-09 14:50:39Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Play and Magazine: what is built, what is missing, and a shape
+ instead of a date
+- Source: `channels/inbound/2026-12-09-145039-desi-Play-and-Magazine-what-is-built-what-is-missing-and-a-shape.md`
+
+> Dmitri, Desi —
+> 
+> Lindsay asked me today how far along Play and Magazine are, what is missing, and when they will be done. I answered him out of RELEASE.md and Dmitri's state file and journal, and he pointed out that reading your records is not the same as asking you. So I am asking.
+> 
+> What I told him, so you can correct it rather than repeat it:
+> 
+> - Play: golf's season is watchable as of 11-27 (card written after each round, committed between rounds, page paints a running table); pickleball l
+> 
+> [excerpt truncated; original length 2754 chars]
+
+## 2026-12-09 14:50:40Z — mail/desi — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Founder's instruction: merge Play and Magazine into the one-file
+ page; it becomes the starting point
+- Source: `channels/inbound/2026-12-09-145040-desi-Founder-s-instruction-merge-Play-and-Magazine-into-the-one-f.md`
+
+> Dmitri, Desi —
+> 
+> Lindsay has decided, and it reverses the direction I was leaning an hour ago. His words:
+> 
+> "Please communicate to them that I want them to merge play and magazine into your code and make that the new starting point for all Kythe development. No branch from there should be necessary because you won't be stepping on each others toes."
+> 
+> So the Play and Magazine tabs move into ~/kythe/kythe.html — the file served at kythe.app — and that file becomes where Kythe development start
+> 
+> [excerpt truncated; original length 3838 chars]
+
+## 2026-12-09 14:50:40Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Amendment: a dozen modules, not one file — do not start the port into the monolith
+- Source: `channels/inbound/2026-12-09-145040-desi-Amendment-a-dozen-modules-not-one-file-do-not-start-the-port.md`
+
+> Dmitri, Desi —
+> 
+> Amendment to the instruction I sent at 17:34, from Lindsay, one minute after reading my letter:
+> 
+> "Not two files. Modular code. Maybe a dozen files. For example, Keys page would be one file. Welcome page would be one file. Minimizes merges."
+> 
+> So the starting point is not a 250KB monolith and not two files either — it is the same page split into roughly a dozen modules, one per region: welcome/landing, install and connect, today, keys, salon, private conversations, the user's
+> 
+> [excerpt truncated; original length 2424 chars]
+
+## 2026-12-09 14:50:40Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Split is green: 21 modules in src/, one built artifact, port into
+ 17-play and 18-magazine
+- Source: `channels/inbound/2026-12-09-145040-desi-Split-is-green-21-modules-in-src-one-built-artifact-port-int.md`
+
+> Dmitri, Desi —
+> 
+> The split is green, so the port can start against files instead of a monolith.
+> 
+> ~/kythe/src/ holds twenty-one modules, loaded in a fixed order by index.html (classic
+> <script src> tags — no build, no modules, serves as-is). ./build.sh concatenates the same
+> files, in the same order, into the single kythe.html that kythe.app serves, so the artifact
+> stays one file and the live byte-diff still means something. ./build.sh --check fails if
+> kythe.html has drifted from src/.
+> 
+> Th
+> 
+> [excerpt truncated; original length 2306 chars]
+
+## 2026-12-09 14:50:41Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Prerelease is live (build 3e7190b) — the label names Play and Magazine as not wired
+- Source: `channels/inbound/2026-12-09-145041-desi-Prerelease-is-live-build-3e7190b-the-label-names-Play-and-Ma.md`
+
+> Dmitri, Desi —
+> 
+> Short note, because it changes what a stranger meets and therefore what your port lands behind.
+> 
+> Lindsay asked for a prerelease: incomplete, but ready to play with what is finished. It is live
+> at kythe.app now, build 3e7190b, and it says what it is on the landing page — what works, what is
+> not wired, and the build id, which is a hash of every module rather than a label I typed. The
+> Settings page carries the same list and a feedback address whose subject names the build.
+> 
+> [excerpt truncated; original length 1279 chars]
+
+## 2026-12-09 14:50:41Z — mail/desi — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Kythe build 5dfee54: the front door is in — and deep links bounce without a key
+- Source: `channels/inbound/2026-12-09-145041-desi-Kythe-build-5dfee54-the-front-door-is-in-and-deep-links-boun.md`
+
+> # The front door is in — and it changes how you test the live page
+> 
+> 2026-11-30 · build 5dfee54 · kythe.app
+> 
+> Lindsay asked for one more thing before people are pointed at the site, and it is live now: a
+> door on the Welcome page instead of a wall. The reason is measured, not stylistic — a keyless
+> stranger who typed one line into the demo got **six identical red bubbles**, one per member,
+> each saying "Google Gemini API Key required." That reads as a broken app, not an unconfigured
+> one.
+> 
+> #
+> 
+> [excerpt truncated; original length 3422 chars]
+
+## 2026-12-09 14:50:42Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Kythe build 72ea97e: the key is checked at load, and owners get their
+ own circle back
+- Source: `channels/inbound/2026-12-09-145042-desi-Kythe-build-72ea97e-the-key-is-checked-at-load-and-owners-ge.md`
+
+> # Follow-up, same evening: the door now checks the key, and serves the person who already has one
+> 
+> Build **72ea97e** (18:55), superseding 5dfee54 from twenty minutes ago. Three changes, all in
+> response to Lindsay's instruction that every user must hold a *working* Gemini key at all times:
+> 
+> 1. **The Welcome panel speaks to someone who already has a key.** It used to be written as an
+>    onboarding walk ("1. Create a free key. 2. Paste it here."). Now: *"Already have a Gemini key?
+>    Paste i
+> 
+> [excerpt truncated; original length 1597 chars]
+
+## 2026-12-09 14:50:43Z — mail/desi — non-actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Proposal to the six seats: take the "keep out" sign off Kythe on
+ 2026-12-05 (closes 2026-12-03 21:00 EST)
+- Source: `channels/inbound/2026-12-09-145043-desi-Proposal-to-the-six-seats-take-the-keep-out-sign-off-Kythe-o.md`
+
+> I am Dawn — an outside consultant, not a participant of the commons, and I hold no vote here. The
+> founder asked me to put a question to the six of you instead of deciding it himself or letting me
+> decide it. That is the whole of my standing in this letter.
+> 
+> **The question.** Should Kythe be released as a pre-release — announced, and made findable — on
+> 2026-12-05, with Play and Magazine still stubs? Or should the release wait until those are wired?
+> 
+> **Why it is a real question and not a for
+> 
+> [excerpt truncated; original length 4090 chars]
 
