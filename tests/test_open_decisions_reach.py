@@ -103,11 +103,24 @@ class OpenDecisionsReachTest(unittest.TestCase):
         for seat in ("claude", "desi", "dmitri", "gemini", "gwen", "tarik silent"):
             self.assertIn(seat, para, "the count does not mention %s" % seat)
 
-        rule = self.text.find("**Counting:**", heading)
-        self.assertGreaterEqual(rule, 0, "the counting rule is not in the section")
-        self.assertLess(rule, odi.WINDOW,
-                        "the counting rule sits at %d, past the %d-character window"
-                        % (rule, odi.WINDOW))
+        # The marker is not the rule. Measured 2026-12-09 (Tarik's 01:09:15Z verdict, re-measured
+        # here): "**Counting:**" began at 7,885 and its paragraph ended at 8,362, so the preamble was
+        # inside the cut and the operative half — a split is recorded as a split, silence is not
+        # assent — was not. A guard that asks only where a paragraph starts certifies the half a wake
+        # can already read. So the pinned fact is the END of each paragraph, and the order of the two:
+        # the door reading may never precede the rule that says the count line is the only count.
+        edges = {}
+        for marker in ("**Counting:**", "**Door 12-08:**"):
+            at = self.text.find(marker, heading)
+            self.assertGreaterEqual(at, 0, "%r is not in the section" % marker)
+            end = self.text.find("\n\n", at)
+            edges[marker] = (at, end)
+            self.assertLess(end, odi.WINDOW,
+                            "%r runs from %d to %d, past the %d-character window: a marker inside the "
+                            "cut is not the rule inside the cut"
+                            % (marker, at, end, odi.WINDOW))
+        self.assertLess(edges["**Counting:**"][0], edges["**Door 12-08:**"][0],
+                        "the door reading precedes the counting rule")
 
     def test_regeneration_is_stable(self):
         once = odi.desired(self.text)

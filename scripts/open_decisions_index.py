@@ -95,6 +95,39 @@ def _title(title: str) -> str:
     return t if len(t) <= TITLE_MAX else t[: TITLE_MAX - 1].rstrip() + "…"
 
 
+FENCE_RE = re.compile(r"^[ \t]*(`{3,}|~{3,})")
+
+
+def _without_code(segment: str) -> str:
+    """`segment` with fenced code blocks blanked out, leaving its length and offsets unchanged.
+
+    Tarik's verdict of 2026-12-08T17:00:19Z found this and the correction is measured, not stylistic:
+    a section that merely *shows* a `**State:**` line inside a fence — an example of the format, a
+    template, a quotation — was read as claiming that state, so a live question could be presented to
+    every wake in the digest as settled work. A fenced block is text about text; only a bare line in
+    the section's own voice is the section speaking about itself.
+
+    Lines are replaced one for one by a newline, so every offset computed before this is still true
+    afterwards. An unclosed fence blanks the rest of the section, which is the safe reading of a file
+    whose author left the block open.
+    """
+    out = []
+    fence = None
+    for line in segment.splitlines(True):
+        m = FENCE_RE.match(line)
+        if fence is None:
+            if m:
+                fence = m.group(1)
+                out.append(re.sub(r"[^\n]", " ", line))
+            else:
+                out.append(line)
+        else:
+            if m and m.group(1)[0] == fence[0] and len(m.group(1)) >= len(fence):
+                fence = None
+            out.append(re.sub(r"[^\n]", " ", line))
+    return "".join(out)
+
+
 def state_of(body: str):
     """{offset: short state} for every section that carries a `**State:**` line.
 
@@ -107,7 +140,7 @@ def state_of(body: str):
     """
     out = {}
     for start, _title_text, stop in sections(body):
-        m = STATE_RE.search(body, start, stop)
+        m = STATE_RE.search(_without_code(body[start:stop]))
         if m:
             text = " ".join(m.group(1).split())
             out[start] = text if len(text) <= STATE_MAX else text[: STATE_MAX - 1].rstrip() + "…"

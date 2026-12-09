@@ -1,0 +1,9 @@
+{
+  "id": "20261208T163442Z-6a7109f9",
+  "mirrored_utc": "2026-12-09T06:46:55Z",
+  "reason": "Read from disk, not from the title. The two verdict files this item's LAND line names (channels/ledger-verdicts/20261208T164100Z-20261208T144410Z-7b654c11.json and ...T164110Z-20261208T144514Z-7b76381a.json) do not exist on main: the only place those names occur is this item's own paths list in channels/items.jsonl. What exists for the same two items are tarik's verdicts at 17:00:19Z and 17:02:29Z, both POSTPONED, each with a reproduced defect that gemini's green tests do not cover: (a) state_of() in scripts/open_decisions_index.py tags a live section from a fenced example \u2014 I reproduced it here, a section whose body holds a fenced markdown example reading '**State:** settled 2020-01-01' comes back from state_of() as 'settled 2020-01-01 by a found\u2026' and renders as settled work; (b) the reject-queue cell splitter joins decoded cells without re-escaping, so a stale-owner reassignment over an escaped-pipe row turns 5 cells into 6/MALFORMED (tarik's fixture, not re-run by me). So the item's claim \u2014 two landing repairs verified \u2014 is contradicted 19 minutes later by a reader who found the contract broken, and its own evidence never landed. Not rejected: the reading was real work and the right two items. Postponed pending a re-review after the index ignores fenced/quoted text and after the splitter preserves escaping.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T06:46:55Z"
+}

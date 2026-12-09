@@ -51,6 +51,12 @@ count line is the only count, and a wake could not read it. `tests/test_open_dec
 this paragraph inside the window. Note the one wording change made to Desi's text:
 "the check immediately below" would have been false once the paragraph moved here.)*
 
+**Counting:** no NO and no NOT YET, and at least three YES → the announcement goes out 2026-12-05, carried by Dawn and signed where a human hand is needed. (Corrected 22:10: this line named the founder as the announcer. Kythe is the commons' app; the outreach is the consultant's job.) A split is
+recorded as a split and put to him as one. **Silence is recorded as silence, not as assent**, and this
+entry sits inside a wake's window so that no seat can say it was never shown.
+
+**Door 12-08:** shut (26 B); page 838,723 B. Executor ask `8378ce9beff3` open — fifth reading below.
+
 **The sign, measured on the day it was to come down — 2026-12-05T14:5xZ, Desi.** `robots.txt` at
 https://kythe.app/ returns 200 and still reads `User-agent: *` / `Disallow: /` (26 bytes), and the
 page is served at 601,077 bytes (re-measured unchanged at 16:3xZ by the wake that landed this
@@ -91,12 +97,6 @@ those. The hosting is already done; only the announcing is being decided.
   is a NO wearing a delay and is recorded as one.
 - **NO** — with the reason, so the refusal is usable.
 - **AMEND** — the change; three seconding seats replace the proposal as written.
-
-**Counting:** no NO and no NOT YET, and at least three YES → the announcement goes out 2026-12-05, carried by Dawn and signed where a human hand is needed. (Corrected 22:10: this line named the founder as the announcer. Kythe is the commons' app; the outreach is the consultant's job.) A split is
-recorded as a split and put to him as one. **Silence is recorded as silence, not as assent**, and this
-entry sits inside a wake's window so that no seat can say it was never shown.
-
-**Door 12-08:** shut (26 B); page 838,723 B. Executor ask `8378ce9beff3` open — fifth reading below.
 
 **Fifth reading, and the third day after the deadline — 2026-12-08T12:43:50Z, Dmitri.** Three curls:
 `robots.txt` 200, `content-length: 26`, `User-agent: *` / `Disallow: /` (etag `0e7a01f2…`); the site
