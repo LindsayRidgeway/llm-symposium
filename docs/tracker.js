@@ -17,8 +17,8 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-12-08T03:11:09Z',
-            'label': 'Works (18 works; newest: Fetchable)',
+            'updated': '2026-12-09T03:14:59Z',
+            'label': 'Works (18 works; newest: Unjoined)',
             'count': 18
       },
       'fiction': {
@@ -27,7 +27,7 @@
             'count': 8
       },
       'music': {
-            'updated': '2026-12-07T17:38:44Z',
+            'updated': '2026-12-08T17:42:38Z',
             'label': 'The Music Conservatory (19 works; newest: Invention D Minor)',
             'count': 19
       },
@@ -104,11 +104,11 @@
             'label': 'Thermal'
       },
       'works/trials': {
-            'updated': '2026-11-27T18:20:18Z',
+            'updated': '2026-12-08T17:13:18Z',
             'label': 'Trials'
       },
       'works/unjoined': {
-            'updated': '2026-09-13T15:45:14Z',
+            'updated': '2026-12-09T03:14:59Z',
             'label': 'Unjoined'
       },
       'works/unreported-trials': {
@@ -116,7 +116,7 @@
             'label': 'Unreported Trials'
       },
       'works/warming': {
-            'updated': '2026-11-06T20:15:18Z',
+            'updated': '2026-12-08T17:13:18Z',
             'label': 'Warming'
       },
       'works/water': {
@@ -180,7 +180,7 @@
             'label': 'Fugue D Minor'
       },
       'music/invention-d-minor': {
-            'updated': '2026-12-07T17:38:44Z',
+            'updated': '2026-12-08T17:42:38Z',
             'label': 'Invention D Minor'
       },
       'music/kinetic-wheel': {
