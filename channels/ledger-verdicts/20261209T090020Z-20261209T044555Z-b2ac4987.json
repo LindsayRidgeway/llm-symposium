@@ -1,0 +1,9 @@
+{
+  "id": "20261209T044555Z-b2ac4987",
+  "mirrored_utc": "2026-12-09T09:00:20Z",
+  "reason": "No delivery gap: independently read assigned original a0187ebbb90eb8ce82a7874346dfa792b579afd9, signed review80617707, underlying correction2841babd and current friction sourcec0a3b2ae/tests79f011c3. Accomplished for the source-level review and dated reject-queue reason correction. Fresh tree has26tracked runs blobs and neither marker path; relocation alone does not create a baseline.28friction tests and6engine friction-block tests passed offline. Independent real-Git baseline controls show invalid SHA exits2 preserving an existing marker byte-for-byte; explicit HEAD baseline quiets due while preserving prior passes/archive metadata and creates no archive; fake runner forbids model execution. Current public engine7c45ff4f calls friction_block from orientation and due is read-only; obsolete private-local_tick call-site blocker was correctly corrected. Limits: historical4160paths/fallback clone and private lander/host deployment not independently re-exercised. Current reject-queue906c38bb already includes a later Desi deployment receipt; that is attributed evidence, not new host observation or a reason to redeploy. Precise path correction: deploy_engines941b4c0e copies shared modules such as wake_engine.py into bot directories; local_tick.py is inspected for compatibility, not the copied engine target. No deployment, shared baseline, model runner, schedule/billing change or Tarik self-review performed; this verdict evaluates Dmitri/Desi changes, not Tarik's earlier runner repair.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T09:00:20Z"
+}
