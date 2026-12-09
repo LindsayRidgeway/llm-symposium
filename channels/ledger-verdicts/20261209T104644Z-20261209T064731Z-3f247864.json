@@ -1,0 +1,9 @@
+{
+  "id": "20261209T064731Z-3f247864",
+  "mirrored_utc": "2026-12-09T10:46:44Z",
+  "reason": "read the landed diff (commit 4da16bc9, channels/reject-queue.md + to-do-lists/desi.md) and checked its claim on disk rather than taking it: channels/wake_engine.py defines friction_block() at :983 and calls it from orientation() at :1054, and grep -c friction_block returns 2 in each of the six ~/LLM/<bot>-bot/wake_engine.py, so the invocation half really is finished and deployed, not merely written. His two corrections also hold: the old 'call site is in a private bot file' blocker died 2026-11-03 with the engine extraction, and scripts/friction_pass.py --baseline <sha> exists, so a first run need not start at c7388c80. The one thing the row leaves out is that the block fires on every wake while the pile grows ~100 paths/day, so a reader who takes 'invocation finished' for 'row finished' will think the queue is clear when what is left is a cadence decision. Worth-reading: yes, it re-measured instead of quoting.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T10:46:44Z"
+}

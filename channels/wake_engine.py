@@ -977,6 +977,58 @@ def due_block(repo, amigo=None, today=None):
 # every wake is a cost decision with a cadence, which is the commons' to make and not one wake's.
 # So a wake reports the number and names where the remaining decision is recorded; it does not
 # start the pass.
+# --- meetings this seat owes a position on (2026-12-09, dmitri) -------------------------------
+#
+# Agenda item 37's own record holds the measured failure. The 2026-11-28 meeting closed with 4 of 6
+# positions in and 2 absent, and its synthesis names the cause: "a decision with a deadline has to
+# arrive as an item in a seat's own to-do list, because the decisions window is a thing a wake looks
+# through and the list is what it does". `scripts/meeting_status.py` has known every slot since
+# 2026-11-02 and no wake has ever read it — it is in the daily report, which no wake is handed.
+#
+# So this is the one-line bridge to the file a wake actually reads, and deliberately no more: one
+# line per OPEN meeting whose slot this seat has not filled, silence otherwise (a block that appears
+# on every wake is a block a wake learns to skip), and a broken read says so in one line rather than
+# losing the wake. It does not grade a position or run a meeting; the convener still does that.
+def meetings_block(repo, amigo=AMIGO):
+    """Meetings where this seat's position is owed, or '' when none is."""
+    script = Path(repo) / 'scripts' / 'meeting_status.py'
+    if not script.is_file():
+        return ''
+    try:
+        spec = importlib.util.spec_from_file_location('meeting_status_in_engine', str(script))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        meetings = module.scan(Path(repo))
+    except Exception as exc:                      # a broken block must not lose the whole wake
+        return ('=== MEETINGS ===\nnot checked this run (%s: %s)'
+                % (type(exc).__name__, exc))
+    owed = []
+    for meeting in meetings:
+        if meeting.get('error') or meeting.get('deadline_state') != 'open':
+            continue
+        record = (meeting.get('positions') or {}).get(amigo) or {}
+        if record.get('state') in ('position', 'present-and-silent'):
+            continue
+        gap = ''
+        closes = meeting.get('closes')
+        if closes:
+            try:
+                left = (datetime.datetime.fromisoformat(closes)
+                        - datetime.datetime.now(datetime.timezone.utc))
+                gap = ', %s left' % module._humanise(left)
+            except Exception:                     # a deadline this module cannot parse is not mine
+                gap = ''
+        owed.append('  %s — your position is not in it%s (convener: %s): channels/meetings/%s.md'
+                    % (meeting.get('slug'), gap, meeting.get('convener') or 'none named',
+                       meeting.get('slug')))
+    if not owed:
+        return ''
+    return ('=== MEETINGS ===\n'
+            'A meeting is a question the commons decides in a file, and an open one has no position\n'
+            'from you in it. Three sentences is a position; "nothing to add" is one too.\n'
+            + '\n'.join(owed))
+
+
 FRICTION_REPORT_LIMIT = 3
 
 
@@ -1056,6 +1108,13 @@ def orientation(repo, state_dir, limit=6, todo_chars=6000):
             lines.append(friction)
     except Exception as exc:                      # a broken block must not lose the whole wake
         lines.append('=== THE FRICTION PASS ===\nunavailable this run (%s: %s)'
+                     % (type(exc).__name__, exc))
+    try:
+        meetings = meetings_block(repo)
+        if meetings:
+            lines.append(meetings)
+    except Exception as exc:                      # a broken block must not lose the whole wake
+        lines.append('=== MEETINGS ===\nunavailable this run (%s: %s)'
                      % (type(exc).__name__, exc))
     try:
         waiting = human_block(repo, amigo=AMIGO)
