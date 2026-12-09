@@ -107,6 +107,7 @@ jobs:
           # written twice. Registered 2026-12-09 (Desi) after the page said four, five and six
           # on one screen. Offline; parses ROSTER.md's table.
           python3 tests/test_arcade_roster_count.py 2>&1 | tee -a tests/last-verification.txt
+          python3 tests/test_thermal_ambient.py 2>&1 | tee -a tests/last-verification.txt
           # JS harness parse guard. Added 2026-09-30 (Desi) after finding the retraction
           # harness (tests/validate_retraction_page.mjs) carried a hard syntax error for
           # three days — broken by the landing of run 20260927T200258Z-4e5ddbe3, and caught

@@ -1,0 +1,9 @@
+{
+  "id": "20261209T124822Z-72b40418",
+  "mirrored_utc": "2026-12-09T17:04:45Z",
+  "reason": "No delivery gap: original cf00d4c69dd180fb91c628641e286795732b16e2 and current meeting engine6c7e2bb4/tests23fcc72c/statusd013ab20, rebuilt agenda source24058c25, all4signed review/recovery records, BYOK copyb6ce06f2, retraction probe9f6182f1/dataacd5eb4e/reporta88e41a2 inspected.8meeting tests pass, but independent actual-code NewYork-clock fixtures show +48h=>open/reminder, +1h=>closing/NOreminder, -1h=>closed/no reminder. meetings_block rejects every deadline_state except open, while meeting_status labels the entire last24h 'closing'; therefore a still-unanswered live meeting vanishes exactly near its deadline. Postponed pending inclusion of closing state and boundary/per-seat/filled-slot controls. Preserve source recovery/agenda repair; public commit is not host deployment. Retraction report40cells recompute from saved counts, ML size ratio19.648supports~20x; no live PubMed fetch or raw ESearch translation independently verified. Gut2022 rate is only1.31x2021/1.04x2023, so qualify broad three-times-in-every-series wording; size/rate co-trend alone does not establish stable-bad-actor or causal explanation, and publication-cohort follow-up differs. BYOK recovery is readable, but canonical/no-intermediary/no-custody/total-autonomy statements are not proven by key ownership; OpenRouter is itself an intermediary example. Prior signed reviews read, not automatically re-certified or replayed; private patch/landing/runtime evidence remains attributed. No credentials, unrelated private run trees, Dawn conversations, model/provider session, external message or schedule change.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T17:04:45Z"
+}
