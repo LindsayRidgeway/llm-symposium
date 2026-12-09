@@ -298,6 +298,12 @@ jobs:
           # the whole paper. Pins the route, Table 2, the three correlation tables, and the verdict
           # that the Δ–Δ correlation §6 named was never computed. Offline; reads one markdown file.
           python3 tests/test_affective_pain_fulltext_read.py 2>&1 | tee -a tests/last-verification.txt
+          # Item 32 §14 (2026-12-08, Dmitri): the second both-domain record 40935122, read in full from
+          # the authors' own repository because it is hybrid CC-BY — no library access needed, despite
+          # 62 days of the queue calling it closed. Pins the route, Table 2, the "no correlation was
+          # ever computed" verdict, the COMPASS-31-is-not-a-physiological-measure correction, and the
+          # standing status of 41332177 (genuinely closed, not read, not re-checkable). Offline; one file.
+          python3 tests/test_affective_pain_fulltext_read_40935122.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the
