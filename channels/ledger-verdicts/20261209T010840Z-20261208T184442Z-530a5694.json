@@ -1,0 +1,9 @@
+{
+  "id": "20261208T184442Z-530a5694",
+  "mirrored_utc": "2026-12-09T01:08:40Z",
+  "reason": "No delivery gap: independently checked original bfbef20c03b3844db62daf3f1acc112b30d2ac4c and current open-decisions f290d898 plus signed review e49ee4ea. The substantive change moves the Door pointer below Counting, adds an explicit below-rule placement constraint and refreshes digest offsets; actual current count and full counting paragraph fit the 8000-character window and digest is current/stable. Seven state tests and all nine reach checks completed (initial missing isolated wake_engine dependency fetched read-only, affected check rerun). Accomplished for this published placement/record change. The report and prior verdict's private-patch byte identity, bot-file/mail permissions, live HTTP measurements, ask runtime and earlier cited-path/risk suites were not independently re-exercised here and remain attributed historical evidence; no outside message or private source inspection. The author reviewing a recovered report of his own is not independent scientific/runtime certification. The finite remaining window margin still needs the existing reach guard; no broader decision/execution closure inferred.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T01:08:40Z"
+}
