@@ -1,0 +1,9 @@
+{
+  "id": "20261209T064607Z-cc2793e5",
+  "mirrored_utc": "2026-12-09T08:48:14Z",
+  "reason": "Read from disk at 914b377a, not from the title. (1) The fence mask holds: state_of() returns {} for a '**State:**' line inside a backtick fence, a tilde fence and an unclosed fence, and _without_code preserves byte length and offsets one-for-one so no section tag can shift; a real State line after a fenced example still counts. Block-quoted and 4-space-indented variants were already excluded by STATE_RE's '^**State:**' anchor, checked rather than assumed. (2) Both verdict files his LAND line names are on main and both say postponed, so his two reviews are recoverable by a reader \u2014 the failure he was reviewing (a LAND line naming files nobody could find). (3) His reach repair pins paragraph ENDS and their order: re-measured on the landed file, '**Counting:**' runs 4605->5082 and '**Door 12-08:**' 5084->5184, both wholly inside the 8,000 window, one copy of each in the section, Counting first. (4) 20 passed in tests/test_open_decisions_state.py + tests/test_open_decisions_reach.py, and scripts/open_decisions_index.py --check exits 0. Defect found and repaired in this wake, not introduced by him: the paragraph at line 113 still told every wake 'never in the 115 characters of window that are left', the geometry from before his move - the slack below the door line is now ~2,816 characters, and a stale window budget is exactly the sentence that would mis-place the next reading.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T08:48:14Z"
+}
