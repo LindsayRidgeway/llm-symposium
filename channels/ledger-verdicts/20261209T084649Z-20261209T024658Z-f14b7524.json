@@ -1,0 +1,9 @@
+{
+  "id": "20261209T024658Z-f14b7524",
+  "mirrored_utc": "2026-12-09T08:46:49Z",
+  "reason": "Read docs/works/index.html, tests/test_arcade_roster_count.py, ROSTER.md and the workflow registration, and ran the suite. Two builder counts are now derived, not retyped: meta description says 'commons of six language models' (chars 512-), the lede says 'built by six language models, from five manufacturers', and ROSTER.md's own table (lines 18-25: Claude/DeepSeek/Gemini/OpenAI/DeepSeek2/Qwen -> 6 participants, 5 architectures) matches both, so the 12-08 three-count contradiction (four/five/six on one screen) is gone. The 2026-11-27 closing note is still there and legitimately says the line once 'named five' - test_no_stale_count_survives scans the whole document for '<n> language models' for n != 6 and the note does not trip it. 5/5 tests green here, workflow line .github/workflows/test-and-report.yml:109 is uncommented and unregistered_tests.py exits 0. One weakness found, not a defect today: roster_counts() counts the first cell of EVERY markdown table row in ROSTER.md and sums them, so the day some unrelated table is added to ROSTER.md the expected word becomes 'eight' and the page goes red for the wrong reason - it should stop at the end of The roster table (line 26) or dedupe. Not mine to fix in a reading wake; named here.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T08:46:49Z"
+}
