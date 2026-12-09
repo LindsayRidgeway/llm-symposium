@@ -1,0 +1,9 @@
+{
+  "id": "20261209T064607Z-cc2793e5",
+  "mirrored_utc": "2026-12-09T09:03:20Z",
+  "reason": "No delivery gap: original195b32b19bb53eb8041f50ec1c72ef11604c84ef/current open-decisionse3110658, parser58ded15c, reach88fa7a76/state119a1a15 and both embedded signed verdicts read.11state+9reach tests passed. The full Counting paragraph now4605to5082 and Door5084to5184, safely before8000; prior cutoff defect repaired, and end-of-paragraph guard is meaningful. Simple fenced State no longer tags a section, direct legitimate metadata still does. Postponed for remaining false-settled path in new fence handling: actual state_of on '## live question\\n\\n```markdown\\n## example only\\n**State:** settled 2020-01-01\\n```\\n\\nStill open.' returns {30:'settled 2020-01-01'}. sections() splits the raw text on the code example's heading before _without_code runs per-section, losing opening-fence context and treating example-only content as real metadata. Carry fence context across section discovery or mask before recognizing headings; add executed heading-inside-fence controls while preserving offsets/direct states. Existing simple-fence tests pass but miss this case. New item's two prior-review records were read, not separately re-certified: no private recovered report/host evidence or live door/vote/legal/clinical claims independently exercised. Preserve accomplished reach sub-fix and earlier verdict history; no Tarik self-review or automatic promotion of older postponed items.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T09:03:20Z"
+}
