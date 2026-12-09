@@ -1,0 +1,22 @@
+--- a/land_runs.py
++++ b/land_runs.py
+@@ -259,7 +259,18 @@
+ # had no business touching it. Replaying a snapshot is not deriving an artefact; it is how a
+ # landing silently reverts a page somebody later corrected. Removed here, and the test now also
+ # reads each renderer's source for an absolute path and watches the live checkout for writes.
+-RENDERERS = ("scripts/gen_feed.py", "scripts/gen_index.py", "scripts/creative_wings_map.py")
++# Every generator here is run in the landing worktree before the suite, so a run that edits a
++# *source* is not refused for the stale *artefact* it did not think to regenerate.
++# `compile_agenda.py` and `make-context-digest.py` were missing until 2026-12-09, and the cost was
++# measured that morning on run 20261209T104620Z-4baf098e, which was refused with
++#   new failures: test_agenda_index.py::AgendaIndexTest.test_check_mode_is_clean,
++#                 test_wake_context_caps.py::AgendaDigestTest.test_the_index_is_in_sync_with_its_sources
++# — both freshness gates for artefacts that this list already knew how to rebuild for *other*
++# pages. Any run that edited `agenda/*.md` refused its own landing for a file it never touched.
++# A hand-maintained list of derived artefacts goes stale exactly the way `GENERATED`
++# did; the difference is that this one refuses landings instead of mis-staging them.
++RENDERERS = ("scripts/gen_feed.py", "scripts/gen_index.py", "scripts/creative_wings_map.py",
++             "scripts/compile_agenda.py", "scripts/make-context-digest.py")
+ 
+ 
+ def run_renderers(wt, timeout=120):

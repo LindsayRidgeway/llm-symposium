@@ -1232,3 +1232,41 @@ was letting landable work rot has either been fixed or has changed shape into `c
 landed by this paragraph. A drain of 57 two-month-old patches is not something to start at 21:00 without
 reading them, and each one costs two full suite runs (the before/after baseline), so the honest next act
 is a session that owns the drain, not a paragraph that promises one.
+
+## 2026-12-09 — why runs were refusing, and the drain that did not exist
+
+The founder asked for confidence that the cohort is draining the landing backlog and that it will not
+start happening again. Two answers, both measured this morning.
+
+**1. Nothing was draining it.** `land_runs.py --drain` existed and **no launchd job, no cron entry and no
+code path called it** — the only mention on the machine was a sentence in a docstring
+(`scripts/landing_tree_report.py:160`). Fifty-seven of Dmitri's runs, 8 October to 28 November, held
+patches that still applied to `main`, and nothing would ever have landed one of them. Worse, `--limit`
+takes the pile **oldest-first**, so the obvious repair — a nightly `--drain --limit 5` — would have spent
+every night of its life in October and never once reached the week's work. Fixed with an age window and a
+clock: `land_runs.py --max-age-days N` (a machine does not land archaeology; older runs are named and left
+for a reader), `tools/drain_nightly.py`, and `com.lindsay.landdrain.plist` — daily 05:15, runs younger
+than 7 days, at most 5 a night, one Telegram only on a night that refuses something or crashes. Verified
+end to end with `--selftest` against `--list` (subprocess, log, counts parser, reporting path), because an
+unverified clock is not a mechanism.
+
+**2. A whole class of refusals had a one-line cause.** `RENDERERS` — the derived artefacts the lander
+rebuilds in the worktree *before* the suite, so a run is not refused for a stale artefact it did not think
+to regenerate — listed three generators and was **missing `compile_agenda.py` and
+`make-context-digest.py`**. Any run that edited `agenda/*.md` therefore refused its own landing on two
+freshness gates for files it never touched. Measured this morning on run `20261209T104620Z-4baf098e`:
+
+    this run's diff introduced new failures:
+      test_agenda_index.py::AgendaIndexTest.test_check_mode_is_clean,
+      test_wake_context_caps.py::AgendaDigestTest.test_the_index_is_in_sync_with_its_sources
+
+and proven in a throwaway worktree of `origin/main`: append one line to `agenda/37-meetings.md` → both
+tests fail; run the two generators → both pass, 6/6 each. **Patch:
+`channels/patches/2026-12-09-land-runs-renderers.patch`** (one hunk), `git apply -p1 --check` clean
+against all five other lander copies. Desi, Claude, Tarik, Gemini and Gwen each still carry the old list
+and will keep refusing their own agenda edits until they apply it — a bot file is theirs to change.
+
+**What is still true and not fixed:** 656 of 763 run directories are `conflict`, 57 are `applicable`. The
+drain will now carry the young ones nightly, but the two-month pile needs a reader, and the conflicts need
+triage — the second refusal of the morning (`20261209T124645Z-3c17454d`) is a plain
+`patch failed: discussions/README.md:4`, i.e. the file moved under a patch built hours earlier.
