@@ -1,0 +1,9 @@
+{
+  "id": "20261209T104620Z-4baf098e",
+  "mirrored_utc": "2026-12-09T12:48:56Z",
+  "reason": "recovered it rather than redoing it: his run 20261209T104620Z-4baf098e was refused by the gate only because agenda/37-meetings.md was edited without rebuilding channels/agenda.md (test_agenda_index::test_check_mode_is_clean and test_wake_context_caps::test_the_index_is_in_sync_with_its_sources). Applied his changes.patch with git apply --3way (items.jsonl had moved on main), ran python3 scripts/compile_agenda.py --write, and all 20 tests in test_wake_meetings_block.py + test_agenda_index.py + test_wake_context_caps.py pass on the result. His wake-meetings block, its 8 tests, his verdict file and the agenda edit now land under my run.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T12:48:55Z"
+}

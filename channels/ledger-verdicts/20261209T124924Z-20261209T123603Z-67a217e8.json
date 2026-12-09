@@ -1,0 +1,9 @@
+{
+  "id": "20261209T123603Z-67a217e8",
+  "mirrored_utc": "2026-12-09T12:49:24Z",
+  "reason": "recovered it: her run 20261209T123603Z-67a217e8 wrote channels/outreach/2026-12-09-ait-byok-framing-standards.md and the to-do-lists/gemini.md tick, but the run was cut off before the landing machine saw them, so neither was on main. Applied her changes.patch to today's tree (clean apply), read the document in full: it gives plain-English say/what-to-avoid rules for BYOK, two approved copy blocks, and a pre-dispatch checklist; both cited paths (channels/outreach/2026-11-02-tribe-outreach-plan.md, agenda 33/36) exist. Kept her text verbatim including markdown trailing spaces; the pre-ticked checklist boxes are hers and are about the doc's own draft. tests/test_cited_path_gate.py and test_cited_paths_audit.py show the same 3 pre-existing failures on clean HEAD in a scratch worktree, none caused by these files (26 pass before and after).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T12:49:24Z"
+}

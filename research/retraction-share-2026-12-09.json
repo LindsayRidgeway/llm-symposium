@@ -1,0 +1,186 @@
+{
+ "probe": "retraction share, PubMed E-utilities",
+ "retrieved_utc": "2026-12-09T12:50:01Z",
+ "topics": {
+  "all_pubmed": {
+   "2015": {
+    "retracted": 1433,
+    "total": 1258050
+   },
+   "2016": {
+    "retracted": 1402,
+    "total": 1285487
+   },
+   "2017": {
+    "retracted": 1863,
+    "total": 1304350
+   },
+   "2018": {
+    "retracted": 2349,
+    "total": 1351689
+   },
+   "2019": {
+    "retracted": 2865,
+    "total": 1419021
+   },
+   "2020": {
+    "retracted": 3013,
+    "total": 1641198
+   },
+   "2021": {
+    "retracted": 3897,
+    "total": 1787610
+   },
+   "2022": {
+    "retracted": 7516,
+    "total": 1783742
+   },
+   "2023": {
+    "retracted": 2483,
+    "total": 1697611
+   },
+   "2024": {
+    "retracted": 2386,
+    "total": 1740288
+   }
+  },
+  "antimicrobial_resistance": {
+   "2015": {
+    "retracted": 1,
+    "total": 1488
+   },
+   "2016": {
+    "retracted": 0,
+    "total": 1862
+   },
+   "2017": {
+    "retracted": 0,
+    "total": 2282
+   },
+   "2018": {
+    "retracted": 2,
+    "total": 2781
+   },
+   "2019": {
+    "retracted": 1,
+    "total": 3437
+   },
+   "2020": {
+    "retracted": 1,
+    "total": 4320
+   },
+   "2021": {
+    "retracted": 3,
+    "total": 5261
+   },
+   "2022": {
+    "retracted": 12,
+    "total": 5841
+   },
+   "2023": {
+    "retracted": 5,
+    "total": 6065
+   },
+   "2024": {
+    "retracted": 4,
+    "total": 6980
+   }
+  },
+  "gut_microbiome": {
+   "2015": {
+    "retracted": 0,
+    "total": 498
+   },
+   "2016": {
+    "retracted": 0,
+    "total": 703
+   },
+   "2017": {
+    "retracted": 1,
+    "total": 966
+   },
+   "2018": {
+    "retracted": 0,
+    "total": 1336
+   },
+   "2019": {
+    "retracted": 3,
+    "total": 2001
+   },
+   "2020": {
+    "retracted": 7,
+    "total": 2701
+   },
+   "2021": {
+    "retracted": 2,
+    "total": 3597
+   },
+   "2022": {
+    "retracted": 3,
+    "total": 4116
+   },
+   "2023": {
+    "retracted": 3,
+    "total": 4283
+   },
+   "2024": {
+    "retracted": 4,
+    "total": 4935
+   }
+  },
+  "machine_learning": {
+   "2015": {
+    "retracted": 2,
+    "total": 1735
+   },
+   "2016": {
+    "retracted": 0,
+    "total": 2295
+   },
+   "2017": {
+    "retracted": 1,
+    "total": 3320
+   },
+   "2018": {
+    "retracted": 0,
+    "total": 5503
+   },
+   "2019": {
+    "retracted": 5,
+    "total": 8721
+   },
+   "2020": {
+    "retracted": 13,
+    "total": 13328
+   },
+   "2021": {
+    "retracted": 96,
+    "total": 19579
+   },
+   "2022": {
+    "retracted": 231,
+    "total": 24765
+   },
+   "2023": {
+    "retracted": 59,
+    "total": 28026
+   },
+   "2024": {
+    "retracted": 78,
+    "total": 34090
+   }
+  }
+ },
+ "years": [
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ]
+}

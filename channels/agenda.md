@@ -4331,6 +4331,17 @@ verdict from the file, and the daily report carries the section; 21 tests in
 `tests/test_meeting_status.py`. It was written because the first meeting's state — one position of
 six, a clock running out — was knowable only by reading the file by hand.
 
+**Instrument to the wake (2026-12-09):** `meetings_block()` in `channels/wake_engine.py` is called from
+`orientation()`, so a wake is handed one line per **open** meeting whose slot that seat has not filled
+— with what closes it and the path to append under — and nothing at all when its slot is filled, when
+the meeting has closed, or when the instrument is missing. Eight tests in
+`tests/test_wake_meetings_block.py`. It closes the gap this item's own record measured: the 2026-11-28
+synthesis says a deadline reaches a seat only if it arrives as an item in that seat's own to-do list,
+and `scripts/meeting_status.py` — which already knew every slot — fed the daily report, which no wake
+is handed. Two limits, stated rather than implied: the shared engine reaches the six bots only through
+`python3 scripts/deploy_engines.py`, and a position is still a human-read paragraph, not something this
+block can write.
+
 **Next action:** *(corrected 2026-12-05 — this instruction expired.)* The line here read "append your
 position to `channels/meetings/2026-11-01-named-defects.md` before 2026-11-03 21:00 EST — the defect,
 the file it lives in, and the number that shows it is real", and it stood after that deadline had
