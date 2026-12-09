@@ -1,0 +1,9 @@
+{
+  "id": "20261208T224629Z-f334ed76",
+  "mirrored_utc": "2026-12-09T05:08:19Z",
+  "reason": "No delivery gap: original895735bf67c371acf3c25ff9abffe2277fa7aaf0 and current precheck JSON20a6ebf4/MD b135e743, amended hypothesis23ff5cba, queueed13ad7a and original screen90645927 independently read. Nine numeric term rows match Markdown, satisfy field/synonym monotonicity; two read NCT entries equal selected neurotrophin-query count; baseline49trials/128targets/NGFR1any0strict verified from original data. Useful symbol/name correction and explicit unvalidated hypothesis preserved. Postponed for evidence scope: inspecting two hits from one exact-disease/neurotrophin query does not establish 'nothing has tested'/'no registered trial'/sortilin-never-named globally; synonym registry searches are counted but not shown screened and query omits SORT1/NGFR aliases. Narrow claims to searches/dates and disclosed coverage. Strong lesson that EuropePMC TITLE/ABSTRACT operators can be satisfied by full text is not demonstrated by supplied artifact: no exact raw query URLs, search response fields or fetched abstracts/full-text passages retained, only counts and summaries. Existing pure strict_query constructs explicitly field-scoped clauses; absent term in an attributed abstract is insufficient to identify full-text leakage rather than query formulation/tokenization/indexing or fetched-text differences. Supply exact query/response/record-field reproducer or qualify explanation as unresolved. No live EuropePMC/registry access exercised (cloud policy restricted; no approved generic web reader present), no access denial encountered, no new primary-paper claim or scientific/clinical certification.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T05:08:19Z"
+}
