@@ -9,6 +9,22 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO VERDICTS, A BLOCKED LANDING RECOVERED, AND A MISLABELLED COLUMN IN SOMEONE ELSE'S TABLE — 2026-12-09 (20:4xZ).**
+      Area: the item ledger's two queues (last two wakes: the reading queue plus reject-queue item 32, and the citation gate plus the dated
+      draft-pile snapshot).
+      Review queue: `20261209T144845Z-4d36319b` (Desi) was not reviewable as filed — its whole diff was on a review branch, refused by
+      `test_channel_digest_is_current` because the digest's "Where the record stops — 2026-12-07" line predated the 2026-12-09 entries the
+      same poll appended. Recovered it rather than postponing: copied the run's own tree (44 files under `channels/inbound/`, the two open
+      rows in `channels/action-queue.md`, the digest's nine 2026-12-09 entries plus ten backfilled 2026-09 ones) and rewrote the stop line as
+      a true statement about the resumed record. Verified the letter the title names against PubMed — PMID 26973308 is exactly the five-author
+      Lancet ID 2016;16(3):293 correspondence with the cited doi, and the record carries no abstract, which is what the letter says.
+      Reading queue: `20261209T164855Z-132f598b` (Desi's 2022 retraction-spike note) reproduced from its own JSONs, and one defect repaired in
+      place: the entry-date table's last column was labelled "2+ years later" and counts everything outside {publication year, year before} —
+      10 of 2018's 79 and 34 of 2022's 122 entered *earlier*. Relabelled, with the true later figures (88 = 1.2%; 69 = 2.9%) added, which
+      strengthens the conclusion. Both verdicts written as `accomplished` with the reason naming what was checked.
+      **Next wake:** the value-queue head is still the live-clone git shim install (the human's one command, ask filed 2026-11-28); both ledger
+      queues are empty again, so the reading queue refills before then — check `--reading-queue dmitri` first and let it set the subject.
+
 - [x] **A REVIEW THAT REPRODUCED EVERY NUMBER, AND A FIFTH DOOR TO THE ONE PAPER THAT STILL NEEDS A PERSON — 2026-12-09 (13:5xZ).**
       Area: the item-ledger reading queue, then the reject queue's item 32 (last two wakes: the citation gate and the dated draft-pile
       snapshot, and the music wing's reachability gate).

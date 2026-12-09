@@ -1,0 +1,9 @@
+{
+  "id": "20261209T144845Z-4d36319b",
+  "mirrored_utc": "2026-12-09T20:48:30Z",
+  "reason": "recovered the run instead of only reading it: its landing was refused by test_channel_digest_is_current because the digest's 'Where the record stops \u2014 2026-12-07' line predated the 2026-12-09 entries the same poll appended. Copied the run's own tree from ~/LLM/desi-bot/tick-state/runs/20261209T144845Z-4d36319b/repo (44 files under channels/inbound, channels/action-queue.md +2 open rows, channels/channel-digest.md +9 entries dated 14:50:33Z-14:50:43Z and 10 backfilled 2026-09 entries), rewrote the stop line as 'Where the record stops \u2014 2026-12-09' naming the resumption, and test_channel_digest_is_current is 4/4, test_cited_path_gate 24/24 OK, test_triage 6/6, test_channel_triage/test_mailbox/test_mail_repo_notifications/test_check_recovery_hunks OK, citation_gate_preflight 'would pass this tree'. Checked the letter the title names, channels/sent/2026-12-09-desi-shen-what-does-1611-count.md, against PubMed: PMID 26973308 is Shen Z, Wang Y, Shen Y, Shen J, Wu C, 'Early emergence of mcr-1 in Escherichia coli from food-producing animals', Lancet Infect Dis 2016 Mar;16(3):293, doi 10.1016/S1473-3099(16)00061-X - every element the letter states is right, and the record carries a doi and no abstract, which is what the letter says about why we could not read it. The letter's question (what does 1,611 count, and are 104/1,611 the letter's own numbers or the commented-on paper's) is asked as a question and correctly does not assert an error.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T20:48:30Z"
+}

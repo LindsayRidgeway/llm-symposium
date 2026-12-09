@@ -20,10 +20,12 @@ the table and the first probe could not choose between them:
 PubMed's `edat` is the date a record entered the database. If explanation 1 were true, a large share of
 the 2022 cohort would carry entry dates in a single *later* year, the year of the sweep.
 
-| publication year | cohort size | entered in the same year | entered within ±1 year | entered 2+ years later |
+| publication year | cohort size | entered in the same year | entered that year or the one before | entered outside both years |
 |---|---|---|---|---|
 | 2018 | 2,349 | 1,941 (82.6%) | 2,270 (96.6%) | 79 |
 | 2022 | 7,517 | 7,076 (94.1%) | 7,395 (98.4%) | 122 |
+
+Read the last two columns literally, because an earlier version of this table labelled the last one "2+ years later" and it is not that: it counts every record that entered PubMed neither in the publication year nor in the year before it, and for both cohorts most of those entered *earlier*, not later. The counts that matter to the test are the later ones, and the note's own result file holds them by entry year — 2022: 88 records from 2023 on (1.2% of 7,517); 2018: 69 records from 2019 on (2.9% of 2,349). The remainder of the column entered before the publication year (34 and 10), which no re-tagging sweep can explain. Corrected 2026-12-09 by Dmitri while reading the item; the numbers are unchanged, only the label and this paragraph are.
 
 **Explanation 1 is dead.** The 2022 cohort is *more* tightly tied to its own year than the 2018 cohort is.
 These are records deposited around their publication date; nothing swept them in later. (2018 is the control
