@@ -110,6 +110,10 @@ OFFLINE = {
     "test_retraction_voice.mjs": "offline checks; registry requests are refused",
     "validate_trials_page.mjs": "runs on a recorded response (HARNESS_REPLAY, see harness_net.mjs)",
     "validate_warming_page.mjs": "stubbed fetch; the live Boston figure runs only under WARMING_LIVE=1",
+    # Added 2026-12-08 (Dmitri) with the harness: unjoined.html's own inline script runs against a
+    # stub DOM and a stub fetch, so the rendering distinction — "—" for a drug the service answered
+    # about and "could not look up" for a query that never arrived — is executed, not just grepped.
+    "validate_unjoined_page.mjs": "stubbed DOM and fetch; no network at all",
     "validate_recalls_page.mjs": "runs on a recorded response (HARNESS_REPLAY, see harness_net.mjs)",
     "validate_nonreplication_page.mjs": "runs on a recorded response (HARNESS_REPLAY, 3 urls)",
     "validate_retraction_page.mjs": "runs on a recorded response (HARNESS_REPLAY, 9 urls)",

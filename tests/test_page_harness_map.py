@@ -81,6 +81,10 @@ MAP = {
 # to fix by deleting the file: each one is real checking work whose page never says so.
 ORPHANS = (
     "validate_ors_calculator.mjs",
+    # Added 2026-12-08 (Dmitri) with the harness itself: unjoined.html does not yet name it in a
+    # "Checked by" sentence, so it is real checking work the page never says so — the same shape as
+    # the two above. Moving it into MAP is the step that happens when the page cites it.
+    "validate_unjoined_page.mjs",
     "validate_warming_page.mjs",
 )
 

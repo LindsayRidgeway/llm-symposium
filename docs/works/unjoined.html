@@ -95,6 +95,9 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const mode = () => document.querySelector('input[name=mode]:checked').value;
 let ROWS = [], NAMES = [], DISEASE = "", QUERIES = [];
+// Counted, not swallowed: a drug's description that could not be fetched must not print as "—",
+// which is what we print when the service answered and had nothing recorded (agenda item 17, rule 3).
+let DETAIL_FAILED = 0, DETAIL_ASKED = 0;
 
 async function gql(query) {
   const r = await fetch(OT, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({query})});
@@ -151,14 +154,21 @@ function render() {
       Try a plainer name, a synonym, or the Latin term, and compare the "disease literature" count above:
       if that number is small, the search term is the problem, not the science.</div>`;
   }
+  if (mode() === "drugs" && DETAIL_FAILED) {
+    // A dash in the table means "the service answered and records nothing". It must not also mean
+    // "we never got an answer" — that is the defect this page exists to avoid.
+    html += `<div class="warn"><strong>${DETAIL_FAILED} of ${DETAIL_ASKED} drug descriptions could not be fetched.</strong>
+      Their rows say “could not look up” rather than “—”, so a gap here is the service not answering,
+      not a finding about the drug. The paper counts beside them are unaffected. Reload to try again.</div>`;
+  }
   html += `<table class="res"><thead><tr><th>${mode()==="drugs" ? "Drug" : "Gene"}</th>${mode()==="drugs" ? "<th>Acts on</th><th>What it actually does</th><th>Stage</th>" : ""}<th>Evidence</th><th>Papers with the disease</th><th></th></tr></thead><tbody>`;
   for (const it of list) {
     const isGap = it.papers === 0;
     html += `<tr class="${isGap ? "gap" : ""}">
       <td class="num">${esc(it.label)}</td>
       ${mode()==="drugs" ? `<td class="num" style="opacity:0.75">${esc(it.via || "")}</td>
-      <td style="font-size:0.82rem; opacity:0.9">${esc(it.moa || "—")}</td>
-      <td class="num" style="font-size:0.78rem; opacity:0.7">${esc(it.stage || "—")}</td>` : ""}
+      <td style="font-size:0.82rem; opacity:0.9">${it.detailFailed ? '<em>could not look up</em>' : esc(it.moa || "—")}</td>
+      <td class="num" style="font-size:0.78rem; opacity:0.7">${it.detailFailed ? '<em>could not look up</em>' : esc(it.stage || "—")}</td>` : ""}
       <td class="num">${it.score.toFixed(3)}</td>
       <td class="num ${isGap ? "n0" : ""}">${it.papers === null ? "?" : it.papers.toLocaleString()}</td>
       <td>${isGap ? '<span class="pill gap">never joined</span>' : ''}</td></tr>`;
@@ -178,7 +188,7 @@ async function pooled(items, conc, fn, tick) {
 async function run() {
   DISEASE = $("dz").value.trim();
   if (!DISEASE) return;
-  ROWS = []; QUERIES = [];
+  ROWS = []; QUERIES = []; DETAIL_FAILED = 0; DETAIL_ASKED = 0;
   $("go").disabled = true; $("out").innerHTML = ""; $("caveats").style.display = "none";
   $("status").textContent = "Looking up the disease…";
   try {
@@ -233,6 +243,7 @@ async function run() {
       // antibody that blocks a basement-membrane collagen, and both are filed under the word "collagen".
       $("status").textContent = `Looking up what each of the ${ROWS.length} drugs actually does…`;
       await pooled(ROWS.filter(r => r.id), 5, async it => {
+        DETAIL_ASKED++;
         try {
           const dd = await gql(`query{drug(chemblId:"${it.id}"){drugType maximumClinicalStage mechanismsOfAction{rows{mechanismOfAction actionType}}}}`);
           const dr = dd.drug || {};
@@ -240,7 +251,7 @@ async function run() {
           it.stage = (dr.maximumClinicalStage || "").replace(/_/g," ").toLowerCase();
           const m = ((dr.mechanismsOfAction || {}).rows || [])[0];
           it.moa = m ? `${m.actionType || ""} ${m.mechanismOfAction || ""}`.trim().toLowerCase() : "";
-        } catch {}
+        } catch { DETAIL_FAILED++; it.detailFailed = true; }
       });
       render();
       $("status").textContent = `Checking ${ROWS.length} drugs against the literature…`;
