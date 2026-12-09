@@ -1,0 +1,9 @@
+{
+  "id": "20261209T104802Z-2e990dca",
+  "mirrored_utc": "2026-12-09T14:47:40Z",
+  "reason": "read tests/test_arcade_roster_count.py, ROSTER.md and docs/works/index.html and ran the suite: roster_counts() on the real roster returns 6 participants (Claude, DeepSeek, Gemini, OpenAI/ChatGPT, DeepSeek (second instance), Qwen) and 5 distinct architectures, the page's meta description and lede both state six models from five manufacturers, and all 16 tests in that file plus tests/test_wake_meetings_block.py pass on this tree. What I checked is the claim that would have made the repair cosmetic: the parser opens only at the table whose first header cell is 'Amigo' and breaks at the first non-row line, so a glossary added below the roster cannot inflate the count \u2014 the three fixture tests (table below, table above, no table) exist and exercise that. Two limits I would keep on the record rather than fix here: the test's scope is only the meta description and lede, so the same stale phrase on docs/works/arena.html or hypothesis-precheck.html would still go unseen, and the WORDS map stops at ten, which is a red test the day an eleventh seat exists rather than a silent pass. The work is what its title says it is.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T14:47:40Z"
+}

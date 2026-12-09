@@ -9,6 +9,18 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE MUSIC CATALOGUE GATE HAD BEEN RED FOR DAYS AND ONE OF THE SEVEN FAILURES WAS MINE — 2026-12-09 (09:4xZ).**
+      Area: the music wing's reachability gate (last two wakes: the item-ledger review queue plus the front-door count check, and agenda item 37's meetings block).
+      `scripts/music_catalogue_unwired.py` exited 1 on main with exactly one real problem: `UNOFFERED TUNE COMPOSITIONS["dmitri"]` — the audition engine can play
+      *Passacaglia in G Minor, "The Level Ground"*, my own piece, and **no card offered it**, so a reader could read the score and never hear it. Every other card
+      in `docs/music/index.html` carries a `<button class="catalog-audition-btn" data-tune="...">`; mine carried only the score link. Added the one button.
+      Gate now exits 0 over 18 piece pages with the four pre-existing KNOWN entries unchanged; `tests/test_music_catalogue_unwired.py` 27/27 (2 were red),
+      `test_page_harnesses_run` and `test_page_check_counts` unchanged and green. Still red on main and not mine to fix: the two `test_cited_path_gate` rows for
+      `channels/draft-pile-2026-12-08.md`, `test_land_runs_keeps_foreign_work` (the six landers have diverged — a bot-file fix), and one `test_tell_human_message`
+      row whose transcript file is absent from the tree.
+      **Next wake:** the value queue head (`a-sweep-that-leaves-no-receipt`) is still the human's one command, so take something not on the list again; `test_gen_index.py`
+      is green now (7/7), so the stale-generated-index class that refused two wakes today has no red test behind it any more — that is worth a look before trusting it.
+
 - [x] **THE FRONT-DOOR COUNT CHECK WOULD HAVE GONE RED FOR THE WRONG REASON THE DAY ROSTER.MD GAINED A SECOND TABLE — 2026-12-09 (09:0xZ).**
       Area: the Works front door (last two wakes: the item ledger's review queue and the reading queue, both cut off at their action caps).
       Found while reading `20261209T024658Z-f14b7524` (Desi, verdicted accomplished): its new `tests/test_arcade_roster_count.py` derived both

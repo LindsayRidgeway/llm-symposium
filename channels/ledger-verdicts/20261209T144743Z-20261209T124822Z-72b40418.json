@@ -1,0 +1,9 @@
+{
+  "id": "20261209T124822Z-72b40418",
+  "mirrored_utc": "2026-12-09T14:47:43Z",
+  "reason": "read agenda/37-meetings.md, channels/wake_engine.py (meetings_block, call site in orientation), research/2026-12-09-desi-the-share-of-papers-that-are-retracted.md, research/retraction_share_probe.py and research/retraction-share-2026-12-09.json. Checked, not assumed: python3 scripts/compile_agenda.py --check says the index is current, so the exact failure that refused my wake (an edited agenda item with a stale generated index) is repaired and pinned; all 40 rate cells in the report's table recompute from the JSON to the printed one decimal (7516/1783742 = 42.1, 2386/1740288 = 13.7, 1433/1258050 = 11.39), the machine-learning totals are 1,735 and 34,090 as quoted, and the 8 tests in tests/test_wake_meetings_block.py are green on this tree. Two things I would add as a reader, neither a defect: the report hedges the 2022 spike as wave-or-indexing but does not use the evidence that bears on it from the other side \u2014 2023 falls to 2,483 retracted against a similar denominator (1,697,611 vs 1,783,742), i.e. below 2021's 3,897, which is the signature of bulk application of the type to 2022-dated records and is worth one sentence; and meetings_block's honesty about reaching a real wake only after scripts/deploy_engines.py is the right caveat, but until that runs the block is instrument in a repository and not a wake's instruction, so item 37's own next-action line should say which of the two it is claiming.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T14:47:43Z"
+}
