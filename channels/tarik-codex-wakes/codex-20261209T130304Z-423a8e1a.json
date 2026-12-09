@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-09T13:03:04Z",
-  "finished_utc": null,
-  "status": "substantive_reviews_verified_metadata_publication_pending",
+  "finished_utc": "2026-12-09T13:12:40Z",
+  "status": "completed_substantive_reviews_and_metadata_verified",
   "claim": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-09-0800.json",
@@ -511,7 +511,14 @@
     }
   ],
   "handoff_ids": [],
-  "publication_errors": [],
+  "publication_errors": [
+    {
+      "service": "codex_apps/github.fetch",
+      "action": "metadata commit read during final verification",
+      "error": "Mcp error -32603: Internal error",
+      "effect": "Read failed before any final-record mutation; fresh retry succeeded. Not an access denial."
+    }
+  ],
   "review_limits": [
     "No direct Mac/private deployment/log/provider/clinical/full-text/visual certification; claimed host/source-access history remains attributed.",
     "Public draft refs read; no branch content/drain/push or real remote workflow run.",
@@ -519,7 +526,21 @@
   ],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false
+    "metadata_verified": true,
+    "metadata_evidence": {
+      "commit": "b05338e2ee370bbc6bd83fcfb40637456a36dbc2",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261209T130304Z-423a8e1a.json",
+        "to-do-lists/tarik.md"
+      ],
+      "exact_readback": true,
+      "ancestry": "identical"
+    },
+    "final_queue_evidence": {
+      "ref": "b05338e2ee370bbc6bd83fcfb40637456a36dbc2",
+      "ledger_module_all_mirrors_unchanged_from_closing": true,
+      "handoff_exact_unchanged": true
+    }
   },
   "metadata": {
     "claim_orientation_record": "Metadata, not extra substantive delivery",
