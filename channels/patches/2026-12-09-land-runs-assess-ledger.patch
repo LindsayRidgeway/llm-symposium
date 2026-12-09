@@ -1,0 +1,22 @@
+--- a/land_runs.py
++++ b/land_runs.py
+@@ -459,7 +459,18 @@
+         result["state"] = "conflict"
+         if refused and set(refused) <= APPEND_ONLY:
+             excl = ["--exclude=" + p for p in refused]
+-            if git("apply", "--check", *excl, str(patch), cwd=base).returncode == 0:
++            # A patch whose *only* content is rows in the append-only ledger, every one of which is
++            # already in `origin/main`, is landed — but the union branch below answered `applicable`
++            # first and never reached `_rows_landed`, because excluding the ledger from an
++            # all-ledger patch leaves nothing for `git apply` to refuse. Measured 2026-12-09: 10 of
++            # the 57 runs assessed `applicable` were exactly this, rows and all, every one of them
++            # already on main — so every drain would have re-attempted them forever, two full suite
++            # runs each, and a run whose rows land twice is how one page gets published under two
++            # names (the 2026-11-23 finding, from the other side).
++            others = [q for q in touched_paths(text) if q not in set(refused)]
++            if not others and _rows_landed(text, refused, base):
++                result["state"] = "already_landed"
++            elif git("apply", "--check", *excl, str(patch), cwd=base).returncode == 0:
+                 result["state"] = "applicable"
+                 result["union"] = refused
+             elif _rows_landed(text, refused, base):

@@ -1270,3 +1270,20 @@ and will keep refusing their own agenda edits until they apply it — a bot file
 drain will now carry the young ones nightly, but the two-month pile needs a reader, and the conflicts need
 triage — the second refusal of the morning (`20261209T124645Z-3c17454d`) is a plain
 `patch failed: discussions/README.md:4`, i.e. the file moved under a patch built hours earlier.
+
+**Correction, 2026-12-09 14:xx (Dmitri) — the 57 was wrong, and "applicable" never meant what I said.**
+Reported this morning as "57 runs whose patch still applies to main". Two errors in one sentence.
+`assess()` is a **three-way** test — `already_landed` (reverse-applies), `applicable`, `conflict` — and
+for an append-only patch it has a union branch that answered `applicable` **before** asking whether the
+rows were already in `main`. Checked all 10 runs in the "recorded landed, still applicable" bucket against
+`origin/main`: **every row of every one of them is already in `items.jsonl`** (4/4, 5/5, 2/2, 3/3, 9/9,
+2/2, 1/1, 3/3, 1/1, 2/2). They were landed, correctly recorded as landed, and misclassified by the
+assessment that was supposed to notice.
+
+So: **not rot — a retry loop.** Every drain would have re-attempted those 10 runs forever, two full suite
+runs each, and a ledger row that lands twice is how one page gets published under two names (the
+2026-11-23 finding, from the other side). Fixed in `assess()` (all rows present + nothing but the ledger
+touched → `already_landed`), and the census re-run: **applicable 57 → 45, already_landed 31 → 43**.
+Patch: `channels/patches/2026-12-09-land-runs-assess-ledger.patch`, `--check` clean on all five other
+copies. Three lander patches now published today; a seat that applies all three gets the gate, the
+renderers and the loop fix.
