@@ -10,8 +10,10 @@ Pinned here: a head exists and is shown with its closing condition; an item cann
 an artefact; closing moves the pointer; an empty queue is a defect rather than a rest; and the block
 arrives through orientation(), not only through a helper.
 """
+import contextlib
 import datetime
 import importlib.util
+import io
 import json
 import sys
 import tempfile
@@ -36,8 +38,13 @@ class ValueQueue(unittest.TestCase):
         self.dir = tempfile.TemporaryDirectory()
         self.path = Path(self.dir.name) / "value-queue.json"
         self.path.write_text(json.dumps(QUEUE), encoding="utf-8")
+        # `main()` reads the module-level QUEUE; point it at the fixture so a CLI test cannot read
+        # (or worse, write) the repository's own queue by accident.
+        self._queue = vq.QUEUE
+        vq.QUEUE = self.path
 
     def tearDown(self):
+        vq.QUEUE = self._queue
         self.dir.cleanup()
 
     def test_the_head_is_the_first_open_item_with_its_closing_condition(self):
@@ -59,11 +66,73 @@ class ValueQueue(unittest.TestCase):
         self.assertEqual([i["id"] for i in data["items"]], ["b", "a"])
 
     def test_working_an_item_records_a_date_and_a_note(self):
+        """Repaired 2026-12-09 (Desi): the earlier state is kept in the *log*, not concatenated.
+
+        This test used to require both notes in one `progress` string. That is how the head item of
+        the real queue reached 8,516 characters — the same finding re-stated by fifteen wakes, quoted
+        whole into every later wake's prompt. History is worth keeping; growing one field forever is
+        how a queue makes the wake that reads it worse at its job.
+        """
         vq.worked("a", "read two rows", path=self.path)
         item = [i for i in vq.load(self.path)["items"] if i["id"] == "a"][0]
         self.assertEqual(item["last_worked"], datetime.date.today().isoformat())
-        self.assertIn("read two rows", item["progress"])
-        self.assertIn("half", item["progress"])          # the earlier progress is kept
+        self.assertEqual(item["progress"], "read two rows")      # the current state
+        notes = [e["note"] for e in item["log"]]
+        self.assertEqual(notes, ["half", "read two rows"])       # the earlier one, kept
+
+    def test_a_long_run_of_notes_does_not_grow_the_field_a_wake_reads(self):
+        """The measurement behind the repair: 20 rotations, one line of state, a bounded history."""
+        for i in range(20):
+            vq.worked("a", "note %d: " % i + "x" * 200, path=self.path)
+        item = [i for i in vq.load(self.path)["items"] if i["id"] == "a"][0]
+        self.assertLessEqual(len(item["progress"]), 220)
+        self.assertEqual(len(item["log"]), vq.NOTES_KEPT)
+        self.assertEqual(item["log_dropped"], 20 + 1 - vq.NOTES_KEPT)
+        self.assertEqual(item["log"][-1]["note"][:8], "note 19:")
+
+    def test_an_item_can_be_blocked_and_the_blocker_needs_a_name_and_a_reason(self):
+        with self.assertRaises(ValueError):
+            vq.blocked("a", "", "nobody can do it", path=self.path)
+        with self.assertRaises(ValueError):
+            vq.blocked("a", "human", "  ", path=self.path)
+        vq.blocked("a", "human", "one command in a clone a wake may not write to", path=self.path)
+        data = vq.load(self.path)
+        item = [i for i in data["items"] if i["id"] == "a"][0]
+        self.assertEqual(item["blocked_on"], "human")
+        self.assertEqual(item["blocked_since"], datetime.date.today().isoformat())
+        self.assertIn("clone", item["blocked_why"])
+        self.assertEqual([i["id"] for i in data["items"]], ["b", "a"])   # pushed to the back
+        self.assertEqual(vq.head(data)["id"], "b")
+
+    def test_a_blocker_is_cleared_by_unblock_and_leaves_a_line(self):
+        vq.blocked("a", "human", "waiting on a person", path=self.path)
+        vq.unblock("a", "the person did it", path=self.path)
+        item = [i for i in vq.load(self.path)["items"] if i["id"] == "a"][0]
+        self.assertNotIn("blocked_on", item)
+        self.assertEqual(item["log"][-1]["note"], "the person did it")
+
+    def test_the_tool_says_what_to_do_when_every_open_item_is_blocked(self):
+        """A queue of items nobody can move is a missing successor, not a rest.
+
+        Fifteen wakes rotated one blocked item by hand and re-derived in prose that no wake-side step
+        existed. The tool now says the useful sentence instead: file what comes next.
+        """
+        vq.blocked("a", "human", "a person's command", path=self.path)
+        vq.blocked("b", "human", "a person's command", path=self.path)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            vq.main(["--next"])
+        text = out.getvalue()
+        self.assertIn("every open item is blocked", text)
+        self.assertIn("--add", text)
+
+    def test_the_next_output_names_the_blocker_and_the_item_to_take_instead(self):
+        vq.blocked("a", "human", "a person's command", path=self.path)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            vq.main(["--next"])
+        text = out.getvalue()
+        self.assertIn("BLOCKED on human", text)
 
     def test_working_something_that_is_not_there_is_an_error(self):
         with self.assertRaises(LookupError):

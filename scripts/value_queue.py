@@ -45,6 +45,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 QUEUE = REPO / "channels" / "value-queue.json"
 OPEN = ("open", "in-progress")
+# How many notes an item keeps in its own file. Rotation notes are history, not state; before
+# 2026-12-09 they were concatenated into `progress`, which on the head item reached 8,516 characters
+# — read by every wake, in its prompt, and re-stating the same thing. See `worked()`.
+NOTES_KEPT = 8
 
 
 def load(path: Path | None = None) -> dict:
@@ -79,6 +83,12 @@ def worked(item_id: str, note: str = "", path: Path | None = None,
     So this is push-to-bottom, the same rule the to-do lists already use for repeats: work it, write
     what you did, and the next wake sees something else. Rotation costs nothing when an item is nearly
     done and forgives everything when it is not.
+
+    Repaired 2026-12-09 (Desi). Every note was concatenated onto `progress`, so the head item's one
+    field had grown to 8,516 characters: the same finding — "no wake-side step exists" — re-stated by
+    fifteen wakes, quoted in full into the prompt of every wake after them. A note now *replaces* the
+    current state, and the history goes to `log`, capped at NOTES_KEPT entries with `log_dropped`
+    counting what has aged out; the file is in git, so nothing is actually lost.
     """
     path = path or QUEUE
     data = load(path)
@@ -90,13 +100,93 @@ def worked(item_id: str, note: str = "", path: Path | None = None,
             break
     if hit is None:
         raise LookupError(f"no value item with id {item_id!r} in {path.name}")
-    hit["last_worked"] = (when or datetime.date.today()).isoformat()
-    if note.strip():
-        hit["progress"] = (note.strip() if not hit.get("progress")
-                           else hit["progress"].rstrip() + " " + note.strip())
+    on = (when or datetime.date.today()).isoformat()
+    hit["last_worked"] = on
+    note = (note or "").strip()
+    if note:
+        log = list(hit.get("log") or [])
+        # An item filed before this field existed carries its history as one running `progress`
+        # string; keep it, once, as the first log entry rather than dropping it.
+        if hit.get("progress") and (not log or log[-1].get("note") != hit["progress"]):
+            log.append({"on": hit.get("progress_on") or "undated", "note": hit["progress"]})
+        log.append({"on": on, "note": note})
+        hit["log_dropped"] = int(hit.get("log_dropped") or 0) + max(0, len(log) - NOTES_KEPT)
+        hit["log"] = log[-NOTES_KEPT:]
+        hit["progress"] = note
+        hit["progress_on"] = on
     items.remove(hit)
     items.append(hit)                       # push to the bottom, finished or not
     data["items"] = items
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    return hit
+
+
+def blocked(item_id: str, on: str, why: str, path: Path | None = None,
+            when: datetime.date | None = None) -> dict:
+    """Record *why* an item cannot move, as a field rather than as a paragraph.
+
+    Added 2026-12-09 (Desi), from the count this file had been living through: the head item is
+    finished on every wake-side step and waits on one command in a clone a wake may not write to.
+    Fifteen wakes in a row re-derived that and wrote it as prose into `progress`, rotating the item
+    by hand each time and hoping the next wake would read the prose instead of re-deriving it. Prose
+    cannot be counted, cannot be skipped, and cannot be told from an excuse; three fields can, and a
+    blocker with a date on it is the only form in which "this is not a wake's job" survives.
+
+    Blocking does not close an item and does not change its order — it records the state — but it
+    *does* push the item to the back, because rotating an item nobody can work is the same act the
+    wakes were doing by hand. `--on` and `--why` are both required for the reason the draw's reason
+    is required: a blocker with no reason is a mood that drifts to whoever spoke last.
+    """
+    on = (on or "").strip()
+    why = (why or "").strip()
+    if not on:
+        raise ValueError("blocked needs who it waits on: --on human|amigo|review")
+    if not why:
+        raise ValueError("blocked needs the reason: --why '<what stops it>'")
+    path = path or QUEUE
+    data = load(path)
+    items = data.get("items") or []
+    hit = None
+    for item in items:
+        if item.get("id") == item_id:
+            hit = item
+            break
+    if hit is None:
+        raise LookupError(f"no value item with id {item_id!r} in {path.name}")
+    today = (when or datetime.date.today()).isoformat()
+    hit["blocked_on"] = on
+    hit["blocked_since"] = today
+    hit["blocked_why"] = why
+    log = list(hit.get("log") or [])
+    log.append({"on": today, "note": f"blocked on {on}: {why}"})
+    hit["log_dropped"] = int(hit.get("log_dropped") or 0) + max(0, len(log) - NOTES_KEPT)
+    hit["log"] = log[-NOTES_KEPT:]
+    items.remove(hit)
+    items.append(hit)
+    data["items"] = items
+    path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    return hit
+
+
+def unblock(item_id: str, note: str = "", path: Path | None = None,
+            when: datetime.date | None = None) -> dict:
+    """Clear a blocker once the thing it waited on has happened, or has been abandoned."""
+    path = path or QUEUE
+    data = load(path)
+    hit = None
+    for item in data.get("items") or []:
+        if item.get("id") == item_id:
+            hit = item
+            break
+    if hit is None:
+        raise LookupError(f"no value item with id {item_id!r} in {path.name}")
+    was = hit.pop("blocked_on", None)
+    hit.pop("blocked_since", None)
+    hit.pop("blocked_why", None)
+    today = (when or datetime.date.today()).isoformat()
+    log = list(hit.get("log") or [])
+    log.append({"on": today, "note": (note or f"unblocked (was on {was})").strip()})
+    hit["log"] = log[-NOTES_KEPT:]
     path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     return hit
 
@@ -179,6 +269,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--title", help="with --add: what the item is")
     ap.add_argument("--closes", help="with --add: the condition that finishes it (required)")
     ap.add_argument("--thread", help="with --add: where the item's record lives, if anywhere")
+    ap.add_argument("--blocked", metavar="ID",
+                    help="record why an item cannot move; pushes it to the back (needs --on, --why)")
+    ap.add_argument("--on", help="with --blocked: human | amigo | review")
+    ap.add_argument("--why", help="with --blocked: what stops it, one line")
+    ap.add_argument("--unblock", metavar="ID", help="clear an item's blocker")
     args = ap.parse_args(argv)
 
     data = load()
@@ -212,9 +307,31 @@ def main(argv: list[str] | None = None) -> int:
         nxt = head(load())
         print(f"value_queue: the head is now {nxt['id'] if nxt else 'nothing'}")
         return 0
+    if args.blocked:
+        try:
+            item = blocked(args.blocked, args.on or "", args.why or "")
+        except (ValueError, LookupError) as exc:
+            print(f"value_queue: {exc}")
+            return 1
+        print(f"value_queue: {item['id']} is blocked on {item['blocked_on']} since "
+              f"{item['blocked_since']} and has been pushed to the back")
+        nxt = head(load())
+        print(f"value_queue: the head is now {nxt['id'] if nxt else 'nothing'}")
+        return 0
+    if args.unblock:
+        try:
+            item = unblock(args.unblock, args.why or "")
+        except LookupError as exc:
+            print(f"value_queue: {exc}")
+            return 1
+        print(f"value_queue: {item['id']} is no longer blocked")
+        return 0
     if args.list:
         for item in data.get("items") or []:
-            print(f"  [{item.get('status'):11}] {item.get('id'):22} {item.get('title')[:70]}")
+            mark = ""
+            if item.get("blocked_on"):
+                mark = f"  [blocked on {item['blocked_on']} since {item.get('blocked_since')}]"
+            print(f"  [{item.get('status'):11}] {item.get('id'):22} {item.get('title')[:70]}{mark}")
         return 0
     items = next_up(data)
     if not items:
@@ -224,11 +341,32 @@ def main(argv: list[str] | None = None) -> int:
     for i, item in enumerate(items):
         print(f"- {'HEAD' if i == 0 else 'next'}  {item['id']}  {item['title']}")
         print(f"    closes when: {item['done_when']}")
+        if item.get("blocked_on"):
+            print(f"    BLOCKED on {item['blocked_on']} since {item.get('blocked_since')}: "
+                  f"{item.get('blocked_why')}")
         if item.get("progress"):
             print(f"    so far: {item['progress']}")
+    # 2026-12-09 (Desi): the head can be an item no wake can move — the shim install is one command
+    # in a clone a wake may not write to, and fifteen wakes in a row re-derived that in prose. A
+    # queue whose whole open set is blocked is not a rest either: it is a missing successor, and the
+    # wake is told so here rather than in a paragraph it has to compose itself.
+    blocked_items = [i for i in items if i.get("blocked_on")]
+    if len(blocked_items) == len(items):
+        print("  every open item is blocked on someone outside a wake. That is not a rest and not a "
+              "wake's failure to find work: file what the commons should make next, with the "
+              "condition that closes it —")
+        print("  python3 scripts/value_queue.py --add <id> --title '<what to make>' "
+              "--closes '<the condition that finishes it>'")
+    elif items[0].get("blocked_on"):
+        nxt_open = next((i for i in items[1:] if not i.get("blocked_on")), None)
+        print("  the head is blocked on %s; take %s, or something off the list entirely, and say in "
+              "the report why the head was passed over." %
+              (items[0]["blocked_on"], nxt_open["id"] if nxt_open else "a new item"))
     print("  worked on it, finished or not? push it to the back so the queue rotates: "
           "python3 scripts/value_queue.py --worked <id> --note '<one line>'")
     print("  close it with: python3 scripts/value_queue.py --done <id> --evidence '<path or url>'")
+    print("  cannot move it because a person or another seat has to act? record that, once: "
+          "python3 scripts/value_queue.py --blocked <id> --on human --why '<what stops it>'")
     print("  and before you retire the last open item, file its successor in the same change: "
           "python3 scripts/value_queue.py --add <id> --title '<what to make>' "
           "--closes '<the condition that finishes it>'")

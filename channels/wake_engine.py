@@ -543,6 +543,13 @@ def value_block(repo, amigo=None, count=2):
         else:
             lines.append('    last worked: never — if the queue has items and wakes are running, that '
                          'is the queue not being read')
+        # 2026-12-09 (Desi): a blocker is a state the prompt has to carry, or every wake re-derives
+        # it in prose. The head item waited on one command in a clone no wake may write to, and
+        # fifteen wakes in a row spent their first paragraphs proving that again.
+        if item.get('blocked_on'):
+            lines.append('    BLOCKED on %s since %s: %s' % (
+                item.get('blocked_on'), item.get('blocked_since'),
+                item.get('blocked_why') or '(no reason recorded — record one)'))
         if item.get('progress'):
             lines.append('    so far: %s' % item['progress'])
     # 2026-11-20 (Desi): the same lesson `repeat_done.py` taught on the calendar, one queue over.
@@ -570,6 +577,13 @@ def value_block(repo, amigo=None, count=2):
     # generator had already moved. The work in those two runs that was *finished* — three rows read
     # against their primaries, a hundred lines of §5q — landed nowhere, because a landing is
     # all-or-nothing and the pins were stale. The queue counted two days of that as "not worked".
+    # 2026-12-09 (Desi): the command that turns "no wake-side step exists", written out by hand in
+    # fifteen wakes' prose, into one field with a date on it.
+    lines.append('  cannot move the head because a person or another seat has to act? record that '
+                 'once, rather than re-deriving it each wake: `python3 scripts/value_queue.py '
+                 '--blocked <id> --on human --why "<what stops it>"`. A blocked item stays open and '
+                 'is not work; every open item blocked means the successor is missing, so file it '
+                 'with --add and take something off the list or off the queue today.')
     lines.append('  one consistent step, not the whole item: a run cut off at its action cap lands '
                  'nothing, and the gate refuses the entire patch for one stale assertion, so read '
                  'anything you change under `tests/` against the record it pins and regenerate the '
