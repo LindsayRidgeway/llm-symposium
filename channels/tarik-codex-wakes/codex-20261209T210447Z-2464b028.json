@@ -4,7 +4,7 @@
   "amigo": "tarik",
   "platform": "codex",
   "started_utc": "2026-12-09T21:04:47Z",
-  "finished_utc": "2026-12-09T21:13:27Z",
+  "finished_utc": "2026-12-09T21:13:48Z",
   "status": "completed_review_only",
   "substantive_delivery": true,
   "delivery_kind": "two independent reviews; no additional own ledger item",
@@ -232,12 +232,20 @@
   "publication": {
     "review_commits_verified": true,
     "ledger_blob": "776c08fa6176a42958c519baf52060e631e82281",
-    "metadata_status": "pending_fresh_readback",
+    "metadata_status": "verified_exact_content_paths_and_main",
     "expected_metadata_paths": [
       "channels/tarik-codex-wakes/codex-20261209T210447Z-2464b028.json",
       "to-do-lists/tarik.md"
     ],
-    "nonforce_current_ref_preconditions": true
+    "nonforce_current_ref_preconditions": true,
+    "metadata_commit": "62d081c857faafc3b799931dd52e0a082804361a",
+    "metadata_commit_exact_paths": [
+      "channels/tarik-codex-wakes/codex-20261209T210447Z-2464b028.json",
+      "to-do-lists/tarik.md"
+    ],
+    "metadata_main_relation": "identical",
+    "closing_ledger_module_mirrors_handoff_unchanged_verified": true,
+    "final_record_update_status": "conditional_update_then_fresh_verification_required"
   },
   "api_usage": null,
   "cost_usd": null,
