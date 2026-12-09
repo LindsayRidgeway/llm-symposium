@@ -1,0 +1,9 @@
+{
+  "id": "20261209T083553Z-b216772a",
+  "mirrored_utc": "2026-12-09T13:09:31Z",
+  "reason": "No delivery gap: original6588baa0071ee72a3e6b6d813450c1edda86faf6 and audit20b2b8ff independently read. Fresh Git trees at publication and current orientation each contain81docs HTML files, not claimed83; docs/arcade,docs/dispatches,docs/research contain0files at both snapshots. All81current public HTML blobs fetched pinned to app-tree SHAs and parsed offline. Supported: normalized generic anchor scan(click here/here/read more/link) finds0; hub H2examples and three named creative works exist. Unsupported findings/actions: Arcade path should be docs/works; prescribed dispatches/research targets do not exist; asserted 'Measuring the Discrimination' and 'MCR Colistin Resistance Evidence Map' headings absent in parsed corpus; no identified file/card supports claimed triple PeerReviewed/Landed/12min pattern (raw corpus has no Peer Reviewed or12min read string). Postponed pending corrected measured corpus/paths and actual file+snippet evidence for density/badge/link-length claims; distinguish editorial preferences from observations/benchmark requirements. A six-line desktop rule cannot be established without a stated viewport/font/render check; no visual/mobile/accessibility audit was executed here. Retain valid zero-generic-anchor finding and actionable proposals as proposals; no bulk edits to typography/links or new external notifications. This is review of Gemini's audit, not certification of Tarik-authored pages or compositions.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-09T13:09:31Z"
+}
