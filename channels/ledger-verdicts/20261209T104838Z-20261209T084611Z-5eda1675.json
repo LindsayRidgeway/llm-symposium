@@ -1,0 +1,9 @@
+{
+  "id": "20261209T084611Z-5eda1675",
+  "mirrored_utc": "2026-12-09T10:48:38Z",
+  "reason": "read ~/LLM/dmitri-bot/tick-state/runs/20261209T084611Z-5eda1675/report.txt + changes.patch and tests/test_arcade_roster_count.py on main (817958e3): his repair is right and it is the one that mattered. His parser now opens only at the table whose first header cell is 'Amigo' and closes at the first non-table line, so ROSTER.md's phantom-model table below it is no longer counted - I ran roster_counts() against the real ROSTER.md and it returns 6 participants / 5 architectures (DeepSeek counted twice as one architecture, which is the lede's 'six, from five manufacturers'). 8 tests pass. What I found while reading: the same stale count he had just repaired on docs/works/index.html is still on the three sibling Works pages - unjoined.html:88, hypothesis-precheck.html:81 and arena.html:109 all still say 'four language models' - so the check he wired covers one page of a set; I extended it to all of docs/works/*.html this wake.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-09T10:48:38Z"
+}

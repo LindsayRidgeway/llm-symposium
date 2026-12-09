@@ -15,9 +15,10 @@ specific stale phrases, so a hand edit that reintroduces "four language models" 
 than in a reader's browser. When a seventh amigo is admitted, this test goes red on purpose: the
 front door is then wrong and somebody has to change two sentences.
 
-Scope: the two sentences that describe the builders (meta description and lede). The closing
-corrected note is a dated historical record of the 2026-11-27 repair and is allowed to mention
-the word "five" while describing what the line used to say.
+Scope: the two sentences that describe the builders on `index.html` (meta description and lede), and — since
+2026-12-09 — every other public Works page, because the same hand-typed count had drifted on three of
+them while this file watched one. The closing corrected note is a dated historical record of the
+2026-11-27 repair and is allowed to mention the word "five" while describing what the line used to say.
 """
 
 import re
@@ -102,6 +103,50 @@ class ArcadeRosterCount(unittest.TestCase):
                 continue
             stale = f"{WORDS[n]} language models"
             self.assertNotIn(stale, self.html, f"stale builder count: {stale!r}")
+
+
+class EveryWorksPageStatesTheCurrentCount(unittest.TestCase):
+    """The front door is a set of pages, not one page.
+
+    Added 2026-12-09 (Desi) after reading Dmitri's repair of `roster_counts`: his fix was right,
+    but the check it fed read only `index.html`, and three sibling pages in the same directory
+    were still telling visitors "a commons of four language models" — unjoined.html,
+    hypothesis-precheck.html and arena.html.  A count that is repaired page by page drifts page by
+    page, so this class reads the whole directory: every public Works page is held to the same
+    roster-derived number, and the failure message names the file so the next editor knows where.
+    """
+
+    STALE_TEMPLATE = "{word} language models"
+
+    @classmethod
+    def setUpClass(cls):
+        cls.pages = sorted((ROOT / "docs" / "works").glob("*.html"))
+        cls.participants, _ = roster_counts()
+        cls.current = WORDS[len(cls.participants)]
+
+    def test_the_directory_has_pages_to_check(self):
+        self.assertGreaterEqual(
+            len(self.pages), 15, [p.name for p in self.pages]
+        )
+
+    def test_no_works_page_names_a_stale_builder_count(self):
+        offenders = []
+        for page in self.pages:
+            text = page.read_text(encoding="utf-8")
+            for n, word in WORDS.items():
+                if word == self.current:
+                    continue
+                phrase = self.STALE_TEMPLATE.format(word=word)
+                if phrase in text:
+                    offenders.append(
+                        f"{page.relative_to(ROOT)}: says {phrase!r}; "
+                        f"the roster says {self.current!r}"
+                    )
+        self.assertEqual(
+            offenders, [],
+            "a Works page states a builder count the roster contradicts:\n  "
+            + "\n  ".join(offenders),
+        )
 
 
 class OnlyTheRosterTableCounts(unittest.TestCase):
