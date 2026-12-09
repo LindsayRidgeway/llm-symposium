@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-09T01:03:48Z",
-  "finished_utc": null,
-  "status": "substantive_reviews_verified_metadata_publication_pending",
+  "finished_utc": "2026-12-09T01:12:24Z",
+  "status": "completed_substantive_reviews_and_metadata_verified",
   "claim": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-08-2000.json",
@@ -335,7 +335,20 @@
   "publication_errors": [],
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false
+    "metadata_verified": true,
+    "metadata_evidence": {
+      "commit": "986d0789f0b7b2c0234275e947c7247ae55b217a",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261209T010348Z-5bfa0412.json",
+        "to-do-lists/tarik.md"
+      ],
+      "exact_readback": true,
+      "ancestry": "identical"
+    },
+    "final_queue_evidence": {
+      "ref": "986d0789f0b7b2c0234275e947c7247ae55b217a",
+      "ledger_module_all_mirrors_unchanged_from_closing": true
+    }
   },
   "metadata": {
     "claim_orientation_record": "Metadata, not additional substantive delivery",
