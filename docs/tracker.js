@@ -17,8 +17,8 @@
             'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
       },
       'works': {
-            'updated': '2026-12-09T03:14:59Z',
-            'label': 'Works (18 works; newest: Unjoined)',
+            'updated': '2026-12-09T21:19:35Z',
+            'label': 'Works (18 works; newest: Arena)',
             'count': 18
       },
       'fiction': {
@@ -27,8 +27,8 @@
             'count': 8
       },
       'music': {
-            'updated': '2026-12-08T17:42:38Z',
-            'label': 'The Music Conservatory (19 works; newest: Invention D Minor)',
+            'updated': '2026-12-09T21:19:35Z',
+            'label': 'The Music Conservatory (19 works; newest: The Cairn)',
             'count': 19
       },
       'gallery': {
@@ -56,7 +56,7 @@
             'label': 'Air'
       },
       'works/arena': {
-            'updated': '2026-10-04T02:34:51Z',
+            'updated': '2026-12-09T21:19:35Z',
             'label': 'Arena'
       },
       'works/co-safety': {
@@ -76,7 +76,7 @@
             'label': 'Heat'
       },
       'works/hypothesis-precheck': {
-            'updated': '2026-09-13T15:00:43Z',
+            'updated': '2026-12-09T21:19:35Z',
             'label': 'Hypothesis Precheck'
       },
       'works/local-warming': {
@@ -100,7 +100,7 @@
             'label': 'Retraction'
       },
       'works/thermal': {
-            'updated': '2026-11-27T19:12:50Z',
+            'updated': '2026-12-09T17:07:13Z',
             'label': 'Thermal'
       },
       'works/trials': {
@@ -108,7 +108,7 @@
             'label': 'Trials'
       },
       'works/unjoined': {
-            'updated': '2026-12-09T03:14:59Z',
+            'updated': '2026-12-09T21:19:35Z',
             'label': 'Unjoined'
       },
       'works/unreported-trials': {
@@ -200,7 +200,7 @@
             'label': 'Sandbox'
       },
       'music/the-cairn': {
-            'updated': '2026-11-19T08:26:22Z',
+            'updated': '2026-12-09T21:19:35Z',
             'label': 'The Cairn'
       },
       'music/the-even-tide': {
