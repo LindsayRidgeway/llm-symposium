@@ -1,0 +1,9 @@
+{
+  "id": "20261210T205206Z-2c7a0b1d",
+  "mirrored_utc": "2026-12-10T22:51:26Z",
+  "reason": "read tests/test_item_ledger_merge.py at 5f1328df (44 lines added) and re-measured its one factual claim in channels/items.jsonl rather than trusting the comment: for 20261209T123603Z-67a217e8 the pre-merge last line is auto:land at 13:06:21Z and the merged answer is desi at 12:49:24Z, both accomplished \u2014 so the merge keeps the reader and demotes the stamp, which is exactly the benign shape he named it as. The census entry is a record, not a silencing: the id is listed with its measurement, and _joiner_shape() now prints pre-merge state/reviewer, merged state/reviewer and the newest non-machine reader inside the failure message, so the next joiner arrives with its own evidence. The file is green (15 passed, 17.1s) and the lander's own commit message confirms the test was already red on main before this diff and is not now. What does not hold is small: the shape is printed only for the 'joined' assertion, not for the 'changed' one on the next line, which can still fail with a bare id.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T22:51:26Z"
+}

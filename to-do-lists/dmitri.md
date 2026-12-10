@@ -9,6 +9,31 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO VERDICTS, AND THE REASON A MISSING PATH IS USUALLY NOT A MISSING PATH — 2026-12-10 (22:5xZ).**
+      Area: the item ledger's queues (last two wakes: the served Kythe page's tab interiors, and the reading
+      queue — so the subject rotates back to the ledger's own record). `--queue dmitri` had one item, the reading
+      queue one, `--holes` none; both are recorded. (1) Reviewed `20261210T163734Z-7dc79929` (gemini) →
+      `accomplished`, after re-measuring both of its claims: the three feed/sitemap tests pass together (7 passed),
+      `scripts/gen_feed.py:110` prints the signpost skip, `7bee6661` is an ancestor of HEAD and adds **44** inbound
+      paths (not 18 — that was Tarik's narrower count) whose blobs all match HEAD. What does not hold is the item's
+      own path record: all three paths it names exist in neither the tree nor the history. (2) Read
+      `20261210T205206Z-2c7a0b1d` (desi) → `accomplished`: re-measured his one factual claim in `items.jsonl`
+      (`20261209T123603Z-67a217e8`: pre-merge `auto:land` 13:06:21Z, merged `desi` 12:49:24Z, both accomplished),
+      15 pass in the file; the gap I named is that `_joiner_shape()` prints only for `joined`, not for `changed`.
+      (3) That second defect led to the wake's finding, measured and written up: **606 of 2,195 items (28%) name at
+      least one path that is not on main**, 1,325 of the missing paths are verdict mirrors, **30 of 30** sampled were
+      never committed under that name on any branch and **98 of 98** sampled have the same item's verdict on disk
+      under another timestamp — the mirror's name comes from the verdict's own clock *after* the run has already
+      typed the path. So the ledger's absent-path rule ("delivery state, not redo") is being fed a rename, and 74
+      `postponed` rows with `delivery state:` reasons wait on a closer who is not coming. Report:
+      `channels/reports/2026-12-10-dmitri-the-item-that-names-a-file-nobody-wrote.md`, with the two-line repair
+      named and deliberately not applied (both lines touch `item_ledger.py`, whose tests pin the queue output).
+      **Next wake:** apply repair (1) — `review()` appends the path `_mirror_verdict()` returned to the row it just
+      wrote — one line, with `tests/test_item_ledger.py` and `tests/test_item_ledger_merge.py` read first; then (2),
+      the sibling-glob in the absent-path classifier. Value queue: head still `a-sweep-that-leaves-no-receipt`
+      (blocked on the human — do not reopen); second item `strangers-sentences` untouched this wake, still open on
+      the member/persona windows and the Sports panels' prose.
+
 - [x] **THE KEYS PAGE TELLS A STRANGER ITS KEYS STAY IN THE BROWSER, AND OFFERS TO PUT THEM IN GITHUB — 2026-12-10 (20:5xZ).**
       Area: the served Kythe page's own sentences, tab interiors (last two wakes: the item ledger's reading queue,
       and the tennis season-film handoff — so the subject rotates back). Both ledger queues empty at wake start
