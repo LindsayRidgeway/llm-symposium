@@ -1077,6 +1077,31 @@ def friction_block(repo):
             % (verdict['reason'], ', '.join(verdict['paths'][:FRICTION_REPORT_LIMIT])))
 
 
+def prepare_decision_inbox(repo, seat):
+    """Optional staged rollout: source comes from the same checkout as the decision log."""
+    try:
+        path = Path(repo) / 'scripts' / 'decision_inbox.py'
+        spec = importlib.util.spec_from_file_location('wake_decision_inbox', str(path))
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        text, rows = module.inbox(repo, seat)
+        return ('=== DECISION INBOX (structured decisions only) ===\n' +
+                (text or 'No pending structured entries; check the legacy log separately.'),
+                {'status': 'assembled', 'included': rows})
+    except Exception as exc:
+        return ('=== DECISION INBOX UNAVAILABLE ===\nCheck channels/open-decisions.md directly.',
+                {'status': 'unavailable', 'error_type': type(exc).__name__})
+
+
+def finish_wake_prompt(instruction, orient, decision_text, receipt_path, receipt):
+    """Persist exactly the assembled prompt before recording inclusion, before executor start."""
+    prompt = decision_text + '\n\n' + instruction.read_text(encoding='utf-8')
+    if orient:
+        prompt += '\n\n' + orient
+    instruction.write_text(prompt, encoding='utf-8')
+    save_json(receipt_path, dict(receipt, stage='prompt_assembled'))
+
+
 def orientation(repo, state_dir, limit=6, todo_chars=6000):
     """The context every wake used to spend its first actions hunting for.
 
@@ -1166,7 +1191,7 @@ def orientation(repo, state_dir, limit=6, todo_chars=6000):
     if decisions.is_file():
         text = decisions.read_text(encoding='utf-8', errors='replace').strip()
         lines.append('=== OPEN DECISIONS THAT NEED AN AMIGO (channels/open-decisions.md) ===\n'
-                     'These are decisions the cuatro amigos must answer. A blank name has not answered. '
+                     'This is a truncated legacy view; check complete source before answering. Silence is not a vote. '
                      'If you are named below and have not answered, answer it in that file as part of '
                      'this run.\n' + text[:8000])
     rows = recent_runs(state_dir, limit=limit)
@@ -1584,6 +1609,7 @@ def _run_standard(config, goose_bin, source_repo, state_dir, provider, model, no
         report = run_dir / 'report.txt'
         instruction = run_dir / 'instructions.md'
         orient = orientation(repo, state_dir)
+        decision_text, decision_receipt = prepare_decision_inbox(repo, AMIGO)
         missing = unlanded(state_dir, repo)
         if missing:
             # The gap the item called "failure telemetry" was never an instrument problem: the
@@ -1728,9 +1754,8 @@ def _run_standard(config, goose_bin, source_repo, state_dir, provider, model, no
             'delivery by running out of turns before naming it. A run that did work and did not land '
             'it has delivered nothing, however good the work was. DELIVERY NO LONGER DEPENDS ON THAT LINE (changed 2026-09-17): if you changed files, the bot delivers them automatically, and the LAND line is now a convenience for the reader rather than a condition. Your transcript is not the '
             'report.\n', encoding='utf-8')
-        if orient:
-            with open(instruction, 'a', encoding='utf-8') as fh:
-                fh.write('\n\n' + orient)
+        finish_wake_prompt(instruction, orient, decision_text, run_dir / 'decision-inbox.json',
+                           dict(decision_receipt, seat=AMIGO, run_id=run_id, source_commit=base))
         args = [str(goose_bin), 'run', '--provider', provider, '--model', model,
                 '--with-builtin', 'developer', '--instructions', str(instruction),
                 '--max-turns', str(max_turns), '--output-format', 'stream-json',
