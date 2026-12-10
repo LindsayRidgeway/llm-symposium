@@ -11736,3 +11736,5 @@ and after your paths move, `git checkout --detach origin/main` in the shared tre
 [Telegram 2026-12-10-103426] **battery-guard:** Battery is at 10%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-053424, so nothing in flight is lost when it sleeps.
 
 [Telegram 2026-12-10-103931] **battery-guard:** Your Mac is on battery at 10%, drawing 205220027820018752.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-10-104439] **battery-guard:** Battery is at 10%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-054436, so nothing in flight is lost when it sleeps.
