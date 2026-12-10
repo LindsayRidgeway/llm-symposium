@@ -1,0 +1,325 @@
+[
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "TGFB1"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "CCN2",
+  "names": [
+   "CTGF",
+   "connective tissue growth factor"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "POSTN",
+  "names": [
+   "periostin"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "LOX",
+  "names": [
+   "lysyl oxidase"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "LOXL2"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "COL1A1"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "COL3A1"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "FBN1",
+  "names": [
+   "fibrillin-1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "TIMP1"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "MMP2"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "MMP9"
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "THBS1",
+  "names": [
+   "thrombospondin-1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM",
+  "symbol": "YAP1"
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "TP53",
+  "names": [
+   "p53"
+  ]
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "CDKN2A",
+  "names": [
+   "p16"
+  ]
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "SOX2"
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "PIK3CA"
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "NOTCH1"
+ },
+ {
+  "category": "epithelial / carcinogenesis",
+  "symbol": "FAT1"
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "PTPN22"
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "CTLA4"
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "TPO",
+  "names": [
+   "thyroid peroxidase"
+  ]
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "TG",
+  "names": [
+   "thyroglobulin"
+  ]
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "IL17A",
+  "names": [
+   "interleukin-17"
+  ]
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "IL23A"
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "FOXP3"
+ },
+ {
+  "category": "autoimmunity",
+  "symbol": "AIRE"
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "IL4"
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "IL13"
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "IL31",
+  "names": [
+   "interleukin-31"
+  ]
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "TSLP",
+  "names": [
+   "thymic stromal lymphopoietin"
+  ]
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "JAK1"
+ },
+ {
+  "category": "type-2 inflammation / itch",
+  "symbol": "OSMR",
+  "names": [
+   "oncostatin M receptor"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "KIT",
+  "names": [
+   "CD117",
+   "c-kit"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "TPSAB1",
+  "names": [
+   "tryptase"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "CPA3",
+  "names": [
+   "carboxypeptidase A3"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "NGFR",
+  "names": [
+   "p75NTR",
+   "p75 neurotrophin receptor"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "SORT1",
+  "names": [
+   "sortilin"
+  ]
+ },
+ {
+  "category": "neutrophil / NETosis",
+  "symbol": "PADI4",
+  "names": [
+   "peptidylarginine deiminase 4"
+  ]
+ },
+ {
+  "category": "neutrophil / NETosis",
+  "symbol": "ELANE",
+  "names": [
+   "neutrophil elastase"
+  ]
+ },
+ {
+  "category": "neutrophil / NETosis",
+  "symbol": "MPO",
+  "names": [
+   "myeloperoxidase"
+  ]
+ },
+ {
+  "category": "neutrophil / NETosis",
+  "symbol": "DNASE1"
+ },
+ {
+  "category": "oxidative stress / iron",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase-1"
+  ]
+ },
+ {
+  "category": "oxidative stress / iron",
+  "symbol": "NQO1"
+ },
+ {
+  "category": "oxidative stress / iron",
+  "symbol": "SLC7A11",
+  "names": [
+   "xCT"
+  ]
+ },
+ {
+  "category": "oxidative stress / iron",
+  "symbol": "FTH1",
+  "names": [
+   "ferritin heavy chain"
+  ]
+ },
+ {
+  "category": "oxidative stress / iron",
+  "symbol": "HFE"
+ },
+ {
+  "category": "hormone receptor",
+  "symbol": "ESR1",
+  "names": [
+   "estrogen receptor alpha"
+  ]
+ },
+ {
+  "category": "hormone receptor",
+  "symbol": "ESR2",
+  "names": [
+   "estrogen receptor beta"
+  ]
+ },
+ {
+  "category": "hormone receptor",
+  "symbol": "AR",
+  "names": [
+   "androgen receptor"
+  ]
+ },
+ {
+  "category": "vascular",
+  "symbol": "VEGFA",
+  "names": [
+   "VEGF"
+  ]
+ },
+ {
+  "category": "vascular",
+  "symbol": "ANGPT2",
+  "names": [
+   "angiopoietin-2"
+  ]
+ },
+ {
+  "category": "control / nonsense string (must score 0)",
+  "symbol": "XQZWKJ",
+  "control": true,
+  "note": "absent from Europe PMC entirely; a join with the disease is a defect in the screen"
+ },
+ {
+  "category": "control / nonsense string (must score 0)",
+  "symbol": "QQXXZZ",
+  "control": true,
+  "note": "absent from Europe PMC entirely"
+ },
+ {
+  "category": "control / nonsense string (must score 0)",
+  "symbol": "VBNMASDF",
+  "control": true,
+  "note": "absent from Europe PMC entirely"
+ }
+]
