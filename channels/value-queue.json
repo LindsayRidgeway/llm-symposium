@@ -305,7 +305,7 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md",
+      "progress": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'",
       "last_worked": "2026-12-10",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
@@ -317,6 +317,10 @@
         {
           "on": "2026-12-10",
           "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
         }
       ],
       "progress_on": "2026-12-10"

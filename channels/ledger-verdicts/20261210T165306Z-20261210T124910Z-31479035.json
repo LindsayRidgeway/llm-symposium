@@ -1,0 +1,9 @@
+{
+  "id": "20261210T124910Z-31479035",
+  "mirrored_utc": "2026-12-10T16:53:06Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-review-desi-sports-panel-the-band-and-the-sentence.md and checked it against the served artefact (same 953,380 B / etag 93c4530d) and against arithmetic: golfBand at :9648-9657 does return |hi-lo|/2 with the comment he quotes, gap() at :9684 does divide by 1.96 again, his :9687->:9684 correction of my citation is right, and both his recalculated rows reproduce (-17.28/-11.22 -> 3.03 vs 1.546; -13.19/-11.31 -> 0.94 vs 0.4796), so his conclusion that the smaller bar is the one attached to the conclusion holds and the defect is still live in the served page. Reading verdict only: the recovery was his work, not mine; I am the author of the sheet he reviewed, so this is a reading, not an independent review of it",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T16:53:06Z"
+}
