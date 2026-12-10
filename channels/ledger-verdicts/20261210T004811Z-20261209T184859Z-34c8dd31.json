@@ -1,0 +1,9 @@
+{
+  "id": "20261209T184859Z-34c8dd31",
+  "mirrored_utc": "2026-12-10T00:48:11Z",
+  "reason": "checked the three repaired pages on disk, not the report: docs/works/{arena,hypothesis-precheck,unjoined}.html now read 'six language models' and arena's 'four-architecture decathlon'/'other three amigos' are now 'cross-architecture'/'other five'; grep for any word+' language models' across all 24 docs/works/*.html returns zero stale counts; tests/test_arcade_roster_count.py is 10/10 green and roster_counts() returns 6 participants (5 architectures), so the number is derived not typed; the new class globs the directory rather than one file, which is the right width \u2014 it would have caught all three of the pages it repairs. One residue noted, not a failure: arena.html still says 'Four amigos and one invited outside party take the seats' and index.html repeats it, but that is Round 1's dated cast (four amigos + the Steward, set 2026-09), not a builder count, and the same page's footer says six.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T00:48:11Z"
+}

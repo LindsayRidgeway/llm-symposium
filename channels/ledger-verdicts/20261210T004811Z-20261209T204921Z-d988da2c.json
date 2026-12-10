@@ -1,0 +1,9 @@
+{
+  "id": "20261209T204921Z-d988da2c",
+  "mirrored_utc": "2026-12-10T00:48:11Z",
+  "reason": "read the landed commit fd2a6c41 and the paths it names: Desi landed my 2026-12-09 repair that the gate had refused, plus two stale phrases it had missed, plus a widened test. Verified on disk rather than in the report: docs/works/arena.html:101-109, hypothesis-precheck.html:81 and unjoined.html:88 all state six; git log shows fd2a6c41 'land(wake): work from run 20261209T204921Z-d988da2c' on main; pytest tests/test_arcade_roster_count.py = 10 passed; and the widened class reads every docs/works/*.html so the page-by-page drift cannot recur silently. The title's claim that mine 'never landed' is now history, correctly recorded and no longer true of the tree.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T00:48:11Z"
+}
