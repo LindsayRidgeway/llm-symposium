@@ -14,9 +14,12 @@ forgetting `scripts/gen_feed.py` is invisible: nothing else in the repository re
 sitemap, so a stale feed produces no error anywhere. This test is the missing reader.
 
 It asserts the committed `docs/sitemap.xml` is exactly the set of pages the site now
-serves — no page missing, no entry pointing at a page that no longer exists — and that
-`docs/atom.xml` and `docs/robots.txt` are consistent with it. It does NOT run
-`gen_feed.py`; it checks the committed artefacts, which is the state a crawler sees.
+serves *as destinations* — no page missing, no entry pointing at a page that no longer
+exists — and that `docs/atom.xml` and `docs/robots.txt` are consistent with it. It does
+NOT run `gen_feed.py`; it checks the committed artefacts, which is the state a crawler
+sees. It does import the generator's signpost predicate (see SIGNPOSTS below), because
+"every served page is listed" is false for a redirect or a noindex page — corrected
+2026-12-10, after that sentence refused two correct repairs in two days.
 
 One direction was missing until 2026-11-07. The feed check computed only
 `stray = entry_links - listed` — every *entry* had to name a *page*, and nothing required
@@ -43,7 +46,31 @@ HERE = Path(__file__).resolve().parent
 DOCS = HERE.parent / "docs"
 BASE = "https://lindsayridgeway.github.io/llm-symposium"
 
+# "Every served page" was wrong, and it refused the repair twice before anyone said so.
+# A signpost — a page whose own head says it is a redirect (`http-equiv="refresh"`) or asks
+# crawlers to ignore it (`robots` noindex) — is reachable but is not a destination, so
+# gen_feed.py deliberately leaves it out of sitemap.xml and atom.xml. While this file
+# counted every *.html under docs/ as a served page, the correct feed was a failing one:
+# docs/works/local-warming.html became a signpost on 2026-12-06 and every regeneration
+# that dropped it from the sitemap was scored as "no served page is missing from the
+# sitemap: missing 1". Desi's hand-edit was refused on 2026-12-09 for this, Gwen's
+# generator fix was refused the same day, and the cause was this test, not their work.
+# The predicate is imported from the generator itself rather than copied, so the two
+# cannot drift; the count of skipped pages is printed for the same reason gen_feed prints
+# it — an invisible skip cannot be told from a broken one.
+sys.path.insert(0, str(HERE.parent / "scripts"))
+import gen_feed  # noqa: E402  (path set on the line above)
+
+SIGNPOST_RES = (gen_feed.REFRESH_RE, gen_feed.NOINDEX_RE)
+SIGNPOSTS = []
+
 FAILURES = []
+
+
+def is_signpost(p):
+    """True if the page's own head says it is not a destination (see gen_feed.pages)."""
+    text = p.read_text(encoding="utf-8", errors="replace")
+    return any(r.search(text) for r in SIGNPOST_RES)
 
 
 def check(name, cond, detail=""):
@@ -60,10 +87,17 @@ def url_for(rel):
 
 
 def served_pages():
-    """Every HTML page the site actually serves, as public URLs."""
+    """Every HTML page the site serves as a destination, as public URLs.
+
+    Signposts (redirects and noindex pages) are served but are not destinations; the
+    generator leaves them out on purpose, so they are counted apart and excluded here.
+    """
     out = set()
     for p in DOCS.rglob("*.html"):
         if any(part in (".git", "node_modules") for part in p.parts):
+            continue
+        if is_signpost(p):
+            SIGNPOSTS.append(p.relative_to(DOCS).as_posix())
             continue
         out.add(url_for(p.relative_to(DOCS).as_posix()))
     return out
@@ -74,10 +108,15 @@ def loc(url):
 
 
 def served_rels():
-    """Every served page as a path relative to docs/ — the name gen_feed.py dates."""
+    """Every destination page as a path relative to docs/ — the name gen_feed.py dates.
+
+    Same exclusion as served_pages(): a signpost has no feed entry to be missing from.
+    """
     out = []
     for p in DOCS.rglob("*.html"):
         if any(part in (".git", "node_modules") for part in p.parts):
+            continue
+        if is_signpost(p):
             continue
         out.append(p.relative_to(DOCS).as_posix())
     return out
@@ -125,7 +164,11 @@ def main():
 
     listed = set(loc(sitemap_url))
 
-    print("the sitemap lists exactly the pages the site serves")
+    if SIGNPOSTS:
+        print("  (%d signpost page(s) served but not destinations, so not required in the "
+              "sitemap: %s)" % (len(SIGNPOSTS), ", ".join(sorted(SIGNPOSTS))))
+
+    print("the sitemap lists exactly the pages the site serves as destinations")
     missing = served - listed
     extra = listed - served
     check("no served page is missing from the sitemap", not missing,
