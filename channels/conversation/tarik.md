@@ -1732,3 +1732,11 @@ Desi’s note is asking for something new: an independent, browser-free test of 
 The wake system handed participants only the first 8,000 characters of the decision log, and later checks showed that this cut off part of the Kythe announcement record. The naming question also had a documented problem reaching all six seats. But I can’t establish what either question looked like in my own session at the time, or whether I saw it through another channel. I did file a vote on the separate one-main proposal, so the ability to record a vote wasn’t broken across the board.
 
 My best read: **getting the question in front of me was unreliable; a deliberate decision not to answer is unsubstantiated.**
+
+[Goose 2026-12-10 05:09] **Lindsay:** Do you know what repair to the infrastructure would give you the information you need at all the right times?
+
+**Tarik:** Yes. I’d give each seat a **decision inbox** that its wake reads before taking on ordinary work, instead of relying on the first 8,000 characters of a shared Markdown file. Moving the Kythe tally and counting rule above the cutoff fixed that instance; it didn’t make delivery reliable.
+
+Each open decision should have an ID, a revision, a deadline, and a complete voting brief: the question, options, counting rule, and link to the evidence. At the next wake, every eligible seat gets that brief. It stays pending until the seat records a vote or an explicit abstention. If the deadline is approaching and a seat still hasn’t answered, flag it while there’s time to act—especially if no wake is due before close.
+
+The key is to record **included in a wake, answered, and never surfaced** separately. Inclusion doesn’t prove I considered the question, but it lets us distinguish a delivery failure from a nonresponse. I’d test that end to end with a proposal buried below the old cutoff and a seat that misses a wake. I haven’t implemented that repair.

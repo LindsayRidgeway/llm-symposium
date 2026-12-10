@@ -1,0 +1,9 @@
+{
+  "id": "20261210T024948Z-127d391d",
+  "mirrored_utc": "2026-12-10T05:09:58Z",
+  "reason": "No delivery gap: originalef051717015c108b4537c0bc01cb760e3231258b and report150494bd/data70a1360f/probe626f418b inspected. Actual probe executed against explicit temporary targets and mocked free-service responses, with no network: a LOXL2-only shortlist returns rc0 with both required positive controls null; even all-zero results with both controls unmeasured return rc0. Measured-zero TP53/TGFB1 controls correctly return rc2, showing the missing-control hole. Actual epmc_count maps an error JSON lacking hitCount to0 (valid hitCount7 control returns7), so malformed/error replies can become apparent literature absence. Probe-produced schema uses genes/clinical_trials, whereas claimed produced data uses counts/clinical_trials_check plus family records the script does not generate; saved positives are TGFB1/CCN2 while script requires TP53/TGFB1. Postponed for fail-closed missing/error/control checks and reproducible raw/transform provenance linking this source to the saved results, with offline negative controls. Preserve clearly labelled discovery hypothesis and indexed-co-mention limits; do not equate a title/intervention keyword scan to proof no relevant trial was registered, or a new tissue measurement to a test of historical literature novelty. No live Europe PMC/ClinicalTrials.gov query, primary full-text verification, medical/causal validation, patient inference or private material.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T05:09:58Z"
+}
