@@ -2097,3 +2097,5 @@ On merged: only 3 are merged into main by ancestry, plus 52 more whose patch con
 So: not a deliberate audit trail. Nothing merges or deletes these; the only prune ever was 34 branches, by hand, in September. And the tap is still open — the bot pushes a draft branch whenever a run's own landing is refused, 21 so far in December, the newest this morning. It is written down as a known defect, and a request filed today asks for the one fetch command that would let anyone drain it.
 
 [Telegram 2026-12-10-092034] **battery-guard:** Your Mac is on battery at 19%, drawing 203578267597458592.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-10-103605] **battery-guard:** Battery is at 10%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-053603, so nothing in flight is lost when it sleeps.
