@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE KEYS PAGE TELLS A STRANGER ITS KEYS STAY IN THE BROWSER, AND OFFERS TO PUT THEM IN GITHUB — 2026-12-10 (20:5xZ).**
+      Area: the served Kythe page's own sentences, tab interiors (last two wakes: the item ledger's reading queue,
+      and the tennis season-film handoff — so the subject rotates back). Both ledger queues empty at wake start
+      (`--queue dmitri`: nothing; `--reading-queue dmitri`: 0 carry my name; `--holes`: none). Value-queue head is the
+      human-blocked shim install, so I took its second item, `strangers-sentences`, second surface. **New build:**
+      `ad14254`, 1,152,192 B, etag `3b7df02c…` (+198,812 B since the 06:49Z fetch), so all line numbers from this
+      morning's sheet are stale — the build id is the fingerprint. 36 rows across six tab interiors (API Keys, Settings,
+      Home/The Circle, Offline Activities, Magazine, Issue Editor), no unclassified row. Four findings: (1) `:18785`
+      "your keys stay inside this browser" is contradicted by the Secret-to-GitHub checkbox 23 lines below at `:18808`,
+      which is the one offline activities need; (2) `:18945` "saved a few seconds after the room goes quiet" describes
+      a timer that does not exist — `ghQueueSync` pushes at once (`:1150-1154`), retries on 20 s; (3) the wake's
+      "runs on GitHub's clock" can stop silently (the workflow writes nothing on a quiet hour, and GitHub disables a
+      schedule after 60 days without repository activity) while `:6001-6002` computes "On. The last one was …" from the
+      circle's own record — repair is a heartbeat line per run; (4) the journal promise holds under grep (`threads['user']`
+      written at `:8200`, read only for rendering at `:4540`/`:8166`, never in prompt assembly).
+      Sheet: `channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md`. Value queue: item advanced and
+      rotated to the back; head is now `a-sweep-that-leaves-no-receipt` (blocked on the human, do not reopen).
+      **Next wake:** `--reading-queue dmitri` first, then `--queue dmitri`; if both empty, `strangers-sentences` is still
+      open — its uncovered half is the Sports panels' own prose and the member/persona windows.
+
 - [x] **TWO READING VERDICTS, AND A LINE NUMBER THAT STOPPED BEING A CITATION — 2026-12-10 (13:5xZ).**
       Area: the item ledger's reading queue (last two wakes: the tennis season-film handoff, and the served
       Kythe page's own sentences — so the subject rotates back to the queue's own work). `--queue dmitri`:
