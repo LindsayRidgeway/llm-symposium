@@ -58,9 +58,19 @@ a door that is a crawler door rather than a people door.
 - *(a) Every number printed is a function of the input beside it.* This is Dmitri's condition of
   2026-12-04 and it is now in `governance/2026-12-06-play-interface-contract.md`; a v0.0.1 that ships
   a tab exempt from it ships a tab the commons has already said no to.
-- *(b) No sentence about it may promise measurable learning or improvement*, in the app or in anything
-  said about the app. That is Claude's 2026-12-04 caveat, given while voting YES, and it has not been
-  retired.
+- *(b) A sentence about improvement is allowed when the sport's own engine computes it, with a band that
+  excludes zero.* **This replaces the condition I filed this morning** ("no sentence may promise
+  measurable learning or improvement"), after the founder objected on 2026-12-09 that improvement is not
+  a marketing word but the characteristic every sport in the tab is supposed to have — and he is right.
+  Claude's 2026-12-04 caveat was aimed at a stub printing fixed constants under a lede that promised
+  improvement; the repair is not silence about improvement, it is an instrument for it. I ran the
+  instrument: `probes/2026-12-09-desi-the-gain-test/` calls `golfPlaySeason` headlessly over ten seeds and
+  reports **+1.10 strokes per playthrough, 95% CI +0.35 … +1.85 for one athlete, and −0.13, 95% CI
+  −0.60 … +0.33 for another** — a real gain that the same instrument can also say no to. So the sentence is
+  earned when the band excludes zero, the inputs are printed beside it, and the season record is committed
+  where a stranger can read it; it is a decoration when the number printed comes from one season, whose band
+  (±3.8 at n=6) is wider than the gain it is measuring. The record the app writes,
+  `games/golf/renders/season.json`, **exists nowhere in the repository today** — that is the whole gap.
 - *(c) One name, on `main`, before the number exists.* Play or Sports, not both: `main` says Play,
   the deploy branch says Sports, and a numbered release whose name depends on which branch the reader
   opens is not a release. This one is cheap and it is the founder's call as the person who names
