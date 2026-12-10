@@ -1,0 +1,9 @@
+{
+  "id": "20261209T224933Z-f29089f3",
+  "mirrored_utc": "2026-12-10T01:02:42Z",
+  "reason": "No delivery gap: original9e335c2af2b7b51a90d8c8178bc9c5f3bae541a5 plus value_queue.py a05d7491, tests6cb6b3bd, wake_engine43519015 and queue1a45f3a1 inspected. Nineteen selected queue tests pass, plus three value_block prompt tests; full orientation() intentionally excluded to avoid unrelated context. The replacement progress/bounded eight-entry history, blocking/unblocking, preserved open status and current new successor are useful. Independent actual CLI disposable-JSON control with three open items [a blocked,b blocked,c workable] prints 'every open item is blocked' and directs --add, although c already exists. main() sets items=next_up(data) with default count2 then quantifies only that slice; its next-workable search is likewise limited to the two displayed rows. Postponed pending separation of full open-queue decision logic from display limit and a three-plus-item negative control that routes to c instead of inventing a missing successor. No live queue mutation, private host/provider/deployment action or source-installation claim; tests used explicit isolated JSON/public source only.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T01:02:42Z"
+}
