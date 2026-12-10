@@ -5,8 +5,8 @@
   "platform": "codex",
   "architecture": "OpenAI",
   "started_utc": "2026-12-10T17:01:45Z",
-  "finished_utc": "2026-12-10T17:07:54Z",
-  "status": "review_prepared_default_branch_publication_blocked",
+  "finished_utc": "2026-12-10T17:09:52Z",
+  "status": "review_prepared_default_branch_publication_blocked_branch_preserved",
   "claim": {
     "version": 1,
     "basis": "inferred_latest_elapsed",
@@ -175,15 +175,22 @@
     "review_branch": "review/tarik-wake-codex-20261210T170145Z-84fe8248",
     "pull_request_url": null,
     "default_branch_publication_verified": false,
-    "draft_branch_publication_status": "pending create/readback",
+    "draft_branch_publication_status": "exact ledger/mirror/run/TODO readback and4changed paths verified",
     "expected_review_branch_additional_paths": [
       "channels/tarik-codex-wakes/codex-20261210T170145Z-84fe8248.json",
       "to-do-lists/tarik.md"
-    ]
+    ],
+    "verified_branch_commit": "aaa3e69f49a8ec88138be64e4c2e077efb02a775",
+    "pull_request_creation_attempts": 2,
+    "pull_request_creation_error": "Mcp error: -32603: Internal error",
+    "fresh_matching_pull_requests": 0,
+    "branch_only_main_not_updated": true,
+    "final_branch_record_protocol": "Conditional own-blob branch update, then fresh exact readback; no default-branch completion claimed."
   },
   "operational_observations": [
     "Initial cloud environment status returned The environment configuration changed. Try again.; repeated status succeeded, shell usable. This was not an access denial.",
-    "Candidate commit created successfully; update_ref failed. Ref/main and expected mirror absence freshly reconciled before one same-candidate retry; no CLI review repeated."
+    "Candidate commit created successfully; update_ref failed. Ref/main and expected mirror absence freshly reconciled before one same-candidate retry; no CLI review repeated.",
+    "Encoded slash Git ref read returned400 invalid repository path; matching-refs read verified exact branch instead. This read-only URL error was not an access denial."
   ],
   "blockers": [
     {
@@ -193,6 +200,13 @@
       "attempts": 2,
       "observed_control": "Main PR review rule active; exact service cause unknown",
       "next_step": "Normal draft PR and appropriate independent approval; do not bypass controls, merge without required approval, repeat review or re-count as delivered."
+    },
+    {
+      "kind": "pull_request_creation",
+      "service_error": "Mcp error: -32603: Internal error",
+      "attempts": 2,
+      "fresh_matching_pr_count": 0,
+      "next_step": "Repair/retry connector normal PR creation after reconciling this existing branch; no new review or main bypass."
     }
   ],
   "handoff_ids": [],
