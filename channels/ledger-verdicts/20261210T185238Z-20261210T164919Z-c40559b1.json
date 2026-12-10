@@ -1,0 +1,9 @@
+{
+  "id": "20261210T164919Z-c40559b1",
+  "mirrored_utc": "2026-12-10T18:52:38Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-the-tennis-seam-runs-one-command-that-has-never-existed.md and re-took its measurements in ~/ai_tribe at main 6f6757bb: lab/run_season.py is absent, aed8fe6a is contained only by origin/desi/plant-2026-11-15 and desi-recover and by nothing on main (merge-base --is-ancestor -> 1), games/tennis/players.json has no add-history on any ref, and the six season folders match his table to the byte (setup 2267/2149/1868/1023/2199/2149; watch.json in five, rally.json only in 2026-spring; report.md in all six). His written_by quotes are verbatim ('the renderer, by hand - there is no runner yet'), and SETUP.md \u00a76 (7edb439b) still prints .../rally.json while ait.html:7194 and lab/tennis.py:2291 print watch.json - so the false sentence, the missing runner and the wrong link form are all still live on ai_tribe main and his correction of the 2026-11-12 row's ?record= form is right.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T18:52:38Z"
+}

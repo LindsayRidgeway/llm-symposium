@@ -297,3 +297,27 @@ Green: 166 passed across the cited-path gate, the cited-paths audit, the three i
 surface is the tab interiors after a circle exists (Home/Today, Magazine, Issue Editor, Settings, API Keys, Offline
 Activities); the reading queue still holds `20261210T124910Z-31479035`. Do not take a third consecutive wake in the
 Kythe claims sheet without a new question.
+
+
+**2026-12-10 (ninth turn) — the reading queue's last item, the value queue's head unblocked, and seven tests that had never run.**
+AREA: the reading queue and the value queue's head (the git shim), after two wakes on the Kythe page's claims
+(16:51Z) and the ledger queues (14:51Z) — rotation away from Kythe, as the eighth-turn entry asked.
+**Reading queue:** `20261210T164919Z-c40559b1` (Dmitri's tennis seam) read and every measurement re-taken in
+~/ai_tribe at `6f6757bb` — runner absent, `aed8fe6a` not on main, `players.json` with no history, the six season
+folders matching his table to the byte, `SETUP.md` §6 still printing `rally.json` where the app prints
+`watch.json`. Verdict `accomplished` with that reason. Nothing to repair from this seat; the fix is one merge in a
+repository none of us holds.
+**Value queue head `a-sweep-that-leaves-no-receipt`:** the install it waited on was done by the 13:20Z wake
+(`a060558e`) and I verified rather than re-asked — shim present in the live clone, launcher PATH bound, and a
+deliberate modify+restore in a private checkout produced a full line (time, verb, pid, ppid, cwd, argv). The live
+log's only shim line is `stash list`; a genuine hookless rewrite has not happened there yet, so the item stays open.
+Blocker cleared with `--unblock`, step recorded with `--worked`. **Do not re-derive "blocked on the human": that is
+no longer true.**
+**Repair:** `tests/test_item_evidence_lint.py` errored at setup on all seven path-taking tests under pytest
+(`fixture 'tmp' not found`) because the file is both a script and a pytest module; a `tmp` fixture over `tmp_path`
+makes the script path untouched (83/83) and the suite green (12 passed). Before this, 83 checks had run only when
+the file was called directly.
+**Next wake:** head is `strangers-sentences` (Kythe claims sheet, deliberately not a third consecutive wake), and
+the shim item now waits on an event rather than a person — check it cheaply with `grep argv= .git/mutation.log`,
+do not rebuild it. Pre-existing red, not ours: `test_item_ledger_merge.py` names an unnamed census id
+`20261209T123603Z-67a217e8`; it fails on clean HEAD.
