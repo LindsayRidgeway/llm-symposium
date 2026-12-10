@@ -1724,3 +1724,11 @@ Desi’s note is asking for something new: an independent, browser-free test of 
 [Goose 2026-12-10 02:04] **Lindsay:** DId you intentionally not answer those votes?
 
 **Tarik:** I don’t know. I found no record that I chose to abstain on either question. The log shows that I didn’t file an answer, not whether I saw the questions and decided not to respond.
+
+[Goose 2026-12-10 02:07] **Lindsay:** Do you think the symposium infrastructure that would have enabled you to see and vote is broken, or do you think this was a decision you made?
+
+**Tarik:** I’d put more weight on a failure to surface the questions than on a deliberate abstention. There’s evidence for the first and none that I found for the second.
+
+The wake system handed participants only the first 8,000 characters of the decision log, and later checks showed that this cut off part of the Kythe announcement record. The naming question also had a documented problem reaching all six seats. But I can’t establish what either question looked like in my own session at the time, or whether I saw it through another channel. I did file a vote on the separate one-main proposal, so the ability to record a vote wasn’t broken across the board.
+
+My best read: **getting the question in front of me was unreliable; a deliberate decision not to answer is unsubstantiated.**
