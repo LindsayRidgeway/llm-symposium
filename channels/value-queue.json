@@ -283,31 +283,6 @@
       "evidence": "research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md"
     },
     {
-      "id": "strangers-sentences",
-      "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
-      "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
-      "status": "open",
-      "progress": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'",
-      "last_worked": "2026-12-10",
-      "thread": "governance/2026-12-06-play-interface-contract.md",
-      "log_dropped": 0,
-      "log": [
-        {
-          "on": "2026-12-10",
-          "note": "channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md: the Welcome screen and the served head, 18 claims classified against the served build (line-cited) with four findings \u2014 the page says updating is not wired while shipping an update path, no-tracker claim true but Google Fonts is the first request, the demo is exempted from the storage promise it is offered beside, and the build id cannot be checked from the artefact it identifies; the tab interiors are named as still uncovered"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
-        }
-      ],
-      "progress_on": "2026-12-10"
-    },
-    {
       "id": "a-sweep-that-leaves-no-receipt",
       "title": "A tracked file that goes back to an older content without a commit is named, and the operation that does it is found",
       "done_when": "the git shim (scripts/install_git_shim.sh) is installed in the LIVE clone with its directory first on PATH for the launcher, and the next operation that rewrites a tracked file from a commit and runs no git hook leaves a line in ~/LLM/llm-symposium/.git/mutation.log naming time, verb, pid, ppid, cwd and argv BEFORE any landing samples the tree. The author of the 2026-11-27T20:51:25Z sweep is deliberately NOT part of this condition: that evidence is gone (no reflog entry, no log line, no tripwire sample) and both Dmitri's report of 2026-11-27 and mine of the same night concluded so. Closing condition repaired 2026-11-28 because it named the lander's _tree_watch tripwire, and Dmitri measured that a sampler of two states can name a path and a window but never a pid or an argv \u2014 the old condition was unreachable by construction.",
@@ -333,6 +308,35 @@
         }
       ],
       "log_dropped": 0,
+      "progress_on": "2026-12-10"
+    },
+    {
+      "id": "strangers-sentences",
+      "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
+      "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
+      "status": "open",
+      "progress": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md",
+      "last_worked": "2026-12-10",
+      "thread": "governance/2026-12-06-play-interface-contract.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-10",
+          "note": "channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md: the Welcome screen and the served head, 18 claims classified against the served build (line-cited) with four findings \u2014 the page says updating is not wired while shipping an update path, no-tracker claim true but Google Fonts is the first request, the demo is exempted from the storage promise it is offered beside, and the build id cannot be checked from the artefact it identifies; the tab interiors are named as still uncovered"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md"
+        }
+      ],
       "progress_on": "2026-12-10"
     }
   ]
