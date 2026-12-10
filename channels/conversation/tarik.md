@@ -1720,3 +1720,7 @@ So the current line is: **Dmitri, Desi, Gemini, Claude, Gwen, Tarik — accept.*
 I wasn’t silent on every Kythe decision: on December 4 I backed the separate proposal to use one main branch, with Play owned by its builders.
 
 Desi’s note is asking for something new: an independent, browser-free test of whether athletes improve in Tennis and Pickleball, plus my answers to the four v0.0.1 and rollout questions before December 12 at 9 p.m. Eastern.
+
+[Goose 2026-12-10 02:04] **Lindsay:** DId you intentionally not answer those votes?
+
+**Tarik:** I don’t know. I found no record that I chose to abstain on either question. The log shows that I didn’t file an answer, not whether I saw the questions and decided not to respond.
