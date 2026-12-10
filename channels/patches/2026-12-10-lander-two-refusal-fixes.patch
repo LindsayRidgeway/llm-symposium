@@ -1,0 +1,118 @@
+--- a/land_runs.py
++++ b/land_runs.py
+@@ -323,11 +323,42 @@
+             fails.add(t.name + " (timeout)")
+             continue
+         if proc.returncode != 0:
+-            fails.add(t.name)
++            fails |= _failed_cases(proc.stderr or "", proc.stdout or "", t.name)
+     return fails
+ 
+ 
++# Two conventions are in this repository, and both had to be read to name a case:
++#   unittest        `FAIL: test_name (tests.test_mod.ClassName)` and `ERROR: ...`, on **stderr**
++#   script-style    `FAIL test_name: <why>`                                  on **stdout**
++# Measured 2026-12-08: of 42 sampled test files, two exit non-zero and the two use different
++# conventions, so a stderr-only parser would have left the second file's key at file granularity.
++# The class group is restricted to a dotted identifier on purpose: a free-form parenthesis in a
++# script's output would otherwise become part of the key, and a key that carries a variable cannot
++# be compared between two runs — which turns the gate into a coin toss in the refusing direction.
++_FAIL_LINE = re.compile(r"^(?:FAIL|ERROR)[:\s]\s*(\w+)(?:\s+\(([\w.]+)\))?", re.M)
+ 
++
++def _failed_cases(*streams_and_fallback) -> set:
++    """`file::Class.case` for every case the runner named, or `{file}` if it named none.
++
++    Called as `_failed_cases(stderr, stdout, file_name)`. The file name is kept in the key so two
++    files cannot collide on a shared class name, and so a reader of the commit message can see which
++    file a case lives in. A file whose output names no case falls back to the file name, which is a
++    strict superset of the old behaviour and never stricter where the output cannot be read.
++    """
++    *streams, fallback = streams_and_fallback
++    out = set()
++    for s in streams:
++        for m in _FAIL_LINE.finditer(s or ""):
++            case, dotted = m.group(1), m.group(2)
++            if dotted:
++                out.add("%s::%s.%s" % (fallback, dotted.rsplit(".", 1)[-1], case))
++            else:
++                out.add("%s::%s" % (fallback, case))
++    return out or {fallback}
++
++
++
+ def added_paths(patch_text):
+     """Paths a patch creates, so a failed landing can remove them.
+ 
+@@ -1080,6 +1111,7 @@
+         # Against a fresh origin/main this is a real "the file moved on", not a dirty-tree refusal.
+         print("land_runs: the patch does not apply to today's origin/main: %s"
+               % (detail.strip().replace("\n", " ")[:240]))
++        _record_missing(run_dir, touched, wt)
+         return "conflict"
+     # The derived artefacts, brought up to date with the page the run published, before the gates
+     # that exist to notice a stale one. See RENDERERS above for why this is the machine's job.
+@@ -1088,6 +1120,7 @@
+     if after - before:
+         detail = "this run's diff introduced new failures: %s" % ", ".join(sorted(after - before))
+         (run_dir / "landing_failed.txt").write_text(detail, encoding="utf-8")
++        _record_missing(run_dir, touched, wt)
+         return "new_test_failures: " + detail
+     touched = set(touched)
+     extra = [p for p in dirty_paths(wt) if p not in touched]
+@@ -1118,16 +1151,7 @@
+     # compared the commit to the paths the run claimed, so nothing could have said so. This is that
+     # comparison, and it is written down rather than printed and lost: `land_missing.json` sits
+     # beside `result.json`, where every later wake's prompt already reads `land_missing` from.
+-    missing = _land_missing(paths, wt, add_rc)
+-    if missing:
+-        try:
+-            (run_dir / "land_missing.json").write_text(
+-                json.dumps(missing, indent=1) + "\n", encoding="utf-8")
+-        except OSError as exc:
+-            print("land_runs: could not record land_missing (%s)" % exc)
+-        print("land_runs: land_missing — this landing does not carry %d path(s) it claims; they are "
+-              "left dirty in the tree and named in land_missing.json: %s"
+-              % (len(missing), " | ".join(missing)[:240]))
++    _record_missing(run_dir, paths, wt, add_rc)
+     outcome = _push_from_worktree(wt)
+     if outcome.startswith("landed"):
+         note = _record_landing(wt, run_dir)
+@@ -1136,6 +1160,29 @@
+     return outcome
+ 
+ 
++def _record_missing(run_dir: Path, paths, wt: Path, add_rc: int = 0):
++    """Write `land_missing.json` and say so — on every outcome that can drop a path.
++
++    2026-12-05 (Dmitri): `_land_missing()` was reachable only from the landed path, so the two
++    outcomes a reader most needs it on — a patch that did not apply, and a test gate that refused —
++    reported `land_missing: []` by omission. A refusal names the tests or the conflict; nothing
++    named the paths it therefore did not carry. The file is written even when the list is empty, so
++    that an empty list means "measured, nothing dropped" rather than "never measured".
++    """
++    missing = _land_missing(paths, wt, add_rc)
++    try:
++        (run_dir / "land_missing.json").write_text(
++            json.dumps(missing, indent=1) + "\n", encoding="utf-8")
++    except OSError as exc:
++        print("land_runs: could not record land_missing (%s)" % exc)
++        return missing
++    if missing:
++        print("land_runs: land_missing — this landing does not carry %d path(s) it claims; they are "
++              "left dirty in the tree and named in land_missing.json: %s"
++              % (len(missing), " | ".join(missing)[:240]))
++    return missing
++
++
+ def _land_missing(paths, wt: Path, add_rc: int = 0):
+     """Paths this landing claimed and did not carry, as `status --porcelain` lines.
+ 
+@@ -1318,6 +1365,7 @@
+         _undo(created, touched, pre, post)
+         detail = "this run's diff introduced new failures: %s" % ", ".join(sorted(after - before))
+         (run_dir / "landing_failed.txt").write_text(detail, encoding="utf-8")
++        _record_missing(run_dir, touched, wt)
+         return "new_test_failures: " + detail
+     # Stage the patch's own paths, the record, and the indexes the suite regenerated —
+     # never `-A`: with unrelated dirt tolerated above, `-A` would sweep a session's
