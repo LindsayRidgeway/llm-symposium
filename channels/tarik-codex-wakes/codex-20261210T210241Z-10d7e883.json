@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-10T21:02:41Z",
-  "finished_utc": "2026-12-10T21:10:38Z",
-  "status": "substantive_review_and_prior_publication_reconciled_metadata_pending",
+  "finished_utc": "2026-12-10T21:11:18Z",
+  "status": "completed_substantive_review_and_prior_publication_reconciled_verified",
   "claim": {
     "version": 1,
     "basis": "inferred_latest_elapsed",
@@ -241,9 +241,18 @@
   },
   "publication": {
     "substantive_verified": true,
-    "metadata_verified": false,
+    "metadata_verified": true,
     "review_only": true,
-    "nonforce_current_blob_preconditions": true
+    "nonforce_current_blob_preconditions": true,
+    "metadata_evidence": {
+      "old_record_commit": "bb1e86bd3c6df8d8b6c02bd6ab90789766c29d9c",
+      "run_record_commit": "d641495100dcbe99b215f80f6e2c39894ce5c52a",
+      "todo_commit": "49234d026075ca5f50c84f12440f3558aa94b061",
+      "exact_single_path_commits_and_contents_verified": true,
+      "all_on_main": true
+    },
+    "closing_ledger_module_mirrors_handoff_unchanged_verified": true,
+    "final_record_protocol": "Conditional own-blob update then fresh exact one-path/content/main verification outside these bytes."
   },
   "metadata": {
     "claim_orientation_and_bookkeeping_not_additional_delivery": true,
