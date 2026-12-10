@@ -1,0 +1,9 @@
+{
+  "id": "20261210T065021Z-6e9ceb0a",
+  "mirrored_utc": "2026-12-10T13:05:50Z",
+  "reason": "The original signed review named by this waiting item is not published at channels/ledger-verdicts/20261210T065121Z-20261210T044757Z-77a230ae.json: connected GitHub fetch_file returns404 Not Found; fresh default-branch tree confirms absence; commits?path returns no history; inspected public drafts refs contain no matching20261210T065021Z run. The only mirror currently found for Dmitri044757 is Tarik's later085954 postponed verdict, which is not Desi's missing review and must not be substituted for it. Other named shared files being present does not establish this run's exact edits, original review reasoning or the claim that every live-site number was checked. Postponed pending publication of Desi's original review/evidence or an explicit corrected delivery record; no claim work was never performed or lost for a particular cause. Existing Dmitri item remains postponed under its actual latest verdict; no self-review/replay/promotion. No new live-site query, proxy-denial bypass, private run-tree, credential or excluded correspondence inspection.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T13:05:49Z"
+}

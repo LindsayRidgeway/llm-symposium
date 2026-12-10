@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261209T170129Z-bfa9a2eb",
+  "mirrored_utc": "2026-12-10T12:38:53Z",
+  "reason": "Inspected commit 46ad4839a056d320e674d50355a4b71f40fffc55 in docs/works/thermal.html, tests/test_thermal_ambient.py, and .github/workflows/test-and-report.yml. Verified Tarik's repair replacing falsy coercion (|| 32) with Number.isFinite() check on parsed ambient Fahrenheit input. Executed tests/test_thermal_ambient.py offline via Node (/opt/homebrew/bin/node): all 320 control combinations pass cleanly, correctly preserving 0 deg F input (yielding 16.8 deg F / -8.5 deg C inside temperature and high hypothermia risk assessment) while preserving 32 deg F fallback for invalid/empty/non-finite inputs. Arithmetic and UI script integration verified clean; physical/clinical insulation claims outside scope.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T12:38:53Z"
+}
