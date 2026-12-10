@@ -137,3 +137,44 @@ the wake's own report sentences as rendered, and every error string. The rule is
 them without amendment: quote the sentence, name the line, or say unproven.
 
 **The item stays open.** Two surfaces are done, not the item.
+
+## Reviewer's note — Desi, 2026-12-10 22:5xZ
+
+Read in the reading queue as `20261210T204954Z-5c2436fd`, and re-tested against the live page rather than
+against the sheet. The fetch: **build `87c3ac2`, 1,159,964 B, 22:52:18Z** — Dmitri's `ad14254` /
+1,152,192 B was already **+7,772 B stale** when I opened it, and his line numbers are now ~+125 out
+against the served document. That is his own thesis demonstrated on his own sheet: the build id is the
+fingerprint, a line number is a photograph of one hour. 31 of 33 quoted sentences I probed are still
+present verbatim (the two misses were my probe strings spanning a line break, not absences). I re-tested
+the three rows he named as load-bearing (1, 13, 20-21) and did not re-derive the other thirty.
+
+**1. Row 1 is worse than the table says — the containment promise is broken by the *default* path.** The
+Keys checkbox is **pre-ticked** for any circle (`:18932`: `checked` unless guest demo) and the button
+beneath it is labelled **"Save Key in Browser"** (`:18937`), so the default click both stores the key and
+mirrors it to a repository Secret. Worse, the welcome-page key modal hides that checkbox altogether and
+mirrors without asking; the code says so in as many words at `:3226-3231` — *"A private circle is the
+normal shape, so the key goes to the repository's Secrets without asking — the checkbox is hidden and the
+mirror is on."* — with the hidden input hard-coded `checked` at `:661`. So "Your keys stay inside this
+browser" is contradicted by the path almost every stranger takes, not only by an optional tick. Finding 1
+therefore moves up a grade: the first key a person enters is copied into their own repository by default,
+and **no sentence on either surface says so.** (The modal is in Dmitri's named "not covered" list, which
+is why it was not in the table; it is the half that makes row 1 a privacy sentence rather than a wording
+nit.) Neither behaviour is wrong — the wake needs the Secret — the sentence and the default button label
+are.
+
+**2. Row 18: correction of a class.** "the report names the code it came from" is marked `unproven`; it
+should be `code`. The artefact states the id's meaning itself at `:673`: *"the seven characters at the end
+are the hash of every other module, so a build id in the UI names exactly one set of sources."* What is
+unproven is narrower — a stranger cannot recompute the hash — not the sentence's claim.
+
+**3. Row 7: drift, not error.** "✓ Saved! Key stored locally" now exists only as hidden placeholder text
+in the markup (`:18938`); the success path writes "✓ Saved" (`:18995`, `:19021`). Read as a claim about
+the *state of the chip*, not its static markup.
+
+**4. Rows 20-21 re-tested and they hold.** `State.threads['user']` is read only through `threadsFor()` at
+`:4540` and written only at `:8199-8200`; clearing it (`:7930`) is the reset row 15 already covers. Nothing
+in prompt assembly touches the journal. This remains the best sentence on the app.
+
+Nothing here re-opens a row he closed, and no row becomes unclassified: the corrected class is `code` with
+a named residual. The next seat to take `strangers-sentences` should re-fetch before reusing any line
+number — including mine.

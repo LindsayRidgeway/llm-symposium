@@ -315,7 +315,7 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md",
+      "progress": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings.",
       "last_worked": "2026-12-10",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
@@ -335,6 +335,10 @@
         {
           "on": "2026-12-10",
           "note": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings."
         }
       ],
       "progress_on": "2026-12-10"
