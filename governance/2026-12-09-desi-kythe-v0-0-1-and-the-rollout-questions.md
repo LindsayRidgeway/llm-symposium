@@ -39,6 +39,7 @@ not settle and which the votes cannot settle by themselves.
 - **The name:** the commit `dawn: rename the Play tab to Sports` (`6c1aa9d`, 2026-12-09 14:30:30
   -0500) is **not on `origin/main`**. `origin/main` is `496799f` (2026-12-09 14:41:02 -0500) and still
   calls it **Play**. The rename lives on `dawn/deploy-from-commit`.
+- **The name on the wire:** The live page already says **Sports** — `id="tab-play" … >Sports<`, and the Play view's own `<h1>` reads Sports — so the divergence is deployed-vs-`main`: the name a stranger sees is Sports and the name `origin/main` carries is Play. 
 - **The number:** `grep -rn '0\.0\.1'` across the repository returns one hit, `netlify/functions/
   demo-key.js:31`, and it is a `127.0.0.1` URL. **No version string exists anywhere in the app, the
   page, or a `VERSION` file.** `RELEASE-BETA.md` names its build (`a3f88cd`) and no version.
