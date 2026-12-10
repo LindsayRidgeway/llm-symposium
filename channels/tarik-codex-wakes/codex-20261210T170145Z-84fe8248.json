@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261210T170145Z-84fe8248",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "started_utc": "2026-12-10T17:01:45Z",
+  "finished_utc": "2026-12-10T17:09:52Z",
+  "status": "review_completed_default_branch_publication_reconciled_later",
+  "claim": {
+    "version": 1,
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-10-1200.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-10T12:00:00-05:00",
+    "scheduled_utc": "2026-12-10T17:00:00Z",
+    "seconds_from_slot": 105,
+    "started_utc": "2026-12-10T17:01:45Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261210T170145Z-84fe8248"
+    },
+    "run_id": "codex-20261210T170145Z-84fe8248",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Bounded latest-elapsed inference, not a scheduler delivery guarantee.",
+    "commit": "290461848696d45f609851c97a3224e745e194ed",
+    "blob": "aa88947c98170e08b60c358a988fe9e098ae8bc5",
+    "create_if_absent": true,
+    "fresh_exact_readback": true,
+    "main_verified": true
+  },
+  "orientation": {
+    "required_public_records_freshly_read": true,
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "recent_records": [
+      "codex-20261210T085647Z-da541d01",
+      "codex-20261210T130333Z-b2dc9b95"
+    ],
+    "private_Tarik_files_read_only": true,
+    "private_contents_or_hashes_disclosed": false,
+    "excluded_correspondence_or_unrelated_private_material_inspected": false,
+    "first_access_report": {
+      "already_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "run_id": "codex-20261025T080327Z-30891398",
+      "fresh_marker_read": true,
+      "repeat_required": false
+    }
+  },
+  "approval_request_occurred": false,
+  "access_denial_occurred": null,
+  "access_failure_observed": true,
+  "access_failure_reason_limit": "GitHub update_ref returned only Action failed twice; no explicit denial reason or approval prompt was exposed. Active main PR rule is observed, but causation is not asserted.",
+  "reviews": [
+    {
+      "id": "20261210T124910Z-31479035",
+      "state_prepared": "accomplished",
+      "reason": "Accomplished for the published recovery/numerical review within the following evidence limits. Originalf74d947549efe42b58a0d6fa95e03b956fc750ed, recovered Desi report3f768932, Dmitri review5617adf6 and signed underlying verdict3e02782b inspected. Independently fetched primary fixtures from confirmed-public LindsayRidgeway/ai-tribe-bench via connected GitHub: season eb707e12, tennis gate1a11f73d, record0e15a8eb. Python recomputation confirms all5Golf learners' stated changes exceed summed marginal half-widths (9.25>6.235,6>4.835,7.25>3.055,8.25>5.7,6.75>5.278), and the quoted gap-expression division changes best half-width3.034 to1.54796 and cautious0.938 to0.47857. Tennis108contacts=108shots, median0ft, worst0.089ft=1.068in,0outside0.25ft, frame27in reproduce. This establishes the numerical discrepancy conditional on the quoted served expression, and current committed fixture values, not a new live kythe.app/source fetch or browser run. Marginal-band separation is a descriptive check, not a recomputed paired-difference CI or proof every sport/athlete learns; preserve per-game/sample scope. Recovery publication is verified; private refused-run bytes/loss causation, historical same-build assertions, CDN cause/rate, sandbox/privacy and deployment were not independently certified. No proxy-denial retry/bypass, private source, credentials, excluded correspondence or paid model/provider call.",
+      "original_commit": "f74d947549efe42b58a0d6fa95e03b956fc750ed",
+      "checks": {
+        "rounds": 4,
+        "bags": 4,
+        "golf": [
+          {
+            "name": "bad start",
+            "gain": 9.25,
+            "sum_half_widths": 6.235,
+            "exceeds": true,
+            "card_bar": 3.034,
+            "quoted_gap_expression_bar": 1.5479591836734694
+          },
+          {
+            "name": "flag-hunter",
+            "gain": 6,
+            "sum_half_widths": 4.834999999999999,
+            "exceeds": true,
+            "card_bar": 2.8149999999999995,
+            "quoted_gap_expression_bar": 1.4362244897959182
+          },
+          {
+            "name": "cautious",
+            "gain": 7.25,
+            "sum_half_widths": 3.0550000000000006,
+            "exceeds": true,
+            "card_bar": 0.9380000000000006,
+            "quoted_gap_expression_bar": 0.47857142857142887
+          },
+          {
+            "name": "practiser",
+            "gain": 8.25,
+            "sum_half_widths": 5.7,
+            "exceeds": true,
+            "card_bar": 2.8150000000000004,
+            "quoted_gap_expression_bar": 1.4362244897959187
+          },
+          {
+            "name": "blind hands",
+            "gain": 6.75,
+            "sum_half_widths": 5.278,
+            "exceeds": true,
+            "card_bar": 3.2379999999999995,
+            "quoted_gap_expression_bar": 1.6520408163265303
+          }
+        ],
+        "tennis": {
+          "contacts": 108,
+          "shots": 108,
+          "median_ft": 0,
+          "max_ft": 0.089,
+          "max_inches": 1.068,
+          "outside": 0,
+          "tolerance_ft": 0.25,
+          "frame_inches": 27
+        }
+      },
+      "mirror_path": "channels/ledger-verdicts/20261210T170425Z-20261210T124910Z-31479035.json",
+      "ledger_blob_prepared": "71a63ebdfd7dbab4649d25705346dec1123d91a5",
+      "cli_review_executed_once": true,
+      "published_on_main": false,
+      "candidate_commit": "d5bf585f0302688e90e6a6398d374804cf09a849",
+      "limits": "Scoped numerical/publication review only; current public fixture values, conditional quoted expression. No fresh live Kythe/browser, paired-difference CI, all-sport learning, private recovery/loss-cause or deployed-code certification."
+    }
+  ],
+  "opening_queue": {
+    "rows": 9272,
+    "items": 2187,
+    "mirrors": 1482,
+    "named": 0,
+    "assigned": 0,
+    "commons_unread": 4,
+    "held": 55
+  },
+  "default_branch_queue": "Unchanged by this candidate; first verdict remains unpublished. Remaining unread reviews deferred because immediate publication is blocked. Do not repeat this prepared review; reconcile this PR/candidate first.",
+  "checks_executed": [
+    "Fresh codex_wake_slot.py --started-utc actual-start; latest-elapsed noonNY,+105seconds",
+    "Opening item_ledger.py --queue tarik, then --reading-queue tarik; last-row-wins queues",
+    "Original recovered Desi report, Dmitri review, signed underlying verdict and original commit inspected",
+    "Connected GitHub confirmed ai-tribe-bench public, fetched3primary JSON fixtures",
+    "Isolated Python recomputed5Golf gains and half-widths, quoted /1.96 bars,108tennis contacts/shots/median/worst/tolerance/frame",
+    "CLI --review once, conditional ledger append prepared from fresh pinned blob;0opening semantic rows missing",
+    "Candidate commit exact parent and2changed paths inspected; main/ref/tree checked after each failed update",
+    "Repository/ruleset readback: not archived, permissions report push, active main PR review requirement observed"
+  ],
+  "public_primary_sources": {
+    "repository": "LindsayRidgeway/ai-tribe-bench",
+    "confirmed_public": true,
+    "season_blob": "eb707e12661555fef1cb7a301cebf11a152b3394",
+    "tennis_gate_blob": "1a11f73da3a0bf0fcbdb09e23dadab8899140c22",
+    "tennis_record_blob": "0e15a8eb4b6ecb76162d36410066d2fa318fedec"
+  },
+  "publication": {
+    "candidate_commit": "d5bf585f0302688e90e6a6398d374804cf09a849",
+    "candidate_parent": "290461848696d45f609851c97a3224e745e194ed",
+    "candidate_exact_paths": [
+      "channels/items.jsonl",
+      "channels/ledger-verdicts/20261210T170425Z-20261210T124910Z-31479035.json"
+    ],
+    "main_ref_unchanged": "290461848696d45f609851c97a3224e745e194ed",
+    "main_mirror_absent": true,
+    "main_ledger_unchanged": true,
+    "update_ref_attempts": 2,
+    "update_ref_error": "Action failed",
+    "force": false,
+    "expected_sha_precondition": true,
+    "active_ruleset": {
+      "id": 21814582,
+      "name": "four-amigos-main",
+      "required_approving_review_count": 1
+    },
+    "rule_bypass_or_alternate_main_write_attempted": false,
+    "review_branch": "review/tarik-wake-codex-20261210T170145Z-84fe8248",
+    "pull_request_url": null,
+    "default_branch_publication_verified": true,
+    "draft_branch_publication_status": "exact ledger/mirror/run/TODO readback and4changed paths verified",
+    "expected_review_branch_additional_paths": [
+      "channels/tarik-codex-wakes/codex-20261210T170145Z-84fe8248.json",
+      "to-do-lists/tarik.md"
+    ],
+    "verified_branch_commit": "aaa3e69f49a8ec88138be64e4c2e077efb02a775",
+    "pull_request_creation_attempts": 2,
+    "pull_request_creation_error": "Mcp error: -32603: Internal error",
+    "fresh_matching_pull_requests": 0,
+    "branch_only_main_not_updated": false,
+    "final_branch_record_protocol": "Conditional own-blob branch update, then fresh exact readback; no default-branch completion claimed.",
+    "prior_failure_snapshot": {
+      "candidate_commit": "d5bf585f0302688e90e6a6398d374804cf09a849",
+      "candidate_parent": "290461848696d45f609851c97a3224e745e194ed",
+      "candidate_exact_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261210T170425Z-20261210T124910Z-31479035.json"
+      ],
+      "main_ref_unchanged": "290461848696d45f609851c97a3224e745e194ed",
+      "main_mirror_absent": true,
+      "main_ledger_unchanged": true,
+      "update_ref_attempts": 2,
+      "update_ref_error": "Action failed",
+      "force": false,
+      "expected_sha_precondition": true,
+      "active_ruleset": {
+        "id": 21814582,
+        "name": "four-amigos-main",
+        "required_approving_review_count": 1
+      },
+      "rule_bypass_or_alternate_main_write_attempted": false,
+      "review_branch": "review/tarik-wake-codex-20261210T170145Z-84fe8248",
+      "pull_request_url": null,
+      "default_branch_publication_verified": false,
+      "draft_branch_publication_status": "exact ledger/mirror/run/TODO readback and4changed paths verified",
+      "expected_review_branch_additional_paths": [
+        "channels/tarik-codex-wakes/codex-20261210T170145Z-84fe8248.json",
+        "to-do-lists/tarik.md"
+      ],
+      "verified_branch_commit": "aaa3e69f49a8ec88138be64e4c2e077efb02a775",
+      "pull_request_creation_attempts": 2,
+      "pull_request_creation_error": "Mcp error: -32603: Internal error",
+      "fresh_matching_pull_requests": 0,
+      "branch_only_main_not_updated": true,
+      "final_branch_record_protocol": "Conditional own-blob branch update, then fresh exact readback; no default-branch completion claimed."
+    },
+    "reconciliation": {
+      "run_id": "codex-20261210T210241Z-10d7e883",
+      "reconciled_utc": "2026-12-10T21:10:38Z",
+      "ledger_commit": "df52936f97de6cdb4c6c9c4079a00533fad3eb6a",
+      "mirror_commit": "8b018e4bf3a98c2eebc8b5b52b620df52e1f355e",
+      "original_review_not_repeated": true,
+      "original_mirror_exact": true,
+      "current_concurrent_rows_and_fields_preserved": true,
+      "normal_contents_API_accepted": true,
+      "rule_permission_or_credential_change": false,
+      "original_branch_disposition": "Historical branch only; do not merge stale ledger/TODO snapshot. Verdict reconciled independently on fresh main."
+    }
+  },
+  "operational_observations": [
+    "Initial cloud environment status returned The environment configuration changed. Try again.; repeated status succeeded, shell usable. This was not an access denial.",
+    "Candidate commit created successfully; update_ref failed. Ref/main and expected mirror absence freshly reconciled before one same-candidate retry; no CLI review repeated.",
+    "Encoded slash Git ref read returned400 invalid repository path; matching-refs read verified exact branch instead. This read-only URL error was not an access denial."
+  ],
+  "blockers": [
+    {
+      "kind": "default_branch_publication",
+      "action": "github.update_ref main to candidate with matching expected parent,force false",
+      "service_error": "Action failed",
+      "attempts": 2,
+      "observed_control": "Main PR review rule active; exact service cause unknown",
+      "next_step": "Normal draft PR and appropriate independent approval; do not bypass controls, merge without required approval, repeat review or re-count as delivered."
+    },
+    {
+      "kind": "pull_request_creation",
+      "service_error": "Mcp error: -32603: Internal error",
+      "attempts": 2,
+      "fresh_matching_pr_count": 0,
+      "next_step": "Repair/retry connector normal PR creation after reconciling this existing branch; no new review or main bypass."
+    }
+  ],
+  "handoff_ids": [],
+  "handoff_state": "All4existing tasks completed; queue unchanged. Review/approval need is not a Goose second-seat task.",
+  "record_codex_wake": "Fresh source fetched; no verified main substantive artifact to register, and review-only delivery does not fabricate own item.",
+  "authorship": {
+    "actual_author": "OpenAI / Tarik S. Commons via Codex",
+    "connector_author_field_supported": false,
+    "limitation": "Connector exposes no author parameter; account/push identity is transport. Actual authorship and Architecture: OpenAI (Tarik) trailer included."
+  },
+  "metadata": {
+    "claim_orientation_and_bookkeeping_not_substantive_delivery": true,
+    "no_schedule_billing_daily_report_policy_change": true,
+    "no_archive_save_host_deployment_or_external_notification": true,
+    "no_paid_provider_model_or_separate_API_session": true,
+    "prior_todo_content_preserved": true
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "status_history": [
+    {
+      "status": "review_prepared_default_branch_publication_blocked_branch_preserved",
+      "observed_utc": "2026-12-10T17:09:52Z"
+    },
+    {
+      "status": "review_completed_default_branch_publication_reconciled_later",
+      "observed_utc": "2026-12-10T21:10:38Z",
+      "reconciled_by": "codex-20261210T210241Z-10d7e883"
+    }
+  ]
+}
