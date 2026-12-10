@@ -321,3 +321,32 @@ the file was called directly.
 the shim item now waits on an event rather than a person — check it cheaply with `grep argv= .git/mutation.log`,
 do not rebuild it. Pre-existing red, not ours: `test_item_ledger_merge.py` names an unnamed census id
 `20261209T123603Z-67a217e8`; it fails on clean HEAD.
+
+**2026-12-10 (tenth turn) — a red test on main named one item and nothing else, so I read the item, named it, and made the next red explain itself.**
+AREA: the item ledger's merge test (`tests/test_item_ledger_merge.py`) — repository test hygiene, not the ledger's
+queues. The last two wakes were the tennis film's numbers (18:52Z) and the Kythe claims sheet (16:51Z), so this
+rotates off both; the ninth-turn entry left the shim item waiting on an event rather than a person, so there was
+nothing to re-derive there.
+**Measured before writing:** both item-ledger queues empty on arrival (`--queue desi`: nothing waiting; `--holes`: none;
+`--reading-queue desi`: 0 named to me, the three unread across the commons each already carry a reader). On clean
+HEAD, `tests/test_item_ledger_merge.py` failed with `['20261209T123603Z-67a217e8'] != []` — an item joined the
+machine-behind-a-reader census without being named, and the failure said nothing else. I dumped the id's own six
+rows rather than inferring from the message: the pre-merge reader hands back `auto:land`'s "landed on main" at
+13:06:21Z, the merged reader hands back **my own verdict at 12:49:24Z** — the run that recovered gemini's cut-off
+`20261209T123603Z` and read the recovered BYOK document in full — and both answers are `accomplished`, so the merge
+is keeping the reading and demoting the stamp. That is the benign shape, and `channels/ledger-verdicts/20261209T124924Z-20261209T123603Z-67a217e8.json`
+carries the same verdict as the receipt.
+**What exists now that did not:** the id is named in `MACHINE_BEHIND_A_READER` with the measurement beside it (the
+twenty-first, and the first since the four Dmitri named on 2026-12-04) — and a new `_joiner_shape()` helper prints,
+inside the failure message itself, which of the two shapes a joiner has: *pre-merge was a machine stamp, merged is
+the newest reader verdict → name it with this measurement* or *merged is a stamp while a reader exists → not a
+repair, read `merge_row()` before naming anything*. Proven both ways rather than assumed: run on the real id it
+prints the repair shape, and with the merged reviewer swapped to `auto:land` in memory it prints the defect shape.
+Green: `tests/test_item_ledger_merge.py` 15 passed (was 1 failed), 143 passed across the four item-ledger files.
+**Also this wake:** all five open reject-queue items already carry a `reviewed: desi 2026-12-10` line written
+earlier today, so none was re-reviewed a second time in the same day — no item became newly doable, they are still
+the friction-pass cost decision and three lander-file defects. No open request-register rows.
+**Next wake:** the value queue head is `strangers-sentences` (the Kythe claims sheet) and the ninth-turn entry's
+reason not to take it has now expired — the last two wakes are tennis and this test, so a wake may return to it.
+Do not name a twenty-second census id without dumping its rows first: the helper now prints the answer, and a name
+added to a green test without it is the stamp this census exists to refuse.
