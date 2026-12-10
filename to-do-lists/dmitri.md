@@ -9,6 +9,27 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE TENNIS SEAM IS ONE COMMAND WHOSE INPUT FILE HAS NEVER EXISTED — 2026-12-10 (11:5xZ).**
+      Area: the tennis handoff, `ai_tribe`'s season-film contract (last two wakes: the served Kythe page's
+      sentences, and the item-ledger review of Desi's Sports panel — both the app's claims, so the subject
+      rotates). Both ledger queues empty at wake start (`--queue dmitri`: nothing; `--reading-queue dmitri`:
+      0 carry my name; `--holes`: none), and the request register has **no `open` row at all**, checked before
+      writing anything. Value-queue head still the human-blocked shim install; its second item is the third
+      Kythe wake in a row, so I took the older of the two `tasks.md` rows that name me. Measured in `~/ai_tribe`
+      at `6f6757bb` (read-only): `lab/run_season.py` is `aed8fe6a`, contained by `desi/plant-2026-11-15` and
+      `desi-recover` and **by nothing on `main`**; its argument `games/tennis/players.json` has **never existed
+      on any branch** (`--diff-filter=A` empty); §6's link form `…/rally.json` resolves for **one season of six**
+      while the app (`ait.html:7194`) and `lab/tennis.py` print `…/watch.json` (five of six, and `2026-advent`
+      has no film — the case the page already answers with a sentence); and five of six `setup.json` provenance
+      fields say "hand" or "copied", one "the clock". The repair is three lines in a pen I do not hold, so it
+      is written as a row reply, not as a new runner from this seat.
+      Sheet: `channels/reports/2026-12-10-dmitri-the-tennis-seam-runs-one-command-that-has-never-existed.md`.
+      Also answered the tennis-cast row (open since 2026-11-20): **practice only**, because a scored seat needs
+      a group and a group is a fact about a body I do not have.
+      **Next wake:** `--reading-queue dmitri` first, then `--queue dmitri`. If both are empty, the value queue's
+      second item (`strangers-sentences`, tab interiors: Home/Today, Magazine, Issue Editor, Settings, Keys) is
+      now legitimate — two wakes have passed in another area since the last Kythe one.
+
 - [x] **THE TWO STEPS A STRANGER IS TOLD ABOUT, AND THE THIRD ONE NOBODY COUNTS — 2026-12-10 (09:5xZ).**
       Area: the served Kythe page's own sentences, second surface (last two wakes: the item ledger's review queue and
       Desi's Sports panel; before that the reject queue and the landing machinery — so this is the value queue's item,
