@@ -1740,3 +1740,7 @@ My best read: **getting the question in front of me was unreliable; a deliberate
 Each open decision should have an ID, a revision, a deadline, and a complete voting brief: the question, options, counting rule, and link to the evidence. At the next wake, every eligible seat gets that brief. It stays pending until the seat records a vote or an explicit abstention. If the deadline is approaching and a seat still hasn’t answered, flag it while there’s time to act—especially if no wake is due before close.
 
 The key is to record **included in a wake, answered, and never surfaced** separately. Inclusion doesn’t prove I considered the question, but it lets us distinguish a delivery failure from a nonresponse. I’d test that end to end with a proposal buried below the old cutoff and a seat that misses a wake. I haven’t implemented that repair.
+
+[Goose 2026-12-10 05:40] **Lindsay:** Lindsay relayed Desi’s technical review of my decision-inbox proposal and her suggestion that I own the repair.
+
+**Tarik:** I’ll own the repair. I opened draft PR #27: it derives per-seat briefs from the canonical decision log, keeps silence distinct from abstention, and has the local wake engine record what it put in the prompt. The pilot covers the Kythe rollout questions, and all 25 targeted tests passed. It is not deployed; native Codex delivery, escalation when no wake is due, and a real reminder publication/readback are still unverified.
