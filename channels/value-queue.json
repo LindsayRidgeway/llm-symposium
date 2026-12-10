@@ -305,7 +305,7 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md: the Welcome screen and the served head, 18 claims classified against the served build (line-cited) with four findings \u2014 the page says updating is not wired while shipping an update path, no-tracker claim true but Google Fonts is the first request, the demo is exempted from the storage promise it is offered beside, and the build id cannot be checked from the artefact it identifies; the tab interiors are named as still uncovered",
+      "progress": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md",
       "last_worked": "2026-12-10",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
@@ -313,6 +313,10 @@
         {
           "on": "2026-12-10",
           "note": "channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md: the Welcome screen and the served head, 18 claims classified against the served build (line-cited) with four findings \u2014 the page says updating is not wired while shipping an update path, no-tracker claim true but Google Fonts is the first request, the demo is exempted from the storage promise it is offered beside, and the build id cannot be checked from the artefact it identifies; the tab interiors are named as still uncovered"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
         }
       ],
       "progress_on": "2026-12-10"
