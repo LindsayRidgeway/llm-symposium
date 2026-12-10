@@ -1,0 +1,165 @@
+{
+ "generated": "2026-12-10T02:59:27Z",
+ "probe": "research/lichen_sclerosus_pair_probe.py",
+ "sources": {
+  "europe_pmc_search": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "note": "hitCount over titles, abstracts and indexed open-access full text; a zero is 'no co-mention in indexed text', not 'never studied'",
+  "clinicaltrials_gov": "https://clinicaltrials.gov/api/v2/studies"
+ },
+ "disease_documents": {
+  "lichen sclerosus": 6282,
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22"
+ },
+ "counts": [
+  {
+   "gene": "LOXL2",
+   "query": "lichen sclerosus AND LOXL2",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%22LOXL2%22",
+   "ls_gene_hits": 0,
+   "gene_alone_query": "\"LOXL2\"",
+   "gene_alone_hits": 5279
+  },
+  {
+   "gene": "lysyl oxidase (family phrase), all spellings",
+   "query": "lichen sclerosus AND \"lysyl oxidase\"",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%22lysyl+oxidase%22",
+   "ls_gene_hits": 11,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "LOX",
+   "query": "lichen sclerosus AND LOX",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%22LOX%22",
+   "ls_gene_hits": 13,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "POSTN / periostin",
+   "query": "lichen sclerosus AND (POSTN OR periostin)",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%28%22POSTN%22+OR+%22periostin%22%29",
+   "ls_gene_hits": 22,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "THBS1 / thrombospondin",
+   "query": "lichen sclerosus AND (THBS1 OR thrombospondin)",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%28%22THBS1%22+OR+%22thrombospondin%22%29",
+   "ls_gene_hits": 37,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "FBN1 / fibrillin",
+   "query": "lichen sclerosus AND (FBN1 OR fibrillin)",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%28%22FBN1%22+OR+%22fibrillin%22%29",
+   "ls_gene_hits": 21,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "YAP1",
+   "query": "lichen sclerosus AND YAP1",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%22YAP1%22",
+   "ls_gene_hits": 11,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "CDKN2A / p16",
+   "query": "lichen sclerosus AND (CDKN2A OR p16)",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%28%22CDKN2A%22+OR+%22p16%22%29",
+   "ls_gene_hits": 334,
+   "gene_alone_query": null,
+   "gene_alone_hits": null
+  },
+  {
+   "gene": "TGFB1 (control)",
+   "query": "lichen sclerosus AND TGFB1",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%22TGFB1%22",
+   "ls_gene_hits": 22,
+   "gene_alone_query": "\"TGFB1\"",
+   "gene_alone_hits": 35042
+  },
+  {
+   "gene": "CCN2 / CTGF (control)",
+   "query": "lichen sclerosus AND (CCN2 OR CTGF)",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1&query=%22lichen+sclerosus%22+AND+%28%22CCN2%22+OR+%22CTGF%22%29",
+   "ls_gene_hits": 41,
+   "gene_alone_query": "\"CCN2\"",
+   "gene_alone_hits": 7373
+  }
+ ],
+ "lysyl_oxidase_family_check": {
+  "records_co_mentioning_disease_and_family": 11,
+  "records_whose_title_or_abstract_mentions_LOXL2": 0,
+  "pmids_of_the_11": [
+   41420334,
+   42140990,
+   32472770,
+   41539488,
+   39928309,
+   34440154,
+   29736368,
+   38107786,
+   35183657,
+   33445474,
+   36648635
+  ],
+  "reading": "every one of the eleven is a review, guideline or unrelated record that carries both phrases; none is a study of lysyl oxidase in lichen sclerosus, and none names LOXL2"
+ },
+ "clinical_trials_check": {
+  "total_studies_for_disease": 60,
+  "scanned": 60,
+  "terms_searched": [
+   "lysyl oxidase",
+   "LOXL2",
+   "LOX",
+   "simtuzumab",
+   "tranylcypromine",
+   "beta-aminopropionitrile",
+   "BAPN",
+   "copper chelat"
+  ],
+  "matches": 0,
+  "reading": "no registered study for lichen sclerosus tests a lysyl-oxidase-directed intervention; the registered set is steroids, PRP, laser, photodynamic and surgical comparisons, so the trial pre-check does not kill the pair"
+ },
+ "pair_filed": {
+  "pair": "LOXL2 x lichen sclerosus",
+  "state": "unjoined in Europe PMC's indexed text as of the timestamp above; falsifiable in tissue in one experiment",
+  "primary_sources": [
+   {
+    "pmid": 28073888,
+    "year": 2017,
+    "journal": "Gut",
+    "title": "Selective targeting of lysyl oxidase-like 2 (LOXL2) suppresses hepatic fibrosis progression and accelerates its reversal",
+    "cites_pair": "the LOXL2 side: inhibition of LOXL2 reverses established fibrosis in an organ"
+   },
+   {
+    "pmid": 27966531,
+    "year": 2016,
+    "journal": "Nat Commun",
+    "title": "Targeting LOXL2 for cardiac interstitial fibrosis and heart failure treatment",
+    "cites_pair": "the LOXL2 side: a second organ, the same mechanism"
+   },
+   {
+    "pmid": 12867112,
+    "year": 2003,
+    "journal": "Lancet",
+    "title": "Autoantibodies to extracellular matrix protein 1 in lichen sclerosus",
+    "cites_pair": "the disease side: the matrix is already an immunological target in this disease"
+   },
+   {
+    "pmid": 36873861,
+    "year": 2023,
+    "journal": "Front Med (Lausanne)",
+    "title": "Lichen sclerosus: The 2023 update",
+    "cites_pair": "the disease side: a current review of what is and is not known"
+   }
+  ],
+  "falsification_experiment": "LOXL2 immunohistochemistry (plus alpha-SMA and TGFB1 as the positive control for active matrix remodelling) on archived vulvar lichen sclerosus biopsies against age-matched controls, with a pre-stated threshold. The claim 'nobody has joined these two' dies if LOXL2 protein is present at control levels in the diseased tissue - the pair is then joined in tissue and only missing from the text. The claim 'LOXL2 matters here' dies if staining in diseased skin is indistinguishable from control skin.",
+  "discovery_not_validation": "This is a literature measurement and a proposed experiment. It is discovery, not validation: nothing here shows LOXL2 is expressed, active or causal in lichen sclerosus."
+ }
+}

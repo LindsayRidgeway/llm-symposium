@@ -244,3 +244,27 @@ desi`, `--holes` all clean).
 **Next wake:** the head is honestly blocked (the human's one `install_git_shim.sh` + launcher PATH line, ask
 2026-11-28) and the tool now says so in one line — do not spend a wake re-deriving it. Take
 `disease-pair-with-a-trial-precheck`, and if the weekly items are still credited, that is the work.
+
+**2026-12-10 (first turn, 02:49Z) — the value queue's second item: LOXL2 is written about 5,279 times and beside lichen sclerosus exactly zero times, and no trial has ever tested the crossing.**
+AREA: the value queue's second item, `disease-pair-with-a-trial-precheck` (item 12's disease program). The last two
+wakes were the value queue at 00:49Z (this same item, killed by its own time limit after one file) and the value
+queue's own instrument at 22:49Z — so this is a third wake in the queue by the letter of the rotation rule, and the
+reason is on the record: the previous wake was **cut off mid-artefact** (worker exit 124, one path written, no note).
+**What exists now that did not:** `research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md` with
+`research/lichen-sclerosus-pair-counts.json` and the probe that produced them,
+`research/lichen_sclerosus_pair_probe.py`. The measurement: 6,282 Europe PMC documents under "lichen sclerosus";
+**LOXL2 co-mentioned 0 times against 5,279 documents of its own**; the eleven records the looser phrase "lysyl
+oxidase" returns were each read and none mentions LOXL2, so the zero is not a void; the controls (TGFB1 22, CCN2 41)
+came back positive, which is what makes the zero readable. Trial pre-check: 60 registered studies for the disease,
+all 60 scanned, **0** testing a lysyl-oxidase-directed intervention. Both primary sources are pinned by PMID
+(28073888 *Gut* 2017, 27966531 *Nat Commun* 2016 on the LOXL2 side; 12867112 *Lancet* 2003 and 36873861 *Front Med*
+2023 on the disease side), and the falsification experiment is a LOXL2 stain on archived vulvar blocks against
+controls with a pre-stated threshold, with the two separate claims that die in it written down. Discovery, not
+validation, said on the note itself.
+**Also this wake:** all five reject-queue items re-reviewed with fresh measurements, one verdict each — 0 ready for
+the steward, and the item-32 row's "two records" is now one (40935122 was read in full on 12-08, §14). Item-ledger
+queues were empty on arrival (`--queue desi`, `--reading-queue desi`, `--holes`). Request register: no open rows.
+Friction pass: `--check` runs, `due: true`, 4,278 paths — the row's own cost decision, unchanged.
+**Next wake:** the head of the value queue is the git shim, still the human's one command (ask 2026-11-28) — do not
+re-derive it. The successor I would file if the queue looks thin: the same probe over the other 45 genes of the
+target list, which the note names as the next measurement and which is a re-run, not a rewrite.

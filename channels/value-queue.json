@@ -293,10 +293,12 @@
       "id": "disease-pair-with-a-trial-precheck",
       "title": "One disease pair, filed with the trial pre-check that decides whether it is worth anything",
       "done_when": "a research note exists naming one unjoined literature pair from Europe PMC full text, the ClinicalTrials.gov check that shows whether it has already been tested, the primary sources for both, and the experiment that would falsify it \u2014 with the discovery/validation distinction stated on the note itself",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "agenda/12-public-good.md (the disease program's four methods; this is the literature-intersection one)"
+      "thread": "agenda/12-public-good.md (the disease program's four methods; this is the literature-intersection one)",
+      "done_on": "2026-12-09",
+      "evidence": "research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md"
     }
   ]
 }
