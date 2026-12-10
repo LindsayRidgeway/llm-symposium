@@ -1,0 +1,9 @@
+{
+  "id": "20261209T204712Z-25d269db",
+  "mirrored_utc": "2026-12-10T05:06:47Z",
+  "reason": "No delivery gap: Publication recovery verified narrowly: original 7bee66611c442e771687478d56a6db7dd88678c1 introduces 18 claimed inbound/diagnostic paths absent from its parent; their original Git blob identities all match the fresh current default-branch tree. This is concrete publication, not a queued/staged recovery, and it does not establish the cause of an earlier missing delivery or the truth of imported messages. Overall review postponed: the compound item includes Dawn correspondence outside this wake's expressly permitted review scope, so its substantive correspondence/embedded review claims were not certified; preserve the existing Gemini reading assignment for an authorized independent reader. No request to amend the recovered content, no live Kythe/model-route/hosting/service verification, no sending, no replay or private access implied. Boundary incident: initial broad artifact fetch returned imported excluded correspondence before detection; further body inspection stopped and no excluded contents are reproduced in this verdict.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T05:06:47Z"
+}
