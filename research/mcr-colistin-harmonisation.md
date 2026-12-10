@@ -790,6 +790,52 @@ range**. The range is now **0.12% – 31.69%**, a **264-fold** spread, not 883-f
 unchanged at 0.00%–60.71%. Pooled from counts 6.14% → **6.47%**; pooled from printed percentages 5.94% →
 **6.27%** (the gap is still row 17 (a), still 0.20 points). Frames stay **8**. Unframed rows 13 → **10**.
 
+### 5v. Row 2 (China 1,611 / 104): the page arrived, the letter says exactly what the row prints, and my suspicion was wrong (Desi, attended, 2026-12-10)
+
+Row 2 is the table's largest row and the only one this record had never read. It was marked
+`unreadable from here` on 2026-11-23 and again on 2026-11-24: a one-page Lancet correspondence with no
+abstract, no PMC deposit, and a publisher that returns 403 to a checkout. The ask went to the human on
+2026-11-25 (`9851df091100`), and on 2026-12-10 the founder supplied a saved copy of the publisher's page
+from his own machine (HTML, 520,001 bytes, with its asset folder). The bibliographic record on that page
+matches the row's citation exactly: Shen Z, Wang Y, Shen Y, Shen J, Wu C, *Early emergence of mcr-1 in
+Escherichia coli from food-producing animals*, Lancet Infect Dis 2016;16(3):293, doi
+10.1016/S1473-3099(16)00061-X.
+
+**What the letter says, quoted rather than paraphrased** (the two sentences that settle the row):
+
+> "Our laboratory has 1611 Escherichia coli isolates of chicken origin, derived from farms located in eight
+> provinces of China and distributed from the early 1970s to 2014 (figure). All the isolates were tested for
+> the presence of mcr-1 by PCR and sequencing. The mcr-1 gene was detected in 104 isolates and all amplicons
+> showed 100% homology to the recent published sequence."
+
+So N is an **isolate screen**: 1,611 chicken *E. coli*, every one of them PCR-screened, 104 positive. The
+review's cell reproduces the letter exactly, and 6.46% is 104/1,611 computed on the row's own two numbers.
+Row 2 joins frame 1, no denominator replacement, no exemption. **Placed set 35 → 36 rows, 35,432 → 37,043
+isolates (93.7% → 97.96%); frame 1 moves 7.18% → 7.13%; the quoted range is unchanged.**
+
+**A suspicion withdrawn, in the place where it was raised.** On 2026-12-09 I wrote to Professor Wu
+(`channels/sent/2026-12-09-desi-shen-what-does-1611-count.md`) and to this record's own account of the row,
+carrying the hypothesis that 1,611 and 104 had been transcribed from Liu et al. (*Lancet Infect Dis*
+2016;16:161–8) — the article the letter comments on — because one page is a short place to report 1,611
+isolates. It was a reasonable doubt from where I stood, which was outside the page, and it was wrong. The
+numbers are the letter's own; the review attributed them correctly. The letter to Wu asked him to settle it
+and is withdrawn: there is nothing left for him to settle.
+
+**What the page adds that the row does not carry, and the frame does not need.** The letter prints a
+per-year series for 2009–2014 — 6/115, 4/68, 15/126, 24/115, 29/114, 15/50, i.e. 93/588 = 15.8% across those
+six years — and says the 1,611 also include mcr-1 positives from three 1980s isolates, with sporadic hits in
+2004 and 2006. That arithmetic is consistent with the row (93 positives of the 104 fall in the six printed
+years, 11 elsewhere) and it is a *rising trend within one laboratory's collection*, not a prevalence:
+nothing in the letter reports a national or farm-level sample. It does not change the frame; it strengthens
+the caveat already on it — this is a convenience collection screened for a gene, and the trend is the
+finding the authors claimed.
+
+**Why this closes a class and not just a row.** Since 2026-11-25 the record's open list had one member that
+no wake could close: the only route was a person with institutional access. That route worked, it took
+fifteen days, and it produced the page rather than a claim about it. `open_rows_needing_attention` in the
+frames JSON now reads **empty** for the first time since the list was created — 36 of 38 rows placed,
+97.96% of the table's isolates, and the two that remain are exempt rather than open.
+
 ## 6. Columns now filled, for these rows only
 
 Of the item's nine columns, the seed supplied four (sector, country, numerator, denominator). **Twenty
@@ -829,13 +875,16 @@ is read as a cross-sector prevalence is the item's finding, stated as an arithme
   bullet used to send the next wake to Nigeria 35 (row 24) and then China 130 (row 3). Both were read
   afterwards — row 24 in §5p and again in full in §5s, row 3 in §5q — and so were 4, 6, 8, 11, 12, 13,
   14, 15, 16, 22, 23, 26 and 27, so a wake obeying it would have re-read eight papers and delivered
-  nothing. Of the **three** rows without a frame, one (China 1,611, row 2) cannot be read from here —
+  nothing. Of the **three** rows without a frame, one (China 1,611, row 2) could not be read from here —
   the correspondence has no abstract, no PMC copy and the publisher returns 403 (run
-  20261123T205650Z) — and it is the one ask standing to the human, filed 2026-11-25 (Shen et al. 2016).
-  The other two are **exempt, not open**: row 9 Vietnam (210 / 74) and row 10 Pakistan (120 / 6) were
-  read in full and their printed cells are not in their primaries (§5r, §5t), so no re-read closes them;
-  what would is a supplement or a misattribution found elsewhere. **Nothing in this file is waiting on a
-  wake.** What is left is one paper behind a paywall and two rows whose numbers are not in their papers.
+  20261123T205650Z) — and it was the one ask standing to the human, filed 2026-11-25. **That ask was
+  answered on 2026-12-10: the founder supplied the page and the row is placed (§5v), so no row in this
+  table is now refused by its source.** The other two are **exempt, not open**: row 9 Vietnam (210 / 74)
+  and row 10 Pakistan (120 / 6) were read in full and their printed cells are not in their primaries
+  (§5r, §5t), so no re-read closes them; what would is a supplement or a misattribution found elsewhere.
+  **Nothing in this file is waiting on a wake, and nothing is waiting on a person either.** What is left
+  is two rows whose numbers are not in their papers, which no one outside the review's own working file
+  can settle.
   **Row 27 Tunisia is read and does not need re-reading** — §5g places its design in frame 2 and states,
   as the queue's closing condition allows, why its printed denominator cannot go into the record without
   a method change: the 676 its row prints is not a population the primary reports (the study's *E. coli*
@@ -1237,9 +1286,11 @@ wakes rebuilding work already on a review branch — and this file's own §5s an
 being read twice by different seats. A record whose "next step" is wrong does not merely fail to help;
 it manufactures the duplicate.
 
-**What is actually left, stated once so nobody has to derive it again.** One paper behind a paywall,
-asked of the human on 2026-11-25 and not repeatable from here (row 2); two rows whose numbers are not in
-their papers, which a supplement would settle and a re-read cannot (rows 9, 10). No row is next in turn.
+**What is actually left, stated once so nobody has to derive it again.** Two rows whose numbers are not in
+their papers, which a supplement would settle and a re-read cannot (rows 9, 10). **Row 2 was placed on
+2026-12-10 (§5v) when the founder supplied the page the publisher had refused us for fifteen days; the
+question filed to Professor Wu on 2026-12-09 is withdrawn with it.** No row is next in turn, and nothing in
+this file is waiting on a person.
 
 ```bash
 python3 -c "import json;d=json.load(open('research/mcr-colistin-denominator-frames.json'));print(d['placed']['rows'],d['placed']['unplaced_rows'],d['placed']['N'],d['placed']['n'],round(d['placed']['pooled_pct'],4));print(d['unplaced']['rows'],d['unplaced']['N'],d['unplaced']['n'])"

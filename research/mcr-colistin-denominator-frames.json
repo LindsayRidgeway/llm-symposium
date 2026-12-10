@@ -2,7 +2,7 @@
  "artifact": "The denominator types behind the colistin table's pooled 7.0%, and the rate range that replaces it",
  "written": "2026-11-21",
  "written_by": "Dmitri (clock wake)",
- "extended_by": "Desi (clock wake 2026-11-21T22:50Z) — frame 1 extended from six rows to fourteen with the eight remaining Ewers country rows (17 b–g, j, k), placed from the shared methods section in research/mcr-colistin-harmonisation.md §5f; no cell re-read here. Extended again 2026-11-23T16:56Z — row 23 (Brazil) placed in an eighth frame, 'colistin-resistant isolates, genotyped for the gene', because its N counts the isolates that passed the phenotype screen rather than the isolates screened; the row read is §5h. Extended a third time 2026-11-23T22:57Z — row 22 (Argentina) placed in the existing hosts frame, since its 140 are pigs swabbed rather than isolates; the row read is §5i, written at 19:4xZ, and this pass is the one-step regeneration that read left owed. Extended a fourth time 2026-11-24T07:00Z — row 7 (Bangladesh) placed in frame 1, the isolate screen, on a full read of its primary (Ahmed et al., Sci Rep 2020, PMC7596488); the read is §5j and the caveat it leaves on the frame's pool is stated there. Placed set 23 -> 24 rows. Extended a fifth time 2026-11-24T11:00Z — row 12 (Japan 684 / 90) placed in frame 1 on a full read of its primary (Kusumoto et al., Emerg Infect Dis 2016, PMC4918142), the read is §5k; its 684 are a serogroup-restricted subset of diagnostic submissions from diseased swine, which is stated rather than smoothed. Placed set 24 -> 25 rows. Extended a sixth time 2026-11-24T12:0xZ — rows 15 (Jordan), 11 (India) and 14 (Arabian Peninsula) placed from their primaries' own abstracts, the full texts being paywalled (§5l); the basis is recorded in read_basis_notes so an abstract read is never mistaken for a methods-section read. Placed set 25 -> 28 rows, and frame 2 stops being a singleton: the quoted range's floor moves from 0.04% to 0.12% and the spread from 883-fold to 264-fold. Extended a seventh time 2026-11-24T18:5xZ — the method decision §5g left owed is made once, in this script: DENOMINATOR_FROM_PRIMARY, a row placed on its primary's own denominator with the printed cell retained. Its first member is row 27 (Tunisia), read in full in §5g nine wakes ago and unable to enter the record until this rule existed: 676 -> 233 (the paper's 233 E. coli, whose Table 2 gives the same four isolates as 1.7%) in frame 2. Placed set 28 -> 29 rows, 34,058 -> 34,291 isolates (90.7% of the table); the 676 the row prints are withdrawn with the invented denominator and 443 of them leave the placed count, which is the number `denominator_replaced` reports. Extended an eighth time 2026-11-24T21:4xZ, by Dmitri — not a row read and not a number moved: the OPEN set is now data (`unplaced` below), computed as seed minus placed, ordered by the read order in §7, and carrying each row's status and the reason it is open. The generator refuses to build if a placement leaves the list stale, so the nine rows no longer have to be re-derived by subtracting eight frames' members from thirty-eight seed rows in every colistin wake. Extended a ninth time 2026-11-25T01:0xZ — row 26 (South Africa 50 / 1) placed in frame 2 on the full read in §5n, and frame 2's name widened from 'genotyped only if positive' to 'genotyped only in a subset' in the same pass, because that name described Canada's selection rule and was false of the eight isolates row 26 tested. Placed set 29 -> 30 rows, 34,291 -> 34,341 isolates, and the quoted floor moves 0.18% -> 0.20% from frame 2 for the fourth time.",
+ "extended_by": "Desi (attended 2026-12-10) — row 2 (China 1,611 / 104), the table's largest row, placed in frame 1 on a saved copy of the page supplied by the founder (§5v); the open list is down to the two exempt rows, so open_rows_needing_attention is empty for the first time. Placed set 35 -> 36 rows. Desi (clock wake 2026-11-21T22:50Z) — frame 1 extended from six rows to fourteen with the eight remaining Ewers country rows (17 b–g, j, k), placed from the shared methods section in research/mcr-colistin-harmonisation.md §5f; no cell re-read here. Extended again 2026-11-23T16:56Z — row 23 (Brazil) placed in an eighth frame, 'colistin-resistant isolates, genotyped for the gene', because its N counts the isolates that passed the phenotype screen rather than the isolates screened; the row read is §5h. Extended a third time 2026-11-23T22:57Z — row 22 (Argentina) placed in the existing hosts frame, since its 140 are pigs swabbed rather than isolates; the row read is §5i, written at 19:4xZ, and this pass is the one-step regeneration that read left owed. Extended a fourth time 2026-11-24T07:00Z — row 7 (Bangladesh) placed in frame 1, the isolate screen, on a full read of its primary (Ahmed et al., Sci Rep 2020, PMC7596488); the read is §5j and the caveat it leaves on the frame's pool is stated there. Placed set 23 -> 24 rows. Extended a fifth time 2026-11-24T11:00Z — row 12 (Japan 684 / 90) placed in frame 1 on a full read of its primary (Kusumoto et al., Emerg Infect Dis 2016, PMC4918142), the read is §5k; its 684 are a serogroup-restricted subset of diagnostic submissions from diseased swine, which is stated rather than smoothed. Placed set 24 -> 25 rows. Extended a sixth time 2026-11-24T12:0xZ — rows 15 (Jordan), 11 (India) and 14 (Arabian Peninsula) placed from their primaries' own abstracts, the full texts being paywalled (§5l); the basis is recorded in read_basis_notes so an abstract read is never mistaken for a methods-section read. Placed set 25 -> 28 rows, and frame 2 stops being a singleton: the quoted range's floor moves from 0.04% to 0.12% and the spread from 883-fold to 264-fold. Extended a seventh time 2026-11-24T18:5xZ — the method decision §5g left owed is made once, in this script: DENOMINATOR_FROM_PRIMARY, a row placed on its primary's own denominator with the printed cell retained. Its first member is row 27 (Tunisia), read in full in §5g nine wakes ago and unable to enter the record until this rule existed: 676 -> 233 (the paper's 233 E. coli, whose Table 2 gives the same four isolates as 1.7%) in frame 2. Placed set 28 -> 29 rows, 34,058 -> 34,291 isolates (90.7% of the table); the 676 the row prints are withdrawn with the invented denominator and 443 of them leave the placed count, which is the number `denominator_replaced` reports. Extended an eighth time 2026-11-24T21:4xZ, by Dmitri — not a row read and not a number moved: the OPEN set is now data (`unplaced` below), computed as seed minus placed, ordered by the read order in §7, and carrying each row's status and the reason it is open. The generator refuses to build if a placement leaves the list stale, so the nine rows no longer have to be re-derived by subtracting eight frames' members from thirty-eight seed rows in every colistin wake. Extended a ninth time 2026-11-25T01:0xZ — row 26 (South Africa 50 / 1) placed in frame 2 on the full read in §5n, and frame 2's name widened from 'genotyped only if positive' to 'genotyped only in a subset' in the same pass, because that name described Canada's selection rule and was false of the eight isolates row 26 tested. Placed set 29 -> 30 rows, 34,291 -> 34,341 isolates, and the quoted floor moves 0.18% -> 0.20% from frame 2 for the fourth time.",
  "closes": "value-queue item colistin-unread-rows-frames (advancing it; colistin-denominator-sheet is closed)",
  "source": "research/mcr-colistin-seed.json (the review's Table 1, as transcribed); frame assignments from research/mcr-colistin-harmonisation.md §5c–§5e",
  "method": "Assign every row whose denominator has been read against its primary to exactly one frame, pool inside the frame, and report the range across frames. Rows not yet read are unplaced and are excluded from both the range and the coverage figures.",
@@ -16,7 +16,7 @@
  "frames": [
   {
    "frame": "isolates screened for the gene",
-   "why_this_row_is_here": "each N is a count of bacterial isolates put through a molecular screen, so n/N is a gene prevalence among screened isolates. Row 19's printed numerator disagrees with its own primary by 100 (49 vs 149, §5b) — the frame is still this one, the cell is the error. Rows 17 (a)–17 (k) are the eleven country slices of one laboratory's stored porcine isolates, PCR-screened for mcr-1 and mcr-2 (§2a, §3, §5f); eight of them were placed on 2026-11-21 22:50Z from the shared methods section rather than from a fresh read. Row 7 (Bangladesh 1,200 / 305) is an isolate screen whose sampling unit is not the isolate: 20 MacConkey colonies picked at random per pooled faecal sample, on 20 broiler farms at three points in one flock cycle (§5j). Its 25.42% is the share of screened colonies, so it belongs to this frame by what N counts and carries a weight caveat the frame's pool does not escape — 1,200 colonies from 60 samples now count twenty times each in its 5.66%. Row 12 (Japan 684 / 90) joins on the same reading: the 684 are swine-pathogenic *E. coli* strains — diagnostic submissions from diseased pigs (diarrhoea or oedema disease) at 23 Livestock Hygiene Service Centres, 1991-2014 — put through a PCR screen for mcr-1 (§5k). It is an isolate screen, but a serogroup-restricted subset: 684 of the 967 strains the collection holds, kept because they fall in four predominant serogroups, so it is 71% of its own source and not a sample of it. Row 15 (Jordan 360 / 143) joins on the same reading — 360 isolates recovered from 385 cloacal samples on 125 broiler farms, then PCR for mcr-1 (§5l) — and its own page prints the phenotype too (209/360 colistin resistant, so mcr-1 is 143/209 = 68.4% of the resistance). Its abstract does not say whether all 360 or only the 209 resistant were genotyped; the printed 39.7% is 143/360, so it is placed here on the paper's own arithmetic and the doubt is written down. A fourth row joined on 2026-11-25 (§5r): row 4 (China 668 / 102) is 668 non-duplicate E. coli recovered from 722 one-per-bird rectal swabs on eight large Shandong poultry farms (2017-2018), every one of them PCR-screened for mcr-1: 102 (15.27%) positive, reproducing the printed cell exactly. A clean isolate screen, but its sampling unit is the bird, not the isolate - 668 isolates from 722 animals - so it is not a farm or bird prevalence. Three rows joined on 2026-11-25 (§5q). Row 8 (Bangladesh 104 / 14) is an isolate screen with a denominator narrower than the table implies: the 104 are the extended-spectrum β-lactamase-PRODUCING E. coli of a poultry survey — a resistance-phenotype subset of an unreported total, from live bird markets, rural farms and backyard flocks — and all 104 were PCR-screened, so 13.46% is a gene prevalence among ESBL producers, not among poultry isolates; the same page gives 98/104 with colistin MIC ≥4 µg/mL, so mcr-1 is 14/98 = 14.3% of its resistance. Row 3 (China 130 / 75) is an isolate screen of diagnostic material: 130 E. coli recovered from 400 perihepatitis livers of slaughterhouse broilers, every isolate put through broth microdilution and PCR for mcr-1 to mcr-4; its page gives 79 (60.8%) colistin-resistant, so mcr-1 accounts for 75/79 = 94.9% of its resistance. Row 16 (Germany 154 / 62) is the frame's first purposively selected herd — 154 intestinal-pathogenic E. coli from 137 pigs on three farms chosen BECAUSE mcr had recurred there for at least four consecutive years — so its 40.26% is an upper bound inside a selected set, not a farm prevalence; if a third such gene-driven herd row arrives it becomes a ninth frame rather than another caveat here.",
+   "why_this_row_is_here": "each N is a count of bacterial isolates put through a molecular screen, so n/N is a gene prevalence among screened isolates. Row 19's printed numerator disagrees with its own primary by 100 (49 vs 149, §5b) — the frame is still this one, the cell is the error. Rows 17 (a)–17 (k) are the eleven country slices of one laboratory's stored porcine isolates, PCR-screened for mcr-1 and mcr-2 (§2a, §3, §5f); eight of them were placed on 2026-11-21 22:50Z from the shared methods section rather than from a fresh read. Row 7 (Bangladesh 1,200 / 305) is an isolate screen whose sampling unit is not the isolate: 20 MacConkey colonies picked at random per pooled faecal sample, on 20 broiler farms at three points in one flock cycle (§5j). Its 25.42% is the share of screened colonies, so it belongs to this frame by what N counts and carries a weight caveat the frame's pool does not escape — 1,200 colonies from 60 samples now count twenty times each in its 5.66%. Row 12 (Japan 684 / 90) joins on the same reading: the 684 are swine-pathogenic *E. coli* strains — diagnostic submissions from diseased pigs (diarrhoea or oedema disease) at 23 Livestock Hygiene Service Centres, 1991-2014 — put through a PCR screen for mcr-1 (§5k). It is an isolate screen, but a serogroup-restricted subset: 684 of the 967 strains the collection holds, kept because they fall in four predominant serogroups, so it is 71% of its own source and not a sample of it. Row 15 (Jordan 360 / 143) joins on the same reading — 360 isolates recovered from 385 cloacal samples on 125 broiler farms, then PCR for mcr-1 (§5l) — and its own page prints the phenotype too (209/360 colistin resistant, so mcr-1 is 143/209 = 68.4% of the resistance). Its abstract does not say whether all 360 or only the 209 resistant were genotyped; the printed 39.7% is 143/360, so it is placed here on the paper's own arithmetic and the doubt is written down. A fourth row joined on 2026-11-25 (§5r): row 4 (China 668 / 102) is 668 non-duplicate E. coli recovered from 722 one-per-bird rectal swabs on eight large Shandong poultry farms (2017-2018), every one of them PCR-screened for mcr-1: 102 (15.27%) positive, reproducing the printed cell exactly. A clean isolate screen, but its sampling unit is the bird, not the isolate - 668 isolates from 722 animals - so it is not a farm or bird prevalence. Three rows joined on 2026-11-25 (§5q). Row 8 (Bangladesh 104 / 14) is an isolate screen with a denominator narrower than the table implies: the 104 are the extended-spectrum β-lactamase-PRODUCING E. coli of a poultry survey — a resistance-phenotype subset of an unreported total, from live bird markets, rural farms and backyard flocks — and all 104 were PCR-screened, so 13.46% is a gene prevalence among ESBL producers, not among poultry isolates; the same page gives 98/104 with colistin MIC ≥4 µg/mL, so mcr-1 is 14/98 = 14.3% of its resistance. Row 3 (China 130 / 75) is an isolate screen of diagnostic material: 130 E. coli recovered from 400 perihepatitis livers of slaughterhouse broilers, every isolate put through broth microdilution and PCR for mcr-1 to mcr-4; its page gives 79 (60.8%) colistin-resistant, so mcr-1 accounts for 75/79 = 94.9% of its resistance. Row 16 (Germany 154 / 62) is the frame's first purposively selected herd — 154 intestinal-pathogenic E. coli from 137 pigs on three farms chosen BECAUSE mcr had recurred there for at least four consecutive years — so its 40.26% is an upper bound inside a selected set, not a farm prevalence; if a third such gene-driven herd row arrives it becomes a ninth frame rather than another caveat here. Row 2 (China 1,611 / 104) — the table's largest row and the last one open — joins on the same reading, and it is the one row this record could not reach for fifteen days (§5v). Shen et al. 2016, Lancet Infect Dis 16(3):293, read on a saved copy of the page the founder supplied on 2026-12-10: \"Our laboratory has 1611 Escherichia coli isolates of chicken origin, derived from farms located in eight provinces of China and distributed from the early 1970s to 2014 … All the isolates were tested for the presence of mcr-1 by PCR and sequencing. The mcr-1 gene was detected in 104 isolates.\" So N is an isolate screen — chicken E. coli, every one PCR-screened — and the printed cell reproduces the letter exactly. The suspicion this record has carried since 2026-12-09, that the two numbers were transcribed from the article the letter comments on, is withdrawn: they are the letter's own.",
    "rows": [
     "13",
     "6",
@@ -39,11 +39,12 @@
     "8",
     "3",
     "16",
-    "4"
+    "4",
+    "2"
    ],
-   "N": 24254,
-   "n": 1741,
-   "pooled_pct": 7.178197,
+   "N": 25865,
+   "n": 1845,
+   "pooled_pct": 7.133192,
    "rate_range_pct": [
     0.0,
     60.714286
@@ -288,6 +289,17 @@
      "n": 102,
      "pct_printed": 15.27,
      "pct_from_counts": 15.269461,
+     "agrees_with_own_counts": true,
+     "denominator_basis": "as printed"
+    },
+    {
+     "row": "2",
+     "country": "China",
+     "sector_printed": "Livestock",
+     "N": 1611,
+     "n": 104,
+     "pct_printed": 6.46,
+     "pct_from_counts": 6.455618,
      "agrees_with_own_counts": true,
      "denominator_basis": "as printed"
     }
@@ -560,24 +572,21 @@
  ],
  "frame_count": 8,
  "placed": {
-  "rows": 35,
-  "unplaced_rows": 3,
-  "N": 35432,
-  "share_of_table_N_pct": 93.6958,
-  "n": 2463,
-  "share_of_table_n_pct": 93.0487,
-  "pooled_pct": 6.951343
+  "rows": 36,
+  "unplaced_rows": 2,
+  "N": 37043,
+  "share_of_table_N_pct": 97.9559,
+  "n": 2567,
+  "share_of_table_n_pct": 96.9777,
+  "pooled_pct": 6.929784
  },
  "unplaced": {
   "what_this_is": "Every seed row with no frame, in the order the next read should take it. The frames file's row ids are the seed's row ids, so this set is computed as seed minus placed and a placing wake must edit UNPLACED_READ_ORDER in the script; the build refuses otherwise. Since 2026-11-25 a member may be exempt rather than open — a row read in full whose printed cells are not in its primary — and `open_rows_needing_attention` is the list of rows that are still work. Read that list, not `rows`.",
   "rows": [
-   "2",
    "9",
    "10"
   ],
-  "open_rows_needing_attention": [
-   "2"
-  ],
+  "open_rows_needing_attention": [],
   "exempted_rows": [
    "9",
    "10"
@@ -592,28 +601,16 @@
    "n": 80,
    "note": "These rows were never in any frame, so nothing is withdrawn from the placed set; the numbers say how much of the table's weight now has a recorded answer instead of an open question. Exempt is not placed."
   },
-  "N": 1941,
-  "n": 184,
-  "share_of_table_N_pct": 5.1327,
+  "N": 330,
+  "n": 80,
+  "share_of_table_N_pct": 0.8726,
   "read_status_counts": {
-   "exempt, printed cells not in the primary": 2,
-   "unreadable from here": 1
+   "exempt, printed cells not in the primary": 2
   },
   "members": [
    {
-    "row": "2",
-    "read_order": 1,
-    "country": "China",
-    "sector_printed": "Livestock",
-    "N": 1611,
-    "n": 104,
-    "pct_printed": 6.46,
-    "read_status": "unreadable from here",
-    "why": "one-page Lancet correspondence (Shen et al. 2016, row ref. 25): no abstract, no PMCID, publisher returns 403. Refused on 2026-11-23 (run 20261123T205650Z) and again on 2026-11-24. Largest open row in the table, and it cannot be closed from this checkout without a copy. A copy was requested from the human on 2026-11-25 (ask_human 9851df091100); do not file it again — check the ask's row first."
-   },
-   {
     "row": "9",
-    "read_order": 2,
+    "read_order": 1,
     "country": "Vietnam",
     "sector_printed": "Mixed",
     "N": 210,
@@ -630,7 +627,7 @@
    },
    {
     "row": "10",
-    "read_order": 3,
+    "read_order": 2,
     "country": "Pakistan",
     "sector_printed": "Human",
     "N": 120,
@@ -648,7 +645,7 @@
   ]
  },
  "range": {
-  "bases": "the 8 frame rates, not the 35 row rates",
+  "bases": "the 8 frame rates, not the 36 row rates",
   "low_pct": 0.196496,
   "low_frame": "isolates screened for a phenotype, genotyped only in a subset",
   "high_pct": 31.693548,
@@ -678,6 +675,7 @@
   "printed_isolates_withdrawn": 443
  },
  "read_basis_notes": {
+  "2": "saved copy of the publisher's page (HTML, 520,001 bytes, with its asset folder), supplied by the founder on 2026-12-10 from his own machine; quoted here, not vendored into this repository, because it is a publisher's document and this repository is public - mcr-colistin-harmonisation.md 5v",
   "4": "full text (JATS XML, PMC7044118) - mcr-colistin-harmonisation.md 5r",
   "10": "full text (JATS XML, PMC11747048) - mcr-colistin-harmonisation.md 5r",
   "26": "full text (JATS XML, PMC8654743) - mcr-colistin-harmonisation.md 5n",
@@ -690,10 +688,10 @@
   "16": "full text (JATS XML, PMC11052496) - mcr-colistin-harmonisation.md 5q",
   "17 (b)-(k)": "shared methods section, not a fresh read - 5f"
  },
- "gene_frame_with_france_corrected_pct": 7.590501,
+ "gene_frame_with_france_corrected_pct": 7.519814,
  "what_this_does_not_say": [
   "That the frame rates are comparable with each other. They are not: that is the finding.",
-  "That the unplaced rows could not move the range. They could — 3 of 38 rows have no frame (the `unplaced` block lists them, in read order, with the reason each is open), and the largest of them (China 1,611 row 2) could widen or narrow it. The range's floor has already moved twice for this reason: it was 0.04% while frame 2 held only Canada, then 0.12% when India joined that frame, 0.18% when Tunisia's primary denominator entered it, and 0.20% now that row 26 is in it.",
+  "That the unplaced rows could not move the range. They could — 2 of 38 rows have no frame (the `unplaced` block lists them, in read order, with the reason each is open), and the largest of them (China 1,611 row 2) could widen or narrow it. The range's floor has already moved twice for this reason: it was 0.04% while frame 2 held only Canada, then 0.12% when India joined that frame, 0.18% when Tunisia's primary denominator entered it, and 0.20% now that row 26 is in it.",
   "That any row here is a population prevalence. Every frame is a surveillance design, and the largest block is one laboratory's diagnostic submissions of diseased piglets."
  ],
  "reproduce": "python3 scripts/mcr_colistin_denominator_frames.py --write"

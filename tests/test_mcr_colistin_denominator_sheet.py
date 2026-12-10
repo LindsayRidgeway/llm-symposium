@@ -248,15 +248,18 @@ class DenominatorSheet(unittest.TestCase):
 
     def test_coverage_is_the_seeds_own_counts(self):
         placed = self.record["placed"]
-        self.assertEqual(placed["rows"], 35)
-        self.assertEqual(placed["N"], 35432)
+        # 2026-12-10 (Desi): row 2 (China 1,611 / 104) placed on the page the founder supplied, so the
+        # placed set moves 35 -> 36 rows and 35,432 -> 37,043 isolates. The row was the last one refused
+        # by its source; the two still without a frame are exempt, not open.
+        self.assertEqual(placed["rows"], 36)
+        self.assertEqual(placed["N"], 37043)
         # placed N is the placed counts, which for the one replaced row are the primary's, not the seed's
         self.assertEqual(placed["N"], sum(m["N"] for m in self.members.values()))
-        self.assertEqual(sum(self.rows[r]["n_isolates"] for r in self.members), 35875)
-        self.assertAlmostEqual(placed["share_of_table_N_pct"], 100 * 35432 / 37816, places=3)
+        self.assertEqual(sum(self.rows[r]["n_isolates"] for r in self.members), 37486)
+        self.assertAlmostEqual(placed["share_of_table_N_pct"], 100 * 37043 / 37816, places=3)
         self.assertEqual(self.record["table"]["N"], self.seed["derived"]["sum_isolates"])
-        self.assertIn("35,432", self.sheet)
-        self.assertIn("93.7%", self.sheet)
+        self.assertIn("37,043", self.sheet)
+        self.assertIn("97.96%", self.sheet)
 
     def test_the_range_quoted_is_the_frame_range(self):
         r = self.record["range"]
@@ -273,7 +276,7 @@ class DenominatorSheet(unittest.TestCase):
 
     def test_pooling_the_placed_rows_does_not_give_seven_percent(self):
         pooled = self.record["placed"]["pooled_pct"]
-        self.assertAlmostEqual(pooled, 100 * 2463 / 35432, places=4)
+        self.assertAlmostEqual(pooled, 100 * 2567 / 37043, places=4)
         # 2026-11-25 (Desi): the old pin was `assertLess(pooled, 6.5)` and it was true at 31 rows
         # (6.43%). At 34 placed rows the pool is 6.79%, inside a quarter point of the printed 7.0%
         # — so the claim the sheet makes is not "7.0 is the wrong number", it is "7.0 is a pool of
@@ -412,15 +415,21 @@ class TheOpenSetIsData(unittest.TestCase):
             self.assertIn(m["read_status"], allowed, m["row"])
             self.assertTrue(m["why"].strip(), m["row"])
             self.assertEqual(m["N"], self.rows[m["row"]]["n_isolates"])
+        # 2026-12-10 (Desi): this pinned ["2"] — "only China 1,611 is refused by its source". The founder
+        # supplied the page (§5v), so the row is placed and the list is empty. The pin is inverted rather
+        # than deleted: a row refused by its source is a fact this record should notice arriving, not a
+        # state it should quietly keep naming.
         unreadable = [m["row"] for m in self.unplaced["members"] if m["read_status"] == "unreadable from here"]
-        self.assertEqual(unreadable, ["2"], "only China 1,611 is refused by its source")
+        self.assertEqual(unreadable, [], "no row is refused by its source any more")
         derived = {}
         for m in self.unplaced["members"]:
             derived[m["read_status"]] = derived.get(m["read_status"], 0) + 1
         self.assertEqual(self.unplaced["read_status_counts"], derived)
 
     def test_the_read_order_is_the_one_the_working_names(self):
-        self.assertEqual(self.unplaced["rows"], ["2", "9", "10"])
+        # 2026-12-10 (Desi): row 2 placed (§5v) on the page the founder supplied, so the read order is
+        # the two exempt rows and there is no unreadable row left in it.
+        self.assertEqual(self.unplaced["rows"], ["9", "10"])
         self.assertEqual([m["read_order"] for m in self.unplaced["members"]],
                          list(range(1, len(self.unplaced["rows"]) + 1)))
         harmonisation = (ROOT / "research" / "mcr-colistin-harmonisation.md").read_text()
