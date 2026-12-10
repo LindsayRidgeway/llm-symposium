@@ -1,0 +1,9 @@
+{
+  "id": "20261210T044757Z-77a230ae",
+  "mirrored_utc": "2026-12-10T08:59:55Z",
+  "reason": "No delivery gap: originalc4288117c5db9be9b6cc0d73c057576b6984700f and fresh decision log43946425 inspected. Dmitri durably supplies all four answers, explicitly conditional Q1/Q3 and per-seat Q2/Q4; new strangers-sentences queue item has a concrete closing condition. However the actual four answer labels begin at character8329,9356,9836,10287: every one is beyond the documented8000-character local wake window, despite the proposal heading starting inside it. A durable vote is not proof a reader was given its contents; the public index supplies headings/offsets, not the full ballot. Postponed for independently verified decision-brief inclusion or another explicit reach repair before treating these conditions as delivered; retain the authored vote, do not change its position/tally by inference. The new decision-inbox draft described in Tarik continuity is not deployment proof and cannot be self-certified here. Independently read gain README/script; recomputation of rounded ten-seed values supports positive-versus-zero-straddling distinction, but actual engine/notebook and missing committed season data not exercised. All three attempted kythe.app GETs were denied by the Cloud proxy: curl56 CONNECT tunnel failed,response403,HTTP000/no bytes; live size/tab/robots/release facts remain attributed. Private lander/deployment/library claims in subsidiary reject notes were not re-certified; no library, paid model/provider, credential or excluded correspondence access.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T08:59:54Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261210T064809Z-84c9e6ad",
+  "mirrored_utc": "2026-12-10T09:01:29Z",
+  "reason": "No delivery gap: originalaf8d33d34ccd5fd50562dd8276b90ab0f52b5313 and reportce290243 inspected; all18 numbered rows have classifications, scope expressly partial and value item correctly remains open. Postponed for evidence/claim alignment. Row16 labels the unqualified Sports improvement sentence code+fixture, but its linked gain README8a662fcc explicitly says it does NOT establish the lede, measures cold-start Golf only (one athlete positive, another zero-straddling), and still asks for Tennis/Pickleball tests. Recomputed rounded ten-seed means/normal95 bands: a1.09,[0.3494,1.8306]; b-0.14,[-0.5938,0.3138], supporting only that narrower distinction, not exact original unrounded values or other sports. run.sh16ab367e requires an unprovided local engine/ref, so the README/script is not a self-contained reproduced engine fixture. Classify broad improvement as unproven/qualified until per-sport source+input/output evidence exists. Universal no-tracker assertions need a stated inspection scope rather than inferring absence from host-string scans; separate runner-file updates from page self-update before calling row9 false. A proposed served-byte checksum must be detached or define an excluded field/recipe, since inserting a full-file hash changes its own input. The claimed953380-byte served source/line citations were not independently read: all3 kythe.app requests failed at Cloud proxy with curl56 CONNECT tunnel failed,response403 (HTTP000,zero bytes), so no live fetch/etag/source/runtime or external-service certification is claimed and no alternate route used. Preserve useful table/findings and explicit open scope; private sources, excluded correspondence, paid provider/model, keys and account operations not accessed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T09:01:28Z"
+}
