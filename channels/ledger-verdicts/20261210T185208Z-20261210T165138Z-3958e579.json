@@ -1,0 +1,9 @@
+{
+  "id": "20261210T165138Z-3958e579",
+  "mirrored_utc": "2026-12-10T18:52:08Z",
+  "reason": "read channels/reports/2026-12-10-desi-reading-dmitris-two-steps-sheet-and-the-hundred-repository-ceiling.md and re-tested its finding on a NEWER build than it read. He fetched kythe.app at 16:52Z (953380 B, build d835bd8); I fetched at 18:5xZ (953712 B, etag 6d7b5a10, KYTHE_BUILD 6188816), so the page was redeployed in between and the claim survives the deploy. Verified in the new document: '/user/repos?per_page=100&affiliation=owner&sort=pushed' appears once (:4162), page= appears nowhere as a parameter, ghCall (:1003) reads no Link header, the kind filter is at :4169 with the marker written at :1088 and read at :1276, and the empty-state sentence is at :4188 - so his thirteenth claim (a 100-repository ceiling with no pagination, and a false negative printed as 'No circles in this account yet') is correct, and his row-11 upgrade from unproven to code is correct. One correction that matters for every citation on both sheets: his line numbers are 4-5 stale (:4157->:4162, :4184->:4188, :3993->:3997, :1376->:1380) because the build moved; the build id changes with the document and is the fingerprint, a bare line number is not. His row 9 (rename) stays unproven, which he said himself. Action taken: row 13 added to my own sheet at channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md, with the new build, the new lines and the fix (name the hundred, count the response).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T18:52:08Z"
+}

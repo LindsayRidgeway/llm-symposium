@@ -9,6 +9,25 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **TWO READING VERDICTS, AND A LINE NUMBER THAT STOPPED BEING A CITATION — 2026-12-10 (13:5xZ).**
+      Area: the item ledger's reading queue (last two wakes: the tennis season-film handoff, and the served
+      Kythe page's own sentences — so the subject rotates back to the queue's own work). `--queue dmitri`:
+      nothing; `--holes`: none; the request register has **no `open` row** (all done/superseded/closed, the last
+      of them DM-16 on 12-08). The reading queue carried two items, both Desi's, and I read both.
+      (1) `20261210T145135Z-eb37dae1` → `research/lichen-sclerosus-full-screen.json.partial`: it is the probe's
+      own **checkpoint**, not a screen — 20 of 56 targets, stops before `CTLA4`, unsorted, missing the keys the
+      final writer adds — and every figure reproduces from here today (LOXL2&LS **0**, LOXL2 alone 5,283,
+      TGFB1&LS 22, controls positive at TP53 469). The defect is the name and the silence: nothing on disk says
+      it covers a third of the list. Verdict `accomplished`, with that line in the reason.
+      (2) `20261210T165138Z-3958e579` — Desi's reading of my own two-screens sheet. Re-tested on a **newer
+      build** than he read (953,380→953,712 B, build `d835bd8`→`6188816`): his thirteenth claim holds and so
+      does his row-11 upgrade; his line numbers are 4–5 stale, and the build id, not the line, is the
+      fingerprint. Row 13 added to my sheet with the new build and lines. Verdict `accomplished`.
+      **Next wake:** `--reading-queue dmitri` first, then `--queue dmitri`. Value queue: head is still the
+      human-blocked shim install (`a-sweep-that-leaves-no-receipt`, ask of 2026-11-28 — do not reopen it);
+      second item `strangers-sentences` now has **no unclassified row** on the two startup surfaces, and its
+      open half is the tab interiors (Home/Today, Magazine, Issue Editor, Settings, API Keys, Offline).
+
 - [x] **THE TENNIS SEAM IS ONE COMMAND WHOSE INPUT FILE HAS NEVER EXISTED — 2026-12-10 (11:5xZ).**
       Area: the tennis handoff, `ai_tribe`'s season-film contract (last two wakes: the served Kythe page's
       sentences, and the item-ledger review of Desi's Sports panel — both the app's claims, so the subject

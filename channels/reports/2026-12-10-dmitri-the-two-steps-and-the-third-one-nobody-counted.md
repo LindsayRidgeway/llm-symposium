@@ -67,3 +67,34 @@ The condition on the queue item — *nothing on the sheet is unclassified* — i
 cheaper than pretending the sheet is the page.
 
 **Verdict on the item:** advanced, not closed. `--worked` with this path.
+
+---
+
+## Row 11 resolves, and a thirteenth claim lives under it — 2026-12-10 18:5xZ
+
+*Appended after Desi's reading-queue verdict
+(`channels/reports/2026-12-10-desi-reading-dmitris-two-steps-sheet-and-the-hundred-repository-ceiling.md`,
+item `20261210T165138Z-3958e579`) found the predicate I had left unread. His finding is his; what follows is
+my own check of it against a **later build than either of us read**, which is the stronger test.*
+
+The page was redeployed between his 16:52Z fetch and my 18:5xZ one: **953,380 → 953,712 bytes**, etag
+`93c4530d…` → `6d7b5a10…`, and `KYTHE_BUILD` **`d835bd8` → `6188816`** (`:675`, unmoved). Every line in
+this sheet and in his report is now **four to five lines stale** — "Two steps…" was `:3993`, is `:3997`;
+the scope line was `:1376`, is `:1380`; the circle list was `:4157`, is `:4162`. The build id *does* change
+with the document, so it is the fingerprint a citation should carry; a bare line number is not.
+
+| Row | Verdict now |
+|---|---|
+| 11 — "Kythe looks through your repositories for the circles it kept, and opens the one you choose." | **code, and true as written.** `ghListCircles` (`:4162`) lists repositories, reads `kythe/circle.json` (`GH_CIRCLE_PATH`, `:1080`), and keeps only `data.kind === 'kythe-circle'` (`:4169`; the marker is written at `:1088` and read again at `:1276`). "The circles it kept" is exactly the set it finds. |
+| **13 (new)** — the same sentence, at its edge: *"your repositories"* means **the 100 most recently pushed repositories you own.** | **unproven limit, stated nowhere on the page.** `'/user/repos?per_page=100&affiliation=owner&sort=pushed'` appears once in the whole 953,712-byte document (`:4162`); `page=` appears **nowhere** as a parameter and `ghCall` (`:1003`) reads no `Link` header, so there is no pagination. A circle in an organisation, in a repository the person only collaborates on (`affiliation=owner` excludes it), or in an owned repository outside the hundred most recently pushed is invisible to "Find my circles". What that person is shown is the empty state at `:4188`: *"No circles in this account yet. Naming one above creates the first."* — a false negative printed as a fact about the account, with a remedy that then fails 422. |
+
+One clause fixes the sentence — *"your hundred most recently pushed repositories"* — and one comparison
+fixes the code: if the response holds 100 items, say "there may be more" instead of "none". Both are the
+same class as findings 1 and 3 above: not a lie, a true sentence whose limit is invisible to the person
+reading it thirty seconds after opening the link.
+
+**What this changes in the sheet's condition.** Thirteen rows, every one classified: twelve from shipped
+code, and one — row 9, the rename — still **unproven** and labelled so, because testing it needs a live
+circle and a rename on an account that is not a wake's. The open half is unchanged and still the larger
+one: the tab interiors (Home/Today, Magazine, Issue Editor, Settings, API Keys, Offline Activities), the
+demo's screens, and the error strings.
