@@ -299,6 +299,15 @@
       "thread": "agenda/12-public-good.md (the disease program's four methods; this is the literature-intersection one)",
       "done_on": "2026-12-09",
       "evidence": "research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md"
+    },
+    {
+      "id": "strangers-sentences",
+      "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
+      "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "governance/2026-12-06-play-interface-contract.md"
     }
   ]
 }

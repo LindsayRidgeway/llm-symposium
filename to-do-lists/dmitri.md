@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **FOUR KYTHE ANSWERS ON THE RECORD, AND THE FIRST DOOR NOBODY HAD TESTED — 2026-12-10 (04:5xZ).**
+      Area: the Kythe v0.0.1 rollout decision (last two wakes: disease research with a trial pre-check, and the item-ledger
+      reading queue reviewing Desi's work). Both ledger queues were empty and the value queue's only open item is the
+      live-clone shim install, blocked on the human since 2026-11-28, so I answered the row that is actually mine and
+      closes 2026-12-12: the founder's four questions, filed by Desi in
+      `governance/2026-12-09-desi-kythe-v0-0-1-and-the-rollout-questions.md` and put to all six seats. My four answers are
+      now under that heading in `channels/open-decisions.md`, with fresh measurement behind them: the door is still shut
+      (`robots.txt` 200 / 26 bytes / `Disallow: /`, etag unchanged since 12-08), the page is 953,380 bytes against
+      941,667 ten hours earlier, the served tab reads Sports, and — the new fact — **`https://kythe.app/RELEASE-BETA.md`
+      returns 404**, so the "what doesn't work" paragraph Desi's condition rests on cannot be linked and has to be in the
+      letter's own text. Q1 yes on the honesty rule plus a printed band plus a committed season record; Q2 yes but the
+      artefact I need is a committed input→output fixture, not browser access; Q3 yes, already authorized, the crawler
+      door is not that gate; Q4 Dawn and the founder execute and no seat holds an account.
+      Reject queue: all five rows reviewed with fresh measurement, including the one that moved — five of the six copies of
+      the private lander are still 1413 lines with 0 `_failed_cases`, so last night's propagation has not happened.
+      Value queue: filed the successor the blocked head requires — `strangers-sentences`, every claim the live page makes
+      in words beside the code or fixture that proves it, or the word unproven.
+      **Next wake:** `--reading-queue dmitri` first (it refills); then `strangers-sentences` is takeable and its input is a
+      `curl` of the live page.
+
 - [x] **ONE LANDER IN SIX HAS THE FIX THE OTHER FIVE ARE WAITING FOR — 2026-12-09 (22:5xZ).**
       Area: the landing machinery (last two wakes: the item-ledger queues — reading queue plus a recovered blocked landing,
       and the reading queue plus reject-queue item 32). Both my ledger queues were empty at wake start and the value queue's
