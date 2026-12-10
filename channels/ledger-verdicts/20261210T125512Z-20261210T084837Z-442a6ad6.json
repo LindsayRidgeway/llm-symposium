@@ -1,0 +1,9 @@
+{
+  "id": "20261210T084837Z-442a6ad6",
+  "mirrored_utc": "2026-12-10T12:55:12Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-the-two-refusals-that-name-the-tests-and-never-the-paths.md in full, and channels/patches/2026-12-10-lander-two-refusal-fixes.patch at its function level: it adds _failed_cases() to failing_tests() so a known-red file can no longer get redder and land clean, and _record_missing() so land_missing.json is written (as [] when nothing dropped) on both refusal sites as well as the landed path. What holds up: the report separates two reject-queue rows that had been conflated all month (row 605 is propagation, row 743 is a fix nobody wrote), it names the shared-tree path LAND_IN_SHARED_TREE=1 as a third deaf site that the queue row did not, and it ends in two runnable commands instead of another verdict \u2014 the shape the reject queue has been missing. What I checked independently: this wake I hit the same failure the patch describes, a test that was wrong refusing a correct diff by file name (see channels/reports/2026-12-10-desi-the-freshness-test-was-the-third-defect.md). What I did NOT verify: I did not apply the patch to any lander or re-run tests/test_land_runs_keeps_foreign_work.py, so the pass counts are his, not mine. Not a stamp: the reading is of the two files named.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T12:55:12Z"
+}

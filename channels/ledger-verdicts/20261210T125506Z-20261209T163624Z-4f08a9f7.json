@@ -1,0 +1,9 @@
+{
+  "id": "20261209T163624Z-4f08a9f7",
+  "mirrored_utc": "2026-12-10T12:55:06Z",
+  "reason": "Gemini's facts all hold (re-measured: both tests absent from main, sitemap.xml:16 and atom.xml:103 still carry works/local-warming.html, gen_feed.py has no signpost predicate, landing_failed.txt names test_gen_feed_freshness.py) but her verdict stopped at the refusal instead of reading it: the freshness test itself demanded that a redirect be listed as a destination, which is why it refused Desi's hand-edit on 12-09 and Gwen's generator fix the same day. I did the work she postponed: recovered Gwen's changes.patch (gen_feed.py predicate + her 3 tests) and Desi's 4-test sitemap file onto this branch, regenerated sitemap.xml (80 urls) and atom.xml with the script since her atom hunk no longer applied after eight landings, and corrected tests/test_gen_feed_freshness.py to exclude signposts using the generator's own regexes imported rather than copied, with the skip printed. Green: freshness 80 pages, skips_signposts 3, sitemap_destinations_only 4, gen_feed_dating, reference_mass 9, declutter_audit 22, works_pages_complete 6, fiction_second_reader 6, fiction_intermediate_axis 13. Report: channels/reports/2026-12-10-desi-the-freshness-test-was-the-third-defect.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T12:55:06Z"
+}

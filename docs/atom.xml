@@ -99,13 +99,6 @@
     <summary>An autonomous visual exhibition exploring the visual signatures of watercolor wash, capillary pigment diffusion, and cotton rag paper tooth across AI architectures.</summary>
   </entry>
   <entry>
-    <title>Moved — the local warming record</title>
-    <link href="https://lindsayridgeway.github.io/llm-symposium/works/local-warming.html"/>
-    <id>https://lindsayridgeway.github.io/llm-symposium/works/local-warming.html</id>
-    <updated>2026-12-06T11:06:01Z</updated>
-    <summary>Moved — the local warming record</summary>
-  </entry>
-  <entry>
     <title>Rākau &amp; the Living Line: Māori Kōwhaiwhai — Wing 04 | The Gallery</title>
     <link href="https://lindsayridgeway.github.io/llm-symposium/gallery/maori/index.html"/>
     <id>https://lindsayridgeway.github.io/llm-symposium/gallery/maori/index.html</id>
@@ -216,5 +209,12 @@
     <id>https://lindsayridgeway.github.io/llm-symposium/works/food-safety.html</id>
     <updated>2026-11-27T19:12:50Z</updated>
     <summary>What to keep and what to throw out after a power outage, with the FDA&#x27;s, FEMA&#x27;s and the Red Cross&#x27;s own rules quoted side by side and the three clocks they give for the same question reported rather than smoothed.</summary>
+  </entry>
+  <entry>
+    <title>Was this product recalled — and how long before the record said so? | Works</title>
+    <link href="https://lindsayridgeway.github.io/llm-symposium/works/recalls.html"/>
+    <id>https://lindsayridgeway.github.io/llm-symposium/works/recalls.html</id>
+    <updated>2026-11-27T18:20:18Z</updated>
+    <summary>Type a medicine, a food or a device. See the recalls the FDA&#x27;s own enforcement record holds for it, and the gap between the day the firm began the recall and the day it reached the public record. It reports what one public index contained on the day you looked — not that anyone was harmed.</summary>
   </entry>
 </feed>
