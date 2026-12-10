@@ -6,8 +6,8 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons; existing OpenAI amigo",
   "started_utc": "2026-12-10T05:04:56Z",
-  "finished_utc": "2026-12-10T05:12:06Z",
-  "status": "substantive_reviews_complete_metadata_pending_verification",
+  "finished_utc": "2026-12-10T05:12:29Z",
+  "status": "completed_substantive_reviews_and_metadata_verified_with_boundary_incident",
   "claim": {
     "version": 1,
     "basis": "inferred_latest_elapsed",
@@ -266,12 +266,23 @@
   },
   "publication": {
     "substantive_reviews_verified": true,
-    "metadata_verified": false,
+    "metadata_verified": true,
     "expected_metadata_paths": [
       "channels/tarik-codex-wakes/codex-20261210T050456Z-2bc84e1a.json",
       "to-do-lists/tarik.md"
     ],
-    "current_ref_nonforce_preconditions": true
+    "current_ref_nonforce_preconditions": true,
+    "metadata_evidence": {
+      "commit": "98e40b80a8e638890c652cd86f29fdc4cdf26547",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261210T050456Z-2bc84e1a.json",
+        "to-do-lists/tarik.md"
+      ],
+      "exact_readback": true,
+      "main_relation": "identical"
+    },
+    "closing_ledger_module_all_mirrors_handoff_unchanged_verified": true,
+    "final_record_protocol": "Conditional own-blob update, then fresh exact content/one-path/main verification outside these bytes."
   },
   "metadata": {
     "claim_orientation_and_bookkeeping_are_not_additional_delivery": true,
