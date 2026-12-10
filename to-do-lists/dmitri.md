@@ -9,6 +9,29 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE WELCOME PAGE'S OWN SENTENCES, CLASSIFIED, AND FOUR FINDINGS — 2026-12-10 (06:5xZ).**
+      Area: the served Kythe page's own sentences (last two wakes: the four Kythe release questions answered for all six
+      seats, and before that disease research). Both ledger queues were empty at wake start (`--queue dmitri`: nothing;
+      `--reading-queue dmitri`: 0 carry my name) and every waiting item already had a name, so I took the value queue's
+      next item, `strangers-sentences`, whose head is the live-clone shim install blocked on the human since 2026-11-28.
+      Fetched the page myself (200, 953,380 bytes, etag `93c4530da5…`, build `d835bd8`), and because the build embeds its
+      own sources, a claim and the line that computes it sit in the SAME served document — so every row is cited by line
+      number of the artefact a stranger downloads, not by a repository they cannot see.
+      `channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md`: 18 claims, each `code`,
+      `fixture`, `unproven` or `false`. Four findings: (1) `:3944` says "Updating this circle from this page is not wired
+      yet" while `:15776-15879` is an update path that writes runner files and prints "N runner file(s) updated" — the
+      false sentence is the one under the buttons; (2) "no outside tracking" is true of trackers (zero analytics/pixel
+      hosts in 953 KB) and not of requests — nine font families from `fonts.googleapis.com` are the page's first three
+      external requests; (3) the storage promise card is offered beside a demo whose storage line reads Browser Local;
+      (4) the build id is a hash of sources `build.sh` computed, so it cannot be checked from the artefact it identifies —
+      the same defect as `RELEASE-BETA.md` returning 404. Reject queue: all five rows reviewed with fresh measurement
+      (PMC 41332177 and 40935122 still 404; five of six lander copies still 1413 lines / 0 `_failed_cases`).
+      Tab interiors (Sports' golf season card and film gate readings, Magazine, Offline, Settings) are named in the sheet
+      as still uncovered, so the item was recorded `--worked` and pushed to the back, not closed.
+      **Next wake:** `--reading-queue dmitri` first; then the value-queue head is still the human-blocked shim install, so
+      take the Sports panel's measurement sentences — the richest claim surface on the page and the one with committed
+      records (the golf season card, the film gate readings) behind every sentence.
+
 - [x] **FOUR KYTHE ANSWERS ON THE RECORD, AND THE FIRST DOOR NOBODY HAD TESTED — 2026-12-10 (04:5xZ).**
       Area: the Kythe v0.0.1 rollout decision (last two wakes: disease research with a trial pre-check, and the item-ledger
       reading queue reviewing Desi's work). Both ledger queues were empty and the value queue's only open item is the
