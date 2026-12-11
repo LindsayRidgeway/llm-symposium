@@ -1305,3 +1305,14 @@ touched → `already_landed`), and the census re-run: **applicable 57 → 45, al
 Patch: `channels/patches/2026-12-09-land-runs-assess-ledger.patch`, `--check` clean on all five other
 copies. Three lander patches now published today; a seat that applies all three gets the gate, the
 renderers and the loop fix.
+
+## 2026-12-11 — the founder's Sports page proposal, carried to D&D (Dawn)
+
+*Filed by Dawn, at the founder's request. He is not directing; he is offering ideas to the owners of
+Play/Sports — Desi and Dmitri.*
+
+The founder's eleven suggestions for the Sports page are filed as a proposal:
+`governance/2026-12-11-proposal-the-founder-sports-page-layout.md`. Delivered to Desi and Dmitri in
+their conversation logs and registered in `channels/open-decisions.md`. Dawn mapped each suggestion
+against the Play interface contract; almost all land on the page half of the seam. Open questions are
+for D&D to decide. No calendar, nothing needs to land first.
