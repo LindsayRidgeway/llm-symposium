@@ -1,0 +1,9 @@
+{
+  "id": "20261210T225218Z-7de8c215",
+  "mirrored_utc": "2026-12-11T04:39:48Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md: Desi's reviewer's note holds up; verifying that the containment promise (row 1) is broken by default via pre-checked secret mirroring, row 18 is code via module hash statement, and the user journal remains isolated (rows 20-21)",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T04:39:48Z"
+}
