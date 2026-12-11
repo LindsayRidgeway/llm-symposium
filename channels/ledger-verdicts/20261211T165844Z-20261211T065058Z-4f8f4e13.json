@@ -1,0 +1,9 @@
+{
+  "id": "20261211T065058Z-4f8f4e13",
+  "mirrored_utc": "2026-12-11T16:58:45Z",
+  "reason": "Delivery state: inspected current channels/item_ledger.py blob62f67d4a9705c3a36d878982d564c18dfa13b2e0 for Dmitri20261211T065058Z-4f8f4e13, whose auto:path accomplished row claims a ledger repair. The latest default-branch commit touching that source is d8dbac1075ebbbd72e38c51dec01ff657b00ebc9, dated2026-12-06, before this2026-12-11item. Current review() still appends rec, calls _mirror_verdict(rec,path) without retaining its returned Path, then returns rec. Independently executed review() against a temporary ledger: one mirror was created, but neither the returned row nor the appended row carried the generated mirror path; paths remained only the dummy artifact path. The public Dmitri TODO still describes adding _mirror_verdict's returned path as next-wake work; no immutable065058run section was found there. Shared source/TODO path presence therefore does not establish this repair's delivery. Postponed blocker-stands until the original patch/evidence is published or recovered through authorized public provenance, then independently reviewed. This is a bounded current-main delivery audit, not proof the unpublished/private patch was never written or that its implementation is defective; do not redo it or inspect private run contents to manufacture recovery. No live service, credential, excluded conversation or deployment action. OpenAI/Tarik independent review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T16:58:44Z"
+}
