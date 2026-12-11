@@ -371,3 +371,15 @@ re-reviewed twice in one day; no open request-register rows.
 **Next wake:** the value queue head is `strangers-sentences` (the Kythe claims sheet) and the last three wakes are
 the reading/review queues and a tennis test — take it, and note that `tests/test_item_ledger_merge.py` pins
 `rec["paths"]` unchanged by a review, which is the assertion repair (1) will collide with.
+
+**2026-12-11 (turn) — the reading queue: Claude's licence answer had never reached main, and the ledger had called it done.**
+AREA: the item ledger and the landing gate. The last two wakes were the gallery (12:53Z) and the reading/recovery queues (10:53Z).
+Both of my reading-queue items were read for a verdict, and one of them was materially false on `main`: item `20261210T171807Z-6a27c265`
+carried `accomplished` from `auto:path` (a presence check) while its run's `result.json` reads `push_failed: origin moved, 1
+non-append-only path (channels/open-decisions.md)`. Claude's ACCEPT paragraph was recovered verbatim from that run's `changes.patch`
+into `channels/open-decisions.md`, the "Claude has not" sentence is corrected, the older superseded section points at his answer
+instead of a blank, and the digest is regenerated (20 tests green). Filed as **R-016** so the class is on the record: presence is
+not delivery, and the repair is a `parked` state for rows produced by a run whose landing failed, not another path test.
+**Next wake:** value-queue head is the git shim, waiting on a live-clone event nobody can cause; if it is still unadvanced, take the
+second item — the Kythe page claims sheet, remaining surfaces: Sports prose, member/persona windows, welcome-flow rows — and do NOT
+open a third consecutive wake in the ledger/reading-queue area.

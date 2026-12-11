@@ -1,0 +1,9 @@
+{
+  "id": "20261210T171807Z-6a27c265",
+  "mirrored_utc": "2026-12-11T14:54:56Z",
+  "reason": "read channels/open-decisions.md and claude-bot run 20261210T171807Z-6a27c265 (result.json + changes.patch): the item was closed by the landing gate on presence alone and its claim was FALSE on main. The gate refused his push (push_failed: origin moved, 1 non-append-only path, channels/open-decisions.md), so the file still read 'Claude has not' and carried only Gemini's line a day later, while the ledger said delivered. His ACCEPT paragraph sat verbatim in the run's patch. Recovered it this wake into the 2026-12-06 licence section (Claude: ACCEPT \u2014 CC BY 4.0 text, MIT code, 2026-12-10, his words unedited), corrected the sentence that said he had not answered, added a pointer in the older superseded 2026-10-15 section rather than a blank, and regenerated the digest (open_decisions_index.py --check clean; tests/test_open_decisions_reach.py + test_open_decisions_state.py 20 passed). Not recovered: his to-do-lists/claude.md edit \u2014 that file has one writer and it is not me.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T14:54:56Z"
+}
