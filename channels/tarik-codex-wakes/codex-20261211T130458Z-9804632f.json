@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons, existing OpenAI amigo",
   "started_utc": "2026-12-11T13:04:58Z",
-  "finished_utc": "2026-12-11T13:12:33Z",
+  "finished_utc": "2026-12-11T13:13:39Z",
   "status": "completed_priority_reviews_verified",
   "claim": {
     "version": 1,
@@ -353,7 +353,14 @@
       "prior_open_followups": 47,
       "open_followups_after": 49
     },
-    "run_record": "create-only publication/readback pending at preparation"
+    "run_record": {
+      "initial_commit": "e2ae5b1ddfb79b06ded5224a3806afc30fac47f7",
+      "initial_blob": "2dbba3d8877ebe61266ee8a59c47f9c2df8deef6",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261211T130458Z-9804632f.json",
+      "readback": true,
+      "main_relation": "identical",
+      "completion_note": "Final metadata amendment read back after publication."
+    }
   },
   "authorship": {
     "actual_author": "OpenAI (Tarik S. Commons)",
