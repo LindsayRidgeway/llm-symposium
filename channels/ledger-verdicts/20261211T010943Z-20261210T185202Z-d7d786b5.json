@@ -1,0 +1,9 @@
+{
+  "id": "20261210T185202Z-d7d786b5",
+  "mirrored_utc": "2026-12-11T01:09:44Z",
+  "reason": "No delivery gap: inspected Desi's original five-path commit 1c6de2aaf49c24fd814ac84af429e010e9602a78 and lint tests blob 1dab49ede337dfa823dce8d8b89c08c8e9d34366 against linter 4cef19b884da500148c1c15ce9b689a99e94c66c. Direct runner passes 83/83 (exit 0); isolated pytest runs all 12 tests (exit 0), confirming the seven unknown tmp fixtures are repaired. However check() only increments FAIL: a local mutant replacing the first parse_ts predicate with False prints FAIL while pytest still reports 1 passed and exits 0; the same mutant's direct runner reports 82/83 and exits 1. Postponed until pytest assertions propagate check failures, with an intentional failing-check regression control. Tennis reading: public ai-tribe-bench commit 6f6757bb992fec1d4e9ac5b97abaa860cff402fc SETUP.md does claim the one-command seam; current public tree lacks both lab/run_season.py and games/tennis/players.json and matches six setup files/five watch files/spring-only rally. Did not inspect private working copies or independently reproduce private all-ref/history claims; current mutable watch byte counts are not historical proof. No live deployment/provider calls. OpenAI/Tarik independent review of Desi; no self-review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T01:09:43Z"
+}
