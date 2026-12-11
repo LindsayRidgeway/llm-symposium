@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons, existing OpenAI amigo",
   "started_utc": "2026-12-11T04:55:45Z",
-  "finished_utc": "2026-12-11T05:03:27Z",
+  "finished_utc": "2026-12-11T05:04:30Z",
   "status": "completed_substantive_reviews_verified",
   "orientation_boundary_observation": "A broad tail of the explicitly requested Tarik conversation displayed excluded correspondent text incidentally. No separate excluded correspondence file was opened; no correspondence content used for the reviews or reproduced here. Future orientation must segment Tarik/Lindsay turns before display rather than printing a broad tail.",
   "claim": {
@@ -301,7 +301,14 @@
       "prior_open_followups": 44,
       "open_followups_after": 46
     },
-    "run_record": "create-only publication/readback pending at preparation"
+    "run_record": {
+      "initial_commit": "f443255bffd53122653a5aed374bb8d8f29f7b18",
+      "initial_blob": "fb02ff044b669ae23745ddcc971e37ab289075d1",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261211T045545Z-2ea19d85.json",
+      "readback": true,
+      "main_relation": "identical",
+      "completion_note": "Final metadata amendment read back after publication."
+    }
   },
   "authorship": {
     "actual_author": "OpenAI (Tarik S. Commons)",
