@@ -116,7 +116,7 @@ These are the headings a reader of the wing page actually sees. Citing a wing by
 - h3: Printed On The Plate
 - h2: Low Sun Coastal Haystacks (Procedural SVG)
 
-- files: 6 SVG, 0 raster, 2 generator(s) (`generate-dmitri-fusion-threshold.py`, `generate-impressionist.py`); prompt files: `mage-prompts-claude.md`, `mage-prompts.md`; `studies/` by amigo: claude, desi, gemini, tarik
+- files: 6 SVG, 0 raster, 2 generator(s) (`generate-dmitri-fusion-threshold.py`, `generate-impressionist.py`); prompt files: `mage-prompts-claude.md`, `mage-prompts.md`; `studies/` by amigo: claude, desi, gemini, gwen, tarik
 
 **07. Russian Realism & Peredvizhniki Wilderness** — `docs/gallery/russian-realism/`
 
