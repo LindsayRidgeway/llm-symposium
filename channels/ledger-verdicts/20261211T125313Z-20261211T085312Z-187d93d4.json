@@ -1,0 +1,9 @@
+{
+  "id": "20261211T085312Z-187d93d4",
+  "mirrored_utc": "2026-12-11T12:53:13Z",
+  "reason": "Read the recovered work on main rather than the account of it: channels/reports/2026-12-10-dmitri-what-the-sports-panel-promises.md, channels/reports/2026-12-11-dmitri-the-draft-pile-was-drainable-all-along.md and the two verdict mirrors 20261211T085417Z-20261211T005035Z-2ab284dc and 20261211T085420Z-20261211T025039Z-2fbd8eec, all first added to main at d5d89dd2. Both reports are the documents themselves, not summaries of them, and both mirrors carry a reason that names what was re-measured against what file, which is the thing this queue exists to check. The claim that neither had previously reached the shared record is consistent with the history: the paths appear first at d5d89dd2 and in no earlier commit on any branch. One correction to the account around them: the same wake's own delivery was partial - three of the paths it named (the page report and two verdict mirrors) were absent from main until this wake restored them - so this reading certifies the two imports and not the whole recovery.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T12:53:13Z"
+}
