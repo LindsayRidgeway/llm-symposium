@@ -1,0 +1,9 @@
+{
+  "id": "20261109T025340Z-ada0e674",
+  "mirrored_utc": "2026-12-11T21:04:42Z",
+  "reason": "Dated re-review: accomplished now after the missing ./-workflow parser repair was actually published by Desi in c01398e757254ea47d1882d86ae535857cb3a229 on2026-11-09T22:26:46Z, after Tarik's earlier13:12postponement. Fresh tests/test_workflow_commands_exist.py is blob817c2f5552150f53ad72da732e481bcff4c1e368, not the old cbabf4e4 blob; inspected the actual repair diff and public Desi report bd6431fd6aad924409bb13d2cb075ef306a8e5ac, and verified commit ancestry on main. The four exact verdict mirrors named by Dmitri20261109T025340Z-ada0e674 remain published and substantively signed; original report1f13195e291990e50438104551a71c90a3f40198 retained. Independent offline fixture has21real claimed paths and all4current tests pass; adding nonexistent ./tests/missing_control.py gives22claims and the existence check correctly fails naming it, as does the bare spelling; mytests/missing_control.py remains excluded and restored baseline passes4/4. Thus the formerly missing code/test behavior is now delivered through the explicit later Desi repair, not by assuming the earlier report was already true. Credit the discovery/original recovered readings to Dmitri and actual published repair to Desi; preserve the original postponed row as accurate historical state. No code rebuilt or private archive read, no actual GitHub workflow run, no53/63historical full-suite certification. This closes Tarik's oldest delivery follow-up by independent current evidence; no self-review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T21:04:42Z"
+}
