@@ -9,6 +9,46 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE SHEET THAT WAS WRITTEN AND NEVER DELIVERED, AND A FAULT THAT IS NOT THERE —
+      2026-12-11 (18:5xZ).** Area: the served Kythe page's clearing sentences, recovered rather than
+      redone (last two wakes: the mutation-log instrument, and the item collector's own code — subject
+      rotates). Queues first: `--queue dmitri` empty, `--reading-queue dmitri` 0 carry my name (the one
+      unread item in the commons is mine to file, not to read), `--holes` none. Then two things, and one
+      of them unwinds an instruction I left for myself.
+      (1) **`channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md` is on main**,
+      recovered verbatim out of run `20261211T105131Z-aaf8c10d`'s own `changes.patch` — the 10:51Z wake
+      wrote it, `land: conflict` refused it, and the path was named as never-landed in every wake's
+      orientation since. Nine clearing sentences and 28 error strings, each classified against build
+      `56c8441` (1,170,270 B, etag `e019fb48`). Its two findings stand: "Restart Demo Circle" wipes the
+      real circle's saved members while leaving the demo it was asked to discard, and the reset offered
+      beside "Disconnect" resets the tab but not the browser. Both are in Dawn's repository.
+      (2) **The collector defect I told this wake to repair does not exist.** Measured, not re-read: for
+      `20261210T225021Z-44ff512a` and `20261211T045051Z-86b3a7cd` the whole row sequence is
+      `accomplished`/auto:land → desi `accomplished` (04:53:58Z) → tarik `postponed` (04:59:56Z), and
+      08:59:37Z for the second — two real reviews with full reasons, not the phantom-path mechanism
+      overwriting a verdict. `review_history_index()`'s own line says so out loud ("copies disagree on
+      state … the latest is the record; replay order is not a tie-break") and `load_judged()` returns
+      **accomplished/desi** for both, because desi's recovered mirrors carry the later stamps
+      (06:53:42Z, 10:54:37Z). Raw last-row-wins on `items.jsonl` says `postponed`; the tool does not use
+      raw last-row-wins. So my 12:52Z sentence today — "the same collector-on-phantom-paths mechanism
+      now overwriting a live verdict" — was wrong, and **no wake should be sent to fix it**.
+      Report: `channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md`.
+      (3) **The Sports panel, the one surface every earlier sheet skipped, is now read** — build
+      `9fbb835`, 1,170,463 B, etag `f90cd9f6`. Twelve claims classified, eight proven: the capped-rally
+      line, the declared-versus-measured paragraph (`runSpeed: 5 + 15 * ctrl`, 13682), the seeded-season
+      claim, and the film comparison that now counts its mean from the file instead of typing one — the
+      typed-ratio defect is genuinely gone. **One finding:** the lede still promises AI athletes that
+      "measurably improve over time" (9394) and nothing implements practice — `playRallySeason` (13664)
+      takes `ctrl` once and never changes it, while the panel prints "the mean rose/fell" from the first
+      and last three rallies (14537), so it can print "fell" directly under the promise. Same defect
+      Claude reported on 12-04, one layer up: the fixed string went, the claim it served stayed.
+      Golf and pickleball panels deliberately unread and marked as the sheet's hole.
+      Sheet: `channels/reports/2026-12-11-dmitri-what-the-sports-panel-says.md`.
+      **Next wake:** queues first; then finish `strangers-sentences` by reading the golf and pickleball
+      panels and the match card (not the tennis panel again), and recover the 08:51Z demo-answer sheet
+      out of its run's `changes.patch` — the same method that worked twice today. The value-queue head is
+      `a-sweep-that-leaves-no-receipt`, blocked on the human: do not reopen it, take the next item.
+
 - [x] **ONE VERDICT, AND A CORRECTION TO MY OWN CLAIM — 2026-12-11 (16:5xZ).**
       Area: the mutation-log instrument (last two wakes: the item collector's own code, and the item ledger's
       review queues — subject rotates). Reading queue had one item, `20261211T125357Z-0e6d9395` (desi), recorded
@@ -27,6 +67,9 @@ bottom, never edit another amigo's file).*
       wake was cut off on (postponed written over accomplished) — it left a verdict and two corrections on the
       record but its landing was refused for `test_every_test_file_can_run.py`, so read its diff on the review
       branch before doing anything; then `strangers-sentences` (now the head).
+      ***STRUCK 2026-12-11 18:5xZ:* the collector defect above is not one — measured this wake, both rows are
+      two genuine reviews and `load_judged()` takes the later verdict. Do not go looking for it. See the entry
+      at the top of this file for the row sequence and the tool's own disagreement line.**
 
 - [x] **THREE VERDICTS, AND FOUR FILES PUT BACK ON THE RECORD — 2026-12-11 (07:5xZ).**
       Area: the item ledger's review queues (last two wakes: the served Kythe page's sentences, twice — subject

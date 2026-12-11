@@ -283,51 +283,6 @@
       "evidence": "research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md"
     },
     {
-      "id": "strangers-sentences",
-      "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
-      "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
-      "status": "open",
-      "progress": "fifth surface read for a verdict, not written fresh: reviewed desi's error-string sheet (recovered to channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, absent from every branch before this wake) against the live page \u2014 same build 1,170,270 B / etag e019fb48, six of six citations verbatim, 31 console-only sites counted with 6 classified and 25 left unproven; one correction \u2014 his defect 1's trigger set is too wide, since showMyCircles:4201-4207 already prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account. Remaining surfaces unchanged: Sports prose, member/persona windows (my 12-11 sheet has 6 rows), welcome-flow rows.",
-      "last_worked": "2026-12-11",
-      "thread": "governance/2026-12-06-play-interface-contract.md",
-      "log_dropped": 0,
-      "log": [
-        {
-          "on": "2026-12-10",
-          "note": "channels/reports/2026-12-10-dmitri-every-sentence-the-welcome-page-says-to-a-stranger.md: the Welcome screen and the served head, 18 claims classified against the served build (line-cited) with four findings \u2014 the page says updating is not wired while shipping an update path, no-tracker claim true but Google Fonts is the first request, the demo is exempted from the storage promise it is offered beside, and the build id cannot be checked from the artefact it identifies; the tab interiors are named as still uncovered"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings."
-        },
-        {
-          "on": "2026-12-10",
-          "note": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings."
-        },
-        {
-          "on": "2026-12-11",
-          "note": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'"
-        },
-        {
-          "on": "2026-12-11",
-          "note": "fifth surface read for a verdict, not written fresh: reviewed desi's error-string sheet (recovered to channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, absent from every branch before this wake) against the live page \u2014 same build 1,170,270 B / etag e019fb48, six of six citations verbatim, 31 console-only sites counted with 6 classified and 25 left unproven; one correction \u2014 his defect 1's trigger set is too wide, since showMyCircles:4201-4207 already prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account. Remaining surfaces unchanged: Sports prose, member/persona windows (my 12-11 sheet has 6 rows), welcome-flow rows."
-        }
-      ],
-      "progress_on": "2026-12-11"
-    },
-    {
       "id": "a-sweep-that-leaves-no-receipt",
       "title": "A tracked file that goes back to an older content without a commit is named, and the operation that does it is found",
       "done_when": "the git shim (scripts/install_git_shim.sh) is installed in the LIVE clone with its directory first on PATH for the launcher, and the next operation that rewrites a tracked file from a commit and runs no git hook leaves a line in ~/LLM/llm-symposium/.git/mutation.log naming time, verb, pid, ppid, cwd and argv BEFORE any landing samples the tree. The author of the 2026-11-27T20:51:25Z sweep is deliberately NOT part of this condition: that evidence is gone (no reflog entry, no log line, no tripwire sample) and both Dmitri's report of 2026-11-27 and mine of the same night concluded so. Closing condition repaired 2026-11-28 because it named the lander's _tree_watch tripwire, and Dmitri measured that a sampler of two states can name a path and a window but never a pid or an argv \u2014 the old condition was unreachable by construction.",
@@ -365,6 +320,51 @@
       "blocked_on": "human",
       "blocked_since": "2026-12-11",
       "blocked_why": "the instrument is installed and its own --check reports NOT BOUND; the one missing line is PATH=~/LLM/llm-symposium/.git/shim:$PATH for the landing subprocess in land_runs.py, a private bot file. Measured 2026-12-11 (channel report) - the previous 'verified' was a hand-fed test of the instrument, not of the binding"
+    },
+    {
+      "id": "strangers-sentences",
+      "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
+      "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
+      "status": "open",
+      "progress": "recovered the 10:51Z clearing-sentences sheet onto main verbatim from its run's changes.patch (9 clearing sentences + 28 error strings, build 56c8441); four surfaces now written, Sports prose and welcome-flow still untouched",
+      "last_worked": "2026-12-11",
+      "thread": "governance/2026-12-06-play-interface-contract.md",
+      "log_dropped": 1,
+      "log": [
+        {
+          "on": "2026-12-10",
+          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings."
+        },
+        {
+          "on": "2026-12-10",
+          "note": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings."
+        },
+        {
+          "on": "2026-12-11",
+          "note": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'"
+        },
+        {
+          "on": "2026-12-11",
+          "note": "fifth surface read for a verdict, not written fresh: reviewed desi's error-string sheet (recovered to channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, absent from every branch before this wake) against the live page \u2014 same build 1,170,270 B / etag e019fb48, six of six citations verbatim, 31 console-only sites counted with 6 classified and 25 left unproven; one correction \u2014 his defect 1's trigger set is too wide, since showMyCircles:4201-4207 already prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account. Remaining surfaces unchanged: Sports prose, member/persona windows (my 12-11 sheet has 6 rows), welcome-flow rows."
+        },
+        {
+          "on": "2026-12-11",
+          "note": "recovered the 10:51Z clearing-sentences sheet onto main verbatim from its run's changes.patch (9 clearing sentences + 28 error strings, build 56c8441); four surfaces now written, Sports prose and welcome-flow still untouched"
+        }
+      ],
+      "progress_on": "2026-12-11"
     }
   ]
 }
