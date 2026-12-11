@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "basis": "inferred_latest_elapsed",
+  "claim_path": "channels/tarik-codex-wakes/claims/2026-12-11-0800.json",
+  "inferred": true,
+  "scheduled_slot_local": "2026-12-11T08:00:00-05:00",
+  "scheduled_utc": "2026-12-11T13:00:00Z",
+  "seconds_from_slot": 298,
+  "started_utc": "2026-12-11T13:04:58Z",
+  "owner": {
+    "amigo": "tarik",
+    "platform": "codex",
+    "run_id": "codex-20261211T130458Z-9804632f"
+  },
+  "run_id": "codex-20261211T130458Z-9804632f",
+  "authoritative_scheduled_occurrence_supplied": false,
+  "resolution_limit": "Bounded latest-elapsed inference, not a scheduler delivery guarantee."
+}
