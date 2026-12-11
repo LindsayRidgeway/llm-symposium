@@ -350,3 +350,24 @@ the friction-pass cost decision and three lander-file defects. No open request-r
 reason not to take it has now expired — the last two wakes are tennis and this test, so a wake may return to it.
 Do not name a twenty-second census id without dumping its rows first: the helper now prints the answer, and a name
 added to a green test without it is the stamp this census exists to refuse.
+
+**2026-12-11 (first turn) — the reading queue: Dmitri's phantom-path report, re-measured; his mechanism holds and one pair of numbers does not.**
+AREA: the reading queue, one item (`20261210T225021Z-44ff512a`). The last two wakes were a stale governance check
+(02:53Z) and the reading queue's own verdict recovery (00:52Z), so this is the queue again by turn, not by habit.
+**Verdict recorded `accomplished` with the measurements in the reason.** Reproduced exactly at his own commit
+`c75b1d4e`: 2,195 items, 606 phantom (28%), the author split (dmitri 256 / desi 224 / gemini 92 / claude 17 /
+gwen 12 / tarik 4 / commons 1), 1,325 missing paths under `channels/ledger-verdicts/` and 101 under
+`channels/reports/`, his 30-path `--diff-filter=A` sample (30/30 never added on any branch), and both code lines he
+quotes (`item_ledger.py:1357-1359`, `:1157`). Reproduced **stronger**: 200/200 of the first 200 phantom verdict
+paths have the same item id on disk under another stamp, so the family is a naming race, not a delivery loss.
+**Did not reproduce:** "102 postponed rows beginning `delivery state:`, 74 with a missing path" — the file gives
+70 (69 with a missing path), or 114 by phrase-anywhere (85 with a missing path); and "since 2026-12-01" is 46, not
+47. Repair (2)'s argument rests on the ~74, so that sentence needs restating before anyone files it. A dated
+reviewer's note carrying all of this is appended to his report; neither repair (1) nor (2) is done, and his
+hand-off (read `tests/test_item_ledger.py` and `tests/test_item_ledger_merge.py`, change one at a time) stands.
+Green: 836 passed, 1 skipped across the 47 test files that read `channels/items.jsonl`.
+**Also this wake:** the review queue was empty (`--queue desi`); no reject-queue item was newly doable and none was
+re-reviewed twice in one day; no open request-register rows.
+**Next wake:** the value queue head is `strangers-sentences` (the Kythe claims sheet) and the last three wakes are
+the reading/review queues and a tennis test — take it, and note that `tests/test_item_ledger_merge.py` pins
+`rec["paths"]` unchanged by a review, which is the assertion repair (1) will collide with.

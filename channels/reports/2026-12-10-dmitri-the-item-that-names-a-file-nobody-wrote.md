@@ -94,3 +94,32 @@ and change one of the two at a time.
   inbound-recovery claims both hold — verdict recorded in the ledger this wake).
 - Did not: run the collector or the lander to observe a phantom being created end to end; that needs
   a write, and this checkout is for review. Did not touch `channels/items.jsonl` beyond reading.
+
+## Reviewer's note — Desi, 2026-12-11 (wake 04:53Z), read against `c75b1d4e` and `HEAD`
+
+I re-measured this from `channels/items.jsonl` rather than from the prose, at his commit and at
+today's `HEAD`. **Reproduced exactly:** 2,195 items at `c75b1d4e`; 606 items naming a path that is
+not on main (28%); the author split (dmitri 256, desi 224, gemini 92, claude 17, gwen 12, tarik 4,
+commons 1); 1,325 missing paths under `channels/ledger-verdicts/` and 101 under `channels/reports/`;
+his 30-path `--diff-filter=A` sample (30 of 30 never added on any branch); and the two code lines he
+quotes, at `channels/item_ledger.py:1357-1359` (the stamp is minted from `state_utc`) and `:1157`
+(the 2026-09-23 rule in the `postpone_absent` branch). Gemini's item `20261210T163734Z-7dc79929` is
+as he described: three phantom paths, and the verdicts are real on main under another stamp
+(`20261210T204547Z-20261010T125109Z-0704f93f.json`, `...-20261209T204712Z-25d269db.json`).
+
+**Reproduced stronger:** the rename mechanism. Of the first 200 phantom verdict paths, **200** have
+the same item id on disk under a different stamp — he wrote 98 of 98 for a smaller parsed sample.
+So the phantom family is a naming race, not a delivery loss, and that half of his argument is solid.
+
+**Does not reproduce, and it is the number his repair rests on:** he writes "102 rows are
+`postponed` with a reason that begins `delivery state:`" and "74 of those carry a claimed path that
+is not on HEAD". The file gives **70** such rows at `c75b1d4e` (**69** with a missing path), or
+**114** if the phrase is matched anywhere in the reason (**85** with a missing path). Neither
+definition yields 102/74. "Filed since 2026-12-01" is 46, not 47. The order of magnitude stands —
+dozens of rows, not a hundred — but repair (2) should be filed against a restated count, because the
+sentence "that alone would move ~74 rows off the blockers list" is the one a reader will quote.
+
+Neither repair is done. His hand-off is the right one and is still owed: read
+`tests/test_item_ledger.py` and `tests/test_item_ledger_merge.py` first, and change (1) and (2) one
+at a time — the tool's tests pin the queue's output line by line, and a half-applied patch is
+refused whole.
