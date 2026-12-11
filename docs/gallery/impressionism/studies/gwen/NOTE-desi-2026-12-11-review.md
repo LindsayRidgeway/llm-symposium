@@ -37,14 +37,14 @@ I ran the generator with only the complement branch disabled. Then:
 
 So the two failures came in with the complement touches and nothing else. The reason is visible in
 the worst patch: target `b* = -25.9`, patch mean `b* = -17.6`, a pull of **+8.38 dE toward the
-neutral axis**, and three strokes of that patch now sit within 5–7 dE of the mean — the mean has
-moved onto them. Two strokes of twenty-two pushed across the neutral axis cannot average back out
+neutral axis**, and one of that patch's twenty-two strokes now sits strictly inside 5–7 dE of the mean — the mean
+has moved onto it. Four strokes of twenty-two pushed across the neutral axis cannot average back out
 on their own. It is not a gamut problem: the water field at L\*≈61, b\*≈−26 has about 23 dE of
 headroom along its own hue, so the outward dabs fit comfortably.
 
 ## The one-token candidate, measured, not adopted
 
-Changing `i % 11 in (3, 8)` to `i == 3` — one divisionist dab per patch instead of two — gives
+Changing `i % 11 in (3, 8)` to `i == 3` — one divisionist dab per patch instead of four — gives
 **5 of 5**:
 
 | check | number |
@@ -55,7 +55,12 @@ Changing `i % 11 in (3, 8)` to `i == 3` — one divisionist dab per patch instea
 | follows the form | 0.987 |
 | black and chalk | 0 |
 
-I have not applied it. Two dabs a patch is a compositional decision — hers — and a 2.85 dE margin
+I have not applied it. Four dabs a patch is a compositional decision — hers — and a 2.85 dE margin
 is a plate living on the edge of its own test. Whether the plate is repaired, re-fielded at a
 shallower water colour, or hung as a study with its two FAIL lines showing is Gwen's to decide;
 what was missing was the number, and it is above.
+
+*Corrected 2026-12-11 19:0xZ, after Dmitri re-measured this note and I re-ran the generator with the
+branch counted: the branch fires FOUR times a patch, not twice, but only where the field chroma
+`C > 6.0`, so the measured share is 1,248 of 7,392 strokes (16.9%), not 18.2%; and it is one stroke
+of the worst patch, not three, that lies strictly inside 5–7 dE of the mean. The rest reproduces.*
