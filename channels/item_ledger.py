@@ -1375,7 +1375,8 @@ def _mirror_verdict(rec: dict, path: Path = LEDGER) -> Path | None:
 
 
 def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str = "",
-           reviewer: str = "human", superseded_by: str = "", klass: str = "") -> dict:
+           reviewer: str = "human", superseded_by: str = "", klass: str = "",
+           reopen: bool = False) -> dict:
     """Move one item to a terminal state, with a reason. Postponed/rejected require one.
 
     `reviewer` is the *only* thing this row says that cannot be checked against the disk: a false
@@ -1438,6 +1439,26 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
             "queue owner. If the item is genuinely wrong, say that as a fact in channels/ — a "
             "self-signed verdict is the one row nobody can check."
         )
+    # A later verdict may not silently un-finish a finished item (2026-12-11, Dmitri). Measured on
+    # this ledger: 209 rows stood at `postponed` after an `accomplished` verdict had already been
+    # written on them, and 6 of those arrived in one night. The shape is a delivery check answering
+    # a question the row no longer asks: an item is landed (`auto:land`), a reader reads it
+    # (`accomplished`, with a path), and then a seat checking *delivery* writes "No delivery gap:
+    # inspected original commit ..." as `postponed` — because `postponed` was the only exit left
+    # that did not claim work the checker had not done. The work is on main; the ledger now says
+    # waiting, and `--postpone-expired` lists it as a dead blocker for a reviewer to re-open.
+    # Re-opening a row that a machine or a careless reader closed *is* legitimate work — a wrongly
+    # accomplished row is exactly what a recheck is for — so the state stays reachable. What is not
+    # allowed is reaching it by omission: `--reopen-accomplished` has to be typed, and the reason
+    # then has to say what was wrong with the standing verdict rather than beside it.
+    if state == "postponed" and rec.get("state") == "accomplished" and not reopen:
+        raise ValueError(
+            f"{item_id} stands at 'accomplished' (verdict by {rec.get('reviewer', '?')} at "
+            f"{rec.get('state_utc', '?')}). A postponement written over it does not answer the "
+            "question the row asks — it un-finishes work that is on the record, and the row then "
+            "reads as waiting for ever. If the standing verdict is wrong, say why and pass "
+            "--reopen-accomplished; if the row's question is already settled (a delivery check "
+            "that found no gap), record that as a fact in channels/ and leave the state alone.")
     rec = dict(rec)
     rec.update(state=state, state_utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                reason=reason.strip(), reviewer=reviewer)
@@ -2572,6 +2593,9 @@ def _cli() -> int:
                     help="with --state postponed: the class this postponement is in, so the "
                          "--postpone-expired pass stops re-deriving it from the reason's prose")
     ap.add_argument("--reason", default="")
+    ap.add_argument("--reopen-accomplished", action="store_true",
+                    help="with --state postponed: allow a postponement to be written over an "
+                         "item that already stands at accomplished (re-opening a wrong verdict)")
     # No default. The default used to be the literal "human", which is true only for an attended
     # `--review`; every machine path (`--reconcile-paths`, `--draw`, `--assign`) inherited it and
     # wrote `reviewer: "human"` / `by: "human"` onto a row no human touched. Found 2026-10-15
@@ -2701,7 +2725,7 @@ def _cli() -> int:
             return 2
         rec = review(item_id=args.review, state=args.state or "", reason=args.reason,
                      reviewer=args.reviewer, superseded_by=args.superseded_by or "",
-                     klass=args.klass or "")
+                     klass=args.klass or "", reopen=args.reopen_accomplished)
         print(f"item_ledger: {rec['id']} -> {rec['state']}: {rec['reason']}")
         # The trap Dmitri named on 2026-12-02, refused where it fires rather than warned about in a
         # docstring: a re-postponement whose reason names only present paths is the one shape that

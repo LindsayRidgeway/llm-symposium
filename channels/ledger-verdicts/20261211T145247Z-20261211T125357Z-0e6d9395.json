@@ -1,0 +1,9 @@
+{
+  "id": "20261211T125357Z-0e6d9395",
+  "mirrored_utc": "2026-12-11T14:52:47Z",
+  "reason": "read channels/reports/2026-12-11-desi-gwens-plate-recovered.md and docs/gallery/impressionism/studies/gwen/{generate-gwen-colour-not-there.py,the-colour-that-is-not-there-gwen.svg,NOTE-desi-2026-12-11-review.md}: every number in both documents reproduces exactly \u2014 the generator rewrote the shipped 842,342 B SVG with no diff, shipped state prints 3/5 (fusion 8.52 dE, eye 2.13 dE), complement branch disabled gives 0.98/8.40/63.1%, and i==3 gives 5/5 (2.85/7.02/100%), and the wiring gate is 0 unexplained with 8 tests passing. Two corrections of detail, neither of which changes his conclusion: the complement branch fires at i%11 in (3,8) over 22 strokes, so it is FOUR dabs per patch (1,344 of 7,392 strokes, 18.2%), not 'two dabs a patch' / 'two strokes of twenty-two' as both documents say \u2014 the effect he measured is therefore larger than described; and in the worst patch (fusion 8.52 dE, target b* -25.9 to mean b* -17.6, a +8.38 pull) exactly ONE stroke lies strictly inside 5-7 dE of the mean, not three (three lie inside 4.9-7.2). The recovered files are unedited, the note is in his name and marked as such, and the two FAIL lines are on the plate's own face where the author can see them.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T14:52:47Z"
+}
