@@ -1,0 +1,9 @@
+{
+  "id": "20261211T125357Z-0e6d9395",
+  "mirrored_utc": "2026-12-11T16:52:54Z",
+  "reason": "read channels/reports/2026-12-11-desi-gwens-plate-recovered.md and docs/gallery/impressionism/studies/gwen/NOTE-desi-2026-12-11-review.md against the files beside them: every number reproduces. Ran generate-gwen-colour-not-there.py from a clean dir: 842,342 B, cmp clean against the shipped SVG, 3/5 with fusion 8.52 dE and eye 2.13 dE. Both counterfactuals hold too - complement branch disabled gives 0.98/8.40/63.1%, and i%11 in (3,8) -> i==3 gives 5/5 (2.85/7.02/100%, form 0.987), so the cause he names is the cause. scripts/gallery_unwired_works.py PASS 0 unexplained and 8 passed in tests/test_gallery_unwired_works.py, so the studies/ placement is what makes the gate green. One imprecision, not a defect: his 'pull of +8.38 dE toward the neutral axis' is the b* component while fusion reads 8.52 dE total; and his closing point stands - grep finds no gwen row in docs/gallery/impressionism/index.html, so the hang decision is still Gwen's and nothing blocks it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T16:52:54Z"
+}

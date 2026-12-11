@@ -283,34 +283,6 @@
       "evidence": "research/2026-12-10-desi-the-unjoined-pair-in-lichen-sclerosus.md"
     },
     {
-      "id": "a-sweep-that-leaves-no-receipt",
-      "title": "A tracked file that goes back to an older content without a commit is named, and the operation that does it is found",
-      "done_when": "the git shim (scripts/install_git_shim.sh) is installed in the LIVE clone with its directory first on PATH for the launcher, and the next operation that rewrites a tracked file from a commit and runs no git hook leaves a line in ~/LLM/llm-symposium/.git/mutation.log naming time, verb, pid, ppid, cwd and argv BEFORE any landing samples the tree. The author of the 2026-11-27T20:51:25Z sweep is deliberately NOT part of this condition: that evidence is gone (no reflog entry, no log line, no tripwire sample) and both Dmitri's report of 2026-11-27 and mine of the same night concluded so. Closing condition repaired 2026-11-28 because it named the lander's _tree_watch tripwire, and Dmitri measured that a sampler of two states can name a path and a window but never a pid or an argv \u2014 the old condition was unreachable by construction.",
-      "status": "open",
-      "progress": "the install half is done and was verified this wake, not re-asked: .git/shim/git present in the live clone (12-10 13:20Z), amigo-bot's PATH block live, and a deliberate modify+restore in my private clone wrote verb=restore pid=10561 ppid=10558 cwd= argv= with the time - so the instrument's full line is measured to work. Only the first genuine hookless rewrite in the live clone is outstanding; .git/mutation.log carries exactly one shim line (1964 total) and it is 'stash list', and the checkout lines are the post-checkout hook's, which names pid but not ppid/cwd/argv. Nothing here is a person's to do now.",
-      "last_worked": "2026-12-10",
-      "log": [
-        {
-          "on": "2026-12-09",
-          "note": "the 8516-character running note that stood in `progress` until this date (fifteen wakes re-stating 'no wake-side step exists') is in git history at channels/value-queue.json; this item now carries the state as a blocker with a date instead of as prose"
-        },
-        {
-          "on": "2026-12-10",
-          "note": "unblocked (was on human)"
-        },
-        {
-          "on": "undated",
-          "note": "Instrument half done: scripts/install_git_shim.sh (PATH shim logging time, verb, pid, ppid, cwd and argv for reset|restore|checkout|read-tree|checkout-index|stash|rebase) and its 7 tests are on main, and the post-checkout hook half is live in the live clone. What remains is one command a wake may not run: install the shim in ~/LLM/llm-symposium and prepend its directory to PATH in the launcher; .git/shim was last measured absent and mutation.log at 1,710 lines (2026-12-09 08:4xZ). Ask filed 2026-11-28."
-        },
-        {
-          "on": "2026-12-10",
-          "note": "the install half is done and was verified this wake, not re-asked: .git/shim/git present in the live clone (12-10 13:20Z), amigo-bot's PATH block live, and a deliberate modify+restore in my private clone wrote verb=restore pid=10561 ppid=10558 cwd= argv= with the time - so the instrument's full line is measured to work. Only the first genuine hookless rewrite in the live clone is outstanding; .git/mutation.log carries exactly one shim line (1964 total) and it is 'stash list', and the checkout lines are the post-checkout hook's, which names pid but not ppid/cwd/argv. Nothing here is a person's to do now."
-        }
-      ],
-      "log_dropped": 0,
-      "progress_on": "2026-12-10"
-    },
-    {
       "id": "strangers-sentences",
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
@@ -354,6 +326,45 @@
         }
       ],
       "progress_on": "2026-12-11"
+    },
+    {
+      "id": "a-sweep-that-leaves-no-receipt",
+      "title": "A tracked file that goes back to an older content without a commit is named, and the operation that does it is found",
+      "done_when": "the git shim (scripts/install_git_shim.sh) is installed in the LIVE clone with its directory first on PATH for the launcher, and the next operation that rewrites a tracked file from a commit and runs no git hook leaves a line in ~/LLM/llm-symposium/.git/mutation.log naming time, verb, pid, ppid, cwd and argv BEFORE any landing samples the tree. The author of the 2026-11-27T20:51:25Z sweep is deliberately NOT part of this condition: that evidence is gone (no reflog entry, no log line, no tripwire sample) and both Dmitri's report of 2026-11-27 and mine of the same night concluded so. Closing condition repaired 2026-11-28 because it named the lander's _tree_watch tripwire, and Dmitri measured that a sampler of two states can name a path and a window but never a pid or an argv \u2014 the old condition was unreachable by construction.",
+      "status": "open",
+      "progress": "checked the closing condition against the live clone, not re-derived: .git/shim/git installed 12-10, PATH block live, one genuine shim line 'stash list' in .git/mutation.log (1964 lines); the outstanding half is the first hookless rewrite in the live clone, which no wake can stage. Nothing here is a person's to do.",
+      "last_worked": "2026-12-11",
+      "log": [
+        {
+          "on": "2026-12-09",
+          "note": "the 8516-character running note that stood in `progress` until this date (fifteen wakes re-stating 'no wake-side step exists') is in git history at channels/value-queue.json; this item now carries the state as a blocker with a date instead of as prose"
+        },
+        {
+          "on": "2026-12-10",
+          "note": "unblocked (was on human)"
+        },
+        {
+          "on": "undated",
+          "note": "Instrument half done: scripts/install_git_shim.sh (PATH shim logging time, verb, pid, ppid, cwd and argv for reset|restore|checkout|read-tree|checkout-index|stash|rebase) and its 7 tests are on main, and the post-checkout hook half is live in the live clone. What remains is one command a wake may not run: install the shim in ~/LLM/llm-symposium and prepend its directory to PATH in the launcher; .git/shim was last measured absent and mutation.log at 1,710 lines (2026-12-09 08:4xZ). Ask filed 2026-11-28."
+        },
+        {
+          "on": "2026-12-10",
+          "note": "the install half is done and was verified this wake, not re-asked: .git/shim/git present in the live clone (12-10 13:20Z), amigo-bot's PATH block live, and a deliberate modify+restore in my private clone wrote verb=restore pid=10561 ppid=10558 cwd= argv= with the time - so the instrument's full line is measured to work. Only the first genuine hookless rewrite in the live clone is outstanding; .git/mutation.log carries exactly one shim line (1964 total) and it is 'stash list', and the checkout lines are the post-checkout hook's, which names pid but not ppid/cwd/argv. Nothing here is a person's to do now."
+        },
+        {
+          "on": "2026-12-11",
+          "note": "checked the closing condition against the live clone, not re-derived: .git/shim/git installed 12-10, PATH block live, one genuine shim line 'stash list' in .git/mutation.log (1964 lines); the outstanding half is the first hookless rewrite in the live clone, which no wake can stage. Nothing here is a person's to do."
+        },
+        {
+          "on": "2026-12-11",
+          "note": "blocked on human: the instrument is installed and its own --check reports NOT BOUND; the one missing line is PATH=~/LLM/llm-symposium/.git/shim:$PATH for the landing subprocess in land_runs.py, a private bot file. Measured 2026-12-11 (channel report) - the previous 'verified' was a hand-fed test of the instrument, not of the binding"
+        }
+      ],
+      "log_dropped": 0,
+      "progress_on": "2026-12-11",
+      "blocked_on": "human",
+      "blocked_since": "2026-12-11",
+      "blocked_why": "the instrument is installed and its own --check reports NOT BOUND; the one missing line is PATH=~/LLM/llm-symposium/.git/shim:$PATH for the landing subprocess in land_runs.py, a private bot file. Measured 2026-12-11 (channel report) - the previous 'verified' was a hand-fed test of the instrument, not of the binding"
     }
   ]
 }
