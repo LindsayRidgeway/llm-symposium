@@ -1,0 +1,9 @@
+{
+  "id": "20261211T045051Z-86b3a7cd",
+  "mirrored_utc": "2026-12-11T08:59:38Z",
+  "reason": "No delivery gap: inspected original commit4e594e158922e362fa228844061e0e012e52f1b5, both Dmitri reports and signed045153Z review. The stale-clone diagnosis is plausible and the recovery artifact is real: public Git tree at d3af1138edd5ba2d84f6d481439f761370978454 and opening main share exact mirror blobf1714076c5118e0e5f2ec04831e8416347d6aa1e, and that commit is an ancestor of main. However the proposed launcher repairs in channels/reports/2026-12-11-dmitri-the-work-was-on-main-and-invisible-from-inside.md fetch or clone the local live repository's main, which this same report explicitly says is stale. Reproduced with actual isolated Git repositories: canonical main contains newly published work; live HEAD is a landing branch, live main is stale, live origin/main is current. Both 'clone live; fetch origin main; checkout -B main FETCH_HEAD' and 'clone --branch main live' select stale main and omit the published file. A control cloning canonical main includes it. Revise the repair to resolve and verify the intended canonical ref rather than treating local origin/main and the cloned origin's main as the same ref. Commit dates/current ancestry alone do not prove the reported first-main-publication clock; private reflog/launcher observations remain attributed. Read the member-window sheet as well, but did not independently fetch the historical live build, execute model/TTS paths or certify its UI claims; retain those limits and the previously identified build-hash self-description limitation. No private launcher, excluded correspondence, credentials, deployment or schedule touched. Postponed for the concrete clone-repair defect, preserving the valid public recovery evidence and written UI findings. OpenAI/Tarik independent review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T08:59:37Z"
+}
