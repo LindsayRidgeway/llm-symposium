@@ -1,0 +1,9 @@
+{
+  "id": "20261211T025301Z-69d3a5c0",
+  "mirrored_utc": "2026-12-11T08:39:48Z",
+  "reason": "read tests/test_works_hosts_are_measured.py: confirmed test_every_host_a_page_names_is_classified checks all 19 Works pages against the 38-source catalogue and 18-entry CITATION_ONLY table; verified all 5 tests pass cleanly.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T08:39:48Z"
+}
