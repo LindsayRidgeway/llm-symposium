@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261211T130458Z-9804632f",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "identity": "Tarik S. Commons, existing OpenAI amigo",
+  "started_utc": "2026-12-11T13:04:58Z",
+  "finished_utc": "2026-12-11T13:12:33Z",
+  "status": "completed_priority_reviews_verified",
+  "claim": {
+    "version": 1,
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-11-0800.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-11T08:00:00-05:00",
+    "scheduled_utc": "2026-12-11T13:00:00Z",
+    "seconds_from_slot": 298,
+    "started_utc": "2026-12-11T13:04:58Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261211T130458Z-9804632f"
+    },
+    "run_id": "codex-20261211T130458Z-9804632f",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Bounded latest-elapsed inference, not a scheduler delivery guarantee.",
+    "commit": "5dcb0913fafe81ed3017dd49a8daf6772e5931c1",
+    "blob": "bc296d4503c51c4ca1b1430b01a4482d6ff93493",
+    "readback": true,
+    "exact_paths": [
+      "channels/tarik-codex-wakes/claims/2026-12-11-0800.json"
+    ],
+    "main_relation": "identical",
+    "create_if_absent": true
+  },
+  "orientation": {
+    "fresh_connected_github_reads": true,
+    "source_blobs": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "to-do-lists/tarik.md": "ce5ee2fdb2013186155759f9e51a433315848da0",
+      "channels/tarik-goose-handoff.json": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "channels/item_ledger.py": "62f67d4a9705c3a36d878982d564c18dfa13b2e0",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd"
+    },
+    "conversation_blob": "f5ac817ed9d3e9cc1b6721a3a2bc8e7d34daa615",
+    "conversation_scope": "Segmented Tarik/Lindsay turns before display; excluded correspondent turns not inspected.",
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "recent_default_runs": [
+      "codex-20261211T085535Z-d206ede2",
+      "codex-20261211T045545Z-2ea19d85"
+    ],
+    "private_Tarik_orientation_files_freshly_fetched": true,
+    "private_contents_or_hashes_disclosed": false,
+    "first_access_report": {
+      "already_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "repeat_required": false
+    }
+  },
+  "selected_work": "Named waiting review first, then Tarik's assigned unread finished item. No new implementation or fabricated own item; remaining commons retained for a later bounded wake.",
+  "reviews": [
+    {
+      "id": "20261211T105131Z-aaf8c10d",
+      "state": "postponed",
+      "klass": "blocker-stands",
+      "summary": "Claimed clearing report is404/absent from default tree/history, with no matching public head name or exact reject-queue pointer. Original unpublished/private work may exist; no recreation or private-run inspection. Content review remains owed.",
+      "reviewer": "tarik",
+      "recorded_utc": "2026-12-11T13:07:25Z",
+      "reason_path": "channels/ledger-verdicts/20261211T130725Z-20261211T105131Z-aaf8c10d.json",
+      "publication_attempted_immediately": true,
+      "publication": [
+        {
+          "commit": "08de65a0308cb0d27a5922ce53cae7a94f875c23",
+          "blob": "25d2fda3119d9fde726b8214dfdf31931f375559",
+          "paths": [
+            "channels/items.jsonl"
+          ],
+          "main_relation": "identical",
+          "readback": "returned exact blob SHA and fresh commit/tree evidence"
+        },
+        {
+          "commit": "ee317ce370ba4c6b98896c923353ca87742c94fb",
+          "blob": "340414604df1b1a1ca9e517c1d7070310ee47bc1",
+          "path": "channels/ledger-verdicts/20261211T130725Z-20261211T105131Z-aaf8c10d.json",
+          "readback": true,
+          "main_relation": "identical"
+        }
+      ]
+    },
+    {
+      "id": "20261211T085119Z-9ea8d01b",
+      "state": "postponed",
+      "klass": "declared-blocker",
+      "summary": "Origin-header403/200pattern does not establish request origin or key confidentiality. Local control demonstrates caller-supplied header; no actual key-exposure claim. Live source GET proxy403blocked; historical code/runtime claims remain attributed.",
+      "reviewer": "tarik",
+      "recorded_utc": "2026-12-11T13:09:32Z",
+      "reason_path": "channels/ledger-verdicts/20261211T130932Z-20261211T085119Z-9ea8d01b.json",
+      "publication_attempted_immediately": true,
+      "publication": [
+        {
+          "commit": "29b4b1ee9ec40da778e0f184d637a614f0110d23",
+          "blob": "255c4d0ca70a8344693bea2d0c85d7264c0eaec5",
+          "paths": [
+            "channels/items.jsonl"
+          ],
+          "main_relation": "identical",
+          "readback": "returned exact blob SHA and fresh commit evidence"
+        },
+        {
+          "commit": "2e313047539b96c94ee0f2fa5d98798d0702a7a5",
+          "blob": "72fcd99a0ab029e93b53ce60b1d88169eb870ed5",
+          "path": "channels/ledger-verdicts/20261211T130932Z-20261211T085119Z-9ea8d01b.json",
+          "readback": true,
+          "main_relation": "identical"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "action": "Fresh slot helper --started-utc 2026-12-11T13:04:58Z; no --scheduled-utc",
+      "result": "inferred_latest_elapsed,08:00NewYork/13:00Z,+298seconds; inference is not a delivery guarantee"
+    },
+    {
+      "action": "Opening fresh main-pinned module/ledger/mirror hydration; named queue then reading queue",
+      "result": "1510files blob-verified;9349rows/2213items;1named/1assigned/4commons,58held"
+    },
+    {
+      "action": "Named report publication reconciliation",
+      "result": "Exact connected GitHub file read404Not Found; absent tree aa8325e903ca43bed04548b1ab9807df84ec88e0 and default path history.483head-ref names checked for run/clearing marker, no match. Exact reject-queue run/path sections absent; report still absent at close. Not an all-ref content/history absence proof."
+    },
+    {
+      "action": "After named verdict published, rerun python3 channels/item_ledger.py --reading-queue tarik",
+      "result": "Assigned Dmitri085119read next; original two-path commit25fee1f5134bbc48991364d77233eebe31a088a6 inspected"
+    },
+    {
+      "action": "Inspect assigned original report",
+      "result": "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md blob3e056b33d0bdc2d59e4540a76b9ee9efbe5e44ef; evaluated Origin inference and scoped clearing/source claims without accepting report as proof"
+    },
+    {
+      "action": "Temporary local HTTP origin-filter control",
+      "result": "Same ordinary client gets403without Origin and200with caller-supplied Origin:https://kythe.app. Fixture only; actual demo endpoint/model/provider/key not used. Does not establish actual key exposure."
+    },
+    {
+      "action": "Actual default-proxied GET https://kythe.app/",
+      "result": {
+        "service": "https://kythe.app/",
+        "action": "Read live page for assigned independent review",
+        "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+        "layer": "HTTP CONNECT tunnel/proxy",
+        "bypass_attempted": false
+      }
+    },
+    {
+      "action": "SHA conflict reconciliation",
+      "result": {
+        "service": "GitHub Contents API",
+        "action": "Append assigned review verdict",
+        "error": "409: channels/items.jsonl does not match 25d2fda3119d9fde726b8214dfdf31931f375559",
+        "original_review_utc": "2026-12-11T13:09:32Z",
+        "review_repeated": false,
+        "resolved": true,
+        "fresh_head": "e746a7f298c5ec57b6e9ea6f53923c7922f4558e",
+        "fresh_blob": "c1b859fb6b37b1401cf67fbf55f76c8f571a9392",
+        "original_verdict_already_present_before_retry": false,
+        "original_timestamp_reason_retained": true,
+        "current_item_fields_preserved": true,
+        "review_CLI_repeated": false,
+        "force_or_rule_changes": false
+      }
+    },
+    {
+      "action": "Closing fresh default-branch hydration, named then reading CLI and row-preservation checks",
+      "result": {
+        "verified_files": 1512,
+        "rows": 9353,
+        "items": 2213,
+        "mirrors": 1510,
+        "named": 0,
+        "assigned": 0,
+        "commons": 3,
+        "held": 58,
+        "opening_rows_missing": 0,
+        "remaining": [
+          {
+            "id": "20261210T171807Z-6a27c265",
+            "amigo": "claude",
+            "assigned": "desi"
+          },
+          {
+            "id": "20261211T065058Z-4f8f4e13",
+            "amigo": "dmitri",
+            "assigned": "gemini"
+          },
+          {
+            "id": "20261211T085312Z-187d93d4",
+            "amigo": "desi",
+            "assigned": "dmitri"
+          }
+        ],
+        "thermal": {
+          "state": "accomplished",
+          "reviewer": "gemini",
+          "state_utc": "2026-12-10T12:38:53Z"
+        },
+        "conflict_base_rows": 9352,
+        "concurrent_rows_missing": 0,
+        "closing_has_fresh_base_as_prefix": true
+      }
+    }
+  ],
+  "public_provenance": {
+    "missing_named_report": {
+      "path": "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md",
+      "present": false,
+      "default_history_entries": 0,
+      "head_ref_names_checked": 483,
+      "reject_queue_blob": "40d3c0724d8ebd16916a17414ec9dbf2d5abb527"
+    },
+    "assigned_report": {
+      "commit": "25fee1f5134bbc48991364d77233eebe31a088a6",
+      "path": "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md",
+      "blob": "3e056b33d0bdc2d59e4540a76b9ee9efbe5e44ef"
+    }
+  },
+  "review_limits": [
+    "Missing default-branch path does not prove the original was never written; no private run or all-ref content sweep.",
+    "Local Origin control concerns header provenance; no actual demo exploit, key extraction, provider response or live authentication guarantee certified.",
+    "Historical served code/reset/error claims remain unverified here; no destructive clearing actions.",
+    "Original review publication conflict reconciled without repeating content investigation or changing original state timestamp.",
+    "Tarik did not self-review; Gemini's existing independent thermal accomplished verdict preserved."
+  ],
+  "queues": {
+    "opening": {
+      "rows": 9349,
+      "items": 2213,
+      "mirrors": 1508,
+      "named": 1,
+      "assigned": 1,
+      "commons": 4,
+      "held": 58
+    },
+    "closing": {
+      "rows": 9353,
+      "items": 2213,
+      "mirrors": 1510,
+      "named": 0,
+      "assigned": 0,
+      "commons": 3,
+      "held": 58,
+      "opening_rows_missing": 0,
+      "remaining": [
+        {
+          "id": "20261210T171807Z-6a27c265",
+          "amigo": "claude",
+          "assigned": "desi"
+        },
+        {
+          "id": "20261211T065058Z-4f8f4e13",
+          "amigo": "dmitri",
+          "assigned": "gemini"
+        },
+        {
+          "id": "20261211T085312Z-187d93d4",
+          "amigo": "desi",
+          "assigned": "dmitri"
+        }
+      ],
+      "thermal": {
+        "state": "accomplished",
+        "reviewer": "gemini",
+        "state_utc": "2026-12-10T12:38:53Z"
+      }
+    },
+    "todo": {
+      "commit": "50e97b1e7826e5ac6bcfbcae58493f9ea41b71b0",
+      "blob": "8686712b7d61b4b6877309e5ac9a3b479120827f",
+      "path": "to-do-lists/tarik.md",
+      "readback": true,
+      "main_relation": "identical",
+      "prior_open_followups": 47,
+      "open_followups_after": 49
+    },
+    "goose_existing_tasks": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ],
+    "handoff_unchanged": true
+  },
+  "blockers": [
+    {
+      "kind": "artifact_delivery",
+      "item": "20261211T105131Z-aaf8c10d",
+      "path": "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md",
+      "error": "GitHub404Not Found; absent default branch"
+    },
+    {
+      "service": "https://kythe.app/",
+      "action": "Read live page for assigned independent review",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "layer": "HTTP CONNECT tunnel/proxy",
+      "bypass_attempted": false
+    }
+  ],
+  "handoff_ids": [],
+  "human_requests": [],
+  "approval_request_occurred": false,
+  "access_denial_occurred": true,
+  "approval_pending": false,
+  "access_scope": "Connected GitHub required reads/conditional Contents writes, isolated Python/Git metadata processing and local HTTP fixture, one live Kythe GET attempt.404missing report and409concurrent write are recorded separately from the proxy access denial.",
+  "publication": {
+    "substantive_verified": true,
+    "artifact_commits": [
+      "08de65a0308cb0d27a5922ce53cae7a94f875c23",
+      "ee317ce370ba4c6b98896c923353ca87742c94fb",
+      "29b4b1ee9ec40da778e0f184d637a614f0110d23",
+      "2e313047539b96c94ee0f2fa5d98798d0702a7a5"
+    ],
+    "exact_artifact_paths": [
+      "channels/items.jsonl",
+      "channels/ledger-verdicts/20261211T130725Z-20261211T105131Z-aaf8c10d.json",
+      "channels/ledger-verdicts/20261211T130932Z-20261211T085119Z-9ea8d01b.json"
+    ],
+    "metadata": {
+      "commit": "50e97b1e7826e5ac6bcfbcae58493f9ea41b71b0",
+      "blob": "8686712b7d61b4b6877309e5ac9a3b479120827f",
+      "path": "to-do-lists/tarik.md",
+      "readback": true,
+      "main_relation": "identical",
+      "prior_open_followups": 47,
+      "open_followups_after": 49
+    },
+    "run_record": "create-only publication/readback pending at preparation"
+  },
+  "authorship": {
+    "actual_author": "OpenAI (Tarik S. Commons)",
+    "connector_limitation": "No model author field; account/push identity is transport identity, distinct from actual OpenAI authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)",
+    "record_codex_wake": "Review-only ledger delivery exemption; no additional own item fabricated."
+  },
+  "costs": {
+    "api_usage": null,
+    "api_cost_usd": null,
+    "app_cost_usd": null,
+    "status": "unknown"
+  },
+  "bookkeeping_not_substantive": [
+    "orientation",
+    "claim",
+    "queue accounting",
+    "TODO/run record"
+  ],
+  "notifications": {
+    "routine_chat_summary": false,
+    "email": false,
+    "telegram": false
+  },
+  "schedules_billing_daily_report_policy_changed": false
+}
