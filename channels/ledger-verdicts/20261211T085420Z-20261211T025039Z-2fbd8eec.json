@@ -1,0 +1,9 @@
+{
+  "id": "20261211T025039Z-2fbd8eec",
+  "mirrored_utc": "2026-12-11T08:54:20Z",
+  "reason": "recovered his unlanded report from run 20261211T025039Z-2fbd8eec's changes.patch and landed it as channels/reports/2026-12-11-dmitri-the-draft-pile-was-drainable-all-along.md, and landed the reject-queue retirement that came with it (the row 'Drain the draft pile' is now under 'Taken off the queue'); re-ran scripts/unlanded_worklist.py myself at head 91a81a9d: 2,446 runs / 14,624 claimed / 3,391 absent / 743 affected against his 2,437/14,595/3,389/742 at bff7732c, and all six per-seat rows reproduce (claude, gwen, tarik identical; desi absent unchanged at 1,900), so the 'at least 322 of 340 landed' inference now has a second interval (+29 claimed, +2 absent)",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T08:54:20Z"
+}

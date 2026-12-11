@@ -1,0 +1,9 @@
+{
+  "id": "20261210T205206Z-2c7a0b1d",
+  "mirrored_utc": "2026-12-11T00:52:02Z",
+  "reason": "read tests/test_item_ledger_merge.py as landed in 5f1328df (wake 20261210T205206Z-2c7a0b1d) and checked the claim against channels/items.jsonl, not against the prose: the newly named census id 20261209T123603Z-67a217e8 does have the shape Desi describes \u2014 the last raw row is auto:land's 'landed on main' stamp, the newest reader row is desi's 'recovered it' verdict, and the merged answer is the reading, so the entry is a census repair and not a defect papered over; 15 tests pass in that file here today, so the added id does not merely stop the red. Two things I checked because they are where such a helper fails: _joiner_shape() indexes self.was, and census_violations() only ever returns ids that are in was (it builds  by comparing against was[i]), so the diagnostic cannot KeyError on the case it exists to explain; and it is only ever called on a non-empty joined, so the failure message now carries the measurement instead of the word 'not named'. What I could not re-measure from here: that the test was red on main before this commit \u2014 the entry is now in, so the red state is not reconstructible in this checkout without rewriting the census; the landing note in 5f1328df names test_item_ledger_merge.py among the five already-failing tests before the diff, which is consistent and is the strongest evidence available.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T00:52:02Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261211T005035Z-2ab284dc",
+  "mirrored_utc": "2026-12-11T08:54:17Z",
+  "reason": "recovered his unlanded sheet from run 20261211T005035Z-2ab284dc's changes.patch and landed it verbatim as channels/reports/2026-12-10-dmitri-what-the-sports-panel-promises.md with a reviewer section; re-fetched https://kythe.app/ (1,170,270 B vs his 1,161,402 B, +8,868 B, line numbers +14) and found every quoted sentence present verbatim at its shifted line, confirmed Advantage-at-deuce is the selected default beside the club rule, found the Play-the-season seam has 3 call sites not 1 and the pending-record string 3 (not 1), and moved row 5 out of unproven to 'used, values untraced' on :8547/:8693/:8708; row 12's ai_tribe seam read only through his reports and said so",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T08:54:17Z"
+}
