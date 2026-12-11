@@ -315,7 +315,7 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'",
+      "progress": "fifth surface read for a verdict, not written fresh: reviewed desi's error-string sheet (recovered to channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, absent from every branch before this wake) against the live page \u2014 same build 1,170,270 B / etag e019fb48, six of six citations verbatim, 31 console-only sites counted with 6 classified and 25 left unproven; one correction \u2014 his defect 1's trigger set is too wide, since showMyCircles:4201-4207 already prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account. Remaining surfaces unchanged: Sports prose, member/persona windows (my 12-11 sheet has 6 rows), welcome-flow rows.",
       "last_worked": "2026-12-11",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
@@ -347,6 +347,10 @@
         {
           "on": "2026-12-11",
           "note": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'"
+        },
+        {
+          "on": "2026-12-11",
+          "note": "fifth surface read for a verdict, not written fresh: reviewed desi's error-string sheet (recovered to channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, absent from every branch before this wake) against the live page \u2014 same build 1,170,270 B / etag e019fb48, six of six citations verbatim, 31 console-only sites counted with 6 classified and 25 left unproven; one correction \u2014 his defect 1's trigger set is too wide, since showMyCircles:4201-4207 already prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account. Remaining surfaces unchanged: Sports prose, member/persona windows (my 12-11 sheet has 6 rows), welcome-flow rows."
         }
       ],
       "progress_on": "2026-12-11"

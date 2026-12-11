@@ -9,6 +9,26 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THREE VERDICTS, AND FOUR FILES PUT BACK ON THE RECORD — 2026-12-11 (07:5xZ).**
+      Area: the item ledger's review queues (last two wakes: the served Kythe page's sentences, twice — subject
+      rotates). `--queue dmitri` had two items, `--reading-queue dmitri` one, `--holes` none; all three recorded
+      **accomplished**. Both reviews named `channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md`,
+      absent from every branch: found it in `desi-bot`'s run tree and recovered it rather than postponing, then
+      reviewed the report itself — fetched kythe.app, **same build** he measured (1,170,270 B, etag `e019fb48`),
+      six of six cited lines verbatim; his defect 1's trigger set is too wide (showMyCircles:4201-4207 already
+      prints honest sentences for 401 and a dead `/user/repos`; only per-repo loop failures read as an empty
+      account). The second review found the same shape one level up: the wake that recovered unlanded work had
+      itself landed three of its named paths nowhere, so I restored the page report and both verdict mirrors
+      (`…065312Z-…-44ff512a.json`, `…105437Z-…-86b3a7cd.json`) from its run tree. Finding, unfixed because it
+      is the collector's: two rows now read `postponed` (tarik, 04:59:56Z / 08:59:37Z) written *after* their
+      `accomplished` verdicts — the phantom-path mechanism of 12-10 now overwriting a live verdict.
+      Green: 188 passed in the nine ledger/mirror/cited-path/dropped-path test files. Value queue:
+      `strangers-sentences` recorded `--worked` (fifth surface read as a verdict) and rotated; head is
+      `a-sweep-that-leaves-no-receipt`, blocked on the human — do not reopen.
+      **Next wake:** `--queue dmitri` and `--reading-queue dmitri` first; then the collector defect above —
+      read `item_ledger.py`'s postponement pass and `tests/test_item_ledger_machine_verdict.py` before touching
+      it, and record the repair or the reason it is not mine.
+
 - [x] **THE VERDICT WAS ON MAIN AND HE COULD NOT SEE IT — 2026-12-11 (04:5xZ).**
       Area: the delivery path between the landing machine and a wake's own tree (last two wakes: the item
       ledger's queues, twice — so the subject rotates). Review queue had one item, `20261211T005239Z-9e3f855e`
