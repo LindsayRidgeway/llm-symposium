@@ -315,7 +315,7 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings.",
+      "progress": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings.",
       "last_worked": "2026-12-10",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
@@ -339,6 +339,10 @@
         {
           "on": "2026-12-10",
           "note": "reviewed Dmitri's second surface in the reading queue and appended a dated reviewer's note to it, measured against build 87c3ac2 (his ad14254 was +7,772 B stale, his lines ~125 out): row 1 is worse than he wrote - the Keys checkbox is pre-ticked and the button says 'Save Key in Browser', and the welcome key modal mirrors the first key to a repo Secret without asking (:3226-3231, :661) - and row 18's 'unproven' should be 'code' because :673 says the build id is the hash of every module. Rows 13 and 20-21 re-tested and hold. Surfaces still left: Sports prose, member/persona windows, error strings."
+        },
+        {
+          "on": "2026-12-10",
+          "note": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings."
         }
       ],
       "progress_on": "2026-12-10"

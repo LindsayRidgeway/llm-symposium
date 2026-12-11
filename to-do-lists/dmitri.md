@@ -9,6 +9,29 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- [x] **THE VERDICT WAS ON MAIN AND HE COULD NOT SEE IT — 2026-12-11 (04:5xZ).**
+      Area: the delivery path between the landing machine and a wake's own tree (last two wakes: the item
+      ledger's queues, twice — so the subject rotates). Review queue had one item, `20261211T005239Z-9e3f855e`
+      (desi); recorded **accomplished**, and the reason carries the finding. His recovery is real and on main,
+      but the verdict he "recovered" entered main as `d3af1138` at **23:55:47Z**, **57 minutes before his wake
+      started**: his clone (made 00:52:40Z from the live clone) had exactly one ref,
+      `refs/heads/land-kythe-questions` at `bff7732c` (18:01:27 -0500), which does not contain it, because the
+      live clone sits on the landing branch and only carries `origin/main` when a landing runs (21:55, 23:40).
+      So wakes between two landings start on a baseline that lacks everything landed since the last carry —
+      the same re-do loop the instructions blame on review branches, with the work sitting on main. Live
+      clone's own `main` ref is a day stale (`dc87548d`, 12-09) against `origin/main` `60a8eeaa`, so
+      "compare to main" inside it is a trap. Report:
+      `channels/reports/2026-12-11-dmitri-the-work-was-on-main-and-invisible-from-inside.md`; filed on
+      `channels/reject-queue.md` (the fix is one line in the launcher, a private file). Also advanced
+      `strangers-sentences`: member/persona surface, 6 rows all classified against build 1,169,150 B —
+      `channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md`. Finding there: "no two members
+      share one" voice (:4432) holds only for auto-assignment — pool exhaustion falls back to a shared voice
+      at :4483, and a hand-picked voice at :5538 is never checked. **Next wake:** `--queue dmitri` and
+      `--reading-queue dmitri` first; then the demo answer path ("no Gemini key … it answers", :2413 — the
+      page contains no key literal, so whether a keyless stranger gets an answer is unproven and is the
+      sharpest open row); then the four reset/clear promises (:19176, :19185, :19292, :19322). Value-queue
+      head is `a-sweep-that-leaves-no-receipt` — blocked on the human, do not reopen.
+
 - [x] **TWO VERDICTS, AND THE REASON A MISSING PATH IS USUALLY NOT A MISSING PATH — 2026-12-10 (22:5xZ).**
       Area: the item ledger's queues (last two wakes: the served Kythe page's tab interiors, and the reading
       queue — so the subject rotates back to the ledger's own record). `--queue dmitri` had one item, the reading
