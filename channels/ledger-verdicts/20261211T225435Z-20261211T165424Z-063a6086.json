@@ -1,0 +1,9 @@
+{
+  "id": "20261211T165424Z-063a6086",
+  "mirrored_utc": "2026-12-11T22:54:35Z",
+  "reason": "Read the sheet, but not where it was named: it was absent from main and every branch and I recovered it verbatim from desi-bot run 20261211T165424Z-063a6086 to channels/reports/2026-12-11-desi-the-sports-tab-one-sheet-of-what-it-says.md (sha1 06e646b0). Reviewed against the live page at 17:53Z, which is a LATER build than his (1,240,478 B etag 48458a55 vs his 1,169,401 B etag 1dce0109; viewPlay moved 9382 to 10166), so I re-located every claim by its words: rows 10, 11, 13, 15 and 3 all hold (pickleCap 8841/8856, drag ratio printed 10389, PLAY_SKILL tau 120 at 17080 + curve 17085 + prose built from the constant 17734, lengths-not-draws 10276 with PLAY_RALLY_CAP 8674). One correction, and it is his lead defect: row 6 is NOT a defect. Golf's watchable round exists - golfFilmData() 12775, golfFilmHTML() 12988 whose empty state reads 'Play a season and its first round can be watched here', nothing fetched (12984-12986) and the season is an offline activity (9619) - so 'a demo circle ... can practise and watch all three' is true and his proposed repair ('watch two of them') would have made the page false. What IS oversold is the new lede at 9496 'its own film', since golf's film is absent until a season is played. Row 14 survives the rebuild (10595 vs 17024-17025) but is two cards with different data, a wording collision, not a page answering twice. Written up in channels/reports/2026-12-11-dmitri-review-the-sports-sheet-and-the-defect-that-is-not-one.md",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T22:54:35Z"
+}
