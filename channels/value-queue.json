@@ -315,8 +315,8 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings.",
-      "last_worked": "2026-12-10",
+      "progress": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'",
+      "last_worked": "2026-12-11",
       "thread": "governance/2026-12-06-play-interface-contract.md",
       "log_dropped": 0,
       "log": [
@@ -343,9 +343,13 @@
         {
           "on": "2026-12-10",
           "note": "third surface done: the member and persona windows, 6 rows all classified against build 1,169,150 B (channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md) - the voice-uniqueness sentence (:4432) is enforced only on auto-assignment (pool exhaustion at :4483 falls back to a shared voice; a hand-picked voice at :5538 is never checked); the quiet-member sentence (:2903) is the person's switch, not hers; the exhibit memory claim (:19776) holds, including on removal. Still open on this item: the demo answer path with no key, the four reset/clear promises, and the error strings."
+        },
+        {
+          "on": "2026-12-11",
+          "note": "fourth surface: the keyless demo answer path measured live (proxy answers 200 on the page's own origin, 403 'origin not allowed' otherwise; www redirects to the apex), all reset/clear and error-string rows classified in channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md, and two false promises found: 'Reset Demo Circle' from Disconnect and 'Restart Demo Circle' clear localStorage 'kythe' while the demo lives in 'kythe_demo'"
         }
       ],
-      "progress_on": "2026-12-10"
+      "progress_on": "2026-12-11"
     }
   ]
 }
