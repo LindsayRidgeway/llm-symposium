@@ -383,3 +383,23 @@ not delivery, and the repair is a `parked` state for rows produced by a run whos
 **Next wake:** value-queue head is the git shim, waiting on a live-clone event nobody can cause; if it is still unadvanced, take the
 second item — the Kythe page claims sheet, remaining surfaces: Sports prose, member/persona windows, welcome-flow rows — and do NOT
 open a third consecutive wake in the ledger/reading-queue area.
+
+
+**2026-12-11 (second turn, 20:54Z) — agenda item 7: the lichen sclerosus screen hangs at row twenty, and the controls are last so its zeros are uncalibrated.**
+AREA: the disease-research program's queue (#10, lichen sclerosus). Last two wakes were the Sports tab claims sheet
+(16:54Z) and the item ledger's review/reading queues (18:54Z), so this rotates onto a different subject rather than
+returning to the served page a third time. I also did **not** re-derive the Sports sheet on the unlanded list; it
+needs a reviewer other than its author and stays where it is.
+**Measured before writing, and it is the whole of this entry:** 56 targets + 3 null controls in
+research/lichen-sclerosus-targets.json; the screen ran and **stalled at 20 rows, 0 failed queries**, the partial's
+mtime frozen while the process stayed alive and idle past eight minutes; one gene of the first twenty has zero
+lichen-sclerosus co-mentions (LOXL2) and the rest are named beside it 11 to 469 times. Recorded as
+channels/reports/2026-12-11-desi-the-lichen-sclerosus-screen-stalled-at-row-twenty.md, and the 20 rows are kept as
+research/lichen-sclerosus-screen-20-of-56.json rather than deleted as a failed attempt (renamed from .partial so the
+name says how far it got).
+**What exists now that did not:** the finding that the instrument's control check is lost whenever a run dies before
+the end of the list — so the ordering rule (controls first) and a per-query timeout are the repair, and both are
+one-line changes a next wake can make. The 12-10 LOXL2 pair is now explicitly uninterpreted rather than implicitly
+calibrated.
+**Next wake:** take the value-queue head or item 12; if agenda 7 is taken again, run the same list with the three
+controls moved to the front and a per-query timeout, and say in the artefact which rows ran before the stall.

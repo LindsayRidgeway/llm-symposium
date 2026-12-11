@@ -1,0 +1,241 @@
+{
+ "generated": "2026-12-10T15:01:25Z",
+ "genes": [
+  {
+   "symbol": "TGFB1",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 35060,
+   "ls_gene_hits": 22,
+   "query": "\"lichen sclerosus\" AND (\"TGFB1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22TGFB1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22TGFB1%22&format=json&pageSize=1",
+   "control": true
+  },
+  {
+   "symbol": "CCN2",
+   "names": [
+    "CTGF",
+    "connective tissue growth factor"
+   ],
+   "category": "fibrosis / ECM",
+   "gene_hits": 7378,
+   "ls_gene_hits": 41,
+   "query": "\"lichen sclerosus\" AND (\"CCN2\" OR \"CTGF\" OR \"connective tissue growth factor\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22CCN2%22+OR+%22CTGF%22+OR+%22connective+tissue+growth+factor%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22CCN2%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "POSTN",
+   "names": [
+    "periostin"
+   ],
+   "category": "fibrosis / ECM",
+   "gene_hits": 12563,
+   "ls_gene_hits": 22,
+   "query": "\"lichen sclerosus\" AND (\"POSTN\" OR \"periostin\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22POSTN%22+OR+%22periostin%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22POSTN%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "LOX",
+   "names": [
+    "lysyl oxidase"
+   ],
+   "category": "fibrosis / ECM",
+   "gene_hits": 68976,
+   "ls_gene_hits": 19,
+   "query": "\"lichen sclerosus\" AND (\"LOX\" OR \"lysyl oxidase\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22LOX%22+OR+%22lysyl+oxidase%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22LOX%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "LOXL2",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 5283,
+   "ls_gene_hits": 0,
+   "query": "\"lichen sclerosus\" AND (\"LOXL2\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22LOXL2%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22LOXL2%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "COL1A1",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 51627,
+   "ls_gene_hits": 46,
+   "query": "\"lichen sclerosus\" AND (\"COL1A1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22COL1A1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22COL1A1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "COL3A1",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 20045,
+   "ls_gene_hits": 18,
+   "query": "\"lichen sclerosus\" AND (\"COL3A1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22COL3A1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22COL3A1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "FBN1",
+   "names": [
+    "fibrillin-1"
+   ],
+   "category": "fibrosis / ECM",
+   "gene_hits": 10970,
+   "ls_gene_hits": 13,
+   "query": "\"lichen sclerosus\" AND (\"FBN1\" OR \"fibrillin-1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22FBN1%22+OR+%22fibrillin-1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22FBN1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "TIMP1",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 35698,
+   "ls_gene_hits": 18,
+   "query": "\"lichen sclerosus\" AND (\"TIMP1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22TIMP1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22TIMP1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "MMP2",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 50029,
+   "ls_gene_hits": 25,
+   "query": "\"lichen sclerosus\" AND (\"MMP2\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22MMP2%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22MMP2%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "MMP9",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 129753,
+   "ls_gene_hits": 58,
+   "query": "\"lichen sclerosus\" AND (\"MMP9\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22MMP9%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22MMP9%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "THBS1",
+   "names": [
+    "thrombospondin-1"
+   ],
+   "category": "fibrosis / ECM",
+   "gene_hits": 14360,
+   "ls_gene_hits": 27,
+   "query": "\"lichen sclerosus\" AND (\"THBS1\" OR \"thrombospondin-1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22THBS1%22+OR+%22thrombospondin-1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22THBS1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "YAP1",
+   "names": [],
+   "category": "fibrosis / ECM",
+   "gene_hits": 24863,
+   "ls_gene_hits": 11,
+   "query": "\"lichen sclerosus\" AND (\"YAP1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22YAP1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22YAP1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "TP53",
+   "names": [
+    "p53"
+   ],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 165231,
+   "ls_gene_hits": 469,
+   "query": "\"lichen sclerosus\" AND (\"TP53\" OR \"p53\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22TP53%22+OR+%22p53%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22TP53%22&format=json&pageSize=1",
+   "control": true
+  },
+  {
+   "symbol": "CDKN2A",
+   "names": [
+    "p16"
+   ],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 56768,
+   "ls_gene_hits": 334,
+   "query": "\"lichen sclerosus\" AND (\"CDKN2A\" OR \"p16\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22CDKN2A%22+OR+%22p16%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22CDKN2A%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "SOX2",
+   "names": [],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 76388,
+   "ls_gene_hits": 33,
+   "query": "\"lichen sclerosus\" AND (\"SOX2\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22SOX2%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22SOX2%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "PIK3CA",
+   "names": [],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 54716,
+   "ls_gene_hits": 73,
+   "query": "\"lichen sclerosus\" AND (\"PIK3CA\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22PIK3CA%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PIK3CA%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "NOTCH1",
+   "names": [],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 107576,
+   "ls_gene_hits": 61,
+   "query": "\"lichen sclerosus\" AND (\"NOTCH1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22NOTCH1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22NOTCH1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "FAT1",
+   "names": [],
+   "category": "epithelial / carcinogenesis",
+   "gene_hits": 6025,
+   "ls_gene_hits": 15,
+   "query": "\"lichen sclerosus\" AND (\"FAT1\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22FAT1%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22FAT1%22&format=json&pageSize=1",
+   "control": false
+  },
+  {
+   "symbol": "PTPN22",
+   "names": [],
+   "category": "autoimmunity",
+   "gene_hits": 6260,
+   "ls_gene_hits": 12,
+   "query": "\"lichen sclerosus\" AND (\"PTPN22\")",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22lichen+sclerosus%22+AND+%28%22PTPN22%22%29&format=json&pageSize=1",
+   "gene_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22PTPN22%22&format=json&pageSize=1",
+   "control": false
+  }
+ ],
+ "failures": []
+}
