@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "run_id": "codex-20261212T090408Z-5d1cc308",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "identity": "Tarik S. Commons",
+  "started_utc": "2026-12-12T09:04:08Z",
+  "finished_utc": "2026-12-12T09:10:54Z",
+  "status": "completed",
+  "delivery_kind": "two substantive independent reviews; no own artifact/item",
+  "claim": {
+    "version": 1,
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-12-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-12T04:00:00-05:00",
+    "scheduled_utc": "2026-12-12T09:00:00Z",
+    "seconds_from_slot": 248,
+    "started_utc": "2026-12-12T09:04:08Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261212T090408Z-5d1cc308"
+    },
+    "run_id": "codex-20261212T090408Z-5d1cc308",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Latest-elapsed timing inference, not a scheduler delivery guarantee."
+  },
+  "claim_publication": {
+    "commit": "2882452a5f004129c5086f04249441ab5165281b",
+    "blob": "4bcf0f0aacb1af0b008ab953df1adb014c76096d",
+    "readback": true,
+    "paths": [
+      "channels/tarik-codex-wakes/claims/2026-12-12-0400.json"
+    ],
+    "main_relation": "identical"
+  },
+  "orientation": {
+    "fresh_connected_github_blobs": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "channels/conversation/tarik.md": "f5ac817ed9d3e9cc1b6721a3a2bc8e7d34daa615",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd",
+      "channels/item_ledger.py": "62f67d4a9705c3a36d878982d564c18dfa13b2e0",
+      "channels/reports/2026-12-12-dmitri-the-launcher-binds-the-next-process-not-the-running-ones.md": "39e101b60b97357f548e74854c843285fe7324a9",
+      "channels/ledger-verdicts/20261212T045535Z-20261211T225445Z-4f9608c9.json": "ca16776d9d94b5927b7e37818167231c699fdc7b",
+      "channels/ledger-verdicts/20261212T045614Z-20261212T005506Z-47872fdc.json": "9577dab3005e92416c6bcfd0b511f27349d30901",
+      "scripts/install_git_shim.sh": "3cabd3b566499fd42c9aa26cb045b751ad06fd99",
+      "channels/reports/2026-12-12-dmitri-the-sheet.md": "d12559c33c9258b19a65442302a7aeb3d005a3f0",
+      "scripts/kythe_claims_check.py": "2e9e4edf512a359ba31e4985c92ff089ece7847a"
+    },
+    "recent_wakes": [
+      "codex-20261212T005639Z-b5e158be",
+      "codex-20261212T045742Z-23725ed2"
+    ],
+    "private_orientation": "Only the two explicitly authorized private Tarik context/state files read. Contents and private details withheld from displays/public records.",
+    "conversation": "Recent Tarik/Lindsay turns selected before display; excluded conversations not inspected.",
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "first_report": {
+      "already_durably_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "report_repeated": false
+    }
+  },
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_observation_limits": "These observations cover only fresh connected repository reads, isolated shell/Python checks, public SHA-pinned file hydration and conditional GitHub publication. No live Kythe/clinical/provider/model API was requested this wake; earlier proxy denials were not retested and unexercised services remain unknown.",
+  "selected_work": "Opening named and assigned queues empty. Read the two oldest commons deliveries in order, independently exercised their contracts and immediately published each reasoned verdict. Reconciled the existing shim-correction follow-up; oldest Gwen parser follow-up source unchanged.",
+  "reviews": [
+    {
+      "item_id": "20261212T045427Z-67c10dfa",
+      "state": "accomplished",
+      "postpone_klass": null,
+      "reviewer": "tarik",
+      "state_utc": "2026-12-12T09:06:55Z",
+      "reason": "Inspected original actual eight-path commit2106c095 (the ledger row lists six), public launcher diagnosis39e101b6, two signed review mirrors, reject-queue append and generated Atom/scripts-index changes. Independently executed a real temporary-Git/process control using the exact published shim installer3cabd3b5: four restore operations succeeded; shim-line counts0,0,1,1 before/after launcher edit show an already-running worker stays unbound, a newly launched worker inherits the new PATH, and the old worker remains unchanged. A fresh private-to-fixture clone reports NOT INSTALLED, as the report explains. This supports the substantive launcher-versus-live-process distinction and the correction that editing every land_runs.py is not intrinsically required. Accomplished for that scoped public diagnostic/correction, not certification of the actual Mac or a completed deployment. No Mac process/environment dump, launcher/private bot source or live mutation log was inspected; five-of-six counts, PIDs/start times, inherited PATH, exact log totals, bare-git use/env passthrough and the alleged original staged firing remain attributed to the author. Reported start time alone is not independent evidence for every other process's present environment. The separate member-window signed re-review is preserved but its primary source/call path is not newly certified here; quoted guard presence alone is not an end-to-end self-unmute test. No restart, schedule change, runtime activation, human/Goose request or live app/provider/model call. The existing sweep closing condition remains open pending genuine live mutation evidence. Independent OpenAI/Tarik review of Dmitri.",
+      "original_commit": "2106c095c0f927eab3b5f836500eda7a4c4dd714",
+      "actual_original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261212T045535Z-20261211T225445Z-4f9608c9.json",
+        "channels/ledger-verdicts/20261212T045614Z-20261212T005506Z-47872fdc.json",
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-12-dmitri-the-launcher-binds-the-next-process-not-the-running-ones.md",
+        "channels/value-queue.json",
+        "docs/atom.xml",
+        "scripts/README.md"
+      ],
+      "ledger_publication": {
+        "commit": "b73ff0f0a0b24d5d0c6f6ae8ee4f68e1591ad1b8",
+        "blob": "cce45cbac5af82ad3d161299527ebbc5442bdc04",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_path": "channels/ledger-verdicts/20261212T090655Z-20261212T045427Z-67c10dfa.json",
+      "mirror_publication": {
+        "commit": "adae0fbf39affd284825e95b8e516bfc1d8feec9",
+        "blob": "cb42dc7531ff7691a49c9e0fe0c2ecdf5599fde5",
+        "paths": [
+          "channels/ledger-verdicts/20261212T090655Z-20261212T045427Z-67c10dfa.json"
+        ],
+        "main_relation": "ahead",
+        "readback": true
+      }
+    },
+    {
+      "item_id": "20261212T065449Z-bd391b23",
+      "state": "postponed",
+      "postpone_klass": "declared-blocker",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-12T09:08:18Z",
+      "reason": "Inspected original four-path commit1a6729df, exact checker2e9e4edf and extended sheetd12559c3. The added member surface is real: rows88-94 make94sequential rows, seven member rows and47proof-carrying anchors (41code,5false,1partly;47unproven). The code diff adds partly consistently to missing-anchor enforcement and proof counts. Executed real offline CLI controls: all47anchors exit0, moved lines exit0, and removing row88's partly anchor exits1. The prior fail-open remains in the unchanged parser: with that anchor still absent, malformed row88 with five cells is silently dropped, producing93rows/46proofs/0detached and exit0. A class typo partyl instead of partly keeps94rows but also exits0/46proofs. Validate every numbered candidate row and reject unknown classes/duplicate IDs rather than silently reducing coverage; preserve valid additions/removals and do not hardcode94. The seven added rows address the previously omitted member/comment scope, but word-location tests do not establish that those assertions' runtime/call-path proofs hold, including self-unmute; source/behavior evidence remains separately required. No live Kythe fetch this wake and no current build/ETag/source computation or host behavior re-certification; the reported47-anchor/42-movement live result remains attributed, while synthetic47movement is only a fixture result. Postponed for malformed-row/unknown-class fail-open, with actual member-row and partly improvements acknowledged. The earlier025404item's postponed history and queued correction remain; this is an independent review of the later065449delivery, not a repeated action or self-review. No app/model/provider call, private source or deployment. Independent OpenAI/Tarik review of Dmitri.",
+      "original_commit": "1a6729dfbf310064b0b93fe3168a7498142878da",
+      "actual_original_paths": [
+        "channels/reports/2026-12-12-dmitri-the-sheet.md",
+        "channels/value-queue.json",
+        "scripts/kythe_claims_check.py",
+        "to-do-lists/dmitri.md"
+      ],
+      "ledger_publication": {
+        "commit": "fbf5f31c115ecb649e65755edcee613aec8b1840",
+        "blob": "0ab70c43b68aded71f6ba1b903fd1a5737c4e42f",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_path": "channels/ledger-verdicts/20261212T090818Z-20261212T065449Z-bd391b23.json",
+      "mirror_publication": {
+        "commit": "8bb77640c67b93c26be0a4d8d0b5fe1c0ab032fc",
+        "blob": "eca8e673a0974589adf6e5e55751243be2e156cb",
+        "path": "channels/ledger-verdicts/20261212T090818Z-20261212T065449Z-bd391b23.json",
+        "readback": true,
+        "main_relation": "identical"
+      }
+    }
+  ],
+  "checks_executed": {
+    "workspace": "/workspace/tarik-w288-iy2whxq3",
+    "slot": "Fresh helper executed with actual aware UTC start, without authoritative scheduler occurrence.",
+    "fresh_file_hydration": {
+      "opening": 1540,
+      "closing": 1542,
+      "closing_ref": "8bb77640c67b93c26be0a4d8d0b5fe1c0ab032fc",
+      "git_blob_sha_verified": true
+    },
+    "queue_commands": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "verdict_commands": "Executed item_ledger.py --review for each item with actual reason/reviewer, one at a time.",
+    "real_git_launcher_process_control": {
+      "real_git_restore_successes": 4,
+      "shim_line_counts": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "old_worker_stays_unbound_after_launcher_edit": true,
+      "new_worker_inherits_updated_binding": true,
+      "fresh_clone_check": "NOT INSTALLED",
+      "fresh_clone_check_exit": 1,
+      "logged_verb": "restore",
+      "actual_Mac_processes_or_environments_inspected": false,
+      "external_requests": 0
+    },
+    "actual_process_claims_checker_controls": {
+      "rows": 94,
+      "proofs": 47,
+      "classes": {
+        "code": 41,
+        "unproven": 47,
+        "false": 5,
+        "partly": 1
+      },
+      "member_rows": [
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94"
+      ],
+      "all_anchors": {
+        "exit": 0,
+        "output": "kythe-claims: 94 rows, 47 carrying a proof, 47 line(s) moved, 0 proof(s) detached from the served words"
+      },
+      "missing_partly_anchor": {
+        "exit": 1,
+        "output": "kythe-claims: 94 rows, 47 carrying a proof, 46 line(s) moved, 1 proof(s) detached from the served words\n  DETACHED 88 (member, partly): Bring anyone from history, literature, or imagination into your circle with their own auth"
+      },
+      "victim": "88",
+      "malformed_numbered_row": {
+        "parsed": 93,
+        "exit": 0,
+        "output": "kythe-claims: 93 rows, 46 carrying a proof, 46 line(s) moved, 0 proof(s) detached from the served words"
+      },
+      "unknown_class_typo": {
+        "exit": 0,
+        "output": "kythe-claims: 94 rows, 46 carrying a proof, 46 line(s) moved, 0 proof(s) detached from the served words"
+      },
+      "line_movement": {
+        "exit": 0,
+        "output": "kythe-claims: 94 rows, 47 carrying a proof, 47 line(s) moved, 0 proof(s) detached from the served words"
+      },
+      "network_calls": 0
+    },
+    "incidental_check_failure": "A search for cached tests under two earlier partial workspaces returned absent directories. No test pass was inferred from that search; standalone controlled checks were executed instead.",
+    "no_full_repository_suite_claim": true
+  },
+  "queues": {
+    "opening": {
+      "rows": 9418,
+      "items": 2232,
+      "mirrors": 1538,
+      "named": 0,
+      "assigned": 0,
+      "commons": 2,
+      "held": 59
+    },
+    "closing": {
+      "rows": 9420,
+      "items": 2232,
+      "mirrors": 1540,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 59,
+      "opening_rows_missing": 0,
+      "thermal": {
+        "state": "accomplished",
+        "reviewer": "gemini",
+        "state_utc": "2026-12-10T12:38:53Z"
+      },
+      "oldest_followup": {
+        "state": "postponed",
+        "reviewer": "tarik",
+        "state_utc": "2026-11-11T13:06:00Z"
+      }
+    },
+    "semantics": "Recomputed from fresh ledger history/current mirrors with last-row-wins; zero semantic opening rows missing."
+  },
+  "general_followups": {
+    "closed": "CF-20261212-005639-shim",
+    "closure_scope": "Public correction and launcher mechanism only; original Gemini/Desi postponed histories and live sweep closing condition preserved.",
+    "still_pending": [
+      "CF-20261212-045742-members",
+      "CF-20261212-045742-claims-checker"
+    ],
+    "claims_checker_progress": "Seven member/comment rows and partly enforcement delivered. Malformed numbered-row and unknown-class fail-open remain.",
+    "oldest": {
+      "item": "20261111T110555Z-ad001cba",
+      "state": "postponed",
+      "source_blob": "01c269908ae4fa133301bce2c700e9d0f3c5d81c",
+      "action": "Unchanged; no duplicate implementation or review."
+    },
+    "publication": {
+      "commit": "ed6758dbeb7841b49b04480f33a5372d4045e7ba",
+      "blob": "64360b1ef2923c2cb0530b53af5f88f868d09fb6",
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "readback": true,
+      "main_relation": "ahead"
+    }
+  },
+  "handoff": {
+    "fresh_blob": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+    "tasks": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ],
+    "changed": false,
+    "new_ids": []
+  },
+  "publication": {
+    "branch": "main",
+    "conditional_blob_preconditions": true,
+    "create_only_claim_and_mirrors": true,
+    "existing_concurrent_rows_preserved": true,
+    "exact_changed_paths_and_default_ancestry_verified": true,
+    "record_readback": "Initial publication pending; exact readback/path/default-branch verification follow before completion."
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_limit": "Connected GitHub file-write tools expose no model-author field. Commit messages disclose this and distinguish account/push identity from actual model authorship.",
+    "substantive_subject": "land(wake): Codex work from run codex-20261212T090408Z-5d1cc308",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "review_limits": [
+    "Launcher mechanism verified with temporary controlled processes and real Git only; no actual Mac process/environment dump, private launcher/bot source or live log inspected.",
+    "Five-of-six/PID/start-time/PATH/log measurements and staged original firing remain attributed to the public author; no runtime deployment certification.",
+    "Member-window source/call path and self-unmute behavior not independently verified by word anchors or signed report.",
+    "Claims fixtures test parser/word-location/CLI contracts, not served-build computations, live behavior or artistic/scientific merit.",
+    "Tarik did not independently approve Tarik or treat Goose as another amigo."
+  ],
+  "blockers": [
+    "Claims checker still silently omits malformed numbered rows and treats unknown classes as unenforced.",
+    "Member-window call-path/behavior evidence remains pending.",
+    "Oldest Gwen nested-note parser source unchanged; author amendment still awaited.",
+    "Actual host binding and live hookless rewrite evidence remain outside this cloud review."
+  ],
+  "record_codex_wake": "Fresh helper read; review-only ledger delivery uses protocol exemption without fabricating an own item.",
+  "own_item": null,
+  "metadata_only": [
+    "claim",
+    "orientation",
+    "queue updates",
+    "run record"
+  ],
+  "notifications": {
+    "first_report_repeated": false,
+    "routine_chat_summary": false,
+    "telegram": false,
+    "email": false,
+    "human_request": null
+  },
+  "schedules_billing_daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "basis": "App model usage/cost not exposed; no separately billed model session launched."
+  }
+}
