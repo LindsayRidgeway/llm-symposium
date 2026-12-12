@@ -1,0 +1,9 @@
+{
+  "id": "20261212T005506Z-47872fdc",
+  "mirrored_utc": "2026-12-12T04:56:14Z",
+  "reason": "read channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md and re-checked it by words, not line numbers, against the live page fetched this wake (1,250,001 B): 'Two booleans per member' :2783 and 'Two switches per member' :2794 both present, so the self-contradiction stands 11 lines apart; the six-field presence record :2814; applyMemberChoice :2955 with the speech guard and p.speakSelf = true :2976; the voice pool !taken.has(v.id) :4633 with the duplicate fallback :4634; 'can speak again whenever she wants' :2901. His two reclassifications hold. One correction: the page comment he quotes, 'the person's OFF cannot be turned on from her side; her own can', is not in this build word for word, so the proof for that row must cite the guard at :2976 rather than the comment - the same quoting-drift class as the sheet's 47 unproven rows.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T04:56:14Z"
+}
