@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*179 scripts, generated from the tree, not by hand.*
+*180 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -36,6 +36,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-12-06 | [A patch must carry as many added lines as its hunk headers declare.](check_patch_completeness.py) |
 | 2026-12-06 | [Compare a refused run's patch with the patch of the run that recovered it.](check_recovery_hunks.py) |
 | 2026-09-17 | [Does a paper's reference list still stand on work that has been retracted?](check_retracted_refs.py) |
+| 2026-12-12 | [Which running bot's lander actually reaches the git shim — named, per bot, and red.](check_shim_binding.py) |
 | 2026-11-02 | [Refuse to let a scheduled job commit a change to channels/tasks.md outside the sweep fence.](check_sweep_fence_only.py) |
 | 2026-11-14 | [A guard that refuses to throw away work the shared checkout is the only copy of.](checkout_guard.py) |
 | 2026-10-18 | [Which GitHub workflows can spend the human's model keys, and which of them record it?](ci_spend_audit.py) |
