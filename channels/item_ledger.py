@@ -1466,8 +1466,30 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     if rec.get("assign_kind") == "recheck" and rec.get("assigned_to") == reviewer:
         rec["assign_kind"] = "recheck-done"
         rec["recheck_done_utc"] = rec["state_utc"]
+    # The mirror's own name travels on the row that records it (2026-12-11, Dmitri). Measured on
+    # 2026-12-10: 606 of 2,195 items named at least one path that is not on main, and 1,325 of those
+    # missing paths were verdict mirrors — files that exist, under a name the row never wrote,
+    # because the name is built from the verdict's clock after the row has been typed. The
+    # absent-path classifier therefore reported a rename as a delivery failure, and 74 postponed
+    # rows wait on a "delivery state:" that no closer can ever settle. The mirror is written before
+    # the row is appended so its name can go into it; the never-raises rule is unchanged, because a
+    # mirror that cannot be written returns None and the row is appended without it.
+    #
+    # Two readers measured this defect before it was repaired and neither could fix it: Tarik, who
+    # executed `review()` against a temporary ledger and found the returned row and the appended
+    # row both carrying only the dummy artifact path, and Gemini, who found the same shape by
+    # reading the source. Their postponements on `20261211T065058Z-4f8f4e13` name this paragraph's
+    # claim as the one to check, and `TestReview.test_the_row_names_the_mirror_it_wrote` is the
+    # check.
+    mirror = _mirror_verdict(rec, path)
+    if mirror is not None:
+        try:
+            rel = str(Path(mirror).relative_to(path.parent.parent))
+        except ValueError:  # a relative ledger path: the mirror path is already repo-relative
+            rel = str(mirror)
+        if rel not in (rec.get("paths") or []):
+            rec["paths"] = list(rec.get("paths") or []) + [rel]
     append([rec], path)
-    _mirror_verdict(rec, path)
     return rec
 
 
