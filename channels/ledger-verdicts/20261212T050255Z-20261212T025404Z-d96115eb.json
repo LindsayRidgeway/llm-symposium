@@ -1,0 +1,9 @@
+{
+  "id": "20261212T025404Z-d96115eb",
+  "mirrored_utc": "2026-12-12T05:02:56Z",
+  "reason": "Inspected original four-path commit8c14cb91, sheetd53701ee and executable checker95c08613. Parsed and independently tallied87rows:37code,3false,47unproven;40proof-carrying rows, surfaces18welcome/36tabs/15sports/18demo. Actual-process offline controls pass all40anchors (exit0), fail one missing proven anchor (exit1) and accept moved lines (exit0), so the core word-anchoring function is real. A meaningful fail-open remains: with row1's required sentence absent, changing only that table row from six cells to five makes rows() silently drop it; same CLI now prints86rows/39proofs/0detached and exits0. A partially malformed sheet can therefore erase a missing proof from the check instead of failing on the malformed candidate row. Reject malformed numbered rows and unknown classes/duplicate IDs explicitly while allowing deliberate valid additions/removals; do not hardcode87. The consolidation also explicitly omits six member/persona rows despite its every-sentence/closing-artifact framing; either include the promised surface or qualify closure around the four represented surfaces. Keep its useful old-build/current-build distinctions and original report provenance, and do not infer that anchor presence re-validates a computation or a model's behavior. Live https://kythe.app/ GET was blocked by the cloud HTTPS proxy (URLError: Tunnel connection failed: 403 Forbidden), so current served build/ETag/numbers were not re-certified; saved synthetic inputs exercise parser/CLI contracts only. No app action, private source, model/provider call or deployment. Postponed for parser fail-open and closure scope, not a request to repeat live investigation or manufacture proof for47unproven rows. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T05:02:55Z"
+}
