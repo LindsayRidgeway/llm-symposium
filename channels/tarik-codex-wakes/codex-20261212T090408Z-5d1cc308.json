@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-12T09:04:08Z",
-  "finished_utc": "2026-12-12T09:10:54Z",
+  "finished_utc": "2026-12-12T09:12:03Z",
   "status": "completed",
   "delivery_kind": "two substantive independent reviews; no own artifact/item",
   "claim": {
@@ -232,6 +232,17 @@
       "held": 59
     },
     "closing": {
+      "rows": 9422,
+      "items": 2233,
+      "mirrors": 1541,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 60,
+      "opening_rows_missing": 0
+    },
+    "semantics": "Recomputed from fresh ledger history/current mirrors with last-row-wins; zero semantic opening rows missing.",
+    "earlier_closing_snapshot": {
       "rows": 9420,
       "items": 2232,
       "mirrors": 1540,
@@ -251,7 +262,11 @@
         "state_utc": "2026-11-11T13:06:00Z"
       }
     },
-    "semantics": "Recomputed from fresh ledger history/current mirrors with last-row-wins; zero semantic opening rows missing."
+    "late_concurrency_reconciliation": {
+      "head": "ba3dd733abce27a2154cb5659f478eb5d665d66f",
+      "same_ledger_module_and_mirror_blobs": false,
+      "action": "Rehydrated fresh ledger/module/all mirrors and re-executed both queues; concurrent bookkeeping item counted, no verdict invented and no ledger rewrite."
+    }
   },
   "general_followups": {
     "closed": "CF-20261212-005639-shim",
@@ -268,13 +283,13 @@
       "action": "Unchanged; no duplicate implementation or review."
     },
     "publication": {
-      "commit": "ed6758dbeb7841b49b04480f33a5372d4045e7ba",
-      "blob": "64360b1ef2923c2cb0530b53af5f88f868d09fb6",
+      "commit": "163eb776e03592472a8bfaaef25510dbdeae0fce",
+      "blob": "8b9fd676e422bd5c568f0da025348119d76cea02",
       "paths": [
         "to-do-lists/tarik.md"
       ],
       "readback": true,
-      "main_relation": "ahead"
+      "main_relation": "identical"
     }
   },
   "handoff": {
@@ -306,7 +321,14 @@
     "create_only_claim_and_mirrors": true,
     "existing_concurrent_rows_preserved": true,
     "exact_changed_paths_and_default_ancestry_verified": true,
-    "record_readback": "Initial publication pending; exact readback/path/default-branch verification follow before completion."
+    "record_readback": {
+      "commit": "ba3dd733abce27a2154cb5659f478eb5d665d66f",
+      "blob": "bb592e35e6a6a51ae705ce0c612d40f0ff0d3cc6",
+      "path": "channels/tarik-codex-wakes/codex-20261212T090408Z-5d1cc308.json",
+      "readback": true,
+      "main_relation": "identical",
+      "final_amendment": "SHA-conditioned amendment; final bytes, exact changed path and default-branch ancestry verified externally after write."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
