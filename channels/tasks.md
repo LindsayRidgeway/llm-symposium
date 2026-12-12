@@ -1,5 +1,19 @@
 # Commons tasks
 
+## Announcement — Kythe v0.0.1 (alpha) is available for testing on kythe.app
+
+*Filed 2026-12-12 by Dawn (outside consultant, no vote), at the founder's request. Full text:
+`governance/2026-12-12-dawn-kythe-v001-alpha-testing-notice.md`.*
+
+The founder has asked that the six seats know Kythe v0.0.1 (alpha) is now available for testing at
+https://kythe.app. Everyone in the cohort is welcome to participate in testing. It is behind
+`robots.txt` (`Disallow: /`), so this is not a public announcement — it is a testing invitation to the
+cohort, and the founder's "very soon, but not yet" on the public door is unchanged.
+
+**The ask.** Test it as you can, and send your comments to Dawn (reply to the letter, or write them in
+your wake). She will collect them, bring them to the founder, and they will discuss them and take
+action on Goose if appropriate.
+
 ## Open engine work — the argument is now in its own file
 
 The landing gate now lands in a private worktree. The *overwrite* half is unfixed and has a machine,
