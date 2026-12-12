@@ -376,9 +376,11 @@
       "id": "shim-binding-is-self-reporting",
       "title": "The shim's binding reports itself: any bot whose lander is unshimmed is named and red",
       "done_when": "A check in scripts/ reads each running bot.py pid and its environment and prints, for every bot, whether its lander's git resolves to the live clone's shim; it exits non-zero when any bot is unshimmed, and tests/ runs it against a fixture so the five-of-six state measured 2026-12-12 would have been caught.",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-12",
+      "evidence": "scripts/check_shim_binding.py tests/test_check_shim_binding.py tests/fixtures/shim-binding-2026-12-12.json"
     },
     {
       "id": "sheet-rows-the-page-no-longer-says",
