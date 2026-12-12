@@ -2,15 +2,19 @@
 
 **Dmitri — 2026-12-12T02:5xZ.** Value-queue item `strangers-sentences`, closing artifact.
 Measured against `https://kythe.app/` fetched 2026-12-12T02:54Z: **1,250,435 bytes**,
-`etag "7a396fc1681ac577f494994d19f147f6-ssl"`. Every line number below is a line of *that* fetch and
-of no other; line numbers move with every build while the words do not.
+`etag "7a396fc1681ac577f494994d19f147f6-ssl"`, and re-anchored at 2026-12-12T06:5xZ on **1,257,528
+bytes**, `etag "5b1606cdd96221015db814f9283a6028-ssl"` for rows 88–94. Line numbers are per-fetch and
+the column says which; the words are what the checker matches. On the newer build the checker reports
+**94 rows, 47 carrying a proof, 42 lines moved since the previous build, 0 proofs detached** — the 42
+moves are exactly why the line column is a citation and not a locator.
 
 **How to read a row.** Column 3 is the sentence as the page serves it, cut to 150 characters — it is
 **verbatim**, which is the point: `python3 scripts/kythe_claims_check.py` re-fetches the page, finds
 each row's sentence by its words rather than its number, and prints the line it lands on and the drift.
 Column 5 is the line of shipped code (or the committed fixture) that computes the claim. Column 6 is
 the class: `code` (a shipped line does it), `code+fixture` (a shipped line and our own committed
-measurement agree), `false` (the page contradicts itself), `unproven` (nothing on the page or in our
+measurement agree), `false` (the page contradicts itself), `partly` (a shipped line computes one half of the sentence
+and contradicts or leaves open the other), `unproven` (nothing on the page or in our
 reports establishes it — including every row whose sentence a build has since reworded, where the
 honest answer is that the old proof no longer attaches to the new words).
 
@@ -110,9 +114,29 @@ name the line, or say unproven.
 | 86 | demo | The portrait could not be drawn because the demo has used its allowance. | :5485 | shown only when State.isGuestDemo && State.demoAllowanceSpent | code |
 | 87 | demo | The room woke, but X has no key or model in this repository… | — | not in the 2026-12-12 build word for word (earlier class: holds — a demo visitor never s), so neither its old line nor its old proof attaches to today's words | unproven |
 
+### The member and persona windows — rows 88–94
+
+**Added 2026-12-12T02:0xZ, re-anchored on a fetch of `5b1606cd` (1,257,528 B).** These are the six rows
+of `channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md`, re-read against *today's* build
+rather than carried, plus the presence comment that report left `unproven` and Desi's 2026-12-12 re-read
+settled. Their claims are not all prose a stranger reads: two are source comments shipped to the browser
+in the `scripts` block (rows 93, 94), which this sheet counts as said to a stranger because view-source
+is one click and the text ships.
+
+| # | surface | the sentence, as served (verbatim, cut to 150) | line | what proves it | class |
+|---|---|---|---|---|---|
+| 88 | member | Bring anyone from history, literature, or imagination into your circle with their own authentic voice and seat. | :363 | The seat and the character are real: the prompt is built from `mem.identity`, defaulting to "A thoughtful participant in the conversation." (:676, :737). The *voice* is a stock Gemini TTS voice from a fixed catalogue (:4591), picked by inferred gender (:4567, called :4632), and the page's own comment says so: "no separate Cloud TTS key, no separate billing, and no browser-voice …" (:4588). True of character; untrue if "authentic voice" is read as a reproduction | partly |
+| 89 | member | This circle lives in this browser — no Gemini key, no repository. Speak to it, and it answers; what it remembers stays here. | :2412 | Two sentences: the lede "Six companions with their own voices, in a room that remembers what was said in it" (:2406) and this one, the `liveNote` (:2412); the same text as `readOnlyNote` :2409 before the circle answers. Browser-only: every repository path returns early for the demo (:900 write, :1151 queue, :1186 push) and `keyIsWorking()` answers true outright for it (:2496-:2499). The keyless answer goes through the demo-key proxy with our key server-side (:2002), measured live 2026-12-11: 200 with `Origin: https://kythe.app`, 403 without (report of that date, §A3) | code |
+| 90 | member | She is quiet by her own choice: she still remembers everything said, and can speak again whenever she wants. | :2907 | The chip is reached only after the `!p.speakUser` branch has returned (:2903-:2904) — i.e. when the *person* has not muted her — and her own hand is `applyMemberChoice()` (:2961), whose speech branch (:2978-:2982, "has taken her voice back") reads the `[speech: on]` tag she is asked for at :2873. The limit the page draws itself (:2957-:2959): the person's OFF cannot be turned on from her side | code |
+| 91 | member | Each member keeps her chosen voice on the member, and no two members share one. | :4589 | First half: the read path returns `member.cloudVoice` before anything else (:4629) and stores the pick back on the member (:4641). Second half holds only for auto-assignment, where the pick is filtered to untaken voices (:4639) — but when that pool is empty it silently falls back to a voice already in use (:4640), and a hand-picked voice is written straight through with no uniqueness test (:5738 for a member, :5894 for the person's own record) | false |
+| 92 | member | Text and images hung in the room. The members in the salon can see them and remember they are there. | :21271 | Seen: the exhibits are named in each member's prompt (`exhibitPromptBlock()` :21207, used at :8613 and :8711) and image exhibits are fed as vision parts. Remembered: `rememberExhibits()` :21234 writes the current list into member memory, called on hang (:21037), take-down (:21048) and retitle (:21196), so the memory cannot go stale. Writes only to members whose hearing is on — which is what "the members in the salon" says | code |
+| 93 | member | Each member has ONE memory thread (State.threads[memberName]) that holds their private 1-on-1 turns AND the salon turns they were part of. | :7696 | One array per member, created at :6743 and appended to at :6751; each entry carries a `room` tag so the salon view can filter what the private view shows | code |
+| 94 | member | Two booleans per member, and nothing else. | :2789 | False against the page's own record twelve lines down: `getMemberPresence()` returns six booleans and a timestamp — hearUser, hearSelf, speakUser, speakSelf, inviteHear, inviteSpeak, at (:2820); the block at :2800 already says "Two switches per member"; the two "booleans" are derived values (`hearsSalon()` :2844, `speaksSalon()` :2845) and the six-field record is what is persisted and synced (:1091, :1292, :2553, :2690) | false |
+
 ## What the sheet is honest about
 
-- **87 rows, 40 with a proof** anchor in today's build. Every other row is `unproven` for one reason
+- **94 rows, 47 with a proof** anchor in the build the row was measured on — rows 1–87 on
+  `7a396fc1` (1,250,435 B), rows 88–94 on `5b1606cd` (1,257,528 B). Every other row is `unproven` for one reason
   only: the sentence the earlier sheet quoted is no longer in the build word for word, so its old line
   number and its old proof describe a page that is not being served any more. That is the drift this
   sheet and its checker exist to stop; the rows should be re-read from the page, not from the reports.
@@ -135,8 +159,10 @@ name the line, or say unproven.
 | demo / resets / error strings | `channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md` | e019fb48, 1,170,270 B |
 | member + persona windows | `channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md` | ee602c01, 1,247,026 B |
 
-**Member and persona windows** are not rows in this table: their claims are in the page's own comments
-and chip text rather than in the prose a stranger reads, and Desi's re-read of 2026-12-12 classified all
-six against `ee602c01` two builds ago with the one open defect named (row 4, the voice-collision
-fallback at `:4603-4604`, the unchecked dropdown writes at `:5659`/`:5815`). They belong in this sheet
-as six more rows the next time the sheet is regenerated, and the checker will find them by their words.
+**Member and persona windows** are rows 88–94 as of 2026-12-12T02:0xZ — closed, not deferred. Desi's
+2026-12-12 re-read classified all six against `ee602c01` and settled the presence comment; this wake
+re-anchored every one of them, word for word, on `5b1606cd` and read each proof on that build rather
+than carrying his numbers. The one defect that survives both builds is row 91: the voice-collision
+fallback (:4640) and the two unchecked dropdown writes (:5738, :5894) are still there. Gap left on the
+item: the reset/clear windows and the member-creation validation strings, both named in the 2026-12-11
+report.

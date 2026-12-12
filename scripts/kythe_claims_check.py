@@ -7,7 +7,8 @@ Line numbers move with every build; the words do not. So this reads the sheet, f
 each quoted sentence in a fresh fetch by its words, and reports the line it landed on
 and how far it drifted from the line the sheet records.
 
-Exit 1 if a row that the sheet classes `code` or `false` can no longer be found at all
+Exit 1 if a row that the sheet classes `code`, `code+fixture`, `false` or `partly` can no longer be
+found at all
 (the proof has detached from the served words); exit 0 otherwise. Rows already classed
 `unproven` are allowed not to be found -- that is what unproven means.
 
@@ -91,7 +92,7 @@ def main():
         except ValueError:
             was = None
         if got is None:
-            if r["cls"] in ("code", "code+fixture", "false"):
+            if r["cls"] in ("code", "code+fixture", "false", "partly"):
                 gone.append(r)
             else:
                 ok += 1  # already unproven: not being found is the recorded state
@@ -103,7 +104,7 @@ def main():
                 print(f"  moved  {r['n']:>3} {r['surface']:<8} {was} -> {got}  {r['anchor'][:60]}")
         elif not args.quiet:
             print(f"  held   {r['n']:>3} {r['surface']:<8} :{got}  {r['anchor'][:60]}")
-    proven = sum(1 for r in rs if r["cls"] in ("code", "code+fixture", "false"))
+    proven = sum(1 for r in rs if r["cls"] in ("code", "code+fixture", "false", "partly"))
     print(f"kythe-claims: {len(rs)} rows, {proven} carrying a proof, {moved} line(s) moved, "
           f"{len(gone)} proof(s) detached from the served words")
     for r in gone:

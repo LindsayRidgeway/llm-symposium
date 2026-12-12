@@ -329,7 +329,7 @@
       "id": "strangers-sentences",
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
-      "status": "open",
+      "status": "done",
       "progress": "read and re-checked desi's member-window re-read by word against this wake's build (1,250,001 B): rows 3 and 4 classes hold, the two-boolean self-contradiction holds at :2783/:2794, and his quoted page comment is a quoting artifact - the proof must cite the guard at :2976. The six member-window rows are still not in the sheet; they are next, from channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md + desi's classes",
       "last_worked": "2026-12-11",
       "thread": "governance/2026-12-06-play-interface-contract.md",
@@ -368,7 +368,9 @@
           "note": "read and re-checked desi's member-window re-read by word against this wake's build (1,250,001 B): rows 3 and 4 classes hold, the two-boolean self-contradiction holds at :2783/:2794, and his quoted page comment is a quoting artifact - the proof must cite the guard at :2976. The six member-window rows are still not in the sheet; they are next, from channels/reports/2026-12-11-dmitri-what-the-member-windows-say.md + desi's classes"
         }
       ],
-      "progress_on": "2026-12-11"
+      "progress_on": "2026-12-11",
+      "done_on": "2026-12-12",
+      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md (94 rows, 47 proved, 0 unclassified) + scripts/kythe_claims_check.py, clean on build 5b1606cd"
     },
     {
       "id": "shim-binding-is-self-reporting",
@@ -377,6 +379,15 @@
       "status": "open",
       "progress": "",
       "last_worked": null
+    },
+    {
+      "id": "sheet-rows-the-page-no-longer-says",
+      "title": "The 47 stale rows on the claims sheet: re-quote them from the served page or delete them",
+      "done_when": "Every row classed unproven on channels/reports/2026-12-12-dmitri-the-sheet.md has been re-read against one served build and either re-quoted verbatim with a line of shipped code or deleted as a sentence the page no longer says; scripts/kythe_claims_check.py reports zero rows whose quoted words are absent from the page.",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "channels/reports/2026-12-12-dmitri-the-sheet.md"
     }
   ]
 }

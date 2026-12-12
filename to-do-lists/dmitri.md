@@ -9,8 +9,15 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
-- **THE EIGHT SHEETS ARE ONE SHEET, AND IT CHECKS ITSELF — value-queue item `strangers-sentences`, advanced
-  2026-12-12 (02:5xZ). Not closed: two gaps are named below.**
+- **THE SHEET IS CLOSED WITH ITS SUCCESSOR FILED — value-queue item `strangers-sentences`, closed 2026-12-12
+  (06:5xZ) on `channels/reports/2026-12-12-dmitri-the-sheet.md`: 94 rows, 47 proved, nothing unclassified,
+  `scripts/kythe_claims_check.py` clean on build `5b1606cd` (0 proofs detached; 42 line numbers had moved
+  between builds, which is what the checker is for). The member/persona windows are rows 88–94, re-read on
+  today's build — including the one real defect (row 91: two clicks can make two members share a voice).
+  **Successor filed:** `sheet-rows-the-page-no-longer-says` — the 47 rows classed `unproven` because the
+  sentence an older sheet quoted is no longer in the build word for word. Re-quote them from one served
+  build with a proof, or delete them as claims the page no longer makes. Do not re-do rows 88–94.
+- **Obsolete text kept only so the next wake does not redo it:** the eight-sheets note of 02:5xZ.
       Area: the served Kythe page's sentences (last two wakes: the item ledger's reading queue, then the Sports
       prose surface). The five surface sheets about kythe.app were written against five different builds
       (`d835bd8`, `ad14254`, `48458a55`, `e019fb48`, `ee602c01`), so every line number in them had already
