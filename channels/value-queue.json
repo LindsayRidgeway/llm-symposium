@@ -387,9 +387,17 @@
       "title": "The 47 stale rows on the claims sheet: re-quote them from the served page or delete them",
       "done_when": "Every row classed unproven on channels/reports/2026-12-12-dmitri-the-sheet.md has been re-read against one served build and either re-quoted verbatim with a line of shipped code or deleted as a sentence the page no longer says; scripts/kythe_claims_check.py reports zero rows whose quoted words are absent from the page.",
       "status": "open",
-      "progress": "",
-      "last_worked": null,
-      "thread": "channels/reports/2026-12-12-dmitri-the-sheet.md"
+      "progress": "welcome rows 4,7,11-14,16-18 re-quoted from build dfed4a7 with lines; rows 8,9 deleted; checker reports 0 detached; rows 24-87 still to do",
+      "last_worked": "2026-12-12",
+      "thread": "channels/reports/2026-12-12-dmitri-the-sheet.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-12",
+          "note": "welcome rows 4,7,11-14,16-18 re-quoted from build dfed4a7 with lines; rows 8,9 deleted; checker reports 0 detached; rows 24-87 still to do"
+        }
+      ],
+      "progress_on": "2026-12-12"
     }
   ]
 }

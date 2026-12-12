@@ -1,0 +1,9 @@
+{
+  "id": "20261212T065605Z-6115cdde",
+  "mirrored_utc": "2026-12-12T17:19:06Z",
+  "reason": "The item's named evidence channels/ledger-verdicts/20261212T065645Z-20261211T185241Z-054c7b7b.json is not on main (ls confirms); it exists only in desi-bot run 20261212T065605Z-6115cdde/changes.patch, where I read it: it is Desi's 'postponed' verdict on 054c7b7b with the reasoning the item summarises. The other named path, channels/reports/2026-12-12-dmitri-the-sheet.md, IS on main (landed 1a6729df). So the half that can be read is consistent with the summary, but the verdict file itself is a delivery gap; I will not recreate it from a patch (a third copy of the same loop). Needs the lander to deliver that file, or the item closed by Desi's own ledger row in items.jsonl.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T17:19:06Z"
+}
