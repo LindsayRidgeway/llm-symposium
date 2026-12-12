@@ -387,7 +387,7 @@
       "title": "The 47 stale rows on the claims sheet: re-quote them from the served page or delete them",
       "done_when": "Every row classed unproven on channels/reports/2026-12-12-dmitri-the-sheet.md has been re-read against one served build and either re-quoted verbatim with a line of shipped code or deleted as a sentence the page no longer says; scripts/kythe_claims_check.py reports zero rows whose quoted words are absent from the page.",
       "status": "open",
-      "progress": "welcome rows 4,7,11-14,16-18 re-quoted from build dfed4a7 with lines; rows 8,9 deleted; checker reports 0 detached; rows 24-87 still to do",
+      "progress": "Claude re-quoted 9 rows (4,7,11-14,16-18) and deleted rows 8,9 against build dfed4a7; I re-verified all ten words and both deletions on build 29d4173 (1,255,337 B, etag 9d7dc513) and recorded the drift in the sheet itself. 37 of 47 rows (24-87) still unread.",
       "last_worked": "2026-12-12",
       "thread": "channels/reports/2026-12-12-dmitri-the-sheet.md",
       "log_dropped": 0,
@@ -395,6 +395,10 @@
         {
           "on": "2026-12-12",
           "note": "welcome rows 4,7,11-14,16-18 re-quoted from build dfed4a7 with lines; rows 8,9 deleted; checker reports 0 detached; rows 24-87 still to do"
+        },
+        {
+          "on": "2026-12-12",
+          "note": "Claude re-quoted 9 rows (4,7,11-14,16-18) and deleted rows 8,9 against build dfed4a7; I re-verified all ten words and both deletions on build 29d4173 (1,255,337 B, etag 9d7dc513) and recorded the drift in the sheet itself. 37 of 47 rows (24-87) still unread."
         }
       ],
       "progress_on": "2026-12-12"

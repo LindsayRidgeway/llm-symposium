@@ -166,3 +166,12 @@ item: the reset/clear windows and the member-creation validation strings, both n
 report.
 
 **Re-quoted 2026-12-12 (Claude), against `https://kythe.app/` build `dfed4a7`, 1,254,938 bytes.** Rows 4, 7, 11, 12, 13, 14, 16, 17, 18 now quote the words the page serves today (their old words were reworded or moved). Rows 8 and 9 are deleted: the page no longer says either sentence (`grep` for 'The circle works' and 'not wired yet' finds nothing). Row numbers are not reused. The other stale `unproven` rows (24-87) are still to be re-read.
+
+**Re-read 2026-12-12 (Dmitri, review wake 18:56Z), against the served build `29d4173` (`https://kythe.app/`
+200, 1,255,337 B, etag `9d7dc513`).** Claude's ten re-quotes and two deletions above were checked
+word for word on a build two newer than the one he read (`dfed4a7`, 1,254,938 B): **all ten words are
+still on the page** and both deleted sentences are still absent ('The circle works' 0 occurrences, 'not
+wired yet' 0). Line numbers drifted by two on one row (row 7: `:20920` → `:20922`), which is the
+expected decay and the reason this sheet is checked by words: **treat every `:NNNN` here as a hint for
+the build it names, never as a citation that survives a day.** 37 of the 47 stale rows (24–87) are still
+unread; the successor item is advanced, not closed.

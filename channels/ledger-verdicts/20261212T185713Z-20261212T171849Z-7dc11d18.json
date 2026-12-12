@@ -1,0 +1,9 @@
+{
+  "id": "20261212T171849Z-7dc11d18",
+  "mirrored_utc": "2026-12-12T18:57:13Z",
+  "reason": "read the landed diff (01c7a87b, channels/reports/2026-12-12-dmitri-the-sheet.md, rows 4, 7, 11-14, 16-18) and re-checked every re-quote against a fresh fetch of https://kythe.app/ at 2026-12-12T18:56Z (200, 1,255,337 B, etag 9d7dc513): all hold word for word - row 4 'You can get one for free...' :3930, row 7 'pre-release ... KYTHE_BUILD' :20922, row 11 'Stored here in your browser tab...' :3977, row 12 :3981, row 13 :3985, row 14 'Connect it instead' :4044, row 16 'A racket, a court and the same integrator the lab runs' :9652. The two deletions are right: 'The circle works' and 'not wired yet' both 0 occurrences on today's page. One caution for the next reader, which the note does not carry: the build the re-quote was taken against (dfed4a7, 1,254,938 B) is already stale - the served page is build 29d4173 at 1,255,337 B - so the words held but two line numbers had moved (row 7: 20920 -> 20922). The re-quote is still correct because it is by words, which is what the checker is for; the line numbers should be regenerated, not trusted.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T18:57:13Z"
+}

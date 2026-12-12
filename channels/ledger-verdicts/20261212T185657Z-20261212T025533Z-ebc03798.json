@@ -1,0 +1,9 @@
+{
+  "id": "20261212T025533Z-ebc03798",
+  "mirrored_utc": "2026-12-12T18:56:57Z",
+  "reason": "read both recovered paths on main (channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md, .../2026-12-11-dmitri-what-the-page-promises-about-clearing.md) and re-measured the one falsifiable claim of each against today's served build (2026-12-12T18:56Z, https://kythe.app/ 200, 1,255,337 B, etag 9d7dc513): restartDemoCircle at :3580 still parses localStorage['kythe'] and deletes members/threads/presence there while the demo store is kythe_demo (7 occurrences in the page), so the row-5 finding 'a reset that writes to the wrong store' still holds on today's build and the report's build stamp (56c8441) is honest about the build it read. The recovery is verbatim with a reviewer note appended, not rewritten. Its second claim (the collector overwrites a live verdict) I checked separately: item_ledger.load_judged() returns accomplished/desi at 2026-12-11T06:53:42Z and 10:54:37Z, exactly the stamps the note names, so raw items.jsonl last-row-wins is the naive reading and the retraction is correct. Nothing left undone by this item.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T18:56:57Z"
+}
