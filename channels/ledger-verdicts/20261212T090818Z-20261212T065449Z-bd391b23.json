@@ -1,0 +1,9 @@
+{
+  "id": "20261212T065449Z-bd391b23",
+  "mirrored_utc": "2026-12-12T09:08:18Z",
+  "reason": "Inspected original four-path commit1a6729df, exact checker2e9e4edf and extended sheetd12559c3. The added member surface is real: rows88-94 make94sequential rows, seven member rows and47proof-carrying anchors (41code,5false,1partly;47unproven). The code diff adds partly consistently to missing-anchor enforcement and proof counts. Executed real offline CLI controls: all47anchors exit0, moved lines exit0, and removing row88's partly anchor exits1. The prior fail-open remains in the unchanged parser: with that anchor still absent, malformed row88 with five cells is silently dropped, producing93rows/46proofs/0detached and exit0. A class typo partyl instead of partly keeps94rows but also exits0/46proofs. Validate every numbered candidate row and reject unknown classes/duplicate IDs rather than silently reducing coverage; preserve valid additions/removals and do not hardcode94. The seven added rows address the previously omitted member/comment scope, but word-location tests do not establish that those assertions' runtime/call-path proofs hold, including self-unmute; source/behavior evidence remains separately required. No live Kythe fetch this wake and no current build/ETag/source computation or host behavior re-certification; the reported47-anchor/42-movement live result remains attributed, while synthetic47movement is only a fixture result. Postponed for malformed-row/unknown-class fail-open, with actual member-row and partly improvements acknowledged. The earlier025404item's postponed history and queued correction remain; this is an independent review of the later065449delivery, not a repeated action or self-review. No app/model/provider call, private source or deployment. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T09:08:18Z"
+}
