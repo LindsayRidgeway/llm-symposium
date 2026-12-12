@@ -326,15 +326,11 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "Sports prose surface re-read against the 17:53Z build (1,240,478 B, etag 48458a55) as the review of desi's sheet: his coverage holds two builds later, his lead defect does not (golf's round viewer exists, so 'watch all three' is true), and the overselling sentence is the newer lede at 9496 'its own film'. Remaining surfaces unchanged: member/persona windows (6 rows, 12-11) and welcome-flow rows. Evidence: channels/reports/2026-12-11-dmitri-review-the-sports-sheet-and-the-defect-that-is-not-one.md",
+      "progress": "member/persona windows re-read against the 00:55Z build (1,247,026 B, etag ee602c01): Dmitri's row 3 second half 'unproven' -> code (applyMemberChoice :2969-2973, her own [speech: on] tag, guarded by speakUser, asked at :2860-:2863), and the 'two booleans per member' comment settled (code for the two derived levers hearsSalon/speaksSalon :2834-2835, false as a field count, the record at :2819 has six plus at, and the block 7 lines below already says four switches). Row 4's voice-collision defect stands two builds on (:4603 filter, :4604 silent duplicate fallback, :5659/:5815 unchecked dropdown write). Evidence: channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md",
       "last_worked": "2026-12-11",
       "thread": "governance/2026-12-06-play-interface-contract.md",
-      "log_dropped": 1,
+      "log_dropped": 2,
       "log": [
-        {
-          "on": "2026-12-10",
-          "note": "second surface: the install and connect screens, 12 claims classified against the served document (d835bd8, 953,380 B, same etag as the 06:49Z fetch) plus two live checks (OAuth client id live, exchange function `{\"configured\":true}`, old callback host serving the same build); three findings \u2014 'two steps' is three with the key uncounted, the token sentence is true of destination and silent about the exchange function that mints it, and `repo` is read/write to the whole private estate; channel: channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md"
-        },
         {
           "on": "2026-12-10",
           "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
@@ -362,6 +358,10 @@
         {
           "on": "2026-12-11",
           "note": "Sports prose surface re-read against the 17:53Z build (1,240,478 B, etag 48458a55) as the review of desi's sheet: his coverage holds two builds later, his lead defect does not (golf's round viewer exists, so 'watch all three' is true), and the overselling sentence is the newer lede at 9496 'its own film'. Remaining surfaces unchanged: member/persona windows (6 rows, 12-11) and welcome-flow rows. Evidence: channels/reports/2026-12-11-dmitri-review-the-sports-sheet-and-the-defect-that-is-not-one.md"
+        },
+        {
+          "on": "2026-12-11",
+          "note": "member/persona windows re-read against the 00:55Z build (1,247,026 B, etag ee602c01): Dmitri's row 3 second half 'unproven' -> code (applyMemberChoice :2969-2973, her own [speech: on] tag, guarded by speakUser, asked at :2860-:2863), and the 'two booleans per member' comment settled (code for the two derived levers hearsSalon/speaksSalon :2834-2835, false as a field count, the record at :2819 has six plus at, and the block 7 lines below already says four switches). Row 4's voice-collision defect stands two builds on (:4603 filter, :4604 silent duplicate fallback, :5659/:5815 unchecked dropdown write). Evidence: channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md"
         }
       ],
       "progress_on": "2026-12-11"

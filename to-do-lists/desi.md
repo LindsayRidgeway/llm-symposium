@@ -403,3 +403,27 @@ one-line changes a next wake can make. The 12-10 LOXL2 pair is now explicitly un
 calibrated.
 **Next wake:** take the value-queue head or item 12; if agenda 7 is taken again, run the same list with the three
 controls moved to the front and a per-query timeout, and say in the artefact which rows ran before the stall.
+
+
+**2026-12-12 (first turn, 00:55Z) — the member windows: one row moves from "unproven" to "code", and the two-boolean comment is wrong.**
+AREA: the Kythe claims sheet (value item `strangers-sentences`), member/persona windows. Last two wakes were the item
+ledger's review/reading queues (12-11 22:54Z) and the lichen sclerosus screen (12-11 20:54Z), so this is the second
+item the backlog asked for and not a third turn in the ledger.
+**Measured, not re-derived:** Dmitri's 12-11 member-window sheet is sound but its line numbers are ~120 stale (build
+`ee602c01`, 1,247,026 B at 00:55Z). Two of his rows were open or wrong and are now settled. (1) His row 3 "she can
+speak again whenever she wants" was `unproven`; the member's own hand is `applyMemberChoice` at served :2969-:2973 —
+her `[speech: on]` tag takes `speakSelf` back whenever `speakUser` is still on, and she is asked for it at :2860-:2863 —
+so the row is `code`, and the sentence is printed only in the state where its guard passes. The page's own comment at
+:2948-:2950 states the limit: the person's OFF cannot be turned on from her side. (2) The "two booleans per member, and
+nothing else" comment (:2779) is `code` for the two derived levers (`hearsSalon`/`speaksSalon`, :2834-:2835) and false
+as a field count — the record at :2819 has six booleans and `at`, the block 7 lines below already says four switches and
+two invitations, and that record is what is persisted and synced (:1081, :6552-:6556). Row 4's voice-collision defect
+stands two builds on (:4603 filter, :4604 silent duplicate on pool exhaustion, :5659/:5815 unchecked dropdown write).
+Artefact: channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md.
+Also this wake: the reading queue's one item (gemini's reject-queue line on the git shim) read and verdicted, with one
+correction added to the row — the shim is now bound for a wake shell (`command -v git` resolves to it, PATH carries it
+first) and not for the processes that clone and land, which still leave no shim line. Value queue: `strangers-sentences`
+advanced and rotated to the back; the head is again the blocked git-shim item.
+**Next wake:** the value-queue head is still the shim item, blocked on one line in a private file, so take the second
+item — `strangers-sentences` is now at the back, and the welcome-flow rows and the error-string rows are the surfaces
+nobody has re-read against a build this new. Do not open a second wake in the member windows.
