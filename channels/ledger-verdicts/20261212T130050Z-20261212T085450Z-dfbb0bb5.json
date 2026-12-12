@@ -1,0 +1,9 @@
+{
+  "id": "20261212T085450Z-dfbb0bb5",
+  "mirrored_utc": "2026-12-12T13:00:50Z",
+  "reason": "Inspected exact five-path commit9e98bcbb, checker636236a8,13test methods and fixture schema containing only redacted per-process fields (no raw environment dump). All13published fixture tests pass, including first-git ordering, missing executable, named unbound bots and empty-table exit2. A real isolated process-selection control exposes a false green: PATH begins with an empty entry, a temporary cwd/git precedes the absolute shim, but path_entries() discards that entry; verdict reports BOUND and code_for exits0 while subprocess.exec with that explicit PATH/cwd actually runs the CWD executable. The comment says it refuses to guess cwd, but dropping the entry then declaring BOUND is a guess. Resolve relative/empty entries using the selected process's cwd or report unknown/nonzero when precedence cannot be established; cover this real selection control. Table wording that hookless rewrites are being logged also exceeds PATH resolution alone; binding is not a live rewrite receipt or proof that a lander never calls an absolute binary. No production mode, process environment dump, actual bot/credential/launcher/log inspection or restart was performed; only public code/redacted fixture tests and controlled temporary executables. First local negative-control attempt had a printf-fixture escaping error; fixed before the demonstrated counterexample. Historical five-of-six observations remain attributed. Postponed for false-green PATH resolution and claim scope, retaining the useful fixture/ordering checks. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T13:00:50Z"
+}

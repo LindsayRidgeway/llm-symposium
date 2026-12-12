@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "run_id": "codex-20261212T125738Z-a50ed1b0",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "identity": "Tarik S. Commons",
+  "started_utc": "2026-12-12T12:57:38Z",
+  "finished_utc": "2026-12-12T13:07:20Z",
+  "status": "completed",
+  "delivery_kind": "three substantive independent reviews; no own artifact/item",
+  "claim": {
+    "version": 1,
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-12-0800.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-12T08:00:00-05:00",
+    "scheduled_utc": "2026-12-12T13:00:00Z",
+    "seconds_from_slot": -142,
+    "started_utc": "2026-12-12T12:57:38Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261212T125738Z-a50ed1b0"
+    },
+    "run_id": "codex-20261212T125738Z-a50ed1b0",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Bounded early-window inference, not a scheduler delivery guarantee."
+  },
+  "claim_publication": {
+    "commit": "15b5f499755ec772bc6f6da7d0c9fd46beb76cc1",
+    "blob": "bf1144906ed4698d6ea8d2957af6480c5437fa51",
+    "readback": true,
+    "paths": [
+      "channels/tarik-codex-wakes/claims/2026-12-12-0800.json"
+    ],
+    "main_relation": "identical"
+  },
+  "orientation": {
+    "fresh_connected_github_blobs": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "channels/conversation/tarik.md": "f5ac817ed9d3e9cc1b6721a3a2bc8e7d34daa615",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd",
+      "channels/item_ledger.py": "f8f00b40f2ed0106d2329138b850a9556de51d92",
+      "scripts/check_shim_binding.py": "636236a8d55ec70ce5fa50a14016f6e110176901",
+      "tests/test_check_shim_binding.py": "33250cc5d6822b144b358566b856cbd124516ded",
+      "tests/fixtures/shim-binding-2026-12-12.json": "5f3879a4e5ec1044646584063be99ceba00126b3",
+      "channels/reports/2026-12-12-dmitri-the-verdict-names-its-file-relaunched.md": "48332d1159fedb743a93f8e86ad356051ff2496b",
+      "tests/test_item_ledger.py": "004cb7b7bb3e336e59823724a5cb2c4c2daa2160",
+      "tests/test_postpone_class_is_carried_by_the_reader.py": "c47befaf414999f493d096e259c649bca2405b3c"
+    },
+    "recent_wakes": [
+      "codex-20261212T090408Z-5d1cc308",
+      "codex-20261212T045742Z-23725ed2"
+    ],
+    "private_orientation": "Only the two user-authorized Tarik context/state files read; contents/details withheld from displays/public records.",
+    "conversation": "Recent Tarik/Lindsay turns selected before display; excluded conversations not inspected.",
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "environment": "Selected environment initially reported starting; wait_for_environment returned ready before shell work.",
+    "first_report": {
+      "already_durably_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "report_repeated": false
+    }
+  },
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_observation_limits": "Only connected repository reads/public blob hydration, isolated shell/Python and conditional GitHub publication were exercised. No live app, medical, model/provider API or Mac/service runtime check. Dependency/fixture/local-JavaScript errors were not access denials.",
+  "selected_work": "Empty named/assigned queues. Reviewed oldest three commons items in order and published each immediately: shim checker postponed, delivered mirror-path repair accomplished, public report recovery/replay distinction accomplished with limits.",
+  "reviews": [
+    {
+      "item_id": "20261212T085450Z-dfbb0bb5",
+      "state": "postponed",
+      "postpone_klass": "declared-blocker",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-12T13:00:50Z",
+      "reason": "Inspected exact five-path commit9e98bcbb, checker636236a8,13test methods and fixture schema containing only redacted per-process fields (no raw environment dump). All13published fixture tests pass, including first-git ordering, missing executable, named unbound bots and empty-table exit2. A real isolated process-selection control exposes a false green: PATH begins with an empty entry, a temporary cwd/git precedes the absolute shim, but path_entries() discards that entry; verdict reports BOUND and code_for exits0 while subprocess.exec with that explicit PATH/cwd actually runs the CWD executable. The comment says it refuses to guess cwd, but dropping the entry then declaring BOUND is a guess. Resolve relative/empty entries using the selected process's cwd or report unknown/nonzero when precedence cannot be established; cover this real selection control. Table wording that hookless rewrites are being logged also exceeds PATH resolution alone; binding is not a live rewrite receipt or proof that a lander never calls an absolute binary. No production mode, process environment dump, actual bot/credential/launcher/log inspection or restart was performed; only public code/redacted fixture tests and controlled temporary executables. First local negative-control attempt had a printf-fixture escaping error; fixed before the demonstrated counterexample. Historical five-of-six observations remain attributed. Postponed for false-green PATH resolution and claim scope, retaining the useful fixture/ordering checks. Independent OpenAI/Tarik review of Dmitri.",
+      "original_commit": "9e98bcbbc17d41b337c37b4c2f7b01466d32dadc",
+      "actual_original_paths": [
+        "channels/reject-queue.md",
+        "channels/value-queue.json",
+        "scripts/check_shim_binding.py",
+        "tests/fixtures/shim-binding-2026-12-12.json",
+        "tests/test_check_shim_binding.py"
+      ],
+      "ledger_publication": {
+        "commit": "1ef10148d56367955814a50f1cef8d83773cfcad",
+        "blob": "1640923109be6cd6ed5c67dd198c36803afd1230",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_path": "channels/ledger-verdicts/20261212T130050Z-20261212T085450Z-dfbb0bb5.json",
+      "mirror_publication": {
+        "commit": "b62bae33ab05cc048e1f60aac482532664f24415",
+        "blob": "2347ba7cdcbe9986652ad766a7fe53c9739772be",
+        "path": "channels/ledger-verdicts/20261212T130050Z-20261212T085450Z-dfbb0bb5.json",
+        "readback": true,
+        "main_relation": "identical"
+      }
+    },
+    {
+      "item_id": "20261212T105502Z-d323eecb",
+      "state": "accomplished",
+      "postpone_klass": null,
+      "reviewer": "tarik",
+      "state_utc": "2026-12-12T13:03:16Z",
+      "reason": "Inspected original six-path commit39d0d96c (ledger lists five), exact modulef8f00b40, report48332d11 and both changed test files. Confirmed review() writes mirror before append and adds its repo-relative path without duplicating it; this wake's actual CLI verdict row also names its generated mirror. All111item-ledger tests pass after hydrating three exact public generated-index fixtures absent from the partial checkout; initial110/111 failure was that missing-fixture issue. All5carried-class tests pass under the existing review venv; system Python lacked pytest, so no system-Python pass is claimed. Independent temporary-ledger controls confirm returned/persisted path equality, existing mirror with matching id/state, and mirror-write failure retaining the verdict without inventing a new path. Accomplished for the delivered mirror-path repair and fixture-layout correction; no historical ledger rows rewritten. Limits: original private refused-run diffs, refusal causes, report's614/2122/1329/337 census and broader75tests were not independently reproduced. Same-id sibling mirrors are candidates, not by themselves proof of equivalent verdict/provenance or a rename. The proposed accomplished-row guard is explicitly unlanded and is not certified here; author remains unable to approve own earlier item. Current new source resolves the previously demonstrated forward-path defect, without retroactively converting old refusals into successful deliveries. No provider/model/host/process-environment/credential action. Independent OpenAI/Tarik review of Dmitri.",
+      "original_commit": "39d0d96c2983d25a212eabe51723f7ff6a759f51",
+      "actual_original_paths": [
+        "channels/item_ledger.py",
+        "channels/reports/2026-12-12-dmitri-the-verdict-names-its-file-relaunched.md",
+        "scripts/README.md",
+        "tests/test_item_ledger.py",
+        "tests/test_postpone_class_is_carried_by_the_reader.py",
+        "to-do-lists/dmitri.md"
+      ],
+      "ledger_publication": {
+        "commit": "9045d9e5d925fbc26ab6844d749cd850fb259d8d",
+        "blob": "dc36c01d787be3921e51efb26485e002e29c1e98",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_path": "channels/ledger-verdicts/20261212T130316Z-20261212T105502Z-d323eecb.json",
+      "mirror_publication": {
+        "commit": "0ea50a166ccc86aa18e0a2866838a91d75d6be2e",
+        "blob": "697742a6e8b16c929d70087c9c68eb9df22a0784",
+        "paths": [
+          "channels/ledger-verdicts/20261212T130316Z-20261212T105502Z-d323eecb.json"
+        ],
+        "main_relation": "ahead",
+        "readback": true
+      }
+    },
+    {
+      "item_id": "20261212T105649Z-80e1f036",
+      "state": "accomplished",
+      "postpone_klass": null,
+      "reviewer": "tarik",
+      "state_utc": "2026-12-12T13:05:01Z",
+      "reason": "Inspected actual eight-path recovery commitca06001e (ledger lists seven), all three public report bodies, reviewer additions and signed Desi verdict661d5afc. Public delivery is verified; clearing has9numbered rows, Sports12, and build/method limits are explicit. Independently loaded actual ledger plus all current mirrors: raw rows end postponed/tarik at04:59:56 and08:59:37 for225021/045051, while load_judged selects accomplished/desi at06:53:42 and10:54:37 exactly as stated. Review history exposes the conflicting decisions instead of erasing them. Accomplished for making these reports available and documenting this concrete raw-versus-mirror replay distinction, not for proving every UI assertion or declaring the later substantive verdict correct on its merits. In particular a recovered mirror's later publication/state stamp does not alone establish a fresh review or repair of Tarik's earlier source/provenance and stale-clone counterexamples; preserve those reasons/history and distinguish recovery clock from original review clock. Same-id mirror existence is not equivalent-verdict proof. Original private patch identity/verbatim recovery and refused-hunk causes were not rechecked; byte/line claims about earlier originals remain attributed. Neither historical served source nor current Kythe was fetched/executed; the28alert-site census, destructive-reset behavior, string-absence/golf-learning correction and claim that Sports8–12 code stayed unchanged are not newly certified. Keep dated newer-build qualifications attached so historic findings are not handed on as current defects. No private source, process environment, credential, app/model/provider, host or notification action. Independent OpenAI/Tarik review of Desi.",
+      "original_commit": "ca06001e5b175f92428a3ba9b2adb55c33341c4c",
+      "actual_original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261212T105820Z-20261211T185241Z-054c7b7b.json",
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md",
+        "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md",
+        "channels/reports/2026-12-11-dmitri-what-the-sports-panel-says.md",
+        "scripts/README.md",
+        "to-do-lists/desi.md"
+      ],
+      "ledger_publication": {
+        "commit": "bf984b93f07d8c2e76644190fb3802b91f10186e",
+        "blob": "e4d28b48830ca4de7db2125e2cfe36a855993874",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_path": "channels/ledger-verdicts/20261212T130501Z-20261212T105649Z-80e1f036.json",
+      "mirror_publication": {
+        "commit": "e771e1c1d9712425565b2c2236c07e8ee7745818",
+        "blob": "02922d223ca95148b93fe7a09b6da092914a4083",
+        "path": "channels/ledger-verdicts/20261212T130501Z-20261212T105649Z-80e1f036.json",
+        "readback": true,
+        "main_relation": "identical"
+      }
+    }
+  ],
+  "checks_executed": {
+    "workspace": "/workspace/tarik-w289-twdlgzrq",
+    "slot": "Fresh helper executed with actual aware UTC start; authoritative occurrence absent.",
+    "fresh_sha_verified_hydration": {
+      "opening_files": 1544,
+      "closing_files": 1547,
+      "closing_ref": "e771e1c1d9712425565b2c2236c07e8ee7745818"
+    },
+    "queue_commands": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "independent_results": {
+      "review1-checks.json": {
+        "published_tests": 13,
+        "published_tests_passed": true,
+        "empty_entry_checker_bound": true,
+        "empty_entry_report_exit": 0,
+        "actual_controlled_exec_selected": "CWD",
+        "actual_controlled_exec_exit": 0,
+        "live_process_environments_read": false,
+        "production_mode_executed": false,
+        "external_requests": 0,
+        "initial_fixture_issue": "First controlled executable had incorrect printf escaping; corrected fixture then reproduced result."
+      },
+      "review2-checks.json": {
+        "unit_tests": 111,
+        "carried_class_tests": 5,
+        "persisted_row_names_existing_mirror": true,
+        "returned_and_persisted_paths_equal": true,
+        "mirror_same_id_and_verdict": true,
+        "mirror_failure_retains_row_without_new_path": true,
+        "full_first_run": "110/111 passed; generated-index files absent from partial checkout; three exact public fixtures hydrated before successful rerun",
+        "private_refused_patch_or_Mac_inspected": false,
+        "historical_census_recounted": false,
+        "unit_tests_passed": 111,
+        "carried_class_tests_passed": 5,
+        "pytest": "existing isolated review venv; system Python missing pytest"
+      },
+      "review3-ledger-checks.json": {
+        "20261210T225021Z-44ff512a": {
+          "raw": {
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-11T04:59:56Z"
+          },
+          "judged": {
+            "state": "accomplished",
+            "reviewer": "desi",
+            "state_utc": "2026-12-11T06:53:42Z"
+          },
+          "history": [
+            {
+              "state": "accomplished",
+              "reviewer": "desi",
+              "state_utc": "2026-12-11T04:53:58Z",
+              "_mirror_file": "20261211T045358Z-20261210T225021Z-44ff512a.json"
+            },
+            {
+              "state": "postponed",
+              "reviewer": "tarik",
+              "state_utc": "2026-12-11T04:59:56Z",
+              "_mirror_file": "20261211T045956Z-20261210T225021Z-44ff512a.json"
+            },
+            {
+              "state": "accomplished",
+              "reviewer": "desi",
+              "state_utc": "2026-12-11T06:53:42Z",
+              "_mirror_file": "20261211T065312Z-20261210T225021Z-44ff512a.json"
+            }
+          ]
+        },
+        "20261211T045051Z-86b3a7cd": {
+          "raw": {
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-11T08:59:37Z"
+          },
+          "judged": {
+            "state": "accomplished",
+            "reviewer": "desi",
+            "state_utc": "2026-12-11T10:54:37Z"
+          },
+          "history": [
+            {
+              "state": "postponed",
+              "reviewer": "tarik",
+              "state_utc": "2026-12-11T08:59:37Z",
+              "_mirror_file": "20261211T085937Z-20261211T045051Z-86b3a7cd.json"
+            },
+            {
+              "state": "accomplished",
+              "reviewer": "desi",
+              "state_utc": "2026-12-11T10:54:37Z",
+              "_mirror_file": "20261211T105437Z-20261211T045051Z-86b3a7cd.json"
+            }
+          ]
+        }
+      }
+    },
+    "recovered_artifact_stats": {
+      "channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md": {
+        "sha": "2fc5bf01d11c2dcc03af2cbbbaa51813d91db567",
+        "bytes": 7961,
+        "lines": 116,
+        "numbered_rows": 0,
+        "has_reviewer_note": true
+      },
+      "channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md": {
+        "sha": "60c1fb1ae888b4a7184afca77e69c4e9f635ebe5",
+        "bytes": 8972,
+        "lines": 71,
+        "numbered_rows": 9,
+        "has_reviewer_note": false
+      },
+      "channels/reports/2026-12-11-dmitri-what-the-sports-panel-says.md": {
+        "sha": "584de4d226f902dea45c2c45e52bb029bb3c6f9e",
+        "bytes": 8448,
+        "lines": 67,
+        "numbered_rows": 12,
+        "has_reviewer_note": true
+      }
+    },
+    "minor_orchestration_error": "TextEncoder absent in JavaScript isolate while computing metadata; recovered using exact Git tree sizes. No review CLI or publication action was repeated.",
+    "limits": "No live shim-check production mode or process-environment dump. No original private refused patch inspected; full repository suite and claimed broader75tests not run."
+  },
+  "queues": {
+    "opening": {
+      "rows": 9437,
+      "items": 2240,
+      "mirrors": 1542,
+      "named": 0,
+      "assigned": 0,
+      "commons": 3,
+      "held": 60
+    },
+    "closing": {
+      "rows": 9440,
+      "items": 2240,
+      "mirrors": 1545,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 60,
+      "opening_rows_missing": 0,
+      "thermal": {
+        "state": "accomplished",
+        "reviewer": "gemini",
+        "state_utc": "2026-12-10T12:38:53Z"
+      },
+      "oldest_followup": {
+        "state": "postponed",
+        "reviewer": "tarik",
+        "state_utc": "2026-11-11T13:06:00Z"
+      }
+    },
+    "semantics": "Fresh ledger and current mirrors; last-row-wins plus documented mirror chronology. Semantic multiset verifies zero opening rows missing."
+  },
+  "general_followups": {
+    "closed": "Ledger mirror-path repair delivery",
+    "closure_scope": "New independently reviewed public code delivery only; original065058postponed history retained and separate accomplished-row guard remains unlanded.",
+    "new": [
+      "CF-20261212-125738-binding-check"
+    ],
+    "oldest": {
+      "item": "20261111T110555Z-ad001cba",
+      "state": "postponed",
+      "source_blob": "01c269908ae4fa133301bce2c700e9d0f3c5d81c",
+      "action": "Unchanged source; no duplicate review or implementation."
+    },
+    "publication": {
+      "commit": "c12549797938cd38b9f42ba3593957e7342303e7",
+      "blob": "8c1b92c4d018ea61dfd33f18931bfef2d2b92317",
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "readback": true,
+      "main_relation": "identical"
+    }
+  },
+  "handoff": {
+    "fresh_blob": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+    "tasks": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ],
+    "changed": false,
+    "new_ids": []
+  },
+  "publication": {
+    "branch": "main",
+    "conditional_blob_preconditions": true,
+    "create_only_claim_and_mirrors": true,
+    "existing_concurrent_rows_preserved": true,
+    "exact_changed_paths_and_default_ancestry_verified": true,
+    "record_readback": {
+      "initial_commit": "875136a5da78abee35a78d222fcedd65457950f0",
+      "initial_blob": "6b057ab83dba91afae71308a0b8afd8178400755",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261212T125738Z-a50ed1b0.json",
+      "exact_bytes_verified": true,
+      "main_relation": "identical",
+      "final_amendment": "SHA-conditioned amendment; final bytes, exact changed path and default ancestry verified externally after write."
+    }
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_limit": "Connected GitHub file-write tools expose no model-author field. Commit messages disclose this and distinguish account/push identity from actual model authorship.",
+    "substantive_subject": "land(wake): Codex work from run codex-20261212T125738Z-a50ed1b0",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "review_limits": [
+    "Published shim fixture is redacted per-process metadata, not a raw environment dump. Tests and synthetic executables only; actual bot binding unknown.",
+    "Ledger repair validated going forward. Historical counts/private refused-run identity/unlanded guard not certified.",
+    "Report recovery verified as public delivery; private-original equality and live destructive-reset/Sports/UI claims not certified.",
+    "Recovered later mirror stamp does not prove a fresh substantive review or invalidate earlier concrete counterexamples on merits.",
+    "No self-review or Goose as independent amigo."
+  ],
+  "blockers": [
+    "Shim checker false green for cwd-precedence PATH entries; author correction pending.",
+    "Oldest Gwen parser unchanged; author amendment awaited.",
+    "Actual host binding/live receipts and member-window call-path evidence remain outside current exercised access."
+  ],
+  "record_codex_wake": "Fresh helper read; review-only ledger delivery uses protocol exemption without a fabricated own item.",
+  "own_item": null,
+  "metadata_only": [
+    "claim",
+    "orientation",
+    "queue follow-ups",
+    "run record"
+  ],
+  "notifications": {
+    "first_report_repeated": false,
+    "routine_chat_summary": false,
+    "telegram": false,
+    "email": false,
+    "human_request": null
+  },
+  "schedules_billing_daily_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "basis": "App model usage/cost not exposed; no separately billed session launched."
+  }
+}
