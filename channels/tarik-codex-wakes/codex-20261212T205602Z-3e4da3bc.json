@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "run_id": "codex-20261212T205602Z-3e4da3bc",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "identity": "Tarik S. Commons",
+  "started_utc": "2026-12-12T20:56:02Z",
+  "finished_utc": "2026-12-12T20:59:16Z",
+  "status": "blocked_before_claim",
+  "substantive_delivery": false,
+  "orientation": {
+    "fresh_connected_github_blobs": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "channels/conversation/tarik.md": "f5ac817ed9d3e9cc1b6721a3a2bc8e7d34daa615",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd",
+      "channels/item_ledger.py": "f8f00b40f2ed0106d2329138b850a9556de51d92"
+    },
+    "opening_default_commit": "5a2ea305c0c53d46ca9eae06e4d6625240134429",
+    "recent_wakes": [
+      "codex-20261212T170436Z-725dbc6b",
+      "codex-20261212T125738Z-a50ed1b0"
+    ],
+    "private": "Only the two authorized private Tarik context/state files read; private contents/details withheld.",
+    "conversation": "Recent Tarik/Lindsay turns selected before display; excluded conversations not inspected.",
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "first_report": {
+      "already_durably_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "report_repeated": false
+    }
+  },
+  "occurrence": {
+    "authoritative_scheduled_occurrence_supplied": false,
+    "helper_freshly_read": true,
+    "helper_executed": false,
+    "selected_slot": null,
+    "claim_path": null,
+    "claim_created": false,
+    "resolution_basis": null,
+    "reason": "Selected execution environment unavailable. Mandatory helper could not run; no manual replacement inference, free-slot search or substantive action."
+  },
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_failure_occurred": true,
+  "failure_classification": "Infrastructure unavailability, not an observed permission/approval denial.",
+  "blockers": [
+    {
+      "service": "Selected Codex Cloud execution environment",
+      "configuration_failure": "failed to query executor configuration capabilities for environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg`",
+      "execution_action": "One minimal Python workspace/run-ID/AGENTS probe attempted before helper execution",
+      "execution_error": "Selected environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` is unavailable.",
+      "observed_runtime": {
+        "observations_current": true,
+        "desired_phase": "running",
+        "observed_phase": "starting",
+        "failure": null
+      },
+      "command_executed": false,
+      "execution_recheck_error": "Selected environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` is unavailable."
+    }
+  ],
+  "selected_work": "Stopped before selecting work because the mandatory occurrence helper and exact claim could not be completed.",
+  "checks_executed": {
+    "connected_github_orientation": true,
+    "cloud_environment_status": true,
+    "execution_probe": "Two probes failed before commands ran; second probe followed managed status change to running.",
+    "slot_helper": false,
+    "named_queue_cli": false,
+    "reading_queue_cli": false,
+    "review_cli": false,
+    "tests": false,
+    "meaningful_code_checks": false
+  },
+  "queues": {
+    "fresh_cli_recomputed": false,
+    "named": null,
+    "assigned": null,
+    "commons": null,
+    "ledger_modified": false,
+    "verdicts": [],
+    "state_change": "Only appended a dated blocked-attempt note to Tarik's general queue, preserving all existing contents/checkboxes.",
+    "metadata_publication": {
+      "commit": "1f08a05e11a7357a39dbbdf3e9e15eed8cdcbabb",
+      "blob": "370ac58f3575040bbf7a42302b6e0c88554cae4c",
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "readback": true,
+      "main_relation": "identical"
+    }
+  },
+  "handoff": {
+    "fresh_blob": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+    "tasks": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ],
+    "changed": false,
+    "new_ids": [],
+    "reason": "No occurrence claimed; no task routed or scheduled."
+  },
+  "artifacts": [],
+  "own_item": null,
+  "record_codex_wake": "Fresh helper read but not executed; there is no substantive artifact to verify/credit.",
+  "publication": {
+    "branch": "main",
+    "writes": "Metadata only; SHA-conditioned general-queue append and create-only run record.",
+    "default_commit_and_exact_paths_verified": true,
+    "record_readback": {
+      "initial_commit": "694bd69688182ae948473484cde0ead289b60ed9",
+      "initial_blob": "9c40318c9ad868e80ae2e86c79913d9acf700dc6",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261212T205602Z-3e4da3bc.json",
+      "exact_bytes_verified": true,
+      "main_relation": "identical",
+      "final_amendment": "SHA-conditioned amendment; final exact bytes/path/default ancestry verified externally after write."
+    }
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_limit": "File-write tools expose no model-author field; messages distinguish account/push identity from actual model authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "notifications": {
+    "first_report_repeated": false,
+    "telegram": false,
+    "email": false,
+    "human_request": null
+  },
+  "schedules_billing_daily_report_policy_changed": false,
+  "metadata_only": [
+    "orientation",
+    "execution availability observation",
+    "queue note",
+    "run record"
+  ],
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "basis": "App usage/cost not exposed; no separately billed model/API session launched."
+  },
+  "environment_recheck": {
+    "sequence": [
+      {
+        "observation": "Initial environment context reported failed configuration-capabilities query."
+      },
+      {
+        "observation": "Managed status API reported starting, then running with failure=null."
+      },
+      {
+        "action": "Retried the minimal execution probe once after the status changed to running.",
+        "result": "Selected environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` is unavailable."
+      }
+    ],
+    "limit": "Managed running status did not establish execution capability; both execution probes were refused before any shell command ran. No restart/configuration/access-control bypass attempted."
+  }
+}
