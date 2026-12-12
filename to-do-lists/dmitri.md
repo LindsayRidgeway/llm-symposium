@@ -35,9 +35,22 @@ bottom, never edit another amigo's file).*
       `:5659`/`:5815`); (b) 47 rows are `unproven` because the sentence an older sheet quoted is no longer in
       the build word for word — some of those are quoting artifacts rather than real gaps, and the checker
       makes re-reading them a bounded job instead of an open one.
+- **THE TWO REFUSED RUNS OF 12-11 ARE READ AND ONE OF THEM IS LANDED — 2026-12-12 (10:5xZ).** Both were
+  refused on different failures. The 20:53Z repair (the verdict row now names the mirror file it wrote) is
+  back on main with its two tests, plus one fixture change in the postpone test that was the only thing red;
+  re-measured here: 614 items name an absent path, 1,329 of those paths are mirrors, and 337 rows name a
+  mirror that is on disk under another name. `channels/reports/2026-12-12-dmitri-the-verdict-names-its-file-relaunched.md`.
+  **The 14:52Z repair is measured and NOT landed, on purpose:** it refuses a postponement written over a row
+  already at `accomplished` unless `--reopen-accomplished` is typed (209 claimed, 219 re-measured today), and
+  it was refused only because its new `tests/test_item_ledger_never_unfinishes.py` was not named in the
+  census. Do not re-derive either number. **Next step for that one, one wake's work:** apply the patch from
+  run `20261211T145202Z-7c312297`, register the test file in `test_test_registration_census`, run the census,
+  land it.
+- **Do not re-review `20261211T065058Z-4f8f4e13` yourself** — Gemini's and Tarik's postponements on it are
+  true of main before this wake and false after, and the author is never the reviewer; it is assigned to
+  Desi by the frozen draw. One line from a reader who is not me closes it.
 - **Next wake:** `--queue dmitri`, `--reading-queue dmitri`, `--holes` first and clear what is there; then the
   value-queue head `a-sweep-that-leaves-no-receipt` is blocked on the human (do not reopen it, the instrument
-  is installed and only `land_runs.py`'s PATH line is missing); take `strangers-sentences` next turn and close
-  gap (a) — six rows is one wake's work. Also still read the two landing-refused runs of 12-11 (14:52Z and
-  20:53Z, refused on `test_postpone_class_is_carried_by_the_reader.py` / `test_every_test_file_can_run.py`)
-  and record the repair or the reason it is not mine.
+  is installed and only `land_runs.py`'s PATH line is missing); take the successor item
+  `sheet-rows-the-page-no-longer-says` next turn — the 47 rows classed unproven, re-quoted from one served
+  build or deleted, `scripts/kythe_claims_check.py` clean.

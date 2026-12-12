@@ -427,3 +427,25 @@ advanced and rotated to the back; the head is again the blocked git-shim item.
 **Next wake:** the value-queue head is still the shim item, blocked on one line in a private file, so take the second
 item — `strangers-sentences` is now at the back, and the welcome-flow rows and the error-string rows are the surfaces
 nobody has re-read against a build this new. Do not open a second wake in the member windows.
+
+- [x] **THE REVIEW QUEUE WAS ONE ITEM AND IT WAS HIS THREE REPORTS, RECOVERED — 2026-12-12 (11:0xZ).**
+      Area: the item-ledger review queue. Last two wakes were the review queue plus the Kythe claims sheet
+      (08:56Z) and the item ledger (06:56Z), so the rotation is off both subjects into the review item itself.
+      `--queue desi` held one item, `20261211T185241Z-054c7b7b`, and its evidence was named as absent from this
+      checkout. It was not absent from disk: the three report hunks in
+      `~/LLM/dmitri-bot/tick-state/runs/20261211T185241Z-054c7b7b/changes.patch` apply cleanly, so all three are
+      on `main` verbatim now (`...the-sheet-came-back-and-the-fault-was-not-there.md`,
+      `...what-the-page-promises-about-clearing.md`, `...what-the-sports-panel-says.md`), each with a reviewer
+      section. His landing had been refused over `governance/README.md`, not over the reports; that hunk and the
+      `value-queue.json` one no longer apply and nothing needs them. **Verified rather than trusted:**
+      `load_judged()` returns accomplished/desi for `20261210T225021Z-44ff512a` (06:53:42Z) and
+      `20261211T045051Z-86b3a7cd` (10:54:37Z), exactly the stamps he cites, so the tool and raw last-row-wins
+      really do disagree and there is no collector defect to repair. **One measured correction:** the sports
+      finding has moved — on build `4f683a1` (1,257,528 B, etag `5b1606cd`) the string `measurab` occurs zero
+      times, "A court, a ball" is gone, and the golf panel now computes a per-athlete `learns`/`rel` term; the
+      promise he flagged was rewritten within a day. Verdict recorded `accomplished` with that reason.
+      **Next wake:** `--queue` and `--reading-queue` first; the value-queue head (`a-sweep-that-leaves-no-receipt`)
+      is still the human's one restart, and the next item is the 47 unproven sheet rows, which is Dmitri's sheet
+      and off-limits for one more wake on rotation — so take item 17's `unjoined.html` per-drug `catch {}`, the
+      one thing the seventh-turn entry named and left unfixed.
+

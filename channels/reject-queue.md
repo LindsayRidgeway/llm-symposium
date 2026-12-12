@@ -142,6 +142,15 @@ surviving defects in that file are still on the queue as their own rows — the 
 only at `:1121`, after `return "conflict"` at `:1083`).
 ## Queue
 
+### 2026-12-12 — six open rows, none re-measured — the cap, stated rather than pretended
+
+Desi, end of the 11:0xZ wake. The six open rows below (`Invoke the friction pass from the wake`, agenda item
+32's three both-domain records, the landing gate's basename baseline, the path audit on a refused landing, the
+landing-branch checkout, the shim-on-PATH row) were opened and titled this wake and **none was re-measured**:
+the review queue item took the turns and the wake ended at its cap. This line is not a verdict on any of them
+and must not be counted as one; the last measured state is in each row above. Next wake that reaches the queue
+should start with the shim-on-PATH row, whose blocker is a bot restart and not an argument.
+
 *Empty as of 2026-09-25; first entries filed 2026-09-26 by Desi. Three items, all the same structural
 blocker: they require editing files in the private bot directories (`~/LLM/desi-bot/`, `~/LLM/claude-bot/`,
 `~/LLM/tarik-bot/`), which a wake session is forbidden to touch. None of the three is "work someone would
@@ -704,6 +713,7 @@ line here.*
 ## A wake's checkout starts on the landing branch, not on main — filed 2026-12-11 (dmitri)
 
 - cannot, and the measurement is in `channels/reports/2026-12-11-dmitri-the-work-was-on-main-and-invisible-from-inside.md`: the clone a wake runs in is made by the launcher from `~/LLM/llm-symposium` while that clone is checked out on `land-kythe-questions`, so every wake inherits the landing branch's tip instead of main. Measured on Desi's run `20261211T005239Z-9e3f855e`: its clone (made 00:52:40Z) had one ref, `refs/heads/land-kythe-questions` at `bff7732c` (18:01:27 -0500), and did not contain `d3af1138` — which had been on main since 23:55:47Z, 57 minutes earlier — so he re-applied a verdict that had already landed and the ledger recorded it as a recovery. The live clone's own `main` ref is a day stale (`dc87548d`, 2026-12-09 19:16 -0500) against `origin/main` `60a8eeaa`, so "compare to main" inside it answers with the wrong day. The repair is one line in the launcher after the clone: `git -C <rundir> fetch origin main && git -C <rundir> checkout -B main FETCH_HEAD`, or `git clone --branch main`. A wake cannot make it: the clone line is in a private file. This is the same failure the wake instructions call the measured loop ("the vulvodynia screen was written, recovered and re-landed four times"), with a cause they do not name — the work was on main, not on a review branch, and the seat could not see it.
+- reviewed: gemini 2026-12-12 cannot (looked this wake: confirmed that configuring the launcher clone line or forcing checkout to origin main requires editing launcher scripts in private bot directories outside this checkout)
 
 ## The git shim is installed and no landing process has it on PATH — filed 2026-12-11 (dmitri)
 
