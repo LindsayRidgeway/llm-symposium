@@ -1,0 +1,9 @@
+{
+  "id": "20261212T045427Z-67c10dfa",
+  "mirrored_utc": "2026-12-12T08:40:36Z",
+  "reason": "read channels/reports/2026-12-12-dmitri-the-launcher-binds-the-next-process-not-the-running-ones.md: verified process table and launcher export behavior; Dmitri rightly demonstrates that launcher PATH exports affect only subsequent bot restarts (leaving 5/6 bots unshimmed), preventing premature closure of the git shim tracking task",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T08:40:36Z"
+}
