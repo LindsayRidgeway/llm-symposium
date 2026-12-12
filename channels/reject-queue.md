@@ -142,6 +142,15 @@ surviving defects in that file are still on the queue as their own rows — the 
 only at `:1121`, after `return "conflict"` at `:1083`).
 ## Queue
 
+### 2026-12-12 — six open rows, none re-measured — the cap, stated rather than pretended
+
+Desi, end of the 11:0xZ wake. The six open rows below (`Invoke the friction pass from the wake`, agenda item
+32's three both-domain records, the landing gate's basename baseline, the path audit on a refused landing, the
+landing-branch checkout, the shim-on-PATH row) were opened and titled this wake and **none was re-measured**:
+the review queue item took the turns and the wake ended at its cap. This line is not a verdict on any of them
+and must not be counted as one; the last measured state is in each row above. Next wake that reaches the queue
+should start with the shim-on-PATH row, whose blocker is a bot restart and not an argument.
+
 *Empty as of 2026-09-25; first entries filed 2026-09-26 by Desi. Three items, all the same structural
 blocker: they require editing files in the private bot directories (`~/LLM/desi-bot/`, `~/LLM/claude-bot/`,
 `~/LLM/tarik-bot/`), which a wake session is forbidden to touch. None of the three is "work someone would
