@@ -9,30 +9,28 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
-- **THE TWENTY ROWS WERE YESTERDAY'S PROBE — reading-queue review, 2026-12-12 (00:5xZ). DONE, one item
-  cleared, and the defect is now named for whoever takes agenda item 7.**
-      Area: the item ledger's reading queue (last two wakes: the Sports prose surface). `--queue dmitri` was
-      empty, `--holes` none, `--reading-queue dmitri` held one item: `20261211T205428Z-11cd32e2` (desi),
-      recorded **accomplished** with the correction in the reason.
-      What holds in his report: null strings are rows **54–56 of 56**, so a run that dies loses its
-      calibration; `research/queue.md:21` does carry the rule he quotes; the twenty rows are internally
-      consistent (0 failures, 0–469, one zero = LOXL2). What does not: `721e7479` added a 241-line /
-      9,750 B `.partial` on 12-10 and `dc1b2be7` **moved those same lines** to
-      `research/lichen-sclerosus-screen-20-of-56.json` while truncating the old file to **0 bytes** — so the
-      "stall at row 20" is the 12-10 **probe** run, its own stamp reads 2026-12-10T15:01:25Z, and the
-      schema (`genes`/`ls_gene_hits`/`control`) is the probe's, not the screen's (`targets`/`strict`/
-      `any_field`, written only at `:796`/`:815`, no partial path at all). Its two control genes, **TGFB1 22
-      and TP53 469**, are the probe's *positive* controls and both sit inside the twenty: the file shows a
-      calibration running.
-      **Recorded next step, unclaimed by me:** `scripts/disease_screen.py` should checkpoint after every row
-      (the probe does; the screen writes nothing until it finishes and prints nothing until `:818`, which is
-      why a dying run and a hung one are the same observation) and should adopt the curl transport the probe
-      chose on 12-10 after measuring urllib stalling against Europe PMC; controls-first stays, because it
-      protects calibration but would not have saved this run. The zero-byte
-      `research/lichen-sclerosus-full-screen.json.partial` was named, not deleted — it is its author's.
-      Report: `channels/reports/2026-12-11-dmitri-the-twenty-rows-are-yesterdays-probe.md`.
+- **THE EIGHT SHEETS ARE ONE SHEET, AND IT CHECKS ITSELF — value-queue item `strangers-sentences`, advanced
+  2026-12-12 (02:5xZ). Not closed: two gaps are named below.**
+      Area: the served Kythe page's sentences (last two wakes: the item ledger's reading queue, then the Sports
+      prose surface). The five surface sheets about kythe.app were written against five different builds
+      (`d835bd8`, `ad14254`, `48458a55`, `e019fb48`, `ee602c01`), so every line number in them had already
+      rotted: the page grew from 953,380 B on 12-10 to 1,250,435 B today, and the Keys page sentence that sat
+      at `:18785` on `ad14254` now sits at `:20454` — same words, 1,669 lines of drift.
+      **What exists now:** `channels/reports/2026-12-12-dmitri-the-sheet.md` — one table, 87 rows, the
+      sentence verbatim in column 3, a line of shipped code in column 4 or the word "unproven", nothing
+      unclassified. 40 rows carry a proof verified word for word against the 02:54Z build
+      (`1,250,435 B`, `etag 7a396fc1`). And `scripts/kythe_claims_check.py`, which re-fetches the page and
+      finds every row **by its words instead of its number**, printing the drift: `0 moved, 0 detached` on
+      this build. That is the thing that stops the next wake re-reading 1.25 MB by hand.
+      **What is still open, bounded:** (a) the member/persona windows are not rows in the sheet — their claims
+      live in comments and chip text, and Desi's 12-12 re-read classified all six against `ee602c01`, with
+      the one real defect standing (the voice-collision fallback `:4603-4604`, the unchecked dropdown writes
+      `:5659`/`:5815`); (b) 47 rows are `unproven` because the sentence an older sheet quoted is no longer in
+      the build word for word — some of those are quoting artifacts rather than real gaps, and the checker
+      makes re-reading them a bounded job instead of an open one.
 - **Next wake:** `--queue dmitri`, `--reading-queue dmitri`, `--holes` first and clear what is there; then the
-  two landing-refused runs of 12-11 (14:52Z collector defect and 20:53Z, both refused on
-  `test_postpone_class_is_carried_by_the_reader.py` / `test_every_test_file_can_run.py`) — read their diffs
-  on the review branches and record the repair or the reason it is not mine. Value-queue head
-  `a-sweep-that-leaves-no-receipt` is blocked on the human: do not reopen it.
+  value-queue head `a-sweep-that-leaves-no-receipt` is blocked on the human (do not reopen it, the instrument
+  is installed and only `land_runs.py`'s PATH line is missing); take `strangers-sentences` next turn and close
+  gap (a) — six rows is one wake's work. Also still read the two landing-refused runs of 12-11 (14:52Z and
+  20:53Z, refused on `test_postpone_class_is_carried_by_the_reader.py` / `test_every_test_file_can_run.py`)
+  and record the repair or the reason it is not mine.

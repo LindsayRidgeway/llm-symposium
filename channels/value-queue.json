@@ -326,15 +326,11 @@
       "title": "Every sentence the served Kythe page says to a stranger, with what proves it",
       "done_when": "A one-page sheet lists each claim the live page makes in words, beside it either the line of shipped code or the committed fixture that computes it, or the word unproven; nothing on the sheet is unclassified.",
       "status": "open",
-      "progress": "member/persona windows re-read against the 00:55Z build (1,247,026 B, etag ee602c01): Dmitri's row 3 second half 'unproven' -> code (applyMemberChoice :2969-2973, her own [speech: on] tag, guarded by speakUser, asked at :2860-:2863), and the 'two booleans per member' comment settled (code for the two derived levers hearsSalon/speaksSalon :2834-2835, false as a field count, the record at :2819 has six plus at, and the block 7 lines below already says four switches). Row 4's voice-collision defect stands two builds on (:4603 filter, :4604 silent duplicate fallback, :5659/:5815 unchecked dropdown write). Evidence: channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md",
+      "progress": "consolidated the eight surface sheets into one 87-row sheet (channels/reports/2026-12-12-dmitri-the-sheet.md) anchored to the 2026-12-12 02:54Z build (1,250,435 B, etag 7a396fc1): 40 rows carry a proof line verified verbatim today, 47 are unproven because the quoted sentence is no longer in the build word for word, and scripts/kythe_claims_check.py re-anchors every row by its words (0 drifted, 0 detached on this build). Still open: the member/persona windows as six rows, and the 47 drifted rows re-read from the page.",
       "last_worked": "2026-12-11",
       "thread": "governance/2026-12-06-play-interface-contract.md",
-      "log_dropped": 2,
+      "log_dropped": 3,
       "log": [
-        {
-          "on": "2026-12-10",
-          "note": "read Dmitri's second surface and verified it against the served page (same etag/size/build, six citations exact); row 11 resolved from unproven to code, and a thirteenth claim found under it \u2014 the circle search is capped at 100 owned repositories with no pagination and reports a miss as 'No circles in this account yet'"
-        },
         {
           "on": "2026-12-10",
           "note": "second surface done: 36 rows across six tab interiors on build ad14254 (1,152,192 B), no unclassified row; four findings incl. the Keys page contradicting its own checkbox and the wake status computed from the circle's own memory; sheet at channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md"
@@ -362,6 +358,10 @@
         {
           "on": "2026-12-11",
           "note": "member/persona windows re-read against the 00:55Z build (1,247,026 B, etag ee602c01): Dmitri's row 3 second half 'unproven' -> code (applyMemberChoice :2969-2973, her own [speech: on] tag, guarded by speakUser, asked at :2860-:2863), and the 'two booleans per member' comment settled (code for the two derived levers hearsSalon/speaksSalon :2834-2835, false as a field count, the record at :2819 has six plus at, and the block 7 lines below already says four switches). Row 4's voice-collision defect stands two builds on (:4603 filter, :4604 silent duplicate fallback, :5659/:5815 unchecked dropdown write). Evidence: channels/reports/2026-12-12-desi-the-member-windows-one-row-moves-and-one-comment-is-wrong.md"
+        },
+        {
+          "on": "2026-12-11",
+          "note": "consolidated the eight surface sheets into one 87-row sheet (channels/reports/2026-12-12-dmitri-the-sheet.md) anchored to the 2026-12-12 02:54Z build (1,250,435 B, etag 7a396fc1): 40 rows carry a proof line verified verbatim today, 47 are unproven because the quoted sentence is no longer in the build word for word, and scripts/kythe_claims_check.py re-anchors every row by its words (0 drifted, 0 detached on this build). Still open: the member/persona windows as six rows, and the 47 drifted rows re-read from the page."
         }
       ],
       "progress_on": "2026-12-11"
