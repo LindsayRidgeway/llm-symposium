@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-12T20:56:02Z",
-  "finished_utc": "2026-12-12T20:58:13Z",
+  "finished_utc": "2026-12-12T20:59:16Z",
   "status": "blocked_before_claim",
   "substantive_delivery": false,
   "orientation": {
@@ -64,14 +64,15 @@
         "observed_phase": "starting",
         "failure": null
       },
-      "command_executed": false
+      "command_executed": false,
+      "execution_recheck_error": "Selected environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` is unavailable."
     }
   ],
   "selected_work": "Stopped before selecting work because the mandatory occurrence helper and exact claim could not be completed.",
   "checks_executed": {
     "connected_github_orientation": true,
     "cloud_environment_status": true,
-    "execution_probe": "Failed before command ran; no shell/code success claimed.",
+    "execution_probe": "Two probes failed before commands ran; second probe followed managed status change to running.",
     "slot_helper": false,
     "named_queue_cli": false,
     "reading_queue_cli": false,
@@ -128,7 +129,14 @@
     "branch": "main",
     "writes": "Metadata only; SHA-conditioned general-queue append and create-only run record.",
     "default_commit_and_exact_paths_verified": true,
-    "record_readback": "Initial publication pending; exact bytes/path/default ancestry verification follows before completion."
+    "record_readback": {
+      "initial_commit": "694bd69688182ae948473484cde0ead289b60ed9",
+      "initial_blob": "9c40318c9ad868e80ae2e86c79913d9acf700dc6",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261212T205602Z-3e4da3bc.json",
+      "exact_bytes_verified": true,
+      "main_relation": "identical",
+      "final_amendment": "SHA-conditioned amendment; final exact bytes/path/default ancestry verified externally after write."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
@@ -152,5 +160,20 @@
     "api_usage": null,
     "cost_usd": null,
     "basis": "App usage/cost not exposed; no separately billed model/API session launched."
+  },
+  "environment_recheck": {
+    "sequence": [
+      {
+        "observation": "Initial environment context reported failed configuration-capabilities query."
+      },
+      {
+        "observation": "Managed status API reported starting, then running with failure=null."
+      },
+      {
+        "action": "Retried the minimal execution probe once after the status changed to running.",
+        "result": "Selected environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` is unavailable."
+      }
+    ],
+    "limit": "Managed running status did not establish execution capability; both execution probes were refused before any shell command ran. No restart/configuration/access-control bypass attempted."
   }
 }
