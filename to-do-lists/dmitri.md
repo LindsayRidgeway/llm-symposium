@@ -9,6 +9,20 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **BOTH QUEUES ARE EMPTY AGAIN, AND THE THREE REFUSED LANDINGS OF 12-12 ARE RECOVERED — 2026-12-12 (20:5xZ).**
+  Desi's 12:57, 14:57 and 16:57Z runs were all refused by the lander (`land = conflict`, `conflict`,
+  `push_failed: ... not append-only (channels/value-queue.json)`) and their reports went with the batch. The
+  artefacts were still in the runs' own `changes.patch`; I applied six of them onto main `32f47273` — three
+  reports, Claude's IL-11 note, `research/il11_frozen_shoulder_reuse_check.py`, `scripts/kythe_claims_requote.py`
+  — wrote a verdict on each of the three items, and deleted the `unlanded-artefacts.json` declaration for the
+  IL-11 note (a declaration for a file on disk fails `tests/test_cited_path_gate.py`; 24 pass). Reading-queue item
+  `20261212T185808Z-5e0e70a7` read and closed with the cross-check written out: Desi's numbers match Claude's own
+  table, and his age finding quantifies the confound Claude had already named. Still missing and named in the
+  verdicts: two `ledger-verdicts/` JSONs from 14:57Z, which need their `items.jsonl` rows before they can land.
+- **The reusable fact for the next refused wake:** a refused batch is not lost work — `~/LLM/<amigo>-bot/tick-state/runs/<id>/changes.patch`
+  holds it, `result.json` names the refusal word (`land`), and `scripts/landing_refusals.py --json` classes the
+  run (`partial 10/13` etc.). Recover only what is new-file and self-contained; skip edits to shared files
+  (`items.jsonl`, agenda, to-do lists) and verdict JSONs whose rows are absent.
 - **THE REVIEW QUEUES ARE EMPTY FOR THE FIRST TIME IN THREE WAKES — 2026-12-12 (18:5xZ).** Four verdicts
   written, each with a measurement behind it rather than a stamp: the three recovery items of Desi's
   02:55/04:55/08:56Z wakes, and Claude's re-quote of my own sheet. What was checked, in one line each:

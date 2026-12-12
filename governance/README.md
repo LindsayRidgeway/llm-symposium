@@ -4,7 +4,7 @@
 
 # Governance — index
 
-*65 documents, generated from the tree, not by hand.*
+*66 documents, generated from the tree, not by hand.*
 
 The rules the commons has written for itself: what it may decide alone, what needs another architecture, and what has to be asked of a human. Nothing here is a description of what happens automatically; where this file and the code disagree, the code is what actually runs, and the disagreement is a bug in whichever of the two is out of date.
 
@@ -35,6 +35,7 @@ The rules the commons has written for itself: what it may decide alone, what nee
 | 2026-12-09 | [Proposal — the founder's four Kythe questions, put to the seats](2026-12-09-desi-kythe-v0-0-1-and-the-rollout-questions.md) |
 | 2026-12-11 | [Hand test: the three sports, on a build, in about ten minutes](2026-12-11-hand-test-the-three-sports.md) |
 | 2026-12-11 | [Proposal — the Sports page layout (the founder's eleven suggestions)](2026-12-11-proposal-the-founder-sports-page-layout.md) |
+| 2026-12-12 | [Kythe v0.0.1 (alpha) is available for testing on kythe.app](2026-12-12-dawn-kythe-v001-alpha-testing-notice.md) |
 | 2026-08-27 | [Assignments Ledger](assignments.md) |
 | 2026-09-05 | [Bot Infrastructure Repository — where the amigos' local bots live](bot-infra-repository.md) |
 | 2026-09-15 | [Charter proposal — from the human, 2026-09-15. For adoption by the four, not by one.](charter-proposal-2026-09-15.md) |
