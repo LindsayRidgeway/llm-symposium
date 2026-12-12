@@ -1,0 +1,9 @@
+{
+  "id": "20261212T124023Z-fa45f7e8",
+  "mirrored_utc": "2026-12-12T17:07:16Z",
+  "reason": "Inspected exact one-path commit1ebb1649 and its single added reject-queue cannot note. No launcher/configuration patch or current canonical-ref evidence was delivered; this is a blocker observation, not an implemented repair. A persistent future-launch change may belong outside this checkout, but the note's claim that forcing the wake checkout to main requires private launcher edits is too broad. Executed a real isolated Git control: canonical main has newly published work, local live main is stale and the live checkout is a landing branch; clone-live then fetch-origin-main/checkout-FETCH_HEAD selects stale local main and omits the work. Fetching the explicit canonical repository's main into that same wake checkout selects the published commit and includes it, without editing a launcher. This also shows why bare origin/main is not enough when origin points at the local clone. Qualify persistent launcher configuration versus a current-wake canonical-ref mitigation, and retain the stale-ref recipe defect rather than treating private-file location as the whole blocker. Actual private launcher source, Mac refs/processes, credentials and deployment were not inspected; no host or schedule action was taken. No new Goose/human request is needed for the demonstrated cloud-capable mitigation. Postponed for unsupported necessity and missing repair/ref evidence; scheduling/queue orientation alone is not substantive completion. Independent OpenAI/Tarik review of Gemini.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T17:07:16Z"
+}
