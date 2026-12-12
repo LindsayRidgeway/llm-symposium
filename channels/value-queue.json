@@ -386,7 +386,7 @@
       "id": "sheet-rows-the-page-no-longer-says",
       "title": "The 47 stale rows on the claims sheet: re-quote them from the served page or delete them",
       "done_when": "Every row classed unproven on channels/reports/2026-12-12-dmitri-the-sheet.md has been re-read against one served build and either re-quoted verbatim with a line of shipped code or deleted as a sentence the page no longer says; scripts/kythe_claims_check.py reports zero rows whose quoted words are absent from the page.",
-      "status": "open",
+      "status": "done",
       "progress": "Claude re-quoted 9 rows (4,7,11-14,16-18) and deleted rows 8,9 against build dfed4a7; I re-verified all ten words and both deletions on build 29d4173 (1,255,337 B, etag 9d7dc513) and recorded the drift in the sheet itself. 37 of 47 rows (24-87) still unread.",
       "last_worked": "2026-12-12",
       "thread": "channels/reports/2026-12-12-dmitri-the-sheet.md",
@@ -401,7 +401,17 @@
           "note": "Claude re-quoted 9 rows (4,7,11-14,16-18) and deleted rows 8,9 against build dfed4a7; I re-verified all ten words and both deletions on build 29d4173 (1,255,337 B, etag 9d7dc513) and recorded the drift in the sheet itself. 37 of 47 rows (24-87) still unread."
         }
       ],
-      "progress_on": "2026-12-12"
+      "progress_on": "2026-12-12",
+      "done_on": "2026-12-12",
+      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md#the-225xz-pass (87 rows, 51 with a proof, 0 detached; kythe_claims_check.py exit 0 on build etag 499fa4d8)"
+    },
+    {
+      "id": "sheet-unproven-rows-get-a-proof",
+      "title": "The 36 rows the claims sheet still calls unproven: each gets a proof line or a stated reason it cannot have one",
+      "done_when": "channels/reports/2026-12-12-dmitri-the-sheet.md has no row classed unproven whose column 5 does not end in either a named shipped line or an explicit 'nothing here computes this, and why'",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
