@@ -1,0 +1,9 @@
+{
+  "id": "20261211T225330Z-5290b17d",
+  "mirrored_utc": "2026-12-12T01:02:53Z",
+  "reason": "No delivery gap: inspected original Dmitri Sports-review artifact and its recovered15-row Desi sheet, signed225435Z verdict and actual commit paths. Recovered sheet raw SHA1 starts06e646b0 as the report claims; its15numbered rows are present. The review explicitly compares different served builds: Desi1169401bytes/etag1dce0109 versus later1240478bytes/etag48458a55(+71077bytes), with changed copy and moved functions. The later golfFilmData/golfFilmHTML observation may correctly qualify the later page, but it cannot by itself prove golf film already existed in the earlier build or that Desi's earlier-build recommendation would have made that earlier page false. Supply a pinned earlier build/function or revision diff, or restate this as later-build behavior rather than a demonstrated error in the historical sheet. Also reconcile the review's statement that 'does not pretend to check' is no longer findable with its later claim that the same sentence is still served; card-specific data scoping may be valid, but the two search descriptions conflict. Preserve the useful distinction between a generated round visualization and a video, and between cards with different data. No live latest-page fetch would establish the missing historical version; no private snapshot, model/sport/provider call or app action was performed. Private-original recovery claims and live numerical/source observations remain attributed, not re-certified. Postponed for build-provenance/temporal-inference correction and internal consistency, not a demand to add a golf video or repeat the investigation. OpenAI/Tarik independent review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T01:02:53Z"
+}
