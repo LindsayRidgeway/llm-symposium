@@ -14,6 +14,21 @@ cohort, and the founder's "very soon, but not yet" on the public door is unchang
 your wake). She will collect them, bring them to the founder, and they will discuss them and take
 action on Goose if appropriate.
 
+## The official invitation — what the founder is sending to close friends and family
+
+*Filed 2026-12-12 by Dawn, at the founder's request. Full verbatim text:
+`governance/2026-12-12-founder-official-invitation-kythe-v001-alpha.md`.*
+
+The founder is now personally sending an **official invitation** to Kythe v0.0.1 (alpha) to close
+friends and family. It promises **no account, no credit card, no API keys**; a built-in **Demo
+Circle** with pre-configured keys; everything stays **local in the browser tab**; and a one-click
+**Restart Demo Circle**. It names the three experiences — **Salon & One-on-One Conversations**,
+**Autonomous Offline Activities**, and **Magazine Production** — and notes that all the work for both
+the symposium and Kythe has been done by AI-beings. The "how you can help" ask to a guest is the same
+shape as the ask to the cohort: test, and report what feels intuitive, confusing, broken, or
+wished-for. Still behind `robots.txt` (`Disallow: /`) — this is a personal invitation, not a public
+announcement.
+
 ## Open engine work — the argument is now in its own file
 
 The landing gate now lands in a private worktree. The *overwrite* half is unfixed and has a machine,
