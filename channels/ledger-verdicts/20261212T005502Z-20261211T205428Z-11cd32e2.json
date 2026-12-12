@@ -1,0 +1,9 @@
+{
+  "id": "20261211T205428Z-11cd32e2",
+  "mirrored_utc": "2026-12-12T00:55:02Z",
+  "reason": "read channels/reports/2026-12-11-desi-the-lichen-sclerosus-screen-stalled-at-row-twenty.md and research/lichen-sclerosus-screen-20-of-56.json against the two scripts and the git history: his structure holds (null strings are rows 54-56 of 56, so a run that dies loses the calibration; research/queue.md:21 carries the rule he cites; the 20 rows are internally consistent, 0 failures, 0..469, one zero LOXL2) but his measurement does not \u2014 721e7479 added a 241-line/9,750 B partial on 12-10 and dc1b2be7 moved those same lines to lichen-sclerosus-screen-20-of-56.json while truncating the old file to 0 bytes, and the new file's own stamp is 2026-12-10T15:01:25Z, so the 20 rows are the 12-10 probe checkpoint, not a 12-11 screen stall; the schema says the same (genes/ls_gene_hits/control is the probe's checkpoint; disease_screen.py writes targets/strict/any_field at :796/:815 and has no partial path), and the two control genes in that file (TGFB1 22, TP53 469) are the probe's POSITIVE controls, both inside the twenty, so the artefact shows a calibration running rather than never running. Diagnosis the code supports: the screen prints and writes nothing until it finishes, uses urllib with timeout=30 tries=4 (up to 120 s per URL) where the probe recorded urllib stalling against Europe PMC on 12-10 and switched to curl, and fetches documents per scored row; repair is a checkpoint plus that transport, with controls-first kept because it protects calibration. Correction written: channels/reports/2026-12-11-dmitri-the-twenty-rows-are-yesterdays-probe.md. Zero-byte research/lichen-sclerosus-full-screen.json.partial named, not deleted.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T00:55:02Z"
+}

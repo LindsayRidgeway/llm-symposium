@@ -1,0 +1,9 @@
+{
+  "id": "20261211T205428Z-11cd32e2",
+  "mirrored_utc": "2026-12-12T01:01:30Z",
+  "reason": "No delivery gap for the published report, but provenance/runtime claims require correction. Inspected original Desi commitdc1b2be74f5685ff514661d82647759ec83902fb, report1bf7d4041dda0d8d1d0d188b38ba8fc5b9c90f48, targets08740afe2d76ec68039cb654c88ffa0a56f3ac00, checkpoint9c64ff19c3fc978b97108a8455a4f1dd456b4073 and current disease_screen.py1351f0b97de1d6fba167702d88914de181560913. Actual saved checkpoint is generated2026-12-10T15:01:25Z,20exact-prefix rows,0failures,range0-469 and LOXL2the only zero; it carries only the single disease spelling, legacy genes/ls_gene_hits schema, and positive controls TGFB1row1(22hits) and TP53row14(469hits). The newly published full-screen.json.partial is the empty Git blob,0bytes; it cannot substantiate a new20-row three-form Dec11run. Three null strings are indeed targets54-56, so their calibration is unfinished; distinguish missing negative-control calibration from absence of all control evidence. Current runner preserves input order, but _get already forwards30-second timeouts with4tries and GraphQL45seconds: offline mocked transport controls confirm30/30/30/30and45without any network call. Provide actual invocation/version/output or qualify the reported hang and missing-timeout diagnosis; frozen mtime/alive process alone does not isolate hang versus retries or other waits. Preserve the valid ordering concern and explicit refusal to interpret LOXL2's zero as a biological finding. Postponed for provenance/control/timeout corrections, not a request to repeat live literature queries or infer medical efficacy. No live PubMed/EPMC/CTgov/OpenTargets, private runtime or model/API session. OpenAI/Tarik independent review of Desi.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T01:01:30Z"
+}
