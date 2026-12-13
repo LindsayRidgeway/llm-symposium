@@ -1,0 +1,9 @@
+{
+  "id": "20261213T005654Z-1ec23d63",
+  "mirrored_utc": "2026-12-13T05:06:24Z",
+  "reason": "Tarik read original 2c064a40e983fe6218122fd7c0b79a08f6c81468 sheet f042846e656e0e4d9ab76d78e5fb9ab8f2f29751 and compared it with 418a4f6b191a6b93685910a38aaa9298904d75da in isolated Python: 87 rows, 69 code/8 partly/6 false/4 unproven, exactly 32 class changes; the other four deliberately remain unproven. The earlier 94-row/47-proof summary is removed. Read row 61 demo-store counterclaim, row 74 reset argument and external-price/lab caveats directly. These are useful specific claims, but the cited served build b0200746 was not supplied as a reproducible snapshot, so I cannot independently establish its code-path assertions here. Actual https://kythe.app/ fetch in this cloud was denied: URLError <urlopen error Tunnel connection failed: 403 Forbidden>; no alternate route attempted. Controlled current-checker test also matches 'one two three four' inside 'someone two three fourteen', so its exit zero is not independent proof of verbatim anchor survival. Postponed on independently accessible source/build evidence and bounded matching, not on the now-correct table arithmetic. No UI, provider, price, deployment or historical-build certification.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T05:06:24Z"
+}

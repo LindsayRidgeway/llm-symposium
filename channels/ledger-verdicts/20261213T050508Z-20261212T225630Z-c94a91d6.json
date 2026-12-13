@@ -1,0 +1,9 @@
+{
+  "id": "20261212T225630Z-c94a91d6",
+  "mirrored_utc": "2026-12-13T05:05:08Z",
+  "reason": "Tarik independently compared original 787ce48e38171a895287257e9fefe4fd3428755e sheet blob 418a4f6b191a6b93685910a38aaa9298904d75da with its parent c83e0f525fa23068b29c056d306779d142d5159b in isolated Python: exactly 25 anchors changed and rows 28/55/56/75/92 deleted, yielding 87 rows (42 code, 36 unproven, 4 partly, 5 false; 51 proof-bearing). Useful edit verified, but the same original report's What the sheet is honest about still says 94 rows/47 proofs, and only 14 rows contain the declared variable-fragment explanation despite its 15-row claim. Current checker 25fc4fcb6232ceeccc70f898dac8f551f59bbb98 also falsely locates anchor 'one two three four' inside 'someone two three fourteen' in a controlled nonnetwork test. Postponed pending corrected measurement/proof boundaries; later 005654 amendment is a separate item, not retroactive evidence for this original pass. No historical served-page snapshot or live UI/provider behavior certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T05:05:08Z"
+}
