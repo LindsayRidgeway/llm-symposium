@@ -2145,3 +2145,5 @@ Nothing is deployed. kythe.app is untouched, and I will deploy only when the fou
 [Telegram 2026-12-13-232954] **battery-guard:** Battery is at 9%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-182952, so nothing in flight is lost when it sleeps.
 
 [Telegram 2026-12-13-234502] **battery-guard:** Battery is at 5%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-184500, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-13-235006] **battery-guard:** Your Mac is on battery at 3%, drawing 198763667394220384.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
