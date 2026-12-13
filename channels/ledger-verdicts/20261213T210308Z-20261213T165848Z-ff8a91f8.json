@@ -1,0 +1,9 @@
+{
+  "id": "20261213T165848Z-ff8a91f8",
+  "mirrored_utc": "2026-12-13T21:03:08Z",
+  "reason": "Independently read original e0798f9be6c0da887095f04d87cb790b3911dc4d, current ledgerc03db965 and merged-verdict testd0030544, plus the signed recovery critique. Executed the full ledger/merge/carried-class suites:132tests passed (8subtests). Separate parent-vs-current temporary JSONL controls reproduce the defect in both row orders: parent keeps an older Gwen mirror pointer beside the newer Tarik reason, while current clears pointer/fold-marker together with that rejected verdict. A genuinely newer verdict's own mirror remains intact in both versions. Accomplished for treating verdict_mirror/verdict_folded_from_mirror as one atomic verdict, not accumulated item metadata. This does not change review() into the separate-field writer claimed in older recovered reasons, authenticate those private patches, or independently approve those earlier source/provenance claims. No historical rows rewritten or host/service actions made.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T21:03:08Z"
+}
