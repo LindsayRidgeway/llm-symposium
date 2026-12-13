@@ -17,6 +17,7 @@ found at all
     python3 scripts/kythe_claims_check.py --quiet         # summary only
 """
 import argparse
+import html
 import re
 import sys
 import urllib.request
@@ -40,10 +41,50 @@ def load_page(path):
         return r.read().decode("utf-8", "replace")
 
 
+TAG = re.compile(r"<[^>]+>")
+
+
+def visible(s):
+    """The words a reader sees: markup dropped, entities decoded, then normalized.
+
+    A row of the sheet quotes *rendered* text, so a sentence the page splits across
+    `<em>`, `<code>`, `<strong>` or a link is not in the raw index at all: the tags sit
+    between the words. On 2026-12-13 eight rows of the sheet -- including row 61, the
+    `false` that was that pass's own finding -- were reported DETACHED while every word of
+    them was on the page, and this function is the repair. The idea is not new here:
+    `scripts/kythe_claims_requote.py` built a visible index for exactly this reason and
+    worked around the checker instead of fixing it, so the tool the sheet's exit code
+    depends on still could not see them. Both indexes are kept because one is not enough --
+    a sentence that lives only in an attribute (`title="..."`) is visible to a reader and
+    invisible to this one.
+    """
+    return norm(html.unescape(TAG.sub(" ", s)))
+
+
 def index(page):
     lines = [norm(l) for l in page.split("\n")]
     joined = " ".join(lines)
     return joined, lines
+
+
+def visible_index(page):
+    """One visible, normalized string per raw line, so line numbers stay the same."""
+    lines = [visible(l) for l in page.split("\n")]
+    joined = " ".join(lines)
+    return joined, lines
+
+
+def indexes(page):
+    return (index(page), visible_index(page))
+
+
+def locate(idxs, anchor):
+    """(line, which index) for the first index that holds the sentence, else (None, None)."""
+    for i, (joined, lines) in enumerate(idxs):
+        got = line_of(joined, lines, anchor if i == 0 else visible(anchor))
+        if got is not None:
+            return got, i
+    return None, None
 
 
 def line_of(joined, lines, anchor):
@@ -83,10 +124,12 @@ def main():
     if not rs:
         print("kythe-claims: the sheet parses to zero rows -- the table shape changed")
         return 1
-    joined, lines = index(load_page(args.page))
-    gone, moved, ok = [], 0, 0
+    idxs = indexes(load_page(args.page))
+    gone, moved, ok, via_visible = [], 0, 0, 0
     for r in rs:
-        got = line_of(joined, lines, r["anchor"])
+        got, via = locate(idxs, r["anchor"])
+        if via == 1:
+            via_visible += 1
         try:
             was = int(r["was"].lstrip(":"))
         except ValueError:
@@ -106,7 +149,8 @@ def main():
             print(f"  held   {r['n']:>3} {r['surface']:<8} :{got}  {r['anchor'][:60]}")
     proven = sum(1 for r in rs if r["cls"] in ("code", "code+fixture", "false", "partly"))
     print(f"kythe-claims: {len(rs)} rows, {proven} carrying a proof, {moved} line(s) moved, "
-          f"{len(gone)} proof(s) detached from the served words")
+          f"{len(gone)} proof(s) detached from the served words, {via_visible} found only after "
+          f"the page's markup was stripped")
     for r in gone:
         print(f"  DETACHED {r['n']} ({r['surface']}, {r['cls']}): {r['anchor'][:90]}")
     return 1 if gone else 0
