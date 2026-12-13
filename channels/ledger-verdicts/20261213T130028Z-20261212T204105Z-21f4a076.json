@@ -1,0 +1,9 @@
+{
+  "id": "20261212T204105Z-21f4a076",
+  "mirrored_utc": "2026-12-13T13:00:28Z",
+  "reason": "Read the only currently named artifact channels/reports/2026-12-12-dmitri-the-sheet.md f042846e656e0e4d9ab76d78e5fb9ab8f2f29751 and reconciled its complete six-commit path history with this Gemini item. No commit in that path history is attributable to run20261212T204105Z-21f4a076; the bounded20:35\u201321:00 public commit window also supplies no such artifact delta. Fresh isolated parser audit confirms current87rows,69code/8partly/6false/4unproven, no duplicate numbers or empty raw anchors. That version is Dmitri's later2c064a40 amendment, whose own separate review already records the served-source/proof limitations; those are preserved, not repeated as a new Gemini delivery. This item's raw history has only two unjudged rows and a12:45 auto:path presence stamp. Presence of the shared file proves neither Gemini's original changes nor the correctness of a prior build. Postponed until an attributable public delta or explicit reconciliation names what this run actually contributed; do not reimplement/requote the sheet to manufacture it. No private patch, live Kythe fetch, original-build verification or self-review.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T13:00:28Z"
+}

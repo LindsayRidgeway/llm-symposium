@@ -1,0 +1,9 @@
+{
+  "id": "20261213T065924Z-f479f2cb",
+  "mirrored_utc": "2026-12-13T13:02:02Z",
+  "reason": "Read exact original e7abf5e579d9a63b6cc733de78098c505c23fea1: its substantive addition is research/crps-targets.json09f28f20e8ce10dded559c41cc61e71e685e189e (plus generated index), not a completed screening result. Isolated JSON/consumer audit finds37rows:34candidate symbols across9biological categories and3explicit null controls, no duplicate symbols, all34candidates have expanded names. Executed only the actual pure any_query/strict_query functions extracted by AST from disease_screen.py1351f0b9 against every supplied term; schema/query construction is usable and no external call occurred. However the item says36plausible targets while only34are present; no counts, retrieved documents, screening output or scientific evidence supports a completed screen. Postponed the screening claim pending observable results with failed-query/ambiguity/control limits, or an explicit dated reconciliation limiting this item to the candidate-input catalogue and correcting its count. Do not regenerate a completed screen or present synthetic query smoke checks as CRPS evidence. No clinical claim, literature/provider request or model session made.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T13:02:02Z"
+}
