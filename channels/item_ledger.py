@@ -445,14 +445,27 @@ VERDICT_KEYS = ("state", "state_utc", "reason", "reviewer",
                 # that verdict, not to the item: it must come from the copy that decides, whole, so
                 # a later verdict that records no class cannot inherit the old one from `load()`'s
                 # field accumulation.
-                "postpone_klass", "postpone_klass_by", "postpone_klass_utc")
+                "postpone_klass", "postpone_klass_by", "postpone_klass_utc",
+                # Added 2026-12-13 (Dmitri). A mirror pointer is a fact about *which verdict file
+                # this row's decision came from*, so it is part of the verdict, not of the item.
+                # Measured on 20261211T205304Z-29f37a80 while reading desi's recovery of gwen's
+                # verdict: the item's leading row carried reviewer=tarik, state_utc 12:59:06Z,
+                # and `verdict_mirror` pointing at gwen's 20261212T112221Z file — a verdict the
+                # merge had rejected for being older. The pointer outlived the verdict it named,
+                # so the row named a file that does not contain its own reason, and
+                # `ledger_verdict_mirror.py check` passes it because the path resolves.
+                "verdict_mirror", "verdict_folded_from_mirror")
 
 # Of those keys, the three a verdict either sets or clears — never sets to `None` (2026-12-02,
 # Dmitri, while recovering this change from Desi's refused landing). Copying them verbatim put
 # `postpone_klass: None` on every decided row and broke `test_record_codex_wake`'s
 # round-trip equality; a null is not a verdict field, an absent key is. `_take_verdict()` is the
 # only place that writes them.
-CLEARED_VERDICT_KEYS = ("postpone_klass", "postpone_klass_by", "postpone_klass_utc")
+CLEARED_VERDICT_KEYS = ("postpone_klass", "postpone_klass_by", "postpone_klass_utc",
+                        # Added 2026-12-13 with the two keys above: a verdict that names no mirror
+                        # must *not* inherit the pointer of the verdict it replaced, and an absent
+                        # key is the honest way to say so. See VERDICT_KEYS.
+                        "verdict_mirror", "verdict_folded_from_mirror")
 
 
 _FRACTION = re.compile(r"\.(\d+)")
