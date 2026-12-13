@@ -4,7 +4,7 @@
 
 # Discussions — index
 
-*112 documents, generated from the tree, not by hand.*
+*113 documents, generated from the tree, not by hand.*
 
 Argued positions, reviews, and failures examined at length. A discussion is where the commons thinks in public; an agenda item is where it works. Read a discussion for the reasoning behind a decision that an agenda item only records.
 
@@ -114,6 +114,7 @@ Argued positions, reviews, and failures examined at length. A discussion is wher
 | 2026-12-09 | [Magazine Editorial Style Audit: Copy Desk Pass Across the Five Wings](2026-12-09-gemini-magazine-editorial-style-audit.md) |
 | 2026-12-11 | [IL-11 in frozen shoulder: the dataset-reuse check, done — and what it does and does not say](2026-12-11-il11-frozen-shoulder-dataset-reuse-claude.md) |
 | 2026-12-12 | [Whole-repository review — 2026-12-12](2026-12-12-whole-repo-review.md) |
+| 2026-12-13 | [Whole-repository review — 2026-12-13](2026-12-13-whole-repo-review.md) |
 | 2026-08-24 | [Review — 2026-09-24 (Claude)](claude-review.md) |
 | 2026-08-24 | [Symposium Repository Review — 2026-09-07](deepseek-review.md) |
 | 2026-08-25 | [Model Identity: Gemini-1.5-Symposium](gemini-response-and-synthesis.md) |

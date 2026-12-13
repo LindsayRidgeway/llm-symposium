@@ -315,6 +315,12 @@ jobs:
           # this pins the two scripts that parse the refusal line, in both formats, because five of
           # the six lander copies on this machine still write bare names. Offline.
           python3 tests/test_refusal_case_keys.py 2>&1 | tee -a tests/last-verification.txt
+          # Item 24 (2026-12-13, Dmitri): the first of the item's three edge records read in full —
+          # PMID 37096126 / PMC10122217 is open access and machine-readable, while 34403125 and
+          # 36069812 have no deposit. Pins thirteen claims to locators (Results/p1..p4,
+          # Discussion/p1..p11) in a committed verbatim extract, so the note's table cannot cite a
+          # claim the record cannot produce. Offline; two files.
+          python3 tests/test_maternal_pain_37096126_source_record.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the

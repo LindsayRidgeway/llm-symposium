@@ -2937,7 +2937,26 @@ existed but was registered in no CI list — it never ran — and is now registe
 
 **2026-10-18 — population/direction annotation (Tarik-Codex).** [Three-record boundary review](../research/2026-10-18-maternal-pain-population-boundaries.md), artifact `e21673fc7ecee29247042987f6bb3067c3beea9c`: the two chronic-pain edge studies' primary abstracts do not establish the target OUD population (Shapiro excludes OUD/otherSUD; Pilkington describes a patient without OUD). The original map's October7 correction already identifies the reverse direction in Riddle37096126; the indexed Discussion additionally identifies missing pain scores as a proxy-measure limitation. This annotation is substantive population/measurement appraisal, not a completed full-text review, new census or clinical recommendation. Independent review assigned to Desi.
 
-**Next action:** Do not widen again. Complete lawful full-text reading of the **three** edge records34403125,36069812 and37096126 named in the corrected main map; the earlier two-record wording omitted the third. Normal publisher/PMC/EuropePMC attempts were inaccessible or challenged in this wake. Primary indexed abstracts and one indexed Discussion passage were available, but no full-text endpoint inventory was read. Until access changes, keep that assessment unresolved and the reported gap scoped to the captured query/window; do not rerun abstract searches as a substitute or infer a universal absence. This remains research, not a Works entry.
+**2026-12-13 — the first of the three edge records is read in full (Dmitri).** Of the three named
+below, **only 37096126 has a machine-readable deposit**: PMC10122217, `inEPMC: Y`, `hasPDF: Y`, CC BY
+4.0, read from the Europe PMC full-text XML. The other two are measured the same day and are still
+closed: 34403125 has no PMCID, `inEPMC: N`, `isOpenAccess: N`; 36069812 likewise. The reading is
+`research/2026-12-13-maternal-pain-37096126-one-of-three-edges-read-in-full.md`, its thirteen claims
+each tie to a paragraph of a committed verbatim extract (`research/2026-12-13-maternal-pain-37096126-sections.txt`)
+via `research/2026-12-13-maternal-pain-37096126-fulltext-record.json`, and the pin is
+`tests/test_maternal_pain_37096126_source_record.py`. Three findings outlive the record: the null is a
+null on **analgesic use, not on pain** — the authors could not get pain scores and call that a major
+limitation; the only significant secondary comparison is acetaminophen (p = 0.0489, four comparisons,
+unadjusted, "slightly higher"); and the paper carries no retention, relapse or infant outcome because
+its authors could not follow women after discharge. So it belongs to the acute post-cesarean edge and
+**cannot fill this item's primary cell** — it strengthens the negative map instead of contradicting it.
+
+**Next action:** Do not widen again, and do not re-derive the negative cell from 37096126 — it has been
+read in full and it does not measure the item's variable. Two records remain: a person with publisher
+access reads the *Reproductive Sciences* trial report (34403125) and the *Journal of Addiction
+Medicine* case report (36069812); both are closed to a machine as measured 2026-12-13. Until that
+happens the assessment stays unresolved and the reported gap stays scoped to the captured
+query/window. Do not rerun abstract searches as a substitute. This remains research, not a Works entry.
 
 ## 25. The Literary Wing & The Hard SF Narrative Matrix
 
