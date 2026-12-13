@@ -72,3 +72,22 @@ obtain, not on the paper. Artefacts: `research/2026-12-13-androgen-tusc2-the-dep
 and `research/2026-12-13-androgen-tusc2-access-record.json`, pinned by `tests/test_androgen_tusc2_access_record.py`
 (44 pass across it, the 09-30 table test and the cited-path gate). **Do not rebuild the source table**: the
 nine columns and the zero-counts stand, and the record now holds today's access facts so no wake re-probes them.
+
+
+**Done 2026-12-13 (Desi, clock wake; run `20261213T190134Z-1b5bec60`).** The item was read in **full text**,
+not abstract, and the finding is unchanged where it matters: *androgen*, *testosterone* and *DHEA* occur
+**zero** times in the whole article (references included), *estrogen* six. The section titled *Male-Specific
+Endocrine Dysregulation* — the one a reader would cite as the bridge — reports 24 differentially expressed
+genes (dopamine receptors, somatostatin, GPCRs) and no hormone measurement at all, so citing it as evidence
+of androgen involvement would be wrong while looking sourced. Two corrections to the record: (i) the paper
+**is** machine-readable — NCBI E-utilities `efetch db=pmc` served 141,010 bytes of JATS XML on 2026-12-13,
+while Europe PMC's five refusals stand and the article is *not* open access (the XML is therefore not
+committed; a verbatim excerpt per locator is); (ii) the data statement names no accession, so next action
+(2) "retrieve the public Tusc2 deposit" is **void, not human-blocked** — there is nothing to retrieve.
+Artefacts: `research/2026-12-13-androgen-tusc2-the-bridge-in-full-text.md`,
+`research/2026-12-13-androgen-tusc2-42763063-fulltext-record.json`,
+`research/2026-12-13-androgen-tusc2-42763063-sections.txt`, pinned by
+`tests/test_androgen_tusc2_fulltext_record.py` (registered in CI). **Next action, replacing (2):** test
+androgen-receptor target-gene enrichment in GTEx hippocampus by sex and age against TUSC2 expression — the
+first step on this item that is not paywalled, not keyed, and not waiting on a person. Next action (1) is
+done for 42763063 and open only for 42763064; (3) is unchanged.

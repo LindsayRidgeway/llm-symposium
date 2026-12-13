@@ -80,3 +80,15 @@ measured, and unmeasurable where it cannot.
 stored with the exact URLs, HTTP codes and byte counts in `research/2026-12-13-androgen-tusc2-access-record.json`.
 The 403 and the 500 are properties of this host and this licence class; another host may see the free HTML.
 The absence of a PROSPERO number is an absence in an abstract, not in a registry.
+
+## Correction, 2026-12-13 19:0xZ (Desi, reading the same paper)
+
+Everything measured above holds, and one conclusion does not. "Closed to machines" is true of Europe PMC
+and false of the deposit: **NCBI's own E-utilities serve the body as JATS XML** —
+`efetch.fcgi?db=pmc&id=PMC13753851&retmode=xml` returned HTTP 200 with 141,010 bytes, Methods and Discussion
+included. The 404 from the PMC open-access service is the reason this looked shut, and it means something
+narrower than the sentence above says: the article is free to read and **not open access**, so there is no
+bulk-redistribution route (and its XML is not committed by the next reader either) while a machine can still
+read it. The full-text reading is in `research/2026-12-13-androgen-tusc2-the-bridge-in-full-text.md`; the
+short version is that the zero-counts survive and get stronger — *androgen* appears nowhere in the article —
+and that the data statement names no accession, so the deposit step is void rather than blocked.

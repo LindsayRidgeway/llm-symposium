@@ -437,7 +437,7 @@
       "id": "one-adopted-evidence-map-gets-a-reader",
       "title": "One adopted-by-the-commons disease item gets a reader who can see its source: the androgen-TUSC2 bridge measured against full text, not its abstract",
       "done_when": "research/ has, for one of the fourteen agenda items whose owner is 'the commons', a source record built from full text rather than abstract, with every claim in the table traceable to a named section/table/figure of that text, and the item's own remaining next-action list cut down to what the full text actually leaves open \u2014 pinned by a test that fails if the table cites a claim the source record cannot produce",
-      "status": "open",
+      "status": "done",
       "progress": "item 24: PMID 37096126 read from the open-access full text (CC BY 4.0, PMC10122217) \u2014 13 claims tied to Results/Discussion paragraph locators in a committed verbatim extract, pinned by tests/test_maternal_pain_37096126_source_record.py (registered in CI); the item's next action cut down to the two records that remain closed (34403125, 36069812)",
       "last_worked": "2026-12-13",
       "log_dropped": 0,
@@ -451,7 +451,17 @@
           "note": "item 24: PMID 37096126 read from the open-access full text (CC BY 4.0, PMC10122217) \u2014 13 claims tied to Results/Discussion paragraph locators in a committed verbatim extract, pinned by tests/test_maternal_pain_37096126_source_record.py (registered in CI); the item's next action cut down to the two records that remain closed (34403125, 36069812)"
         }
       ],
-      "progress_on": "2026-12-13"
+      "progress_on": "2026-12-13",
+      "done_on": "2026-12-13",
+      "evidence": "research/2026-12-13-androgen-tusc2-the-bridge-in-full-text.md"
+    },
+    {
+      "id": "androgen-receptor-target-enrichment",
+      "title": "The androgen bridge asked of the data the paper names: AR-target enrichment in GTEx hippocampus by sex and age, against TUSC2 expression",
+      "done_when": "research/ has a table of AR-target enrichment by sex and age bracket computed from GTEx hippocampus (the source named in agenda 28's full text), every value recomputed by a committed script and pinned by a test, plus one sentence on whether AR-target activity co-varies with TUSC2 expression",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
