@@ -1,0 +1,9 @@
+{
+  "id": "20261212T185603Z-38913b60",
+  "mirrored_utc": "2026-12-13T01:03:44Z",
+  "reason": "Inspected exact eight-path commit33f18f32, all4signed review mirrors and the sheet pinned to that commit rather than today's later sheet. Reconstructed Claude's predecessor01c7a87b from its parent and independently executed the table audit:94->92rows, nine changed quotes [4,7,11,12,13,14,16,17,18], deletions8/9, fiveclasschanges,40remainingunproven (35in24..87); Dmitri's reviewed table rows are byte-semantically unchanged from Claude's. The new note's ten re-quotes and37stale rows are not the delivered counts; distinguish quote changes, class changes, unread scope and current unproven totals instead of subtracting10from47. All20published shim tests pass (13binding fixtures+7realtemporaryGit tests), but that does not resolve the already demonstrated empty-PATH-entry false green in the binding checker. Four written verdicts and their reported live-build checks exist; original historical source snapshots, current Kythe behavior, original private recovery identity and raw-mirror replay merits are not newly certified. No live-site/network/provider/model request, private launcher/process-environment inspection or host action. Postponed for reproducible sheet accounting/scope correction while preserving the4verdict records, useful re-quote work and test results; do not repeat the entire investigation or promote prior blocked items merely by timestamp. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T01:03:44Z"
+}

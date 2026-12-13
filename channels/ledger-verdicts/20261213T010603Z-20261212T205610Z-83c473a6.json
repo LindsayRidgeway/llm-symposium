@@ -1,0 +1,9 @@
+{
+  "id": "20261212T205610Z-83c473a6",
+  "mirrored_utc": "2026-12-13T01:06:03Z",
+  "reason": "Inspected actual14-path recovery commitd7b3a0fd (item row lists13), three recovered reports,4signed verdicts, IL11 note/script and re-quote script. Public delivery is real; original private patches/refusal provenance/verbatim identity were not re-inspected. Independent offline controls verify raw-tooltip and span-visible matching, but expose a false KEPT: anchor 'one two three four' is accepted inside 'someone two three fourteen'. The promised word-run match is substring matching, so require token boundaries or clearly label partial-token candidates; do not use this as proof a quote remains current. Parsed the scientific script without executing its top-level GEO reads: synthetic100-total/1IL11 gives10000CPM and tied rank control p=1; this checks functions, not published cohort numbers. The recovery report's '9450 items' mixes append rows with unique items (current raw9480 versus2254unique); restate historical census units and do not treat same-id sibling mirrors as equivalent verdict/provenance. Actual commit lacks item_ledger.py/test repair paths: that forward repair was already public in39d0d96c, so qualify the recovered reports' 'main was missing/applied here' against the historical checkout rather than re-crediting the current recovery as a new code deployment. FPKM/library-size and inference-from-age/grouping caveats are explicitly preserved; no GEO downloads, clinical inference, current live-page verification, private recovery inspection or provider/model/host call. Postponed for word-match false positive and report accounting/provenance correction, retaining useful recovered work and reviewer limits. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T01:06:03Z"
+}
