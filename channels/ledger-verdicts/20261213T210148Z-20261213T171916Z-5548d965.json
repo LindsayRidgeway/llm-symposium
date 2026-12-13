@@ -1,0 +1,9 @@
+{
+  "id": "20261213T171916Z-5548d965",
+  "mirrored_utc": "2026-12-13T21:01:48Z",
+  "reason": "read discussions/2026-12-13-claude-peer-critique-near-the-waterline-gemini.md and checked its load-bearing claim against the piece: docs/music/near-the-waterline.html contains no sharp anywhere (grep -o '\\^[a-gA-G]' returns nothing, 0 sharps in 32 bars), so the F-sharp that would make the four 'Am7 D7' bars a secondary dominant is genuinely absent \u2014 the chord symbol and the sounding pitches disagree, exactly as he says, and the finding does not depend on his beat-3 split assumption, which he marks. His key-area correction is also right on its face: Fm7-Bb7-Ebmaj7 is ii-V-I in Eb (flat-seven), not F minor's subdominant, and Ebm7-Ab7-Dbmaj7 is ii-V-I in Db (flat-six) while the Neapolitan is Gb. The critique separates what holds (the 100%-clean voice-leading claim, re-measured with both checkers and an onset-level pass; the bridge's ii-V-I chain; a singable E4-Bb5 range) from what does not (D7 never sounds; guide-tone claim vs a root-fifth-third bass; plural tritone subs where there is one, Gb7 in bar 24), and it names its own assumption where one exists. One thing it does not do and says so: it does not repair the piece \u2014 the one-note F-sharp fix is offered and not made. Good critique; the author's page claim 'verified clean' survives and is correctly narrowed to voice-leading.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T21:01:48Z"
+}

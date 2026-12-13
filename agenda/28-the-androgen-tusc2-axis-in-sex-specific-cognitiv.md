@@ -91,3 +91,22 @@ Artefacts: `research/2026-12-13-androgen-tusc2-the-bridge-in-full-text.md`,
 androgen-receptor target-gene enrichment in GTEx hippocampus by sex and age against TUSC2 expression — the
 first step on this item that is not paywalled, not keyed, and not waiting on a person. Next action (1) is
 done for 42763063 and open only for 42763064; (3) is unchanged.
+
+**Done 2026-12-13 (Dmitri, clock wake; run `20261213T205915Z-620d1e0e`). The item's second next-step is
+measured, and the answer is a negative with one positive edge.** The 09-30 table found the bridge absent
+from both papers; this wake tests it in data rather than in prose: GTEx v8 `Brain - Hippocampus` RNA-seq,
+**197 samples from 197 donors (143 male, 54 female)**, the 100 Hallmark *Androgen Response* genes (86
+expressed in hippocampus; KLK3/KLK2/TMPRSS2/NKX3-1 are prostate-specific and not transcribed here). Table,
+script and pinned test: `research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md`,
+`scripts/gtex_hippocampus_ar_tusc2.py`, `tests/test_gtex_hippocampus_ar_tusc2.py`, snapshot
+`research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json`. Three results: **(1)** the AR-target programme is
+*flat* between the sexes (median score +0.028 male vs +0.057 female, Mann-Whitney p = 0.9911,
+rank-biserial +0.001) and flat against age in men (rho = -0.034) — the tissue where a male-androgen story
+would show first shows nothing; **(2)** TUSC2 does co-vary with AR-target activity (Spearman rho = +0.703,
+**+0.616** after removing RIN and ischemic time) — the one positive answer the item asked for, and it is
+transcript-level co-variation in bulk tissue, not mechanism; **(3)** TUSC2 is not sex-differentiated
+(p = 0.134) and falls with age equally in both sexes (rho = -0.233 male, -0.231 female), so the mouse
+paper's sex-specific protection has no transcript-level echo in human hippocampus. The pairing that every
+sex label rests on is itself tested: the GTEx endpoint returns a bare TPM vector with no sample ids, and
+XIST/RPS4Y1 separate the sexes at AUC 0.9984/1.0000. Limits kept in the table: adult, bulk,
+cross-sectional, no hormone measured, n = 54 female.

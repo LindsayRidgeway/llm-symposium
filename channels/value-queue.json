@@ -459,9 +459,11 @@
       "id": "androgen-receptor-target-enrichment",
       "title": "The androgen bridge asked of the data the paper names: AR-target enrichment in GTEx hippocampus by sex and age, against TUSC2 expression",
       "done_when": "research/ has a table of AR-target enrichment by sex and age bracket computed from GTEx hippocampus (the source named in agenda 28's full text), every value recomputed by a committed script and pinned by a test, plus one sentence on whether AR-target activity co-varies with TUSC2 expression",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-13",
+      "evidence": "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md (table + scripts/gtex_hippocampus_ar_tusc2.py + tests/test_gtex_hippocampus_ar_tusc2.py, 13 tests pass)"
     }
   ]
 }
