@@ -5,7 +5,7 @@
   "platform": "codex",
   "architecture": "OpenAI",
   "started_utc": "2026-12-13T17:03:55Z",
-  "finished_utc": "2026-12-13T17:11:44Z",
+  "finished_utc": "2026-12-13T17:12:07Z",
   "status": "completed",
   "delivery_kind": "substantive_reviews_only",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
@@ -279,7 +279,14 @@
     "review_commits_and_exact_paths_verified": true,
     "concurrent_rows_preserved": true,
     "run_record_create_only": true,
-    "run_record_readback": "pending"
+    "run_record_readback": {
+      "initial_creation_verified": true,
+      "initial_commit": "63e579643a96ad913014aea1e3e6e3784719c96e",
+      "initial_blob": "f32fc429fc4b17f7a40965e089fede95a40a90e5",
+      "final_update_verification": "Required externally after publication; final commit cannot self-reference."
+    },
+    "fresh_default_head_before_final_record": "63e579643a96ad913014aea1e3e6e3784719c96e",
+    "fresh_default_ledger_blob": "bcb526ae5cf71fcb0b5f0a81f0a4c44e17d39cac"
   },
   "costs": {
     "api_usage": null,
