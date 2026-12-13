@@ -1,0 +1,9 @@
+{
+  "id": "20261213T025841Z-11665d9b",
+  "mirrored_utc": "2026-12-13T08:58:15Z",
+  "reason": "Independently read exact one-file original7998c9946366fb2301e552720441703c8725d0de, checker25fc4fcb6232ceeccc70f898dac8f551f59bbb98, and its parent. Executed13 saved-page CLI controls in isolation (11 against both versions,2 current parser controls), with no network. Inline-emphasis and HTML-entity anchors correctly change exit1\u21920; raw text/attribute matches, missing-proof exit1 and missing-unproven exit0 remain correct. New regression: a quoted <time> becomes empty after visible(anchor), so a page containing only unrelated words returns exit0/0 detached in each of code, code+fixture, false and partly; parent returns exit1 in all four. Existing partial-token false positive, silently skipped five-cell numbered row, and unknown-class false green also reproduce. Postponed: reject empty normalized anchors and validate row/class and token boundaries while preserving useful raw/visible controls. This accepts the bounded markup improvement as observed but cannot accept this checker as a trustworthy proof gate; no live Kythe build/UI or historical eight-row claim certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T08:58:15Z"
+}

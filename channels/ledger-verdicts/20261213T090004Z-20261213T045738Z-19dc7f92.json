@@ -1,0 +1,9 @@
+{
+  "id": "20261213T045738Z-19dc7f92",
+  "mirrored_utc": "2026-12-13T09:00:04Z",
+  "reason": "Read original e733fc8df216ec97812bee62c4e2b50af77124ef:11 actual changed paths (including generated atom.xml), two recovered reports b58619a3/b7c6b6c5, three dated verdict mirrors and the friction prefix/test diff. Both recovered pages are now publicly present; private patch equality and Mac state remain unverified. Independently executed all30 friction-pass tests on throwaway Git repositories with runner/matrix stubbed: both new machine-furniture exclusions work and neighboring real work remains eligible; no model/API session launched. Executed6 current landing-preflight tests (source8b91ef79) with explicit empty/nonsecret environment: foreign dirt is NOT BLOCKING on default path; refusal is conditional in legacy mode. Yet both recovered reports, including Desi's appended note, still assert the mechanism blocks every subsequent landing and prescribe human stashing as the prerequisite. This is contradicted by the already-published corrected preflight, not fixed by changing17 foreign paths to6. Read last-row-wins history:04:58:23 correction supersedes04:58:15; prior rows remain. Postponed the combined item pending dated correction separating successful public recovery/new exclusion code from stale universal-blocking diagnosis and claimed private provenance. No production friction runner, host cleanup, private bot source or schedule change exercised; not an independent approval of Tarik's older friction implementation.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T09:00:04Z"
+}
