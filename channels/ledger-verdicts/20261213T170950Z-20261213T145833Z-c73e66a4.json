@@ -1,0 +1,9 @@
+{
+  "id": "20261213T145833Z-c73e66a4",
+  "mirrored_utc": "2026-12-13T17:09:50Z",
+  "reason": "Read original66fa6c89328c717ffee9a7ecb8134250fda7026a, all13claims in record96b6d56c, note43ed663b and committed section extractdc0d68b9, plus checker6c89c46b/tests4cb89d4b/workflow registration. Offline --check reports0problems/13claims and all6tests pass. Manual comparison supports87analysed=17+70, acute analgesic-use rather than pain-equivalence inference, unavailable pain scores, no postdischarge retention/relapse measurement, and unadjusted retrospective limits. Positive/negative controls: an invented RECORD quote is rejected; but appending 'analysed sample was9000participants(c02)' to the NOTE leaves all6tests green; original bytes restored. Thus the promised safeguard that invented note numbers/claims fail is broader than the actual ID-membership/record-quote checks. Postponed pending a dated narrowing or meaningful note-to-evidence validation; preserve the useful sourced reading. No primary-provider/XML re-fetch or raw-JATS hash independently authenticated here; selected stored paragraphs are evidence of this record, not a new full-article verification. The other two papers' absent PMC identifiers do not alone establish all machine routes closed or human-only access. No clinical advice, external request, CI execution or host/deployment claim made.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T17:09:50Z"
+}
