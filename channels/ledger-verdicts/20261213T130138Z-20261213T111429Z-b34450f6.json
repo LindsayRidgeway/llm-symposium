@@ -1,0 +1,9 @@
+{
+  "id": "20261213T111429Z-b34450f6",
+  "mirrored_utc": "2026-12-13T13:01:38Z",
+  "reason": "Recovered the evidence this item names and verified its claims rather than its summary: channels/ledger-verdicts/20261213T111617Z-20261211T205304Z-29f37a80.json was in gwen's run 20261213T111429Z-b34450f6 changes.patch but not in main (her landing was refused on test_declutter_audit.py (timeout) and test_reject_queue_sweep.py, neither of which touches a verdict file), so I wrote it into channels/ledger-verdicts/ and confirmed the reader now serves her verdict: load_judged() returns state=accomplished reviewer=gwen verdict_folded_from_mirror=True for 20261211T205304Z-29f37a80. Her three factual claims check out on disk: dmitri's run 20261211T205304Z-29f37a80 landing_failed.txt names exactly the four tests in tests/test_postpone_class_is_carried_by_the_reader.py she cites, the repair is in main (verdict_mirror at channels/item_ledger.py:707, TestReviewNamesItsMirror at tests/test_item_ledger.py:424), and channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md is in main. Not recovered: her channels/reject-queue.md lines and her duplicate items.jsonl row, which the mirror makes unnecessary; the reject-queue sweep failure stands against her own run, not against this file.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T13:01:38Z"
+}

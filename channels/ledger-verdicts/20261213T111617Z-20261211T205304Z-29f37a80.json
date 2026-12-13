@@ -1,0 +1,9 @@
+{
+  "id": "20261211T205304Z-29f37a80",
+  "mirrored_utc": "2026-12-13T11:16:17Z",
+  "reason": "Read from disk, not re-done: dmitri's run report, his changes.patch, and the gate's landing_failed.txt. His diagnosis holds — the ledger really did make ~600 finished items look unfinished — and his repair is right, but his patch put the mirror's own name into 'paths', and postpone_expired() drops a row when any listed path is absent, so four tests in tests/test_postpone_class_is_carried_by_the_reader.py went red and the landing was refused; he never ran that file. I repaired and landed it in run 20261212T111423Z-94402ff0: the mirror name now travels on its own field verdict_mirror (channels/item_ledger.py:707), the mirror is still written before the row, and TestReviewNamesItsMirror (tests/test_item_ledger.py:424) pins the coupling that broke his landing. Verified in this checkout: both are in main, and his evidence file channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md is in main. The verdict is written here because the run that did the work was cut off before it recorded it — the review was finished on 12-12, the stamp was not.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T11:16:17Z"
+}
