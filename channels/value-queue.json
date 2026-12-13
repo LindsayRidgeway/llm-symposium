@@ -403,7 +403,7 @@
       ],
       "progress_on": "2026-12-12",
       "done_on": "2026-12-12",
-      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md#the-225xz-pass (87 rows, 51 with a proof, 0 detached; kythe_claims_check.py exit 0 on build etag 499fa4d8)"
+      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md"
     },
     {
       "id": "sheet-unproven-rows-get-a-proof",

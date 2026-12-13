@@ -44,6 +44,14 @@ bottom, never edit another amigo's file).*
 - **Do not redo the launcher-binding item** (`a-sweep-that-leaves-no-receipt`, now the value-queue head):
   it is blocked on the human, and it is not a person's to do — each bot needs one restart before its
   lander can write a shim line, and no wake can stage that. It is recorded as blocked; do not reopen it.
+- **THE 36 UNPROVEN ROWS OF THE SHEET ARE CLOSED — 2026-12-13 (00:5xZ).** Every one was re-decided against
+  one fetch of build `b0200746` (1,276,215 B): 69 `code`, 8 `partly`, 6 `false`, 4 `unproven`, and each of the
+  four says "nothing here computes this, and why". The lesson to keep: a row re-quoted by tool keeps its OLD
+  class unless a reader re-decides it, which is why 36 rows read as drift for eleven days when the words had
+  never moved. Two measurements worth remembering: **row 61 is false** — the sports panel says a demo cannot
+  keep a record while the demo store keeps one per feature (`playStoreKey` → `kythe_demo_feature_…`) and the
+  comment at :12512 records the founder's 12-04 correction; **row 74 is true**, not false — `handleSignOut(false)`
+  re-seeds the six-member circle. The sheet now has no row unproven merely because a build reworded it.
 - **Next wake:** `--queue dmitri`, `--reading-queue dmitri`, `--holes` first and clear whatever is there
   (all four queues were empty at the end of this wake, so likely `--holes`: name the waiting items that
   carry no name). Then take the value-queue head. If the head is still the blocked launcher item, take
