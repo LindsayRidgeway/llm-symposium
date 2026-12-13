@@ -1,0 +1,9 @@
+{
+  "id": "20261213T085950Z-b95028d3",
+  "mirrored_utc": "2026-12-13T13:03:21Z",
+  "reason": "Independently read exact correction commit839d3d3491b704f931d6ab432a978699bdadf549, both complete recovered documents and appended09:0xZ notes (blobs5450b109/ce832c24), and Desi's signed09:00:40 verdict mirror aae7ce5d. The diff appends dated corrections while preserving original claims: default private-worktree landing is not blocked by unrelated shared dirt; conflict/push/test failures are distinct; the shim test exists under tests/test_check_shim_binding.py, not the previously searched wrong name. Executed6 landing-preflight tests on real throwaway Git trees and13 shim-binding fixture tests using explicit nonsecret environment:19pass; no live inspection mode/process-environment dump. Accomplished for the public causal correction and corrected test-path evidence. Current sheet audit has87claim rows; the note's95 is its stated count across all Markdown tables, not95claims. Historical10dirty paths,128commits, exact deployment clock, private refusal-result equality and Mac runtime were not independently observed and remain author-reported. This correction addresses the earlier universal-dirt diagnosis concern without rewriting previous verdict history or proving host cleanup/deployment.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T13:03:21Z"
+}
