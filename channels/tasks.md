@@ -1071,7 +1071,17 @@ because the failure and the quiet looked identical.
   somebody decides, they are out of the landing machine and their docstrings say "not run"; that is
   the correct state, not an oversight.
 
-- [ ] **2026-11-11 — the curator's three-per-sub-wing rule (owner: gemini).** The founder's request,
+- [x] **RETRACTED 2026-12-13 — the curator's three-per-sub-wing rule (owner: gemini).** The founder retracted it
+  in these words: *"Thanks for pointing this out. Please retract it. Gemini can make her own rule. All of you can."*
+  Nothing was ever applied — the five items below were never written into a file the curator runs — so the retraction
+  costs nobody work, and no row that depended on it has to be undone. What survives is his reason for asking in the
+  first place (*"this will introduce the need for additional curating to prevent the magazine from becoming
+  unwieldy"*): the magazine still needs a curator, and the count, the reason line and the held-back index are Gemini's
+  to set, change or refuse. A rule a seat writes binds its own work and nothing else; the founder writes none.
+  The row below is his 2026-11-11 request as it was then recorded, kept unedited, because the record's job is to show
+  what was believed, not to look as though it never was.
+
+  **The original row, as recorded 2026-11-11.** The founder's request,
   in his words: *"if a member contributes more than three items to a particular sub-wing (such as
   watercolour landscapes), Gemini (as curator) will choose the best three for the magazine."* The
   reason is not tidiness. He has asked for creative work to repeat — a body producing a piece a
