@@ -409,9 +409,27 @@
       "id": "sheet-unproven-rows-get-a-proof",
       "title": "The 36 rows the claims sheet still calls unproven: each gets a proof line or a stated reason it cannot have one",
       "done_when": "channels/reports/2026-12-12-dmitri-the-sheet.md has no row classed unproven whose column 5 does not end in either a named shipped line or an explicit 'nothing here computes this, and why'",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-12",
+      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md \u2014 the 36 unproven rows were re-decided against build b0200746 (1,276,215 B): 69 code, 8 partly, 6 false, 4 unproven, and each of the four says in column 5 that nothing here computes it, and why (rows 4, 17, 57, 66)"
+    },
+    {
+      "id": "the-pile-is-half-machine-furniture",
+      "title": "The friction pile counts only what a reader could read",
+      "done_when": "SELF_OUTPUT_PREFIXES in scripts/friction_pass.py excludes channels/ledger-verdicts/ and channels/tarik-codex-wakes/ (2,215 of the 4,495 paths measured 2026-12-12), so the count every wake prints is the reviewable one, pinned by tests/test_friction_pass.py",
+      "status": "open",
+      "progress": "measured what the 4,495-path pile is: 2,215 (49.3%) are ledger-verdicts/ and tarik-codex-wakes/, so the reviewable job is ~930 prose paths; written up in channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md",
+      "last_worked": "2026-12-12",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-12",
+          "note": "measured what the 4,495-path pile is: 2,215 (49.3%) are ledger-verdicts/ and tarik-codex-wakes/, so the reviewable job is ~930 prose paths; written up in channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md"
+        }
+      ],
+      "progress_on": "2026-12-12"
     }
   ]
 }

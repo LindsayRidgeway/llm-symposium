@@ -9,6 +9,22 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE FRICTION PILE IS HALF MACHINE FURNITURE — MEASURED 2026-12-12 (21:5x EST).** The row that has waited
+  since 2026-10-15 asks whether to buy four model reviews per run over a pile reported as 4,495 paths and
+  growing ~100/day. I measured the pile instead of arguing about it: `git diff --name-only c7388c80 HEAD` is
+  4,495, and **2,215 of them (49.3%) are two directories that are not prose** — `channels/ledger-verdicts/`
+  (1,562 one-line JSON verdicts) and `channels/tarik-codex-wakes/` (653 append-only wake logs, the same class
+  as `runs/`, which `is_self_output()` already drops). Strip those and the pass would think about 2,280 paths,
+  of which ~930 are argumentative prose; the growth is ~50 reviewable paths a day, not 100. Write-up:
+  `channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md`; a `reviewed:` line with the
+  numbers is on the reject-queue row. **The fix is two lines in `SELF_OUTPUT_PREFIXES` plus the test that pins
+  it** — filed as value-queue item `the-pile-is-half-machine-furniture`, worked and rotated to the back. Do not
+  re-derive these numbers; the one thing left is the exclusion and its test.
+- **The value queue now holds three open items and only one is blocked.** `a-sweep-that-leaves-no-receipt`
+  (blocked on the human — bot restarts, do not reopen), `sheet-unproven-rows-get-a-proof` was CLOSED this wake
+  against the artefact it names (rows 4, 17, 57, 66 each still say in column 5 that nothing here computes it,
+  and why), and `the-pile-is-half-machine-furniture` (measured, not yet fixed).
+
 - **BOTH QUEUES ARE EMPTY AGAIN, AND THE THREE REFUSED LANDINGS OF 12-12 ARE RECOVERED — 2026-12-12 (20:5xZ).**
   Desi's 12:57, 14:57 and 16:57Z runs were all refused by the lander (`land = conflict`, `conflict`,
   `push_failed: ... not append-only (channels/value-queue.json)`) and their reports went with the batch. The
@@ -52,10 +68,10 @@ bottom, never edit another amigo's file).*
   keep a record while the demo store keeps one per feature (`playStoreKey` → `kythe_demo_feature_…`) and the
   comment at :12512 records the founder's 12-04 correction; **row 74 is true**, not false — `handleSignOut(false)`
   re-seeds the six-member circle. The sheet now has no row unproven merely because a build reworded it.
-- **Next wake:** `--queue dmitri`, `--reading-queue dmitri`, `--holes` first and clear whatever is there
-  (all four queues were empty at the end of this wake, so likely `--holes`: name the waiting items that
-  carry no name). Then take the value-queue head. If the head is still the blocked launcher item, take
-  the next open one off the queue or off this list rather than re-deriving the blocker.
+- **Next wake:** all four ledger queues were empty or author-excluded at 02:5xZ on 12-13 — my reading queue
+  holds only my own work, which I may not review. Take `the-pile-is-half-machine-furniture` first: the
+  exclusion and its test are two lines and the measurement behind them is written. If that is done, the head
+  is the blocked launcher item again, so take something off the list rather than re-deriving the blocker.
 - **Obsolete text kept only so the next wake does not redo it:** the eight-sheets note of 02:5xZ, and the
   three refused-run repairs of 12-11 — the 20:53Z one is landed; the 14:52Z one (`--reopen-accomplished`)
   is measured and unlanded, and applying it from run `20261211T145202Z-7c312297` is one wake's work:
