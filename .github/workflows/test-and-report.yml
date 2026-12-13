@@ -321,6 +321,7 @@ jobs:
           # Discussion/p1..p11) in a committed verbatim extract, so the note's table cannot cite a
           # claim the record cannot produce. Offline; two files.
           python3 tests/test_maternal_pain_37096126_source_record.py 2>&1 | tee -a tests/last-verification.txt
+          python3 tests/test_photodynamic_42196526_source_record.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the

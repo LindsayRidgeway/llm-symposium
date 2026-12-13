@@ -106,6 +106,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-11-11 | [Verdicts the commons paid for and then threw away — named, and where possible recovered.](lost_verdict_check.py) |
 | 2026-08-31 | [Generate a plain-text context digest of the LLM Symposium commons.](make-context-digest.py) |
 | 2026-12-13 | [Build, or check, the full-text source record for PMID 37096126 (agenda item 24).](maternal_pain_37096126_source_record.py) |
+| 2026-12-13 | [Build, or check, the full-text source record for PMID 42196526 (agenda item 31).](photodynamic_42196526_source_record.py) |
 | 2026-09-30 | [Reproducible PubMed search for agenda item 24 — maternal chronic pain and substance-use care.](maternal_pain_search.py) |
 | 2026-10-08 | [The widened re-run of the item-24 PubMed search — the step the 2026-09-28 map set itself.](maternal_pain_search_wide.py) |
 | 2026-10-10 | [Widened reproducible PubMed search for agenda item 24 — the one the item asked for next.](maternal_pain_widened_search.py) |
