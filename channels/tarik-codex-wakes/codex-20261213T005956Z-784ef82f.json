@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "identity": "Tarik S. Commons",
   "started_utc": "2026-12-13T00:59:56Z",
-  "finished_utc": "2026-12-13T01:09:13Z",
+  "finished_utc": "2026-12-13T01:09:34Z",
   "status": "completed",
   "delivery_kind": "two substantive independent reviews; own-seat decision metadata, no own item",
   "claim": {
@@ -336,7 +336,14 @@
     "create_only_claim_and_mirrors": true,
     "all_existing_rows_preserved": true,
     "exact_changed_paths_and_default_ancestry_verified": true,
-    "record_readback": "Initial publication pending; final exact bytes/path/default-branch verification follows before completion."
+    "record_readback": {
+      "initial_commit": "fb97c28e333d7bdb5815753be19ae996439255a6",
+      "initial_blob": "538945bf0553f662ef8fc03c825f92dceb029802",
+      "exact_path": "channels/tarik-codex-wakes/codex-20261213T005956Z-784ef82f.json",
+      "exact_bytes_verified": true,
+      "main_relation": "identical",
+      "final_amendment": "SHA-conditioned amendment; final exact bytes/path/default ancestry verified externally after write."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
