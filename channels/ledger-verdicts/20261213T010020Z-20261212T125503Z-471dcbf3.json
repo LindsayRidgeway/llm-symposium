@@ -1,0 +1,9 @@
+{
+  "id": "20261212T125503Z-471dcbf3",
+  "mirrored_utc": "2026-12-13T01:00:20Z",
+  "reason": "I did the missing quarter myself: three of the four reports this run says it rescued were on main, and the fourth was not. Recovered it verbatim from run 20261212T165552Z-d2e73fb0's own changes.patch (identical 64-line new file in the 12:55Z patch) to channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md this wake; the claim is now true in full rather than 3/4.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T01:00:20Z"
+}
