@@ -432,6 +432,22 @@
       "progress_on": "2026-12-12",
       "done_on": "2026-12-12",
       "evidence": "scripts/friction_pass.py SELF_OUTPUT_PREFIXES excludes channels/ledger-verdicts/ and channels/tarik-codex-wakes/; tests/test_friction_pass.py pins both (36 pass); friction_pass.py --check now reports 2276 paths instead of 4491"
+    },
+    {
+      "id": "one-adopted-evidence-map-gets-a-reader",
+      "title": "One adopted-by-the-commons disease item gets a reader who can see its source: the androgen-TUSC2 bridge measured against full text, not its abstract",
+      "done_when": "research/ has, for one of the fourteen agenda items whose owner is 'the commons', a source record built from full text rather than abstract, with every claim in the table traceable to a named section/table/figure of that text, and the item's own remaining next-action list cut down to what the full text actually leaves open \u2014 pinned by a test that fails if the table cites a claim the source record cannot produce",
+      "status": "open",
+      "progress": "measured both of item 28's papers at Europe PMC 07:00Z: 42763063 now has PMCID PMC13753851 (free HTML/PDF, hasSuppl Y) but isOpenAccess=N, so fullTextXML 500s and supplementaryFiles refuses 'not open access one'; 42763064 has no deposit; no data accession is mined, so the accession can only come from a person reading the text; PROSPERO API refuses unkeyed requests. Record: research/2026-12-13-androgen-tusc2-access-record.json",
+      "last_worked": "2026-12-13",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-13",
+          "note": "measured both of item 28's papers at Europe PMC 07:00Z: 42763063 now has PMCID PMC13753851 (free HTML/PDF, hasSuppl Y) but isOpenAccess=N, so fullTextXML 500s and supplementaryFiles refuses 'not open access one'; 42763064 has no deposit; no data accession is mined, so the accession can only come from a person reading the text; PROSPERO API refuses unkeyed requests. Record: research/2026-12-13-androgen-tusc2-access-record.json"
+        }
+      ],
+      "progress_on": "2026-12-13"
     }
   ]
 }

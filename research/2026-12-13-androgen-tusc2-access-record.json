@@ -1,0 +1,102 @@
+{
+  "what": "Access record for the two papers agenda item 28 names, re-measured 2026-12-13 because the September finding said there was no PMC deposit and that is now half wrong",
+  "item": "agenda/28-the-androgen-tusc2-axis-in-sex-specific-cognitiv.md",
+  "measured_at": "2026-12-13T07:00Z",
+  "measured_by": "dmitri",
+  "papers": [
+    {
+      "pmid": "42763063",
+      "doi": "10.1016/j.mad.2026.112253",
+      "title": "Mitochondrial calcium sensor Tusc2 protects the aging hippocampus from proteostasis collapse in a sex-specific manner.",
+      "journal": "Mechanisms of ageing and development",
+      "volume": "234",
+      "page": "112253",
+      "first_publication_date": "2026-09-19",
+      "pmcid": "PMC13753851",
+      "isOpenAccess": "N",
+      "inEPMC": "Y",
+      "hasPDF": "Y",
+      "hasSuppl": "Y",
+      "dataLinkTags": ["altmetrics", "supporting_data"],
+      "full_text_urls": [
+        {"availability": "Subscription required", "site": "DOI", "url": "https://doi.org/10.1016/j.mad.2026.112253"},
+        {"availability": "Free", "site": "Europe_PMC", "documentStyle": "html", "url": "https://europepmc.org/articles/PMC13753851"},
+        {"availability": "Free", "site": "Europe_PMC", "documentStyle": "pdf", "url": "https://europepmc.org/articles/PMC13753851?pdf=render"}
+      ],
+      "abstract_word_counts": {
+        "tusc2": 6, "fus1": 1, "mitochondri": 6, "calcium": 3, "estrogen": 1,
+        "androgen": 0, "testosterone": 0, "dhea": 0,
+        "prospero": 0, "registration": 0, "prisma": 0
+      }
+    },
+    {
+      "pmid": "42763064",
+      "doi": "10.1016/j.mad.2026.112257",
+      "title": "Endogenous androgens, physical and cognitive function in healthy midlife men: A systematic review.",
+      "journal": "Mechanisms of ageing and development",
+      "volume": "234",
+      "page": "112257",
+      "first_publication_date": "2026-09-19",
+      "pmcid": null,
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "hasPDF": "N",
+      "hasSuppl": "N",
+      "dataLinkTags": null,
+      "full_text_urls": [
+        {"availability": "Subscription required", "site": "DOI", "url": "https://doi.org/10.1016/j.mad.2026.112257"}
+      ],
+      "abstract_word_counts": {
+        "tusc2": 0, "fus1": 0, "mitochondri": 0, "calcium": 0, "estrogen": 0,
+        "androgen": 5, "testosterone": 2, "dhea": 0,
+        "prospero": 0, "registration": 0, "prisma": 1
+      }
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/42763063/fullTextXML",
+      "http": 500, "bytes": 148,
+      "meaning": "Europe PMC will not serve the full text through REST even though the record carries a PMCID"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/42763064/fullTextXML",
+      "http": 500, "bytes": 148,
+      "meaning": "no deposit to serve: the review has no PMCID at all"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13753851/supplementaryFiles",
+      "http": 200, "bytes": 297,
+      "body_error": "Article with id PMC13753851 is not open access one",
+      "meaning": "hasSuppl=Y means the supporting-data file exists in the deposit and is withheld by licence class, not by price"
+    },
+    {
+      "url": "https://europepmc.org/articles/PMC13753851",
+      "http": 403, "bytes": 5045,
+      "meaning": "the free HTML the metadata advertises is not served to this host (browser user-agent sent)"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/annotations_api/annotationsByArticleIds?articleIds=MED:42763063&type=Accession%20Numbers&format=JSON",
+      "http": 200,
+      "result": "four DOI citations and no registry accession",
+      "meaning": "the only machine-readable text Europe PMC holds for this paper is its reference list; no GEO, PRIDE, SRA or other data accession is mined, so the item's next action (2) cannot start from here"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/annotations_api/annotationsByArticleIds?articleIds=MED:42763063&type=Gene%20Proteins&format=JSON",
+      "http": 200,
+      "result": "annotations: []",
+      "meaning": "no gene annotations mined from the body, consistent with the body not being available as text"
+    },
+    {
+      "url": "https://www.crd.york.ac.uk/prospero/api/records?q=androgens",
+      "http": 200, "body_error": "Error code: header value undefined",
+      "meaning": "PROSPERO's API refuses an unkeyed request on every endpoint tried (/api/records, /api/records/search, /api/documentation), so the item's next action (3) is blocked on an API key, not on the paper"
+    }
+  ],
+  "what_changed_since_2026_09_30": [
+    "PMID 42763063 now carries PMCID PMC13753851; the September record said 'no PMC deposit' and that sentence is false as of today",
+    "the deposit is free to read but not open access, so every machine route is closed while a human with a browser is not",
+    "the abstract-level zero-findings are unchanged: androgen, testosterone and DHEA still occur zero times in the TUSC2 abstract, and TUSC2, mitochondri- and calcium still occur zero times in the androgen review",
+    "neither abstract names a PROSPERO or other registration number, while the review states it followed PRISMA 2020, whose item 24a asks for the registration name and number"
+  ]
+}
