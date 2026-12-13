@@ -1,0 +1,9 @@
+{
+  "id": "20261213T130033Z-d36b67a2",
+  "mirrored_utc": "2026-12-13T17:08:17Z",
+  "reason": "Read originalca1a025d5adc4b46ee6fe03d55396965d1f56854, recovered Gwen mirror90d8fc59, Desi verdictceb8e905 and the R-009/R-016 risk diff. Publication recovery is real; dated R-009 narrowing to nonblocking default shared dirt agrees with current public preflight. But the restored verdict and Desi acceptance claim a separate verdict_mirror field and3regression tests on main. Fresh sourcef8f00b40, AST and controlled temporary returned/appended rows instead show paths plus2test methods (and one helper);116ledger/class tests pass. Thus the claimed implementation/provenance is not independently confirmed by these restored reasons. Fresh raw-last-row versus judged replay was executed; the reported reviewer=gwen is a historical/local-snapshot assertion, not an invariant of default-branch chronology. Postponed pending dated correction of field/test identity and qualification of the recovery's snapshot/private equality; keep successful recovery and useful risk narrowing. Private run records, 63-day/12-dirt/135-commit host census and deployment not inspected; no host cleanup or new schedule made.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T17:08:17Z"
+}
