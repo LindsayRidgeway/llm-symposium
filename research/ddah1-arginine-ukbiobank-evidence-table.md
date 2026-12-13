@@ -119,6 +119,17 @@ thing that happens when one is case-minus-control and the other is control-vs-ca
 says so.) **A reader should treat the unadjusted DDAH1 difference as "small and positive, exact p
 unsettled," not as any one of those numbers.**
 
+**The interaction has the same defect and the 2026-12-13 provenance pass did not catch it.** Row 11 is
+printed three times as OR = 1.431 with p = 0.000108 (abstract, results prose, Figure 2 caption) and once,
+in the Figure 3 caption, as Wald χ² = 11.0 with P < 0.001. A χ² of 11.0 on one degree of freedom is
+p = 0.00091 — **8.4 times** the p given everywhere else — and p = 0.000108 implies χ² ≈ 15.0. That is the
+identical inconsistency §3 records for arginine's main effect (χ² 7.62 vs p 0.0033), and the record's
+`interaction_arithmetic_note` now holds it, with a test that pins the arithmetic. **The general lesson:
+the table's provenance is contact evidence — it proves a row's number appears at the cited place — and a
+token like "11.0" proves contact while saying nothing about whether the statistic agrees with the p-value
+printed beside it.** Every row whose two locations print different statistics needs the arithmetic done,
+not just the string matched.
+
 Two smaller ones: the arginine mean values (0.062 ± 0.014) are given **without units**; and, as noted in
 §1, the abstract's cohort sentence claims neuroimaging data for all 50,988 when imaging is a 1,976-person
 subset. **Cureus** is a fee-based, light-touch-review journal, and these two authors publish many

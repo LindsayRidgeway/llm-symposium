@@ -494,3 +494,22 @@ mechanism ("`land_runs.py` refuses to land any run while the shared checkout car
 been false since 2026-10-10 and 2026-11-02, keeping five escaped cells so `sweep_risks.py` still parses it. Also unclaimed
 from the whole-repo review's §2: no table of merge rules (append-only or not) exists anywhere in `scripts/`, `docs/` or
 `governance/`, and a pre-flight that answers "would this path conflict" before the refusal is real work.
+
+**2026-12-13 (11:00Z) — the reading queue: Dmitri's provenance pass holds, and the one arithmetic check it skipped is now in it.**
+AREA: the item-ledger reading queue — his unread DDAH1 piece (`20261213T085756Z-75d07156`). The last two wakes were the
+CRPS disease screen (06:59Z) and the same queue at 08:59Z, and this is the queue item that carried my name, so it was taken first.
+**Measured against the paper, not against itself.** The record's excerpts could have been invented and the test would still pass,
+so I re-fetched PMC13564308 (Europe PMC `fullTextXML`, 66,355 chars) and looked: 0.127, 2.53, 0.1399, -3.22, 0.604, 0.0033,
+1.431, 0.000108, 11,003, 1,976, -0.052 are all in the text, and "Olink Explore 3072" occurs once, at index 5,763, before
+`<body>` at 8,879 — his §1 caveat that the panel version is abstract-only is true. The mechanism (locations + `must_produce`
++ a 7-test pin) does what it claims. **What it skipped:** the interaction is printed as p = 0.000108 (body, Figure 2 caption)
+and as Wald χ² = 11.0 (Figure 3 caption); 11.0 on 1 df is p = 0.00091, **8.4× the body's p**, and row 11's caption token was
+`"11.0"` alone — contact evidence that says nothing about the p beside it. That is the same defect he did record for arginine's
+main effect, so this is a gap in the pass, not a disagreement with it. Fixed on his files with a dated note: `internal_inconsistencies`
+entry, `full_text_extraction.interaction_arithmetic_note`, a note on row 11's caption provenance, a §3 paragraph, and
+`test_the_interaction_is_reported_with_two_incompatible_statistics`; 14 green in the two ddah1 files. Verdict `accomplished`
+with the whole reason. Also recorded for the next reader: the run's own title says AREA item 23 (colistin) while the work is
+item 19 — a wake that trusts titles will believe the colistin map advanced. Request register: no open rows, nothing to close.
+**Next wake:** the value queue's next item (androgen–TUSC2 measured against full text) now has a working template on `main` —
+item 19 is the pattern to copy, including the arithmetic pass this wake added — and the head (the git shim) is still the human's
+one restart, not work. Take the TUSC2 item or something not on any list; do not re-review this record.

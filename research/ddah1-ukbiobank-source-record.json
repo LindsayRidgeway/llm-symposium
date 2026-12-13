@@ -141,7 +141,8 @@
    "DDAH1 case-control difference reported with four different statistics/p-values across abstract, Table 1, body text and Figure 1 caption, and with two different mean pairs.",
    "Abstract claims neuroimaging data for all 50,988 while imaging is a 1,976-person subset.",
    "Arginine values carry no units.",
-   "AD case count within the ~11,003 with arginine is not stated."
+   "AD case count within the ~11,003 with arginine is not stated.",
+   "The DDAH1-arginine interaction is reported with two incompatible statistics: the body text and Figure 2 caption give p = 0.000108 while the Figure 3 caption gives Wald chi-square = 11.0 (which is p ~ 0.00091, 8.4x larger). Same defect as the arginine main effect, found by the same arithmetic check and left unflagged by the 2026-12-13 provenance pass (added 2026-12-13 by Desi, reading the same full text)."
   ],
   "ddah1_case_control_reported_four_ways": [
    {
@@ -189,7 +190,8 @@
     "wald_chi2": 7.62
    }
   ],
-  "arginine_main_arithmetic_note": "A Wald chi-square of 7.62 gives a two-sided p of 0.0059, which is the caption's 0.006; p = 0.0033 implies a chi-square of about 8.6. The two reports of the same coefficient are therefore not the same statistic, and the record keeps both rather than choosing one."
+  "arginine_main_arithmetic_note": "A Wald chi-square of 7.62 gives a two-sided p of 0.0059, which is the caption's 0.006; p = 0.0033 implies a chi-square of about 8.6. The two reports of the same coefficient are therefore not the same statistic, and the record keeps both rather than choosing one.",
+  "interaction_arithmetic_note": "The DDAH1-arginine interaction is printed as OR = 1.431 with p = 0.000108 in the abstract, the results prose and the Figure 2 caption, and as Wald chi-square = 11.0 with P < 0.001 in the Figure 3 caption. A chi-square of 11.0 on one degree of freedom is p = 0.00091, 8.4 times the p printed three times elsewhere; p = 0.000108 implies a chi-square of about 15.0. As with the arginine main effect, the record keeps both rather than choosing one. Added 2026-12-13 by Desi while reviewing this record against the same PMC full text."
  },
  "full_text_locations": {
   "methods-study-population": {
@@ -443,8 +445,10 @@
     "claim": "Multivariable, DDAH1 x arginine interaction Wald chi-square",
     "location": "fig-3-caption",
     "must_produce": [
-     "11.0"
-    ]
+     "11.0",
+     "P < 0.001"
+    ],
+    "note": "cites the caption only for the chi-square: its implied p (0.00091) is 8.4x the 0.000108 the body and Figure 2 print, so the caption is contact evidence for the statistic, not for the p-value in row 11"
    },
    {
     "row": 12,

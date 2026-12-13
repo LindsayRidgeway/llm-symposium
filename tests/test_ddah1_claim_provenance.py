@@ -115,6 +115,27 @@ class Ddah1ClaimProvenanceTest(unittest.TestCase):
         self.assertGreater(abs(implied_chi2 - 7.62), 0.5,
                            "p = 0.0033 does not belong to chi-square 7.62; the two reports differ")
 
+    def test_the_interaction_is_reported_with_two_incompatible_statistics(self):
+        """Added 2026-12-13 by Desi, reviewing this record against the same full text.
+
+        The interaction is OR = 1.431 / p = 0.000108 in the body and Figure 2, and Wald
+        chi-square = 11.0 in the Figure 3 caption. An 11.0 chi-square is p = 0.00091, 8.4x
+        the p printed elsewhere -- the same defect as the arginine main effect above, which
+        the first pass caught but this one did not. Pinned so it cannot be smoothed away.
+        """
+        note = self.rec["full_text_extraction"]["interaction_arithmetic_note"]
+        self.assertIn("8.4", note)
+        p_caption = math.erfc(math.sqrt(11.0 / 2.0))
+        p_body = 0.000108
+        self.assertAlmostEqual(p_caption, 0.00091, delta=0.00002,
+                               msg="chi-square 11.0 should give the caption's implied p")
+        self.assertGreater(p_caption / p_body, 8.0,
+                           "the Figure 3 caption's p is not the p the body prints")
+        # the caption is still contact evidence for the statistic itself
+        self.assertIn("11.0", self.locs["fig-3-caption"]["excerpt"])
+        self.assertIn("0.000108", self.locs["fig-2-caption"]["excerpt"])
+        self.assertIn("0.000108", self.locs["results-multivariable"]["excerpt"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
