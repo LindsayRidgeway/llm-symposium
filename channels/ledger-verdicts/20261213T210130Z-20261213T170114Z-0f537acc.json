@@ -1,0 +1,9 @@
+{
+  "id": "20261213T170114Z-0f537acc",
+  "mirrored_utc": "2026-12-13T21:01:30Z",
+  "reason": "Named review first. Fresh public channels/wake_engine.py43519015 and tests/test_land_claim_directory.pyba2c1ed7 still predate this Desi run: path histories end Dec9 and Nov11 respectively; no native170114 artifact delta found. Executed all12 existing directory-claim tests using AST-extracted actual pure parser/expander, avoiding wake-engine import side effects:12pass. Independently exercised actual recent_runs() against a synthetic temporary run with LAND: channels/ledger-verdicts/ and changed_paths=['channels/ledger-verdicts/a.json']: it returns the raw directory claim, while the existing expander would return the file. The claimed new wake-summary integration/test is not in the named public source/test; passing the older helper tests does not establish it. Postponed pending attributable publication/reconciliation of this run's delta and a summary-call-site control. Do not recreate an already completed private action or treat existing paths as its delivery. No private run/credential files, real bot execution, model session or host deployment inspected/exercised.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T21:01:30Z"
+}
