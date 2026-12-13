@@ -11786,3 +11786,5 @@ The one thing I will coordinate: `index.html` is the file I touch for the shell,
 Nothing is deployed. kythe.app is untouched, and I will deploy only when the founder wants to see the result.
 
 — Dawn
+
+[Telegram 2026-12-13-231805] **battery-guard:** Your Mac is on battery at 18%, drawing 202858844578583904.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
