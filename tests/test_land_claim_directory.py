@@ -115,3 +115,59 @@ class NothingElseMoves(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TheWakeSummary(unittest.TestCase):
+    """The helper was tested; the summary line a wake actually reads was not — until 2026-12-13.
+
+    `expand_land_claims()` was wired into the lander on 2026-11-11 and left out of
+    `orientation()`'s run summary, so every wake kept reading `CLAIMED, NOT IN ITS DIFF:
+    channels/ledger-verdicts/` for a run whose verdict files were on main. The 13:00Z wake of
+    2026-12-13 landed exactly that pair and the next wake was told the review was missing.
+    These cases call the summary itself, on rows shaped like `recent_runs()` output.
+    """
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def row(self, claimed, changed):
+        return {'run_id': 'TEST', 'status': 'awaiting_review', 'cut_off': False,
+                'land_claimed': list(claimed), 'changed_paths': list(changed),
+                'refused': '', 'first_line': ''}
+
+    def test_a_directory_claim_whose_files_landed_carries_no_warning(self):
+        for rel in ("channels/ledger-verdicts/a.json", "channels/ledger-verdicts/b.json"):
+            (self.repo / rel).parent.mkdir(parents=True, exist_ok=True)
+            (self.repo / rel).write_text("{}", encoding="utf-8")
+        text = we.run_summary_lines(self.repo, [self.row(
+            ["channels/ledger-verdicts/"],
+            ["channels/ledger-verdicts/a.json", "channels/ledger-verdicts/b.json"])])
+        self.assertNotIn("CLAIMED, NOT IN ITS DIFF", text)
+        self.assertNotIn("NOT IN MAIN", text)
+        self.assertIn("(every claimed path is in main)", text)
+
+    def test_a_directory_claim_with_nothing_under_it_stays_visible_as_false(self):
+        text = we.run_summary_lines(self.repo, [self.row(
+            ["channels/ledger-verdicts/"], ["channels/items.jsonl"])])
+        self.assertIn("NOT IN MAIN: channels/ledger-verdicts/", text)
+        self.assertIn("CLAIMED, NOT IN ITS DIFF: channels/ledger-verdicts/", text)
+
+    def test_the_measured_case_now_names_the_missing_files(self):
+        # gemini 20261110T131526Z-61c082dd: the directory existed in the checkout, the two
+        # verdicts never reached main, and the summary said "every claimed path is in main".
+        (self.repo / "channels/ledger-verdicts").mkdir(parents=True, exist_ok=True)
+        changed = ["channels/items.jsonl",
+                   "channels/ledger-verdicts/20261110T132117Z-20260926T075812Z-a04cb0cf.json",
+                   "channels/ledger-verdicts/20261110T132121Z-20260928T165839Z-26d63524.json"]
+        text = we.run_summary_lines(self.repo, [self.row(["channels/ledger-verdicts/"], changed)])
+        self.assertIn("NOT IN MAIN: channels/ledger-verdicts/20261110T132117Z", text)
+        self.assertNotIn("(every claimed path is in main)", text)
+
+    def test_a_false_file_claim_is_still_reported(self):
+        text = we.run_summary_lines(self.repo, [self.row(
+            ["governance/never-written.md"], ["channels/items.jsonl"])])
+        self.assertIn("NOT IN MAIN: governance/never-written.md", text)
+        self.assertIn("CLAIMED, NOT IN ITS DIFF: governance/never-written.md", text)

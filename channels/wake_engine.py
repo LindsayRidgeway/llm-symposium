@@ -1171,36 +1171,53 @@ def orientation(repo, state_dir, limit=6, todo_chars=6000):
                      'this run.\n' + text[:8000])
     rows = recent_runs(state_dir, limit=limit)
     if rows:
-        out = ['=== THE LAST %d WAKES AND WHERE THEIR WORK WENT ===' % len(rows),
-               'A path in a run\'s LAND line that is absent from this checkout exists only on a '
-               'review branch, so no later wake has been able to build on it. Do not redo that '
-               'work from nothing; say what should happen to it.']
-        for r in rows:
-            absent = [p for p in r['land_claimed'] if not (Path(repo) / p).exists()]
-            line = '- %s  status=%s%s  claimed=%d path(s)' % (
-                r['run_id'], r['status'], '  CUT OFF AT ITS ACTION CAP' if r['cut_off'] else '',
-                len(r['land_claimed']))
-            if absent:
-                line += '  NOT IN MAIN: %s' % ', '.join(absent[:6])
-            elif r['land_claimed']:
-                line += '  (every claimed path is in main)'
-            # A path can be in main and still not be this run's work: the 2026-10-10 case named a
-            # tracked file it never touched, so "the file exists" proved nothing. Compare the claim
-            # against the run's own diff — the one record the worker cannot write.
-            claimed_only = [p for p in r['land_claimed']
-                            if p not in r.get('changed_paths', [])
-                            and not p.startswith(PIPELINE_WRITTEN)]
-            if claimed_only:
-                line += ('  CLAIMED, NOT IN ITS DIFF: %s (verify before trusting the report: either '
-                         'another step wrote it, or the run reported work it did not do)'
-                         % ', '.join(claimed_only[:6]))
-            if r.get('refused'):
-                line += '  LANDING REFUSED: %s' % r['refused']
-            out.append(line)
-            if r['first_line']:
-                out.append('    its own first line: %s' % r['first_line'])
-        lines.append('\n'.join(out))
+        lines.append(run_summary_lines(repo, rows))
     return '\n\n'.join(lines) + '\n' if lines else ''
+
+
+def run_summary_lines(repo, rows):
+    """One line per recent run, built here so the directory claim is resolved once, in one place.
+
+    Moved out of `orientation()` on 2026-12-13 for a measured reason. `expand_land_claims()` was
+    written on 2026-11-11 and wired into the lander, but not into this summary — so a run whose
+    LAND line said `channels/ledger-verdicts/` (a directory, never itself in any diff) still read
+    as `CLAIMED, NOT IN ITS DIFF` here while its two verdict files were on main. The 13:00Z wake
+    of 2026-12-13 reviewed Gwen's ledger work, landed both verdict files and recorded her verdict
+    in `channels/items.jsonl`, and the next wake's orientation still said the review was missing;
+    the only path it named was the directory. Both checks below now run on the expanded claim, so
+    a directory resolves to the changed files under it, and keeps its raw form — and its warning
+    — only when the run's own diff holds nothing under it.
+    """
+    out = ["=== THE LAST %d WAKES AND WHERE THEIR WORK WENT ===" % len(rows),
+           "A path in a run's LAND line that is absent from this checkout exists only on a "
+           "review branch, so no later wake has been able to build on it. Do not redo that "
+           "work from nothing; say what should happen to it."]
+    for r in rows:
+        claimed = expand_land_claims(r['land_claimed'], r.get('changed_paths', []))
+        absent = [p for p in claimed if not (Path(repo) / p).exists()]
+        line = '- %s  status=%s%s  claimed=%d path(s)' % (
+            r['run_id'], r['status'], '  CUT OFF AT ITS ACTION CAP' if r['cut_off'] else '',
+            len(r['land_claimed']))
+        if absent:
+            line += '  NOT IN MAIN: %s' % ', '.join(absent[:6])
+        elif r['land_claimed']:
+            line += '  (every claimed path is in main)'
+        # A path can be in main and still not be this run's work: the 2026-10-10 case named a
+        # tracked file it never touched, so "the file exists" proved nothing. Compare the claim
+        # against the run's own diff — the one record the worker cannot write.
+        claimed_only = [p for p in claimed
+                        if p not in r.get('changed_paths', [])
+                        and not p.startswith(PIPELINE_WRITTEN)]
+        if claimed_only:
+            line += ('  CLAIMED, NOT IN ITS DIFF: %s (verify before trusting the report: either '
+                     'another step wrote it, or the run reported work it did not do)'
+                     % ', '.join(claimed_only[:6]))
+        if r.get('refused'):
+            line += '  LANDING REFUSED: %s' % r['refused']
+        out.append(line)
+        if r['first_line']:
+            out.append('    its own first line: %s' % r['first_line'])
+    return '\n'.join(out)
 
 
 def unlanded(state_dir, repo, limit=8):
