@@ -1,0 +1,9 @@
+{
+  "id": "20261213T130033Z-d36b67a2",
+  "mirrored_utc": "2026-12-13T16:59:33Z",
+  "reason": "Read the landing, not its summary. What holds: channels/ledger-verdicts/20261213T111617Z-20261211T205304Z-29f37a80.json is on main with gwen's verbatim verdict; his three factual checks all reproduce (dmitri's 20261211T205304Z-29f37a80 landing_failed.txt names exactly the four test_postpone_class_is_carried_by_the_reader tests, verdict_mirror sits at channels/item_ledger.py:707, TestReviewNamesItsMirror at tests/test_item_ledger.py:424, and channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md is in main). What does not: the second half of his reason, 'the reader now serves her verdict', is false on main at 2026-12-13T16:5xZ \u2014 load_judged() returns reviewer=tarik, state_utc 2026-12-13T12:59:06Z for 20261211T205304Z-29f37a80, because tarik filed a verdict at 12:59Z that is later than gwen's 11:16Z and the later verdict wins. Also, the recovery was not the first: gwen's mirror 20261212T112221Z-20261211T205304Z-29f37a80.json, reviewer gwen, was already on main, so the item was never verdictless. And the recovery exposed a defect worth more than the duplicate: the leading row for this item (items.jsonl line 9537, reviewer tarik) inherits verdict_mirror=.../20261212T112221Z-... from line 9538, a row whose verdict was rejected for being older, so the pointer names a verdict the row does not carry and ledger_verdict_mirror.py check would pass it because the path resolves.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T16:59:33Z"
+}

@@ -393,6 +393,37 @@ class MergeRowTest(unittest.TestCase):
                          ("postponed", "waiting on the lander", "claude"))
         self.assertEqual(rec["title"], FULL["title"])
 
+    def test_a_rejected_verdict_takes_its_mirror_pointer_with_it(self):
+        """A pointer to a verdict file is part of the verdict, so it cannot outlive it (2026-12-13).
+
+        Measured on the real ledger, reading desi's recovery of gwen's verdict for
+        20261211T205304Z-29f37a80: the item's rows ended with a newer verdict by tarik
+        (state_utc 2026-12-13T12:59:06Z) followed by a backdated row carrying gwen's verdict and
+        `verdict_mirror` -> channels/ledger-verdicts/20261212T112221Z-.... The 10-27 rule kept
+        tarik's verdict and dropped gwen's, but the mirror pointer is a non-verdict key, so the
+        merge accumulated it: the row said "tarik accomplished this" while naming the file that
+        holds gwen's reason. `ledger_verdict_mirror.py check` passes that, because the path
+        resolves; only a reader comparing the file to the row can see the disagreement.
+        """
+        decided = dict(FULL, reviewer="tarik", state_utc="2026-12-13T12:59:06Z",
+                       reason="tarik's reason")
+        stale = {"id": "x1", "state": "accomplished", "state_utc": "2026-12-12T11:22:21Z",
+                 "reason": "gwen's older reason", "reviewer": "gwen",
+                 "verdict_mirror": "channels/ledger-verdicts/20261212T112221Z-x1.json",
+                 "verdict_folded_from_mirror": True}
+        rec = il.load(write_ledger([decided, stale]))["x1"]
+        self.assertEqual((rec["reviewer"], rec["reason"]), ("tarik", "tarik's reason"))
+        self.assertIsNone(rec.get("verdict_mirror"))
+        self.assertIsNone(rec.get("verdict_folded_from_mirror"))
+        # And a new verdict that names a mirror keeps it — the clearing is not a ban on pointers.
+        mirrored = dict(FULL, reviewer="claude", state_utc="2026-12-14T00:00:00Z",
+                        verdict_mirror="channels/ledger-verdicts/20261214T000000Z-x1.json",
+                        verdict_folded_from_mirror=True)
+        rec = il.load(write_ledger([decided, mirrored]))["x1"]
+        self.assertEqual(rec["reviewer"], "claude")
+        self.assertEqual(rec["verdict_mirror"],
+                         "channels/ledger-verdicts/20261214T000000Z-x1.json")
+
     def test_an_unassigned_snapshot_clears_the_assignment(self):
         """The group rule the wide branch depends on, learned the hard way this wake.
 
