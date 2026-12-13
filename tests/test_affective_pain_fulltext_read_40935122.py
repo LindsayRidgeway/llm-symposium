@@ -81,11 +81,17 @@ class SecondFullTextReadTest(unittest.TestCase):
             self.assertIn(word, self.section, f"the zero-occurrence claim must name {word}")
 
     def test_the_fiqr_discrepancy_is_on_the_record(self):
-        """Three different p values for one outcome in one paper. Recorded, not smoothed."""
-        self.assertIn("p = 0.006", self.section)
-        self.assertIn("< 0.01", self.section)
+        """Two different p values for one outcome in one paper. Recorded, not smoothed.
+
+        Written 2026-12-08 as "three ways", with `p = 0.006` attributed to the abstract. That number is
+        not in the paper — the abstract prints `P < 0.01` — and the error was this section's, not the
+        authors'. Corrected 2026-12-13 against the PDF; the pinning that would have caught it the first
+        time is tests/test_affective_pain_40935122_source_record.py.
+        """
+        self.assertIn("printed two ways", self.section)
+        self.assertIn("P < 0.01", self.section)
         self.assertIn("P < 0.001", self.section)
-        self.assertIn("printed three ways", self.section)
+        self.assertNotIn("Abstract: *p = 0.006*", self.section)
 
     def test_the_planned_effect_sizes_were_never_reported(self):
         """§2.5 promises Cohen's d; no table carries one."""

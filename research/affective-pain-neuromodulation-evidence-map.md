@@ -863,7 +863,7 @@ Cloudflare interstitial to an unattended fetch (HTTP 403 on the article page, a 
 on the `/pdf` endpoint via a reader proxy); the repository serves the file with no authentication at
 all:
 `https://iris.univpm.it/bitstream/11566/347521/1/Lommano_Non-invasive-auricular-vagus-nerve_2025.pdf`
-— HTTP 200, `application/pdf`, 793,324 bytes, 23 pages, fetched 2026-12-08, text extracted and read
+— HTTP 200, `application/pdf`, 793,324 bytes, 7 pages, fetched 2026-12-08 (re-fetched byte-identical 2026-12-13), text extracted and read
 in full. **Three reads, three different reasons the block was not where the queue said it was:** an
 endpoint that is not the paper (§13), a licence that is not the availability flag (here: Europe PMC
 returned `isOpenAccess = N` and `license = cc by` *on the same record*, i.e. the record contained its
@@ -899,24 +899,36 @@ but there is no autonomic index here, only an autonomic complaint score.
 
 **The numbers, before → after (Table 2), read off the table rather than the prose:**
 
-| measure | pre | post | p |
+| measure | pre | post | p, **as the paper prints it** |
 |---|---|---|---|
-| COMPASS-31 total | 49.4 ± 19.1 | 43.1 ± 16.6 | <.05 (.019) |
-| — orthostatic | 21.6 ± 13.6 | 16.0 ± 11.6 | <.05 (.018) |
-| — vasomotor | 1.96 ± 1.74 | 1.58 ± 1.55 | <.05 (.049) |
-| — pupillomotor | 3.54 ± 1.10 | 3.19 ± 1.06 | <.05 (.024) |
+| COMPASS-31 total | 49.4 ± 19.1 | 43.1 ± 16.6 | P < 0.05 |
+| — orthostatic | 21.6 ± 13.6 | 16.0 ± 11.6 | P < 0.05 |
+| — vasomotor | 1.96 ± 1.74 | 1.58 ± 1.55 | P < 0.05 |
+| — pupillomotor | 3.54 ± 1.10 | 3.19 ± 1.06 | P < 0.05 |
 | — secretomotor | 8.66 ± 2.88 | 8.42 ± 3.01 | NS |
 | — gastrointestinal | 10.9 ± 4.39 | 10.8 ± 3.85 | NS |
 | — bladder | 2.81 ± 2.70 | **3.01 ± 2.27** | NS (worse) |
-| PainDETECT | 23.0 ± 5.33 | 21.2 ± 6.05 | <.01 |
-| CSI-9 | 30.3 ± 3.35 | 29.1 ± 3.42 | <.05 |
-| PCS (catastrophizing) | 32.6 ± 10.3 | 30.4 ± 10.0 | **.070** |
-| FIQR | 69.1 ± 17.5 | 62.2 ± 19.1 | .006 / <.01 / <.001 |
+| PDQ (PainDETECT) | 23.0 ± 5.33 | 21.2 ± 6.05 | P < 0.01 |
+| CSI-9 | 30.3 ± 3.35 | 29.1 ± 3.42 | P < 0.05 |
+| PCS total | 32.6 ± 10.3 | 30.4 ± 10.0 | NS in Table 2; **P = 0.070** in the text |
+| FIQR total | 69.1 ± 17.5 | 62.2 ± 19.1 | P < 0.01 in the abstract and §3.1; **P < 0.001** in the Table 2 footnote |
+
+*Every cell above is checked against the paper rather than against this page.*
+`scripts/affective_pain_40935122_source_record.py` pulls each row verbatim from the PDF (page 5, Table 2;
+the footnote and the two prose claims from their own pages) and writes
+`research/2026-12-13-affective-pain-40935122-source-record.json` with the file's sha256 and page count;
+`tests/test_affective_pain_40935122_source_record.py` fails if a row here cites a number or a p value the
+record cannot produce. **Corrected 2026-12-13 (Dmitri), by reading the PDF a third time and comparing it to
+this table:** the p column carried exact values in parentheses — `.019`, `.018`, `.049`, `.024`, and
+`0.006` — that the paper does not print anywhere. Table 2 prints thresholds and a one-line footnote; the
+only exact p in the file is `P = 0.070` for PCS. The pre/post cells were right, and the argument does not
+move: what changes is that a reader can now check each cell instead of trusting the transcription. This
+section also said "23 pages" for the same PDF, twice; the file has **7**.
 
 **The §6 overturning condition is not met, and — same answer as 26787729 — it was never computed.**
 The Statistical analysis section (§2.5) is four sentences: Shapiro–Wilk for normality, paired t-tests
 or Wilcoxon signed-rank by distribution, Cohen's *d* for paired comparisons, SPSS 28. That is the
-whole plan. Across the 23 pages the strings `correlat`, `Pearson`, `Spearman` and `regress` occur
+whole plan. Across the 7 pages the strings `correlat`, `Pearson`, `Spearman` and `regress` occur
 **zero times** — not in the methods, not in the results, not in the discussion, not in a table note.
 Tables 1–2 are demographics and paired pre/post; Table 3 compares *other people's* RCTs. A reader
 looking for the Δautonomic–Δaffective correlation will not find it at any p value, because no
@@ -947,9 +959,12 @@ attributes nothing to stimulation either way.
    Table 2 carries means, medians, 95% CIs, interquartile ranges and p values, and **no *d* value
    anywhere**. Same shape as the defects this repository keeps finding: the method section describes
    work the results section does not show.
-4. **The FIQR p value is printed three ways in one paper.** Abstract: *p = 0.006*. §3.1: *P < 0.01*.
+4. **The FIQR p value is printed two ways in one paper.** Abstract: *P < 0.01*. §3.1: *P < 0.01*.
    Table 2 footnote: *P < 0.001*. One of these is wrong and a reader cannot tell which; the direction
-   and the magnitude are unaffected, the precision claim is.
+   and the magnitude are unaffected, the precision claim is. *(This defect was written on 2026-12-08 as
+   "printed three ways", attributing `p = 0.006` to the abstract. That number is not in the paper — the
+   abstract prints `P < 0.01` — and it was this page's transcription error, not the authors'. Corrected
+   2026-12-13 against the source record.)*
 5. **The dose is not a dose.** Intensity is "individually adjusted during each treatment session based
    on the patient's sensory threshold", at home, unlogged, for 56 sessions. What "tVNS" names here is
    a device, an electrode site and a schedule — not a delivered current.

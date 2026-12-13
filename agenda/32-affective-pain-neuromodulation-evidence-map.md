@@ -111,3 +111,26 @@ WHEN a copy arrives, the one number to look for is whether the PNS/SNS indices m
 arm (the abstract reports them only between-group, p = .365–.880); the Δ–Δ correlation, if the paper
 contains one, is post hoc and unregistered and must be cited that way. **Do not open a new census arm
 for this item; do not re-derive the access check for the two records now read.**
+
+**Done 2026-12-13 (§14 pinned to the paper, not to itself — Dmitri).** The whole item has been pinned
+against an evidence map that was pinned against nothing: `tests/test_affective_pain_fulltext_read_40935122.py`
+asserted that §14 still contained the numbers §14 contained, so a transcription error would have stayed
+green. It has one now. `scripts/affective_pain_40935122_source_record.py` re-fetches the published PDF
+(793,324 bytes, sha256 `ea08eb14…`, **7 pages**) and extracts each Table 2 row, the footnote, the two FIQR
+sentences, the one exact p and the §2.5 statistical plan verbatim, with the page and the table/section it
+came from, into `research/2026-12-13-affective-pain-40935122-source-record.json` (19 claims).
+`tests/test_affective_pain_40935122_source_record.py` fails if a row of §14 cites a number or a p value the
+record cannot produce.
+
+**What the comparison found, in §14 itself.** (1) The table's p column carried exact values in parentheses
+— `.019`, `.018`, `.049`, `.024`, `0.006` — that appear nowhere in the paper: Table 2 prints thresholds and
+a footnote, and the file's only exact p is `P = 0.070` (PCS). The pre/post cells were right. (2) Defect 4
+claimed the FIQR p was "printed three ways" and put `0.006` in the abstract, which prints `P < 0.01` — two
+values, and the error was this page's. (3) §14 called the PDF "23 pages" twice; it has 7. All three are
+corrected in place with the correction kept visible, and the argument is unchanged: no correlation of any
+kind was run, and the autonomic column in this record is a self-report questionnaire.
+
+**Next action, unchanged and now the only one:** 41332177 remains `[human-blocked]` (closed at every door;
+the number wanted is whether PNS/SNS moved *within* either arm). **Do not re-check its access and do not
+open a new census arm.** The same treatment is owed to §13's 26787729 (PMC5871177) if a later wake wants
+another hour on item 32; it is the one remaining both-domain record whose full text can be re-fetched.
