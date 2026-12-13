@@ -1,0 +1,1789 @@
+{
+ "item": "value-queue: androgen bridge (agenda item 28)",
+ "computed_from": "research/2026-12-13-ar-target-gtex-hippocampus-snapshot.json",
+ "fetched_utc": "2026-12-13T21:03:03Z",
+ "definition": {
+  "ar_target_score": "mean TPM over HALLMARK_ANDROGEN_RESPONSE genes detected in Brain - Hippocampus (median TPM >= 1.0)",
+  "geneset": "HALLMARK_ANDROGEN_RESPONSE",
+  "msigdb_release": "7.5.1",
+  "detected_floor_tpm": 1.0,
+  "correlation": "Spearman on log2(TPM+1)"
+ },
+ "genes": {
+  "in_set": 101,
+  "detected_here": 87,
+  "not_detected": [
+   "HPGD",
+   "IQGAP2",
+   "KLK2",
+   "KLK3",
+   "KRT19",
+   "KRT8",
+   "MAK",
+   "NKX3-1",
+   "SPDEF",
+   "STEAP4",
+   "TMPRSS2",
+   "TNFAIP8",
+   "XIST"
+  ]
+ },
+ "alignment_check": {
+  "anchors": {
+   "XIST": {
+    "n_male": 143,
+    "n_female": 54,
+    "median_male": 0.024,
+    "median_female": 6.829
+   },
+   "RPS4Y1": {
+    "n_male": 143,
+    "n_female": 54,
+    "median_male": 53.03,
+    "median_female": 0.171
+   }
+  },
+  "aligned": true,
+  "method": "XIST and RPS4Y1 by reported sex; if index order were wrong both would separate at chance",
+  "focus_gene_median_ours": 39.72,
+  "focus_gene_median_portal": 39.723,
+  "portal_provenance": {
+   "url": "https://gtexportal.org/api/v2/expression/medianGeneExpression?datasetId=gtex_v8&tissueSiteDetailId=Brain_Hippocampus&gencodeId=ENSG00000114383.9",
+   "status": 200,
+   "bytes": 275,
+   "sha256": "62a83f7a5ed066e625ac077cf033be231487cc512da32a216e178ec2273878a3"
+  }
+ },
+ "n_samples": 197,
+ "all_samples": {
+  "n": 197,
+  "n_subjects": 197,
+  "ar_target_score_median": 29.895,
+  "tusc2_tpm_median": 39.72,
+  "spearman_ar_vs_tusc2_log2": 0.632
+ },
+ "by_sex": {
+  "male": {
+   "n": 143,
+   "n_subjects": 143,
+   "ar_target_score_median": 29.894,
+   "tusc2_tpm_median": 41.69,
+   "spearman_ar_vs_tusc2_log2": 0.595
+  },
+  "female": {
+   "n": 54,
+   "n_subjects": 54,
+   "ar_target_score_median": 29.93,
+   "tusc2_tpm_median": 32.925,
+   "spearman_ar_vs_tusc2_log2": 0.739
+  }
+ },
+ "by_age_bracket": {
+  "20-29": {
+   "n": 5,
+   "n_subjects": 5,
+   "ar_target_score_median": 32.977,
+   "tusc2_tpm_median": 55.19,
+   "spearman_ar_vs_tusc2_log2": 0.1
+  },
+  "30-39": {
+   "n": 5,
+   "n_subjects": 5,
+   "ar_target_score_median": 29.965,
+   "tusc2_tpm_median": 57.7,
+   "spearman_ar_vs_tusc2_log2": 0.1
+  },
+  "40-49": {
+   "n": 21,
+   "n_subjects": 21,
+   "ar_target_score_median": 34.864,
+   "tusc2_tpm_median": 42.18,
+   "spearman_ar_vs_tusc2_log2": 0.725
+  },
+  "50-59": {
+   "n": 52,
+   "n_subjects": 52,
+   "ar_target_score_median": 28.098,
+   "tusc2_tpm_median": 48.11,
+   "spearman_ar_vs_tusc2_log2": 0.703
+  },
+  "60-69": {
+   "n": 100,
+   "n_subjects": 100,
+   "ar_target_score_median": 29.725,
+   "tusc2_tpm_median": 33.8,
+   "spearman_ar_vs_tusc2_log2": 0.6
+  },
+  "70-79": {
+   "n": 14,
+   "n_subjects": 14,
+   "ar_target_score_median": 30.319,
+   "tusc2_tpm_median": 35.025,
+   "spearman_ar_vs_tusc2_log2": 0.675
+  }
+ },
+ "by_sex_and_age": {
+  "male|20-29": {
+   "n": 4,
+   "n_subjects": 4,
+   "ar_target_score_median": 31.54,
+   "tusc2_tpm_median": 63.585,
+   "spearman_ar_vs_tusc2_log2": 0.2
+  },
+  "female|20-29": {
+   "n": 1,
+   "n_subjects": 1,
+   "ar_target_score_median": 42.196,
+   "tusc2_tpm_median": 53.25,
+   "spearman_ar_vs_tusc2_log2": null
+  },
+  "male|30-39": {
+   "n": 3,
+   "n_subjects": 3,
+   "ar_target_score_median": 29.894,
+   "tusc2_tpm_median": 68.64,
+   "spearman_ar_vs_tusc2_log2": 0.5
+  },
+  "female|30-39": {
+   "n": 2,
+   "n_subjects": 2,
+   "ar_target_score_median": 33.74,
+   "tusc2_tpm_median": 51.44,
+   "spearman_ar_vs_tusc2_log2": null
+  },
+  "male|40-49": {
+   "n": 13,
+   "n_subjects": 13,
+   "ar_target_score_median": 34.864,
+   "tusc2_tpm_median": 42.18,
+   "spearman_ar_vs_tusc2_log2": 0.588
+  },
+  "female|40-49": {
+   "n": 8,
+   "n_subjects": 8,
+   "ar_target_score_median": 34.388,
+   "tusc2_tpm_median": 48.235,
+   "spearman_ar_vs_tusc2_log2": 0.833
+  },
+  "male|50-59": {
+   "n": 37,
+   "n_subjects": 37,
+   "ar_target_score_median": 28.288,
+   "tusc2_tpm_median": 49.01,
+   "spearman_ar_vs_tusc2_log2": 0.662
+  },
+  "female|50-59": {
+   "n": 15,
+   "n_subjects": 15,
+   "ar_target_score_median": 27.724,
+   "tusc2_tpm_median": 43.22,
+   "spearman_ar_vs_tusc2_log2": 0.754
+  },
+  "male|60-69": {
+   "n": 77,
+   "n_subjects": 77,
+   "ar_target_score_median": 29.441,
+   "tusc2_tpm_median": 34.68,
+   "spearman_ar_vs_tusc2_log2": 0.605
+  },
+  "female|60-69": {
+   "n": 23,
+   "n_subjects": 23,
+   "ar_target_score_median": 29.991,
+   "tusc2_tpm_median": 31.96,
+   "spearman_ar_vs_tusc2_log2": 0.705
+  },
+  "male|70-79": {
+   "n": 9,
+   "n_subjects": 9,
+   "ar_target_score_median": 35.121,
+   "tusc2_tpm_median": 44.61,
+   "spearman_ar_vs_tusc2_log2": 0.667
+  },
+  "female|70-79": {
+   "n": 5,
+   "n_subjects": 5,
+   "ar_target_score_median": 20.113,
+   "tusc2_tpm_median": 24.16,
+   "spearman_ar_vs_tusc2_log2": 0.3
+  }
+ },
+ "per_sample": [
+  {
+   "sampleId": "GTEX-11DXW-0011-R1a-SM-DNZZD",
+   "subjectId": "GTEX-11DXW",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 22.3478,
+   "tusc2_tpm": 42.03
+  },
+  {
+   "sampleId": "GTEX-11EI6-0011-R1a-SM-DO93L",
+   "subjectId": "GTEX-11EI6",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 20.0753,
+   "tusc2_tpm": 34.64
+  },
+  {
+   "sampleId": "GTEX-11GS4-0011-R1a-SM-DO129",
+   "subjectId": "GTEX-11GS4",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 23.4725,
+   "tusc2_tpm": 47.65
+  },
+  {
+   "sampleId": "GTEX-11GSO-0011-R1b-SM-57WD3",
+   "subjectId": "GTEX-11GSO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 37.2361,
+   "tusc2_tpm": 29.91
+  },
+  {
+   "sampleId": "GTEX-11GSP-0011-R1a-SM-9QEJ3",
+   "subjectId": "GTEX-11GSP",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 26.8006,
+   "tusc2_tpm": 31.65
+  },
+  {
+   "sampleId": "GTEX-11ONC-0011-R1a-SM-57WD4",
+   "subjectId": "GTEX-11ONC",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 20.2569,
+   "tusc2_tpm": 19.79
+  },
+  {
+   "sampleId": "GTEX-11TUW-0011-R1a-SM-DO92S",
+   "subjectId": "GTEX-11TUW",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 32.6523,
+   "tusc2_tpm": 22.0
+  },
+  {
+   "sampleId": "GTEX-11UD1-0011-R1b-SM-5BC7D",
+   "subjectId": "GTEX-11UD1",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 39.1273,
+   "tusc2_tpm": 30.46
+  },
+  {
+   "sampleId": "GTEX-11WQC-0011-R1b-SM-DO932",
+   "subjectId": "GTEX-11WQC",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 22.6315,
+   "tusc2_tpm": 24.99
+  },
+  {
+   "sampleId": "GTEX-11ZTS-0011-R1a-SM-5BC71",
+   "subjectId": "GTEX-11ZTS",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 34.795,
+   "tusc2_tpm": 17.39
+  },
+  {
+   "sampleId": "GTEX-11ZVC-0011-R1b-SM-5BC6M",
+   "subjectId": "GTEX-11ZVC",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 22.0409,
+   "tusc2_tpm": 16.87
+  },
+  {
+   "sampleId": "GTEX-1212Z-0011-R1b-SM-5BC72",
+   "subjectId": "GTEX-1212Z",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 27.7974,
+   "tusc2_tpm": 18.86
+  },
+  {
+   "sampleId": "GTEX-12WSD-0011-R1b-SM-5LZVY",
+   "subjectId": "GTEX-12WSD",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 26.314,
+   "tusc2_tpm": 40.65
+  },
+  {
+   "sampleId": "GTEX-12WSE-0011-R1b-SM-5GU4V",
+   "subjectId": "GTEX-12WSE",
+   "sex": "male",
+   "ageBracket": "20-29",
+   "ar_target_score": 29.6634,
+   "tusc2_tpm": 71.98
+  },
+  {
+   "sampleId": "GTEX-12WSF-0011-R1a-SM-5DUVI",
+   "subjectId": "GTEX-12WSF",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 35.1206,
+   "tusc2_tpm": 58.86
+  },
+  {
+   "sampleId": "GTEX-12WSH-0011-R1a-SM-5GU5V",
+   "subjectId": "GTEX-12WSH",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 32.9352,
+   "tusc2_tpm": 49.01
+  },
+  {
+   "sampleId": "GTEX-12WSM-0011-R1a-SM-5LZW6",
+   "subjectId": "GTEX-12WSM",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 22.9453,
+   "tusc2_tpm": 38.72
+  },
+  {
+   "sampleId": "GTEX-12ZZX-0011-R1a-SM-5EQ6B",
+   "subjectId": "GTEX-12ZZX",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 41.7171,
+   "tusc2_tpm": 75.76
+  },
+  {
+   "sampleId": "GTEX-13112-0011-R1b-SM-5HL7K",
+   "subjectId": "GTEX-13112",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 17.7289,
+   "tusc2_tpm": 33.87
+  },
+  {
+   "sampleId": "GTEX-1313W-0011-R1b-SM-5EQ4A",
+   "subjectId": "GTEX-1313W",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 37.278,
+   "tusc2_tpm": 66.53
+  },
+  {
+   "sampleId": "GTEX-131XH-0011-R1a-SM-5DUWA",
+   "subjectId": "GTEX-131XH",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 49.6962,
+   "tusc2_tpm": 88.11
+  },
+  {
+   "sampleId": "GTEX-131YS-0011-R1a-SM-5DUXC",
+   "subjectId": "GTEX-131YS",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 24.1745,
+   "tusc2_tpm": 32.31
+  },
+  {
+   "sampleId": "GTEX-132Q8-0011-R1a-SM-5EGLK",
+   "subjectId": "GTEX-132Q8",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.5543,
+   "tusc2_tpm": 26.23
+  },
+  {
+   "sampleId": "GTEX-1399T-0011-R1b-SM-5DUWN",
+   "subjectId": "GTEX-1399T",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 23.2552,
+   "tusc2_tpm": 37.71
+  },
+  {
+   "sampleId": "GTEX-139T8-0011-R1a-SM-5HL75",
+   "subjectId": "GTEX-139T8",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 11.3163,
+   "tusc2_tpm": 16.08
+  },
+  {
+   "sampleId": "GTEX-139TT-0011-R1a-SM-5LZVD",
+   "subjectId": "GTEX-139TT",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 31.2511,
+   "tusc2_tpm": 73.61
+  },
+  {
+   "sampleId": "GTEX-13CF2-0011-R1a-SM-5LZY1",
+   "subjectId": "GTEX-13CF2",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 11.6668,
+   "tusc2_tpm": 13.01
+  },
+  {
+   "sampleId": "GTEX-13FHO-0011-R1b-SM-5KLZG",
+   "subjectId": "GTEX-13FHO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 35.0221,
+   "tusc2_tpm": 39.72
+  },
+  {
+   "sampleId": "GTEX-13FHP-0011-R1b-SM-5K7XL",
+   "subjectId": "GTEX-13FHP",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 11.1604,
+   "tusc2_tpm": 15.1
+  },
+  {
+   "sampleId": "GTEX-13FLW-0011-R1b-SM-5LZX2",
+   "subjectId": "GTEX-13FLW",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 22.6237,
+   "tusc2_tpm": 51.66
+  },
+  {
+   "sampleId": "GTEX-13FTY-0011-R1a-SM-5LZXE",
+   "subjectId": "GTEX-13FTY",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 9.5641,
+   "tusc2_tpm": 13.71
+  },
+  {
+   "sampleId": "GTEX-13FXS-0011-R1a-SM-5K7U6",
+   "subjectId": "GTEX-13FXS",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 32.877,
+   "tusc2_tpm": 82.24
+  },
+  {
+   "sampleId": "GTEX-13G51-0011-R1a-SM-5LZYR",
+   "subjectId": "GTEX-13G51",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 58.7055,
+   "tusc2_tpm": 62.84
+  },
+  {
+   "sampleId": "GTEX-13JUV-0011-R1a-SM-5LZY4",
+   "subjectId": "GTEX-13JUV",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 59.2556,
+   "tusc2_tpm": 70.24
+  },
+  {
+   "sampleId": "GTEX-13JVG-0011-R1a-SM-5KM32",
+   "subjectId": "GTEX-13JVG",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 34.0784,
+   "tusc2_tpm": 23.43
+  },
+  {
+   "sampleId": "GTEX-13N1W-0011-R1b-SM-5MR4T",
+   "subjectId": "GTEX-13N1W",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 65.9447,
+   "tusc2_tpm": 60.61
+  },
+  {
+   "sampleId": "GTEX-13N2G-0011-R1b-SM-5MR3G",
+   "subjectId": "GTEX-13N2G",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 40.307,
+   "tusc2_tpm": 63.32
+  },
+  {
+   "sampleId": "GTEX-13NYB-0011-R1b-SM-5KM4F",
+   "subjectId": "GTEX-13NYB",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 25.4834,
+   "tusc2_tpm": 53.48
+  },
+  {
+   "sampleId": "GTEX-13NYS-0011-R1b-SM-5MR55",
+   "subjectId": "GTEX-13NYS",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 44.2391,
+   "tusc2_tpm": 37.63
+  },
+  {
+   "sampleId": "GTEX-13NZ8-0011-R1b-SM-5KM3V",
+   "subjectId": "GTEX-13NZ8",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 15.6265,
+   "tusc2_tpm": 13.57
+  },
+  {
+   "sampleId": "GTEX-13NZA-0011-R1b-SM-5LUAF",
+   "subjectId": "GTEX-13NZA",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 25.9778,
+   "tusc2_tpm": 8.838
+  },
+  {
+   "sampleId": "GTEX-13O3O-0011-R1b-SM-5KM2K",
+   "subjectId": "GTEX-13O3O",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 36.1816,
+   "tusc2_tpm": 82.65
+  },
+  {
+   "sampleId": "GTEX-13O3Q-0011-R1b-SM-5KM3L",
+   "subjectId": "GTEX-13O3Q",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 19.9303,
+   "tusc2_tpm": 60.37
+  },
+  {
+   "sampleId": "GTEX-13OVJ-0011-R1b-SM-5L3I6",
+   "subjectId": "GTEX-13OVJ",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 54.5191,
+   "tusc2_tpm": 43.22
+  },
+  {
+   "sampleId": "GTEX-13OVL-0011-R1a-SM-5L3H5",
+   "subjectId": "GTEX-13OVL",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 38.4651,
+   "tusc2_tpm": 27.95
+  },
+  {
+   "sampleId": "GTEX-13OW5-0011-R1b-SM-5L3GE",
+   "subjectId": "GTEX-13OW5",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 66.4521,
+   "tusc2_tpm": 34.68
+  },
+  {
+   "sampleId": "GTEX-13OW6-0011-R1a-SM-5L3HQ",
+   "subjectId": "GTEX-13OW6",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 45.7564,
+   "tusc2_tpm": 54.52
+  },
+  {
+   "sampleId": "GTEX-13OW7-0011-R1b-SM-5L3HF",
+   "subjectId": "GTEX-13OW7",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 23.3446,
+   "tusc2_tpm": 31.33
+  },
+  {
+   "sampleId": "GTEX-13OW8-0011-R1a-SM-5L3HI",
+   "subjectId": "GTEX-13OW8",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 23.6613,
+   "tusc2_tpm": 17.96
+  },
+  {
+   "sampleId": "GTEX-13PDP-0011-R1a-SM-5PNX5",
+   "subjectId": "GTEX-13PDP",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 14.3793,
+   "tusc2_tpm": 23.06
+  },
+  {
+   "sampleId": "GTEX-13QIC-0011-R1a-SM-5O9CJ",
+   "subjectId": "GTEX-13QIC",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 55.5572,
+   "tusc2_tpm": 22.79
+  },
+  {
+   "sampleId": "GTEX-13QJC-0011-R1b-SM-5S2UU",
+   "subjectId": "GTEX-13QJC",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 35.5763,
+   "tusc2_tpm": 22.47
+  },
+  {
+   "sampleId": "GTEX-13RTJ-0011-R1a-SM-5O9D9",
+   "subjectId": "GTEX-13RTJ",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 79.7774,
+   "tusc2_tpm": 39.01
+  },
+  {
+   "sampleId": "GTEX-13RTL-0011-R1a-SM-5PNZ8",
+   "subjectId": "GTEX-13RTL",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 25.6551,
+   "tusc2_tpm": 15.34
+  },
+  {
+   "sampleId": "GTEX-13S7M-0011-R1b-SM-5PNZE",
+   "subjectId": "GTEX-13S7M",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 37.5665,
+   "tusc2_tpm": 33.45
+  },
+  {
+   "sampleId": "GTEX-13SLW-0011-R1a-SM-5S2W7",
+   "subjectId": "GTEX-13SLW",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 18.781,
+   "tusc2_tpm": 24.84
+  },
+  {
+   "sampleId": "GTEX-13X6I-0011-R1b-SM-5PNZC",
+   "subjectId": "GTEX-13X6I",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 34.9048,
+   "tusc2_tpm": 39.99
+  },
+  {
+   "sampleId": "GTEX-144GL-0011-R1a-SM-5PNZ5",
+   "subjectId": "GTEX-144GL",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 27.9072,
+   "tusc2_tpm": 88.37
+  },
+  {
+   "sampleId": "GTEX-144GO-0011-R1a-SM-5PNWO",
+   "subjectId": "GTEX-144GO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 11.4908,
+   "tusc2_tpm": 10.86
+  },
+  {
+   "sampleId": "GTEX-145LS-0011-R1b-SM-5PNUP",
+   "subjectId": "GTEX-145LS",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 36.0923,
+   "tusc2_tpm": 31.96
+  },
+  {
+   "sampleId": "GTEX-145LU-0011-R1a-SM-5Q5CE",
+   "subjectId": "GTEX-145LU",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 18.1916,
+   "tusc2_tpm": 15.4
+  },
+  {
+   "sampleId": "GTEX-145MH-0011-R1b-SM-5PNWY",
+   "subjectId": "GTEX-145MH",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 29.3071,
+   "tusc2_tpm": 72.55
+  },
+  {
+   "sampleId": "GTEX-14ABY-0011-R1a-SM-6EU2W",
+   "subjectId": "GTEX-14ABY",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 36.6396,
+   "tusc2_tpm": 66.95
+  },
+  {
+   "sampleId": "GTEX-14ASI-0011-R1b-SM-5S2TY",
+   "subjectId": "GTEX-14ASI",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.4406,
+   "tusc2_tpm": 52.51
+  },
+  {
+   "sampleId": "GTEX-14BIM-0011-R1a-SM-69LQI",
+   "subjectId": "GTEX-14BIM",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 11.9466,
+   "tusc2_tpm": 15.65
+  },
+  {
+   "sampleId": "GTEX-14C5O-0011-R1b-SM-6AJBW",
+   "subjectId": "GTEX-14C5O",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 59.7014,
+   "tusc2_tpm": 74.58
+  },
+  {
+   "sampleId": "GTEX-14E6D-0011-R1b-SM-5YYAW",
+   "subjectId": "GTEX-14E6D",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 22.9087,
+   "tusc2_tpm": 40.33
+  },
+  {
+   "sampleId": "GTEX-14E7W-0011-R1b-SM-5YYAT",
+   "subjectId": "GTEX-14E7W",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 40.0884,
+   "tusc2_tpm": 33.65
+  },
+  {
+   "sampleId": "GTEX-14JIY-0011-R1a-SM-68713",
+   "subjectId": "GTEX-14JIY",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 27.2987,
+   "tusc2_tpm": 54.56
+  },
+  {
+   "sampleId": "GTEX-14LLW-0011-R1a-SM-5ZZVD",
+   "subjectId": "GTEX-14LLW",
+   "sex": "female",
+   "ageBracket": "70-79",
+   "ar_target_score": 41.4052,
+   "tusc2_tpm": 75.7
+  },
+  {
+   "sampleId": "GTEX-14LZ3-0011-R1a-SM-69LP5",
+   "subjectId": "GTEX-14LZ3",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 19.9163,
+   "tusc2_tpm": 12.34
+  },
+  {
+   "sampleId": "GTEX-14PJM-0011-R1a-SM-CNPO3",
+   "subjectId": "GTEX-14PJM",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 27.7241,
+   "tusc2_tpm": 30.1
+  },
+  {
+   "sampleId": "GTEX-14PJO-0011-R1b-SM-6AJAK",
+   "subjectId": "GTEX-14PJO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 23.6104,
+   "tusc2_tpm": 21.05
+  },
+  {
+   "sampleId": "GTEX-14PN4-0011-R1b-SM-69LP8",
+   "subjectId": "GTEX-14PN4",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 28.3422,
+   "tusc2_tpm": 62.51
+  },
+  {
+   "sampleId": "GTEX-14PQA-0011-R1b-SM-6EU1G",
+   "subjectId": "GTEX-14PQA",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 31.8744,
+   "tusc2_tpm": 27.41
+  },
+  {
+   "sampleId": "GTEX-15CHQ-0011-R1a-SM-COH27",
+   "subjectId": "GTEX-15CHQ",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 38.7327,
+   "tusc2_tpm": 54.8
+  },
+  {
+   "sampleId": "GTEX-15DCD-0011-R1b-SM-6LPIJ",
+   "subjectId": "GTEX-15DCD",
+   "sex": "female",
+   "ageBracket": "70-79",
+   "ar_target_score": 20.113,
+   "tusc2_tpm": 24.16
+  },
+  {
+   "sampleId": "GTEX-15ER7-0011-R1b-SM-7KUE1",
+   "subjectId": "GTEX-15ER7",
+   "sex": "female",
+   "ageBracket": "20-29",
+   "ar_target_score": 42.1956,
+   "tusc2_tpm": 53.25
+  },
+  {
+   "sampleId": "GTEX-15UF6-0011-R1a-SM-9QEGH",
+   "subjectId": "GTEX-15UF6",
+   "sex": "female",
+   "ageBracket": "70-79",
+   "ar_target_score": 25.7209,
+   "tusc2_tpm": 19.9
+  },
+  {
+   "sampleId": "GTEX-16GPK-0011-R1b-SM-7EWDH",
+   "subjectId": "GTEX-16GPK",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 31.4344,
+   "tusc2_tpm": 21.3
+  },
+  {
+   "sampleId": "GTEX-16NPV-0011-R1b-SM-7MGVZ",
+   "subjectId": "GTEX-16NPV",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 12.6781,
+   "tusc2_tpm": 9.107
+  },
+  {
+   "sampleId": "GTEX-16XZZ-0011-R1a-SM-7LTAH",
+   "subjectId": "GTEX-16XZZ",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 47.1183,
+   "tusc2_tpm": 53.87
+  },
+  {
+   "sampleId": "GTEX-16YQH-0011-R1a-SM-7LT8R",
+   "subjectId": "GTEX-16YQH",
+   "sex": "male",
+   "ageBracket": "30-39",
+   "ar_target_score": 38.751,
+   "tusc2_tpm": 73.49
+  },
+  {
+   "sampleId": "GTEX-16Z82-0011-R1b-SM-7EPHZ",
+   "subjectId": "GTEX-16Z82",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 24.8806,
+   "tusc2_tpm": 33.04
+  },
+  {
+   "sampleId": "GTEX-17EVP-0011-R1a-SM-7DHLA",
+   "subjectId": "GTEX-17EVP",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 52.1474,
+   "tusc2_tpm": 41.69
+  },
+  {
+   "sampleId": "GTEX-17EVQ-0011-R1a-SM-7189S",
+   "subjectId": "GTEX-17EVQ",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 26.7268,
+   "tusc2_tpm": 17.48
+  },
+  {
+   "sampleId": "GTEX-17F97-0011-R1b-SM-7IGM9",
+   "subjectId": "GTEX-17F97",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 20.6684,
+   "tusc2_tpm": 21.45
+  },
+  {
+   "sampleId": "GTEX-17HG3-0011-R1a-SM-7LG6H",
+   "subjectId": "GTEX-17HG3",
+   "sex": "female",
+   "ageBracket": "30-39",
+   "ar_target_score": 29.9646,
+   "tusc2_tpm": 57.7
+  },
+  {
+   "sampleId": "GTEX-17HHY-0011-R1a-SM-7189V",
+   "subjectId": "GTEX-17HHY",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 35.6992,
+   "tusc2_tpm": 55.85
+  },
+  {
+   "sampleId": "GTEX-17HII-0011-R1b-SM-7MGVW",
+   "subjectId": "GTEX-17HII",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 20.3209,
+   "tusc2_tpm": 19.98
+  },
+  {
+   "sampleId": "GTEX-17JCI-0011-R1b-SM-718A3",
+   "subjectId": "GTEX-17JCI",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.9911,
+   "tusc2_tpm": 35.24
+  },
+  {
+   "sampleId": "GTEX-17MF6-0011-R1a-SM-72D6O",
+   "subjectId": "GTEX-17MF6",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 23.3714,
+   "tusc2_tpm": 15.42
+  },
+  {
+   "sampleId": "GTEX-183WM-0011-R1a-SM-718A8",
+   "subjectId": "GTEX-183WM",
+   "sex": "female",
+   "ageBracket": "70-79",
+   "ar_target_score": 15.1555,
+   "tusc2_tpm": 12.89
+  },
+  {
+   "sampleId": "GTEX-18A6Q-0011-R1b-SM-731DI",
+   "subjectId": "GTEX-18A6Q",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 62.7157,
+   "tusc2_tpm": 31.82
+  },
+  {
+   "sampleId": "GTEX-1A32A-0011-R1a-SM-7P8SQ",
+   "subjectId": "GTEX-1A32A",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 18.3241,
+   "tusc2_tpm": 12.41
+  },
+  {
+   "sampleId": "GTEX-1A3MX-0011-R1b-SM-7P8PH",
+   "subjectId": "GTEX-1A3MX",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 25.1392,
+   "tusc2_tpm": 38.81
+  },
+  {
+   "sampleId": "GTEX-1A8G6-0011-R1a-SM-7P8PC",
+   "subjectId": "GTEX-1A8G6",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 21.0922,
+   "tusc2_tpm": 32.8
+  },
+  {
+   "sampleId": "GTEX-1AX9I-0011-R1b-SM-7RHG2",
+   "subjectId": "GTEX-1AX9I",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 44.8736,
+   "tusc2_tpm": 77.01
+  },
+  {
+   "sampleId": "GTEX-1B8L1-0011-R1a-SM-7P8SS",
+   "subjectId": "GTEX-1B8L1",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 33.8454,
+   "tusc2_tpm": 45.31
+  },
+  {
+   "sampleId": "GTEX-1B8SF-0011-R1b-SM-7P8Q8",
+   "subjectId": "GTEX-1B8SF",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 28.6367,
+   "tusc2_tpm": 50.4
+  },
+  {
+   "sampleId": "GTEX-1B933-0011-R1b-SM-9QEGW",
+   "subjectId": "GTEX-1B933",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 39.9644,
+   "tusc2_tpm": 64.56
+  },
+  {
+   "sampleId": "GTEX-1B996-0011-R1b-SM-7P8PO",
+   "subjectId": "GTEX-1B996",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 37.2555,
+   "tusc2_tpm": 46.67
+  },
+  {
+   "sampleId": "GTEX-1BAJH-0011-R1a-SM-7P8SV",
+   "subjectId": "GTEX-1BAJH",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 30.3909,
+   "tusc2_tpm": 20.77
+  },
+  {
+   "sampleId": "GTEX-1C64N-0011-R1b-SM-7P8Q7",
+   "subjectId": "GTEX-1C64N",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 19.5341,
+   "tusc2_tpm": 27.69
+  },
+  {
+   "sampleId": "GTEX-1C6VQ-0011-R1a-SM-7P8Q2",
+   "subjectId": "GTEX-1C6VQ",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 16.8258,
+   "tusc2_tpm": 16.97
+  },
+  {
+   "sampleId": "GTEX-1C6VR-0011-R1a-SM-7MXUE",
+   "subjectId": "GTEX-1C6VR",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 19.8959,
+   "tusc2_tpm": 32.11
+  },
+  {
+   "sampleId": "GTEX-1CAV2-0011-R1a-SM-ARZML",
+   "subjectId": "GTEX-1CAV2",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 12.2574,
+   "tusc2_tpm": 9.021
+  },
+  {
+   "sampleId": "GTEX-1CB4G-0011-R1b-SM-9QEHT",
+   "subjectId": "GTEX-1CB4G",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.2535,
+   "tusc2_tpm": 70.67
+  },
+  {
+   "sampleId": "GTEX-1CB4J-0011-R1a-SM-9WG64",
+   "subjectId": "GTEX-1CB4J",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 74.0444,
+   "tusc2_tpm": 46.35
+  },
+  {
+   "sampleId": "GTEX-1E1VI-0011-R1a-SM-ARZMM",
+   "subjectId": "GTEX-1E1VI",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 16.8007,
+   "tusc2_tpm": 18.72
+  },
+  {
+   "sampleId": "GTEX-1E2YA-0011-R1b-SM-CJI29",
+   "subjectId": "GTEX-1E2YA",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 30.8634,
+   "tusc2_tpm": 21.91
+  },
+  {
+   "sampleId": "GTEX-1EH9U-0011-R1b-SM-CJI2B",
+   "subjectId": "GTEX-1EH9U",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 21.902,
+   "tusc2_tpm": 22.05
+  },
+  {
+   "sampleId": "GTEX-1EKGG-0011-R1b-SM-9QEI1",
+   "subjectId": "GTEX-1EKGG",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 32.0308,
+   "tusc2_tpm": 42.79
+  },
+  {
+   "sampleId": "GTEX-1EMGI-0011-R1b-SM-9OSWZ",
+   "subjectId": "GTEX-1EMGI",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 42.3044,
+   "tusc2_tpm": 72.06
+  },
+  {
+   "sampleId": "GTEX-1EWIQ-0011-R1a-SM-9OSX7",
+   "subjectId": "GTEX-1EWIQ",
+   "sex": "female",
+   "ageBracket": "70-79",
+   "ar_target_score": 15.0108,
+   "tusc2_tpm": 36.4
+  },
+  {
+   "sampleId": "GTEX-1EX96-0011-R1a-SM-CE6R5",
+   "subjectId": "GTEX-1EX96",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 23.6221,
+   "tusc2_tpm": 53.35
+  },
+  {
+   "sampleId": "GTEX-1F48J-0011-R1a-SM-9QEIC",
+   "subjectId": "GTEX-1F48J",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 42.3117,
+   "tusc2_tpm": 89.87
+  },
+  {
+   "sampleId": "GTEX-1F6I4-0011-R1a-SM-9OSWU",
+   "subjectId": "GTEX-1F6I4",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 25.5651,
+   "tusc2_tpm": 52.01
+  },
+  {
+   "sampleId": "GTEX-1F6IF-0011-R1b-SM-9WG78",
+   "subjectId": "GTEX-1F6IF",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 38.1698,
+   "tusc2_tpm": 31.75
+  },
+  {
+   "sampleId": "GTEX-1F75A-0011-R1b-SM-CE6RA",
+   "subjectId": "GTEX-1F75A",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 28.2883,
+   "tusc2_tpm": 83.47
+  },
+  {
+   "sampleId": "GTEX-1F75W-0011-R1a-SM-ARU81",
+   "subjectId": "GTEX-1F75W",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 14.9098,
+   "tusc2_tpm": 12.86
+  },
+  {
+   "sampleId": "GTEX-1GF9V-0011-R1a-SM-CKZNQ",
+   "subjectId": "GTEX-1GF9V",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 12.729,
+   "tusc2_tpm": 13.08
+  },
+  {
+   "sampleId": "GTEX-1GF9W-0011-R1a-SM-9QEIQ",
+   "subjectId": "GTEX-1GF9W",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 25.1741,
+   "tusc2_tpm": 63.88
+  },
+  {
+   "sampleId": "GTEX-1GMR8-0011-R1b-SM-CJI2O",
+   "subjectId": "GTEX-1GMR8",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 21.7759,
+   "tusc2_tpm": 48.19
+  },
+  {
+   "sampleId": "GTEX-1GN1U-0011-R1a-SM-CJI25",
+   "subjectId": "GTEX-1GN1U",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 39.5509,
+   "tusc2_tpm": 60.21
+  },
+  {
+   "sampleId": "GTEX-1GN2E-0011-R1b-SM-CE6RJ",
+   "subjectId": "GTEX-1GN2E",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 19.3293,
+   "tusc2_tpm": 17.64
+  },
+  {
+   "sampleId": "GTEX-1GN73-0011-R1a-SM-CKZNT",
+   "subjectId": "GTEX-1GN73",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 39.5306,
+   "tusc2_tpm": 45.2
+  },
+  {
+   "sampleId": "GTEX-1GTWX-0011-R1a-SM-CE6RL",
+   "subjectId": "GTEX-1GTWX",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 24.4078,
+   "tusc2_tpm": 52.54
+  },
+  {
+   "sampleId": "GTEX-1GZ2Q-0011-R1a-SM-CJI2Y",
+   "subjectId": "GTEX-1GZ2Q",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 45.7111,
+   "tusc2_tpm": 76.11
+  },
+  {
+   "sampleId": "GTEX-1GZHY-0011-R1a-SM-CE6RR",
+   "subjectId": "GTEX-1GZHY",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 14.4684,
+   "tusc2_tpm": 11.66
+  },
+  {
+   "sampleId": "GTEX-1H1CY-0011-R1a-SM-CKZOZ",
+   "subjectId": "GTEX-1H1CY",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 36.4201,
+   "tusc2_tpm": 36.41
+  },
+  {
+   "sampleId": "GTEX-1H1DG-0011-R1b-SM-CKZP1",
+   "subjectId": "GTEX-1H1DG",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 50.2582,
+   "tusc2_tpm": 44.61
+  },
+  {
+   "sampleId": "GTEX-1H1ZS-0011-R1b-SM-A9G1E",
+   "subjectId": "GTEX-1H1ZS",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 30.2473,
+   "tusc2_tpm": 57.45
+  },
+  {
+   "sampleId": "GTEX-1H23P-0011-R1a-SM-ACKVC",
+   "subjectId": "GTEX-1H23P",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 41.7891,
+   "tusc2_tpm": 19.82
+  },
+  {
+   "sampleId": "GTEX-1H3NZ-0011-R1a-SM-CKZP5",
+   "subjectId": "GTEX-1H3NZ",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 38.9017,
+   "tusc2_tpm": 54.4
+  },
+  {
+   "sampleId": "GTEX-1H3O1-0011-R1b-SM-CL554",
+   "subjectId": "GTEX-1H3O1",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 59.7132,
+   "tusc2_tpm": 54.19
+  },
+  {
+   "sampleId": "GTEX-1H3VE-0011-R1a-SM-A9G1K",
+   "subjectId": "GTEX-1H3VE",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 19.9038,
+   "tusc2_tpm": 27.01
+  },
+  {
+   "sampleId": "GTEX-1H4P4-0011-R1b-SM-CL54V",
+   "subjectId": "GTEX-1H4P4",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 17.2642,
+   "tusc2_tpm": 9.329
+  },
+  {
+   "sampleId": "GTEX-1HBPI-0011-R1b-SM-A9SKF",
+   "subjectId": "GTEX-1HBPI",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 47.3409,
+   "tusc2_tpm": 49.84
+  },
+  {
+   "sampleId": "GTEX-1HGF4-0011-R1a-SM-CJI3S",
+   "subjectId": "GTEX-1HGF4",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 19.7199,
+   "tusc2_tpm": 20.12
+  },
+  {
+   "sampleId": "GTEX-1HR98-0011-R1a-SM-ARZLQ",
+   "subjectId": "GTEX-1HR98",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 9.9348,
+   "tusc2_tpm": 13.12
+  },
+  {
+   "sampleId": "GTEX-1HSKV-0011-R1b-SM-CMKH7",
+   "subjectId": "GTEX-1HSKV",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 42.2867,
+   "tusc2_tpm": 49.43
+  },
+  {
+   "sampleId": "GTEX-1HSMO-0011-R1a-SM-CM2SV",
+   "subjectId": "GTEX-1HSMO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 19.4403,
+   "tusc2_tpm": 31.6
+  },
+  {
+   "sampleId": "GTEX-1HT8W-0011-R1b-SM-CJI3V",
+   "subjectId": "GTEX-1HT8W",
+   "sex": "male",
+   "ageBracket": "30-39",
+   "ar_target_score": 26.1631,
+   "tusc2_tpm": 68.64
+  },
+  {
+   "sampleId": "GTEX-1I1GQ-0011-R1a-SM-CY8GG",
+   "subjectId": "GTEX-1I1GQ",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 38.1152,
+   "tusc2_tpm": 42.54
+  },
+  {
+   "sampleId": "GTEX-1I1GS-0011-R1a-SM-CJI43",
+   "subjectId": "GTEX-1I1GS",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 30.8305,
+   "tusc2_tpm": 52.56
+  },
+  {
+   "sampleId": "GTEX-1I1GV-0011-R1a-SM-CL559",
+   "subjectId": "GTEX-1I1GV",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 26.8149,
+   "tusc2_tpm": 19.35
+  },
+  {
+   "sampleId": "GTEX-1I1HK-0011-R1b-SM-CM2T7",
+   "subjectId": "GTEX-1I1HK",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 20.8353,
+   "tusc2_tpm": 37.67
+  },
+  {
+   "sampleId": "GTEX-1ICLZ-0011-R1b-SM-A9SM3",
+   "subjectId": "GTEX-1ICLZ",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 34.6705,
+   "tusc2_tpm": 68.65
+  },
+  {
+   "sampleId": "GTEX-1IDJH-0011-R1b-SM-ARU6U",
+   "subjectId": "GTEX-1IDJH",
+   "sex": "male",
+   "ageBracket": "70-79",
+   "ar_target_score": 42.7806,
+   "tusc2_tpm": 68.99
+  },
+  {
+   "sampleId": "GTEX-1IKK5-0011-R1b-SM-CE6SQ",
+   "subjectId": "GTEX-1IKK5",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 30.6038,
+   "tusc2_tpm": 34.15
+  },
+  {
+   "sampleId": "GTEX-1IOXB-0011-R1a-SM-D4P27",
+   "subjectId": "GTEX-1IOXB",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 33.1493,
+   "tusc2_tpm": 80.38
+  },
+  {
+   "sampleId": "GTEX-1IY9M-0011-R1a-SM-EXURZ",
+   "subjectId": "GTEX-1IY9M",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 53.4601,
+   "tusc2_tpm": 66.43
+  },
+  {
+   "sampleId": "GTEX-1J1OQ-0011-R1a-SM-A9G1Z",
+   "subjectId": "GTEX-1J1OQ",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 21.8771,
+   "tusc2_tpm": 32.4
+  },
+  {
+   "sampleId": "GTEX-1J8Q2-0011-R1a-SM-D4P2D",
+   "subjectId": "GTEX-1J8Q2",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 14.6775,
+   "tusc2_tpm": 18.16
+  },
+  {
+   "sampleId": "GTEX-1LB8K-0011-R1b-SM-EZ6MV",
+   "subjectId": "GTEX-1LB8K",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 54.361,
+   "tusc2_tpm": 48.03
+  },
+  {
+   "sampleId": "GTEX-1LG7Y-0011-R1a-SM-EYYWV",
+   "subjectId": "GTEX-1LG7Y",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 20.2305,
+   "tusc2_tpm": 40.29
+  },
+  {
+   "sampleId": "GTEX-N7MS-0011-R1a-SM-2HMJG",
+   "subjectId": "GTEX-N7MS",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 36.0309,
+   "tusc2_tpm": 77.06
+  },
+  {
+   "sampleId": "GTEX-N7MT-0011-R1a-SM-CNPO1",
+   "subjectId": "GTEX-N7MT",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 38.7719,
+   "tusc2_tpm": 47.19
+  },
+  {
+   "sampleId": "GTEX-NL3H-0011-R1a-SM-48TDJ",
+   "subjectId": "GTEX-NL3H",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 11.7741,
+   "tusc2_tpm": 24.16
+  },
+  {
+   "sampleId": "GTEX-NPJ7-0011-R1a-SM-3GACT",
+   "subjectId": "GTEX-NPJ7",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 23.3668,
+   "tusc2_tpm": 25.92
+  },
+  {
+   "sampleId": "GTEX-NPJ8-0011-R1a-SM-33HCB",
+   "subjectId": "GTEX-NPJ8",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 27.1643,
+   "tusc2_tpm": 10.63
+  },
+  {
+   "sampleId": "GTEX-OHPN-0011-R1A-SM-2I5GB",
+   "subjectId": "GTEX-OHPN",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 16.0323,
+   "tusc2_tpm": 15.75
+  },
+  {
+   "sampleId": "GTEX-P44G-0011-R1A-SM-2I3FE",
+   "subjectId": "GTEX-P44G",
+   "sex": "male",
+   "ageBracket": "30-39",
+   "ar_target_score": 29.8943,
+   "tusc2_tpm": 57.42
+  },
+  {
+   "sampleId": "GTEX-P44H-0011-R1A-SM-3NM8J",
+   "subjectId": "GTEX-P44H",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 51.9834,
+   "tusc2_tpm": 73.06
+  },
+  {
+   "sampleId": "GTEX-PVOW-0011-R1A-SM-32PL6",
+   "subjectId": "GTEX-PVOW",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 39.8149,
+   "tusc2_tpm": 56.94
+  },
+  {
+   "sampleId": "GTEX-PWO3-0011-R1A-SM-2I5EW",
+   "subjectId": "GTEX-PWO3",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.8951,
+   "tusc2_tpm": 28.67
+  },
+  {
+   "sampleId": "GTEX-Q2AG-0011-R1A-SM-2HMJI",
+   "subjectId": "GTEX-Q2AG",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 44.9314,
+   "tusc2_tpm": 82.47
+  },
+  {
+   "sampleId": "GTEX-QDT8-0011-R1A-SM-32PKS",
+   "subjectId": "GTEX-QDT8",
+   "sex": "female",
+   "ageBracket": "30-39",
+   "ar_target_score": 37.5154,
+   "tusc2_tpm": 45.18
+  },
+  {
+   "sampleId": "GTEX-QMR6-0011-R1A-SM-32PKW",
+   "subjectId": "GTEX-QMR6",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 50.9847,
+   "tusc2_tpm": 53.66
+  },
+  {
+   "sampleId": "GTEX-QVJO-0011-R1A-SM-2S1QI",
+   "subjectId": "GTEX-QVJO",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 44.4265,
+   "tusc2_tpm": 59.03
+  },
+  {
+   "sampleId": "GTEX-QVUS-0011-R1A-SM-3GAD2",
+   "subjectId": "GTEX-QVUS",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 62.1514,
+   "tusc2_tpm": 46.4
+  },
+  {
+   "sampleId": "GTEX-R55E-0011-R1A-SM-2TC6N",
+   "subjectId": "GTEX-R55E",
+   "sex": "male",
+   "ageBracket": "20-29",
+   "ar_target_score": 30.1027,
+   "tusc2_tpm": 55.19
+  },
+  {
+   "sampleId": "GTEX-RNOR-0011-R1A-SM-CNNP5",
+   "subjectId": "GTEX-RNOR",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 27.5939,
+   "tusc2_tpm": 71.23
+  },
+  {
+   "sampleId": "GTEX-S7SE-0011-R1A-SM-2XCDE",
+   "subjectId": "GTEX-S7SE",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 22.3384,
+   "tusc2_tpm": 39.05
+  },
+  {
+   "sampleId": "GTEX-T5JC-0011-R1A-SM-32PM6",
+   "subjectId": "GTEX-T5JC",
+   "sex": "male",
+   "ageBracket": "20-29",
+   "ar_target_score": 32.977,
+   "tusc2_tpm": 44.57
+  },
+  {
+   "sampleId": "GTEX-T6MN-0011-R1A-SM-32QOY",
+   "subjectId": "GTEX-T6MN",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 54.5243,
+   "tusc2_tpm": 75.5
+  },
+  {
+   "sampleId": "GTEX-TSE9-0011-R1A-SM-3DB7E",
+   "subjectId": "GTEX-TSE9",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 21.6641,
+   "tusc2_tpm": 34.8
+  },
+  {
+   "sampleId": "GTEX-UTHO-0011-R1A-SM-3GIJO",
+   "subjectId": "GTEX-UTHO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 53.9795,
+   "tusc2_tpm": 25.52
+  },
+  {
+   "sampleId": "GTEX-WHSE-0011-R1A-SM-3P5ZK",
+   "subjectId": "GTEX-WHSE",
+   "sex": "male",
+   "ageBracket": "20-29",
+   "ar_target_score": 45.7327,
+   "tusc2_tpm": 88.88
+  },
+  {
+   "sampleId": "GTEX-WL46-0011-R1A-SM-3LK6M",
+   "subjectId": "GTEX-WL46",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 40.8009,
+   "tusc2_tpm": 82.71
+  },
+  {
+   "sampleId": "GTEX-WVLH-0011-R1A-SM-4MVOK",
+   "subjectId": "GTEX-WVLH",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 25.3715,
+   "tusc2_tpm": 42.77
+  },
+  {
+   "sampleId": "GTEX-WWYW-0011-R1A-SM-3TW8G",
+   "subjectId": "GTEX-WWYW",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 42.8347,
+   "tusc2_tpm": 68.67
+  },
+  {
+   "sampleId": "GTEX-WZTO-0011-R1B-SM-3NMAR",
+   "subjectId": "GTEX-WZTO",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 60.3231,
+   "tusc2_tpm": 64.91
+  },
+  {
+   "sampleId": "GTEX-X4EP-0011-R1A-SM-3P624",
+   "subjectId": "GTEX-X4EP",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 121.6706,
+   "tusc2_tpm": 42.4
+  },
+  {
+   "sampleId": "GTEX-X4XX-0011-R1B-SM-3P622",
+   "subjectId": "GTEX-X4XX",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 33.629,
+   "tusc2_tpm": 39.88
+  },
+  {
+   "sampleId": "GTEX-X585-0011-R1B-SM-46MVE",
+   "subjectId": "GTEX-X585",
+   "sex": "male",
+   "ageBracket": "50-59",
+   "ar_target_score": 49.3361,
+   "tusc2_tpm": 84.25
+  },
+  {
+   "sampleId": "GTEX-XMD1-0011-R1A-SM-4AT4C",
+   "subjectId": "GTEX-XMD1",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 37.5803,
+   "tusc2_tpm": 23.5
+  },
+  {
+   "sampleId": "GTEX-Y8DK-0011-R1A-SM-4RGLO",
+   "subjectId": "GTEX-Y8DK",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 14.7781,
+   "tusc2_tpm": 26.77
+  },
+  {
+   "sampleId": "GTEX-YFC4-0011-R1a-SM-4V6EH",
+   "subjectId": "GTEX-YFC4",
+   "sex": "female",
+   "ageBracket": "40-49",
+   "ar_target_score": 29.6483,
+   "tusc2_tpm": 64.07
+  },
+  {
+   "sampleId": "GTEX-YJ89-0011-R1a-SM-4RGLS",
+   "subjectId": "GTEX-YJ89",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 14.2861,
+   "tusc2_tpm": 15.3
+  },
+  {
+   "sampleId": "GTEX-ZAB4-0011-R1a-SM-4RGNO",
+   "subjectId": "GTEX-ZAB4",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 51.6489,
+   "tusc2_tpm": 55.7
+  },
+  {
+   "sampleId": "GTEX-ZDXO-0011-R1a-SM-4WKF4",
+   "subjectId": "GTEX-ZDXO",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 29.9684,
+   "tusc2_tpm": 50.27
+  },
+  {
+   "sampleId": "GTEX-ZE7O-0011-R1a-SM-57WDM",
+   "subjectId": "GTEX-ZE7O",
+   "sex": "female",
+   "ageBracket": "50-59",
+   "ar_target_score": 8.1375,
+   "tusc2_tpm": 10.21
+  },
+  {
+   "sampleId": "GTEX-ZF28-0011-R1a-SM-4WWD1",
+   "subjectId": "GTEX-ZF28",
+   "sex": "male",
+   "ageBracket": "60-69",
+   "ar_target_score": 9.9445,
+   "tusc2_tpm": 18.14
+  },
+  {
+   "sampleId": "GTEX-ZUA1-0011-R1a-SM-4YCE2",
+   "subjectId": "GTEX-ZUA1",
+   "sex": "male",
+   "ageBracket": "40-49",
+   "ar_target_score": 34.8638,
+   "tusc2_tpm": 42.18
+  },
+  {
+   "sampleId": "GTEX-ZVZQ-0011-R1a-SM-57WBU",
+   "subjectId": "GTEX-ZVZQ",
+   "sex": "female",
+   "ageBracket": "60-69",
+   "ar_target_score": 13.5604,
+   "tusc2_tpm": 12.18
+  }
+ ]
+}

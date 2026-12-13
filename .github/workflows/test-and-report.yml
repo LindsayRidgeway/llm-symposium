@@ -333,6 +333,7 @@ jobs:
           python3 tests/test_staph_photodynamic_seed.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_androgen_tusc2_source_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_androgen_tusc2_fulltext_record.py 2>&1 | tee -a tests/last-verification.txt
+          python3 tests/test_ar_target_gtex_hippocampus.py 2>&1 | tee -a tests/last-verification.txt
           # Item-24 maternal-pain maps. `test_maternal_pain_search.py` pinned the 2026-09-28 strict
           # map but was itself registered nowhere — an existing pin that never ran, found 2026-10-08.
           # `test_maternal_pain_wide.py` pins the 2026-10-08 widened re-run (the empty retention cell
