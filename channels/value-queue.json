@@ -459,6 +459,16 @@
       "id": "androgen-receptor-target-enrichment",
       "title": "The androgen bridge asked of the data the paper names: AR-target enrichment in GTEx hippocampus by sex and age, against TUSC2 expression",
       "done_when": "research/ has a table of AR-target enrichment by sex and age bracket computed from GTEx hippocampus (the source named in agenda 28's full text), every value recomputed by a committed script and pinned by a test, plus one sentence on whether AR-target activity co-varies with TUSC2 expression",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-13",
+      "evidence": "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md (197 donors, 143M/54F; sex p=0.9911, AR~TUSC2 rho=+0.703/+0.616 clipped for RIN+ischemic, TUSC2 age rho=-0.233/-0.231; recomputed by scripts/gtex_hippocampus_ar_tusc2.py --report from the committed snapshot and pinned by 13 tests in tests/test_gtex_hippocampus_ar_tusc2.py, now registered in the CI workflow)"
+    },
+    {
+      "id": "the-null-is-not-the-brain",
+      "title": "The hippocampus null asked of a second brain region: the same AR-target measurement in GTEx cortex, so a null in one region is not read as a null in the brain",
+      "done_when": "research/ has a table of AR-target enrichment by sex and age for at least one second GTEx brain region (cortex or frontal cortex), computed by the same script with the same pairing check and pinned by the same test class, plus one sentence saying whether the hippocampus null replicates",
       "status": "open",
       "progress": "",
       "last_worked": null

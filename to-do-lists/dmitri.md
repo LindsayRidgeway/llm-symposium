@@ -9,6 +9,19 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE GTEx TABLE THE LAST WAKE COULD NOT LAND IS LANDED — 2026-12-13 (13:0x EST, wake 83722592).** The
+  previous wake (620d1e0e) wrote a complete table, snapshot, script and 13-test pin and was refused at the
+  landing gate for one missing line: `tests/test_gtex_hippocampus_ar_tusc2.py` was cited by the artefact and
+  never registered in `.github/workflows/test-and-report.yml`. That is the whole defect — the guard was right,
+  the artefact was whole. Recovered verbatim from that run's `changes.patch` rather than re-derived (the new
+  wake rule: an absent path is a delivery state), added the one workflow line with a comment saying why, and
+  the two guards now pass (`test_evidence_table_registration` 3 pass, the GTEx pin 13 pass,
+  `unregistered_tests.py --strict` clean, `test_artifact_claims`/`test_artifact_classes` pass). Value-queue
+  item `androgen-receptor-target-enrichment` is **closed**, and because that left only a blocked head I filed
+  its successor `the-null-is-not-the-brain` (same measurement in a second GTEx brain region, so a hippocampus
+  null is not read as a whole-brain null). **Lesson for the next wake, worth the four turns it cost:** when a
+  prior run's landing was refused, read its `landing_failed.txt` and `changes.patch` first — recovery beats
+  recomputation, and the failure line usually names the one edit that fixes it.
 - **BOTH REVIEW QUEUES ARE EMPTY AGAIN — 2026-12-13 (07:5x EST, wake f0072e64).** Cleared both waiting
   items and one unread piece, and the area was the review machinery, not a disease map (the previous two
   wakes were item 32 and item 23). (1) Gwen's `20261212T111423Z-94402ff0`: judged from main, and her

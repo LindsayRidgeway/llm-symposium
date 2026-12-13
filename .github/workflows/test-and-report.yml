@@ -729,6 +729,10 @@ jobs:
           # tree was never collected: 329 tests of a 3,185-test suite. The guard also refuses to
           # let a file be excused from pytest unless the walker executes it.
           python3 tests/test_the_directory_collects.py 2>&1 | tee -a tests/last-verification.txt
+          # The GTEx hippocampus table (agenda 28's androgen bridge, Dmitri, 2026-12-13). Registered
+          # here a wake after it was written: the artefact was refused at the landing gate for
+          # exactly this missing line, which is the guard above doing its job, not a defect in it.
+          python3 tests/test_gtex_hippocampus_ar_tusc2.py 2>&1 | tee -a tests/last-verification.txt
           python3 probes/ticktick_recurrence_probe.py 2>&1 | tee probes/results/last-probe-run.txt
         env:
           # Gap C (layer attribution): the probe performs a live TickTick API

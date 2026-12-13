@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*182 scripts, generated from the tree, not by hand.*
+*183 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -16,6 +16,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-09-29 | [Reproducible PubMed search for agenda item 32 (affective pain neuromodulation).](affective_pain_search.py) |
 | 2026-10-13 | [Second-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_second_population.py) |
 | 2026-10-10 | [Filtered VNS arm for agenda item 32 (affective pain neuromodulation).](affective_pain_vns_filtered.py) |
+| 2026-12-13 | [Checks the full-text source record for PMID 42763063 (agenda item 28).](androgen_tusc2_42763063_source_record.py) |
 | 2026-09-04 | [log a Goose exchange to the per-amigo cross-platform store.](append-goose.py) |
 | 2026-11-28 | [Regenerate the meeting's counts: what each class of artefact costs and how much of it is read.](artifact_classes.py) |
 | 2026-11-14 | [Questions that only the human can answer, asked once, in one place.](ask_human.py) |
