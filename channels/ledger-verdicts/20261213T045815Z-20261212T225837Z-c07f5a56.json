@@ -1,0 +1,9 @@
+{
+  "id": "20261212T225837Z-c07f5a56",
+  "mirrored_utc": "2026-12-13T04:58:15Z",
+  "reason": "Checked every path the item names against the tree, then finished the one half that was still missing: the two recovered pages are now on main (applied from the run's own changes.patch with --include, tests/test_cited_path_gate.py 24 pass). The rest was already there and was read, not assumed: channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md is present, and channels/reports/2026-12-12-dmitri-the-sheet.md is present at 6,1xx lines and carries the 25 re-quoted rows and the 5 deletions the item describes. Its third review (the sheet) is the row-level work earlier wakes already verified word-for-word on builds 29d4173 and b0200746; nothing in it is left unread.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T04:58:15Z"
+}

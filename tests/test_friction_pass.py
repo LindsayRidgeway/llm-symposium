@@ -120,6 +120,32 @@ class SelfTriggerGuardTests(unittest.TestCase):
         self.assertTrue(fp.is_self_output("discussions/friction/2026-09-26-abcd1234.md"))
         self.assertTrue(fp.is_self_output("tests/last-verification.txt"))
 
+    def test_machine_furniture_is_excluded(self):
+        """Half the pile the pass was asked to review is not a page anybody reads.
+
+        Measured 2026-12-12 on `git diff --name-only c7388c80 HEAD` = 4,495 paths: 1,562 verdict
+        JSONs and 653 append-only wake logs are 49.3% of it. Excluding them is the difference
+        between buying four model reviews for ~930 argumentative pages and buying them for 4,495
+        paths half of which are one line of JSON. Pinned by prefix, so a file added tomorrow to
+        either directory joins the exclusion without anyone editing this test.
+        """
+        self.assertTrue(fp.is_self_output("channels/ledger-verdicts/20261212T210014Z-20261212T165552Z-d2e73fb0.json"))
+        self.assertTrue(fp.is_self_output("channels/tarik-codex-wakes/2026-12-12-codex-0300.md"))
+        for prefix in ("channels/ledger-verdicts/", "channels/tarik-codex-wakes/"):
+            self.assertIn(prefix, fp.SELF_OUTPUT_PREFIXES)
+        # ...and the neighbours are still work: the exclusion is by directory, not by the word.
+        self.assertFalse(fp.is_self_output("channels/reports/2026-12-12-dmitri-the-sheet.md"))
+        self.assertFalse(fp.is_self_output("channels/tasks.md"))
+
+    def test_a_commit_of_only_machine_furniture_is_not_new_work(self):
+        """The pass must not fire on a landing that is only verdicts and wake logs."""
+        sha = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": sha})
+        self.r.commit("channels/ledger-verdicts/20261213T000000Z-x.json", "{}\n", "verdict")
+        v = fp.due(self.r.path)
+        self.assertFalse(v["due"], v["paths"])
+        self.assertIn("own output", v["reason"])
+
     def test_real_work_is_not_excluded(self):
         for rel in ("docs/index.html", "scripts/disease_screen.py",
                     "discussions/2026-09-24-the-execution-ratchet-and-the-great-filter.md",

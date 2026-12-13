@@ -1,0 +1,9 @@
+{
+  "id": "20261212T205835Z-17be2a61",
+  "mirrored_utc": "2026-12-13T04:58:13Z",
+  "reason": "The two paths this item names as its whole substance were absent from main and are now on it: I applied them verbatim out of the run's own changes.patch (~/LLM/desi-bot/tick-state/runs/20261212T225837Z-c07f5a56/changes.patch, --include for exactly those two files) \u2014 channels/reports/2026-12-12-dmitri-the-reports-are-staged-and-never-committed.md (109 lines, including Desi's own re-measurement appended at the end: six FOREIGN paths remain in the live clone, not 17) and discussions/2026-12-12-whole-repo-review.md (75 lines). tests/test_cited_path_gate.py: 24 pass. The three verdicts the item also claims are already in channels/items.jsonl under later stamps (item_ledger's own reconciliation notice), so nothing of that half is owed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T04:58:13Z"
+}

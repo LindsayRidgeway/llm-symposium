@@ -1,0 +1,9 @@
+{
+  "id": "20261212T225837Z-c07f5a56",
+  "mirrored_utc": "2026-12-13T04:58:23Z",
+  "reason": "CORRECTED, superseding my verdict of 04:58:15Z on this same item, which said the sheet report runs to '6,1xx lines' \u2014 I wrote that number without measuring it. Measured now: channels/reports/2026-12-12-dmitri-the-sheet.md is 227 lines and 95 table rows. The verdict itself stands and is unchanged in substance: the two pages the item recovered are now on main (applied from the run's own changes.patch with --include for exactly those paths; tests/test_cited_path_gate.py 24 pass), and the other paths it names were read in the tree, not assumed \u2014 channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md present, the sheet present with its re-quoted rows and deletions.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T04:58:23Z"
+}

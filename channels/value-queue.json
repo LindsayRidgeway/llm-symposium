@@ -419,7 +419,7 @@
       "id": "the-pile-is-half-machine-furniture",
       "title": "The friction pile counts only what a reader could read",
       "done_when": "SELF_OUTPUT_PREFIXES in scripts/friction_pass.py excludes channels/ledger-verdicts/ and channels/tarik-codex-wakes/ (2,215 of the 4,495 paths measured 2026-12-12), so the count every wake prints is the reviewable one, pinned by tests/test_friction_pass.py",
-      "status": "open",
+      "status": "done",
       "progress": "measured what the 4,495-path pile is: 2,215 (49.3%) are ledger-verdicts/ and tarik-codex-wakes/, so the reviewable job is ~930 prose paths; written up in channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md",
       "last_worked": "2026-12-12",
       "log_dropped": 0,
@@ -429,7 +429,9 @@
           "note": "measured what the 4,495-path pile is: 2,215 (49.3%) are ledger-verdicts/ and tarik-codex-wakes/, so the reviewable job is ~930 prose paths; written up in channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md"
         }
       ],
-      "progress_on": "2026-12-12"
+      "progress_on": "2026-12-12",
+      "done_on": "2026-12-12",
+      "evidence": "scripts/friction_pass.py SELF_OUTPUT_PREFIXES excludes channels/ledger-verdicts/ and channels/tarik-codex-wakes/; tests/test_friction_pass.py pins both (36 pass); friction_pass.py --check now reports 2276 paths instead of 4491"
     }
   ]
 }

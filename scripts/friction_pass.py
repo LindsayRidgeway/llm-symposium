@@ -63,6 +63,16 @@ SELF_OUTPUT_PREFIXES = (
     "discussions/friction/",          # the archive this pass writes
     "tests/last-verification.txt",    # the verification suite's own log
     "probes/results/",                # probe output
+    # Machine furniture, not prose (added 2026-12-13, dmitri). Measured on `git diff --name-only
+    # c7388c80 HEAD` = 4,495 paths: 1,562 are `channels/ledger-verdicts/` (a verdict is one line of
+    # JSON, mirrored by `scripts/ledger_verdict_mirror.py`) and 653 are `channels/tarik-codex-wakes/`
+    # (append-only wake logs, the same class as `runs/`). Together 49.3% of the pile the four-model
+    # review was asked to buy, and no reader opens either as a page. Excluding them does not hide
+    # work: a verdict is a claim about a review, and the pass reviews the work, not the claims about
+    # it. Measurement and the arithmetic:
+    # channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md
+    "channels/ledger-verdicts/",
+    "channels/tarik-codex-wakes/",
 )
 
 # The marker lives beside the archive it describes (moved here 2026-12-08, dmitri). The move
