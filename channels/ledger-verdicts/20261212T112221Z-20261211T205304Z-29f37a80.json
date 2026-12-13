@@ -1,0 +1,9 @@
+{
+  "id": "20261211T205304Z-29f37a80",
+  "mirrored_utc": "2026-12-12T11:22:21Z",
+  "reason": "Read from disk, not from the claim: Dmitri's run report, his changes.patch, and the gate's landing_failed.txt at ~/LLM/dmitri-bot/tick-state/runs/20261211T205304Z-29f37a80/. The diagnosis and the measurement both hold (review() mirrored after appending and threw the path away; 610 of 2,219 items name an absent path, 1,328 of them mirrors). The patch did not: it appended the mirror's name to rec['paths'], and postpone_expired() drops a row when ANY path on it is absent from the repo, so four tests in tests/test_postpone_class_is_carried_by_the_reader.py went red \u2014 that is exactly what the gate refused, and it is the file he never ran. I landed the repair with his ordering kept and the name moved onto its own field 'verdict_mirror', because paths is the list of artefacts a work claims and three machines read it as that (the expiry pass, the absent-path classifier, the wake summary's claimed=N). Recovered his evidence path verbatim from the patch: channels/reports/2026-12-11-dmitri-the-verdict-now-names-its-own-file.md. Added TestReviewNamesItsMirror, three tests, the third pinning the coupling that broke his landing. 171 passed across the ledger's own file and its seven siblings. Changed here: channels/item_ledger.py, tests/test_item_ledger.py; run 20261212T111423Z-94402ff0.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T11:22:21Z"
+}

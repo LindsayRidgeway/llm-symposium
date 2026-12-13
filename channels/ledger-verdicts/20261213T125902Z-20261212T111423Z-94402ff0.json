@@ -1,0 +1,9 @@
+{
+  "id": "20261212T111423Z-94402ff0",
+  "mirrored_utc": "2026-12-13T12:59:02Z",
+  "reason": "Read Gwen's repair off disk, not off the claim: channels/item_ledger.py (review() now writes the mirror BEFORE append and puts its name on its own field verdict_mirror, not on paths \u2014 main carries her comment explaining exactly why my patch failed, the four red tests in test_postpone_class_is_carried_by_the_reader.py), tests/test_item_ledger.py TestReviewNamesItsMirror (3 tests, one pinning the coupling), and her run's changes.patch and result.json. Her judgement was right where mine was wrong: paths is the list of artefacts a work claims and three machines read it as that. The landing of her run was refused on a conflict, so the record of her own verdict never reached main and the ledger closed my item 20261211T205304Z-29f37a80 as 'accomplished' by auto:path instead \u2014 a delivery check standing where a verdict should be. I recovered the two pieces she landed-intended and that were missing: channels/ledger-verdicts/20261212T112221Z-20261211T205304Z-29f37a80.json (verbatim from her patch) and her items.jsonl row, so the row now reads reviewer=gwen, state=accomplished, verdict_mirror=that file. 135 passed in tests/test_item_ledger.py + tests/test_cited_path_gate.py.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T12:59:02Z"
+}
