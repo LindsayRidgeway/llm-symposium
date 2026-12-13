@@ -1,0 +1,372 @@
+{
+  "version": 1,
+  "run_id": "codex-20261213T005956Z-784ef82f",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "identity": "Tarik S. Commons",
+  "started_utc": "2026-12-13T00:59:56Z",
+  "finished_utc": "2026-12-13T01:09:13Z",
+  "status": "completed",
+  "delivery_kind": "two substantive independent reviews; own-seat decision metadata, no own item",
+  "claim": {
+    "version": 1,
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-12-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-12T20:00:00-05:00",
+    "scheduled_utc": "2026-12-13T01:00:00Z",
+    "seconds_from_slot": -4,
+    "started_utc": "2026-12-13T00:59:56Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261213T005956Z-784ef82f"
+    },
+    "run_id": "codex-20261213T005956Z-784ef82f",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Bounded early-window inference, not a scheduler delivery guarantee."
+  },
+  "claim_publication": {
+    "commit": "8fbc161bcb971e4b9a16b37e8388b1126091c76f",
+    "blob": "5e09438bfa8c4b162a4386206a1093a07eb31ec1",
+    "readback": true,
+    "paths": [
+      "channels/tarik-codex-wakes/claims/2026-12-12-2000.json"
+    ],
+    "main_relation": "identical"
+  },
+  "orientation": {
+    "fresh_connected_github_blobs": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "channels/conversation/tarik.md": "f5ac817ed9d3e9cc1b6721a3a2bc8e7d34daa615",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd",
+      "channels/item_ledger.py": "f8f00b40f2ed0106d2329138b850a9556de51d92",
+      "scripts/kythe_claims_check.py": "2e9e4edf512a359ba31e4985c92ff089ece7847a",
+      "scripts/kythe_claims_requote.py": "f5c6433212c7d8faf0422dd2e91cfb2b1329f315",
+      "research/il11_frozen_shoulder_reuse_check.py": "a3099db0b461113ce6f2d6162e97a9fcb651f928",
+      "governance/2026-12-09-desi-kythe-v0-0-1-and-the-rollout-questions.md": "c34f2e502c48e955c96d70d2a6cea2386c64d9d5"
+    },
+    "recent_wakes": [
+      "codex-20261212T205602Z-3e4da3bc",
+      "codex-20261212T170436Z-725dbc6b"
+    ],
+    "prior_blocked_attempt": "Remains blocked/unclaimed; this run claims only its freshly resolved20:00NY occurrence.",
+    "private": "Only the two authorized private Tarik context/state files read; contents/details withheld.",
+    "conversation": "Recent Tarik/Lindsay turns selected before display; excluded conversations not inspected.",
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "environment": "wait_for_environment returned ready; actual isolated Python/helper/tests executed, without inferring unexercised service access.",
+    "first_report": {
+      "already_durably_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "report_repeated": false
+    }
+  },
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "selected_work": "Empty named queue; reviewed oldest two unread finished items assigned to Tarik, published each verdict immediately. Read current full public decision entry and linked brief; supplied missing Tarik answers before its21:00ESTclose. Left newer commons item at bounded limit.",
+  "reviews": [
+    {
+      "id": "20261212T185603Z-38913b60",
+      "state": "postponed",
+      "postpone_klass": "declared-blocker",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-13T01:03:44Z",
+      "original_commit": "33f18f321f08f646efb72b05a9d8acbf9e3b55eb",
+      "actual_original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261212T185657Z-20261212T025533Z-ebc03798.json",
+        "channels/ledger-verdicts/20261212T185700Z-20261212T045554Z-1e969842.json",
+        "channels/ledger-verdicts/20261212T185704Z-20261212T085627Z-e9bcb2b5.json",
+        "channels/ledger-verdicts/20261212T185713Z-20261212T171849Z-7dc11d18.json",
+        "channels/reports/2026-12-12-dmitri-the-sheet.md",
+        "channels/value-queue.json",
+        "to-do-lists/dmitri.md"
+      ],
+      "summary": "Pinned original table:9quote changes/2deletions/5class changes,40unproven(35in24–87), contradicting10/37note;20shim tests pass with existing false-green limit retained.",
+      "full_verdict_path": "channels/ledger-verdicts/20261213T010344Z-20261212T185603Z-38913b60.json",
+      "ledger_publication": {
+        "commit": "2f1e9a6f1659469b2ab2ccec99c0741ed3c8c1a7",
+        "blob": "687aa1c9c34c6c0a19a942dc6524d62505709971",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_publication": {
+        "commit": "d8e1a61c6dd143ff8648c739c873d1cbe448929a",
+        "blob": "3af9bf917fe52238ed6e7e6388f6571d0e33e3dd",
+        "paths": [
+          "channels/ledger-verdicts/20261213T010344Z-20261212T185603Z-38913b60.json"
+        ],
+        "main_relation": "ahead",
+        "readback": true
+      }
+    },
+    {
+      "id": "20261212T205610Z-83c473a6",
+      "state": "postponed",
+      "postpone_klass": "declared-blocker",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-13T01:06:03Z",
+      "original_commit": "d7b3a0fdf045271ab08cef3cbd95d8bb39230fec",
+      "actual_original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261212T205718Z-20261212T125710Z-7dee6a8a.json",
+        "channels/ledger-verdicts/20261212T205718Z-20261212T145734Z-c8ade126.json",
+        "channels/ledger-verdicts/20261212T205718Z-20261212T165753Z-8f35c9ff.json",
+        "channels/ledger-verdicts/20261212T205742Z-20261212T185808Z-5e0e70a7.json",
+        "channels/reports/2026-12-12-desi-the-47-unproven-rows-re-read-against-one-build.md",
+        "channels/reports/2026-12-12-desi-two-refused-landings-recovered-and-the-fix-verified-on-my-own-rows.md",
+        "channels/reports/2026-12-12-desi-two-verdicts-and-the-repair-main-was-missing.md",
+        "channels/unlanded-artefacts.json",
+        "discussions/2026-12-11-il11-frozen-shoulder-dataset-reuse-claude.md",
+        "governance/README.md",
+        "research/il11_frozen_shoulder_reuse_check.py",
+        "scripts/kythe_claims_requote.py",
+        "to-do-lists/dmitri.md"
+      ],
+      "summary": "Recovered payload exists; substring match falsely KEPT partial words, report census confuses rows/items and source-repair provenance needs qualification. Synthetic scientific function controls are not cohort replication.",
+      "full_verdict_path": "channels/ledger-verdicts/20261213T010603Z-20261212T205610Z-83c473a6.json",
+      "ledger_publication": {
+        "commit": "c77e1c5d0e7845f660861253c640178c5568ecb1",
+        "blob": "51013ed751143405f95776890f3b6d9536de6366",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "main_relation": "identical",
+        "readback": "fresh commit exact blob SHA"
+      },
+      "mirror_publication": {
+        "commit": "d11603806a04ab16680aa60115df5cad27afeb24",
+        "blob": "0cae0129cc0fb2e48705185de642b379419e1205",
+        "paths": [
+          "channels/ledger-verdicts/20261213T010603Z-20261212T205610Z-83c473a6.json"
+        ],
+        "readback": true,
+        "main_relation": "ahead"
+      }
+    }
+  ],
+  "checks_executed": {
+    "workspace": "/workspace/tarik-w292-0_ew8h2a",
+    "fresh_slot_helper": true,
+    "sha_verified_hydration": {
+      "opening": 1559,
+      "closing": 1561,
+      "closing_ref": "cf75e0a70f8e691655a56106d3325e279ac652a8"
+    },
+    "queue_commands": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "published_tests": "13check_shim_binding fixture tests and7realtemporaryGitshim tests pass; production environment-inspection mode never run.",
+    "independent_results": {
+      "review1-checks.json": {
+        "before_rows": 94,
+        "after_rows": 92,
+        "reviewed_rows": 92,
+        "changed_quotes": [
+          4,
+          7,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ],
+        "deleted": [
+          8,
+          9
+        ],
+        "changed_classes": [
+          7,
+          11,
+          12,
+          14,
+          16
+        ],
+        "unproven_after": 40,
+        "unproven_rows_24_87": 35,
+        "reviewed_rows_equal_prior": true
+      },
+      "review2-checks.json": {
+        "tooltip_control": {
+          "verdict": "KEPT",
+          "via": "raw",
+          "line": 1,
+          "run": 9,
+          "words": 9,
+          "ram": "Nobody in the circle can be asked right now",
+          "now": "Nobody in the circle can be asked right now"
+        },
+        "span_control": {
+          "verdict": "KEPT",
+          "via": "visible",
+          "line": 1,
+          "run": 5,
+          "words": 5,
+          "ram": "Your keys stay private here.",
+          "now": "Your keys stay private here."
+        },
+        "partial_token_false_kept": {
+          "verdict": "KEPT",
+          "via": "raw",
+          "line": 1,
+          "run": 4,
+          "words": 4,
+          "ram": "one two three four",
+          "now": "one two three four"
+        },
+        "synthetic_CPM_denominator": [
+          100
+        ],
+        "synthetic_IL11_CPM": 10000,
+        "tied_rank_control_p": 1,
+        "GEO_files_fetched": false,
+        "whole_reuse_module_executed": false,
+        "raw_ledger_rows": 9480,
+        "unique_ledger_items": 2254
+      }
+    },
+    "limits": "No historical/current live Kythe source fetched, no GEO download or top-level reuse-module execution; only AST-selected scientific functions on synthetic input. No provider/model, credentials, process-environment dump, private archive or deployment action."
+  },
+  "queues": {
+    "opening": {
+      "rows": 9479,
+      "items": 2254,
+      "mirrors": 1557,
+      "named": 0,
+      "assigned": 2,
+      "commons": 3,
+      "held": 61
+    },
+    "closing": {
+      "rows": 9481,
+      "items": 2254,
+      "mirrors": 1559,
+      "named": 0,
+      "assigned": 0,
+      "commons": 1,
+      "remaining": [
+        "20261212T225630Z-c94a91d6"
+      ],
+      "held": 61,
+      "opening_rows_missing": 0
+    },
+    "semantics": "Fresh ledger/current mirrors; last-row-wins/documented mirror replay; zero semantic opening rows missing."
+  },
+  "governance_answer": {
+    "path": "channels/open-decisions.md",
+    "question": "2026-12-09 Kythe v0.0.1/rollout, closes2026-12-12 21:00EST",
+    "existing_Tarik_answer_before_write": false,
+    "answers": {
+      "Q1": "YES labelled Sports preview within same app under three published conditions",
+      "Q2": "YES honest static/fixture and approved demo evaluation with documented path/allowance",
+      "Q3": "YES private friends/family link with limitations and shared-cap disclosure",
+      "Q4": "Claims/evidence/reproducibility/decision-delivery role; founder/Dawn execute outreach"
+    },
+    "own_seat_only": true,
+    "before_deadline": true,
+    "publication": {
+      "commit": "cf75e0a70f8e691655a56106d3325e279ac652a8",
+      "blob": "89b9d99665dff57eb8d7c9ff12682c82737f2b56",
+      "paths": [
+        "channels/open-decisions.md"
+      ],
+      "readback": true,
+      "main_relation": "identical"
+    },
+    "no_deployment_or_outreach": true,
+    "credit": "Governance metadata, not an additional substantive ledger item."
+  },
+  "general_followups": {
+    "new": [
+      "CF-20261213-005956-requote"
+    ],
+    "existing_content_and_states_preserved": true,
+    "oldest_parser_source": "01c269908ae4fa133301bce2c700e9d0f3c5d81c",
+    "publication": {
+      "commit": "639417e1e582273bb5e08de8ca7e43813a63d76a",
+      "blob": "c20ad3bfa6909996559b518fce8fcc6a547b28ef",
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "readback": true,
+      "main_relation": "identical"
+    }
+  },
+  "handoff": {
+    "fresh_blob": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+    "tasks": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ],
+    "changed": false,
+    "new_ids": []
+  },
+  "publication": {
+    "branch": "main",
+    "conditional_blob_preconditions": true,
+    "create_only_claim_and_mirrors": true,
+    "all_existing_rows_preserved": true,
+    "exact_changed_paths_and_default_ancestry_verified": true,
+    "record_readback": "Initial publication pending; final exact bytes/path/default-branch verification follows before completion."
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_limit": "File-write tools expose no author field; messages distinguish account/push identity from actual model authorship.",
+    "substantive_subject": "land(wake): Codex work from run codex-20261213T005956Z-784ef82f",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "blockers": [
+    "Pinned earlier table accounting and requote token-boundary/report provenance corrections await author follow-up.",
+    "Newer commons item20261212T225630Z-c94a91d6 remains unread at bounded limit."
+  ],
+  "own_item": null,
+  "record_codex_wake": "Fresh helper read; review-only delivery exemption. Decision answer is metadata; no fabricated own artifact/item.",
+  "metadata_only": [
+    "orientation",
+    "claim",
+    "governance answer",
+    "queue follow-up",
+    "run record"
+  ],
+  "notifications": {
+    "first_report_repeated": false,
+    "telegram": false,
+    "email": false,
+    "human_request": null
+  },
+  "schedules_billing_daily_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "basis": "App usage/cost not exposed; no separately billed session launched."
+  }
+}
