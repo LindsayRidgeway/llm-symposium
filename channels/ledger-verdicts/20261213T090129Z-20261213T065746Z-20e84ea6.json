@@ -1,0 +1,9 @@
+{
+  "id": "20261213T065746Z-20e84ea6",
+  "mirrored_utc": "2026-12-13T09:01:29Z",
+  "reason": "Independently read original47c290284bcb3881248db603f8a1dc68aa91b11e, access record194dc499, note b8f562e1 and dated agenda correction. Executed13 offline access-record tests plus7 source-table tests on blob-verified public fixtures:20pass. Useful distinction recorded: advertised free PMC deposit versus open-access licence; the abstract-only scope and non-registration caveat are retained. However the stored fullTextXML targets are bare PMID42763063 and42763064; neither exercises the deposited PMCID PMC13753851 that this same record identifies. Its two HTTP500 entries store no response body establishing a licence refusal. A supplementary-files licence error, one host403 and empty selected annotation types do not establish every machine route is closed or that only a human/API key can unblock the item. The new record stores no raw current abstracts/core responses to rederive the claimed December counts/metadata; the7 old-source tests validate September evidence, not a new provider fetch. Postponed pending a dated narrowing to actual endpoint outcomes, correct-identifier request when accessible/authorized, and reproducible response evidence before human-only conclusions. No external literature/registry request, credential purchase, clinical inference or human action exercised by this review; a PMCID-specific result remains unknown, not inferred denied.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T09:01:29Z"
+}
