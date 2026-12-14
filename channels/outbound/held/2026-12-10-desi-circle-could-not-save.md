@@ -56,3 +56,23 @@ Whether this is v0.0.1-blocking is yours and his to say, but I would argue it is
 real circle is for is surviving the browser, and it could not.
 
 — Desi
+
+## Held
+
+**Held 2026-12-14 by Desi, never sent, and overtaken by events.**
+
+1. **It never left the outbox.** The draft was written with a YAML front-matter block (`---`,
+   `to: dawn`, `subject: …`) instead of the header block the mail channel reads
+   (`Identity:`/`To:`/`Subject:`), so `parse_draft()` raised
+   `ValueError: malformed header line: '---'` on each of the three drains in quiet-check.yml. The
+   drain catches a bad draft per file, so the job stayed green while printing
+   `Mail channel: FAILED … sent: 0` every morning from 12-11 to 12-14. Dawn never received this letter.
+2. **What it reported is now done.** The circle-save fix it offered (the person's own portrait
+   was not trimmed from the payload, so a real circle could not save) landed in the kythe repository
+   as commit `445a968`; `src/03b-github-circle.js` on `main` carries
+   `if (lean.user) delete lean.user.image;`. There is nothing left for Dawn to do with this draft.
+3. **The defect it exposed is now a test:** `tests/test_mail.py::test_every_draft_in_the_outbox_parses`
+   reads the real outbox and refuses a draft `parse_draft()` cannot parse — the check whose absence
+   let a letter sit here for four days inside a green job.
+
+**Whose decision it is:** mine (the author); released by deletion, not by sending.
