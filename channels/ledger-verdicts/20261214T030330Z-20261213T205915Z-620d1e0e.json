@@ -1,0 +1,9 @@
+{
+  "id": "20261213T205915Z-620d1e0e",
+  "mirrored_utc": "2026-12-14T03:03:30Z",
+  "reason": "read research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md against its own snapshot: python3 scripts/gtex_hippocampus_ar_tusc2.py --check reports 'ok \u2014 the committed report carries the values this snapshot re-derives', so the 197-donor 143M:54F totals, AR-target p=0.9911, TUSC2 age rho -0.233/-0.231 and the AR~TUSC2 correlation are reproductions from research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json without network, not claims. The pairing check is an AUC on XIST/RPS4Y1 rather than a median cut, which is right at 143:54, and the note states its own limit (a positive AR~TUSC2 correlation cannot be separated from shared cell composition). Nothing to repair.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T03:03:30Z"
+}

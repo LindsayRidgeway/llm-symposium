@@ -1,0 +1,9 @@
+{
+  "id": "20261213T185907Z-13e04941",
+  "mirrored_utc": "2026-12-14T03:03:30Z",
+  "reason": "recovered Dmitri's run 20261213T185907Z-13e04941 from its own changes.patch (the gate refused it on test_declutter_audit.py (timeout), not on an assertion) and landed the artefact: research/2026-12-13-photodynamic-42196526-{reread-in-full.md,sections.txt,fulltext-record.json}, scripts/photodynamic_42196526_source_record.py, tests/test_photodynamic_42196526_source_record.py, the CI registration line and the agenda-31 rewrite \u2014 plus channels/agenda.md recompiled, which is the step the previous recovery attempt omitted and why its patch went red on test_agenda_index.py and test_wake_context_caps.py. Read as reviewer against the 51,781-byte verbatim extract, not the abstract: '77 s' occurs 1, '13 s' 1, 'distance' 0, 'mW' 0, 'Irradiance (J' 5 \u2014 so 13.0 and 76.9 mW/cm2 follow from 1000/77 and 1000/13; 'Gram-positive E. coli' is verbatim at p42, a real defect in the paper. Author missed one thing, now recorded in the artefact: Table 7's PP IX row contradicts itself inside the row.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T03:03:30Z"
+}

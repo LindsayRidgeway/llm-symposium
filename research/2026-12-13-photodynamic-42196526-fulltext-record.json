@@ -1,0 +1,216 @@
+{
+  "pmid": "42196526",
+  "pmcid": "PMC13207039",
+  "doi": "10.3390/ijms27104550",
+  "title": "Investigating the Efficacy of Various Photosensitizers and Irradiation Strategies in Antimicrobial Photodynamic Inactivation",
+  "journal": "International Journal of Molecular Sciences",
+  "year": 2026,
+  "volume_issue_pages": "27(10):4550",
+  "licence": "CC BY 4.0",
+  "access": "open — full text machine-readable from PMC",
+  "fetched": "2026-12-13",
+  "fetched_by": "dmitri",
+  "fetch_command": "curl 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13207039&retmode=xml'",
+  "extract": "2026-12-13-photodynamic-42196526-sections.txt",
+  "agenda_item": 31,
+  "distance_stated": false,
+  "temperature_measured": false,
+  "derived_arithmetic": {
+    "red_seconds_per_joule_per_cm2": 77,
+    "blue_seconds_per_joule_per_cm2": 13,
+    "red_irradiance_mw_per_cm2": 13.0,
+    "blue_irradiance_mw_per_cm2": 76.9,
+    "irradiance_ratio_blue_over_red": 5.9,
+    "blue_staph_step_minutes": 2.2,
+    "red_staph_step_minutes": 38.5,
+    "red_staph_total_minutes": 77.0,
+    "red_max_step_minutes": 96.2,
+    "hours_for_30_j_at_1_mw_cm2": 8.3
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "section": "2.1. Irradiation Strategy",
+      "paragraph": 1,
+      "locator": "2.1. Irradiation Strategy p1",
+      "quote": "Two diode emitters with wavelengths of 414 nm and 660 nm",
+      "claim": "the two light sources and their nominal wavelengths"
+    },
+    {
+      "id": "c02",
+      "section": "2.1. Irradiation Strategy",
+      "paragraph": 1,
+      "locator": "2.1. Irradiation Strategy p1",
+      "quote": "A double irradiation step was implemented",
+      "claim": "every irradiated arm received two doses, not one"
+    },
+    {
+      "id": "c03",
+      "section": "2.1. Irradiation Strategy",
+      "paragraph": 2,
+      "locator": "2.1. Irradiation Strategy p2",
+      "quote": "the first irradiation was conducted 2 h after incubation",
+      "claim": "the timing of the first dose relative to inoculation"
+    },
+    {
+      "id": "c04",
+      "section": "2.1. Irradiation Strategy",
+      "paragraph": 2,
+      "locator": "2.1. Irradiation Strategy p2",
+      "quote": "a second radiant exposure was applied 2 h after the first",
+      "claim": "the interval between the two doses"
+    },
+    {
+      "id": "c05",
+      "section": "2.2. Phototoxicity",
+      "paragraph": 1,
+      "locator": "2.2. Phototoxicity p1",
+      "quote": "Table 1 summarizes the maximum radiant exposures achievable",
+      "claim": "the light-alone control is a table of maximum non-toxic fluences, per strain and wavelength"
+    },
+    {
+      "id": "c06",
+      "section": "2.2. Phototoxicity",
+      "paragraph": 1,
+      "locator": "2.2. Phototoxicity p1",
+      "quote": "The initial radiant exposure of 2 × 75 J·cm−2 was gradually reduced",
+      "claim": "phototoxicity was found by reducing fluence until growth was no longer inhibited"
+    },
+    {
+      "id": "c07",
+      "section": "2.2. Phototoxicity",
+      "paragraph": 2,
+      "locator": "2.2. Phototoxicity p2",
+      "quote": "the highest usable non-toxic radiant exposure for Gram-positive Staphylococci",
+      "claim": "the blue-light ceiling for all three staphylococcal strains is 2 × 10 J/cm2"
+    },
+    {
+      "id": "c08",
+      "section": "2.2. Phototoxicity",
+      "paragraph": 3,
+      "locator": "2.2. Phototoxicity p3",
+      "quote": "the highest non-toxic radiant exposure was 2 × 30 J·cm−2",
+      "claim": "the red-light ceiling for the staphylococci is 2 × 30 J/cm2"
+    },
+    {
+      "id": "c09",
+      "section": "4.6. Photodynamic Inactivation and Phototoxicity",
+      "paragraph": 1,
+      "locator": "4.6. Photodynamic Inactivation and Phototoxicity p1",
+      "quote": "emitting light of 414 ± 20 nm",
+      "claim": "the blue emitter is built from 525 LED elements, 414 +/- 20 nm"
+    },
+    {
+      "id": "c10",
+      "section": "4.6. Photodynamic Inactivation and Phototoxicity",
+      "paragraph": 1,
+      "locator": "4.6. Photodynamic Inactivation and Phototoxicity p1",
+      "quote": "660 ± 20 nm (made of 980 LED elements",
+      "claim": "the red emitter is built from 980 LED elements, 660 +/- 20 nm"
+    },
+    {
+      "id": "c11",
+      "section": "4.6. Photodynamic Inactivation and Phototoxicity",
+      "paragraph": 1,
+      "locator": "4.6. Photodynamic Inactivation and Phototoxicity p1",
+      "quote": "an exposure time of 77 s was required to achieve a radiant dose of 1 J/cm2",
+      "claim": "red-light irradiance is printed as a time-per-joule, from which 13.0 mW/cm2 follows"
+    },
+    {
+      "id": "c12",
+      "section": "4.6. Photodynamic Inactivation and Phototoxicity",
+      "paragraph": 1,
+      "locator": "4.6. Photodynamic Inactivation and Phototoxicity p1",
+      "quote": "an exposure time of 13 s was required to achieve the same radiant dose of 1 J/cm2",
+      "claim": "blue-light irradiance is printed as a time-per-joule, from which 76.9 mW/cm2 follows"
+    },
+    {
+      "id": "c13",
+      "section": "4.6. Photodynamic Inactivation and Phototoxicity",
+      "paragraph": 1,
+      "locator": "4.6. Photodynamic Inactivation and Phototoxicity p1",
+      "quote": "at a current of 2 A",
+      "claim": "the blue emitter was driven at 2 A, not by a stated power or distance"
+    },
+    {
+      "id": "c14",
+      "section": "4.5. Microbial Cultivation and Dark Toxicity of the Photosensitizers",
+      "paragraph": 1,
+      "locator": "4.5. Microbial Cultivation and Dark Toxicity of the Photosensitizers p1",
+      "quote": "The growth (positive) control consisted of bacterial suspension in Mueller–Hinton medium without photosensitizer",
+      "claim": "a growth control is stated explicitly"
+    },
+    {
+      "id": "c15",
+      "section": "4.5. Microbial Cultivation and Dark Toxicity of the Photosensitizers",
+      "paragraph": 1,
+      "locator": "4.5. Microbial Cultivation and Dark Toxicity of the Photosensitizers p1",
+      "quote": "A sterility (negative) control consisting of sterile medium without bacterial inoculum",
+      "claim": "a sterility control is stated explicitly"
+    },
+    {
+      "id": "c16",
+      "section": "4.1. Bacterial Strains",
+      "paragraph": 1,
+      "locator": "4.1. Bacterial Strains p1",
+      "quote": "Escherichia coli CCM 3954",
+      "claim": "the eight strains are named by culture-collection number, so the isolates are identifiable"
+    },
+    {
+      "id": "c17",
+      "section": "2.6. Methylene Blue",
+      "paragraph": 3,
+      "locator": "2.6. Methylene Blue p3",
+      "quote": "This included Gram-positive E. coli and P. aeruginosa",
+      "claim": "a Gram-staining error in the paper's own text: both species are Gram-negative"
+    },
+    {
+      "id": "c18",
+      "section": "3.2.2. Red Light",
+      "paragraph": 1,
+      "locator": "3.2.2. Red Light p1",
+      "quote": "increased exposure to red light can raise temperatures",
+      "claim": "the paper names red-light heating as a confounder but reports no temperature for its own runs"
+    },
+    {
+      "id": "t01",
+      "section": "Tables (verbatim, label as printed)",
+      "paragraph": 61,
+      "locator": "Tables (verbatim, label as printed) p61",
+      "quote": "TMPyP | Cationic porphyrin | Blue (~414 nm) | High | Moderate",
+      "claim": "Table 7 rates TMPyP 'High' against Gram-negatives"
+    },
+    {
+      "id": "t02",
+      "section": "Tables (verbatim, label as printed)",
+      "paragraph": 62,
+      "locator": "Tables (verbatim, label as printed) p62",
+      "quote": "Protoporphyrin IX | Porphyrin | Blue (~409 nm) | High | Low",
+      "claim": "Table 7 rates PP IX 'High' against Gram-negatives"
+    },
+    {
+      "id": "t03",
+      "section": "Tables (verbatim, label as printed)",
+      "paragraph": 12,
+      "locator": "Tables (verbatim, label as printed) p12",
+      "quote": "Escherichia coli | >200 | >200 | 2 × 50 | 200.00 | 200.00",
+      "claim": "Table 2 prints TMPyP against E. coli as no effect (>200 uM) at 2 x 50 J/cm2"
+    },
+    {
+      "id": "t04",
+      "section": "Tables (verbatim, label as printed)",
+      "paragraph": 28,
+      "locator": "Tables (verbatim, label as printed) p28",
+      "quote": "MRSA | >200 | >200 | 2 × 10 | 12.5 | 12.5",
+      "claim": "Table 3 prints PP IX as no dark toxicity (>200 uM) and 12.5 uM effective against MRSA"
+    },
+    {
+      "id": "t05",
+      "section": "Tables (verbatim, label as printed)",
+      "paragraph": 4,
+      "locator": "Tables (verbatim, label as printed) p4",
+      "quote": "Staphylococcus aureus | 2 × 10 J·cm−2 | 2 × 30 J·cm−2",
+      "claim": "Table 1 gives S. aureus 2 x 10 J/cm2 blue and 2 x 30 J/cm2 red"
+    }
+  ]
+}
