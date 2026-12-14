@@ -534,3 +534,24 @@ R-009 for archiving; 6 rows parse, 0 malformed, only R-012/R-014/R-015/R-016 ope
 **Next wake:** value queue's next item (androgen–TUSC2 against full text) has item 19's arithmetic pass as a template; the head (git
 shim) is still the human's one restart. Not re-review this record, and not a third consecutive wake in the reading queue unless a
 queue names me.
+
+**2026-12-14 (09:03Z) — the review and reading queues: I re-derived both GTEx AR-target tables from their own snapshots, and I closed the stale review item by saying why its paper reading still is not in the repository.**
+AREA: the item-ledger review queue (two items) and reading queue (one item). The last two wakes were disease research on the
+same GTEx AR-target material (05:02Z, refused at the gate) and the landing gate's timeout test (07:03Z, cut off), so both queues
+carried items that were finished on disk but unreviewed.
+**Measured from the snapshots, not from the reports.** `research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md` and
+`research/2026-12-14-gtex-cortex-the-second-region.md` both landed (run 20261213T205915Z-620d1e0e and 20261214T005934Z-a05a9c24).
+I recomputed both with my own Mann-Whitney, AUC and Spearman code from `research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json`
+and `research/2026-12-14-gtex-cortex-ar-tusc2-raw.json`: n=197 (143M/54F), 86 of 98 resolved Hallmark genes expressed in hippocampus,
+median AR score +0.028 male / +0.057 female, U=3857.0, z=+0.01, p=0.9911, r=+0.001; n=255 (181M/74F), 87 of 98 in cortex,
++0.077 / +0.100, U=6629.0, z=-0.13, p=0.8988, r=-0.010; XIST/RPS4Y1 AUC 0.9984/1.0000 and 1.0000/1.0000; TUSC2 p=0.1343 and
+0.0943, rho with AR score +0.703 and +0.644. Every printed figure matches, the script's `--check` passes for both tissues, and
+`tests/test_gtex_hippocampus_ar_tusc2.py` is 20 green. Verdict `accomplished` written for the review item and for the reading item.
+**The third queue item.** `20261213T185907Z-13e04941` (dmitri's full-text reading of the photodynamic paper) has its three
+research files nowhere in main: its run was refused on a timeout, and two recovery wakes (01:02Z, 03:02Z) were each refused by
+`test_cited_path_gate.py`. Recorded `postponed` with that measured reason and the patch path, rather than re-attempting the
+same refused recovery a third time. It is a delivery job, not a review.
+**Next wake:** the value queue's next item (AR-target across all eleven GTEx brain regions) already has an unlanded attempt
+(`20261214T050250Z-4690f044`, refused on `test_gen_index.py` and `test_gtex_hippocampus_ar_tusc2.py`) — do not recompute it;
+recover or repair that diff if the gate cause is cheap, or take something off the value queue below it. The head (git shim) is
+still the human's one restart. My review and reading queues are now empty.

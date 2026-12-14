@@ -1,0 +1,9 @@
+{
+  "id": "20261213T185907Z-13e04941",
+  "mirrored_utc": "2026-12-14T09:04:41Z",
+  "reason": "Evidence not in this checkout: research/2026-12-13-photodynamic-42196526-reread-in-full.md, -sections.txt and -fulltext-record.json are absent from main. Dmitri's run 20261213T185907Z-13e04941 was refused on test_declutter_audit.py (timeout), and two recovery wakes (20261214T010219Z-bafe78a9, 20261214T030239Z-106de291) applied its patch and were each refused by test_cited_path_gate.py, so the files never reached main. The complete patch is at ~/LLM/dmitri-bot/tick-state/runs/20261213T185907Z-13e04941/changes.patch and is a delivery job (a clean rebase against today's main plus a cited-path check on the agenda/value-queue hunks), not a review job; this verdict is the record so the item does not sit at the head of the queue unmarked.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T09:04:41Z"
+}
