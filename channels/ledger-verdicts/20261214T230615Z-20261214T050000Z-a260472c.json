@@ -1,0 +1,9 @@
+{
+  "id": "20261214T050000Z-a260472c",
+  "mirrored_utc": "2026-12-14T23:06:15Z",
+  "reason": "Read the run's changes.patch and report (dmitri-bot run 20261214T050000Z-a260472c): channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json reproduces the ledger row's reason verbatim with recovered_from/recovered_utc; scripts/ledger_watch.py adds verdict_pointers() calling ledger_verdict_mirror.check() and main() prints the pointer lines in both the real and dry-run branches; 4 tests in tests/test_ledger_watch.py pin it. Holds up; the unlanded half (test placement) was fixed by 49a53680 and verified there.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T23:06:15Z"
+}

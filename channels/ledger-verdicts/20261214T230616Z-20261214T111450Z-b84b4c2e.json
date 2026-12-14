@@ -1,0 +1,9 @@
+{
+  "id": "20261214T111450Z-b84b4c2e",
+  "mirrored_utc": "2026-12-14T23:06:16Z",
+  "reason": "Gwen's run timed out (worker_exit 124, result.json timed_out) after fetching 5 of 13 regions; its patch has raw JSONs and a partly edited scripts/gtex_hippocampus_ar_tusc2.py, no table and no report, and the same all-region measurement was completed by dmitri in run 20261214T090043Z-3d11c038 (verified this wake against its snapshots). Not rejected; the partial fetch is not usable as a table until recomputed and it duplicates work now complete elsewhere.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T23:06:16Z"
+}

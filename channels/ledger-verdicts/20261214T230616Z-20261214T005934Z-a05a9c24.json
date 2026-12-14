@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T23:06:16Z",
+  "reason": "Read research/2026-12-14-gtex-cortex-the-second-region.md from dmitri's changes.patch and recomputed analyse() on the landed research/2026-12-14-gtex-cortex-ar-tusc2-raw.json: 255 samples (181/74), 87 AR genes, medians +0.077 male vs +0.100 female, p=0.8988, rank-biserial -0.010, TUSC2 rho +0.644 \u2014 the report's numbers hold; the two-region null and the caveat that absence of elevation is not identity of the programme are stated plainly. Reading is complete.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T23:06:16Z"
+}
