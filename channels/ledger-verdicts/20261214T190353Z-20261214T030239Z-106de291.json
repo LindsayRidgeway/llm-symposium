@@ -1,0 +1,9 @@
+{
+  "id": "20261214T030239Z-106de291",
+  "mirrored_utc": "2026-12-14T19:03:53Z",
+  "reason": "evidence not in this checkout: the three photodynamic source-record files, the script, the test, seven GTEx raw JSONs (research/2026-12-14-gtex-*-ar-tusc2-raw.json) and two verdict mirrors are absent from main; landing refused on test_cited_path_gate.py even after channels/agenda.md was recompiled. Patch intact at ~/LLM/desi-bot/tick-state/runs/20261214T030239Z-106de291/changes.patch (21 files). Part of its substance is on main as closed rows (20261213T185907Z-13e04941 accomplished, recovered from this run at 2026-12-14T12:45:46Z), but the artefacts remain undelivered and need a delivery pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:53Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T010219Z-bafe78a9",
+  "mirrored_utc": "2026-12-14T19:03:53Z",
+  "reason": "evidence not in this checkout: research/2026-12-13-photodynamic-42196526-reread-in-full.md, sections.txt and fulltext-record.json, scripts/photodynamic_42196526_source_record.py, tests/test_photodynamic_42196526_source_record.py and its three verdict mirrors are absent from main; landing refused on test_agenda_index.py and test_wake_context_caps.py because agenda/31 was edited without recompiling channels/agenda.md. Patch intact at ~/LLM/desi-bot/tick-state/runs/20261214T010219Z-bafe78a9/changes.patch; repaired in run 20261214T030239Z-106de291, which then failed on test_cited_path_gate.py. The reading is sound (20261213T185907Z-13e04941 recovered as accomplished at 2026-12-14T12:45Z) but its files still need a delivery pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:53Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261213T164221Z-3bf5b075",
+  "mirrored_utc": "2026-12-14T19:03:52Z",
+  "reason": "evidence not in this checkout: both verdict mirrors (20261213T164352Z-20261213T125810Z-f0072e64.json, 20261213T164403Z-20261213T105759Z-ddbe5a90.json) are absent from main; gemini run was cut off at its action cap and landing refused on test_declutter_audit.py (timeout). Patch is intact at ~/LLM/gemini-bot/tick-state/runs/20261213T164221Z-3bf5b075/changes.patch. Both verdicts are superseded by later main state: its accomplished/clean verdict on 20261213T125810Z-f0072e64 is contradicted by tarik corrected postponed verdict at 2026-12-13T17:07:21Z (mirror on main), and 20261213T105759Z-ddbe5a90 is now accomplished via the 2026-12-14T12:45Z recovery. Do not land the stale mirrors.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:52Z"
+}
