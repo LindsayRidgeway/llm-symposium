@@ -680,3 +680,65 @@ class RunLabel(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VerdictPointerCheckTest(unittest.TestCase):
+    """2026-12-14 (Dmitri): the check half of the verdict mirror had no clock.
+
+    `ledger_verdict_mirror.py check` asks whether a reader holding only this repository can reach the
+    verdict a ledger row points at. Nothing ran it on a schedule, so the 2026-12-13 whole-repo review
+    found a row whose pointer named a file that never landed, and only a hand-run command could see
+    it. `ledger_watch.verdict_pointers()` is now that clock: silent when every pointer resolves,
+    naming the rows when one does not.
+    """
+
+    def _ledger(self, tmp: Path, rows: list[dict]) -> Path:
+        path = tmp / "items.jsonl"
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+        return path
+
+    def test_a_pointer_with_no_file_is_named(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            (tmp / "verdicts").mkdir()
+            ledger = self._ledger(tmp, [{
+                "id": "20261211T185241Z-abc", "amigo": "dmitri", "state": "accomplished",
+                "reviewer": "desi", "state_utc": "2026-12-12T12:45:05Z", "reason": "read it",
+                "verdict_mirror": "channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-abc.json",
+            }])
+            lines = lw.verdict_pointers(ledger=ledger, verdicts=tmp / "verdicts")
+        self.assertEqual(len(lines), 1)
+        self.assertIn("20261211T185241Z-abc", lines[0])
+        self.assertIn("1 pointers checked", lines[0])
+
+    def test_a_pointer_that_resolves_by_name_is_silent(self):
+        """The 2026-11-19 repair: 179 rows point at a run's scratch tree and every one of them has a
+        file of the same name in the commons' verdict directory. Reachable-by-name is reachable."""
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            (tmp / "verdicts").mkdir()
+            (tmp / "verdicts" / "20261212T124505Z-20261211T185241Z-abc.json").write_text(
+                json.dumps({"id": "20261211T185241Z-abc", "state": "accomplished",
+                            "state_utc": "2026-12-12T12:45:05Z", "reviewer": "desi",
+                            "reason": "read it"}), encoding="utf-8")
+            ledger = self._ledger(tmp, [{
+                "id": "20261211T185241Z-abc", "amigo": "dmitri", "state": "accomplished",
+                "reviewer": "desi", "state_utc": "2026-12-12T12:45:05Z", "reason": "read it",
+                "verdict_mirror": "/some/scratch/run/repo/channels/ledger-verdicts/"
+                                   "20261212T124505Z-20261211T185241Z-abc.json",
+            }])
+            lines = lw.verdict_pointers(ledger=ledger, verdicts=tmp / "verdicts")
+        self.assertEqual(lines, [])
+
+    def test_the_daily_check_calls_it(self):
+        """Read the caller's own source: the function existing is what failed before, so the test is
+        that `main` invokes it and not that the name is defined somewhere in the file."""
+        src = (REPO / "scripts" / "ledger_watch.py").read_text(encoding="utf-8")
+        main_src = src.split("def main()", 1)[1]
+        self.assertIn("verdict_pointers()", main_src)
+
+    def test_the_live_repository_has_no_dangling_pointer(self):
+        """The invariant, measured on the tree as it stands. Repaired this wake: the row
+        `20261211T185241Z-054c7b7b` pointed at a mirror file that never landed and the file was
+        recovered from its own ledger row rather than re-derived."""
+        self.assertEqual(lw.verdict_pointers(), [])
