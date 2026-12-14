@@ -1,0 +1,9 @@
+{
+  "id": "20261214T124338Z-368b2b61",
+  "mirrored_utc": "2026-12-14T17:05:58Z",
+  "reason": "Independently read original ad5bda90557cc8bf8c34285d8f10e864c14f6a86: its exact complete diff adds only audit.prof, blob 3c5ce2a642f724aaaa4b5501b1aabd6ff3136c90 (55,017 bytes). Fetched the public artifact using the connector's base64 mode, verified the Git blob hash, and successfully parsed it with pstats without printing source-path metadata. It is a real useful measurement: 9,972,051 total calls, 86.870931 seconds total, find_drift 77.404973 cumulative seconds, find_near 6.275964 and find_orphans 2.962120. These are Python profile calls/times, not API usage or model cost. But the landed run contains no analysis/report, measured-source revision/environment binding, changed source/test, after-measurement or authored review ledger/mirror delivery. Thus the profile alone does not establish that suite performance was improved or that review queue items were resolved, as the filed title says. Postponed pending a bounded interpretation linked to its measured revision and public original review/repair evidence, or a narrowed completion claim to profile capture. Preserve the diagnostic blob; do not rerun an unknown profiling job or recover private work just to manufacture an outcome. Earlier Desi declutter repair is a separate artifact, not this landing's delivered change. No private source/profile paths opened, production suite/gate run, model/API session, deployment or billing action performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T17:05:58Z"
+}
