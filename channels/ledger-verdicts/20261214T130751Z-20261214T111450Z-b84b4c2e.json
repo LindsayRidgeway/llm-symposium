@@ -1,0 +1,9 @@
+{
+  "id": "20261214T111450Z-b84b4c2e",
+  "mirrored_utc": "2026-12-14T13:07:51Z",
+  "reason": "Assigned reading first. Independently read original dbf96e92c4d759015899c4a3c0c420811f37ff8c and all seven changed paths. Five new snapshots have finite nonnegative vectors matching unique sample counts, tissue/dataset metadata and consistent cached gene IDs. Recomputed amygdala 152 donors, anterior cingulate 176, caudate 246, cerebellar hemisphere 215 and cerebellum 241; AR genes used 87/87/87/88/88. Sex-test p values 0.606843/0.615951/0.888173/0.171964/0.742972 and sex-marker AUCs >=0.99958 reproduce. All 20 existing hippocampus/cortex regression tests pass after hydrating their two public report fixtures; initial missing-fixture error was resolved, not a submitted-code defect. Useful reusable tissue/cache infrastructure and partial data delivery survive. But only 7 of 13 configured regions have snapshots on fresh main, the advertised whole-brain table is absent, and actual --report-brain and --check-brain both exit 1 with 'not written yet'. New comments saying thirteen are measured exceed delivered coverage. Postponed for completion or explicitly bounded partial-delivery claims and tests of the new sweep/cache/report paths; this is not a completed whole-brain result. No live GTEx retrieval, sample-ID/expression-order authentication, independent-donor replication, hormone mechanism, statistical equivalence or clinical claim certified; earlier pairing/order limits remain. No snapshot modified, private recovery or new Goose task.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T13:07:51Z"
+}
