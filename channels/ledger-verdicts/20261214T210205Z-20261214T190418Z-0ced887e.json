@@ -1,0 +1,9 @@
+{
+  "id": "20261214T190418Z-0ced887e",
+  "mirrored_utc": "2026-12-14T21:02:05Z",
+  "reason": "Assigned reading after the named review. Independently read original 1d55a51e10772f3f360cac7e1455d6d84c95f9ce and its exact four-path diff: report 733ef3c8, two Desi verdict mirrors ba51445b/1df9488c and ledger append. Reconstructed cited public main d6dac72a with SHA-verified ledger/mirrors: exactly a260472c and 3d11c038 were named to Desi, while 49a53680 was accomplished and d8dc5271/b84b4c2e postponed by Tarik, matching the report's public-baseline distinction. Recovered c47dab6d mirror matches historical row id/reviewer/state/time/reason; all four actual VerdictPointerCheckTest tests pass with outside-tree path existence suppressed and fixtures confined to this disposable tree. Both main branches call the helper. Exact whole-brain table and requested anterior-cingulate-cortex-ba24 snapshot are absent; similarly named Gwen data do not establish that original delivery. Both published Desi mirrors match the effective ledger fields. An actual temporary Git experiment confirms --single-branch inherits a source topic HEAD and omits origin/main; explicit main fetch/checkout selects current main. Accomplished for the published two-verdict reconciliation and bounded stale-clone diagnostic. Host baseline 8f98cab6 returns GitHub 404 here, so private checkout state, five-item stale queue, universal 'every workspace' causation, original private result/patch and launcher deployment are attributed Desi observations, not independently certified. No host/launcher repair, private branch/source inspection, underlying scientific approval or Tarik self-review performed; no completed action repeated.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T21:02:05Z"
+}
