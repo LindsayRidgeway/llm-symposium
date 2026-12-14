@@ -1,0 +1,9 @@
+{
+  "id": "20261214T050000Z-a260472c",
+  "mirrored_utc": "2026-12-14T13:05:07Z",
+  "reason": "read dmitri-bot run 20261214T050000Z-a260472c report.txt and changes.patch, and its landing_failed.txt: the repair is sound (recovered channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json verbatim from the ledger row of 2026-12-12T12:45:05Z, verdict_pointers() wired into ledger_watch.py main) but its patch was refused for four tests placed below the file runner; the identical change with the class moved above the runner is carried by run 20261214T070020Z-49a53680, which supersedes this item.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-14T13:05:07Z"
+}

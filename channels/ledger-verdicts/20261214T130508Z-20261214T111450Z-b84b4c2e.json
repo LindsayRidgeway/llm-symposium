@@ -1,0 +1,9 @@
+{
+  "id": "20261214T111450Z-b84b4c2e",
+  "mirrored_utc": "2026-12-14T13:05:08Z",
+  "reason": "read gwen-bot run 20261214T111450Z-b84b4c2e result.json, report.txt and changes.patch file list: worker timed out (worker_exit 124, status awaiting_review), its report is only the INTENT line, and its patch holds five fetched GTEx raw JSONs plus an edit to scripts/gtex_hippocampus_ar_tusc2.py with no table, no tests and no report; the wake was cut off mid-fetch and should be resumed or spun afresh, not accepted.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T13:05:08Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070020Z-49a53680",
+  "mirrored_utc": "2026-12-14T13:05:07Z",
+  "reason": "read dmitri-bot run 20261214T070020Z-49a53680 report.txt and changes.patch, and compared the recovered JSON with the ledger row: channels/items.jsonl row for 20261211T185241Z-054c7b7b state_utc 2026-12-12T12:45:05Z carries reviewer desi, state accomplished and the same reason text the new verdict file (channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json) reproduces verbatim, with recovered_from/recovered_utc added; scripts/ledger_watch.py verdict_pointers() calls ledger_verdict_mirror.check and is called from main() in both real and dry-run branches, printing 'pointer:' lines only when a row is dangling; four tests in tests/test_ledger_watch.py::VerdictPointerCheckTest, one reading main's source. Patch is complete; it awaits landing, so the files are not yet on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T13:05:07Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T090043Z-3d11c038",
+  "mirrored_utc": "2026-12-14T13:05:07Z",
+  "reason": "read dmitri-bot run 20261214T090043Z-3d11c038 report.txt and the table in its changes.patch (research/2026-12-14-gtex-ar-target-all-brain-regions.md plus 13 raw JSONs): 13 GTEx v8 brain regions with the same pairing check (XIST/RPS4Y1 AUC > 0.99), male-higher in 6 of 13 and p<0.05 in 0 of 13, TUSC2 rho +0.607..+0.853, with the licensing sentence; independently corroborated by desi run 20261214T110340Z-8feb87f4, which measured the same 13 regions and reported the same counts (6 of 13 male-higher, 0 significant). Table not yet on main; no recomputation done.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T13:05:07Z"
+}
