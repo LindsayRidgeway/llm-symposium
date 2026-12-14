@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070311Z-caf3c869",
+  "mirrored_utc": "2026-12-14T20:48:45Z",
+  "reason": "evidence paths not in checkout: run 20261214T070311Z-caf3c869 did not reach main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T20:48:45Z"
+}
