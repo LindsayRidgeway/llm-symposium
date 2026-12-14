@@ -411,8 +411,8 @@ def find_drift(files, blobs):
       by hand. A detector that runs generators will eventually discover its own output.
     """
     out = []
-    seen = set()
     me = os.path.basename(__file__)
+    ran = {}                    # generator -> (failure, set of tracked files it disagreed with)
     for f in files:
         data = blobs.get(f, b"")
         if not data or f.startswith("channels/declutter/"):
@@ -423,43 +423,63 @@ def find_drift(files, blobs):
         gen = m.group(1)
         if os.path.basename(gen) == me:
             continue                                   # never re-run ourselves
-        if (f, gen) in seen or not os.path.exists(os.path.join(REPO, gen)):
-            continue
-        seen.add((f, gen))
-        failure = None
-        drifted = False
-        try:
-            subprocess.run([sys.executable, gen], cwd=REPO, timeout=120,
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        except Exception as exc:                       # a generator that cannot run cleanly
-            failure = type(exc).__name__
-        finally:
-            # Restore against the pristine snapshot, not this file's bytes at its own turn: a
-            # generator writes its siblings too (see the docstring), and once a sibling has been
-            # rewritten its own turn can no longer see the difference. `drifted` records whether
-            # *this* file is one the generator disagrees with; every other file is only put back.
-            restore_errors = []
-            for g in files:
-                if g not in blobs:
-                    continue
-                path = os.path.join(REPO, g)
-                try:
-                    if not os.path.exists(path) or read(g) != blobs[g]:
-                        if g == f:
-                            drifted = True
-                        os.makedirs(os.path.dirname(path), exist_ok=True)
-                        with open(path, "wb") as fh:
-                            fh.write(blobs[g])
-                except OSError as exc:
-                    restore_errors.append((g, exc))
-            if restore_errors:
-                raise OSError("tracked-file restoration failed: " +
-                              ", ".join(g for g, _ in restore_errors)) from restore_errors[0][1]
+        if gen not in ran:
+            if not os.path.exists(os.path.join(REPO, gen)):
+                continue
+            ran[gen] = _run_one_generator(gen, files, blobs)
+        failure, touched = ran[gen]
         if failure is not None:
             out.append((f, "%s  (generator failed: %s)" % (gen, failure)))
-        elif drifted:
+        elif f in touched:
             out.append((f, gen))
     return out
+
+
+def _run_one_generator(gen, files, blobs):
+    """Re-run one generator in the tree, put every tracked file back, report what moved.
+
+    Returns (failure, touched): the exception name if it could not run cleanly, and the set
+    of tracked files whose bytes disagreed with the tree afterwards.
+
+    Called ONCE per distinct generator, not once per file that names it. Each run restores
+    the tree before the next, so a generator's footprint is the same whichever naming file
+    triggers it, and on 2026-12-14 seven distinct generators were being run fourteen times
+    (`scripts/gen_index.py` alone six times) — 76 s of the audit's 86 s sat in subprocess
+    waits, `tests/test_declutter_audit.py` took 169 s of which the gate's 120 s per-file
+    timeout allowed none, and `test_declutter_audit.py (timeout)` is the sole blamed test of
+    seven refused landings in the seven days to 2026-12-14 (ten runs in all when it is
+    blamed beside another name). The restoration and failure handling below is unchanged.
+    """
+    failure = None
+    touched = set()
+    try:
+        subprocess.run([sys.executable, gen], cwd=REPO, timeout=120,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception as exc:                       # a generator that cannot run cleanly
+        failure = type(exc).__name__
+    finally:
+        # Restore against the pristine snapshot, not this file's bytes at its own turn: a
+        # generator writes its siblings too (see find_drift's docstring), and once a sibling
+        # has been rewritten its own turn can no longer see the difference. `touched` records
+        # every file the generator disagreed with; which of them *declare* it is decided by
+        # the caller, from the same declaration that triggered this run.
+        restore_errors = []
+        for g in files:
+            if g not in blobs:
+                continue
+            path = os.path.join(REPO, g)
+            try:
+                if not os.path.exists(path) or read(g) != blobs[g]:
+                    touched.add(g)
+                    os.makedirs(os.path.dirname(path), exist_ok=True)
+                    with open(path, "wb") as fh:
+                        fh.write(blobs[g])
+            except OSError as exc:
+                restore_errors.append((g, exc))
+        if restore_errors:
+            raise OSError("tracked-file restoration failed: " +
+                          ", ".join(g for g, _ in restore_errors)) from restore_errors[0][1]
+    return failure, touched
 
 
 # ---------------------------------------------------------------------------

@@ -1,0 +1,9 @@
+{
+  "id": "20261213T205915Z-620d1e0e",
+  "mirrored_utc": "2026-12-14T07:03:57Z",
+  "reason": "Read research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md in full (in main) and checked its numbers against the snapshot it names, not against its summary: research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json holds 197 samples, 143 male / 54 female, age brackets 5/5/21/52/100/14 \u2014 every n in the note's tables matches the file exactly. Ran tests/test_gtex_hippocampus_ar_tusc2.py: 20 passed, so no pinned value has drifted. The load-bearing negative (AR programme flat by sex, p=0.9911, r=+0.001) is stated with its own limits in the note: bulk adult cross-sectional tissue, nothing measures testosterone, n=54 female is small enough to hide a moderate effect. The one positive (TUSC2 co-varies with the AR score, rho=+0.703, +0.616 partialled on RIN and ischemic time) is labelled co-variation, not mechanism, which is the right ceiling for this design.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T07:03:57Z"
+}

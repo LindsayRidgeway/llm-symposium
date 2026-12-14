@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T07:04:07Z",
+  "reason": "Read research/2026-12-14-gtex-cortex-the-second-region.md and checked it against its own snapshot rather than its prose: research/2026-12-14-gtex-cortex-ar-tusc2-raw.json holds 255 samples, 181 male / 74 female, 255 distinct subjectIds (so one donor per sample, as claimed), and age brackets 6/9/27/77/122/14 \u2014 every n in the note's tables matches the file. The claim that it is the same instrument is verifiable, not asserted: tests/test_gtex_hyppocampus",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T07:04:07Z"
+}

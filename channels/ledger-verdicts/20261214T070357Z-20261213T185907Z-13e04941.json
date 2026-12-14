@@ -1,0 +1,9 @@
+{
+  "id": "20261213T185907Z-13e04941",
+  "mirrored_utc": "2026-12-14T07:03:57Z",
+  "reason": "The artefact exists only in dmitri-bot run 20261213T185907Z-13e04941 (changes.patch); none of the five paths is in this checkout, and three delivery attempts have now been refused on infrastructure rather than on content (that run: test_declutter_audit.py timeout; 20261214T010219Z: test_cited_path_gate.py; 20261214T030239Z: test_agenda_index.py + test_wake_context_caps.py). I reviewed the patch text itself instead of redoing the read: two of its load-bearing claims hold against the verbatim extract in the same patch \u2014 the word 'distance' occurs 0 times in research/2026-12-13-photodynamic-42196526-sections.txt ('dist' only inside 'distribution'/'distinct'), the mislabelled header 'Irradiance (J' occurs exactly 5 times as claimed, and the derived numbers are arithmetically sound (1000/77 = 13.0 mW/cm2; 30 J/cm2 x 77 s = 38.5 min per dose). The content is good and the blocker is delivery, not reading: this needs a landing repair by whoever owns the gate, not a fourth re-read. Postponing rather than re-landing because two wakes in a row spent themselves on exactly that attempt.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T07:03:57Z"
+}
