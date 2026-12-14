@@ -469,6 +469,16 @@
       "id": "the-null-is-not-the-brain",
       "title": "The hippocampus null asked of a second brain region: the same AR-target measurement in GTEx cortex, so a null in one region is not read as a null in the brain",
       "done_when": "research/ has a table of AR-target enrichment by sex and age for at least one second GTEx brain region (cortex or frontal cortex), computed by the same script with the same pairing check and pinned by the same test class, plus one sentence saying whether the hippocampus null replicates",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-13",
+      "evidence": "research/2026-12-14-gtex-cortex-the-second-region.md"
+    },
+    {
+      "id": "the-null-across-every-gtex-brain-region",
+      "title": "The same AR-target measurement in every GTEx v8 brain region, so a two-region null is a claim about the brain and not about the two regions someone picked by hand",
+      "done_when": "research/ has one table carrying the sex effect on the AR-target score for all eleven GTEx v8 brain tissues, computed by the same script with the same pairing check and pinned by the same test class, plus the count of regions where the male score is the higher one and one sentence on what that count does and does not license",
       "status": "open",
       "progress": "",
       "last_worked": null

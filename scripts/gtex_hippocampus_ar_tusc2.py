@@ -39,9 +39,15 @@ Usage
   python3 scripts/gtex_hippocampus_ar_tusc2.py --report   # offline, writes the markdown
   python3 scripts/gtex_hippocampus_ar_tusc2.py --check    # offline, verify committed numbers
 
-Source: GTEx Portal API v2 (https://gtexportal.org/api/v2), dataset gtex_v8,
-tissueSiteDetailId Brain_Hippocampus.  Hallmark gene set: Enrichr
-MSigDB_Hallmark_2020, retrieved 2026-12-13.  TUSC2 Ensembl id ENSG00000114383.9.
+Two regions, one instrument (added 2026-12-14).  `--tissue Brain_Cortex` runs the same
+gene set, score, pairing check and statistics on GTEx cortex (255 samples), because a null
+in one small deep structure is not a null in the brain.  Its report ends in one sentence
+on whether the hippocampal null replicates: in cortex the sex difference is still flat
+(median +0.077 male vs +0.100 female, p = 0.8988, rank-biserial r = -0.010), so it does.
+
+Source: GTEx Portal API v2 (https://gtexportal.org/api/v2), dataset gtex_v8.
+tissueSiteDetailId Brain_Hippocampus (default) or Brain_Cortex.  Hallmark gene set:
+Enrichr MSigDB_Hallmark_2020, retrieved 2026-12-13.  TUSC2 Ensembl id ENSG00000114383.9.
 """
 
 from __future__ import annotations
@@ -58,13 +64,46 @@ import urllib.request
 
 API = "https://gtexportal.org/api/v2"
 DATASET = "gtex_v8"
-TISSUE = "Brain_Hippocampus"
-TISSUE_LABEL = "Brain - Hippocampus"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SNAPSHOT = os.path.join(ROOT, "research", "2026-12-14-gtex-hippocampus-ar-tusc2-raw.json")
-REPORT = os.path.join(
-    ROOT, "research", "2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md"
-)
+
+# Two tissues, one instrument.  The hippocampus is agenda item 28's own measurement (the
+# paper's "sex-differential hippocampal aging" step).  Cortex exists so that a null in one
+# small, deep structure is not read as a null in the brain: same gene set, same score, same
+# sex-barcode pairing check, same statistics, different samples.  Selected with --tissue.
+TISSUES = {
+    "Brain_Hippocampus": {
+        "label": "Brain - Hippocampus",
+        "slug": "hippocampus",
+        "snapshot": "research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json",
+        "report": "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md",
+    },
+    "Brain_Cortex": {
+        "label": "Brain - Cortex",
+        "slug": "cortex",
+        "snapshot": "research/2026-12-14-gtex-cortex-ar-tusc2-raw.json",
+        "report": "research/2026-12-14-gtex-cortex-the-second-region.md",
+    },
+}
+DEFAULT_TISSUE = "Brain_Hippocampus"
+
+TISSUE = DEFAULT_TISSUE
+TISSUE_LABEL = TISSUES[DEFAULT_TISSUE]["label"]
+SNAPSHOT = os.path.join(ROOT, TISSUES[DEFAULT_TISSUE]["snapshot"])
+REPORT = os.path.join(ROOT, TISSUES[DEFAULT_TISSUE]["report"])
+
+
+def configure(tissue=None):
+    """Point the module at one of TISSUES; every command reads these globals."""
+    global TISSUE, TISSUE_LABEL, SNAPSHOT, REPORT
+    tissue = tissue or DEFAULT_TISSUE
+    if tissue not in TISSUES:
+        raise SystemExit(f"unknown tissue {tissue!r}; known: {', '.join(TISSUES)}")
+    spec = TISSUES[tissue]
+    TISSUE = tissue
+    TISSUE_LABEL = spec["label"]
+    SNAPSHOT = os.path.join(ROOT, spec["snapshot"])
+    REPORT = os.path.join(ROOT, spec["report"])
+    return spec
 
 # MSigDB Hallmark "Androgen Response" (H), 100 genes, via Enrichr
 # https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=MSigDB_Hallmark_2020
@@ -656,15 +695,217 @@ def render(snapshot, res):
     return "\n".join(lines)
 
 
-def load():
-    with open(SNAPSHOT, encoding="utf-8") as fh:
+def render_second_region(snapshot, res, hippo_res=None):
+    """The second-region report: the same tables, and one verdict on replication.
+
+    Deliberately not a copy of the hippocampus prose.  The hippocampus document ends in
+    "what this means for agenda item 28"; this one's whole job is to say whether the
+    hippocampus null survives being asked of a second region, so the tables are the same
+    instrument and the conclusion is a comparison.
+    """
+    sp = res["sex_pairing"]
+    lines = []
+    lines.append(
+        f"# AR-target enrichment and TUSC2 in GTEx v8 {TISSUES[TISSUE]['slug']}, by sex and age"
+        " — the hippocampal null asked of a second region"
+    )
+    lines.append("")
+    lines.append(
+        f"GTEx v8, `{TISSUE_LABEL}` RNA-seq: **{res['n_samples']} samples from "
+        f"{res['n_subjects']} donors** ({res['n_male']} male, {res['n_female']} female). "
+        f"Snapshot: `{TISSUES[TISSUE]['snapshot']}`, retrieved {snapshot['retrieved_utc']}. "
+        "Computed by the same script and the same functions as the hippocampus table "
+        "(`scripts/gtex_hippocampus_ar_tusc2.py --fetch --tissue "
+        f"{TISSUE}` / `--report --tissue {TISSUE}`); values pinned by "
+        "`tests/test_gtex_hippocampus_ar_tusc2.py`."
+    )
+    lines.append("")
+    lines.append(
+        "AR-target score = per-sample mean z-score of log2(TPM+1) over the "
+        f"{res['ar_genes_used']} of 100 Hallmark *Androgen Response* genes that are "
+        "expressed in this tissue (median TPM >= 1). Z-scores are taken across all samples, "
+        f"so the score is in units of \"this region's standard deviations of the AR programme\"."
+    )
+    lines.append("")
+    lines.append("## Pairing check (the expression endpoint returns no sample ids)")
+    lines.append("")
+    lines.append(
+        "Same test as the hippocampus table: the TPM vector carries no sample ids, so the sex "
+        f"labels rest on the order it is paired in, and two sex barcodes test that order by AUC "
+        f"(the sexes here are {res['n_male']}:{res['n_female']}, so a median cut would mislabel "
+        "the majority class by construction)."
+    )
+    lines.append("")
+    if sp.get("XIST") is not None:
+        lines.append(
+            f"- **XIST** (chrX, inactive-X transcript) ranks above a random male sample in "
+            f"**{sp['XIST']:.4f}** of female-vs-male pairs"
+            + (f"; {sp['XIST_female_below_1tpm']} female-annotated samples carry < 1 TPM"
+               if sp.get("XIST_female_below_1tpm") is not None else "")
+        )
+    if sp.get("RPS4Y1") is not None:
+        lines.append(
+            f"- **RPS4Y1** (chrY) ranks above a random female sample in "
+            f"**{sp['RPS4Y1']:.4f}** of male-vs-female pairs"
+        )
+    ok_pair = all(sp.get(k, 0) > 0.99 for k in ("XIST", "RPS4Y1"))
+    lines.append("")
+    lines.append(
+        "Both are > 0.99, so the vector is in the sample-table's order and the sex labels hold."
+        if ok_pair else
+        "**The pairing check fails in this tissue.** No sex or age label in the tables below "
+        "can be trusted until the order is explained; the report refuses the conclusion."
+    )
+    lines.append("")
+    lines.append("## AR-target score by sex")
+    lines.append("")
+    lines.append("| sex | n | median score | mean score |")
+    lines.append("|---|---|---|---|")
+    for sx in ("male", "female"):
+        s = res["score_by_sex"][sx]
+        lines.append(f"| {sx} | {s['n']} | {s['median']:+.3f} | {s['mean']:+.3f} |")
+    st = res["sex_test"]
+    lines.append("")
+    lines.append(
+        f"Mann-Whitney U = {st['U']:.1f}, z = {st['z']:+.2f}, **p = {st['p']:.4f}** "
+        f"(two-sided, tie-corrected), rank-biserial r = {st['rank_biserial']:+.3f}."
+    )
+    lines.append("")
+    lines.append("## AR-target score by age bracket")
+    lines.append("")
+    lines.append("| age bracket | n | n male | median score | mean score |")
+    lines.append("|---|---|---|---|---|")
+    for br in AGE_ORDER:
+        if br not in res["by_age"]:
+            continue
+        a = res["by_age"][br]
+        lines.append(
+            f"| {br} | {a['n']} | {a['n_male']} | {a['median_score']:+.3f} | {a['mean_score']:+.3f} |"
+        )
+    tr = res["score_vs_age_spearman"]
+    lines.append("")
+    lines.append(
+        "Spearman rho of the score against age-bracket midpoint: "
+        + ", ".join(f"{k} **{v:+.3f}**" for k, v in tr.items())
+        + "."
+    )
+    t = res["tusc2"]
+    if t:
+        lines.append("")
+        lines.append("## TUSC2 itself")
+        lines.append("")
+        lines.append("| sex | n | median TPM | median log2(TPM+1) |")
+        lines.append("|---|---|---|---|")
+        for sx in ("male", "female"):
+            if sx in t["by_sex"]:
+                b = t["by_sex"][sx]
+                lines.append(f"| {sx} | {b['n']} | {b['median_tpm']:.2f} | {b['median_log2']:.3f} |")
+        if "sex_test" in t:
+            tt = t["sex_test"]
+            lines.append("")
+            lines.append(
+                f"TUSC2 male-vs-female Mann-Whitney: U = {tt['U']:.1f}, "
+                f"z = {tt['z']:+.2f}, **p = {tt['p']:.4f}**, "
+                f"rank-biserial r = {tt['rank_biserial']:+.3f}."
+            )
+        lines.append("")
+        lines.append("| age bracket | n | median TPM |")
+        lines.append("|---|---|---|")
+        for br in AGE_ORDER:
+            if br in t["by_age"]:
+                b = t["by_age"][br]
+                lines.append(f"| {br} | {b['n']} | {b['median_tpm']:.2f} |")
+        lines.append("")
+        parts = []
+        if "rho_with_ar_score" in t:
+            parts.append(f"all samples rho = **{t['rho_with_ar_score']:+.3f}**")
+        for sx in ("male", "female"):
+            if f"rho_with_ar_score_{sx}" in t:
+                parts.append(f"{sx} rho = {t[f'rho_with_ar_score_{sx}']:+.3f}")
+        if parts:
+            lines.append("TUSC2 vs AR-target score (Spearman): " + ", ".join(parts) + ".")
+        if "rho_with_ar_score_partial" in t:
+            lines.append(
+                f"Controlling for RIN and ischemic time (rank partial correlation), "
+                f"TUSC2 vs AR-target score: **{t['rho_with_ar_score_partial']:+.3f}**."
+            )
+        if "rho_with_age" in t:
+            parts = [f"all samples rho = {t['rho_with_age']:+.3f}"]
+            for sx in ("male", "female"):
+                if f"rho_with_age_{sx}" in t:
+                    parts.append(f"{sx} rho = {t[f'rho_with_age_{sx}']:+.3f}")
+            lines.append("TUSC2 vs age-bracket midpoint (Spearman): " + ", ".join(parts) + ".")
+    lines.append("")
+    lines.append("## Does the hippocampal null replicate?")
+    lines.append("")
+    s = res["score_by_sex"]
+    # Replication is defined before the numbers are looked at, and both halves must hold:
+    # (a) the sex test stays non-significant, and (b) the male score is not the higher one.
+    replicates = st["p"] > 0.05 and abs(st["rank_biserial"]) < 0.1 and s["male"]["median"] <= s["female"]["median"]
+    lines.append(
+        f"**{'Yes' if replicates else 'No'} — the sex difference in the AR-target score is "
+        f"{'still flat' if st['p'] > 0.05 else 'significant'} in this region** "
+        f"(median {s['male']['median']:+.3f} in males vs {s['female']['median']:+.3f} in females, "
+        f"p = {st['p']:.4f}, rank-biserial r = {st['rank_biserial']:+.3f}), so the hippocampus "
+        "result is not a property of one small deep structure"
+        + ("." if replicates else
+           ", and the male-androgen reading of the tissue is not closed by the hippocampus alone.")
+    )
+    if hippo_res:
+        hs, hst = hippo_res["score_by_sex"], hippo_res["sex_test"]
+        lines.append("")
+        lines.append(
+            f"Side by side, hippocampus vs this region — AR-target score, males vs females: "
+            f"**{hs['male']['median']:+.3f} vs {hs['female']['median']:+.3f}** "
+            f"(p = {hst['p']:.4f}, n = {hippo_res['n_samples']}) against "
+            f"**{s['male']['median']:+.3f} vs {s['female']['median']:+.3f}** "
+            f"(p = {st['p']:.4f}, n = {res['n_samples']})."
+        )
+        ht = hippo_res["tusc2"]
+        if t.get("rho_with_ar_score") is not None and ht.get("rho_with_ar_score") is not None:
+            lines.append(
+                f"TUSC2 tracks the AR programme in both places (rho {ht['rho_with_ar_score']:+.3f} "
+                f"hippocampus, {t['rho_with_ar_score']:+.3f} here), which is consistent with a "
+                "shared amplitude or cell-composition factor rather than with a region-specific "
+                "androgen mechanism — this design cannot separate the two."
+            )
+    lines.append("")
+    lines.append("## Limits")
+    lines.append("")
+    lines.append(
+        "Human, bulk, adult, cross-sectional; nothing here measures testosterone, so this is the "
+        "transcripts AR *would* transactivate and not androgen signalling. Cortex is one region "
+        "and not the brain, and it is dominated by a few cell types; a region-specific effect "
+        "could still sit in a structure neither table samples. The female group is the smaller "
+        "one in both regions, so a moderate sex difference could hide in either."
+    )
+    lines.append("")
+    if res["ar_genes_dropped"]:
+        lines.append(
+            f"Dropped as not expressed in this tissue (median TPM < 1) or unresolved: "
+            + ", ".join(res["ar_genes_dropped"])
+            + "."
+        )
+        lines.append("")
+    return "\n".join(lines)
+
+
+def load(path=None):
+    with open(path or SNAPSHOT, encoding="utf-8") as fh:
         return json.load(fh)
 
 
 def cmd_report():
     snapshot = load()
     res = analyse(snapshot)
-    text = render(snapshot, res)
+    if TISSUE == DEFAULT_TISSUE:
+        text = render(snapshot, res)
+    else:
+        hippo = None
+        hippo_path = os.path.join(ROOT, TISSUES[DEFAULT_TISSUE]["snapshot"])
+        if os.path.exists(hippo_path):
+            hippo = analyse(load(hippo_path))
+        text = render_second_region(snapshot, res, hippo)
     with open(REPORT, "w", encoding="utf-8") as fh:
         fh.write(text)
     print(text)
@@ -705,7 +946,14 @@ def main(argv=None):
     ap.add_argument("--fetch", action="store_true", help="download the snapshot (network)")
     ap.add_argument("--report", action="store_true", help="write the markdown from the snapshot")
     ap.add_argument("--check", action="store_true", help="verify the committed numbers")
+    ap.add_argument(
+        "--tissue",
+        default=DEFAULT_TISSUE,
+        choices=sorted(TISSUES),
+        help="which of TISSUES to fetch/report/check (default: the hippocampus, item 28's own)",
+    )
     args = ap.parse_args(argv)
+    configure(args.tissue)
     if not (args.fetch or args.report or args.check):
         ap.print_help()
         return 0

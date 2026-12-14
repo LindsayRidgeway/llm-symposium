@@ -130,6 +130,77 @@ class TestGtexHippocampusArTusc2(unittest.TestCase):
     def test_the_script_reproduces_the_committed_report(self):
         self.assertEqual(self.mod.cmd_check(), 0)
 
+    # -- the second region: the same instrument, a different tissue ------
+    # Agenda item 28's null was measured in one small deep structure.  These methods pin
+    # the same measurement in cortex, so that the sentence "the androgen programme is not
+    # higher in the male brain" is not resting on the hippocampus alone.
+    CORTEX_SNAPSHOT = ROOT / "research" / "2026-12-14-gtex-cortex-ar-tusc2-raw.json"
+    CORTEX_REPORT = ROOT / "research" / "2026-12-14-gtex-cortex-the-second-region.md"
+
+    def _cortex(self):
+        if not hasattr(self.__class__, "_cortex_res"):
+            snap = json.loads(self.CORTEX_SNAPSHOT.read_text(encoding="utf-8"))
+            self.__class__._cortex_res = (snap, self.mod.analyse(snap))
+        return self.__class__._cortex_res
+
+    def test_the_second_region_is_cortex_and_the_same_instrument(self):
+        snap, res = self._cortex()
+        self.assertEqual(snap["dataset"], "gtex_v8")
+        self.assertEqual(snap["tissueSiteDetailId"], "Brain_Cortex")
+        self.assertEqual(res["n_samples"], 255)
+        self.assertEqual(res["n_male"], 181)
+        self.assertEqual(res["n_female"], 74)
+        # the same gene set, and the same rule for dropping what the tissue does not transcribe
+        self.assertEqual(res["ar_genes_used"], 87)
+        for gene in ("KLK3", "TMPRSS2"):
+            self.assertIn(gene, res["ar_genes_dropped"])
+        self.assertEqual(len(snap["genes"]), 101)
+        self.assertEqual(snap["gencode"]["TUSC2"], "ENSG00000114383.9")
+        self.assertEqual(sorted(snap["unresolved"]), ["GUCY1A1", "H1-0"])
+
+    def test_every_cortex_gene_vector_is_one_value_per_cortex_sample(self):
+        snap, _ = self._cortex()
+        n = len(snap["samples"])
+        for symbol, values in snap["genes"].items():
+            self.assertEqual(len(values), n, f"{symbol} has a vector of the wrong length")
+
+    def test_the_sex_barcodes_confirm_the_cortex_sample_order(self):
+        _, res = self._cortex()
+        pairing = res["sex_pairing"]
+        self.assertGreater(pairing["XIST"], 0.99, "XIST no longer separates the sexes in cortex: "
+                                                 "the TPM vector is probably unpaired")
+        self.assertGreater(pairing["RPS4Y1"], 0.99, "RPS4Y1 no longer separates the sexes in cortex")
+
+    def test_the_hippocampal_null_replicates_in_cortex(self):
+        _, res = self._cortex()
+        st = res["sex_test"]
+        self.assertAlmostEqual(st["p"], 0.8988, places=3)
+        self.assertGreater(st["p"], 0.5, "the AR-target score is no longer sex-neutral in cortex")
+        self.assertLess(abs(st["rank_biserial"]), 0.1)
+        # and, the half a p-value can hide: males must not carry the higher score
+        self.assertLessEqual(res["score_by_sex"]["male"]["median"],
+                             res["score_by_sex"]["female"]["median"])
+
+    def test_tusc2_covaries_with_the_ar_programme_in_cortex_too(self):
+        _, res = self._cortex()
+        t = res["tusc2"]
+        self.assertAlmostEqual(t["rho_with_ar_score"], 0.644, places=3)
+        self.assertAlmostEqual(t["rho_with_ar_score_partial"], 0.512, places=3)
+        self.assertGreater(t["rho_with_ar_score_partial"], 0.4)
+
+    def test_the_cortex_report_carries_its_numbers_and_its_verdict(self):
+        text = self.CORTEX_REPORT.read_text(encoding="utf-8")
+        for frag in ("255 samples from 255 donors", "p = 0.8988", "+0.077", "+0.100",
+                     "87 of 100", "**+0.644**", "+0.512", "Yes —"):
+            self.assertIn(frag, text, f"the cortex report no longer states {frag!r}")
+        self.assertIn("not the brain", text)
+
+    def test_the_script_reproduces_the_committed_cortex_report(self):
+        self.mod.configure("Brain_Cortex")
+        self.addCleanup(self.mod.configure, None)
+        self.assertEqual(self.mod.cmd_check(), 0)
+
+
 
 if __name__ == "__main__":
     unittest.main()
