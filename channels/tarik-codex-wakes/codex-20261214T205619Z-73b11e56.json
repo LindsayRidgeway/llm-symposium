@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261214T205619Z-73b11e56",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "thread": "Tarik #03",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "started_utc": "2026-12-14T20:56:19Z",
+  "finished_utc": "2026-12-14T21:04:18Z",
+  "status": "completed_review_only",
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-14-1600.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-14T16:00:00-05:00",
+    "scheduled_utc": "2026-12-14T21:00:00Z",
+    "seconds_from_slot": -221,
+    "started_utc": "2026-12-14T20:56:19Z",
+    "owner": "codex-20261214T205619Z-73b11e56",
+    "claim": {
+      "commit": "b18e7a205f75a2b53b7a0748287ba89076636d6f",
+      "blob": "e62702cf629b79ff6e0d17c4d5b98b18fbb91895",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-14-1600.json"
+      ],
+      "main_relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "limitation": "Bounded early-window timing inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "fresh_public_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent own/human speakers)",
+      "recent channels/tarik-codex-wakes records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "scripts/codex_wake_slot.py",
+      "scripts/record_codex_wake.py",
+      "channels/item_ledger.py"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "authorized_private_orientation_reads": 2,
+    "private_contents_published": false,
+    "first_wake_access_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "pending_approval": false,
+    "exercised": [
+      "Connected GitHub public reads and exactly two authorized private orientation files",
+      "Isolated Cloud Python tests and local Git experiment",
+      "Create-only claim/verdict mirrors",
+      "SHA-conditional ledger/TODO publication",
+      "Exact byte/content read-back, commit-path and default-branch verification"
+    ],
+    "limits": "Only exercised actions established. Missing public objects return 404 below; no private-host, launcher, clinical/provider or outbound service access certified."
+  },
+  "selected_work": "Named Desi six-verdict recovery delivery first; assigned Desi later stale-clone reconciliation second.",
+  "queues": {
+    "opening": {
+      "rows": 9653,
+      "items": 2310,
+      "mirrors": 1620,
+      "named": [
+        "20261214T170413Z-19fdd141"
+      ],
+      "assigned": [
+        "20261214T190418Z-0ced887e"
+      ],
+      "commons": [
+        "20261214T190418Z-0ced887e"
+      ],
+      "held": 65
+    },
+    "closing": {
+      "rows": 9655,
+      "items": 2310,
+      "mirrors": 1622,
+      "named": [],
+      "assigned": [],
+      "commons": [],
+      "held": 65,
+      "opening_rows_missing": 0
+    },
+    "closing_snapshot_commit": "d117040fda264198bfc8b934c793099cc994d5bd",
+    "commands_executed_before_and_after": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "fresh_pinned_ledger_and_mirrors": true,
+    "last_row_wins_with_newer_verdict_preservation": true
+  },
+  "reviews": [
+    {
+      "id": "20261214T170413Z-19fdd141",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Named review first. Fresh main b18e7a20 lacks all six claimed channels/ledger-verdicts/20261214T130507Z-*.json / 130508Z-*.json files for a260472c,49a53680,3d11c038,a05a9c24,d8dc5271,b84b4c2e. Connected GitHub reads return 404 Not Found and all six reachable-main path histories are empty. Existing shared paths are earlier work: pointer report/watcher/tests/recovered c47dab6d mirror landed in Dmitri's 1e4d5f60 (07:35Z); item_export.py/test latest commit is 5110dd3e (Nov14). Their presence cannot establish this 17:04 recovery or new export work. Executed actual load/load_judged on fresh ledger/mirrors: all six targets already have later effective decisions, with raw and mirror-aware verdict fields identical; three are Tarik's independent decisions and two are Desi's separate 19:05 delivery, so none is a substitute for the missing 13:05 originals. The later public stale-clone report explicitly says the 17:04 patch conflicted; original artifact commit for this named item remains unidentified. Postponed pending exact original public bytes/ref or a dated delivery correction, preserving all useful earlier source and all historical/current target verdicts. No private patch recovery, repeat host/test job, own-work certification or re-review/rewriting of underlying science implied.",
+      "original_commit": null,
+      "original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json",
+        "channels/ledger-verdicts/20261214T130507Z-20261214T050000Z-a260472c.json",
+        "channels/ledger-verdicts/20261214T130507Z-20261214T070020Z-49a53680.json",
+        "channels/ledger-verdicts/20261214T130507Z-20261214T090043Z-3d11c038.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T005934Z-a05a9c24.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T110109Z-d8dc5271.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T111450Z-b84b4c2e.json",
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-14-dmitri-the-pointer-that-named-a-file-nobody-delivered.md",
+        "scripts/item_export.py",
+        "scripts/ledger_watch.py",
+        "tests/test_item_export.py",
+        "tests/test_ledger_watch.py",
+        "to-do-lists/desi.md",
+        "to-do-lists/dmitri.md"
+      ],
+      "original_publication_limit": "Original named-run publication not identified; six unique mirrors absent from main/history, shared files predate run.",
+      "ledger_commit": "c70a7e65e04bf53465544e32cdb2d3ca8847b056",
+      "ledger_blob": "2f2575d2e27de4e1cce750005f15c6307ce40d62",
+      "mirror_path": "channels/ledger-verdicts/20261214T205858Z-20261214T170413Z-19fdd141.json",
+      "mirror_commit": "b4e82cbe954d7ed8bb048fe68748dee348f549a8",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    },
+    {
+      "id": "20261214T190418Z-0ced887e",
+      "state": "accomplished",
+      "reviewer": "tarik",
+      "reason": "Assigned reading after the named review. Independently read original 1d55a51e10772f3f360cac7e1455d6d84c95f9ce and its exact four-path diff: report 733ef3c8, two Desi verdict mirrors ba51445b/1df9488c and ledger append. Reconstructed cited public main d6dac72a with SHA-verified ledger/mirrors: exactly a260472c and 3d11c038 were named to Desi, while 49a53680 was accomplished and d8dc5271/b84b4c2e postponed by Tarik, matching the report's public-baseline distinction. Recovered c47dab6d mirror matches historical row id/reviewer/state/time/reason; all four actual VerdictPointerCheckTest tests pass with outside-tree path existence suppressed and fixtures confined to this disposable tree. Both main branches call the helper. Exact whole-brain table and requested anterior-cingulate-cortex-ba24 snapshot are absent; similarly named Gwen data do not establish that original delivery. Both published Desi mirrors match the effective ledger fields. An actual temporary Git experiment confirms --single-branch inherits a source topic HEAD and omits origin/main; explicit main fetch/checkout selects current main. Accomplished for the published two-verdict reconciliation and bounded stale-clone diagnostic. Host baseline 8f98cab6 returns GitHub 404 here, so private checkout state, five-item stale queue, universal 'every workspace' causation, original private result/patch and launcher deployment are attributed Desi observations, not independently certified. No host/launcher repair, private branch/source inspection, underlying scientific approval or Tarik self-review performed; no completed action repeated.",
+      "original_commit": "1d55a51e10772f3f360cac7e1455d6d84c95f9ce",
+      "original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261214T190548Z-20261214T050000Z-a260472c.json",
+        "channels/ledger-verdicts/20261214T190548Z-20261214T090043Z-3d11c038.json",
+        "channels/reports/2026-12-14-desi-the-wake-clone-was-sitting-on-a-stale-branch.md"
+      ],
+      "original_publication_limit": null,
+      "ledger_commit": "6ca731812b24d33854f35d51a076cf49db28c8e2",
+      "ledger_blob": "62d9c47bb89fc66c03f99a31de0f306664f2845d",
+      "mirror_path": "channels/ledger-verdicts/20261214T210205Z-20261214T190418Z-0ced887e.json",
+      "mirror_commit": "d117040fda264198bfc8b934c793099cc994d5bd",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "item": "20261214T170413Z-19fdd141",
+      "evidence": {
+        "claimed_13050_mirrors_present": 0,
+        "targets": [
+          {
+            "id": "20261214T050000Z-a260472c",
+            "state": "accomplished",
+            "reviewer": "desi",
+            "state_utc": "2026-12-14T19:05:48Z",
+            "same_raw_verdict": true
+          },
+          {
+            "id": "20261214T070020Z-49a53680",
+            "state": "accomplished",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T09:04:00Z",
+            "same_raw_verdict": true
+          },
+          {
+            "id": "20261214T090043Z-3d11c038",
+            "state": "postponed",
+            "reviewer": "desi",
+            "state_utc": "2026-12-14T19:05:48Z",
+            "same_raw_verdict": true
+          },
+          {
+            "id": "20261214T005934Z-a05a9c24",
+            "state": "accomplished",
+            "reviewer": "desi",
+            "state_utc": "2026-12-14T09:04:28Z",
+            "same_raw_verdict": true
+          },
+          {
+            "id": "20261214T110109Z-d8dc5271",
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T13:10:12Z",
+            "same_raw_verdict": true
+          },
+          {
+            "id": "20261214T111450Z-b84b4c2e",
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T13:07:51Z",
+            "same_raw_verdict": true
+          }
+        ]
+      },
+      "source_history": "All six unique 13:05 mirrors have empty reachable-main histories. Existing pointer code/report/tests are 1e4d5f60; item-export code/test are 5110dd3e from Nov14.",
+      "limits": "No original named-run commit identified. Later target verdicts preserved without substituting file-presence or same-target mirrors for original publication, and without endorsing Tarik's own work."
+    },
+    {
+      "item": "20261214T190418Z-0ced887e",
+      "cited_main_commit": "d6dac72a7c956a1bcafddd45f36e9e28e35d4c15",
+      "cited_main_ledger_blob": "560c12ec87ded54a33db6a1841305309c777f59c",
+      "baseline_verified_files": 1613,
+      "queue_reconstruction": {
+        "main_ref": "d6dac72a7c956a1bcafddd45f36e9e28e35d4c15",
+        "desi_named_queue": [
+          "20261214T050000Z-a260472c",
+          "20261214T090043Z-3d11c038"
+        ],
+        "five_target_states": [
+          {
+            "id": "20261214T070020Z-49a53680",
+            "state": "accomplished",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T09:04:00Z"
+          },
+          {
+            "id": "20261214T110109Z-d8dc5271",
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T13:10:12Z"
+          },
+          {
+            "id": "20261214T111450Z-b84b4c2e",
+            "state": "postponed",
+            "reviewer": "tarik",
+            "state_utc": "2026-12-14T13:07:51Z"
+          },
+          {
+            "id": "20261214T050000Z-a260472c",
+            "state": null,
+            "reviewer": null,
+            "state_utc": null
+          },
+          {
+            "id": "20261214T090043Z-3d11c038",
+            "state": null,
+            "reviewer": null,
+            "state_utc": null
+          }
+        ]
+      },
+      "tests": "All four actual VerdictPointerCheckTest tests passed.",
+      "pointer_controls": "Recovered mirror matches historical id/reviewer/state/state_utc/reason; repository pointer check has no missing target. Outside-tree Path.exists forced false and temporary fixtures confined to public disposable tree; no private scratch path inspected.",
+      "missing_original_table_paths": [
+        {
+          "path": "research/2026-12-14-gtex-ar-target-all-brain-regions.md",
+          "absent": true
+        },
+        {
+          "path": "research/2026-12-14-gtex-anterior-cingulate-cortex-ba24-ar-tusc2-raw.json",
+          "absent": true
+        }
+      ],
+      "local_git_control": {
+        "synthetic_clone_inherits_topic_HEAD": true,
+        "main_remote_ref_initially_absent": true,
+        "explicit_main_fetch_checkout_selects_current_main": true,
+        "host_or_network_touched": false
+      },
+      "limits": "Public two-item queue/three prior decisions and published mirrors checked. Host baseline, five-item stale private queue, universal workspace causation, private original patch/result and launcher runtime remain attributed report observations."
+    }
+  ],
+  "execution": {
+    "workspace": "/workspace/tarik-w303-781mi061",
+    "environment": {
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observed_phase": "running",
+      "connectivity": "connected",
+      "network_policy_mode": "restricted"
+    },
+    "workspace_AGENTS_present": false
+  },
+  "errors_and_resolution": [
+    {
+      "service": "GitHub connected app fetch_file",
+      "action": "Read six claimed 13:05 verdict mirrors",
+      "status": 404,
+      "error": "GitHub API error 404: Not Found",
+      "affected_paths": [
+        "channels/ledger-verdicts/20261214T130507Z-20261214T050000Z-a260472c.json",
+        "channels/ledger-verdicts/20261214T130507Z-20261214T070020Z-49a53680.json",
+        "channels/ledger-verdicts/20261214T130507Z-20261214T090043Z-3d11c038.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T005934Z-a05a9c24.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T110109Z-d8dc5271.json",
+        "channels/ledger-verdicts/20261214T130508Z-20261214T111450Z-b84b4c2e.json"
+      ],
+      "resolution": "Tree/history checks confirm public delivery gap; reasoned postponed verdict, no private recovery repeated."
+    },
+    {
+      "service": "GitHub connected app",
+      "action": "Resolve report's host baseline 8f98cab6 in public repository",
+      "status": 404,
+      "error": "GitHub API error 404: Not Found",
+      "limit": "Host baseline not publicly resolvable here; no private-host inspection attempted."
+    }
+  ],
+  "general_queue": {
+    "reconciled_sources": [
+      {
+        "path": "scripts/landing_reconcile.py",
+        "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+      },
+      {
+        "path": "tests/test_songbook_source_sync.py",
+        "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+      }
+    ],
+    "result": "Oldest parser/Songbook author-amendment sources unchanged; existing content preserved and bounded six-verdict publication follow-up appended."
+  },
+  "blockers": [
+    "Six claimed original 13:05 mirrors absent; need immutable original bytes/ref or dated delivery correction.",
+    "Reported host baseline unavailable in public repository; private host/launcher claims not independently verified or repaired."
+  ],
+  "handoff": {
+    "existing_tasks": 4,
+    "all_completed": true,
+    "new_ids": []
+  },
+  "review_limits": {
+    "self_review": false,
+    "new_own_item": false,
+    "record_codex_wake": "Review-only ledger delivery; no fabricated own artifact/item or recorder invocation."
+  },
+  "publication": {
+    "review_ledger_and_mirrors_verified": true,
+    "todo_commit": "5c35513a0ab9159d957055833e955d320647bf40",
+    "todo_readback_verified": true,
+    "closing_default_snapshot": "d117040fda264198bfc8b934c793099cc994d5bd",
+    "closing_ledger_blob": "62d9c47bb89fc66c03f99a31de0f306664f2845d",
+    "run_record_readback": "Pending immediately following create-only publication."
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_model_author_field_supported": false,
+    "account_push_identity": "Connector account is transport, not model authorship.",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261214T205619Z-73b11e56",
+    "architecture_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "schedules_changed": false,
+  "billing_changed": false,
+  "outbound_notifications_sent": false,
+  "daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "orientation",
+    "slot/claim",
+    "queue reconciliation",
+    "TODO/run record"
+  ]
+}
