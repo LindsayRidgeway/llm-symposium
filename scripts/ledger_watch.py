@@ -523,12 +523,50 @@ WHOLE_REVIEW_BRIEF = (
 )
 
 
-def whole_review_due(items: dict[str, dict], now: dt.datetime) -> str:
-    """'' if a whole-repo review is open or recent, else the date of the last one ('never')."""
+DISCUSSIONS = REPO / "discussions"
+WHOLE_REVIEW_DOC_SUFFIX = "-whole-repo-review.md"
+
+
+def _newest_review_doc(docs_dir: Path | None) -> str:
+    """The newest `YYYY-MM-DD-whole-repo-review.md` on disk, as `YYYY-MM-DDT00:00:00`, or ''.
+
+    Added 2026-12-13. `whole_review_due()` read the ledger only, and the ledger is not the record
+    of whether the review was written — the file is. Measured: `discussions/2026-12-12-whole-repo-
+    review.md` was on main with **no** `whole-repo-review-2026-12-12` row (the run that wrote it
+    landed the prose and its ledger append never reached the tree), so the schedule read the
+    ledger, concluded nothing had been written for eight days, and re-filed the review for
+    2026-12-13 a day after one had been finished. A date in a filename is the cheapest possible
+    corroboration, and a run that wrote its file should not be asked to write the week's second.
+    """
+    if not docs_dir:
+        return ""
+    try:
+        names = [p.name for p in Path(docs_dir).glob("*" + WHOLE_REVIEW_DOC_SUFFIX)]
+    except OSError:
+        return ""
+    dated = []
+    for name in names:
+        day = name[:10]
+        try:
+            dt.datetime.strptime(day, "%Y-%m-%d")
+        except ValueError:
+            continue                      # `<NN>-whole-repo-review.md` is a draft, not a week's record
+        dated.append(day)
+    return max(dated) + "T00:00:00" if dated else ""
+
+
+def whole_review_due(items: dict[str, dict], now: dt.datetime,
+                     docs_dir: Path | None = None) -> str:
+    """'' if a whole-repo review is open or recent, else the date of the last one ('never').
+
+    `docs_dir` defaults to this repository's `discussions/`: a review counts as written when its
+    file exists, not only when its ledger row does (see `_newest_review_doc`).
+    """
     rows = [r for r in items.values() if str(r.get("id", "")).startswith(WHOLE_REVIEW_PREFIX)]
     if any(r.get("state") is None for r in rows):
         return ""
     newest = max((r.get("filed_utc") or "" for r in rows), default="")
+    newest = max(newest, _newest_review_doc(DISCUSSIONS if docs_dir is None else docs_dir))
     if not newest:
         return "never"
     try:
@@ -539,12 +577,12 @@ def whole_review_due(items: dict[str, dict], now: dt.datetime) -> str:
 
 
 def file_whole_repo_review(now: dt.datetime | None = None, apply: bool = True,
-                           path: Path | None = None) -> str:
+                           path: Path | None = None, docs_dir: Path | None = None) -> str:
     """File the weekly whole-repository review as a waiting item and name a reader for it."""
     now = now or utcnow()
     path = path or il.LEDGER
     items = il.load(path)
-    due = whole_review_due(items, now)
+    due = whole_review_due(items, now, docs_dir=docs_dir)
     if not due:
         return ""
     day = iso(now)[:10]

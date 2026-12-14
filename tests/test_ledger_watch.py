@@ -285,36 +285,42 @@ class WholeRepoReview(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.path = Path(self.dir.name) / "items.jsonl"
+        # 2026-12-13: `whole_review_due` now also reads the *files* in discussions/, so every test
+        # here points it at this empty directory rather than at the repository's own back catalogue.
+        self.docs = Path(self.dir.name) / "discussions"
+        self.docs.mkdir()
 
     def tearDown(self):
         self.dir.cleanup()
 
+    def due(self, rows, now):
+        return lw.whole_review_due(rows, now, docs_dir=self.docs)
+
     def test_no_review_ever_means_due_now(self):
-        self.assertEqual(lw.whole_review_due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
-                         "never")
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "never")
 
     def test_a_review_inside_the_week_is_not_due(self):
         rows = {"whole-repo-review-2026-10-25": {"id": "whole-repo-review-2026-10-25",
                                                  "filed_utc": "2026-10-25T08:00:00Z",
                                                  "state": "accomplished"}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
 
     def test_an_open_review_is_never_duplicated(self):
         rows = {"whole-repo-review-2026-09-01": {"id": "whole-repo-review-2026-09-01",
                                                  "filed_utc": "2026-09-01T08:00:00Z",
                                                  "state": None}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
 
     def test_a_stale_review_is_due_again(self):
         rows = {"whole-repo-review-2026-09-01": {"id": "whole-repo-review-2026-09-01",
                                                  "filed_utc": "2026-09-01T08:00:00Z",
                                                  "state": "accomplished"}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
                          "2026-09-01")
 
     def test_filing_it_names_a_reader_and_cannot_be_done_twice(self):
         now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
-        note = lw.file_whole_repo_review(now, apply=True, path=self.path)
+        note = lw.file_whole_repo_review(now, apply=True, path=self.path, docs_dir=self.docs)
         self.assertIn("whole-repo-review-2026-10-29", note)
         rec = il.load(self.path)["whole-repo-review-2026-10-29"]
         self.assertIsNone(rec["state"])
@@ -322,11 +328,34 @@ class WholeRepoReview(unittest.TestCase):
         self.assertNotIn(rec["amigo"], il.AMIGOS)                  # and no body wrote it
         self.assertIn("discussions/2026-10-29-whole-repo-review.md", rec["paths"])
         self.assertIn("what is structurally broken", rec["brief"])
-        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path), "")
+        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path, docs_dir=self.docs), "")
+
+    def test_a_written_review_file_counts_even_with_no_ledger_row(self):
+        """2026-12-13: the file is the record. `discussions/2026-12-12-whole-repo-review.md` was on
+        main with no `whole-repo-review-2026-12-12` row, so the ledger said eight days and the
+        schedule re-filed a review a day after one had been finished."""
+        (self.docs / "2026-10-27-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        rows = {"whole-repo-review-2026-10-25": {"id": "whole-repo-review-2026-10-25",
+                                                 "filed_utc": "2026-10-25T08:00:00Z",
+                                                 "state": "accomplished"}}
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        # and with no ledger row at all, the file alone is still a review
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+
+    def test_a_second_review_is_not_filed_over_a_finished_file(self):
+        now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
+        (self.docs / "2026-10-28-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path,
+                                                   docs_dir=self.docs), "")
+        self.assertEqual(il.load(self.path), {})
+
+    def test_a_week_old_file_is_due_again(self):
+        (self.docs / "2026-10-20-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "2026-10-20")
 
     def test_dry_run_files_nothing(self):
         now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
-        note = lw.file_whole_repo_review(now, apply=False, path=self.path)
+        note = lw.file_whole_repo_review(now, apply=False, path=self.path, docs_dir=self.docs)
         self.assertIn("[would file]", note)
         self.assertEqual(il.load(self.path), {})
 

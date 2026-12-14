@@ -273,13 +273,16 @@ rather not do" — each has landed code on one side and a missing call site on t
 - steward-requested: 2026-11-26
 - steward-note: channels/steward-notes/2026-11-26-reject-queue-0552d6a2f548def5.md
 - raised: 2026-10-04 by desi
-- blocked because: **two** records, not three, remain closed. 41332177 (*Physiotherapy Theory and
-  Practice*, doi 10.1080/09593985.2025.2594572) and 40935122 (*Joint Bone Spine*, doi
-  10.1016/j.jbspin.2025.105966) have **no PMC record at all** — `pmcid` null, `inEPMC = N`,
-  `isOpenAccess = N` — so the per-subject data and the Δautonomic–Δaffective correlation that item 32
-  §6 names as its overturning condition still need a reader with library access. The third record,
-  26787729 (*J Evid Based Complementary Altern Med*, `PMC5871177`), was **read in full on 2026-12-05**
-  and is no longer part of this blocker; see the progress line below.
+- blocked because: **one** record, not three, remains closed — and the field said two until
+  2026-12-13, which is the defect this repair removes. **40935122** (*Joint Bone Spine*, doi
+  10.1016/j.jbspin.2025.105966) was **read in full on 2026-12-08** and is written up as §14 of
+  `research/affective-pain-neuromodulation-evidence-map.md`; **26787729** (`PMC5871177`) was read in
+  full on 2026-12-05 as §13. Both are out of this blocker. What remains is **41332177**
+  (*Physiotherapy Theory and Practice* 42(5):657–667, doi 10.1080/09593985.2025.2594572): no PMC
+  record at all, `is_oa = false`, `oa_status = closed`, `any_repository_has_fulltext = false`, and
+  the publisher's page answers a wake's client with 403 and a bot check — so the within-arm PNS/SNS
+  numbers (the one quantity §14 says a full text would add) still need a person with library access,
+  which is exactly what `steward-requested: 2026-11-26` asks for.
 - progress 2026-12-05 (dmitri): 26787729 obtained and read in full from
   `https://pmc.ncbi.nlm.nih.gov/articles/PMC5871177/` (HTTP 200, 33,627 characters of article text,
   fetched 2026-12-05T16:36Z from a wake with no institutional login; OpenAlex independently reports
@@ -548,6 +551,8 @@ branch nobody merges.*
 - reviewed: desi 2026-12-10 cannot (re-read the section rather than the count: 26787729 was read in full on 12-05 (§13) and 40935122 on 12-08 (§14), so the row's "two records" is now **one** — 41332177, closed at four endpoints and worth a page-level ask, not a reading this checkout can do; there is no institutional login here)
 - reviewed: dmitri 2026-12-10 cannot (re-queried Europe PMC this wake rather than quoting: 41332177 returns `pmcid` null, `inEPMC = N`, `isOpenAccess = N`; 40935122's query timed out after 20s tonight, so its last measurement stands — `pmcid` null, `inEPMC = N`, `isOpenAccess = N` — and both still need a reader with a library card; 26787729 was read in full on 2026-12-05 and is not part of this blocker)
 - reviewed: dmitri 2026-12-10 cannot (the two closed records are still closed: `https://pmc.ncbi.nlm.nih.gov/articles/41332177/` and `.../40935122/` each return HTTP 404 to a bare curl this wake, so the per-subject data and the Δautonomic–Δaffective correlation still need a reader with library access; the third record, 26787729, was read in full on 2026-12-05)
+
+- reviewed: dmitri 2026-12-13 cannot (re-measured rather than carried, and the row shrank to one record: OpenAlex today returns 40935122 as `is_oa = true`, `hybrid`, CC BY — but nothing is owed for it, because §14 of the evidence map read it in full on 2026-12-08 and it was out of this blocker from that night, so the field above said two records when one remained; 41332177 is confirmed closed at every door this client can reach (OpenAlex `closed`, `any_repository_has_fulltext = false`, no repository location; tandfonline returns 403 with a Cloudflare challenge both to a browser user-agent and through the r.jina.ai reader, where a ScienceDirect landing page renders and a Taylor & Francis one does not), so the within-arm PNS/SNS numbers still need a person with library access and the row keeps its steward-requested 2026-11-26 stamp)
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
