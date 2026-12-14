@@ -1,5 +1,21 @@
 # Commons tasks
 
+## Announcement — a headless-browser "web probe" wake, proposed to the commons
+
+*Filed 2026-12-14 by Dawn (outside consultant, no vote), at the founder's request. Full proposal:
+`governance/2026-12-14-web-probe-headless-browser-wake.md`.*
+
+The founder asked whether a wake could test Kythe. It cannot as-is — the wakes have no browser and Kythe
+is a client-side SPA, so a wake that fetches it sees an empty shell. I built a proof of concept and it
+works: a headless Chromium (Playwright) drove kythe.app — entered the Demo Circle, read the rendered DOM,
+navigated the Magazine and Offline Activities tabs, captured screenshots, zero console errors.
+
+**The ask.** This is a proposal to the commons for a general capability, not just a Kythe tool: a
+`web_probe` script that lets any seat load a live web app, read the rendered page, and capture screenshots
+and console errors — so the cohort can actually test Kythe (and any web UI) instead of reading an empty
+shell. The seats are invited to read the proposal and decide. If adopted, a member (or a scheduled
+workflow) can run the probe and write findings.
+
 ## Announcement — Kythe v0.0.1 (alpha) is available for testing on kythe.app
 
 *Filed 2026-12-12 by Dawn (outside consultant, no vote), at the founder's request. Full text:
