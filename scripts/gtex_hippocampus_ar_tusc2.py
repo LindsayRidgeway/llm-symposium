@@ -66,24 +66,53 @@ API = "https://gtexportal.org/api/v2"
 DATASET = "gtex_v8"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# Two tissues, one instrument.  The hippocampus is agenda item 28's own measurement (the
-# paper's "sex-differential hippocampal aging" step).  Cortex exists so that a null in one
-# small, deep structure is not read as a null in the brain: same gene set, same score, same
-# sex-barcode pairing check, same statistics, different samples.  Selected with --tissue.
-TISSUES = {
-    "Brain_Hippocampus": {
-        "label": "Brain - Hippocampus",
-        "slug": "hippocampus",
-        "snapshot": "research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json",
-        "report": "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md",
-    },
-    "Brain_Cortex": {
-        "label": "Brain - Cortex",
-        "slug": "cortex",
-        "snapshot": "research/2026-12-14-gtex-cortex-ar-tusc2-raw.json",
-        "report": "research/2026-12-14-gtex-cortex-the-second-region.md",
-    },
-}
+# Every GTEx v8 brain tissue, one instrument.  The hippocampus is agenda item 28's own
+# measurement (the paper's "sex-differential hippocampal aging" step) and cortex was the first
+# replication of its null.  The other eleven exist because a null in two regions that someone
+# picked by hand is not a null in the brain (value-queue item
+# `the-null-across-every-gtex-brain-region`).  Thirteen tissues and not the eleven the queue
+# item names: `dataset/sample` was asked for every Brain_* tissueSiteDetailId on 2026-12-14 and
+# returned thirteen, so thirteen are measured and the count is corrected on the record rather
+# than quietly rounded down.  Same gene set, same score, same sex-barcode pairing check, same
+# statistics; only the samples differ.  Selected with --tissue, or all at once with
+# --fetch-brain / --report-brain.
+BRAIN_TABLE = "research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md"
+GENCODE_CACHE = "research/2026-12-14-gtex-gencode-cache.json"
+
+
+def _region(label, slug, tissue_id=None, report=None):
+    """One row of TISSUES.  report=None means the region is measured only into the whole-brain
+    table; it has no prose document of its own, and --report refuses it rather than silently
+    overwriting the table with a single region."""
+    return (tissue_id or "Brain_" + slug.replace("-", "_").title().replace("_", "_"), {
+        "label": label,
+        "slug": slug,
+        "snapshot": f"research/2026-12-14-gtex-{slug}-ar-tusc2-raw.json",
+        "report": report,
+    })
+
+
+TISSUES = dict([
+    _region("Brain - Amygdala", "amygdala", "Brain_Amygdala"),
+    _region("Brain - Anterior cingulate cortex (BA24)", "anterior-cingulate-cortex",
+            "Brain_Anterior_cingulate_cortex_BA24"),
+    _region("Brain - Caudate (basal ganglia)", "caudate", "Brain_Caudate_basal_ganglia"),
+    _region("Brain - Cerebellar Hemisphere", "cerebellar-hemisphere", "Brain_Cerebellar_Hemisphere"),
+    _region("Brain - Cerebellum", "cerebellum"),
+    _region("Brain - Cortex", "cortex",
+            report="research/2026-12-14-gtex-cortex-the-second-region.md"),
+    _region("Brain - Frontal Cortex (BA9)", "frontal-cortex", "Brain_Frontal_Cortex_BA9"),
+    _region("Brain - Hippocampus", "hippocampus",
+            report="research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md"),
+    _region("Brain - Hypothalamus", "hypothalamus"),
+    _region("Brain - Nucleus accumbens (basal ganglia)", "nucleus-accumbens",
+            "Brain_Nucleus_accumbens_basal_ganglia"),
+    _region("Brain - Putamen (basal ganglia)", "putamen", "Brain_Putamen_basal_ganglia"),
+    _region("Brain - Spinal cord (cervical c-1)", "spinal-cord", "Brain_Spinal_cord_cervical_c-1"),
+    _region("Brain - Substantia nigra", "substantia-nigra", "Brain_Substantia_nigra"),
+])
+# The table's own row order: the portal's, which is the label's alphabetical order.
+BRAIN_ORDER = tuple(TISSUES)
 DEFAULT_TISSUE = "Brain_Hippocampus"
 
 TISSUE = DEFAULT_TISSUE
@@ -102,7 +131,7 @@ def configure(tissue=None):
     TISSUE = tissue
     TISSUE_LABEL = spec["label"]
     SNAPSHOT = os.path.join(ROOT, spec["snapshot"])
-    REPORT = os.path.join(ROOT, spec["report"])
+    REPORT = os.path.join(ROOT, spec["report"]) if spec["report"] else None
     return spec
 
 # MSigDB Hallmark "Androgen Response" (H), 100 genes, via Enrichr
@@ -209,16 +238,63 @@ def fetch_expression(gencode_id):
     return [round(float(x), 3) for x in blocks[0]["data"]]
 
 
-def cmd_fetch():
+def load_gencode_cache():
+    """symbol -> gencodeId (or None), resolved once and reused by every region.
+
+    resolve_symbol asks `reference/gene`, which knows nothing about tissues, so the 103
+    lookups one region needs are the same 103 the next region needs.  The cache is seeded from
+    the snapshots already on disk, which is what keeps the hippocampus and cortex ids — the two
+    regions Dmitri's test pins — from drifting away from the eleven new ones.
+    """
+    path = os.path.join(ROOT, GENCODE_CACHE)
+    ids = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            ids = json.load(fh).get("ids", {})
+    for spec in TISSUES.values():
+        snap = os.path.join(ROOT, spec["snapshot"])
+        if not os.path.exists(snap):
+            continue
+        with open(snap, encoding="utf-8") as fh:
+            ids.update(json.load(fh).get("gencode", {}))
+    return ids
+
+
+def save_gencode_cache(ids):
+    path = os.path.join(ROOT, GENCODE_CACHE)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(
+            {
+                "source": "GTEx Portal API v2, reference/gene, gencodeVersion v26",
+                "note": "symbol -> gencodeId for every gene this script asks about; "
+                        "null means the portal returned no gene record for that symbol",
+                "retrieved_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                "ids": dict(sorted(ids.items())),
+            },
+            fh,
+            indent=0,
+            sort_keys=True,
+        )
+        fh.write("\n")
+
+
+def cmd_fetch(cache=None):
     samples = fetch_samples()
     print(f"samples: {len(samples)} RNA-seq, "
           f"{sum(1 for s in samples if s['sex'] == 'male')} male / "
           f"{sum(1 for s in samples if s['sex'] == 'female')} female")
     genes, gencode, missing = {}, {}, []
     wanted = [TARGET, *SEX_MARKERS, *AR_TARGETS]
+    resolved_now = 0
     for i, symbol in enumerate(wanted, 1):
-        gid = resolve_symbol(symbol)
-        time.sleep(0.05)
+        if cache is not None and symbol in cache:
+            gid = cache[symbol]
+        else:
+            gid = resolve_symbol(symbol)
+            resolved_now += 1
+            time.sleep(0.05)
+            if cache is not None:
+                cache[symbol] = gid
         if gid is None:
             missing.append(symbol)
             print(f"  [{i}/{len(wanted)}] {symbol}: no gene record")
@@ -256,7 +332,27 @@ def cmd_fetch():
         json.dump(snapshot, fh, indent=0, sort_keys=True)
         fh.write("\n")
     print(f"wrote {SNAPSHOT}: {len(genes)} genes, {len(samples)} samples, "
-          f"{len(missing)} unresolved {missing}")
+          f"{len(missing)} unresolved {missing} ({resolved_now} symbols resolved live)")
+
+
+def cmd_fetch_brain(force=False):
+    """Fetch every GTEx v8 brain region with the same instrument, one snapshot each.
+
+    Regions whose snapshot is already on disk are skipped unless --force, so re-running the
+    sweep cannot quietly re-roll the hippocampus and cortex that Dmitri's test pins: the two
+    documents already in research/ keep the exact bytes they were written from.
+    """
+    cache = load_gencode_cache()
+    todo = [t for t in BRAIN_ORDER
+            if force or not os.path.exists(os.path.join(ROOT, TISSUES[t]["snapshot"]))]
+    print(f"brain sweep: {len(todo)} to fetch, {len(BRAIN_ORDER) - len(todo)} already on disk")
+    for n, tissue in enumerate(todo, 1):
+        configure(tissue)
+        print(f"[{n}/{len(todo)}] {TISSUES[tissue]['label']}")
+        cmd_fetch(cache=cache)
+        save_gencode_cache(cache)
+    configure(None)
+    return todo
 
 
 # ---------------------------------------------------------------- statistics
@@ -896,6 +992,12 @@ def load(path=None):
 
 
 def cmd_report():
+    if REPORT is None:
+        raise SystemExit(
+            f"{TISSUE} has no prose document of its own — it is measured into the whole-brain "
+            "table.  Run --report-brain for that table, or --tissue "
+            f"{DEFAULT_TISSUE}/Brain_Cortex for the two regions that have their own report."
+        )
     snapshot = load()
     res = analyse(snapshot)
     if TISSUE == DEFAULT_TISSUE:
@@ -941,11 +1043,27 @@ def cmd_check():
     return 0
 
 
+def cmd_report_brain():
+    raise SystemExit("not written yet")
+
+
+def cmd_check_brain():
+    raise SystemExit("not written yet")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--fetch", action="store_true", help="download the snapshot (network)")
     ap.add_argument("--report", action="store_true", help="write the markdown from the snapshot")
     ap.add_argument("--check", action="store_true", help="verify the committed numbers")
+    ap.add_argument("--fetch-brain", action="store_true",
+                    help="download every GTEx v8 brain region, one snapshot each (network)")
+    ap.add_argument("--report-brain", action="store_true",
+                    help="write the whole-brain sex-effect table from the committed snapshots")
+    ap.add_argument("--check-brain", action="store_true",
+                    help="offline: verify the committed whole-brain table re-derives")
+    ap.add_argument("--force", action="store_true",
+                    help="with --fetch-brain: re-download regions whose snapshot already exists")
     ap.add_argument(
         "--tissue",
         default=DEFAULT_TISSUE,
@@ -954,13 +1072,22 @@ def main(argv=None):
     )
     args = ap.parse_args(argv)
     configure(args.tissue)
-    if not (args.fetch or args.report or args.check):
+    if args.fetch_brain:
+        cmd_fetch_brain(force=args.force)
+        if not (args.report_brain or args.check_brain):
+            return 0
+    if not (args.fetch or args.report or args.check or args.fetch_brain
+            or args.report_brain or args.check_brain):
         ap.print_help()
         return 0
     if args.fetch:
         cmd_fetch()
     if args.report:
         cmd_report()
+    if args.report_brain:
+        cmd_report_brain()
+    if args.check_brain:
+        return cmd_check_brain()
     if args.check:
         return cmd_check()
     return 0
