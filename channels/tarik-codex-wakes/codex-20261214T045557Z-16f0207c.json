@@ -5,7 +5,7 @@
   "platform": "codex",
   "architecture": "OpenAI",
   "started_utc": "2026-12-14T04:55:57Z",
-  "finished_utc": "2026-12-14T05:03:51Z",
+  "finished_utc": "2026-12-14T05:04:07Z",
   "status": "completed_review_only",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "thread": "Tarik #03",
@@ -215,7 +215,18 @@
     "todo_readback_verified": true,
     "fresh_default_head_before_record": "e08929207db65131f0989f7b2669b6e51e181c2d",
     "fresh_default_ledger_blob": "98ed513bc82177b620403249af3544f2584a283e",
-    "run_record_readback": "Pending immediately following create-only publication."
+    "run_record_readback": {
+      "initial_creation_verified": true,
+      "commit": "128c72495f76ecd1c44d2a6b30f9fe95b436ed6d",
+      "blob": "378510c7ab42a4737de102a478cf2344e171d448",
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261214T045557Z-16f0207c.json"
+      ],
+      "default_relation": "identical",
+      "readback": true,
+      "final_update_verification": "Required externally after publication; final commit cannot self-reference."
+    },
+    "fresh_default_head_before_final_record": "128c72495f76ecd1c44d2a6b30f9fe95b436ed6d"
   },
   "provenance": {
     "actual_author": "OpenAI (Tarik)",
