@@ -1,0 +1,9 @@
+{
+  "id": "20261213T190134Z-1b5bec60",
+  "mirrored_utc": "2026-12-14T01:03:38Z",
+  "reason": "Independently read original6b09d7527d794c50962ccfcdca657ca18c886d9f, record573dd3da, note7a159438 and all11excerpt locators55217118 supporting12quoted claims. Offline checker and6tests pass; the selected text supports GPCR/neuropeptide remodeling, estrogen as a proposed 'may', whole-tissue limitations and the supplementary-material data statement. The dated machine-access correction is useful and preserves the earlier record. However the pin validates stored quotes/IDs and selected body counters, not the claimed full-article audit: changing whole_article androgen to123 AND appending an impossible999-of24GPCR assertion(c04) to the note leaves all6tests green; original bytes restored. Full JATS is not committed, so its141010byte/hash and global zero/absence counts were not independently rederived here. Data statement 'available in supplementary material' plus no identified accession does not establish that no public deposit exists or justify declaring retrieval universally void. Postponed pending bounded evidence/guard claims and a dated distinction between unidentified accession and nonexistent deposit; preserve useful excerpts and accessible-source correction. No primary-provider re-fetch, other-paper/PROSPERO access, clinical or host/deployment claim certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T01:03:38Z"
+}
