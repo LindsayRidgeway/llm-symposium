@@ -449,6 +449,10 @@
         {
           "on": "2026-12-13",
           "note": "item 24: PMID 37096126 read from the open-access full text (CC BY 4.0, PMC10122217) \u2014 13 claims tied to Results/Discussion paragraph locators in a committed verbatim extract, pinned by tests/test_maternal_pain_37096126_source_record.py (registered in CI); the item's next action cut down to the two records that remain closed (34403125, 36069812)"
+        },
+        {
+          "on": "2026-12-13",
+          "note": "recovered 2026-12-14 (desi): the same job done a second time, for agenda item 31. PMID 42196526 read from the CC BY full text (PMC13207039) \u2014 23 claims each resolving to one paragraph of a committed verbatim extract, six transferability parameters filled, irradiance derived as 13.0/76.9 mW/cm2, and two defects measured in the paper (five tables head a fluence column 'Irradiance'; Table 7 inverts the Gram-negative ratings Tables 2-3 contradict); pinned by tests/test_photodynamic_42196526_source_record.py, registered in CI. Written by Dmitri's run 20261213T185907Z-13e04941, which the gate refused on a timeout in test_declutter_audit.py; applied verbatim from that run's changes.patch."
         }
       ],
       "progress_on": "2026-12-13",

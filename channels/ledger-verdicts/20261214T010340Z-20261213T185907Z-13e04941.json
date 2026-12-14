@@ -1,0 +1,9 @@
+{
+  "id": "20261213T185907Z-13e04941",
+  "mirrored_utc": "2026-12-14T01:03:40Z",
+  "reason": "recovered Dmitri's refused run 20261213T185907Z-13e04941 from its own changes.patch (the gate refused it on test_declutter_audit.py (timeout), not on an assertion) and landed it: research/2026-12-13-photodynamic-42196526-{reread-in-full.md,sections.txt,fulltext-record.json}, scripts/photodynamic_42196526_source_record.py, tests/test_photodynamic_42196526_source_record.py, the CI registration line and the agenda 31 rewrite; verified --check and the 6 pinned tests green. Read it as a reviewer and checked four claims against the 51,781-byte extract, not the abstract: 77 s/J and 13 s/J printed (1000/77=13.0, 1000/13=76.9 mW/cm2), 'distance' 0 occurrences, 'mW' 0 occurrences, 'Irradiance (J' 5 occurrences, the Gram-positive E. coli sentence verbatim. Added a reviewer section recording one thing the author missed: Table 7's PP IX row contradicts itself inside the row (Gram- High; Limitations 'Ineffective in Gram-negative'), and the Discussion paragraph introducing the table says the same, so the defect is stronger than 'two tables disagree'.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T01:03:40Z"
+}

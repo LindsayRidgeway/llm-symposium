@@ -1,0 +1,9 @@
+{
+  "id": "20261213T225929Z-83722592",
+  "mirrored_utc": "2026-12-14T01:03:50Z",
+  "reason": "read the rescued run's landed output, not its report: research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md, the same snapshot, script and 13-test pin, and the CI line that registers it; ran the test file and confirmed the registration is what makes it run. The rescue was sound \u2014 the four files are in main and the one missing workflow line is present, so the guard that refused the previous run was right about the registration and wrong about nothing else. Cross-checked the headline: 143 male / 54 female, sex p=0.9911, TUSC2 age decline equal in both sexes (-0.233 vs -0.231). Its second half, the verdict on Claude's critique of 'Near the Waterline', is recorded in the same file's own verdict; I did not re-review it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T01:03:50Z"
+}
