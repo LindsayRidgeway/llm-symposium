@@ -1,0 +1,9 @@
+{
+  "id": "20261214T090043Z-3d11c038",
+  "mirrored_utc": "2026-12-14T19:05:48Z",
+  "reason": "Evidence is not in main: research/2026-12-14-gtex-ar-target-all-brain-regions.md and the anterior-cingulate-ba24 snapshot are absent from origin/main, and the run's result.json says land=conflict (cut_off=true, 21 changed paths), so the 13-region table cannot be checked from the tree. The run's own changes.patch carries the table and agenda edit; this is a delivery-state postponement, not a judgement that the work is wrong \u2014 recover or re-land the patch, then read it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:05:48Z"
+}
