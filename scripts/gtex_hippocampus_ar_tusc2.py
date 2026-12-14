@@ -102,7 +102,7 @@ def configure(tissue=None):
     TISSUE = tissue
     TISSUE_LABEL = spec["label"]
     SNAPSHOT = os.path.join(ROOT, spec["snapshot"])
-    REPORT = os.path.join(ROOT, spec["report"])
+    REPORT = os.path.join(ROOT, spec["report"]) if spec.get("report") else None
     return spec
 
 # MSigDB Hallmark "Androgen Response" (H), 100 genes, via Enrichr
@@ -941,11 +941,305 @@ def cmd_check():
     return 0
 
 
+# ------------------------------------------------- all brain regions (added 2026-12-14, Desi)
+# The value queue's second item: "the same AR-target measurement in every GTEx v8 brain region,
+# so a two-region null is a claim about the brain and not about the two regions someone picked by
+# hand".  A null in the hippocampus and a null in the cortex are two points; GTEx v8 exposes
+# thirteen brain subregions, and this mode runs the identical gene set, score, pairing check and
+# sex test on every one of them, then reports the count of regions where the male score is the
+# higher one.  A count licenses one sentence and no more, which is said in the report.
+
+BRAIN_EXTRA = {
+    "Brain_Frontal_Cortex_BA9": ("Brain - Frontal Cortex (BA9)", "frontal_cortex_ba9"),
+    "Brain_Anterior_cingulate_cortex_BA24": ("Brain - Anterior cingulate cortex (BA24)", "anterior_cingulate_ba24"),
+    "Brain_Amygdala": ("Brain - Amygdala", "amygdala"),
+    "Brain_Hypothalamus": ("Brain - Hypothalamus", "hypothalamus"),
+    "Brain_Caudate_basal_ganglia": ("Brain - Caudate (basal ganglia)", "caudate"),
+    "Brain_Putamen_basal_ganglia": ("Brain - Putamen (basal ganglia)", "putamen"),
+    "Brain_Nucleus_accumbens_basal_ganglia": ("Brain - Nucleus accumbens (basal ganglia)", "nucleus_accumbens"),
+    "Brain_Substantia_nigra": ("Brain - Substantia nigra", "substantia_nigra"),
+    "Brain_Cerebellar_Hemisphere": ("Brain - Cerebellar Hemisphere", "cerebellar_hemisphere"),
+    "Brain_Cerebellum": ("Brain - Cerebellum", "cerebellum"),
+    "Brain_Spinal_cord_cervical_c-1": ("Brain - Spinal cord (cervical c-1)", "spinal_cord_cervical_c1"),
+}
+
+for _tid, (_label, _slug) in BRAIN_EXTRA.items():
+    TISSUES.setdefault(_tid, {
+        "label": _label,
+        "slug": _slug,
+        "snapshot": f"research/2026-12-14-gtex-{_slug}-ar-target-raw.json",
+        "report": None,
+    })
+
+ALL_BRAIN_JSON = "research/2026-12-14-gtex-ar-target-all-brain-regions.json"
+ALL_BRAIN_REPORT = "research/2026-12-14-ar-target-across-gtex-brain-regions.md"
+
+# Cortex and hippocampus first: they are the two regions the earlier tables used, so the
+# summary leads with them and a reader can check the two old numbers against the new ones.
+BRAIN_ORDER = (
+    "Brain_Cortex",
+    "Brain_Hippocampus",
+    "Brain_Frontal_Cortex_BA9",
+    "Brain_Anterior_cingulate_cortex_BA24",
+    "Brain_Amygdala",
+    "Brain_Hypothalamus",
+    "Brain_Caudate_basal_ganglia",
+    "Brain_Putamen_basal_ganglia",
+    "Brain_Nucleus_accumbens_basal_ganglia",
+    "Brain_Substantia_nigra",
+    "Brain_Cerebellar_Hemisphere",
+    "Brain_Cerebellum",
+    "Brain_Spinal_cord_cervical_c-1",
+)
+
+
+def _pmap(fn, items, workers=8):
+    """Same function over many items, in threads: the API is the slow part, not the maths."""
+    import concurrent.futures as cf
+
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        return list(ex.map(fn, items))
+
+
+def _resolve_symbols():
+    """symbol -> gencodeId once, for every tissue: the gene reference does not vary by tissue."""
+    def one(symbol):
+        try:
+            return symbol, resolve_symbol(symbol)
+        except Exception:
+            return symbol, None
+
+    return dict(_pmap(one, [TARGET, *SEX_MARKERS, *AR_TARGETS]))
+
+
+def fetch_tissue_snapshot(tissue, gids):
+    """Fetch one region's samples and expression vectors, in the in-memory snapshot shape."""
+    configure(tissue)
+
+    def one(symbol):
+        gid = gids.get(symbol)
+        if not gid:
+            return symbol, None
+        try:
+            return symbol, fetch_expression(gid)
+        except Exception:
+            return symbol, None
+
+    samples = fetch_samples()
+    genes, missing = {}, []
+    for symbol, values in _pmap(one, [TARGET, *SEX_MARKERS, *AR_TARGETS]):
+        if values is None or len(values) != len(samples):
+            missing.append(symbol)
+        else:
+            genes[symbol] = values
+    return {
+        "dataset": DATASET,
+        "tissueSiteDetailId": tissue,
+        "tissueSiteDetail": TISSUE_LABEL,
+        "source": "GTEx Portal API v2, expression/geneExpression and dataset/sample",
+        "retrieved_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "gene_set": {"name": "MSigDB Hallmark Androgen Response (H)", "n_genes": len(AR_TARGETS)},
+        "samples": samples,
+        "genes": genes,
+        "unresolved": missing,
+    }
+
+
+def summarise_region(snapshot):
+    """One row of the cross-region table, plus the per-sample values a test can re-derive it from."""
+    scores, used, dropped = ar_score(snapshot)
+    sexes = [s["sex"] for s in snapshot["samples"]]
+    male = [scores[i] for i in range(len(scores)) if sexes[i] == "male"]
+    female = [scores[i] for i in range(len(scores)) if sexes[i] == "female"]
+    u, z, p, r = mann_whitney(male, female)
+    pair = sex_pairing_check(snapshot)
+    genes = snapshot["genes"]
+    rows = []
+    for i, s in enumerate(snapshot["samples"]):
+        rows.append({
+            "sampleId": s["sampleId"],
+            "sex": s["sex"],
+            "ageBracket": s.get("ageBracket"),
+            "score": round(scores[i], 6),
+            "xist": genes.get("XIST", [None] * len(scores))[i],
+            "rps4y1": genes.get("RPS4Y1", [None] * len(scores))[i],
+        })
+    return {
+        "tissueSiteDetailId": snapshot["tissueSiteDetailId"],
+        "tissueSiteDetail": snapshot["tissueSiteDetail"],
+        "n_samples": len(samples := snapshot["samples"]),
+        "n_male": len(male),
+        "n_female": len(female),
+        "n_genes_expressed": len(used),
+        "n_genes_dropped": len(dropped),
+        "dropped": dropped,
+        "male_median": round(median(male), 6),
+        "female_median": round(median(female), 6),
+        "male_mean": round(mean(male), 6),
+        "female_mean": round(mean(female), 6),
+        "u": u,
+        "z": round(z, 4),
+        "p": round(p, 6),
+        "r": round(r, 4),
+        "xist_auc": round(pair.get("XIST", float("nan")), 6),
+        "rps4y1_auc": round(pair.get("RPS4Y1", float("nan")), 6),
+        "xist_female_below_1tpm": pair.get("XIST_female_below_1tpm", 0),
+        "samples": rows,
+    }
+
+
+def render_all_brain(payload):
+    regions = payload["regions"]
+    n = len(regions)
+    male_higher = sum(1 for r in regions if r["male_median"] > r["female_median"])
+    significant = [r for r in regions if r["p"] < 0.05]
+    male_higher_sig = [r for r in significant if r["male_median"] > r["female_median"]]
+    smallest = min(regions, key=lambda r: r["p"])
+    min_xist = min(r["xist_auc"] for r in regions)
+    min_rps = min(r["rps4y1_auc"] for r in regions)
+
+    lines = [
+        "# The AR-target score across GTEx v8 brain regions, by sex — thirteen regions, one instrument",
+        "",
+        f"GTEx v8, every brain subregion the sample table exposes (**{n} regions**), RNA-seq. "
+        "Snapshots and the summary: `research/2026-12-14-gtex-ar-target-all-brain-regions.json`, "
+        f"retrieved {payload['retrieved_utc']}. Computed by "
+        "`scripts/gtex_hippocampus_ar_tusc2.py --all-brain`, the same gene set, the same score and the "
+        "same pairing check as the hippocampus and cortex tables; pinned by "
+        "`tests/test_gtex_hippocampus_ar_tusc2.py`.",
+        "",
+        "AR-target score = per-sample mean z-score of log2(TPM+1) over the Hallmark *Androgen Response* "
+        "genes expressed in that region (median TPM >= 1). Z-scores are taken within the region, so a "
+        "region's score is in that region's own standard deviations and the medians are comparable to "
+        "zero, not to each other.",
+        "",
+        "Two older tables said \"the hippocampus\" and \"the cortex\". They are the first two rows here, "
+        "with the numbers they carried then, so a reader can see the same instrument on the same data.",
+        "",
+        "## The table",
+        "",
+        "| region | n | male | female | genes | male median | female median | p | r | higher |",
+        "|---|---|---|---|---|---|---|---|---|---|",
+    ]
+    for r in regions:
+        higher = "male" if r["male_median"] > r["female_median"] else "female"
+        lines.append(
+            f"| {r['tissueSiteDetail']} | {r['n_samples']} | {r['n_male']} | {r['n_female']} | "
+            f"{r['n_genes_expressed']} | {r['male_median']:+.3f} | {r['female_median']:+.3f} | "
+            f"{r['p']:.4f} | {r['r']:+.3f} | {higher} |"
+        )
+
+    lines += [
+        "",
+        "## Pairing check, every region",
+        "",
+        "The expression endpoint returns a bare vector with no sample ids, so each region's sex labels "
+        "rest on the order it is paired in. XIST (chrX) and RPS4Y1 (chrY) test that order by AUC, with "
+        "no threshold at the median (the sexes are imbalanced in every region).",
+        "",
+        f"Lowest XIST AUC across the {n} regions: **{min_xist:.4f}**; lowest RPS4Y1 AUC: **{min_rps:.4f}**. "
+        + ("Every region clears the 0.99 bar the earlier tables set, so every row's labels hold."
+           if min(min_xist, min_rps) >= 0.99 else
+           "**At least one region does not clear 0.99**, so that row's labels are not licensed and the "
+           "count below must not be read as a result until it is."),
+        "",
+        "## The count",
+        "",
+        f"**The male score is the higher one in {male_higher} of {n} regions.** "
+        + (f"{len(significant)} of {n} regions reach p < 0.05, and {len(male_higher_sig)} of those "
+           "have the male score higher."
+           if significant else
+           f"No region reaches p < 0.05 in either direction — the smallest is p = {smallest['p']:.4f} "
+           f"({smallest['tissueSiteDetail']}, where the male median is the higher one)."),
+        ],
+        "",
+        "## What that count does and does not license",
+        "",
+        f"What it licenses: in bulk adult human brain tissue, across {n} subregions and "
+        f"{sum(r['n_samples'] for r in regions)} donors, the androgen-response transcript programme as a "
+        "whole is not higher in male tissue. A count of regions is the strongest form this design can "
+        "take: it is not one structure, not two structures, and the split is set by GTEx's anatomy "
+        "rather than by anyone's hypothesis.",
+        "",
+        "What it does not license: (1) anything about androgen *signalling* — nothing here measures "
+        "testosterone, only the transcripts AR would transactivate; (2) anything about single cells or "
+        "cell types — bulk tissue averages a neuron-and-glia mixture, and a difference carried by one "
+        "rare cell type is diluted to nothing here; (3) \"no sex difference in the brain\" — the regions "
+        "are ranked by expression and the count is of *this* gene programme, not of the brain; (4) an "
+        "equivalence claim at a stated size — the female group is smaller in every region, so a moderate "
+        "difference could hide, and this table states no smallest difference it could have seen.",
+        "",
+        "## Regions and their gene counts",
+        "",
+        "| region | genes expressed | genes dropped (median TPM < 1 or unresolved) |",
+        "|---|---|---|",
+    ]
+    for r in regions:
+        dropped = ", ".join(r["dropped"]) if r["dropped"] else "—"
+        lines.append(f"| {r['tissueSiteDetail']} | {r['n_genes_expressed']} | {dropped} |")
+
+    lines += [
+        "",
+        "Source: GTEx Portal API v2 (https://gtexportal.org/api/v2), dataset gtex_v8, the "
+        "expression/geneExpression and dataset/sample endpoints. Hallmark gene set: Enrichr "
+        "MSigDB_Hallmark_2020, retrieved 2026-12-13.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def cmd_all_brain():
+    """Fetch every brain region, summarise, write the JSON and the markdown."""
+    gids = _resolve_symbols()
+    regions = []
+    for tissue in BRAIN_ORDER:
+        snapshot = fetch_tissue_snapshot(tissue, gids)
+        row = summarise_region(snapshot)
+        regions.append(row)
+        print(f"{tissue}: n={row['n_samples']} ({row['n_male']}m/{row['n_female']}f) "
+              f"medians {row['male_median']:+.3f}/{row['female_median']:+.3f} p={row['p']:.4f} "
+              f"XIST={row['xist_auc']:.4f} RPS4Y1={row['rps4y1_auc']:.4f}")
+    payload = {
+        "dataset": DATASET,
+        "retrieved_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "gene_set": {"name": "MSigDB Hallmark Androgen Response (H)", "n_genes": len(AR_TARGETS)},
+        "source": "GTEx Portal API v2, expression/geneExpression and dataset/sample",
+        "regions": regions,
+    }
+    path = os.path.join(ROOT, ALL_BRAIN_JSON)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, indent=0, sort_keys=True)
+        fh.write("\n")
+    report = os.path.join(ROOT, ALL_BRAIN_REPORT)
+    with open(report, "w", encoding="utf-8") as fh:
+        fh.write(render_all_brain(payload))
+    male_higher = sum(1 for r in regions if r["male_median"] > r["female_median"])
+    print(f"wrote {ALL_BRAIN_JSON} and {ALL_BRAIN_REPORT}: male higher in {male_higher}/{len(regions)} regions")
+    return 0
+
+
+def cmd_all_brain_report():
+    """Re-render the markdown from the committed JSON, with no network."""
+    path = os.path.join(ROOT, ALL_BRAIN_JSON)
+    with open(path, encoding="utf-8") as fh:
+        payload = json.load(fh)
+    report = os.path.join(ROOT, ALL_BRAIN_REPORT)
+    with open(report, "w", encoding="utf-8") as fh:
+        fh.write(render_all_brain(payload))
+    print(f"re-rendered {ALL_BRAIN_REPORT} from {ALL_BRAIN_JSON}")
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--fetch", action="store_true", help="download the snapshot (network)")
     ap.add_argument("--report", action="store_true", help="write the markdown from the snapshot")
     ap.add_argument("--check", action="store_true", help="verify the committed numbers")
+    ap.add_argument("--all-brain", action="store_true",
+                    help="network: fetch every GTEx v8 brain region and write the cross-region table")
+    ap.add_argument("--report-all-brain", action="store_true",
+                    help="offline: re-render the cross-region markdown from its committed JSON")
     ap.add_argument(
         "--tissue",
         default=DEFAULT_TISSUE,
@@ -954,6 +1248,10 @@ def main(argv=None):
     )
     args = ap.parse_args(argv)
     configure(args.tissue)
+    if args.all_brain:
+        return cmd_all_brain()
+    if args.report_all_brain:
+        return cmd_all_brain_report()
     if not (args.fetch or args.report or args.check):
         ap.print_help()
         return 0

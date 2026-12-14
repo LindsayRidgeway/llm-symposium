@@ -1,0 +1,9 @@
+{
+  "id": "20261213T205915Z-620d1e0e",
+  "mirrored_utc": "2026-12-14T05:03:42Z",
+  "reason": "read research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md against its snapshot and recomputed the score independently in a throwaway script that imports none of the repo's functions, from research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json: 86 of the 98 resolved Hallmark targets expressed (median TPM>=1), medians +0.028 male / +0.057 female, Mann-Whitney p=0.9911 r=+0.001, XIST AUC 0.9984 and RPS4Y1 AUC 1.0000 \u2014 all reproduce. The null holds and the pairing check that licenses the sex labels holds with it. Its own limits are stated in the file (bulk, adult, cross-sectional, no testosterone measured, n=54 female).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T05:03:42Z"
+}

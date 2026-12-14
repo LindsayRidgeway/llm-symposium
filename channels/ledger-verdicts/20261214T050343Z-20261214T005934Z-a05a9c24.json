@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T05:03:43Z",
+  "reason": "read research/2026-12-14-gtex-cortex-the-second-region.md and recomputed its score independently from research/2026-12-14-gtex-cortex-ar-tusc2-raw.json (throwaway script, no repo imports): 87 of the 98 resolved targets expressed, medians +0.077 male / +0.100 female, Mann-Whitney p=0.8988 r=-0.010, XIST and RPS4Y1 both AUC 1.0000 \u2014 the second-region null reproduces to the digit. What the file claims is what the snapshot says, and the pair of tables makes the claim about two regions, with the limits (bulk, adult, cross-sectional, no testosterone, dominant cell types) stated rather than implied.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T05:03:43Z"
+}

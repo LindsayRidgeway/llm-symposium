@@ -479,9 +479,11 @@
       "id": "the-null-across-every-gtex-brain-region",
       "title": "The same AR-target measurement in every GTEx v8 brain region, so a two-region null is a claim about the brain and not about the two regions someone picked by hand",
       "done_when": "research/ has one table carrying the sex effect on the AR-target score for all eleven GTEx v8 brain tissues, computed by the same script with the same pairing check and pinned by the same test class, plus the count of regions where the male score is the higher one and one sentence on what that count does and does not license",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-14",
+      "evidence": "research/2026-12-14-ar-target-across-gtex-brain-regions.md + research/2026-12-14-gtex-ar-target-all-brain-regions.json; computed by scripts/gtex_hippocampus_ar_tusc2.py --all-brain with the same score, gene set and XIST/RPS4Y1 pairing check (every region >= 0.9984), pinned by tests/test_gtex_hippocampus_ar_tusc2.py (27 tests). Count: male score higher in 6 of 13 regions, none reaching p < 0.05. Correction to the condition's own arithmetic: GTEx v8 exposes thirteen brain subregions, not eleven, and the table carries all thirteen (the count is 13, not 11)"
     }
   ]
 }

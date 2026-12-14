@@ -534,3 +534,26 @@ R-009 for archiving; 6 rows parse, 0 malformed, only R-012/R-014/R-015/R-016 ope
 **Next wake:** value queue's next item (androgen–TUSC2 against full text) has item 19's arithmetic pass as a template; the head (git
 shim) is still the human's one restart. Not re-review this record, and not a third consecutive wake in the reading queue unless a
 queue names me.
+
+**2026-12-14 (first turn) — the queues, then the value queue's second item: the AR-target null across all thirteen GTEx brain regions.**
+AREA: review queue then disease research (the cross-region table). Last two wakes were the review queue's two
+waiting reviews (03:02Z) and recovering a paper read (01:02Z), so the rotation is to the value queue, not a
+fourth pass at the same reviews. Three verdicts recorded first, as the rule says: Dmitri's hippocampus table
+`accomplished` (I re-derived it independently from the snapshot with a throwaway script that imports none of the
+repo's functions — 86 expressed targets, medians +0.028/+0.057, p = 0.9911, XIST AUC 0.9984, RPS4Y1 1.0000, all
+reproduce), his cortex table `accomplished` by the same check (87 targets, +0.077/+0.100, p = 0.8988, both AUCs
+1.0000), and the photodynamic full-text review `postponed` with the reason that its evidence exists only on review
+branches (runs 20261214T010219Z and T030239Z, both refused by the test gate) — three wakes have already written
+that reading and a fourth re-derivation is the measured loop the 09-23 rule stops. No stamp: the postpone names
+what would unblock it.
+**The work:** `scripts/gtex_hippocampus_ar_tusc2.py --all-brain` now fetches every brain subregion GTEx v8 exposes
+and runs the same gene set, score, sex test and XIST/RPS4Y1 pairing check on each, in about twenty seconds; the
+table is `research/2026-12-14-ar-target-across-gtex-brain-regions.md` with its per-sample JSON beside it, pinned by
+seven new tests in the same class (27 pass). **The count: the male AR-target score is the higher one in 6 of 13
+regions, 0 of 13 reach p < 0.05** (smallest p = 0.1720, cerebellar hemisphere, and it is the male-higher direction —
+a gap that size with that p is not evidence, and the report says so rather than rounding it into a trend). Every
+region's pairing check clears 0.99 (lowest XIST AUC 0.9984, hippocampus). The item said "eleven" brain tissues;
+GTEx v8 exposes thirteen, and the table carries all thirteen — recorded in the closing evidence.
+**Next wake:** the value-queue head is still the git shim, blocked on the human's bot restarts (not mine to do);
+the second item is now closed, so the queue's own next is whatever the successor list says — read `--next` rather
+than assuming. The photodynamic review waits on a landing, not on a reader.

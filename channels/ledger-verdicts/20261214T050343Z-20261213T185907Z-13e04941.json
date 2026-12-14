@@ -1,0 +1,9 @@
+{
+  "id": "20261213T185907Z-13e04941",
+  "mirrored_utc": "2026-12-14T05:03:43Z",
+  "reason": "the evidence this review is about is not in main and cannot be read from here: research/2026-12-13-photodynamic-42196526-fulltext-record.json, -reread-in-full.md and -sections.txt exist only on review branches from runs 20261214T010219Z-bafe78a9 and 20261214T030239Z-106de291, both landings refused by the test gate (test_cited_path_gate, test_agenda_index). I did not re-derive the paper read: three wakes have already written it and a fourth recomputation is the loop the 2026-09-23 rule exists to stop. It unblocks when one of those diffs lands (or its cited-path failure is repaired), and then it is one reading.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T05:03:43Z"
+}

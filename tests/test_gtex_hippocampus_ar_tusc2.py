@@ -202,5 +202,84 @@ class TestGtexHippocampusArTusc2(unittest.TestCase):
 
 
 
+ALL_BRAIN_JSON = ROOT / "research" / "2026-12-14-gtex-ar-target-all-brain-regions.json"
+ALL_BRAIN_REPORT = ROOT / "research" / "2026-12-14-ar-target-across-gtex-brain-regions.md"
+
+
+class TestArTargetAcrossEveryBrainRegion(unittest.TestCase):
+    """The cross-region table (added 2026-12-14): a two-region null is two points, not the brain.
+
+    Same instrument as the hippocampus and cortex tables. This class re-derives every region's
+    medians, p and pairing AUC from the per-sample values stored beside them, so the summary
+    cannot drift away from the data it summarises, and it pins the count of regions where the
+    male score is higher — the one number the whole cross-region claim rests on.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.mod = _load_module()
+        cls.payload = json.loads(ALL_BRAIN_JSON.read_text(encoding="utf-8"))
+        cls.regions = cls.payload["regions"]
+        cls.report = ALL_BRAIN_REPORT.read_text(encoding="utf-8")
+
+    def test_every_brain_region_gtex_exposes_is_in_the_table(self):
+        self.assertEqual(len(self.regions), 13)
+        self.assertEqual([r["tissueSiteDetailId"] for r in self.regions], list(self.mod.BRAIN_ORDER))
+        self.assertEqual(len(set(self.mod.BRAIN_ORDER)), 13)
+
+    def test_each_row_recomputes_from_the_per_sample_values_beside_it(self):
+        for r in self.regions:
+            male = [s["score"] for s in r["samples"] if s["sex"] == "male"]
+            female = [s["score"] for s in r["samples"] if s["sex"] == "female"]
+            self.assertEqual(len(male), r["n_male"], r["tissueSiteDetailId"])
+            self.assertEqual(len(female), r["n_female"], r["tissueSiteDetailId"])
+            self.assertEqual(len(male) + len(female), r["n_samples"], r["tissueSiteDetailId"])
+            self.assertAlmostEqual(self.mod.median(male), r["male_median"], places=4,
+                                   msg=f"{r['tissueSiteDetailId']} male median")
+            self.assertAlmostEqual(self.mod.median(female), r["female_median"], places=4,
+                                   msg=f"{r['tissueSiteDetailId']} female median")
+            _, _, p, rank_biserial = self.mod.mann_whitney(male, female)
+            self.assertAlmostEqual(p, r["p"], places=4, msg=f"{r['tissueSiteDetailId']} p")
+            self.assertAlmostEqual(rank_biserial, r["r"], places=3,
+                                   msg=f"{r['tissueSiteDetailId']} rank-biserial")
+
+    def test_the_pairing_check_is_rederived_from_the_stored_barcodes(self):
+        for r in self.regions:
+            sexes = [s["sex"] for s in r["samples"]]
+            xist = [s["xist"] for s in r["samples"]]
+            rps = [s["rps4y1"] for s in r["samples"]]
+            self.assertAlmostEqual(self.mod.auc(xist, sexes, positive="female"), r["xist_auc"],
+                                   places=4, msg=f"{r['tissueSiteDetailId']} XIST")
+            self.assertAlmostEqual(self.mod.auc(rps, sexes, positive="male"), r["rps4y1_auc"],
+                                   places=4, msg=f"{r['tissueSiteDetailId']} RPS4Y1")
+            # the bar the earlier tables set: below it, a row's labels are not licensed
+            self.assertGreaterEqual(r["xist_auc"], 0.99, r["tissueSiteDetailId"])
+            self.assertGreaterEqual(r["rps4y1_auc"], 0.99, r["tissueSiteDetailId"])
+
+    def test_the_count_in_the_report_is_the_count_in_the_data(self):
+        male_higher = sum(1 for r in self.regions if r["male_median"] > r["female_median"])
+        self.assertIn(f"**The male score is the higher one in {male_higher} of 13 regions.**", self.report)
+        # 2026-12-14: 6 of 13, and no region reaches p < 0.05 in either direction
+        self.assertEqual(male_higher, 6)
+        self.assertEqual([r["tissueSiteDetailId"] for r in self.regions if r["p"] < 0.05], [])
+
+    def test_the_two_older_regions_still_carry_their_older_numbers(self):
+        rows = {r["tissueSiteDetailId"]: r for r in self.regions}
+        self.assertEqual(rows["Brain_Hippocampus"]["n_samples"], 197)
+        self.assertAlmostEqual(rows["Brain_Hippocampus"]["p"], 0.9911, places=4)
+        self.assertAlmostEqual(rows["Brain_Hippocampus"]["male_median"], 0.028, places=3)
+        self.assertEqual(rows["Brain_Cortex"]["n_samples"], 255)
+        self.assertAlmostEqual(rows["Brain_Cortex"]["p"], 0.8988, places=4)
+        self.assertAlmostEqual(rows["Brain_Cortex"]["female_median"], 0.100, places=3)
+
+    def test_the_report_states_what_the_count_does_not_license(self):
+        for frag in ("does not license", "androgen *signalling*", "cell types",
+                     "no sex difference in the brain", "equivalence"):
+            self.assertIn(frag, self.report, f"the cross-region report no longer states {frag!r}")
+
+    def test_the_markdown_is_exactly_what_the_renderer_makes_of_the_json(self):
+        self.assertEqual(self.mod.render_all_brain(self.payload), self.report)
+
+
 if __name__ == "__main__":
     unittest.main()
