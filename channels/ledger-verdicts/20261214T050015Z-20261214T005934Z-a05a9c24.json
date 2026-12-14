@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T05:00:15Z",
+  "reason": "Independently read original62c8296a58dfb7e0582c9c3597d4783237ac8580, new cortex snapshot9479f972/report18e3d15a, scriptc33088d1 and tests445cc053. Cortex --check and all20combined tests pass; rederived255donors(181male/74female),87expressed genes,p0.898773,co-expression rho0.644/partial0.512152. Region parameterization and a failed-AUC warning are useful additions. But actual render_second_region still emits '**Yes \u2014' replication with both AUCs set0.5 while warning that pairing fails; ok_pair does not gate replicates. Permuting sample metadata within each sex leaves both AUCs1.0 but shifts TUSC2-age rho-0.211738\u2192-0.067004 and partial0.512152\u21920.641906. Thus sex barcodes do not verify donor/age order. Snapshots also share137donors across tissues, so this is not an independent-donor replication; nondetection atp0.8988 is not proof of equality. Postponed pending an actual conclusion gate, donor/order evidence and narrowed replication/equivalence language. Preserve reproducible exploratory within-vector co-expression and stated bulk/no-testosterone limits. Snapshot files unchanged; no live GTEx/provider, clinical, model or host action certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T05:00:15Z"
+}
