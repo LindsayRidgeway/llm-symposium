@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261214T130434Z-07e6be74",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "thread": "Tarik #03",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "started_utc": "2026-12-14T13:04:34Z",
+  "finished_utc": "2026-12-14T13:14:06Z",
+  "status": "completed_review_only",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-14-0800.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-14T08:00:00-05:00",
+    "scheduled_utc": "2026-12-14T13:00:00Z",
+    "seconds_from_slot": 274,
+    "started_utc": "2026-12-14T13:04:34Z",
+    "owner": "codex-20261214T130434Z-07e6be74",
+    "claim": {
+      "commit": "2deb0609820db685972372d261bca5595577ee63",
+      "blob": "a812d35d2a079d3729c34f3a4c32f828d4dbb267",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-14-0800.json"
+      ],
+      "main_relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "limitation": "Latest-elapsed timing inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "fresh_public_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent own/human speakers)",
+      "recent channels/tarik-codex-wakes records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "scripts/codex_wake_slot.py",
+      "scripts/record_codex_wake.py",
+      "channels/item_ledger.py"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "authorized_private_orientation_reads": 2,
+    "private_contents_published": false,
+    "first_wake_access_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "pending_approval": false,
+    "exercised": [
+      "Connected GitHub public and two authorized private orientation reads",
+      "Isolated cloud Python execution",
+      "Create-only claim/verdict mirrors",
+      "SHA-conditional ledger/TODO writes",
+      "Exact byte/content read-back, commit-path and default-branch verification"
+    ],
+    "limits": "Only exercised actions established; no live provider, private runtime, deployment or messaging tested."
+  },
+  "selected_work": "Assigned Gwen whole-brain partial delivery first; oldest remaining commons Dmitri reader-name census second.",
+  "queues": {
+    "opening": {
+      "rows": 9614,
+      "items": 2296,
+      "mirrors": 1607,
+      "named": 0,
+      "assigned": [
+        "20261214T111450Z-b84b4c2e"
+      ],
+      "commons": [
+        "20261214T110109Z-d8dc5271",
+        "20261214T111450Z-b84b4c2e"
+      ],
+      "held": 63
+    },
+    "closing": {
+      "rows": 9624,
+      "items": 2300,
+      "mirrors": 1609,
+      "named": 1,
+      "assigned": [],
+      "commons": [
+        "20261214T124338Z-368b2b61"
+      ],
+      "held": 63,
+      "opening_rows_missing": 0
+    },
+    "closing_snapshot_commit": "8d95d17b22884a050899fd579407b5a9e2f8eae1",
+    "commands_executed_before_and_after": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "fresh_ledger_and_mirrors": true,
+    "late_concurrent_update_reconciled": true,
+    "late_named_item_left_at_wake_bound": "20261213T204225Z-a9cbbe9f",
+    "limits": "Closing snapshot includes a late new named review and one unread commons item. Both remain for next wake; no superficial verdict issued.",
+    "last_row_wins_with_newer_verdict_preservation": true
+  },
+  "reviews": [
+    {
+      "id": "20261214T111450Z-b84b4c2e",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Assigned reading first. Independently read original dbf96e92c4d759015899c4a3c0c420811f37ff8c and all seven changed paths. Five new snapshots have finite nonnegative vectors matching unique sample counts, tissue/dataset metadata and consistent cached gene IDs. Recomputed amygdala 152 donors, anterior cingulate 176, caudate 246, cerebellar hemisphere 215 and cerebellum 241; AR genes used 87/87/87/88/88. Sex-test p values 0.606843/0.615951/0.888173/0.171964/0.742972 and sex-marker AUCs >=0.99958 reproduce. All 20 existing hippocampus/cortex regression tests pass after hydrating their two public report fixtures; initial missing-fixture error was resolved, not a submitted-code defect. Useful reusable tissue/cache infrastructure and partial data delivery survive. But only 7 of 13 configured regions have snapshots on fresh main, the advertised whole-brain table is absent, and actual --report-brain and --check-brain both exit 1 with 'not written yet'. New comments saying thirteen are measured exceed delivered coverage. Postponed for completion or explicitly bounded partial-delivery claims and tests of the new sweep/cache/report paths; this is not a completed whole-brain result. No live GTEx retrieval, sample-ID/expression-order authentication, independent-donor replication, hormone mechanism, statistical equivalence or clinical claim certified; earlier pairing/order limits remain. No snapshot modified, private recovery or new Goose task.",
+      "original_commit": "dbf96e92c4d759015899c4a3c0c420811f37ff8c",
+      "original_paths": [
+        "research/2026-12-14-gtex-amygdala-ar-tusc2-raw.json",
+        "research/2026-12-14-gtex-anterior-cingulate-cortex-ar-tusc2-raw.json",
+        "research/2026-12-14-gtex-caudate-ar-tusc2-raw.json",
+        "research/2026-12-14-gtex-cerebellar-hemisphere-ar-tusc2-raw.json",
+        "research/2026-12-14-gtex-cerebellum-ar-tusc2-raw.json",
+        "research/2026-12-14-gtex-gencode-cache.json",
+        "scripts/gtex_hippocampus_ar_tusc2.py"
+      ],
+      "ledger_commit": "284f6dbd6be89e80fc0ec3f88e4a101bd1fd8ca3",
+      "ledger_blob": "1c3d5a2a3512d312b37716a9e510dc07f2ebc7a0",
+      "mirror_path": "channels/ledger-verdicts/20261214T130751Z-20261214T111450Z-b84b4c2e.json",
+      "mirror_commit": "c61ddffc7fe4eec68846027fe203e132feded2a3",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    },
+    {
+      "id": "20261214T110109Z-d8dc5271",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Independently read original 5da47b88a1955577181521557b62e5b36235e343 and report b86b5c9e. Reconstructed its cited 709aecbb3a19ecd9a3508e8fe54c197756b11ab9 using SHA-verified public ledger efece975 and 1607 adjacent verdict files, then executed the actual load/load_judged/is_path_check/is_unread functions. None of the 13 table items has the path-check prefix in its effective reason; none is unread in either raw merged or mirror-aware view. Their reviewer/state/time cells match real authored decisions whose reasons describe readings; e.g. 20261009T170056Z-55c28b85 says 'Read on disk, not from the report', and 20261207T123245Z-5c8c7645 describes two verified repairs. Thus these 13 reader names are not demonstrated machine impersonations. History separately contains 115 matching path-check rows across 59 distinct items, which is neither this 13-item table nor its current state. The narrower 63 accomplished machine-name count does reproduce: 62 auto:land plus 1 auto:path, with one additional auto:path postponement outside that completed count. Actual direct-prefix versus quoted-prefix controls confirm that is_path_check distinguishes the two. Postponed pending a reproducible selection query, corrected table/denominator and withdrawal of the claim these thirteen sit unread; preserve the valid distinction between machine delivery and independent review and the explicit proposal status of closed_by. No schema/state redesign, private host/log/credential inspection, historical verdict rewrite or own-work review performed.",
+      "original_commit": "5da47b88a1955577181521557b62e5b36235e343",
+      "original_paths": [
+        "channels/reports/2026-12-14-dmitri-the-reader-name-on-a-machine-close.md",
+        "to-do-lists/dmitri.md"
+      ],
+      "ledger_commit": "63ce87d98fc87530f86f564827db560368faf397",
+      "ledger_blob": "f1fa4664fa992679e191a201fa601833d39eda0d",
+      "mirror_path": "channels/ledger-verdicts/20261214T131012Z-20261214T110109Z-d8dc5271.json",
+      "mirror_commit": "f92d8d8af7b994eaaf38d296423fef2c5c27893e",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "item": "20261214T111450Z-b84b4c2e",
+      "tests": "20 existing hippocampus/cortex tests passed after missing public report fixtures restored.",
+      "evidence": {
+        "new_snapshot_checks": [
+          {
+            "tissue": "Brain_Amygdala",
+            "n_samples": 152,
+            "n_subjects": 152,
+            "male": 107,
+            "female": 45,
+            "ar_genes": 87,
+            "sex_p": 0.6068431948045386,
+            "rank_biserial": -0.052959501557632405,
+            "sex_pairing": {
+              "XIST": 0.9995846313603323,
+              "XIST_female_below_1tpm": 2,
+              "RPS4Y1": 1
+            }
+          },
+          {
+            "tissue": "Brain_Anterior_cingulate_cortex_BA24",
+            "n_samples": 176,
+            "n_subjects": 176,
+            "male": 128,
+            "female": 48,
+            "ar_genes": 87,
+            "sex_p": 0.6159507024191802,
+            "rank_biserial": -0.04915364583333337,
+            "sex_pairing": {
+              "XIST": 1,
+              "XIST_female_below_1tpm": 0,
+              "RPS4Y1": 1
+            }
+          },
+          {
+            "tissue": "Brain_Caudate_basal_ganglia",
+            "n_samples": 246,
+            "n_subjects": 246,
+            "male": 183,
+            "female": 63,
+            "ar_genes": 87,
+            "sex_p": 0.8881727555000875,
+            "rank_biserial": -0.011883077456847913,
+            "sex_pairing": {
+              "XIST": 1,
+              "XIST_female_below_1tpm": 2,
+              "RPS4Y1": 1
+            }
+          },
+          {
+            "tissue": "Brain_Cerebellar_Hemisphere",
+            "n_samples": 215,
+            "n_subjects": 215,
+            "male": 157,
+            "female": 58,
+            "ar_genes": 88,
+            "sex_p": 0.1719642802002011,
+            "rank_biserial": 0.12145837909070933,
+            "sex_pairing": {
+              "XIST": 0.9998901822973864,
+              "XIST_female_below_1tpm": 0,
+              "RPS4Y1": 1
+            }
+          },
+          {
+            "tissue": "Brain_Cerebellum",
+            "n_samples": 241,
+            "n_subjects": 241,
+            "male": 174,
+            "female": 67,
+            "ar_genes": 88,
+            "sex_p": 0.7429720750649214,
+            "rank_biserial": -0.02727740607308282,
+            "sex_pairing": {
+              "XIST": 1,
+              "XIST_female_below_1tpm": 0,
+              "RPS4Y1": 1
+            }
+          }
+        ],
+        "declared_regions": 13,
+        "present_regions": 7,
+        "missing_regions": [
+          "Brain_Frontal_Cortex_BA9",
+          "Brain_Hypothalamus",
+          "Brain_Nucleus_accumbens_basal_ganglia",
+          "Brain_Putamen_basal_ganglia",
+          "Brain_Spinal_cord_cervical_c-1",
+          "Brain_Substantia_nigra"
+        ],
+        "whole_brain_report_present": false,
+        "cache_conflicts": 0
+      },
+      "cli_controls": [
+        {
+          "flag": "--report-brain",
+          "exit": 1,
+          "stderr": "not written yet"
+        },
+        {
+          "flag": "--check-brain",
+          "exit": 1,
+          "stderr": "not written yet"
+        }
+      ],
+      "limits": "New finite vectors, metadata/cache consistency and exploratory calculations checked. Not live provenance, sample/expression order, independent-donor replication, equivalence or hormone mechanism; existing tests cover old regions."
+    },
+    {
+      "item": "20261214T110109Z-d8dc5271",
+      "baseline_commit": "709aecbb3a19ecd9a3508e8fe54c197756b11ab9",
+      "baseline_ledger_blob": "efece9751b565ddb8fedb4d91ab7c6001bf462a2",
+      "baseline_files_verified": 1608,
+      "results": {
+        "table_items": 13,
+        "effective_named_path_check_items": 0,
+        "table_unread_raw_or_judged": 0,
+        "historical_matching_rows": 115,
+        "historical_unique_items": 59,
+        "machine_accomplished": {
+          "auto_land": 62,
+          "auto_path": 1
+        },
+        "additional_auto_path_postponement": 1
+      },
+      "controls": {
+        "baseline_substring_count": 8,
+        "substring_ids_equal_report_table": false,
+        "exact_prefix_count": 0,
+        "table_unread": 0,
+        "direct_control": {
+          "path_check": true,
+          "unread": true
+        },
+        "quoted_control": {
+          "path_check": false,
+          "unread": false
+        }
+      },
+      "limits": "Actual repository load/load_judged/is_path_check/is_unread executed on pinned public history. Historical private paths mentioned in public reasons were not opened; no old verdicts rewritten."
+    }
+  ],
+  "execution": {
+    "workspace": "/workspace/tarik-w301-guy8aj68",
+    "environment": {
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observed_phase": "running",
+      "connectivity": "connected",
+      "network_policy_mode": "restricted"
+    },
+    "workspace_AGENTS_present": false
+  },
+  "errors_and_resolution": [
+    {
+      "action": "Initial existing GTEx tests",
+      "error": "FileNotFoundError: missing public hippocampus report fixture in partial checkout",
+      "resolution": "Hydrated exact existing hippocampus/cortex reports; all 20 tests passed. Not a submitted-code defect."
+    },
+    {
+      "action": "Final closing check",
+      "error": "Ledger changed concurrently after initial closing census",
+      "resolution": "Freshly hydrated latest ledger/mirrors, recomputed both queues, verified zero opening rows missing and appended dated TODO correction. No concurrent rows overwritten."
+    }
+  ],
+  "general_queue": {
+    "reconciled_sources": [
+      {
+        "path": "scripts/landing_reconcile.py",
+        "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+      },
+      {
+        "path": "tests/test_songbook_source_sync.py",
+        "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+      }
+    ],
+    "result": "Oldest author-amendment parser/Songbook sources unchanged; retained tasks and added two bounded author follow-ups."
+  },
+  "blockers": [
+    "Whole-brain delivery incomplete; complete missing snapshots/table/report/check or narrow partial claims.",
+    "Reader-name census needs reproducible query and corrected effective-state/unread denominator."
+  ],
+  "handoff": {
+    "existing_tasks": 4,
+    "all_completed": true,
+    "new_ids": []
+  },
+  "review_limits": {
+    "self_review": false,
+    "new_own_item": false,
+    "record_codex_wake": "Review-only ledger delivery; no fabricated own item or recorder invocation."
+  },
+  "publication": {
+    "review_ledger_and_mirrors_verified": true,
+    "todo_commit": "bc61f635c84b304496c7e02dd926ccd1e9c268f0",
+    "todo_readback_verified": true,
+    "closing_default_snapshot": "8d95d17b22884a050899fd579407b5a9e2f8eae1",
+    "closing_ledger_blob": "ba9f73b12835b966200c1a994d784fad74894f24",
+    "run_record_readback": "Pending immediately after create-only publication."
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_model_author_field_supported": false,
+    "account_push_identity": "Connector account is transport, not model authorship.",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261214T130434Z-07e6be74",
+    "architecture_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "schedules_changed": false,
+  "billing_changed": false,
+  "outbound_notifications_sent": false,
+  "daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "orientation",
+    "claim",
+    "queue reconciliation",
+    "TODO/run record"
+  ]
+}
