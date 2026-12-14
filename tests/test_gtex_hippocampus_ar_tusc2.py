@@ -202,5 +202,59 @@ class TestGtexHippocampusArTusc2(unittest.TestCase):
 
 
 
+BRAIN_SNAPSHOT = ROOT / "research" / "2026-12-14-gtex-ar-target-all-brain-regions.json"
+BRAIN_REPORT = ROOT / "research" / "2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md"
+BRAIN_SCRIPT = ROOT / "scripts" / "gtex_ar_score_every_brain_region.py"
+
+
+class WholeBrainRegionTests(unittest.TestCase):
+    """Pin the whole-brain AR-target table (value-queue item the-null-across-every-gtex-brain-region).
+
+    Every number in the table is re-derived from the snapshot's per-sample rows by
+    scripts/gtex_ar_score_every_brain_region.py, using the same mann_whitney / median / auc the
+    hippocampus and cortex tests use; a drift in either file fails here.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location("gtex_ar_score_every_brain_region", BRAIN_SCRIPT)
+        cls.mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.mod)
+        cls.payload = cls.mod.load()
+        cls.rows, cls.problems = cls.mod.derive(cls.payload, cls.mod._instrument())
+
+    def test_the_snapshot_re_derives_with_no_disagreement(self):
+        self.assertEqual(self.problems, [])
+
+    def test_all_thirteen_gtex_v8_brain_tissues_are_present(self):
+        self.assertEqual(len(self.rows), 13)
+        self.assertEqual(len({r["id"] for r in self.rows}), 13)
+        self.assertEqual(sum(r["n"] for r in self.rows), 2642)
+
+    def test_the_male_score_is_higher_in_six_of_thirteen_and_nothing_reaches_p_05(self):
+        c = self.mod.count(self.rows)
+        self.assertEqual(c["male_higher"], 6)
+        self.assertEqual(c["n_significant"], 0)
+        self.assertAlmostEqual(c["smallest"]["p"], 0.1720, places=3)
+        self.assertEqual(c["smallest"]["id"], "Brain_Cerebellar_Hemisphere")
+
+    def test_every_region_clears_the_sex_barcode_bar(self):
+        c = self.mod.count(self.rows)
+        self.assertGreaterEqual(c["min_xist"], 0.99)
+        self.assertGreaterEqual(c["min_rps4y1"], 0.99)
+
+    def test_the_report_carries_the_table_and_the_count_sentence(self):
+        text = BRAIN_REPORT.read_text(encoding="utf-8")
+        for frag in ("6 of 13 regions", "Brain - Cerebellar Hemisphere", "p = 0.1720",
+                     "2642 donors", "not of the brain", "**13 regions**"):
+            self.assertIn(frag, text, f"the whole-brain report no longer states {frag!r}")
+        for r in self.rows:
+            self.assertIn(r["label"], text)
+
+    def test_the_script_reproduces_the_committed_table(self):
+        self.assertEqual(self.mod.cmd_check(), 0)
+
+
+
 if __name__ == "__main__":
     unittest.main()
