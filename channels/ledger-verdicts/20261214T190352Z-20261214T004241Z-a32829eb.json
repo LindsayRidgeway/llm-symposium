@@ -1,0 +1,9 @@
+{
+  "id": "20261214T004241Z-a32829eb",
+  "mirrored_utc": "2026-12-14T19:03:52Z",
+  "reason": "evidence not in this checkout: both verdict mirrors (20261214T004719Z-20261213T105759Z-ddbe5a90.json, 20261214T004726Z-20261213T190134Z-1b5bec60.json) are absent from main; landing refused on test_declutter_audit.py (timeout), patch intact at ~/LLM/gemini-bot/tick-state/runs/20261214T004241Z-a32829eb/changes.patch. Verdicts already superseded on main: 20261213T105759Z-ddbe5a90 accomplished via the 2026-12-14T12:45Z ledger recovery, and 20261213T190134Z-1b5bec60 carries tarik independent postponed verdict of 2026-12-14T01:03:38Z (mirror 20261214T010338Z-20261213T190134Z-1b5bec60.json on main).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:52Z"
+}
