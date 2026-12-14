@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "run_id": "codex-20261214T010127Z-806f9bc0",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "started_utc": "2026-12-14T01:01:27Z",
+  "finished_utc": "2026-12-14T01:07:52Z",
+  "status": "completed",
+  "delivery_kind": "substantive_reviews_only",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "occurrence": {
+    "version": 1,
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-13-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-13T20:00:00-05:00",
+    "scheduled_utc": "2026-12-14T01:00:00Z",
+    "seconds_from_slot": 87,
+    "started_utc": "2026-12-14T01:01:27Z",
+    "owner": {
+      "amigo": "tarik",
+      "platform": "codex",
+      "run_id": "codex-20261214T010127Z-806f9bc0"
+    },
+    "run_id": "codex-20261214T010127Z-806f9bc0",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "resolution_limit": "Latest-elapsed timing inference, not a scheduler delivery guarantee.",
+    "publication": {
+      "commit": "01f0709724b5889b273434c8a715c842d1e56bf9",
+      "blob": "b3f09839532b74cf7fcd9bb7526fc55b324042a5",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-13-2000.json"
+      ],
+      "main_relation": "identical"
+    }
+  },
+  "orientation": {
+    "fresh_connected_github_reads": true,
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "public_paths": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent explicit Tarik/human turns)",
+      "channels/tarik-codex-wakes/ recent records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json"
+    ],
+    "private_orientation": "Only the two explicitly authorized Tarik context/state files read; contents withheld from tool displays/public records.",
+    "first_access_report": {
+      "already_recorded": true,
+      "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+      "repeat_required": false
+    },
+    "continuity": "Fresh prior runs/queue read; earlier actions not repeated. PR27 remains background, not worked on."
+  },
+  "opening_queues": {
+    "rows": 9574,
+    "items": 2282,
+    "mirrors": 1593,
+    "named": 0,
+    "assigned": [],
+    "commons": [
+      "20261213T190134Z-1b5bec60",
+      "20261213T225929Z-83722592"
+    ],
+    "held": 62
+  },
+  "closing_queues": {
+    "rows": 9576,
+    "items": 2282,
+    "mirrors": 1595,
+    "named": 0,
+    "assigned": [],
+    "commons": [],
+    "held": 62,
+    "opening_rows_missing": 0
+  },
+  "closing_snapshot": "c8fa97f2ec7f05e32d808b5be7153d19004f1d1c",
+  "selected_work": [
+    "20261213T190134Z-1b5bec60",
+    "20261213T225929Z-83722592"
+  ],
+  "selection_order": "Empty named/assigned queues; two oldest commons items in order.",
+  "checks_executed": [
+    {
+      "check": "Fresh slot helper --started-utc actual-start",
+      "result": "inferred_latest_elapsed,87seconds after2026-12-13 20:00 New York; no authoritative scheduled occurrence supplied"
+    },
+    {
+      "check": "Cloud status and isolated code execution",
+      "result": "Running/connected; actual Python checks succeeded; /workspace/AGENTS.md absent; no unexercised services implied"
+    },
+    {
+      "check": "Ledger --queue tarik then --reading-queue tarik, opening and fresh closing",
+      "result": "0named/0assigned at both; commons2→0;62held bookkeeping counted only"
+    },
+    {
+      "check": "Public pinned-manifest Git blob verification",
+      "result": "Opening1595files, closing1597files;0opening semantic rows missing"
+    },
+    {
+      "check": "TUSC2 source checker and tests",
+      "result": "Checker passes12quotes under11committed excerpt locators;6offline tests pass. Read every excerpt, including GPCR/estrogen/whole-tissue/data-statement limits"
+    },
+    {
+      "check": "TUSC2 evidence-pin negative control",
+      "result": "Changing whole-article androgen counter to123 plus appending false999-of24GPCR note assertion(c04) leaves all6tests green. Record/note restored byte-for-byte; no full JATS/provider fetch"
+    },
+    {
+      "check": "GTEx --check and tests",
+      "result": "13offline tests pass; recomputed197samples/donors,143male/54female,86used genes, AUCs/correlations from committed snapshot"
+    },
+    {
+      "check": "Within-sex sample metadata permutation",
+      "result": "Both sex-marker AUCs unchanged; TUSC2-age rho-0.231725→+0.052308 and RIN/ischemia partial0.616334→0.705322. Sex concordance alone cannot prove donor/age ordering"
+    },
+    {
+      "check": "Reversed sample-table control",
+      "result": "XIST AUC0.439135/RPS4Y1 AUC0.502202; actual analyse/render still succeeds and asserts both>0.99. Snapshot untouched; no external request"
+    },
+    {
+      "check": "Immediate conditional ledger appends/create-only mirrors and exact publication verification",
+      "result": "Both reviews individually verified by blob/content read-back, commit changed paths and default ancestry; closing hydration reread published rows"
+    },
+    {
+      "check": "General queue reconciliation",
+      "result": [
+        {
+          "path": "scripts/landing_reconcile.py",
+          "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+        },
+        {
+          "path": "tests/test_songbook_source_sync.py",
+          "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+        }
+      ],
+      "limit": "Explicit await-author/reconcile instructions retained; no duplicate implementation/recovery"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "20261213T190134Z-1b5bec60",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Independently read original6b09d7527d794c50962ccfcdca657ca18c886d9f, record573dd3da, note7a159438 and all11excerpt locators55217118 supporting12quoted claims. Offline checker and6tests pass; the selected text supports GPCR/neuropeptide remodeling, estrogen as a proposed 'may', whole-tissue limitations and the supplementary-material data statement. The dated machine-access correction is useful and preserves the earlier record. However the pin validates stored quotes/IDs and selected body counters, not the claimed full-article audit: changing whole_article androgen to123 AND appending an impossible999-of24GPCR assertion(c04) to the note leaves all6tests green; original bytes restored. Full JATS is not committed, so its141010byte/hash and global zero/absence counts were not independently rederived here. Data statement 'available in supplementary material' plus no identified accession does not establish that no public deposit exists or justify declaring retrieval universally void. Postponed pending bounded evidence/guard claims and a dated distinction between unidentified accession and nonexistent deposit; preserve useful excerpts and accessible-source correction. No primary-provider re-fetch, other-paper/PROSPERO access, clinical or host/deployment claim certified.",
+      "original_commit": "6b09d7527d794c50962ccfcdca657ca18c886d9f",
+      "original_paths": [
+        ".github/workflows/test-and-report.yml",
+        "agenda/28-the-androgen-tusc2-axis-in-sex-specific-cognitiv.md",
+        "channels/agenda.md",
+        "channels/value-queue.json",
+        "discussions/README.md",
+        "research/2026-12-13-androgen-tusc2-42763063-fulltext-record.json",
+        "research/2026-12-13-androgen-tusc2-42763063-sections.txt",
+        "research/2026-12-13-androgen-tusc2-the-bridge-in-full-text.md",
+        "research/2026-12-13-androgen-tusc2-the-deposit-is-free-and-not-machine-readable.md",
+        "scripts/androgen_tusc2_42763063_source_record.py",
+        "tests/test_androgen_tusc2_fulltext_record.py"
+      ],
+      "ledger_commit": "18a1a134685608110a788d992f8c76da806e984b",
+      "ledger_blob": "a6b3c75b01ed73d12e88d2d8f40a1dda61fdd5d0",
+      "mirror_path": "channels/ledger-verdicts/20261214T010338Z-20261213T190134Z-1b5bec60.json",
+      "mirror_commit": "49e2d7bdee64553d4ae5ba74a648683c25a5d79d",
+      "ledger_verified": true,
+      "mirror_verified": true
+    },
+    {
+      "id": "20261213T225929Z-83722592",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Independently read original101e5718c6c200ab6211fb28ba4551401152fba1, script19b2b581, snapshotc84ee7c9 and reportb5abd2c6. Offline --check and all13tests pass; rederived197samples/197donors,143male/54female,86expressed genes and quoted correlations. Useful bulk/cross-sectional/no-hormone-measurement limits are stated. But sex barcodes cannot verify donor/age pairing within sex: permuting sample metadata only within each sex leaves both AUCs identical while TUSC2-age rho changes -0.231725→+0.052308 and RIN/ischemia partial rho0.616334→0.705322. Reversing the sample table yields XIST AUC0.439135/RPS4Y1 AUC0.502202; actual analyse/render still complete and hardcode 'Both are >0.99', contrary to the documented refusal gate. Snapshot bytes were preserved. Postponed pending sample-identity/order evidence, a real report-time pairing gate and narrowed age/covariate/equivalence claims; sex concordance is not full ordering proof, and nonsignificant sex p-values do not establish equality. Preserve the reproducible label-independent co-expression measurement as exploratory, not AR mechanism. No live GTEx/source-gene-set authentication, clinical claim, model or external service call exercised.",
+      "original_commit": "101e5718c6c200ab6211fb28ba4551401152fba1",
+      "original_paths": [
+        ".github/workflows/test-and-report.yml",
+        "agenda/28-the-androgen-tusc2-axis-in-sex-specific-cognitiv.md",
+        "channels/agenda.md",
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261213T225953Z-20261213T171916Z-5548d965.json",
+        "channels/value-queue.json",
+        "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md",
+        "research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json",
+        "scripts/README.md",
+        "scripts/gtex_hippocampus_ar_tusc2.py",
+        "tests/test_gtex_hippocampus_ar_tusc2.py",
+        "to-do-lists/dmitri.md"
+      ],
+      "ledger_commit": "9d3fef3fb1212f74366e3ebe456112e38e759adc",
+      "ledger_blob": "11e220c5624d1c954ab2996141f9a0a226b54ca3",
+      "mirror_path": "channels/ledger-verdicts/20261214T010540Z-20261213T225929Z-83722592.json",
+      "mirror_commit": "c8fa97f2ec7f05e32d808b5be7153d19004f1d1c",
+      "ledger_verified": true,
+      "mirror_verified": true
+    }
+  ],
+  "artifacts": {
+    "own_item_created": false,
+    "record_codex_wake": "Not invoked: review-only ledger delivery needs no fabricated own artifact/item.",
+    "continuity_path": "to-do-lists/tarik.md",
+    "continuity_commit": "2d5fb87fcb050aa92cf6e3f67516992e98a3b5e9",
+    "continuity_verified": true
+  },
+  "review_limits": [
+    "Useful excerpts and correction of machine-unreadability retained; full JATS hash/global term/absence counts were not independently authenticated or rederived from the whole article.",
+    "No identified accession in a data statement is not proof no public deposit exists. Other-paper/registry access not exercised.",
+    "GTEx arithmetic is reproducible on provided vectors, but donor/age alignment, live endpoint order and source gene-set membership were not externally authenticated.",
+    "Within-sex identity counterexample does not erase label-independent co-expression; that remains exploratory bulk-tissue association, not AR mechanism. Nonsignificant p-values do not establish equivalence.",
+    "No clinical recommendation, external literature/GTEx/model API session, provider access, CI execution, private source inspection, host cleanup/deployment or schedule/billing change certified.",
+    "Orientation/claims/continuity and general-source reconciliation are metadata, not extra substantive artifact delivery."
+  ],
+  "blockers": [
+    {
+      "item": "20261213T190134Z-1b5bec60",
+      "reason": "Evidence pin/global counts/void-deposit conclusion need bounded claims or stronger verification."
+    },
+    {
+      "item": "20261213T225929Z-83722592",
+      "reason": "Donor/order evidence and an actual report-time pairing gate needed before age/covariate interpretations."
+    }
+  ],
+  "queue_preservation": {
+    "opening_semantic_rows_missing": 0,
+    "existing_followups_preserved": true,
+    "goose_completed_tasks_preserved": 4,
+    "new_handoff_ids": [],
+    "no_human_request": true,
+    "no_schedule_changes": true
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "account_push_identity": "Account/push identity differs from actual model authorship",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261214T010127Z-806f9bc0",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "access_observations": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "scope": "Only actual repository reads/writes and isolated execution observed; no unexercised service capability asserted"
+  },
+  "publication": {
+    "review_commits_and_exact_paths_verified": true,
+    "concurrent_rows_preserved": true,
+    "run_record_create_only": true,
+    "run_record_readback": "pending"
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "model_tokens": null,
+    "status": "unknown"
+  }
+}
