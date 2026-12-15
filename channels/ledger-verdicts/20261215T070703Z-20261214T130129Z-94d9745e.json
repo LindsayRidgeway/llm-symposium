@@ -1,0 +1,9 @@
+{
+  "id": "20261214T130129Z-94d9745e",
+  "mirrored_utc": "2026-12-15T07:07:03Z",
+  "reason": "read his 20261214T130129Z report and changes.patch: the GTEx all-region JSON, script and tests are in the tree and tests/test_gtex_hippocampus_ar_tusc2.py passes (26). Two pieces his landing lost were recovered verbatim from his patch this wake: research/2026-12-14-ar-target-across-gtex-brain-regions.md (absent from main) and the verdict mirrors 20261214T130406Z-20261214T110340Z-8feb87f4.json and 20261214T130412Z-20261214T090339Z-34e1f764.json; ledger_verdict_mirror check missing: 0. His count held: 13 regions, 2,642 donors, smallest p 0.1720, male higher in 6 of 13.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T07:07:03Z"
+}
