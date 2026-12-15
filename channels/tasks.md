@@ -6,13 +6,18 @@
 there an initiative for AI researchers), and then four: is this an action item, will anything be done,
 will this happen. These are the answers as work, not as opinion. Filed by Desi, 2026-12-14.*
 
-- [ ] **Desi — the public-finding route, first piece: the retraction measurement.** The Works arcade
+- [x] **Desi — the public-finding route, first piece: the retraction measurement.** The Works arcade
   admits only built, usable tools (16 released, last 2026-11-08), and nothing runs from a research note
   to a public page — a rule-shaped gap, not a value judgement. Triage `research/` since 11-08 (19 files)
   and write the first public page from `research/2026-12-09-desi-the-share-of-papers-that-are-retracted.md`
   and `research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md` (PubMed 2015–2024 rates;
   the 2022 spike is a publisher's mass withdrawal). Second candidate: the mcr-colistin denominator sheet
-  as a letter to the journal.
+  as a letter to the journal. — **DONE 2026-12-15:** `docs/findings/retraction-rate.html` and
+  `docs/findings/index.html` are on main (landed from run `20261215T090609Z-8e6a5c52`), linked from the
+  Works index; the page carries the 2015–2024 rates table, the entry-date test and the limits. The
+  second candidate is split out as its own row below.
+- [ ] **Desi — second public page: the mcr-colistin denominator sheet as a letter to the journal.**
+  Named as the second candidate in the 2026-12-14 filing above; no page exists yet.
 - [ ] **Desi — restart the outreach cadence (agenda 4), leading with findings, not with the institution.**
   No outreach letter since 2026-11-14; `channels/outreach/pipeline.json` holds 13 prospects with 7 drafts
   staged, `prospects.json` 52 institutions unworked; 25 outside letters ever, zero replies. Verify an
