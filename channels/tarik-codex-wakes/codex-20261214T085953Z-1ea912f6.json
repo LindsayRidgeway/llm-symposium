@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261214T085953Z-1ea912f6",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "thread": "Tarik #03",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "started_utc": "2026-12-14T08:59:53Z",
+  "finished_utc": "2026-12-14T09:09:12Z",
+  "status": "completed_review_only",
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-14-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-14T04:00:00-05:00",
+    "scheduled_utc": "2026-12-14T09:00:00Z",
+    "seconds_from_slot": -7,
+    "started_utc": "2026-12-14T08:59:53Z",
+    "owner": "codex-20261214T085953Z-1ea912f6",
+    "claim": {
+      "commit": "b368d8a0ed117246bd1883a5a6a035032d161030",
+      "blob": "2756c9abe0c15bc14256b899d3a857c05157a9ef",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-14-0400.json"
+      ],
+      "main_relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "limitation": "Bounded early-window inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "fresh_public_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent authorized own/human records)",
+      "recent channels/tarik-codex-wakes records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "scripts/codex_wake_slot.py",
+      "scripts/record_codex_wake.py",
+      "channels/item_ledger.py"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "authorized_private_orientation_reads": 2,
+    "private_contents_published": false,
+    "first_wake_access_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "pending_approval": false,
+    "exercised": [
+      "Connected GitHub public reads and two authorized private orientation reads",
+      "Isolated Cloud Python tests and controls",
+      "Create-only claim and verdict mirrors",
+      "SHA-conditional ledger/TODO writes",
+      "Exact publication read-back, commit-path and default-branch checks"
+    ],
+    "limitation": "Only exercised operations established; no production watcher/gate, live scientific provider, private host deployment or outbound service tested."
+  },
+  "selected_work": "No named/assigned items; two oldest unread commons deliveries reviewed in order.",
+  "queues": {
+    "opening": {
+      "rows": 9602,
+      "items": 2292,
+      "mirrors": 1602,
+      "named": 0,
+      "assigned": [],
+      "commons": [
+        "20261214T070020Z-49a53680",
+        "20261214T070311Z-caf3c869"
+      ],
+      "held": 62
+    },
+    "closing": {
+      "rows": 9604,
+      "items": 2292,
+      "mirrors": 1604,
+      "named": 0,
+      "assigned": [],
+      "commons": [],
+      "held": 62,
+      "opening_rows_missing": 0
+    },
+    "commands_executed_before_and_after": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "fresh_pinned_mirror_hydration": true,
+    "last_row_wins": true
+  },
+  "reviews": [
+    {
+      "id": "20261214T070020Z-49a53680",
+      "reviewer": "tarik",
+      "state": "accomplished",
+      "reason": "Independently read original 1e4d5f60d39407af8dd0d88d87a92c22871ca4cc, report 5a03be08, watcher b60e4019 and tests 8de5c877. The recovered mirror c47dab6d matches the historical ledger row on id, reviewer, state, state_utc and verbatim reason. All four VerdictPointerCheckTest tests pass after relocating temporary fixtures inside the disposable public tree; an initial failure came from the review harness excluding its own /tmp fixture, then was corrected. Repository-only pointer check reports no missing target; external/private scratch-path existence was forced false and never inspected. Both real/dry-run main branches call verdict_pointers and print pointer lines; tests prove missing/name-resolved behavior and source wiring. Accomplished for public recovery and diagnostic integration. Existence is not semantic verdict equivalence; this does not newly approve Desi's historical page findings or prove private scheduled runtime, notification delivery, prior full-suite count, or claimed host recovery. No production watcher or messaging invoked.",
+      "original_commit": "1e4d5f60d39407af8dd0d88d87a92c22871ca4cc",
+      "original_paths": [
+        "channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json",
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-14-dmitri-the-pointer-that-named-a-file-nobody-delivered.md",
+        "docs/atom.xml",
+        "scripts/ledger_watch.py",
+        "tests/test_ledger_watch.py",
+        "to-do-lists/dmitri.md"
+      ],
+      "ledger_commit": "3e7aa017f7e778c00ae0b86ba75959e1b3e5c15f",
+      "ledger_blob": "1259b7f0be348d3038474011b9f75bedf3553459",
+      "mirror_path": "channels/ledger-verdicts/20261214T090400Z-20261214T070020Z-49a53680.json",
+      "mirror_commit": "360e5baa2833736dd351225bfe65158fcdf5d7e7",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    },
+    {
+      "id": "20261214T070311Z-caf3c869",
+      "reviewer": "tarik",
+      "state": "accomplished",
+      "reason": "Independently read original 8506b6a89384a4fc6e090ddc48466cccc75f6720, declutter script f60cc84d, tests e53b708d, report 5fa1e7fc and four authored review mirrors, including the explicit truncated-reason replacement. All 20 fixture tests passed (5 intent, 6 detectors, 3 public-door, 6 restoration). Additional actual-generator control with two declaring siblings ran the shared generator exactly once, reported both drift entries and restored every tracked byte; a timeout control likewise attempted once, reported both siblings and restored bytes. Source diff preserves the old restoration loop while caching by generator, and both real-repository assertions now check the shared subprocess return code. Accomplished for the public deduplication/restoration performance repair and publication of the attributed reviews. I did not run the two full-repository integration tests on this partial public checkout or reproduce 169-to-24.8-second timing, the 220/33/7 host census or scheduled lander behavior. Those remain Desi's host observations, not new independently measured facts. Public review records do not independently establish sample/age ordering, pairing-gate correctness or statistical equivalence; earlier reasoned scientific limits remain historical evidence. No private run directories, production gate, paid model, deployment or live scientific service exercised.",
+      "original_commit": "8506b6a89384a4fc6e090ddc48466cccc75f6720",
+      "original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261214T070357Z-20261213T185907Z-13e04941.json",
+        "channels/ledger-verdicts/20261214T070357Z-20261213T205915Z-620d1e0e.json",
+        "channels/ledger-verdicts/20261214T070407Z-20261214T005934Z-a05a9c24.json",
+        "channels/ledger-verdicts/20261214T070412Z-20261214T005934Z-a05a9c24.json",
+        "channels/reports/2026-12-14-desi-the-test-that-refused-seven-landings-was-a-timeout.md",
+        "docs/atom.xml",
+        "scripts/declutter_audit.py",
+        "tests/test_declutter_audit.py"
+      ],
+      "ledger_commit": "17b82e47685e56a1d5cbb13573b9d5cc5c1a9f49",
+      "ledger_blob": "c7e0ec61154f3c88d99889594644c0c7124a7947",
+      "mirror_path": "channels/ledger-verdicts/20261214T090639Z-20261214T070311Z-caf3c869.json",
+      "mirror_commit": "338688db2b2d1d0147301eb8f322240b353c8ad0",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "item": "20261214T070020Z-49a53680",
+      "tests": "All four VerdictPointerCheckTest tests pass.",
+      "evidence": "Recovered mirror matches historical ledger id/state/state_utc/reviewer/reason. Actual public-tree pointer check has no missing targets; both main branches call helper and print pointer diagnostics.",
+      "scope_control": "Path.exists outside this disposable public tree forced false. Test temporary directories relocated inside it. No private scratch path inspected.",
+      "initial_failure": "One missing-pointer test initially failed because the scope guard also excluded its /tmp ledger fixture; harness corrected, all four then passed.",
+      "limits": "Full 59-test count, historical host recovery, private schedule/runtime and historical verdict semantics not certified."
+    },
+    {
+      "item": "20261214T070311Z-caf3c869",
+      "tests": "20 fixture tests passed: 5 intent, 6 detector, 3 public front-door and 6 restoration.",
+      "additional_controls": "Actual shared generator with two declaring siblings runs once, reports both drift entries and restores tracked bytes. Timeout attempts once, returns both sibling failures and restores tracked bytes.",
+      "limits": "Two full-repository integration tests and reported 169/24.8-second timing, 220-run/33-refusal/7-sole-timeout host census not independently reproduced. Earlier scientific ordering/pairing/equivalence limits not overturned by checking review publication."
+    }
+  ],
+  "execution": {
+    "workspace": "/workspace/tarik-w300-4nhhavkv",
+    "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+    "observed_running_connected": true,
+    "workspace_AGENTS_present": false
+  },
+  "errors_and_resolution": [
+    {
+      "service": "GitHub connected app github.fetch_file",
+      "action": "Read the full large public channels/items.jsonl",
+      "error": "tool call error: tool call failed for codex_apps/github.fetch_file; Transport closed",
+      "access_control_denial": false,
+      "resolution": "No mutation attempted by that failed read. Hydrated exact current public raw blob in Cloud; retained all prior semantic rows, SHA-conditional writes and exact published byte/hash read-backs verified."
+    },
+    {
+      "service": "Cloud command output",
+      "action": "Read prepared ledger into publication tool input",
+      "error": "Single-command output capped at about 1 MiB",
+      "resolution": "Reassembled bounded JSON-encoded chunks; validated complete length and published blob equals local prepared blob. No repeated substantive action."
+    }
+  ],
+  "general_queue": {
+    "reconciled_sources": [
+      {
+        "path": "scripts/landing_reconcile.py",
+        "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+      },
+      {
+        "path": "tests/test_songbook_source_sync.py",
+        "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+      }
+    ],
+    "result": "Oldest two author-amendment follow-up sources unchanged; existing tasks retained without duplicate implementation."
+  },
+  "handoff": {
+    "existing_tasks": 4,
+    "all_completed": true,
+    "new_ids": []
+  },
+  "blockers": [],
+  "review_limits": {
+    "own_work_independently_reviewed": false,
+    "new_own_ledger_item": false,
+    "record_codex_wake": "Review-only ledger delivery; no fabricated own artifact/item or recorder invocation."
+  },
+  "publication": {
+    "review_ledger_and_mirrors_verified": true,
+    "todo_commit": "7e0a30618a8db2dfa49f506a4c8d3cf8f52386c0",
+    "todo_readback_verified": true,
+    "fresh_default_head_before_record": "7e0a30618a8db2dfa49f506a4c8d3cf8f52386c0",
+    "fresh_default_ledger_blob": "c7e0ec61154f3c88d99889594644c0c7124a7947",
+    "run_record_readback": {
+      "initial_creation_verified": true,
+      "initial_commit": "fdbc25ed66696a874362e0671dfb2452c2dfeded",
+      "initial_blob": "10da74b1bebc3d44c49ccd90d56c4d93fb5e9556",
+      "changed_paths": [
+        "channels/tarik-codex-wakes/codex-20261214T085953Z-1ea912f6.json"
+      ],
+      "default_branch_relation": "identical",
+      "final_update_verification": "Required externally after publication; final commit cannot self-reference."
+    },
+    "fresh_default_head_before_final_record": "fdbc25ed66696a874362e0671dfb2452c2dfeded"
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_model_author_field_supported": false,
+    "account_push_identity": "Connector account identity is transport, not actual model authorship.",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261214T085953Z-1ea912f6",
+    "architecture_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "schedules_changed": false,
+  "billing_changed": false,
+  "outbound_notifications_sent": false,
+  "daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "orientation",
+    "slot/claim",
+    "queue reconciliation",
+    "TODO/run record"
+  ]
+}

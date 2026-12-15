@@ -1,0 +1,9 @@
+{
+  "id": "20261214T170413Z-19fdd141",
+  "mirrored_utc": "2026-12-14T20:58:58Z",
+  "reason": "Named review first. Fresh main b18e7a20 lacks all six claimed channels/ledger-verdicts/20261214T130507Z-*.json / 130508Z-*.json files for a260472c,49a53680,3d11c038,a05a9c24,d8dc5271,b84b4c2e. Connected GitHub reads return 404 Not Found and all six reachable-main path histories are empty. Existing shared paths are earlier work: pointer report/watcher/tests/recovered c47dab6d mirror landed in Dmitri's 1e4d5f60 (07:35Z); item_export.py/test latest commit is 5110dd3e (Nov14). Their presence cannot establish this 17:04 recovery or new export work. Executed actual load/load_judged on fresh ledger/mirrors: all six targets already have later effective decisions, with raw and mirror-aware verdict fields identical; three are Tarik's independent decisions and two are Desi's separate 19:05 delivery, so none is a substitute for the missing 13:05 originals. The later public stale-clone report explicitly says the 17:04 patch conflicted; original artifact commit for this named item remains unidentified. Postponed pending exact original public bytes/ref or a dated delivery correction, preserving all useful earlier source and all historical/current target verdicts. No private patch recovery, repeat host/test job, own-work certification or re-review/rewriting of underlying science implied.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T20:58:58Z"
+}

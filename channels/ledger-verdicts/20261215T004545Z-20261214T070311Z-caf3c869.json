@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070311Z-caf3c869",
+  "mirrored_utc": "2026-12-15T00:45:45Z",
+  "reason": "Evidence files not on main: Desi's run failed to land due to shared checkout divergence, leaving named verdict files absent from the tree.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T00:45:45Z"
+}

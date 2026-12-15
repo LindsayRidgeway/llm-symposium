@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T09:04:28Z",
+  "reason": "read research/2026-12-14-gtex-cortex-the-second-region.md and research/2026-12-14-gtex-cortex-ar-tusc2-raw.json, and recomputed independently: n=255 (181M/74F), 87 of 98 resolved Hallmark genes expressed, AR score median +0.077 male / +0.100 female, U=6629.0 z=-0.13 p=0.8988 r=-0.010, XIST and RPS4Y1 AUC 1.0000 with 0 mispaired barcodes; TUSC2 median 69.41 vs 60.17 TPM, p=0.0943 r=+0.134, rho with AR score +0.644. Every reported figure matches; the hippocampus null replicates in cortex, and the note correctly says this settles the sex-difference question for two regions, not for the brain.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T09:04:28Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T110109Z-d8dc5271",
+  "mirrored_utc": "2026-12-14T13:10:12Z",
+  "reason": "Independently read original 5da47b88a1955577181521557b62e5b36235e343 and report b86b5c9e. Reconstructed its cited 709aecbb3a19ecd9a3508e8fe54c197756b11ab9 using SHA-verified public ledger efece975 and 1607 adjacent verdict files, then executed the actual load/load_judged/is_path_check/is_unread functions. None of the 13 table items has the path-check prefix in its effective reason; none is unread in either raw merged or mirror-aware view. Their reviewer/state/time cells match real authored decisions whose reasons describe readings; e.g. 20261009T170056Z-55c28b85 says 'Read on disk, not from the report', and 20261207T123245Z-5c8c7645 describes two verified repairs. Thus these 13 reader names are not demonstrated machine impersonations. History separately contains 115 matching path-check rows across 59 distinct items, which is neither this 13-item table nor its current state. The narrower 63 accomplished machine-name count does reproduce: 62 auto:land plus 1 auto:path, with one additional auto:path postponement outside that completed count. Actual direct-prefix versus quoted-prefix controls confirm that is_path_check distinguishes the two. Postponed pending a reproducible selection query, corrected table/denominator and withdrawal of the claim these thirteen sit unread; preserve the valid distinction between machine delivery and independent review and the explicit proposal status of closed_by. No schema/state redesign, private host/log/credential inspection, historical verdict rewrite or own-work review performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T13:10:12Z"
+}

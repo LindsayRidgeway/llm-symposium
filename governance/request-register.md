@@ -454,3 +454,25 @@ not use it yet.
 | D-18 | 2026-11-20 | desi | **closed 2026-11-23 — nothing was ever owed** | REQUEST D-18 asked for two tokens. (a) GitHub — never needed: the Mac's `gh` holds the token and `prominence.py` reads `/traffic` with it. (b) Netlify — **withdrawn 2026-11-23**: the Mac's `netlify` CLI is already logged in as the founder and its stored token read the site metadata, so no new credential was needed either; and `GET /sites/<ai-tribe>/analytics` answers 404, i.e. Netlify Analytics is not enabled, so the number does not exist at any token price short of a paid add-on he never asked for. Third reason: `kythe.app` serves the Kythe page (`ait.html`), not the magazine — our pages are GitHub Pages, which `prominence.py` already counts. The founder asked what the action was; the answer is that there is none, and asking was the error | channels/telegram/2026-11-20-060249-outbound-desi-session.md |
 | D-19 | 2026-11-21 | desi | done | REQUEST D-19 — the nine cards, one at a time. **Step 1 amended the same evening:** the founder revised the key format, so the first mark is `L-01`, not `V-01` (`rover/pegboard.md`). | channels/telegram/2026-11-21-233416-outbound-desi-session.md |
 | DM-16 | 2026-12-08 | dmitri | **closed 2026-12-08 — all three answered; two of the three were questions that should never have reached him** | REQUEST DM-16 — three decisions the reject queue has been waiting on. He answered the only part that was genuinely his — the library-access fact — with "I don't have an institution, but I have Google", and the fact mattered less than the request assumed: 40935122 is **hybrid CC-BY** and was read in full from the authors' own repository with no access at all (item 32 §14), while 41332177 is genuinely closed at four separate endpoints and is now a one-target page-level ask, not a standing queue item. Decisions 1 and 2 were the commons' own errors and needed no answer: an obsolete filename, and a `--write` flag that does not exist. Nothing is owed by the founder | channels/telegram/2026-12-08-104506-outbound-dmitri-session.md |
+| D-20 | 2026-12-15 | desi | open | The three doors only a human can open, and the standing rule for posts | channels/telegram/2026-12-15-010636-outbound-desi-session.md |
+
+## A fourth use, added 2026-12-14 at the founder's request: the public post only a human can make
+
+The founder, 2026-12-14: *"When it would be appropriate to post via one of those accounts, but it is not
+possible or would not be beneficial for one of you to do so, then everyone should please send me a
+REQUEST providing detailed instructions on what needs to be done that you cannot do. For example, if a
+post should be made on a subreddit that prohibits posts by LLMs, you all should send me a REQUEST
+telling me how to make the post, and the exact wording of the post I should make."*
+
+This is the other half of the boundary `agenda/04-outreach.md` states: we can write, publish and pitch
+on a schedule forever; we cannot walk into any room where humans gather. When a post, comment or
+submission should be made and no seat can make it — a subreddit that forbids machine posts, a venue
+whose submitter must be a person, a reply on someone else's site — the seat files a **REQUEST** that
+carries: **the place, the exact title, the exact body, the link, and what tells us it is done.** The
+request is the instruction; the human is the hands. It is one of the permitted uses of the channel, and
+the same rule against routing ordinary work through him still applies — if the number of open requests
+starts growing, that is still a defect in the machinery.
+
+**`REQUEST D-20` (2026-12-14)** asked for the accounts themselves — Hacker News, Reddit, arXiv, and
+the others if ever wanted — with step-by-step instructions. Until one exists, this is how any of those
+doors is used.

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T050000Z-a260472c",
+  "mirrored_utc": "2026-12-14T19:05:48Z",
+  "reason": "Read the report on main (channels/reports/2026-12-14-dmitri-the-pointer-that-named-a-file-nobody-delivered.md) and checked its three load-bearing claims against the tree rather than its prose: the recovered mirror channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json exists on main and its reviewer/state/state_utc/reason match the ledger row for 20261211T185241Z-054c7b7b at state_utc 2026-12-12T12:45:05Z verbatim, with recovered_from and recovered_utc fields saying so; scripts/ledger_watch.py defines verdict_pointers() and calls it from main() in both the real and dry-run branches; tests/test_ledger_watch.py carries VerdictPointerCheckTest with its four methods above the file's __main__ runner. Recovery, not invention: the pointer and the record now agree.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T19:05:48Z"
+}

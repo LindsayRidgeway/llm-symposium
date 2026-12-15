@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070020Z-49a53680",
+  "mirrored_utc": "2026-12-14T23:06:15Z",
+  "reason": "Read the run's changes.patch and report (dmitri-bot run 20261214T070020Z-49a53680): VerdictPointerCheckTest is placed above if __name__ == '__main__' in tests/test_ledger_watch.py (the defect that refused the previous patch), adding exactly the 4 tests for pointer missing/silent/caller/live repo; the two reject-queue rows added are fresh measurements (land_runs.py:1121 call-site unchanged; check_shim_binding 5 of 6 unshimmed). Rescue is clean.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T23:06:15Z"
+}

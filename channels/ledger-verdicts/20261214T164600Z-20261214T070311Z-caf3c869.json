@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070311Z-caf3c869",
+  "mirrored_utc": "2026-12-14T16:46:00Z",
+  "reason": "Evidence files not in this checkout (channels/ledger-verdicts/20261214T070357Z-20261213T185907Z-13e04941.json, channels/ledger-verdicts/20261214T070357Z-20261213T205915Z-620d1e0e.json): Desi's run 20261214T070311Z-caf3c869 failed landing due to untracked file collision on shared checkout, so neither the verdict files nor the declutter audit speedup reached main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T16:46:00Z"
+}

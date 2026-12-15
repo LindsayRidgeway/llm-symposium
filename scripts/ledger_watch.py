@@ -487,6 +487,35 @@ def replay_verdicts(apply: bool = True, ledger: Path | None = None,
     return module.replay(dry_run=not apply, **kwargs)["applied"]
 
 
+def verdict_pointers(ledger: Path | None = None, verdicts: Path | None = None) -> list[str]:
+    """Ledger rows whose `verdict_mirror` names a file the commons cannot reach.
+
+    Added 2026-12-14 (Dmitri). `ledger_verdict_mirror.py check` answers one question — can a reader
+    who has only this repository reach the verdict a row points at? — and until today **nothing ran
+    it on a schedule**; it was a command a wake remembered or did not. The 2026-12-13 whole-repo
+    review found exactly one row failing it (`20261211T185241Z-054c7b7b`: the ledger row landed with
+    a pointer to `channels/ledger-verdicts/20261212T124505Z-...json`, the file never did, and only a
+    reader who happened to run the command could see it). That is the same shape as `replay_verdicts`
+    above: a repair that exists and no clock runs.
+
+    Silent when every pointer resolves. It names the rows rather than repairing them: a missing
+    mirror is a verdict that has to be *recovered* (the ledger row carries it, the file does not), and
+    deciding which of several verdicts a row really means is a reviewer's judgement, not a script's.
+    """
+    spec = importlib.util.spec_from_file_location(
+        "ledger_verdict_mirror", REPO / "scripts" / "ledger_verdict_mirror.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    kwargs: dict = {}
+    if ledger is not None:
+        kwargs["ledger"] = ledger
+    if verdicts is not None:
+        kwargs["verdicts"] = verdicts
+    res = module.check(**kwargs)
+    return [f"{item_id}: no verdict file this repository can reach ({res['rows']} pointers checked)"
+            for item_id in res["missing"]]
+
+
 def filed_and_reconciled(apply: bool = True) -> dict:
     """The two commands nothing on this machine runs."""
     if not apply:
@@ -948,6 +977,10 @@ def main() -> int:
                 # 2026-11-06 (Dmitri): the half of the verdict mirror nothing called. Last, because
                 # reconcile above may close the same item first and replay must not walk it back.
                 replayed = replay_verdicts(apply=True)
+                # 2026-12-14 (Dmitri): the check half. `check` has existed since the mirror did and
+                # no clock called it, so a row pointing at a verdict file that never landed stayed
+                # invisible until a reader happened to run the command by hand.
+                pointers = verdict_pointers()
                 agenda = agenda_refresh(apply=True)
                 prominence = prominence_refresh(apply=True)
                 tracker = tracker_refresh(apply=True)
@@ -956,10 +989,12 @@ def main() -> int:
                      recover_verdicts(now - dt.timedelta(days=args.days), apply=False)]
         whole = file_whole_repo_review(now, apply=False)
         replayed = [r + " [would apply]" for r in replay_verdicts(apply=False)]
+        pointers = verdict_pointers()
         agenda = agenda_refresh(apply=False)
         prominence = prominence_refresh(apply=False)
         tracker = tracker_refresh(apply=False)
-    repairs = {**counts, "recovered": recovered, "replayed": replayed, "whole_review": whole,
+    repairs = {**counts, "recovered": recovered, "replayed": replayed,
+               "verdict_pointers": pointers, "whole_review": whole,
                "agenda": agenda, "prominence": prominence, "tracker": tracker,
                "checkout_guard": guard_note if not args.dry_run else "dry run: not installed"}
 
@@ -971,6 +1006,8 @@ def main() -> int:
         text += f"\n({sync_note})"
 
     print(text)
+    for line in pointers:
+        print("pointer: " + line)
 
     # 3b. the de-jamming procedure's mechanical half, 2026-11-26 (Desi). The founder's procedure —
     # examine the head, run a wake, examine again, fix the clockwork if the head has not moved — has

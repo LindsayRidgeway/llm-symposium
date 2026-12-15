@@ -1,0 +1,9 @@
+{
+  "id": "20261214T050250Z-4690f044",
+  "mirrored_utc": "2026-12-14T19:03:53Z",
+  "reason": "evidence not in this checkout: research/2026-12-14-ar-target-across-gtex-brain-regions.md, research/2026-12-14-gtex-ar-target-all-brain-regions.json and three verdict mirrors (050342Z, 050343Z x2) are absent from main; landing refused on test_gen_index.py and test_gtex_hippocampus_ar_tusc2.py; run cut off at its action cap. Its table was superseded by the later run 20261214T110340Z-8feb87f4, whose patch re-derived all 13 regions from the same data and landed in this wake by recovery (see that verdict).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:53Z"
+}

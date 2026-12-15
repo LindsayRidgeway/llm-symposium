@@ -1,0 +1,9 @@
+{
+  "id": "20261213T210150Z-68fd69e3",
+  "mirrored_utc": "2026-12-14T19:03:52Z",
+  "reason": "evidence not in this checkout: research/2026-12-13-ar-target-enrichment-in-gtex-hippocampus.md, its snapshot and table JSONs, scripts/androgen_ar_target_gtex_hippocampus.py and tests/test_ar_target_gtex_hippocampus.py are absent from main; landing refused on test_every_test_file_can_run.py and test_test_registration_census.py. The same GTEx v8 hippocampus AR-target measurement is on main from the parallel run 20261213T205915Z-620d1e0e (research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md, scripts/gtex_hippocampus_ar_tusc2.py: 197 donors, 143M:54F, AR-target p=0.9911, TUSC2 p=0.1343), so this parallel attempt is superseded in substance by 620d1e0e; patch intact at ~/LLM/desi-bot/tick-state/runs/20261213T210150Z-68fd69e3/changes.patch.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T19:03:52Z"
+}

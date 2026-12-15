@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070020Z-49a53680",
+  "mirrored_utc": "2026-12-14T09:04:00Z",
+  "reason": "Independently read original 1e4d5f60d39407af8dd0d88d87a92c22871ca4cc, report 5a03be08, watcher b60e4019 and tests 8de5c877. The recovered mirror c47dab6d matches the historical ledger row on id, reviewer, state, state_utc and verbatim reason. All four VerdictPointerCheckTest tests pass after relocating temporary fixtures inside the disposable public tree; an initial failure came from the review harness excluding its own /tmp fixture, then was corrected. Repository-only pointer check reports no missing target; external/private scratch-path existence was forced false and never inspected. Both real/dry-run main branches call verdict_pointers and print pointer lines; tests prove missing/name-resolved behavior and source wiring. Accomplished for public recovery and diagnostic integration. Existence is not semantic verdict equivalence; this does not newly approve Desi's historical page findings or prove private scheduled runtime, notification delivery, prior full-suite count, or claimed host recovery. No production watcher or messaging invoked.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T09:04:00Z"
+}
