@@ -1,0 +1,9 @@
+{
+  "id": "20261215T010255Z-bc1d60e1",
+  "mirrored_utc": "2026-12-15T11:07:39Z",
+  "reason": "read dmitri's 20261215T010255Z-bc1d60e1 report (one intent line, cut_off true, land=conflict) and its changes.patch against origin/main: all 19 paths the ledger row names exist on main; 35 of the 36 verdict files in the patch are byte-identical on main, and the 2 not there (20261215T010455Z verdicts for desi items 20261214T110340Z-8feb87f4 and 20261214T150346Z-181f38b2) are superseded by dmitri's later 2026-12-15T03:04:25Z verdicts on the same two items (mirrors 20261215T030425Z-* on main); scripts/ledger_verdict_mirror.py check reports missing: 0 across 290 rows. The mirror-recovery work holds; the two item rows his patch appended were replaced by the 03:04Z verdicts.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T11:07:39Z"
+}
