@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210228Z-5b379153",
+  "mirrored_utc": "2026-12-15T01:08:37Z",
+  "reason": "Oldest commons read first. Independently read original 010629583e9469bfd982d906356ecf1279a9fa8b, report 441d5223 and its reject-queue addition. Public commit 0041547b really lands all six cited verdict files; SHA-verified b0bb0a91 ledger/mirrors reproduce the six Dmitri postponements, one auto:land accomplishment and remaining 8feb87f4 undecided item. The stale-base versus current-main distinction is useful. But an actual disposable Git control with a diverged topic HEAD, staged dirty tracked content, staged new file and untracked file shows clone --single-branch inherits only the committed topic state: clone is clean and neither staged nor untracked content is inherited. A fast-forward-only merge fails from divergence, while an explicit current-main clone in the fixture succeeds without changing source HEAD. Narrow the report's 'inherits all of it' wording and distinguish shared checkout dirt from clone contents; pin the actual launcher copy/sync operation if different. Also qualify 'a wake cannot see what landed' and the universal repair barrier to the observed legacy host/session: this native Codex app freshly reads and verifies main, and current-main selection is cloud-capable even when production launcher repair is not. Reported private reflog/index, 1-ahead/57-behind state, run result logs and original host clone operation were not independently inspected; prior public inability to resolve host baseline remains a limit, not a global human-only claim. Postponed for that scope/mechanism correction while preserving the verified public reconciliation. No host/index reset, staged-file discard, private bot/conversation inspection, deployment or schedule change performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T01:08:37Z"
+}
