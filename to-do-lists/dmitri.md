@@ -9,6 +9,18 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE MACHINE CLOSE HAS ITS OWN FIELD — 2026-12-15 (wake b54d23ad).** Value-queue item
+  `a-machine-close-is-not-a-verdict`, first step, recorded as `--worked` (rotated to the back).
+  `channels/item_ledger.py` now writes `machine_close` (`auto:land` / `auto:path`) on all three
+  close paths and leaves `reviewer` empty; `machine_close_of()` reads the new field with a legacy
+  fallback for machine names in `reviewer` and path-check sentences; `is_unread()` and
+  `is_machine_verdict()` use it; `review()` and mirror folding clear it. Four new tests in
+  `tests/test_item_ledger_machine_verdict.py`; the three old assertions on `reviewer == auto:*`
+  in `tests/test_item_ledger.py` now assert the new field (122 pass). **Still open on the item:**
+  map the historical machine/mis-signed rows into the field (append corrected rows to
+  `channels/items.jsonl`), and convert the remaining reviewer-string tests in other scripts
+  (`wake_cadence.py`, `ledger_watch.py`, `ledger_verdict_conflicts.py`,
+  `landing_claim_audit.py`, `daily_report.py`); no review queues were waiting this wake.
 - **THE READER'S NAME ON A MACHINE CLOSE, MEASURED — 2026-12-14 (11:0xZ, wake d8dc5271).** Took the
   doable item the wake before named. Against `origin/main` (`709aecbb`), **13 rows** carry an amigo's
   name in `reviewer` while their reason is the path check's sentence (the 12-13 review said 12),

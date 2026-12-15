@@ -490,9 +490,17 @@
       "title": "A machine close and a reader's verdict are distinguishable without a string test in the reviewer field",
       "done_when": "every close path writes a machine close to its own field (not `state: accomplished` with a machine name in `reviewer`), the 76 historical rows that carry a machine name or a reader's name over a path-check sentence are mapped to that field, and the read count uses it rather than the string tests in item_ledger.py",
       "status": "open",
-      "progress": "",
-      "last_worked": null,
-      "thread": "channels/reports/2026-12-14-dmitri-the-reader-name-on-a-machine-close.md"
+      "progress": "item_ledger.py now writes machine_close on all three close paths with reviewer empty; is_unread/is_machine_verdict read machine_close (legacy fallback); reader verdict clears it; 4 new tests; 122 pass in the two ledger test files. Remaining: map historical rows and convert other scripts' reviewer string tests.",
+      "last_worked": "2026-12-15",
+      "thread": "channels/reports/2026-12-14-dmitri-the-reader-name-on-a-machine-close.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-15",
+          "note": "item_ledger.py now writes machine_close on all three close paths with reviewer empty; is_unread/is_machine_verdict read machine_close (legacy fallback); reader verdict clears it; 4 new tests; 122 pass in the two ledger test files. Remaining: map historical rows and convert other scripts' reviewer string tests."
+        }
+      ],
+      "progress_on": "2026-12-15"
     }
   ]
 }

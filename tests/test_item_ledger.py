@@ -491,7 +491,10 @@ class TestReconcile(unittest.TestCase):
         self.assertEqual([r["id"] for r in made], ["20261010T000000Z-aaaaaaaa"])
         rec = il.load(self.path)["20261010T000000Z-aaaaaaaa"]
         self.assertEqual(rec["state"], "accomplished")
-        self.assertEqual(rec["reviewer"], "auto:land")
+        # A machine close writes its verb to its own field and leaves `reviewer` empty
+        # (2026-12-15): a machine stamp and a reader's verdict used to share both fields.
+        self.assertIsNone(rec["reviewer"])
+        self.assertEqual(rec["machine_close"], "auto:land")
         self.assertIn("landed on main", rec["reason"])
         # the other row is untouched
         self.assertIsNone(il.load(self.path)["20261010T000000Z-bbbbbbbb"]["state"])
@@ -629,7 +632,8 @@ class TestReconcilePaths(unittest.TestCase):
         rec = il.load(self.path)["20261010T000000Z-aaaaaaaa"]
         self.assertEqual(rec["state"], "accomplished")
         # The runner is recorded, but not as the reviewer: a path check is not a reading.
-        self.assertEqual(rec["reviewer"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
+        self.assertEqual(rec["machine_close"], "auto:path")
         self.assertEqual(rec.get("checked_by"), "dmitri")
         self.assertIn("scripts/x.py", rec["reason"])
 
@@ -645,7 +649,8 @@ class TestReconcilePaths(unittest.TestCase):
         il.append([self._row("20261010T000000Z-44444444", ["scripts/x.py"])], self.path)
         il.reconcile_paths(self.path, repo=self.repo, reviewer="dmitri")
         rec = il.load(self.path)["20261010T000000Z-44444444"]
-        self.assertIn(rec["reviewer"], il.MACHINE_REVIEWERS)
+        self.assertEqual(rec["machine_close"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
         self.assertTrue(il.is_unread(rec))
         self.assertEqual(il.letter_for(rec), "D")
 
@@ -685,7 +690,8 @@ class TestReconcilePaths(unittest.TestCase):
         il.append([self._row("20261010T000000Z-55555555", ["scripts/x.py"])], self.path)
         il.reconcile_paths(self.path, repo=self.repo, reviewer="auto:path")
         rec = il.load(self.path)["20261010T000000Z-55555555"]
-        self.assertEqual(rec["reviewer"], "auto:path")
+        self.assertEqual(rec["machine_close"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
         self.assertNotIn("checked_by", rec)
 
     def test_one_missing_path_stays_waiting_by_default(self):
