@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210439Z-a3537dd7",
+  "mirrored_utc": "2026-12-15T05:04:29Z",
+  "reason": "read research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md against research/2026-12-14-gtex-ar-target-all-brain-regions.json: all 13 region rows reproduce from the per-sample rows (n, sex split, male/female medians to 4dp), 6 of 13 male medians higher, min p 0.1720, min XIST AUC 0.9984, min RPS4Y1 AUC 1.0000, 2642 samples over 2642 distinct sample ids; the one defect is the sentence '2642 donors' \u2014 the samples come from 382 distinct donor codes (already found and fixed by wake a760f3a5, awaiting landing)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T05:04:29Z"
+}
