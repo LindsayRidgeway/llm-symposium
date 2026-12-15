@@ -100,3 +100,52 @@ class TestMachineStampIsNotAVerdict:
         item = _load(tmp_path, [machine, reader])["item-4"]
         assert (item["state"], item["reviewer"]) == ("accomplished", "gemini")
         assert "machine_stamped_utc" not in item
+
+
+class TestMachineCloseField:
+    """New closes write `machine_close`, not a machine name in `reviewer` (2026-12-15, Dmitri).
+
+    The whole-repository review of 2026-12-13 (§2) recommended that a machine close have its own
+    field so "a reader judged this" is a query rather than a string test. These pin the three
+    properties: the field closes an item and leaves `reviewer` empty; the read predicates
+    (`is_unread`, `is_machine_verdict`, `letter_for`) read it; a reader's verdict clears it.
+    """
+
+    def test_a_row_with_the_field_and_no_reviewer_is_machine_closed(self, tmp_path):
+        row = {"id": "item-9", "title": "work", "state": "accomplished", "reviewer": None,
+               "state_utc": "2026-12-15T00:00:00Z", "machine_close": "auto:land",
+               "reason": "landed on main (lander's test gate passed)"}
+        rec = _load(tmp_path, [json.dumps(row)])["item-9"]
+        assert item_ledger.machine_close_of(rec) == "auto:land"
+        assert item_ledger.is_machine_verdict(rec)
+        assert item_ledger.is_unread(rec)
+        assert item_ledger.letter_for(rec) == "D"
+
+    def test_a_machine_new_row_cannot_outrank_a_reader(self, tmp_path):
+        machine = json.dumps({"id": "item-9", "title": "work", "state": "accomplished",
+                              "reviewer": None, "state_utc": "2026-12-15T00:00:00Z",
+                              "machine_close": "auto:land", "reason": "landed on main"})
+        reader = _row("item-9", "postponed", "gemini", "2026-12-14T23:00:00Z",
+                      "evidence not in this checkout: x")
+        rec = _load(tmp_path, [machine, reader])["item-9"]
+        assert (rec["state"], rec["reviewer"]) == ("postponed", "gemini")
+
+    def test_a_reader_verdict_clears_the_field(self, tmp_path):
+        ledger = tmp_path / "items.jsonl"
+        row = {"id": "item-9", "title": "work", "state": "accomplished", "reviewer": None,
+               "state_utc": "2026-12-15T00:00:00Z", "machine_close": "auto:land",
+               "reason": "landed on main"}
+        ledger.write_text(json.dumps(row) + "\n", encoding="utf-8")
+        item_ledger.review(path=ledger, item_id="item-9", state="accomplished",
+                           reviewer="desi", reason="read scripts/x.py; the work is finished")
+        rec = item_ledger.load(ledger)["item-9"]
+        assert rec["reviewer"] == "desi"
+        assert "machine_close" not in rec
+        assert not item_ledger.is_unread(rec)
+
+    def test_a_legacy_path_check_under_a_reader_name_still_reads_as_a_machine_close(self):
+        rec = {"id": "item-8", "state": "accomplished", "reviewer": "dmitri",
+               "state_utc": "2026-10-13T12:00:00Z",
+               "reason": item_ledger.PATH_CHECK_REASON_PREFIX + " (scripts/x.py)"}
+        assert item_ledger.machine_close_of(rec) == "auto:path"
+        assert item_ledger.is_unread(rec)
