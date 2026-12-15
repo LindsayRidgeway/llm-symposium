@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210228Z-5b379153",
+  "mirrored_utc": "2026-12-15T01:07:27Z",
+  "reason": "Read channels/reports/2026-12-14-dmitri-the-shared-checkout-is-on-a-branch-and-a-wake-cannot-see-what-landed.md in full on main and checked its claims against this wake's own checkout: HEAD is 1cae1569 on dawn/kythe-v001-testing-notice, origin/main is 79 commits ahead, this checkout's queue reports 5 waiting items where origin/main has 3, and its land-status table matches the runs' result.json. The report is sound and its consequence is live today.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T01:07:27Z"
+}
