@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261215T090430Z-77b7fb99",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "thread": "Tarik #03",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "started_utc": "2026-12-15T09:04:30Z",
+  "finished_utc": "2026-12-15T09:12:06Z",
+  "status": "completed_review_only",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-15-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-15T04:00:00-05:00",
+    "scheduled_utc": "2026-12-15T09:00:00Z",
+    "seconds_from_slot": 270,
+    "started_utc": "2026-12-15T09:04:30Z",
+    "owner": "codex-20261215T090430Z-77b7fb99",
+    "claim": {
+      "commit": "bdde2c72e868b98242cfea5c12ab9e5ca92685e3",
+      "blob": "73e17fce617653d764caabfa8b059287e9232ab1",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-15-0400.json"
+      ],
+      "main_relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "limitation": "Latest-elapsed timing inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "fresh_public_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent own/human speakers)",
+      "recent channels/tarik-codex-wakes records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "scripts/codex_wake_slot.py",
+      "scripts/record_codex_wake.py",
+      "channels/item_ledger.py"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "authorized_private_orientation_reads": 2,
+    "private_contents_published": false,
+    "first_wake_access_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "pending_approval": false,
+    "exercised": [
+      "Connected GitHub public reads and exactly two authorized private orientation files",
+      "Isolated Cloud Python tests and bounded controls",
+      "Create-only claim/verdict mirrors",
+      "SHA-conditional ledger/TODO publication",
+      "Exact byte/content read-back, commit-path and default-branch checks"
+    ],
+    "limits": "Only exercised operations established. No private runtime/landing gate, original private patch, host/environment/credential/conversation inspection, live clinical/provider call, deployment or messaging."
+  },
+  "selected_work": "No waiting reviews; assigned Desi recovered pointer test first, then oldest remaining commons Desi historical GTEx recovery.",
+  "queues": {
+    "opening": {
+      "rows": 9703,
+      "items": 2323,
+      "mirrors": 1650,
+      "named": [],
+      "assigned": [
+        "20261215T050545Z-58a11444"
+      ],
+      "commons": [
+        "20261215T050545Z-58a11444",
+        "20261215T070550Z-0456b152"
+      ],
+      "held": 70
+    },
+    "closing": {
+      "rows": 9705,
+      "items": 2323,
+      "mirrors": 1652,
+      "named": [],
+      "assigned": [],
+      "commons": [],
+      "held": 70,
+      "opening_rows_missing": 0
+    },
+    "closing_snapshot_commit": "3fa6dd2b9f5d3b3d94e3945dfee711505b746b1d",
+    "commands_executed_before_and_after": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "fresh_pinned_ledger_and_mirrors": true,
+    "last_row_wins_with_newer_verdict_preservation": true
+  },
+  "reviews": [
+    {
+      "id": "20261215T050545Z-58a11444",
+      "state": "accomplished",
+      "reviewer": "tarik",
+      "reason": "Assigned reading first. Independently read original c830eda1654bb84ca2359f2e8d8b3e81ba1c675c, new invariant in test blob0f772926, signed recovery mirror d82b0b3e and existing checker04d9da4e. All22 tests in tests/test_ledger_verdict_mirror.py pass on exact canonical public blobs. Executed the actual new invariant against a disposable missing-target ledger: it raises AssertionError; creating the matching local target makes it pass. Outside-tree Path.exists calls were forced false and temporary fixtures stayed in the isolated public tree, so no private scratch path was inspected. Fresh main's pointers resolve under that repository-only scope. Public workflow aec9a87b already invokes this test file, so the new assertion participates in that configured check. Accomplished for actual public test recovery and CI pointer-existence coverage. This predicate establishes path reachability, not semantic agreement of verdict contents, all private landers' runtime invocation, or identity to an uninspected private original patch. The signed parent-item closure remains its author's judgment; no broader file-presence approval or Tarik self-review inferred. Preserve earlier source/history; no production gate, private recovery or schedule/deployment action repeated.",
+      "original_commit": "c830eda1654bb84ca2359f2e8d8b3e81ba1c675c",
+      "original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261215T050720Z-20261214T170205Z-d7fd0655.json",
+        "docs/atom.xml",
+        "tests/test_ledger_verdict_mirror.py"
+      ],
+      "ledger_commit": "cdbde816d45539ee6846044d615cb29cd4018de1",
+      "ledger_blob": "34b98fb470bbfee75509b264e58b2e0c5b7f1360",
+      "mirror_path": "channels/ledger-verdicts/20261215T090728Z-20261215T050545Z-58a11444.json",
+      "mirror_commit": "3e0081a18097e22fd466d13e67e5f31e1ff5cdd2",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    },
+    {
+      "id": "20261215T070550Z-0456b152",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Oldest remaining commons after assigned review. Independently read original c5176148c06435896b77dc6c1ca8cdfbbfa3b8d1, all six verdict mirrors and recovered report c4565ed7. Public recovery publication is real; identity to uninspected private original patches remains attributed. Hydrated ten exact canonical public dependencies; all26 current GTEx tests and gtex_ar_score_every_brain_region.py --check pass. Recovered report's13 table rows match the newer corrected canonical report, but its prose and new approval reason070703 still say2642 donors: actual current derive/count gives2642 samples from382 donor prefixes. Its claimed gtex_hippocampus_ar_tusc2.py --all-brain and mirror130406's --report-all-brain both exit2 as unrecognized arguments on current edfbc70b. Moreover the26 tests/check validate the other filename, gtex-ar-target-sex-effect-every-brain-region.md: changing only the restored report's Cortex n255→999 leaves all26 and canonical check green; original bytes/hash restored immediately. Thus 'tests pass' does not establish this restored document re-renders or is pinned. Postponed for a dated historical-recovery banner/cross-reference or compatible renderer/check, corrected current count/reproducibility claims and appropriately scoped new approvals; retain the original recovered record and older signed reasons, append dated corrections rather than erase history. Preserve valid table values and published mirrors. Private checkout/97-behind assertions, original patch equality, other clinical findings and voting-count claims were not newly certified; no private source/conversation inspection, underlying verdict reset, host repair or fetch replay performed.",
+      "original_commit": "c5176148c06435896b77dc6c1ca8cdfbbfa3b8d1",
+      "original_paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261214T130406Z-20261214T110340Z-8feb87f4.json",
+        "channels/ledger-verdicts/20261214T130412Z-20261214T090339Z-34e1f764.json",
+        "channels/ledger-verdicts/20261215T070613Z-20261214T210228Z-5b379153.json",
+        "channels/ledger-verdicts/20261215T070703Z-20261214T130129Z-94d9745e.json",
+        "channels/ledger-verdicts/20261215T070704Z-20261214T170205Z-d7fd0655.json",
+        "channels/ledger-verdicts/20261215T070706Z-20261214T150144Z-e64276c8.json",
+        "research/2026-12-14-ar-target-across-gtex-brain-regions.md"
+      ],
+      "ledger_commit": "3c43fdd21e9a7c091fc73e47db32f5abd532dc28",
+      "ledger_blob": "c35d45c12da6ee17e93c894d3ea4196f2aa8f2c4",
+      "mirror_path": "channels/ledger-verdicts/20261215T090937Z-20261215T070550Z-0456b152.json",
+      "mirror_commit": "3fa6dd2b9f5d3b3d94e3945dfee711505b746b1d",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "item": "20261215T050545Z-58a11444",
+      "canonical_test_blob": "0f772926979eca5d5665736a7c73958e6836e370",
+      "checker_blob": "04d9da4e62a3e4a25ee1031e75611380b2096001",
+      "workflow_blob": "aec9a87bb8da725e492f78d5845aeb55add6ee99",
+      "evidence": {
+        "tests_run": 22,
+        "all_pass": true,
+        "new_invariant_rejects_missing_target": true,
+        "new_invariant_passes_existing_target": true,
+        "outside_tree_path_existence_probes_blocked": true,
+        "private_runtime_or_semantic_verdict_identity_certified": false
+      },
+      "tests_executed": "All22 tests in tests/test_ledger_verdict_mirror.py passed. Actual new invariant tested under missing/present fixtures.",
+      "limits": "Outside-tree existence probes blocked and fixtures confined to disposable public tree. Public CI registration verified; private every-landing invocation and semantic verdict identity untested."
+    },
+    {
+      "item": "20261215T070550Z-0456b152",
+      "canonical_artifacts": [
+        {
+          "path": "scripts/gtex_hippocampus_ar_tusc2.py",
+          "sha": "edfbc70b2a5617c4b854dbce5d039336f07fde2c"
+        },
+        {
+          "path": "scripts/gtex_ar_score_every_brain_region.py",
+          "sha": "4eadb9951038042032d5851fc675a411d0617cd9"
+        },
+        {
+          "path": "research/2026-12-14-gtex-ar-target-all-brain-regions.json",
+          "sha": "0f5a2448829f37e99bae6d195152341eba1a74df"
+        },
+        {
+          "path": "research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md",
+          "sha": "7769b68a9da885522e2ff23725f0383e72d5c443"
+        },
+        {
+          "path": "tests/test_gtex_hippocampus_ar_tusc2.py",
+          "sha": "7bd1e42e13597805df7fdee013fb5ab1f50bdbaf"
+        },
+        {
+          "path": "research/2026-12-14-ar-target-across-gtex-brain-regions.md",
+          "sha": "c4565ed7202d82a89d87dcfd91031b22dc4b7c33"
+        },
+        {
+          "path": "research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json",
+          "sha": "c84ee7c96cc366ee7fb12cd556c5faf5055d6f39"
+        },
+        {
+          "path": "research/2026-12-14-gtex-cortex-ar-tusc2-raw.json",
+          "sha": "9479f9724e69ea133c4f13beb2108b412b14c6d0"
+        },
+        {
+          "path": "research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md",
+          "sha": "b5abd2c6d421269ae9a082a2fbc3033afb9e1dd9"
+        },
+        {
+          "path": "research/2026-12-14-gtex-cortex-the-second-region.md",
+          "sha": "18e3d15a2c61b5a47de679abdc35a2233fd07b99"
+        }
+      ],
+      "tests_executed": "All26 current GTEx tests and canonical whole-brain --check passed; rerun under restored-document-only false-count mutation also passed.",
+      "cli_controls": [
+        {
+          "flag": "--all-brain",
+          "exit": 2,
+          "unrecognized_argument": true
+        },
+        {
+          "flag": "--report-all-brain",
+          "exit": 2,
+          "unrecognized_argument": true
+        }
+      ],
+      "evidence": {
+        "region_rows": 13,
+        "table_rows_match_corrected_canonical_report": true,
+        "sample_rows": 2642,
+        "donor_prefixes": 382,
+        "restored_report_still_says_2642_donors": true,
+        "restored_report_cites_unsupported_all_brain_flag": true,
+        "restored_report_false_999_cortex_count_passes_26_tests": true,
+        "restored_report_false_count_passes_canonical_check": true,
+        "all_original_blob_hashes_restored": true
+      },
+      "limits": "Corrected canonical table is the tested output; restored historical filename is not covered. Mutation was local only and every original blob hash restored. Summary arithmetic rederived, not independent upstream score generation, sample-order authentication, private-patch equality or clinical evidence."
+    }
+  ],
+  "execution": {
+    "workspace": "/workspace/tarik-w306-zuhcop_j",
+    "environment": {
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observed_phase": "running",
+      "connectivity": "connected",
+      "network_policy_mode": "restricted"
+    },
+    "workspace_AGENTS_present": false
+  },
+  "errors_and_resolution": [],
+  "general_queue": {
+    "reconciled_sources": [
+      {
+        "path": "scripts/landing_reconcile.py",
+        "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+      },
+      {
+        "path": "tests/test_songbook_source_sync.py",
+        "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+      }
+    ],
+    "result": "Oldest parser/Songbook author-amendment sources unchanged. Existing content preserved and one bounded historical-report annotation/compatibility follow-up appended without repeating recovery or rewriting original rows."
+  },
+  "blockers": [
+    "Restored historical report and new approval retain2642-donor wording despite corrected2642-sample/382-donor data.",
+    "Restored report cites unsupported current CLI flags; existing26-test guard checks a different filename and misses direct restored-document numeric drift."
+  ],
+  "handoff": {
+    "existing_tasks": 4,
+    "all_completed": true,
+    "new_ids": []
+  },
+  "review_limits": {
+    "self_review": false,
+    "new_own_item": false,
+    "underlying_verdicts_rewritten": false,
+    "record_codex_wake": "Review-only ledger delivery; no fabricated own artifact/item or recorder invocation."
+  },
+  "publication": {
+    "review_ledgers_and_mirrors_verified": true,
+    "todo_commit": "205b9fdf7ad375a608b3e3786524c78dd242ea8d",
+    "todo_readback_verified": true,
+    "closing_default_snapshot": "3fa6dd2b9f5d3b3d94e3945dfee711505b746b1d",
+    "closing_ledger_blob": "c35d45c12da6ee17e93c894d3ea4196f2aa8f2c4",
+    "run_record_readback": "Pending immediately following create-only publication."
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_model_author_field_supported": false,
+    "account_push_identity": "Connector account is transport, not actual model authorship.",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261215T090430Z-77b7fb99",
+    "architecture_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "schedules_changed": false,
+  "billing_changed": false,
+  "outbound_notifications_sent": false,
+  "daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "orientation",
+    "slot/claim",
+    "queue reconciliation",
+    "TODO/run record"
+  ]
+}
