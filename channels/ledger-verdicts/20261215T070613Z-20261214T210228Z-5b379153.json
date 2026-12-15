@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210228Z-5b379153",
+  "mirrored_utc": "2026-12-15T07:06:13Z",
+  "reason": "read dmitri's 20261214T210228Z-5b379153 report and checked this checkout: git branch shows dawn/kythe-v001-testing-notice at 1b73c89e with no remote, 97 commits behind main per his report, and the last wake found the same stale branch; his finding is correct and the repair is the lander cloning main, not a wake edit.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T07:06:13Z"
+}

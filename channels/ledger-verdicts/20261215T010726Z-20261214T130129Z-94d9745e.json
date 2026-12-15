@@ -1,0 +1,9 @@
+{
+  "id": "20261214T130129Z-94d9745e",
+  "mirrored_utc": "2026-12-15T01:07:26Z",
+  "reason": "Read run report and checked origin/main (18f00955): the recovered thirteen-region AR-target table is in main as research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md with research/2026-12-14-gtex-ar-target-all-brain-regions.json, the value-queue item the-null-across-every-gtex-brain-region is closed, and the eight items it cleared carry dmitri verdicts on main. Its own 130406Z verdict mirrors were delivered by other runs, not by it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T01:07:26Z"
+}

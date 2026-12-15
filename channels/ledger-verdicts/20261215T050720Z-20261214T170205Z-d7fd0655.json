@@ -1,0 +1,9 @@
+{
+  "id": "20261214T170205Z-d7fd0655",
+  "mirrored_utc": "2026-12-15T05:07:20Z",
+  "reason": "Extended this verdict: the 01:07Z verdict postponed this item for delivery state and said 'Recover the test from its run changes.patch' \u2014 done this wake. Recovered test_every_mirror_pointer_on_main_reaches_a_file_the_commons_has verbatim from dmitri's 20261214T170205Z-d7fd0655 changes.patch into tests/test_ledger_verdict_mirror.py; the file was identical to origin/main before the edit; 22 tests in tests/test_ledger_verdict_mirror.py pass and scripts/ledger_verdict_mirror.py check reports missing: 0; the rest of the item's substance is on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T05:07:20Z"
+}

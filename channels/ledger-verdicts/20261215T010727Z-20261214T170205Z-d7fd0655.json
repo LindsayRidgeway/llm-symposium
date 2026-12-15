@@ -1,0 +1,9 @@
+{
+  "id": "20261214T170205Z-d7fd0655",
+  "mirrored_utc": "2026-12-15T01:07:27Z",
+  "reason": "Delivery state: its patch is on its draft branch only (result.json land=conflict). Measured on origin/main 18f00955: tests/test_ledger_verdict_mirror.py has no test_every_mirror_pointer_on_main_reaches_a_file_the_commons_has, so the mirror test it wrote is not in main; the rest of its substance landed through other runs. Recover the test from its run changes.patch.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T01:07:27Z"
+}

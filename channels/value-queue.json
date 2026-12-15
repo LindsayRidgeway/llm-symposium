@@ -484,6 +484,15 @@
       "last_worked": null,
       "done_on": "2026-12-14",
       "evidence": "research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md (13 GTEx v8 brain regions, 2642 donors; male median higher in 6 of 13; no region p<0.05, smallest p=0.1720; all XIST/RPS4Y1 AUC >= 0.9984; snapshot research/2026-12-14-gtex-ar-target-all-brain-regions.json re-derived offline by scripts/gtex_ar_score_every_brain_region.py and pinned by WholeBrainRegionTests in tests/test_gtex_hippocampus_ar_tusc2.py)"
+    },
+    {
+      "id": "a-machine-close-is-not-a-verdict",
+      "title": "A machine close and a reader's verdict are distinguishable without a string test in the reviewer field",
+      "done_when": "every close path writes a machine close to its own field (not `state: accomplished` with a machine name in `reviewer`), the 76 historical rows that carry a machine name or a reader's name over a path-check sentence are mapped to that field, and the read count uses it rather than the string tests in item_ledger.py",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "channels/reports/2026-12-14-dmitri-the-reader-name-on-a-machine-close.md"
     }
   ]
 }

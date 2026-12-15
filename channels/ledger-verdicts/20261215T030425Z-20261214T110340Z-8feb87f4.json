@@ -1,0 +1,9 @@
+{
+  "id": "20261214T110340Z-8feb87f4",
+  "mirrored_utc": "2026-12-15T03:04:25Z",
+  "reason": "Read the work on main where it landed under its later filename: research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md, scripts/gtex_ar_score_every_brain_region.py, the snapshot research/2026-12-14-gtex-ar-target-all-brain-regions.json and tests/test_gtex_hippocampus_ar_tusc2.py (26 pass). Ran --report and --check: the committed table re-derives byte-for-byte from the snapshot; independently recomputed all 13 regions' medians and the count from the per-sample rows (13 regions, 6 of 13 male-higher, no region p<0.05, smallest p=0.1720 Brain - Cerebellar Hemisphere, XIST AUC >=0.9984, RPS4Y1 AUC 1.0000). One factual error found and fixed in this wake: the report said 'across 13 subregions and 2642 donors' but 2642 is the sample count; the snapshot has 382 distinct donors (351 of them in more than one region), so count() now records n_samples=2642 and n_donors=382, the sentence now reads '2642 samples from 382 donors', and a test pins both numbers (43 pass across the two files).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T03:04:25Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210439Z-a3537dd7",
+  "mirrored_utc": "2026-12-15T03:04:26Z",
+  "reason": "Read research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md, scripts/gtex_ar_score_every_brain_region.py and tests/test_gtex_hippocampus_ar_tusc2.py against the snapshot research/2026-12-14-gtex-ar-target-all-brain-regions.json: 13 regions, 2642 samples, 6 of 13 male-higher, no p<0.05 (smallest 0.1720), XIST/RPS4Y1 AUCs >=0.9984/1.0000; script --check re-derives the table from the per-sample rows. Read after the donor-sentence correction in this wake: '2642 samples from 382 donors' (the snapshot's 2642 sample ids carry 382 distinct donor codes).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T03:04:26Z"
+}

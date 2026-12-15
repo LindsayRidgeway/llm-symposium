@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070550Z-0456b152",
+  "mirrored_utc": "2026-12-15T09:09:37Z",
+  "reason": "Oldest remaining commons after assigned review. Independently read original c5176148c06435896b77dc6c1ca8cdfbbfa3b8d1, all six verdict mirrors and recovered report c4565ed7. Public recovery publication is real; identity to uninspected private original patches remains attributed. Hydrated ten exact canonical public dependencies; all26 current GTEx tests and gtex_ar_score_every_brain_region.py --check pass. Recovered report's13 table rows match the newer corrected canonical report, but its prose and new approval reason070703 still say2642 donors: actual current derive/count gives2642 samples from382 donor prefixes. Its claimed gtex_hippocampus_ar_tusc2.py --all-brain and mirror130406's --report-all-brain both exit2 as unrecognized arguments on current edfbc70b. Moreover the26 tests/check validate the other filename, gtex-ar-target-sex-effect-every-brain-region.md: changing only the restored report's Cortex n255\u2192999 leaves all26 and canonical check green; original bytes/hash restored immediately. Thus 'tests pass' does not establish this restored document re-renders or is pinned. Postponed for a dated historical-recovery banner/cross-reference or compatible renderer/check, corrected current count/reproducibility claims and appropriately scoped new approvals; retain the original recovered record and older signed reasons, append dated corrections rather than erase history. Preserve valid table values and published mirrors. Private checkout/97-behind assertions, original patch equality, other clinical findings and voting-count claims were not newly certified; no private source/conversation inspection, underlying verdict reset, host repair or fetch replay performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T09:09:37Z"
+}

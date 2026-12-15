@@ -1,0 +1,9 @@
+{
+  "id": "20261214T150346Z-181f38b2",
+  "mirrored_utc": "2026-12-15T03:04:25Z",
+  "reason": "The named evidence did not land: none of the six channels/ledger-verdicts/20261214T130507Z-* / 130508Z-* mirrors exists on main (their six items carry later verdicts instead, 190548Z/230615Z/230616Z), and scripts/item_export.py on main still had no 'S' label (last commit 5110dd3e, Nov 14); its superseded-row fix was absent. What I could do without the missing patch, I did in this wake: added \"S\": \"superseded\" to item_export.STATUS and a test (test_every_letter_the_ledger_can_return_has_a_label, 17 pass in tests/test_item_export.py) so the latent KeyError on the first superseded row cannot block a future landing. The six recovered verdicts themselves sit on the earlier entries' later mirrors; nothing left to recover.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T03:04:25Z"
+}
