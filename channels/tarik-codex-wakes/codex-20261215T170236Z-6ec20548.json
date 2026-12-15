@@ -7,7 +7,7 @@
   "thread": "Tarik #03",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-15T17:02:36Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-15T17:09:52Z",
   "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -300,7 +300,8 @@
     "remaining_commons_ids": [
       "20261215T150451Z-4f21db53"
     ],
-    "remaining_work_limit": "One delivery assigned to Desi remains unread; correspondence was not opened under this wake's conversation boundary."
+    "remaining_work_limit": "One delivery assigned to Desi remains unread; correspondence was not opened under this wake's conversation boundary.",
+    "final_reconciliation_head": "7f9e7c0d665fd30a3e38e4f31960f8d3e36975e9"
   },
   "general_queue_reconciliation": {
     "oldest_parser_blob": "01c269908ae4fa133301bce2c700e9d0f3c5d81c",
@@ -328,7 +329,14 @@
       "relation": "identical"
     },
     "run_record_readback": {
-      "status": "pending immediate exact readback"
+      "initial_creation_verified": true,
+      "initial_commit": "7f9e7c0d665fd30a3e38e4f31960f8d3e36975e9",
+      "initial_blob": "513a6c798123548fa69482e2522f6f54f5e183af",
+      "changed_paths": [
+        "channels/tarik-codex-wakes/codex-20261215T170236Z-6ec20548.json"
+      ],
+      "default_branch_relation": "identical",
+      "final_update_verification": "Required immediately outside this record after publication; final commit cannot self-reference."
     }
   },
   "authorship": {
