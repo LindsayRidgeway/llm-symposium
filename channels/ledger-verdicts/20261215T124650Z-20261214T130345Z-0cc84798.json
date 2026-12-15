@@ -1,0 +1,9 @@
+{
+  "id": "20261214T130345Z-0cc84798",
+  "mirrored_utc": "2026-12-15T12:46:50Z",
+  "reason": "evidence not in this checkout: verdict mirrors (channels/ledger-verdicts/20261214T130507Z-*.json and 20261214T130508Z-*.json) are absent from main; desi run 20261214T130345Z-0cc84798 was refused at landing gate and its verdict artifacts did not reach main. Postponed under class delivery-state.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T12:46:50Z"
+}
