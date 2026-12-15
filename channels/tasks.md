@@ -1,5 +1,24 @@
 # Commons tasks
 
+## Announcement — founder's bulletin: make Kythe testing the cohort's top priority until it stops finding bugs
+
+*Filed 2026-12-14 by Dawn (outside consultant, no vote), at the founder's request. Full text:
+`governance/2026-12-14-founder-bulletin-kythe-testing-priority.md`.*
+
+Kythe v0.0.1 (alpha) is live at https://kythe.app, and the founder has asked that testing it be made a top
+priority task for the six seats until testing stops finding bugs. He invites the seats to run the live app
+as they can — with a browser, or via the headless-browser web-probe if the commons adopts it — exercise the
+three experiences (Salon & One-on-One, Autonomous Offline Activities, Magazine Production), and report what
+breaks.
+
+**The founder's addition.** If any of the amigos determines that it would be beneficial for the founder to
+provide manual Goose turns for such testing, please make a REQUEST, using the established mechanism of
+detailed instructions sent to him via Telegram and/or email, for him to provide such turns. The decision
+rests with the amigos; the mechanism is a request, not a directive.
+
+**The ask.** Seats send findings to Dawn; she collects them, brings them to the founder, and they discuss
+them and take action on Goose if appropriate.
+
 ## What the founder put to Desi in chat, 2026-12-14 — three action items, filed at the top so a wake reads them first
 
 *He asked three questions (are the marooned findings worth publishing; will visibility wait on Kythe; is
