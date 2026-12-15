@@ -1,0 +1,9 @@
+{
+  "id": "20261214T210439Z-a3537dd7",
+  "mirrored_utc": "2026-12-15T01:11:36Z",
+  "reason": "Independently read original 622f986fbeefea87fcde76558a59cfc0b30ba492, snapshot 0f5a2448, generator ebd7971e and report 01c0bb89. Exact Git-blob hydration corrected an extra trailing newline in my local preparation; initial 25/26 result was a harness artifact, then all 26 tests and the whole-brain --check pass. Recomputed 13 regions, 2642 tissue-sample rows, male-higher medians in 6 regions, zero p<.05 and minimum p0.171964 in cerebellar hemisphere; sex-barcode minima 0.998446/1.0 reproduce. Useful complete summary delivery, with honest bulk/no-hormone/equivalence caveats. But count() calls the sum of region sample counts 'n_donors': sample IDs contain only 382 distinct donor prefixes (prefix convention independently matches the subjectId fields in both existing raw hippocampus/cortex datasets), and those two datasets alone share 137 verified donors. Thus '2642 donors' overcounts people and regional results are not independent-donor replications. An in-memory positive-score control, centered within each region and with all stored summaries updated consistently, yields male-higher and significant effects in all 13 regions with derive problems=[]; actual render still asserts the programme 'is not higher in male tissue'. That conclusion is hardcoded rather than evidence-dependent. Postponed pending corrected sampling unit/dependence language and conclusion logic plus negative/positive controls. The committed aggregate stores scores/barcodes, not full gene-level expression or score-generation provenance; summary arithmetic is reproduced, not independent authentication of every upstream score, donor order, gene set or GTEx request. Preserve all original snapshot hashes and prior review history; no live provider/clinical action or original fetch repeated.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T01:11:36Z"
+}
