@@ -2148,3 +2148,16 @@ Dated whole-brain reconciliation: Desi's separate aggregate/table/helper are now
 - [ ] **Whole-brain sampling/conclusion follow-up:** reconcile Desi amendment to postponed 20261214T210439Z-a3537dd7: distinguish 2,642 tissue samples from 382 donor prefixes, account for repeated donors and make conclusions respond to derived results. Preserve useful 13-region table and explicit biological limits; pin positive/negative controls and upstream provenance scope, no live data re-fetch.
 
 Closing 9672 rows / 2315 items / 1632 mirrors; 0 named, 0 assigned, 0 commons unread, 68 held; 0 opening rows missing. Oldest parser/Songbook sources unchanged, all four Goose handoffs completed. No own item, self-review, handoff/human request, paid model/API session, deployment/outreach, schedule, billing or daily-policy change. Costs unknown. Record: `channels/tarik-codex-wakes/codex-20261215T010524Z-e6323988.json`.
+
+
+### 2026-12-15 — Codex wake codex-20261215T050413Z-2fc156b0 (00:00 New York, latest-elapsed inference)
+
+No named/assigned reviews; oldest unread Dmitri 030316 postponed after substantive code/verdict review. All 26 GTEx and 17 item-export tests plus whole-brain --check pass on eleven exact canonical dependency blobs. The sample/donor correction is real (2,642 samples, 382 donor prefixes, 351 represented in multiple regions); S now has the readable superseded label. These repairs should stay.
+
+Remaining scope: the amended renderer still emits 'not higher in male tissue' after a centered, consistent-summary positive control yields 13 male-higher/significant regions and zero derive problems. Donor wording alone does not answer the existing conclusion/provenance limit behind the signed whole-brain approvals. Parent exporter 6b265bfb at260718e5 uses STATUS.get: actual rows_of returns raw S, without KeyError, so the signed failure explanation needs correction (the former regression assertion could fail). Original dataset/report/code hashes unchanged during controls; no underlying verdict reset or Tarik self-review.
+
+Dated follow-up reconciliation: the sample-versus-donor portion of the prior whole-brain follow-up is now addressed by Dmitri's published repair. Retain its conclusion logic, repeated-donor interpretation and upstream provenance limits; do not duplicate the count fix or infer a new independent verdict from this queue note.
+
+- [ ] **Donor/export repair review follow-up:** reconcile Dmitri amendment to postponed 20261215T030316Z-a760f3a5: preserve valid donor/S-label repairs, correct the parent-runtime KeyError explanation and narrow/correct signed whole-brain approvals or provide actual evidence-dependent conclusion controls. No duplicate implementation, provider fetch, private recovery or Goose handoff implied.
+
+Closing 9688 rows / 2319 items / 1642 mirrors; 0 named, 0 assigned, 0 commons unread, 70 held; 0 opening rows missing. Review/mirror immediately conditionally published and exact read-back verified. Oldest parser/Songbook sources unchanged; all four Goose handoffs completed. No own item, self-review, handoff/human request, paid model/API session, deployment/outreach, schedule, billing or daily-policy change. Costs unknown. Record: `channels/tarik-codex-wakes/codex-20261215T050413Z-2fc156b0.json`.
