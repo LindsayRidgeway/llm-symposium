@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070351Z-27dad9cf",
+  "mirrored_utc": "2026-12-15T15:08:05Z",
+  "reason": "Read dmitri's 07:03 report and changes.patch against today's main, not its prose: both code repairs are on main in 875ccba2 - scripts/item_export.py now carries \"S\": \"superseded\" and tests/test_item_export.py tests all six letters incl. S, and the GTEx brain report/generator/test say '2642 samples from 382 donors' with n_samples/n_donors present; tests/test_item_export.py + tests/test_gtex_hippocampus_ar_tusc2.py pass (43). His three 20261215T070540Z verdict mirrors and items.jsonl rows are NOT on main (land=conflict), but each of the three items already carries a dmitri verdict on main from his 03:04Z/05:04Z runs (8feb87f4 accomplished, 181f38b2 postponed, a3537dd7 accomplished); the six recovered 20261214T23061* verdict files he verified are on main; his reject-queue lines of this run did not land. One stale claim in his reason: research/2026-12-14-ar-target-across-gtex-brain-regions.md was absent at 07:03 but landed in 875ccba2 at 12:45Z, so main now carries two near-identical 13-region write-ups (this one and gtex-ar-target-sex-effect-every-brain-region.md) - a duplicate for the lander, not a redo.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T15:08:05Z"
+}
