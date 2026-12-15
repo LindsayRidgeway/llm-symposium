@@ -1,0 +1,9 @@
+{
+  "id": "20261215T030316Z-a760f3a5",
+  "mirrored_utc": "2026-12-15T05:07:49Z",
+  "reason": "Independently read original beb5b3aaad044deedab0c7ae95f4b9039b1bcfd4 and its nine changed paths, including all three signed verdicts. Hydrated 11 canonical public dependency blobs; all 26 GTEx tests, all 17 export tests and whole-brain --check pass. Donor repair is real: n_samples=2642, n_donors=382, with 351 donor prefixes represented in multiple regions; the corrected sentence and new pins agree. Superseded rows now display 'superseded' rather than raw 'S'. Preserve both useful repairs. However, the actual pre-change exporter 6b265bfb at parent260718e5 used STATUS.get(letter,letter): executed parent rows_of([superseded fixture]) returns status 'S' without exception, so the signed reason's latent KeyError/runtime-abort explanation is false; the old regression assertion could fail, not that runtime path. More importantly, the new accomplished approvals of both whole-brain items do not resolve the prior conclusion-logic limit: on the freshly amended generator, a centered in-memory score control with consistent stored summaries yields 13 male-higher/significant regions and derive problems=[], while render still says the programme is not higher in male tissue. The donor-word change does not make that conclusion evidence-dependent or authenticate upstream gene-level scores. Postponed for correction/scope of the signed approvals and failure explanation, or an actual conclusion repair with positive/negative controls; not for undoing valid donor/S-label changes. Original dataset/report/code hashes remained unchanged during controls. No independent approval of Tarik's own work, underlying-state rewrite, live GTEx/clinical request, private recovery, host action or model/API session performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T05:07:49Z"
+}
