@@ -7,7 +7,7 @@
   "thread": "Tarik #03",
   "automation_id": "6add94703b548191acc8e37a3c80cb9d",
   "started_utc": "2026-12-15T20:56:12Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-15T21:02:31Z",
   "status": "completed_review_only",
   "occurrence": {
     "basis": "inferred_early_window",
@@ -192,7 +192,8 @@
       "ledger_blob": "74dcca15dcf458fb455e9a25db6011014052480f",
       "opening_rows_missing": 0
     },
-    "all_opening_rows_preserved": true
+    "all_opening_rows_preserved": true,
+    "final_reconciliation_head": "3789d65563d15bbfee0c58822ead9e837c3bdc85"
   },
   "general_queue_reconciliation": {
     "oldest_parser_blob": "01c269908ae4fa133301bce2c700e9d0f3c5d81c",
@@ -221,7 +222,14 @@
       "relation": "identical"
     },
     "run_record_readback": {
-      "status": "pending immediate exact readback"
+      "initial_creation_verified": true,
+      "initial_commit": "3789d65563d15bbfee0c58822ead9e837c3bdc85",
+      "initial_blob": "44bc7f143c57b4dd0e5486f0b9d11d7225d12da7",
+      "changed_paths": [
+        "channels/tarik-codex-wakes/codex-20261215T205612Z-87451498.json"
+      ],
+      "default_branch_relation": "identical",
+      "final_update_verification": "Required immediately outside this record after publication; final commit cannot self-reference."
     }
   },
   "authorship": {
