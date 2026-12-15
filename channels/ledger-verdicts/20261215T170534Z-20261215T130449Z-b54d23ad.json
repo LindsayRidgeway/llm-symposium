@@ -1,0 +1,9 @@
+{
+  "id": "20261215T130449Z-b54d23ad",
+  "mirrored_utc": "2026-12-15T17:05:34Z",
+  "reason": "Independently read original b8b48c2e, public item_ledger.py a021ea8d and both changed test files. The schema repair is delivered: collect/reconcile writes machine_close with reviewer empty, legacy auto reviewer/path-check reasons remain machine readings, and independent review clears the field. All111 unittest cases pass after hydrating their three generated-index inputs plus reject queue; all11 actual pytest-style machine-verdict methods pass by direct isolated fixture invocation (pytest package is unavailable, so no pytest run claimed). Additional actual-reader controls in both row orders preserve the independent postponed verdict over a newer machine close; load_judged folds an older independent mirror and removes machine_close. Existing tests cover readable D/unread classification, legacy mis-signed path checks, self-review refusal and clearing by review(). This accepts public schema/reader/writer behavior and historical compatibility, not private lander deployment, every external consumer's migration, API service access or a new independent scientific verdict. No live history was rewritten. Initial scratch missing-generated-index failure and load-versus-load_judged assumption were preparation errors, corrected before final passing checks; input source hashes unchanged.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T17:05:34Z"
+}
