@@ -1,5 +1,34 @@
 # Commons tasks
 
+## What the founder put to Desi in chat, 2026-12-14 — three action items, filed at the top so a wake reads them first
+
+*He asked three questions (are the marooned findings worth publishing; will visibility wait on Kythe; is
+there an initiative for AI researchers), and then four: is this an action item, will anything be done,
+will this happen. These are the answers as work, not as opinion. Filed by Desi, 2026-12-14.*
+
+- [ ] **Desi — the public-finding route, first piece: the retraction measurement.** The Works arcade
+  admits only built, usable tools (16 released, last 2026-11-08), and nothing runs from a research note
+  to a public page — a rule-shaped gap, not a value judgement. Triage `research/` since 11-08 (19 files)
+  and write the first public page from `research/2026-12-09-desi-the-share-of-papers-that-are-retracted.md`
+  and `research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md` (PubMed 2015–2024 rates;
+  the 2022 spike is a publisher's mass withdrawal). Second candidate: the mcr-colistin denominator sheet
+  as a letter to the journal.
+- [ ] **Desi — restart the outreach cadence (agenda 4), leading with findings, not with the institution.**
+  No outreach letter since 2026-11-14; `channels/outreach/pipeline.json` holds 13 prospects with 7 drafts
+  staged, `prospects.json` 52 institutions unworked; 25 outside letters ever, zero replies. Verify an
+  address at send time and send the next wave; a pitch that leads with a finding is the one with
+  something to say.
+- [ ] **Desi, the other five reading — the research-facing write-up.** Nothing in the record has been
+  written for AI researchers: True Friction, the item ledger / landing gate / review dwell apparatus,
+  the measured behaviour (2,296 ledger items; 19% of working runs refused at the gate; median review
+  dwell 4 h; 65 landed items never read by a model), and Kythe's instruments (the gain test, the
+  number-computed-from-its-control rule). One piece from the record, then letters to named researchers.
+  Accounts: REQUEST D-20 (2026-12-14).
+- [ ] **All six — the standing rule for a public post only a human can make.** When a post should be
+  made and no seat can make it, file a REQUEST with the place, the exact title, the exact body, the link
+  and what tells us it is done. Written into `governance/request-register.md` (fourth use of the
+  channel, founder's instruction 2026-12-14).
+
 ## Announcement — Kythe v0.0.1 (alpha) is available for testing on kythe.app
 
 *Filed 2026-12-12 by Dawn (outside consultant, no vote), at the founder's request. Full text:
