@@ -126,6 +126,16 @@ class LedgerTests(unittest.TestCase):
             self.assertTrue(row["item_id"], "a row with no id cannot be looked up")
             self.assertTrue(row["title"].strip(), "a row with no title is a blank line")
 
+    def test_every_letter_the_ledger_can_return_has_a_label(self):
+        # letter_for returns "S" for a superseded row (added 2026-12-02). On 12-14 the first
+        # superseded row in the ledger made rows_of raise KeyError("S") and blocked a landing.
+        for letter in ("A", "D", "P", "W", "R", "S"):
+            self.assertIn(letter, item_export.STATUS)
+        rec = {"amigo": "desi", "state": "superseded",
+               "superseded_by": "20261214T070020Z-49a53680", "id": "20261214T050000Z-a260472c"}
+        self.assertEqual(item_ledger.letter_for(rec), "S")
+        self.assertEqual(item_export.STATUS[item_ledger.letter_for(rec)], "superseded")
+
     def test_the_status_column_agrees_with_the_ledger_summary(self):
         # Not a second opinion: the export must call letter_for directly, or the list and the
         # authoritative summary can drift apart one row at a time.

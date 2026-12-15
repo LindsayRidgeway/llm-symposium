@@ -39,6 +39,7 @@ STATUS = {
     "P": "postponed",
     "W": "waiting review",
     "R": "rejected",
+    "S": "superseded",
 }
 
 # Order matters: the first match wins, so the more specific claim is decided before the general one.

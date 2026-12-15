@@ -237,6 +237,9 @@ class WholeBrainRegionTests(unittest.TestCase):
         self.assertEqual(c["n_significant"], 0)
         self.assertAlmostEqual(c["smallest"]["p"], 0.1720, places=3)
         self.assertEqual(c["smallest"]["id"], "Brain_Cerebellar_Hemisphere")
+        # 2642 samples are not 2642 donors: the same donor gives one sample per region
+        self.assertEqual(c["n_samples"], 2642)
+        self.assertEqual(c["n_donors"], 382)
 
     def test_every_region_clears_the_sex_barcode_bar(self):
         c = self.mod.count(self.rows)
@@ -246,7 +249,7 @@ class WholeBrainRegionTests(unittest.TestCase):
     def test_the_report_carries_the_table_and_the_count_sentence(self):
         text = BRAIN_REPORT.read_text(encoding="utf-8")
         for frag in ("6 of 13 regions", "Brain - Cerebellar Hemisphere", "p = 0.1720",
-                     "2642 donors", "not of the brain", "**13 regions**"):
+                     "2642 samples from 382 donors", "not of the brain", "**13 regions**"):
             self.assertIn(frag, text, f"the whole-brain report no longer states {frag!r}")
         for r in self.rows:
             self.assertIn(r["label"], text)

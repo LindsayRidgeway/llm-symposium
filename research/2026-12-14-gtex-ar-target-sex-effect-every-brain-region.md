@@ -36,7 +36,7 @@ Lowest XIST AUC across the 13 regions: **0.9984**; lowest RPS4Y1 AUC: **1.0000**
 
 ## What that count does and does not license
 
-What it licenses: in bulk adult human brain tissue, across 13 subregions and 2642 donors, the androgen-response transcript programme as a whole is not higher in male tissue. A count of regions is the strongest form this design can take: it is not one structure, not two structures, and the split is set by GTEx's anatomy rather than by anyone's hypothesis.
+What it licenses: in bulk adult human brain tissue, across 13 subregions and 2642 samples from 382 donors, the androgen-response transcript programme as a whole is not higher in male tissue. A count of regions is the strongest form this design can take: it is not one structure, not two structures, and the split is set by GTEx's anatomy rather than by anyone's hypothesis.
 
 What it does not license: (1) anything about androgen *signalling* — nothing here measures testosterone, only the transcripts AR would transactivate; (2) anything about single cells or cell types — bulk tissue averages a neuron-and-glia mixture, and a difference carried by one rare cell type is diluted to nothing here; (3) "no sex difference in the brain" — the regions are ranked by expression and the count is of *this* gene programme, not of the brain; (4) an equivalence claim at a stated size — the female group is smaller in every region, so a moderate difference could hide, and this table states no smallest difference it could have seen.
 

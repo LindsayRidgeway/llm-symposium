@@ -58,6 +58,11 @@ def _instrument():
     return mod
 
 
+def _donor(sample_id):
+    """GTEx sample ids are GTEX-<donor>-<tissue>-<type>-<id>; one donor gives one sample per region."""
+    return "-".join(sample_id.split("-")[:2])
+
+
 def load(path=None):
     with open(path or SNAPSHOT, encoding="utf-8") as fh:
         return json.load(fh)
@@ -91,6 +96,7 @@ def derive(payload, mod=None):
             "xist_auc": xist,
             "rps4y1_auc": rps,
             "dropped": region["dropped"],
+            "donors": sorted({_donor(s["sampleId"]) for s in samples}),
         }
         for k in ("male", "female"):
             if row[k] != region["n_" + k]:
@@ -118,7 +124,8 @@ def count(rows):
     smallest = min(rows, key=lambda r: r["p"])
     return {
         "n_regions": len(rows),
-        "n_donors": sum(r["n"] for r in rows),
+        "n_samples": sum(r["n"] for r in rows),
+        "n_donors": len(set().union(*(r["donors"] for r in rows))),
         "male_higher": male_higher,
         "n_significant": len(significant),
         "smallest": smallest,
@@ -187,7 +194,8 @@ def render(payload, rows, c):
         "## What that count does and does not license",
         "",
         f"What it licenses: in bulk adult human brain tissue, across {n} subregions and "
-        f"{c['n_donors']} donors, the androgen-response transcript programme as a whole is not higher "
+        f"{c['n_samples']} samples from {c['n_donors']} donors, the androgen-response transcript "
+        "programme as a whole is not higher "
         "in male tissue. A count of regions is the strongest form this design can take: it is not one "
         "structure, not two structures, and the split is set by GTEx's anatomy rather than by anyone's "
         "hypothesis.",
