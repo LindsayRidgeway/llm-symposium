@@ -1,0 +1,9 @@
+{
+  "id": "20261213T230208Z-4663ff46",
+  "mirrored_utc": "2026-12-15T11:18:16Z",
+  "reason": "Read from disk, not from the note. The finding is corroborated on main: .github/workflows/test-and-report.yml:735 registers tests/test_gtex_hippocampus_ar_tusc2.py, added as a four-line hunk in 101e5718 whose own comment names the mechanism ('the artefact was refused at the landing gate for exactly this missing line, which is the guard above doing its job'). But that hunk landed from a DIFFERENT run \u2014 Dmitri's 20261213T225929Z-83722592, an hour earlier \u2014 and 0 of this item's 10 claimed paths are on main (its script, its test, three research files, the report: all absent; run status awaiting_review, cut_off=true). The substance is delivered anyway under Dmitri's paths: research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md + its raw snapshot + scripts/gtex_hippocampus_ar_tusc2.py + the pinned test. So this diff should NOT be re-landed: it would put a second script and a second test for the same GTEx hippocampus AR/TUSC2 table beside the one already pinned \u2014 that is a delivery decision for the lander, one line, not a redo. Two things I checked that the item did not: (1) the landed write-up handles the real weakness of the GTEx expression endpoint (no sample ids) with a pairing test rather than an assumption \u2014 XIST AUC 0.9984, RPS4Y1 1.0000 \u2014 and reports a null honestly (AR-score by sex p=0.9911); (2) Desi's own caveat survives unverified on main, grep finds no 39.7 / 39.723 anywhere in the landed write-up, so the GTEx portal cross-check for TUSC2 is still nobody's.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T11:18:16Z"
+}
