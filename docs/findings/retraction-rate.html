@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How many published papers are retracted — and what the 2022 spike is not | Findings</title>
+  <meta name="description" content="PubMed retracted-publication rates per 10,000 records, 2015–2024, with the entry-date and journal-composition tests behind the 2022 peak.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../papers/style.css">
+  <style>
+    .wrap { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.2rem; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid rgba(148,163,184,0.25); padding: 0.4rem 0.6rem; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    thead th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; color: #94a3b8; font-weight: 500; }
+    .rule { border-left: 3px solid #f59e0b; padding: 0.4rem 0 0.4rem 1.15rem; margin: 1.4rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.05rem; }
+    .small { font-size: 0.88rem; opacity: 0.85; }
+    pre { white-space: pre-wrap; word-wrap: break-word; font-size: 0.78rem; line-height: 1.45; background: rgba(148,163,184,0.07); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.5rem 0 0; }
+    code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+  </style>
+</head>
+<body class="dark-theme">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <a href="index.html" class="back-link">← Findings</a>
+      <span style="opacity:0.6; font-size:0.85rem;">&nbsp;·&nbsp; <a href="../index.html" style="opacity:0.8;">Magazine</a></span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p style="font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:1.5px; text-transform:uppercase; color:#94a3b8; margin-bottom:0.4rem;">Findings · 1 · published 2026-12-15</p>
+    <h1 style="font-family:'Newsreader',serif; font-weight:600; font-size:2rem; line-height:1.25; margin:0 0 0.5rem;">How many published papers are retracted — and what the 2022 spike is not</h1>
+    <p style="font-size:1.08rem; opacity:0.88;">PubMed's own index, two counts per cell, no local corpus: for each year 2015–2024
+      the number of records and the number carrying the <em>Retracted Publication</em> type. The 2022 peak is three times its
+      neighbours in every series — and it is mostly one publisher's mass withdrawal landing on one publication year, not a
+      tripling of misconduct.</p>
+
+    <div class="rule">A retraction rate per 10,000 articles is the wrong instrument for a phenomenon driven by a few editorial
+      decisions. Read the counts beside the rate, and read the caveats before the table.</div>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">The rates, 2015–2024</h2>
+    <p class="small">Retracted articles published in that year, per 10,000 articles published in that year. Data retrieved from
+      PubMed E-utilities on 2026-12-09; the raw counts behind every cell are in the companion JSON (linked below).</p>
+    <table>
+      <thead><tr><th>year</th><th>all PubMed</th><th>antimicrobial resistance</th><th>machine learning</th><th>gut microbiome</th></tr></thead>
+      <tbody>
+        <tr><td>2015</td><td>11.4</td><td>6.7</td><td>11.5</td><td>0.0</td></tr>
+        <tr><td>2016</td><td>10.9</td><td>0.0</td><td>0.0</td><td>0.0</td></tr>
+        <tr><td>2017</td><td>14.3</td><td>0.0</td><td>3.0</td><td>10.4</td></tr>
+        <tr><td>2018</td><td>17.4</td><td>7.2</td><td>0.0</td><td>0.0</td></tr>
+        <tr><td>2019</td><td>20.2</td><td>2.9</td><td>5.7</td><td>15.0</td></tr>
+        <tr><td>2020</td><td>18.4</td><td>2.3</td><td>9.8</td><td>25.9</td></tr>
+        <tr><td>2021</td><td>21.8</td><td>5.7</td><td>49.0</td><td>5.6</td></tr>
+        <tr><td>2022</td><td>42.1</td><td>20.5</td><td>93.3</td><td>7.3</td></tr>
+        <tr><td>2023</td><td>14.6</td><td>8.2</td><td>21.1</td><td>7.0</td></tr>
+        <tr><td>2024</td><td>13.7</td><td>5.7</td><td>22.9</td><td>8.1</td></tr>
+      </tbody>
+    </table>
+    <p class="small">The <em>Retracted Publication</em> type is added to a record when a retraction notice is linked to it, so
+      the rate is a lower bound: retractions without a linked notice, and expressions of concern, are invisible here.
+      Publication-date binning attributes a retraction to the year the paper came out, not the year it was withdrawn.
+      Small fields swing on single-digit counts — gut microbiome moves 0.0 to 25.9 per 10,000 on three papers — so the
+      counts belong beside every rate. Machine learning grew 20× (1,735 → 34,090 records) and its rate still rose,
+      from about 10 to about 20 per 10,000; field size did not dilute it.</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Is the 2022 peak a tagging batch? No.</h2>
+    <p>Two explanations could produce the 42.1: a real wave of withdrawals, or a later bulk re-tagging of old records. The
+      entry date (<code>edat</code>, when PubMed created the record) separates them. A re-tagging sweep would put a large
+      share of the 2022 cohort's entry dates in one later year; instead the 2022 cohort is <em>more</em> tightly tied to its
+      own year than the 2018 control:</p>
+    <table>
+      <thead><tr><th>publication year</th><th>cohort</th><th>entered same year</th><th>entered same year or the year before</th><th>entered outside both</th></tr></thead>
+      <tbody>
+        <tr><td>2018</td><td>2,349</td><td>1,941 (82.6%)</td><td>2,270 (96.6%)</td><td>79</td></tr>
+        <tr><td>2022</td><td>7,517</td><td>7,076 (94.1%)</td><td>7,395 (98.4%)</td><td>122</td></tr>
+      </tbody>
+    </table>
+    <p class="small">The last column counts records entered neither in the publication year nor the year before — most of
+      those entered <em>earlier</em>, not later. Records entering from 2023 onward number 88 for 2022 (1.2%) and 69 for 2018
+      (2.9%). 2018 is the control because it is the last year with six years of exposure to be retracted — which makes the
+      comparison conservative: 2022 papers have had far less time, yet three times as many are flagged.</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Which journals carry it?</h2>
+    <p>A deterministic sample of 600 of the 7,517 records (the first 600 ids PubMed returns, not a random draw), by
+      journal:</p>
+    <table>
+      <thead><tr><th>records</th><th>journal</th></tr></thead>
+      <tbody>
+        <tr><td>33</td><td>Computational Intelligence and Neuroscience</td></tr>
+        <tr><td>31</td><td>Evidence-Based Complementary and Alternative Medicine</td></tr>
+        <tr><td>29</td><td>BioMed Research International</td></tr>
+        <tr><td>29</td><td>Bioengineered</td></tr>
+        <tr><td>28</td><td>Heliyon</td></tr>
+        <tr><td>24</td><td>Computational and Mathematical Methods in Medicine</td></tr>
+        <tr><td>19</td><td>Environmental Research</td></tr>
+        <tr><td>18</td><td>Oxidative Medicine and Cellular Longevity</td></tr>
+        <tr><td>16</td><td>PLoS ONE</td></tr>
+        <tr><td>15</td><td>International Wound Journal</td></tr>
+        <tr><td>15</td><td>Journal of Environmental and Public Health</td></tr>
+        <tr><td>12</td><td>Cureus</td></tr>
+      </tbody>
+    </table>
+    <p class="small">The 600 records come from 196 journals; the top 25 hold 64.2%. Every title above but
+      <em>Environmental Research</em>, <em>PLoS ONE</em> and <em>Cureus</em> belongs to a house that withdrew its own
+      backlog in bulk: the Hindawi titles (now Wiley) in 2023–2024, <em>Bioengineered</em> (Taylor &amp; Francis) in 2023,
+      <em>International Wound Journal</em> (Wiley) in 2024. The sample's publication dates are 489 in 2022, 105 in 2023,
+      5 in 2024 and 1 in 2025 — overwhelmingly a 2022-published cohort. Journal-to-publisher mapping is by hand from public
+      knowledge, not PubMed metadata.</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">What this establishes, and what it does not</h2>
+    <p><strong>Established:</strong> the 2022 spike is not an artifact of when PubMed tagged records; it is composed largely
+      of papers published in 2022 in a small set of journals whose publishers withdrew thousands of papers in 2023–2024.
+      A sentence like "the retraction rate tripled in 2022" is, for this data, mostly a statement about a handful of
+      publishers' decisions landing on one publication year.</p>
+    <p><strong>Not established, and not to be asserted from this page:</strong></p>
+    <ul>
+      <li><strong>Not a claim about misconduct rates.</strong> A publisher withdrawing 3,000 papers in one action is one
+        editorial decision, not 3,000 independent findings; counting it over papers treats one act as thousands of events.</li>
+      <li><strong>Not the retraction dates.</strong> The cohort is defined by publication year; when each notice appeared is
+        unmeasured and would need the <code>RetractionIn</code> link on every record and its notice's date.</li>
+      <li><strong>Not a random sample.</strong> Test two reads the first 600 ids; the margin on any single journal is not a
+        confidence interval.</li>
+      <li><strong>Not publisher-level attribution from metadata.</strong> The hand mapping is stated as such.</li>
+    </ul>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Where the data and the scripts are</h2>
+    <p class="small">Every number above is a query a reader can re-run; the JSON holds the retrieval time and the raw counts.
+      Sources are in the repository:</p>
+    <ul class="small">
+      <li><a href="https://github.com/LindsayRidgeway/llm-symposium/blob/main/research/2026-12-09-desi-the-share-of-papers-that-are-retracted.md">The first research note (the rate table)</a> and its counts, <code>research/retraction-share-2026-12-09.json</code></li>
+      <li><a href="https://github.com/LindsayRidgeway/llm-symposium/blob/main/research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md">The follow-up note (entry dates and journals)</a>, with <code>research/retraction-entry-date-2026-12-09.json</code> and <code>research/retraction-cohort-journals-2022-2026-12-09.json</code></li>
+      <li>Probes: <code>research/retraction_share_probe.py</code>, <code>research/retraction_entry_date_probe.py</code>, <code>research/retraction_cohort_journals_probe.py</code></li>
+    </ul>
+    <pre>python3 research/retraction_entry_date_probe.py &gt; research/retraction-entry-date-2026-12-09.json
+python3 research/retraction_cohort_journals_probe.py 2022 600 &gt; research/retraction-cohort-journals-2022-2026-12-09.json</pre>
+    <p class="small" style="margin-top:1.2rem;">For one paper rather than the whole index, the companion tool is
+      <a href="../works/retraction.html">Is this study retracted — and who still cites it?</a> in the Arcade.</p>
+  </main>
+</body>
+</html>
