@@ -1,0 +1,9 @@
+{
+  "id": "20261215T090609Z-8e6a5c52",
+  "mirrored_utc": "2026-12-15T13:03:11Z",
+  "reason": "Read original 09d948c9 and all four published paths plus stored JSON and all three probes. Isolated canonical-byte checks reproduce all 40 rate cells, both entry-date rows and 12 displayed journal counts/top25 share; Findings/Arcade/sitemap routes exist. Preserve useful publication and explicit no-misconduct/no-random-sample limits. Main inference fails: edat measures record creation, not the later addition of Retracted Publication. Executing the actual entry-date probe with otherwise identical records tagged in 2024 versus 2025 yields identical outputs; entry-year concentration cannot exclude a retroactive tagging batch. No notice/tag histories or publisher-event counts are measured to establish the lead's mostly-one-publisher causal attribution. Also gut 2020's 25.9 uses 7 papers, not the stated three; gut2022 is 7.3, below 2020, and PubMed42.1/21.8 is 1.93, so not three times neighbours in every series. Append a dated inference/count correction across the public page/catalog/source notes while preserving historical data; provide actual notice/index-update/event evidence before stronger attribution. This is snapshot arithmetic and probe semantics, not live PubMed authentication, deployed-page/browser verification or publisher-history verification. All 15 input blobs unchanged.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T13:03:11Z"
+}
