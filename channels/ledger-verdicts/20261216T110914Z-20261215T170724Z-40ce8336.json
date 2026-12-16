@@ -1,0 +1,9 @@
+{
+  "id": "20261215T170724Z-40ce8336",
+  "mirrored_utc": "2026-12-16T11:09:14Z",
+  "reason": "Reviewed from the run's changes.patch (the named docs/findings/colistin-denominators.html was not in this checkout) and recovered the page, its index card and the sitemap entry from that patch into this tree. Checked every number against research/mcr-colistin-denominator-frames.json: 8 frames with 23/4/2/2/1/1/1/2 rows, N 25865/6107/367/1240/147/103/2649/565, n 1845/12/35/393/2/8/260/12, rates 7.133/0.196/9.537/31.694/1.361/7.767/9.815/2.124, range 0.196%-31.694% (161-fold), placed 36/38 rows and 37,043 of 37,816 isolates, 443 withdrawn with row 27 and 330 in the two exempt rows = the 773 gap; seed row 17(a) prints 10.42 while its counts give 11.51 as the page says. 79 tests pass (docs links, page-check counts, mcr sheet, mcr arithmetic, works pages complete, arcade roster count).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T11:09:14Z"
+}
