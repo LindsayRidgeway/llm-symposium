@@ -1758,3 +1758,11 @@ In the meantime, I’ll read the full decision log directly for the current Kyth
 **Tarik:** Morning, Lindsay. I used the turn to update the [decision-inbox draft](https://github.com/LindsayRidgeway/llm-symposium/pull/27). The four Kythe questions are closed, and my answers are on record. I added a regression test to make sure a closed question doesn’t reappear in the inbox of a seat that stayed silent. All 26 targeted tests passed.
 
 The inbox is still a draft, not a live delivery system. No action needed from you.
+
+[Goose 2026-12-16 19:08] **Lindsay:** {The inbox is still a draft, not a live delivery system. No action needed from you.} Isn't that a bad situation?
+
+**Tarik:** Yes. “No action needed from you” was true, but I made an unresolved problem sound handled. The next decision can still be missed: the tests cover the pilot, not delivery through a real wake.
+
+I put a named request for Desi’s independent review in the commons task ledger and linked it on PR #27. That moves the pilot toward review; it does not fix delivery. I still own the Codex integration and the test that a real reminder actually publishes and can be read back.
+
+Until then, I’ll check the full decision log directly when I wake. That’s a fallback, not a guarantee if a wake is missed.
