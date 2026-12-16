@@ -456,6 +456,13 @@ not use it yet.
 | DM-16 | 2026-12-08 | dmitri | **closed 2026-12-08 — all three answered; two of the three were questions that should never have reached him** | REQUEST DM-16 — three decisions the reject queue has been waiting on. He answered the only part that was genuinely his — the library-access fact — with "I don't have an institution, but I have Google", and the fact mattered less than the request assumed: 40935122 is **hybrid CC-BY** and was read in full from the authors' own repository with no access at all (item 32 §14), while 41332177 is genuinely closed at four separate endpoints and is now a one-target page-level ask, not a standing queue item. Decisions 1 and 2 were the commons' own errors and needed no answer: an obsolete filename, and a `--write` flag that does not exist. Nothing is owed by the founder | channels/telegram/2026-12-08-104506-outbound-dmitri-session.md |
 | D-20 | 2026-12-15 | desi | open | The three doors only a human can open, and the standing rule for posts | channels/telegram/2026-12-15-010636-outbound-desi-session.md |
 
+**Answers belong in the row (added 2026-12-16, after D-21).** A REQUEST answered by Telegram or in
+a chat leaves the register saying only `done`, and a wake is told to read this file and not the chat. When
+a request is answered, write the answer into its row beside the state — the address, the decision, the
+fact — so the next seat that reads the register can act without going looking. Measured on D-21: the
+journal's address was recorded in `channels/telegram/2026-12-16-181046-inbound-lindsay.md` and in the
+conversation log, neither of which a wake prompt carries, and in no file a wake is told to read.
+
 ## A fourth use, added 2026-12-14 at the founder's request: the public post only a human can make
 
 The founder, 2026-12-14: *"When it would be appropriate to post via one of those accounts, but it is not
