@@ -77,10 +77,53 @@ def inbox(repo, seat):
     return derive(text, seat, datetime.now(timezone.utc))
 
 
+def codex_context(repo, run_id, started_utc, source_commit, source_blob):
+    """Prepare source-bound native context; publication and presentation are separate acts."""
+    if not re.fullmatch(r'codex-\d{8}T\d{6}Z-[0-9a-f]{8}', run_id):
+        raise ValueError('invalid Codex run identity')
+    if not re.fullmatch(r'[0-9a-f]{40}', source_commit):
+        raise ValueError('source commit must be a full independently verified GitHub SHA')
+    started = datetime.fromisoformat(started_utc.replace('Z', '+00:00'))
+    if started.utcoffset() is None:
+        raise ValueError('start needs timezone')
+    raw = (Path(repo) / SOURCE).read_bytes()
+    actual_blob = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+    if actual_blob != source_blob:
+        raise ValueError('source bytes do not match independently fetched blob')
+    text, rows = derive(raw.decode('utf-8'), 'tarik', started)
+    context = text or 'No pending structured entries; legacy decisions are not covered.'
+    return context, {'schema_version': 1, 'amigo': 'tarik', 'platform': 'codex',
+                     'run_id': run_id, 'stage': 'context_prepared',
+                     'started_utc': started.astimezone(timezone.utc).isoformat().replace('+00:00', 'Z'),
+                     'source': SOURCE, 'source_commit': source_commit,
+                     'source_blob': actual_blob, 'source_sha256': hashlib.sha256(raw).hexdigest(),
+                     'context_sha256': hashlib.sha256(context.encode()).hexdigest(),
+                     'included': rows, 'coverage': 'structured entries only',
+                     'limit': 'Not evidence of presentation, consideration, response or reminder delivery.'}
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('seat', choices=sorted(SEATS))
     parser.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--codex-receipt', type=Path)
+    parser.add_argument('--run-id')
+    parser.add_argument('--started-utc')
+    parser.add_argument('--source-commit')
+    parser.add_argument('--source-blob')
     args = parser.parse_args()
-    text, _ = inbox(args.repo, args.seat)
-    print(text or 'No pending structured entries; legacy decisions are not covered.')
+    binding = (args.run_id, args.started_utc, args.source_commit, args.source_blob)
+    try:
+        if args.codex_receipt:
+            if args.seat != 'tarik' or not all(binding):
+                parser.error('Codex receipt requires tarik and all four source/run binding arguments')
+            text, receipt = codex_context(args.repo, *binding)
+            with args.codex_receipt.open('x', encoding='utf-8') as stream:
+                stream.write(json.dumps(receipt, indent=2) + '\n')
+        else:
+            if any(binding):
+                parser.error('source/run binding requires --codex-receipt')
+            text, _ = inbox(args.repo, args.seat)
+        print(text or 'No pending structured entries; legacy decisions are not covered.')
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        parser.exit(2, 'decision inbox unavailable: %s\n' % error)

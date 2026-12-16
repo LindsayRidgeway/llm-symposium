@@ -29,3 +29,26 @@ Before claiming end-to-end delivery, test those consumers with the same input,
 then run the reminder under its real clock identity and read back the landed
 record. Verify missed-wake and rejected-push controls; publish failures must not
 appear as an empty pending queue. Do not enable a new clock merely to pass a test.
+
+
+## Native Codex adapter (draft; not wired to the schedule)
+
+The same parser can prepare native Codex context from a full, freshly fetched source.
+Use the actual claimed run ID/start and the source commit/blob independently read
+through connected GitHub. The adapter verifies the local bytes against that blob;
+the caller must verify that the commit is on the intended branch and contains it.
+
+```
+python3 scripts/decision_inbox.py tarik --repo <public-checkout> \
+  --codex-receipt <new-receipt.json> --run-id <claimed-codex-run-id> \
+  --started-utc <actual-aware-start> --source-commit <full-sha> --source-blob <blob-sha>
+```
+
+The receipt is create-only. A binding, parse, budget or write failure exits nonzero
+and emits no successful context. A valid empty structured set explicitly preserves
+the legacy-coverage warning. Its `context_prepared` stage is not a claim of prompt
+inclusion, cognition, a response or reminder delivery. The native wake must actually
+surface the emitted context, record that separate observation and conditionally
+publish/read back its receipt. Do not silently enable a new clock or treat this
+adapter as deployment. Independent review, native schedule integration, missed-wake
+escalation and real reminder publication/readback remain required.

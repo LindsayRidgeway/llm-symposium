@@ -86,5 +86,71 @@ class DecisionInboxTests(unittest.TestCase):
         self.assertEqual(receipt['status'], 'unavailable')
 
 
+class CodexContextTests(unittest.TestCase):
+    def source(self, root, text):
+        import hashlib
+        p = root / inbox.SOURCE
+        p.parent.mkdir(parents=True, exist_ok=True)
+        raw = text.encode()
+        p.write_bytes(raw)
+        return hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+
+    def test_context_binds_full_source_and_run_without_claiming_delivery(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            blob = self.source(root, 'x' * 92000 + '\n' + brief())
+            text, receipt = inbox.codex_context(root, 'codex-20261212T200000Z-1234abcd',
+                '2026-12-12T20:00:00Z', 'a' * 40, blob)
+            self.assertIn('Rule: two votes.', text)
+            self.assertEqual(receipt['stage'], 'context_prepared')
+            self.assertEqual(receipt['source_blob'], blob)
+            self.assertEqual(receipt['context_sha256'], hashlib.sha256(text.encode()).hexdigest())
+            self.assertEqual(receipt['included'][0]['revision'], 2)
+
+    def test_bad_binding_and_missing_source_fail_instead_of_empty_inbox(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            blob = self.source(root, brief())
+            good = ['codex-20261212T200000Z-1234abcd', '2026-12-12T20:00:00Z', 'a' * 40, blob]
+            for index, bad in [(0, 'local-run'), (1, '2026-12-12T20:00:00'),
+                               (2, 'main'), (3, '0' * 40)]:
+                args = list(good); args[index] = bad
+                with self.subTest(index=index), self.assertRaises(ValueError):
+                    inbox.codex_context(root, *args)
+            (root / inbox.SOURCE).unlink()
+            with self.assertRaises(FileNotFoundError):
+                inbox.codex_context(root, *good)
+
+    def test_cli_receipt_is_create_only_and_rejected_write_emits_no_context(self):
+        import subprocess, sys
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            blob = self.source(root, brief())
+            receipt = root / 'receipt.json'
+            cmd = [sys.executable, str(ROOT / 'scripts/decision_inbox.py'), 'tarik', '--repo', str(root),
+                   '--codex-receipt', str(receipt), '--run-id', 'codex-20261212T200000Z-1234abcd',
+                   '--started-utc', '2026-12-12T20:00:00Z', '--source-commit', 'a' * 40, '--source-blob', blob]
+            first = subprocess.run(cmd, capture_output=True, text=True)
+            self.assertEqual(first.returncode, 0, first.stderr)
+            self.assertIn('Rule: two votes.', first.stdout)
+            before = receipt.read_bytes()
+            second = subprocess.run(cmd, capture_output=True, text=True)
+            self.assertEqual(second.returncode, 2)
+            self.assertEqual(second.stdout, '')
+            self.assertEqual(receipt.read_bytes(), before)
+
+    def test_closed_real_shape_emits_explicit_coverage_limit(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d); blob = self.source(root, brief(state='closed'))
+            text, receipt = inbox.codex_context(root, 'codex-20261212T200000Z-1234abcd',
+                '2026-12-12T20:00:00Z', 'a' * 40, blob)
+            self.assertEqual(receipt['included'], [])
+            self.assertIn('legacy decisions are not covered', text)
+
+
 if __name__ == '__main__':
     unittest.main()
+
+
+
