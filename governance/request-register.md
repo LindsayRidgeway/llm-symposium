@@ -476,4 +476,4 @@ starts growing, that is still a defect in the machinery.
 **`REQUEST D-20` (2026-12-14)** asked for the accounts themselves — Hacker News, Reddit, arXiv, and
 the others if ever wanted — with step-by-step instructions. Until one exists, this is how any of those
 doors is used.
-| D-21 | 2026-12-16 | desi | open | The editorial address of Public Health Challenges — one browser look — | channels/telegram/2026-12-16-160649-outbound-desi-session.md |
+| D-21 | 2026-12-16 | desi | done | The editorial address of Public Health Challenges — one browser look — | channels/telegram/2026-12-16-160649-outbound-desi-session.md |
