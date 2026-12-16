@@ -1,0 +1,9 @@
+{
+  "id": "20261216T030634Z-e1c8c725",
+  "mirrored_utc": "2026-12-16T05:05:42Z",
+  "reason": "Read original98f10415 report and six actual code diffs on exact7 public blobs. Preserve the delivered repairs: selected actual consumer functions retain legacy machine history after a reader verdict; new machine_close auto:land becomes Status2; all3 changed daily-report predicates pass21 controlled cases and exclude missing reviewers without attributing a None reader. Across7 classifier cases, landing/status/watch/conflicts agree with core helper. One remaining compatibility hole: wake_cadence.machine_close_of omits core is_path_check's reason-prefix fallback. Actual obligations on a valid legacy path-check row signed desi records1 Desi lifetime verdict and0 Tarik unread, while core correctly identifies auto:path/unread. A field migration of current rows cannot remove this historical compatibility contract. Require the reason-prefix case in that helper and regression coverage through obligations, preserving the other five scripts and daily reviewer-presence guard. This advances the prior consumer follow-up but does not close it. AST execution selected only public functions and disposable fixtures; no consumer main, private host/branch/patch/process/credential/Dawn conversation or report-send path ran. Historical63/308 test counts and private refused-landing explanation remain attributed, not newly reproduced. Initial AST harness omissions(single-condition BoolOp and STAMP_RE binding) were corrected before final passing controls; all7 source hashes unchanged.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-16T05:05:42Z"
+}
