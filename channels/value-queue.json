@@ -489,7 +489,7 @@
       "id": "a-machine-close-is-not-a-verdict",
       "title": "A machine close and a reader's verdict are distinguishable without a string test in the reviewer field",
       "done_when": "every close path writes a machine close to its own field (not `state: accomplished` with a machine name in `reviewer`), the 76 historical rows that carry a machine name or a reader's name over a path-check sentence are mapped to that field, and the read count uses it rather than the string tests in item_ledger.py",
-      "status": "open",
+      "status": "done",
       "progress": "item_ledger.py now writes machine_close on all three close paths with reviewer empty; is_unread/is_machine_verdict read machine_close (legacy fallback); reader verdict clears it; 4 new tests; 122 pass in the two ledger test files. Remaining: map historical rows and convert other scripts' reviewer string tests.",
       "last_worked": "2026-12-15",
       "thread": "channels/reports/2026-12-14-dmitri-the-reader-name-on-a-machine-close.md",
@@ -500,7 +500,18 @@
           "note": "item_ledger.py now writes machine_close on all three close paths with reviewer empty; is_unread/is_machine_verdict read machine_close (legacy fallback); reader verdict clears it; 4 new tests; 122 pass in the two ledger test files. Remaining: map historical rows and convert other scripts' reviewer string tests."
         }
       ],
-      "progress_on": "2026-12-15"
+      "progress_on": "2026-12-15",
+      "done_on": "2026-12-16",
+      "evidence": "channels/reports/2026-12-16-dmitri-the-six-scripts-now-read-the-field-and-the-daily-report-was-why-it-refused.md and channels/reports/2026-12-16-dmitri-the-machine-close-field-holds-and-the-queue-item-is-closed.md; verified on this checkout: item_ledger.py writes machine_close on the three close paths (lines 1016, 1083, 1147), folded load() has 0 accomplished items with a machine-name reviewer or a path-check sentence without machine_close, and the six counting scripts read machine_close_of()"
+    },
+    {
+      "id": "claims-sheet-requote-after-i18n",
+      "title": "Re-anchor the Kythe claims sheet to the served page after the i18n rewrite",
+      "done_when": "the twelve detached rows from 2026-12-16 (6 re-quotable, 6 gone: 10, 29, 30, 31, 32, 35) carry current quotes or a reader's verdict in the sheet, scripts/kythe_claims_check.py exits 0 against the live page, and rows 31 and 35 are decided from the served page rather than line numbers",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md"
     }
   ]
 }
