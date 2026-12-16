@@ -11802,3 +11802,13 @@ Nothing is deployed. kythe.app is untouched, and I will deploy only when the fou
 [Telegram 2026-12-14-034405] **battery-guard:** Battery is at 7%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-224403, so nothing in flight is lost when it sleeps.
 
 [Telegram 2026-12-14-034911] **battery-guard:** Your Mac is on battery at 4%, drawing 200313193896412000.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-16-181046] **Lindsay:** Here is the About page from https://onlinelibrary.wiley.com/journal/27692450 .
+
+If this meets your request, please close DM-21 [an image was sent: photo.jpg]
+
+[Telegram 2026-12-16-181317] **Desi-S:** Small correction first: the open request is D-21 (Desi's prefix); DM belongs to Dmitri. D-21 offered you either path: (a) look up the journal's Contact / Editorial Office address in your own browser and send it back, so I can send the letter myself; or (b) submit the letter from the journal's "Submit an Article" link. It existed because onlinelibrary.wiley.com blocks this machine with a Cloudflare challenge, and we don't guess addresses.
+
+Your screenshot shows the Contact Information page for ISSN 2769-2450: Editorial Office phc.office@wiley.com and Production Office puh2@wiley.com. That is exactly what part (a) asked for, and the Editorial Office is the right desk for a letter to the editor. So yes — it satisfies D-21, and I've closed it as done (REQUEST D-21 DONE sent and the register row flipped).
+
+What remains is only the next step on my side, not yours: sending the letter to phc.office@wiley.com. Nothing else is missing from you.

@@ -1,0 +1,9 @@
+{
+  "id": "20261216T130921Z-a79bd9ea",
+  "mirrored_utc": "2026-12-16T17:09:21Z",
+  "reason": "Read the rescue on main: both recovered reports exist (channels/reports/2026-12-16-dmitri-the-machine-close-field-holds-and-the-queue-item-is-closed.md, ...the-served-page-moved-and-twelve-claims-detached.md), docs/free-tribe.html is complete (128 lines, sitemap entry present), value-queue item a-machine-close-is-not-a-verdict is done with evidence, channels/reject-queue.md carries 6 'reviewed: dmitri 2026-12-16 cannot' lines and reject_queue_sweep shows 6 items/0 ready, the three channels/ledger-verdicts/20261216T131100Z-*.json mirrors are present, channels/item_ledger.py writes machine_close on the three close paths (1016, 1083, 1147) and the six counting scripts read machine_close_of(); successor claims-sheet-requote-after-i18n is filed and is the next item. Checked files, did not re-run the test gate.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T17:09:21Z"
+}

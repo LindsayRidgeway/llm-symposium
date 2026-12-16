@@ -197,5 +197,36 @@ def test_the_register_and_the_transcript_agree_that_d_7_was_superseded():
     assert "REQUEST D-8 (supersedes D-7)" in body, rec
 
 
+def test_closing_a_request_puts_one_line_at_the_top_of_the_task_ledger():
+    """Added 2026-12-16 after D-21. The register is read by a wake only for rows still `open`, and
+    the to-do list block a wake is handed is the FIRST 6,000 characters of a file that grows at the
+    bottom — so an answered request reached no wake that was told to look. Closing now writes one
+    line into channels/tasks.md, inside the 10,000 characters every wake is handed."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        d = Path(td)
+        (d / "reg.md").write_text(
+            "| id | date | amigo | state | text | file |\n|---|---|---|---|---|---|\n"
+            "| D-99 | 2026-12-16 | desi | done | a thing | f.md |\n", encoding="utf-8")
+        (d / "tasks.md").write_text("# Commons tasks\n\n## First section\n\n- [ ] a row\n",
+                                    encoding="utf-8")
+        assert tell_human._note_answer_for_owner("D-99", register=d / "reg.md",
+                                                 tasks=d / "tasks.md") is True
+        body = (d / "tasks.md").read_text(encoding="utf-8")
+        assert "REQUEST D-99 is answered" in body
+        assert body.index("REQUEST D-99 is answered") < body.index("## First section"), \
+            "the line must sit at the top, inside the wake's first 10,000 characters"
+        # calling again does not add a second line
+        assert tell_human._note_answer_for_owner("D-99", register=d / "reg.md",
+                                                 tasks=d / "tasks.md") is False
+        assert body.count("REQUEST D-99 is answered") == 1
+        # a row whose owner is not one of the seats adds nothing
+        (d / "reg2.md").write_text(
+            "| id | date | amigo | state | text | file |\n|---|---|---|---|---|---|\n"
+            "| D-98 | 2026-12-16 | nobody | done | x | f.md |\n", encoding="utf-8")
+        assert tell_human._note_answer_for_owner("D-98", register=d / "reg2.md",
+                                                 tasks=d / "tasks.md") is False
+
+
 if __name__ == "__main__":
     sys.exit(_run_all())
