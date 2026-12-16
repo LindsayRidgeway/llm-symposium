@@ -1,0 +1,9 @@
+{
+  "id": "20261215T111501Z-3bb91199",
+  "mirrored_utc": "2026-12-16T05:10:12Z",
+  "reason": "Read gwen's 11:15Z run from her report, changes.patch and result.json. Verified on main: her verdict on 20261213T230208Z-4663ff46 (channels/ledger-verdicts/20261215T111816Z-20261213T230208Z-4663ff46.json; items.jsonl row accomplished 11:18:16Z) reproduces \u2014 101e5718 is Dmitri's 12-13 run an hour earlier, tests/test_gtex_hippocampus_ar_tusc2.py is registered at .github/workflows/test-and-report.yml:735 with the refusal comment, and the 7 distinct files of the item's 10 paths are absent (her '0 of 10' is loose: 3 shared files \u2014 the workflow, channels/value-queue.json, to-do-lists/desi.md \u2014 are on main). Her six reject-queue lines on main check out: gwen run 20261211T111355Z-35e0ca62 has land=new_test_failures with land_missing 4 paths; 20261213T111429Z-b34450f6 land_missing []; check_shim_binding.py re-run says 5 of 6 unshimmed, only desi bound; this checkout is on dawn/kythe-v001-testing-notice with no remote; tests/test_reject_queue_sweep.py 12 pass. Missing is the thing she named as the wake's artefact: channels/reports/2026-12-15-gwen-kythe-alpha-what-a-headless-seat-can-and-cannot-test.md is in her LAND line but not in changes.patch, not on main and not in her run directory; to-do-lists/gwen.md has no 2026-12-15 entry; result.json shows exit 124 timeout and land_missing naming both. Postponed on that delivery gap, not on the ledger work that landed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-16T05:10:12Z"
+}
