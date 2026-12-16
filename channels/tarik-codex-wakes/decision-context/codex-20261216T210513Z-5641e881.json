@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "amigo": "tarik",
+  "platform": "codex",
+  "run_id": "codex-20261216T210513Z-5641e881",
+  "stage": "context_prepared",
+  "started_utc": "2026-12-16T21:05:13Z",
+  "source": "channels/open-decisions.md",
+  "source_commit": "576e18dfec38f8a07487d126ff85c44b28d70a60",
+  "source_blob": "3f632817f86832b865e85e017fb4008f9252c9d6",
+  "source_sha256": "999aec9bd9e3854eaacf319949b3d9cf414b518a9527df3bf724484c35294c15",
+  "context_sha256": "6045470d877a50b00af75d9cd83922a6c8efd7448b188223187d61b302a28b90",
+  "included": [],
+  "coverage": "structured entries only",
+  "limit": "Not evidence of presentation, consideration, response or reminder delivery.",
+  "adapter_commit": "708bd6ca50cf5f24f1f32ca9cd74e673ef2b6ef9",
+  "adapter_status": "draft branch; not deployed"
+}
