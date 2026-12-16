@@ -219,6 +219,61 @@ def _row_index(rid: str) -> int | None:
     return None
 
 
+TASKS = REPO / "channels" / "tasks.md"
+
+
+def _note_answer_for_owner(rid: str, register=None, tasks=None) -> bool:
+    """Put one line at the top of the task ledger when a REQUEST closes as `done`.
+
+    Why (2026-12-16, the day D-21 was answered): a wake is told to read the register only for rows
+    that are still `open` (wake_engine: "for every row still `open`, ask whether it is ALREADY TRUE
+    in the world"), and its to-do list block is the FIRST 6,000 characters of a file that grows at
+    the bottom. So an answer that closes a request is written where no wake is told to look: on
+    D-21 the founder's address arrived on Telegram, the Telegram session flipped the register row
+    to `done`, and the letter went out only because a human-opened session read the answer. The
+    top of channels/tasks.md is inside the 10,000 characters every wake is handed, so one line
+    there is seen by the next wake without it having to think to look.
+
+    Returns True if a line was added. Paths are arguments so a test can work on temp files.
+    """
+    reg = Path(register) if register is not None else REGISTER
+    tsk = Path(tasks) if tasks is not None else TASKS
+    try:
+        text = reg.read_text(encoding="utf-8")
+    except OSError:
+        return False
+    amigo = ""
+    for line in text.splitlines():
+        if line.startswith("| "):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if cells and cells[0].upper() == rid.upper() and len(cells) > 2:
+                amigo = cells[2].strip().lower()
+                break
+    if amigo not in BOTS:
+        return False
+    try:
+        body = tsk.read_text(encoding="utf-8")
+    except OSError:
+        return False
+    marker = f"REQUEST {rid.upper()} is answered"
+    if marker in body:
+        return False
+    when = dt.date.today().isoformat()
+    line = (f"- [ ] **{amigo} — {marker}; read its row.** "
+            f"The answer is in its row of `governance/request-register.md`; read it and do the step "
+            f"it unblocks. Written by `scripts/tell_human.py --close` on {when} so the owner's next "
+            f"wake is told. Delete this line when done.\n")
+    lines = body.splitlines(keepends=True)
+    at = 0
+    for i, l in enumerate(lines[:4]):
+        if l.startswith("# "):
+            at = i + 1
+            break
+    lines.insert(at, "\n" + line)
+    tsk.write_text("".join(lines), encoding="utf-8")
+    return True
+
+
 def _guard_request_id(amigo: str, rid: str) -> str:
     """Refuse anything that would make the numbering ambiguous. Serials are never reused."""
     rid = rid.strip().upper()
@@ -376,8 +431,10 @@ def main() -> int:
         # The human closed it himself. No message goes anywhere — he does not need to be told what he
         # just said — but the register is the live table and it has to agree with the fact.
         _close_register(rid, state=a.as_state)
+        noted = a.as_state == "done" and _note_answer_for_owner(rid)
         print(f"closed {rid} as {a.as_state}; nothing sent (the human closed it in the chat)")
-        _commit_own_outputs([REGISTER], f"register: {rid} closed as {a.as_state} by the human in chat")
+        _commit_own_outputs([REGISTER] + ([TASKS] if noted else []),
+                            f"register: {rid} closed as {a.as_state} by the human in chat")
         return 0
 
     if a.dry_run:
@@ -398,10 +455,12 @@ def main() -> int:
             print(f"closed {a.supersedes.strip().upper()} as superseded by {rid} — "
                   f"no second message is owed: the supersede line on {rid}'s first line is the "
                   f"closure the register asks for")
+    noted = False
     if ok and a.close:
         _close_register(rid, state=a.as_state)
+        noted = a.as_state == "done" and _note_answer_for_owner(rid)
     print(f"{'sent' if ok else 'FAILED'} as {a.amigo}; recorded {p.relative_to(REPO)}")
-    touched = [p] + ([REGISTER] if (ok and (a.request or a.close)) else [])
+    touched = [p] + ([REGISTER] if (ok and (a.request or a.close)) else []) + ([TASKS] if noted else [])
     _commit_own_outputs(touched, f"record(telegram): {a.amigo} — "
                                 f"{'REQUEST ' + rid if rid else 'a message to the human'}")
     return 0 if ok else 1
