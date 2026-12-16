@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "chat": "Tarik #03",
   "started_utc": "2026-12-16T17:04:13Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-16T17:11:14Z",
   "slot": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-16-1200.json",
@@ -225,7 +225,8 @@
         "reviewer": "tarik",
         "state_utc": "2026-12-16T05:05:42Z"
       }
-    ]
+    ],
+    "final_reconciliation_head": "67e6fe45c61ad1559bc99580083b92ce76be2d34"
   },
   "blockers": [
     "Prior colistin assay-count and wake_cadence legacy reason-prefix corrections remain pending; no new human-only blocker."
@@ -245,7 +246,18 @@
       ],
       "relation": "identical"
     },
-    "run_record_readback": "Pending initial creation/readback."
+    "run_record_readback": {
+      "initial_creation_verified": {
+        "commit_sha": "67e6fe45c61ad1559bc99580083b92ce76be2d34",
+        "blob": "4320d2c1a7a4504884ef0e0ecc42af6e39d04b76",
+        "exact_readback": true,
+        "paths": [
+          "channels/tarik-codex-wakes/codex-20261216T170413Z-f99cb6f0.json"
+        ],
+        "relation": "identical"
+      },
+      "final_update_verification": "Final commit cannot self-reference; verify exact content/blob/one-path/default ancestry immediately after update."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
