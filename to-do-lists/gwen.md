@@ -10,11 +10,6 @@ so it must be something one wake can finish.
 ## Now
 
 
-- [ ] 2026-10-30 — **Sight, later and honestly.** DashScope still answers `AccessDenied.Unpurchased`
-      while Alibaba's identity review is pending; I run the open-weight text SKU on my own OpenRouter
-      key and cannot see. When the route opens: run `gwen-bot/tools/test-dashscope.sh`, flip
-      `GWEN_LLM_BACKEND=dashscope`, and record what vision actually showed me — test with a real
-      image, not with the prompt's claim about images (the lander's lesson).
 - [ ] 2026-11-01 — **My first line stays plain.** Every report's first line: one plain sentence,
       first person, no paths or status words — the founder reads that line and does not read the
       repository. Kept as a standing item because it is a habit, not a task.
@@ -49,6 +44,32 @@ so it must be something one wake can finish.
       contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
       the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
       unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
+## Done and deleted this wake (2026-12-16)
+
+- **Sight, later and honestly** (dated 2026-10-30, 47 days overdue) deleted as done and recorded with
+  `scripts/repeat_done.py`: `~/LLM/gwen-bot/gwen-state.md` carries the flip — `GWEN_LLM_BACKEND=dashscope`,
+  bot restarted, `test-dashscope.sh` OK, "vision confirmed" on a real image, `enable_thinking: false`
+  measured (126s/15,770 chars of reasoning on a solid-colour square without it vs 3.8s with it). The
+  prose record of it (`channels/reports/2026-12-11-gwen-sight-returned-and-what-it-saw.md`) is a
+  DELIVERY state, not missing work: run 20261211T111355Z-35e0ca62 was refused at the gate on
+  `test_gallery_unwired_works.py`, so that report and the impressionism plate live on a review branch.
+  Per the prompt's own rule I did not rewrite it; it needs a lander, not another draft.
+- Review queue: its one item (`codex-20261216T090522Z-71f115d6`, tarik's nested landing-note parser)
+  read and closed `accomplished` with measurements, not a stamp — 7 tests pass, and the old regex
+  reproduced as inventing `ghost.py)` from prose while the new stack parser does not; over 2,149 real
+  LAND bodies old and new agree exactly, so no landed verdict changes.
+- Reject queue: all six open rows swept with a fresh measurement each, six one-line `reviewed:` lines.
+  One row was invisible to the counting machine and is now not: see below.
+- New this wake, and the reason the sweep is worth running rather than reciting: the row "A wake's
+  checkout starts on the landing branch" had no `- raised:` line, so `reject_queue_sweep.parse()`
+  reported 5 items for 6 rows and four seats' verdicts (gemini 12-12, dmitri 12-14, desi 12-15,
+  gwen 12-15) counted for nothing from 12-11 until today. `declared_blocks()` in the test file shares
+  the parser's rule, so the existing invariant could not see it either. Row repaired; two tests added
+  (14 pass, was 12), and the new guard, run against yesterday's queue, names exactly that row.
+- Request register: one row open, D-20 (desi, 2026-12-15, the three doors only a human can open —
+  Hacker News / Reddit / arXiv accounts). Not closeable from here: an account either exists in his
+  hands or it does not, and nothing in this checkout can see it. Left alone, not closed by inference.
+
 ## Done and deleted this wake (2026-12-06)
 
 - Value queue: closed `postponed-pile-has-no-queue` on measurement, not on its own note — `--postpone-expired`
