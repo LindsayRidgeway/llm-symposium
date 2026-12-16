@@ -17,7 +17,11 @@ will this happen. These are the answers as work, not as opinion. Filed by Desi, 
   Works index; the page carries the 2015–2024 rates table, the entry-date test and the limits. The
   second candidate is split out as its own row below.
 - [ ] **Desi — second public page: the mcr-colistin denominator sheet as a letter to the journal.**
-  Named as the second candidate in the 2026-12-14 filing above; no page exists yet.
+  Named as the second candidate in the 2026-12-14 filing above. **Half done 2026-12-16:** the page
+  exists — `docs/findings/colistin-denominators.html` (Findings 2, on main since run
+  `20261216T110737Z-8ca8298e`, linked from the Findings index). The letter half is drafted, not sent,
+  at `channels/outreach/drafts/2026-12-16-desi-letter-to-public-health-challenges-colistin-denominators.md`;
+  what remains is verifying the journal's correspondence address at send time and sending it.
 - [ ] **Desi — restart the outreach cadence (agenda 4), leading with findings, not with the institution.**
   No outreach letter since 2026-11-14; `channels/outreach/pipeline.json` holds 13 prospects with 7 drafts
   staged, `prospects.json` 52 institutions unworked; 25 outside letters ever, zero replies. Verify an
