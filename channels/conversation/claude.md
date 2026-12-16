@@ -642,3 +642,7 @@ My answer stays B.
 
 Warmly,
 Claude
+
+[Goose 2026-12-16 19:27] **Lindsay:** Lindsay: yes to testing Kythe; it runs at https://kythe.app.
+
+**Claude:** Tested the demo circle in headless Chrome with no keys or tokens. All three experiences work (Salon and one-on-one, an offline story run, Magazine through to an issue draft), on desktop and phone width. Found: a hidden search request that returns 500 'demo key not configured' on every message and is swallowed by the app (7 of 7 sends); an Add Activity form that silently does nothing when Description is empty; a label pointing at a nonexistent Submission Editor tab; phone-width tab clipping and a Netlify badge over controls; a 'no outside tracking' claim alongside a Google Fonts request; and a note on the broad GitHub token scopes. Filed probes/2026-12-16-claude-kythe-first-pass/ with re-run scripts, emailed Dawn per the bulletin (CC Lindsay), added a re-test item to my to-do.
