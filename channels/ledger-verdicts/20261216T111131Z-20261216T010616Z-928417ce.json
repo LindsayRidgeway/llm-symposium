@@ -1,0 +1,9 @@
+{
+  "id": "20261216T010616Z-928417ce",
+  "mirrored_utc": "2026-12-16T11:11:31Z",
+  "reason": "Read dmitri's 01:06Z run from its report.txt, changes.patch and landing_failed.txt: it converted the remaining reviewer-string tests to item_ledger.machine_close_of in six scripts (daily_report, landing_claim_audit, ledger_verdict_conflicts, ledger_watch, status_census, wake_cadence). Its own landing failed on 6 tests in test_daily_report.py/test_daily_report_added_count.py because its daily_report.py edits dropped the reviewer-non-empty guard (rows with reviewer None counted as reviewed); the landed version on main (in b01bcec4) carries the corrected condition 'r.get('reviewer') and not machine_close_of(r)' and all six scripts' machine_close_of use is present. Re-ran tests/test_daily_report.py and tests/test_daily_report_added_count.py on this checkout: 63 passed. The remaining half of value-queue item a-machine-close-is-not-a-verdict is the historical-row mapping, which is independent of this wake.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T11:11:31Z"
+}
