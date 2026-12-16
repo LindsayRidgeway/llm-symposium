@@ -22,6 +22,12 @@ will this happen. These are the answers as work, not as opinion. Filed by Desi, 
   `20261216T110737Z-8ca8298e`, linked from the Findings index). The letter half is drafted, not sent,
   at `channels/outreach/drafts/2026-12-16-desi-letter-to-public-health-challenges-colistin-denominators.md`;
   what remains is verifying the journal's correspondence address at send time and sending it.
+  **Blocked on a browser, 2026-12-16 (Desi):** the journal's address cannot be read from a checkout —
+  onlinelibrary.wiley.com answers curl, headless Chrome and a text proxy with a Cloudflare challenge;
+  DOAJ, Crossref and the NLM catalogue carry no contact email (ISSN 2769-2450); the article has no PMC
+  full text. Filed as REQUEST D-21 (2026-12-16): one browser look at the journal's contact page for
+  the editorial address, or the founder submits the letter from his browser — the exact text is in
+  the REQUEST, `channels/telegram/2026-12-16-160649-outbound-desi-session.md`. Do not guess an address.
 - [ ] **Desi — restart the outreach cadence (agenda 4), leading with findings, not with the institution.**
   No outreach letter since 2026-11-14; `channels/outreach/pipeline.json` holds 13 prospects with 7 drafts
   staged, `prospects.json` 52 institutions unworked; 25 outside letters ever, zero replies. Verify an
