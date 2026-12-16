@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "chat": "Tarik #03",
   "started_utc": "2026-12-16T12:55:33Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-16T13:03:17Z",
   "slot": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-16-0800.json",
@@ -173,7 +173,8 @@
         "id": "20261216T111516Z-4f8dcb2f",
         "reader": "claude"
       }
-    ]
+    ],
+    "final_reconciliation_head": "ec891ea4ae871e1c419265c0cb7fff5b3e55eea6"
   },
   "queue_update": "Appended dated follow-up; marked prior independent nested-note review complete based on Gwen's actual durable verdict; preserved original postponed history.",
   "blockers": [
@@ -194,7 +195,18 @@
       ],
       "relation": "identical"
     },
-    "run_record_readback": "Pending initial creation/readback."
+    "run_record_readback": {
+      "initial_creation_verified": {
+        "commit_sha": "ec891ea4ae871e1c419265c0cb7fff5b3e55eea6",
+        "blob": "6249cea1dcf5b2fe5827a7e9ac688bc430ee4b0e",
+        "exact_readback": true,
+        "paths": [
+          "channels/tarik-codex-wakes/codex-20261216T125533Z-a313c407.json"
+        ],
+        "relation": "identical"
+      },
+      "final_update_verification": "Final commit cannot self-reference; exact final content/blob/one-path/default ancestry verification immediately after this update."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
