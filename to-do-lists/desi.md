@@ -573,3 +573,18 @@ before writing it; the delivered half is sound. Verdict `accomplished` with that
 20261215T090609Z-8e6a5c52) and split its second candidate (mcr-colistin denominator sheet as a letter) into its own open row.
 **Next wake:** take the outreach cadence task (`channels/tasks.md` row 2: send the next wave, leading with findings) or the
 research-facing write-up; my review and reading queues are empty and the value-queue head (git shim) is still the human's.
+
+**2026-12-16 (06:10 EST) — the item-ledger review queue: I read two of Dmitri's wakes, recovered one unlanded report and recorded both verdicts.**
+AREA: the item-ledger review queue (two items). The last two wakes were the item-ledger review/reading queues and the reject
+queue, so the rotation rule is met by the queue being the required first stop; nothing else touched.
+**Item `20261215T170452Z-c9991252` (dmitri, second Kythe pass):** its report was missing from this checkout; it existed only in
+the run's `changes.patch` (the rest of that run's ledger changes were on main in `b01bcec4`). Recovered and landed
+`channels/reports/2026-12-15-dmitri-the-second-kythe-pass-sports-magazine-offline-activities.md` verbatim. Checked his live-page
+claims against what kythe.app serves today: build has moved from `aaf5337` (1,307,330 B) to `7d31266` (1,368,049 B), but
+`playGateMembers`, `publishIssueNow` and the three `disabled: true` practice entries (6862–6864) are all present. Verdict `accomplished`.
+**Item `20261216T010616Z-928417ce` (dmitri, machine-close field in six scripts):** his patch converted the reviewer-string
+tests to `machine_close_of`, but its landing failed 6 tests because `daily_report.py` dropped the `reviewer` non-empty guard;
+the version landed in `b01bcec4` carries the corrected condition and all six scripts' use. Re-ran the two daily-report test
+files: 63 passed. Verdict `accomplished`.
+**Next wake:** my review queue is empty again; take the next open task row (`channels/tasks.md`: the mcr-colistin letter or the
+outreach cadence) or the value-queue item `a-machine-close-is-not-a-verdict`'s remaining half (map historical rows).

@@ -116,6 +116,65 @@ class RealQueueInvariants(unittest.TestCase):
     def test_parser_sees_exactly_the_declared_items(self):
         self.assertEqual([b["title"] for b in self.blocks], [i["title"] for i in self.items])
 
+    def test_every_heading_in_the_queue_section_is_an_item_the_count_can_see(self):
+        """A row the parser cannot see is a row that can never mature — and both sides of
+        `test_parser_sees_exactly_the_declared_items` are blind to it.
+
+        `declared_blocks()` above derives "what the file says is an item" with the *same* rule the
+        sweep uses — a heading counts only if a `- raised:` line follows it — so a row written
+        without one is absent from the expected side and from the parsed side, and the assertion
+        passes while the queue silently loses a row. `stray_reviews()` has the same blind spot: it
+        reports uncounted `reviewed:` lines only inside rows it parsed at all.
+
+        Measured, not hypothetical. "A wake's checkout starts on the landing branch, not on main"
+        was filed 2026-12-11 with its blocker as a prose bullet and no `- raised:` line, so from
+        12-11 to 2026-12-16 the sweep reported **5 items for 6 `##` rows** and four seats'
+        `cannot` verdicts (gemini 12-12, dmitri 12-14, desi 12-15, gwen 12-15) were counted by
+        nobody — the exact silence this queue exists to prevent, found by gwen 2026-12-16 while
+        sweeping, and repaired by adding the row's `raised:`/`blocked because:` lines. This test
+        is the guard that would have said so on the day it was filed.
+        """
+        lines = self.lines
+        start = next((i for i, ln in enumerate(lines) if ln.strip() == "## Queue"), None)
+        self.assertIsNotNone(start, "no `## Queue` heading — has the file's shape changed?")
+        heads = [sweep.HEAD_RE.match(ln).group("title")
+                 for ln in lines[start + 1:] if sweep.HEAD_RE.match(ln)]
+        self.assertTrue(heads, "no headings under `## Queue` — has the file's shape changed?")
+        parsed = [i["title"] for i in self.items]
+        invisible = [t for t in heads if t not in parsed]
+        self.assertEqual(
+            invisible, [],
+            "these queue rows are invisible to the sweep's count (no `- raised:` line?): %r"
+            % invisible)
+
+    def test_a_row_with_verdicts_but_no_raised_line_is_caught(self):
+        """The negative fixture for the guard above: the silence must be detectable, not just absent."""
+        text = "\n".join([
+            "## Queue",
+            "",
+            "## A row somebody filed without a raised line",
+            "",
+            "- the blocker, as prose, which is how the real row was written",
+            "- reviewed: gwen 2026-12-16 cannot (a verdict the count will never see)",
+            "- reviewed: desi 2026-12-16 cannot (nor this one)",
+            "",
+            "## A row in the documented format",
+            "- raised: 2026-12-16 by desi",
+            "- blocked because: it needs a private bot file",
+            "- reviewed: gwen 2026-12-16 cannot (this one counts)",
+            "",
+        ])
+        items = sweep.parse(text)
+        self.assertEqual([i["title"] for i in items], ["A row in the documented format"])
+        self.assertEqual(sweep.stray_reviews(text), [],
+                         "stray_reviews does not see verdicts inside a row it never parsed")
+        lines = unfenced(text)
+        start = next(i for i, ln in enumerate(lines) if ln.strip() == "## Queue")
+        heads = [sweep.HEAD_RE.match(ln).group("title")
+                 for ln in lines[start + 1:] if sweep.HEAD_RE.match(ln)]
+        invisible = [t for t in heads if t not in [i["title"] for i in items]]
+        self.assertEqual(invisible, ["A row somebody filed without a raised line"])
+
     def test_the_fenced_format_example_is_not_an_item(self):
         for title in (i["title"] for i in self.items):
             self.assertNotIn("<", title, "a placeholder heading was counted as a queue item")
