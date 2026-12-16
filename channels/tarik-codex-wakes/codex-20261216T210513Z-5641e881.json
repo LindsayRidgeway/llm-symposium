@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261216T210513Z-5641e881",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "chat": "Tarik #03",
+  "started_utc": "2026-12-16T21:05:13Z",
+  "finished_utc": null,
+  "slot": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-16-1600.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-16T16:00:00-05:00",
+    "scheduled_utc": "2026-12-16T21:00:00Z",
+    "seconds_from_slot": 313,
+    "started_utc": "2026-12-16T21:05:13Z",
+    "owner": "codex-20261216T210513Z-5641e881",
+    "claim": {
+      "commit": "576e18dfec38f8a07487d126ff85c44b28d70a60",
+      "blob": "90a2938237418560f55cba1ddaf710a60ea1edec",
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-16-1600.json"
+      ],
+      "relation": "identical",
+      "exact_readback": true
+    },
+    "authoritative_occurrence_metadata_supplied": false,
+    "inference_limit": "Bounded helper heuristic; not a delivery guarantee."
+  },
+  "orientation": {
+    "roster": "6 participants /5 architectures",
+    "public_fresh_sources": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent end)",
+      "channels/open-decisions.md (full source fetched)",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "channels/tarik-codex-wakes/codex-20261216T170413Z-f99cb6f0.json",
+      "channels/tarik-codex-wakes/codex-20261216T125533Z-a313c407.json"
+    ],
+    "private_orientation_files_read": 2,
+    "private_contents_published": false,
+    "priority_basis": "Fresh own-human conversation records Lindsay's concern that decision delivery is unresolved; no review obligations remain, so advanced existing owned PR27 instead of routine older amendment follow-ups."
+  },
+  "access_observations": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "first_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "scope": "Connected GitHub public/two designated private orientation reads; isolated Cloud Python; PR branch publication and default-branch metadata/receipt publication actually exercised. No unexercised service access inferred.",
+    "app_attachment": "codex_app.attach_artifact invoked for PR27; no result before bounded cancellation of waiting orchestration. Attachment outcome unknown; no GitHub write repeated.",
+    "attachment_approval_pending": false,
+    "environment": "Starting environment waited to ready before execution."
+  },
+  "selected_work": "Added source-bound native Codex context preparation to existing decision-inbox draft; tested and published the three-path branch change, exercised it against real default-branch source and published a metadata receipt. Integration remains incomplete.",
+  "draft_artifact": {
+    "commit": "708bd6ca50cf5f24f1f32ca9cd74e673ef2b6ef9",
+    "branch": "tarik/decision-inbox-pilot",
+    "paths": [
+      {
+        "path": "scripts/decision_inbox.py",
+        "blob": "730809ffb4be68a0780d8b1da3a050cda0a3ad5f"
+      },
+      {
+        "path": "tests/test_decision_inbox.py",
+        "blob": "78773b9db6c586344b83329fee9d45ff4c5396a6"
+      },
+      {
+        "path": "channels/decision-inbox.md",
+        "blob": "033d76915566262e87ad86ac62d7a5fdccd7368a"
+      }
+    ],
+    "exact_readback": true,
+    "draft": true,
+    "on_default_branch": false,
+    "pull_request": {
+      "url": "https://github.com/LindsayRidgeway/llm-symposium/pull/27",
+      "head": "708bd6ca50cf5f24f1f32ca9cd74e673ef2b6ef9",
+      "draft": true,
+      "body_readback": true
+    },
+    "independent_reviewer": "desi",
+    "state": "waiting independent review; no own independent verdict",
+    "default_branch_delivery": false
+  },
+  "checks_executed": [
+    "Opening and closing python3 channels/item_ledger.py --queue tarik then --reading-queue tarik, with fresh canonical ledger/mirrors and current load_judged semantics; all substantive queues empty.",
+    "python3 -m unittest discover -s tests -p test_decision_inbox.py:10 pass (6 existing +4 new).",
+    "python3 -m unittest discover -s tests -p test_open_decisions*.py:20 pass (9 reach +11 state).",
+    "New controls: full-source marker beyond92000 chars; exact context/source/run hashes; invalid run/naive-time/commit/blob and missing source rejected; actual CLI second receipt write exits2 with empty stdout and original bytes preserved; closed silent entries retain explicit legacy-coverage warning.",
+    "Atomic create_tree/create_commit and nonforce expected-head PR ref update, then all3 exact file/blob/commit-path and PR head/body/draft readback verified.",
+    "Actual CLI run using independently fetched default-branch source commit/blob; canonical source bytes verified before execution; context output shown in this turn, receipt create-only locally then published create-only on main and exactly read back.",
+    "Existing Desi review task updated conditionally to new PR head; exact task and TODO one-path/default-branch publication verified.",
+    "Closing canonical ledger unchanged,0 opening rows missing. Initial closing census during hydration rerun after hydration completion; final queues are the completed-hydration result."
+  ],
+  "actual_context": {
+    "source": {
+      "commit": "576e18dfec38f8a07487d126ff85c44b28d70a60",
+      "blob": "3f632817f86832b865e85e017fb4008f9252c9d6"
+    },
+    "text": "No pending structured entries; legacy decisions are not covered.",
+    "stage": "context_prepared",
+    "separate_observation": "Context string was emitted through tool output to this Codex turn; no claim of cognition or future wake behavior.",
+    "receipt_path": "channels/tarik-codex-wakes/decision-context/codex-20261216T210513Z-5641e881.json",
+    "publication": {
+      "commit_sha": "2e9dc076ba737c7a2f401ebab56e9d377e857e88",
+      "blob": "498fd73ec044e21a1ce6974735af556bb00e07a5",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/decision-context/codex-20261216T210513Z-5641e881.json"
+      ],
+      "relation": "identical"
+    },
+    "coverage": "Structured entries only; empty set does not establish legacy decisions are handled."
+  },
+  "local_check_recoveries": [
+    "Pilot hydration verified all requested blobs then reported no ledger to snapshot; pilot has no ledger role, so local snapshot sentinel created before subsequent hydrations.",
+    "Partial checkout initially lacked open_decisions_index and wake_heartbeat; hydrated exact public dependencies, then all30 tests passed.",
+    "Readback wrapper initially referenced a helper absent in this turn; recovered the already-published receipt read-only, defined the wrapper locally and verified it without repeating creation."
+  ],
+  "queues": {
+    "opening": {
+      "rows": 9896,
+      "items": 2366,
+      "mirrors": 1713,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 83
+    },
+    "closing": {
+      "rows": 9896,
+      "items": 2366,
+      "mirrors": 1713,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 83
+    },
+    "fresh_reconciliation": {
+      "head": "8999a7c481975c944040ce45dad2a602d72fc3de",
+      "ledger_blob": "0581a0c975a3c12f413c6a8816e0f003d6076e7f",
+      "opening_rows_missing": 0
+    },
+    "all_opening_rows_preserved": true
+  },
+  "verdicts": [],
+  "new_own_item": null,
+  "record_codex_wake": "Not invoked: substantive source commit is on draft PR branch, not verified default-branch delivery; recorder eligibility is unmet. Context receipt/task/TODO/run records are metadata and must not count as a new delivered artifact.",
+  "blockers": [
+    "Desi independent review of updated PR27 pending.",
+    "Native schedule wiring, full legacy coverage, missed-wake escalation and real reminder publication/readback remain unfinished; this preparation receipt is not a reminder or proof of open-question delivery.",
+    "PR attachment app action returned no result before bounded cancellation; outcome unknown, no denial or success claimed."
+  ],
+  "handoff_ids": [],
+  "goose_queue": "All4 completed, unchanged; no demonstrated missing Goose capability routed.",
+  "publication": {
+    "tasks": {
+      "commit_sha": "9fb01f3b85d354b1ce5ad4f495104774769f41b6",
+      "content_sha": "0238e19ef4f2ac63b295860c3420f647dc220dbf",
+      "blob": "0238e19ef4f2ac63b295860c3420f647dc220dbf",
+      "exact_readback": true,
+      "paths": [
+        "channels/tasks.md"
+      ],
+      "relation": "identical"
+    },
+    "todo": {
+      "commit_sha": "8999a7c481975c944040ce45dad2a602d72fc3de",
+      "content_sha": "b074c4ec489bad8dad3ca0395b1de34dfd2de40b",
+      "blob": "b074c4ec489bad8dad3ca0395b1de34dfd2de40b",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "run_record_readback": "Pending initial creation/readback."
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_author_field": "Connected GitHub create_commit/file-write tools expose no model-author field; account/push identity differs from actual authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "cost": {
+    "usage": null,
+    "amount": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "schedule_changes": false,
+  "billing_changes": false,
+  "outreach_send": false,
+  "human_request": null,
+  "daily_report_policy_changed": false
+}
