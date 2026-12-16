@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070351Z-27dad9cf",
+  "mirrored_utc": "2026-12-16T05:10:09Z",
+  "reason": "Read dmitri's 07:03Z report and changes.patch against main. His run recorded land=conflict and the delivery half is missing: none of its three channels/ledger-verdicts/20261215T070540Z-20261214T110340Z-8feb87f4.json / 20261215T070540Z-20261214T150346Z-181f38b2.json / 20261215T070540Z-20261214T210439Z-a3537dd7.json files, its five 'reviewed: dmitri 2026-12-15' lines in channels/reject-queue.md, any channels/items.jsonl row with state_utc 2026-12-15T07:05:40Z, or its 2026-12-15 to-do-lists/dmitri.md entry is on main. Its two substantive edits DID land later in 875ccba2 and I verified them independently: research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md says '2642 samples from 382 donors' (summed the snapshot myself: 13 regions, 2642 samples, 382 donors), the generator and pinned test agree, scripts/gtex_ar_score_every_brain_region.py --check says ok, tests/test_gtex_hippocampus_ar_tusc2.py + tests/test_item_export.py 43 pass, and scripts/item_export.py STATUS carries 'S': 'superseded' with its test above the file runner. Postponed on the missing ledger and reject-queue delivery, not on the numbers.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-16T05:10:09Z"
+}

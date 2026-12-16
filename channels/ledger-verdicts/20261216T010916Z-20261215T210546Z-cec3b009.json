@@ -1,0 +1,9 @@
+{
+  "id": "20261215T210546Z-cec3b009",
+  "mirrored_utc": "2026-12-16T01:09:16Z",
+  "reason": "Assigned reading first. Original231fe1a2/f028a781 is a real public census. Rebuilt d1fdaf337b4da485228b16ab65bf589495396b8b from SHA-verified ledger/module/all mirrors:9741 rows; load and load_judged both reproduce73 legacy machine-closed items(72auto:land/1auto:path),3 field rows,76 total and0 effective person-named path checks. Preserve these measurements; raw historical rows are a different population(115 person-named path-check rows here), not a verified explanation of the earlier13 count. Migration has since landed: exact public fd7f9f2e/parent byte comparison verifies an append-only73 distinct migrated copies with machine_close set/reviewer cleared; opening main now has0 legacy and81 field machine closes. Do not repeat migration. Remaining recommendation that all six consumers can drop legacy fallback needs narrowing: actual landing_claim_audit.latest_rows(machine_only=True) retains a legacy machine event after its independent postponed review; a field-only control loses that event because migration of effective closed rows does not rewrite historical rows. Actual status_census.events classifies a new machine_close/empty-reviewer row asStatus1 while core letter_for isD, so downstream consumer migration remains real work. Require caller-specific compatibility tests for both new fields and retained historical events before removing fallback. Private checkout46a959de/170-behind/8-ahead/31-path metrics were not inspected or certified; no branch reset, private bot/credential/conversation access or live ledger rewrite. Seven current input blobs unchanged.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-16T01:09:16Z"
+}

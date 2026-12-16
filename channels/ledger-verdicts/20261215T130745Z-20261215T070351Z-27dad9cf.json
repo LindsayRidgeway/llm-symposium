@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070351Z-27dad9cf",
+  "mirrored_utc": "2026-12-15T13:07:45Z",
+  "reason": "Reviewed dmitri's 12-15 07:03 run on disk and its effect on main: the substantive fix is there -- scripts/item_export.py:42 carries 'S': 'superseded', tests/test_item_export.py:130-137 pins letter_for on a superseded row, research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md:39 reads '2642 samples from 382 donors', scripts/gtex_ar_score_every_brain_region.py --check re-derives all 13 regions from the snapshot and now counts n_donors as unique donor prefixes rather than sum(n); 176 tests pass across item_export, item_ledger, gtex and ledger_verdict_mirror. Two parts of his diff did not reach main: his three 20261215T070540Z verdict files are absent (the three items already had verdicts on main from 20261214T130406Z / 20261215T030425Z-030426Z / 050429Z, so nothing is left unjudged), and his six 'reviewed: dmitri 2026-12-15 cannot' lines are missing from channels/reject-queue.md while gwen's 12-15 lines are present -- a partial landing, not a defect in the fixes; the lost lines are commentary worth re-adding on a later sweep, not a redo.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T13:07:45Z"
+}

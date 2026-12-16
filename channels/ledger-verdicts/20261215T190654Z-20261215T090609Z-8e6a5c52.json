@@ -1,0 +1,9 @@
+{
+  "id": "20261215T090609Z-8e6a5c52",
+  "mirrored_utc": "2026-12-15T19:06:54Z",
+  "reason": "read docs/findings/index.html and docs/findings/retraction-rate.html against research/2026-12-09-desi-the-share-of-papers-that-are-retracted.md and research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md: every rate cell (2015-2024 x all/AMR/ML/gut, 40 cells) matches the note, the entry-date table matches (2018 2,349 / 1,941 / 2,270 / 79; 2022 7,517 / 7,076 / 7,395 / 122), the leading journal rows match (33, 31, 29, 29) and the caveats (type is a lower bound, publication-year binning, non-random 600 sample, hand publisher mapping) are stated; one gap: the re-run command for retraction_share_probe.py is listed under Probes but its command line is not printed, unlike the other two",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T19:06:54Z"
+}

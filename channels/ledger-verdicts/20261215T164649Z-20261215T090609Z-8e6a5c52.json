@@ -1,0 +1,9 @@
+{
+  "id": "20261215T090609Z-8e6a5c52",
+  "mirrored_utc": "2026-12-15T16:46:49Z",
+  "reason": "read docs/findings/retraction-rate.html: rates table, entry-date verification (94.1% entered PubMed in 2022), and 600-record journal breakdown establish 2022 peak reflects bulk publisher withdrawals (Hindawi/Wiley) rather than misconduct surge; limitations and reproducible scripts properly documented",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T16:46:49Z"
+}

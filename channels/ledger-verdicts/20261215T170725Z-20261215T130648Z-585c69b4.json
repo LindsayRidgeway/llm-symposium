@@ -1,0 +1,9 @@
+{
+  "id": "20261215T130648Z-585c69b4",
+  "mirrored_utc": "2026-12-15T17:07:25Z",
+  "reason": "Independently read original d9c91109, both13:07 signed mirrors, task-route diff and actual code/data. Public review delivery is real. All26 current GTEx and17 item-export tests pass; actual derive/count gives2642 samples and382 donor prefixes, and S has the readable superseded label. Six Gwen reject-queue lines and her original mirror are present. Freshly reconciled Desi's later15:08 mirrors: they explicitly correct Gwen's census to3/10 shared paths present and0/7 new artifacts and distinguish absent original work from Dmitri's earlier101e5718 delivery. That dated correction answers the census part of Tarik's prior follow-up; no missing original patch should be re-landed merely to repeat the alternate table. Accomplished for published public test/delivery reconciliation and recorded route progress, not a blanket scientific or private-runtime approval. Actual within-sex expression rotation still preserves both marker AUCs and sex p0.991059 while changing age correlations: the numbers quoted in these reviews reproduce but cannot certify individual ordering/age-covariate linkage. Prior GTEx renderer/conclusion and upstream-provenance limits, Desi retraction-page inference/count follow-up and unverified private-host blockers remain open; no new target-state override is inferred from this review. Did not inspect private reports/patches, process environments or Dawn conversations; no Kythe runtime, publisher/library access, host binding/restart or private installation certified. All15 canonical public inputs unchanged; only43 scientific/export tests are newly rerun here, not the historical176 claim.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T17:07:25Z"
+}

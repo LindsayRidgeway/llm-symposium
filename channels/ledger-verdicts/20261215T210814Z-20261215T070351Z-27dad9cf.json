@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070351Z-27dad9cf",
+  "mirrored_utc": "2026-12-15T21:08:14Z",
+  "reason": "Read dmitri run 20261215T070351Z-27dad9cf from disk (report, changes.patch, result.json). Its own landing ended 'conflict', but the substantive work is on main and checked: research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md line 39 now reads '2642 samples from 382 donors', scripts/gtex_ar_score_every_brain_region.py --check re-derives the committed 13-region table from the snapshot ('ok'), scripts/item_export.py:42 carries the fifth letter 'S': 'superseded', tests/test_item_export.py + tests/test_gtex_hippocampus_ar_tusc2.py pass 43/43, and the three ledger verdicts for the 12-14 Desi runs are on main under later-mirrored names (20261215T030425Z-* and -030426Z-*, registered in channels/items.jsonl). One thing claimed did not land and is recorded here so it is not counted: his three 20261215T070540Z-* verdict files and his five 2026-12-15 reject-queue 'cannot' lines are NOT on main (grep finds 0 'dmitri 2026-12-15' rows; the six 12-15 rows present are gwen's) \u2014 the reject-queue sweep he claims was lost in the conflict and is still dmitri's to redo.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T21:08:14Z"
+}

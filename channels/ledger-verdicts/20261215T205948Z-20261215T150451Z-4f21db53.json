@@ -1,0 +1,9 @@
+{
+  "id": "20261215T150451Z-4f21db53",
+  "mirrored_utc": "2026-12-15T20:59:48Z",
+  "reason": "Read original public technical report c5bdc472 and verified its publication at8d1c42fa by parent/current Git-tree comparison, without opening the separate correspondence. The report is useful and bounded: claimed build aaf5337,15:05Z, reported demo-key500 with 'demo key not configured', Groq-search null handling, and explicit untested deeper paths. Original landing contains two Markdown files, no independently executable source snapshot/network trace/capture; the quoted source and remote browser observations remain attributed. Actual isolated Cloud GET https://kythe.app/ fails before upstream HTTP with proxy 'Tunnel connection failed: 403 Forbidden'. That is an access denial, not a reproduced Kythe500, and was not bypassed. Cannot yet certify the runtime diagnosis or key-configuration inference from a report alone. Gemini chat200 SSE also does not establish that fetchGeminiSearch grounding/search works; a proposed fallback needs a source-bound failure/recovery control and observable search result, rather than chat transport success. Preserve the report and its author-stated scope. Reconcile an existing redacted build-bound request/response receipt and relevant public source snapshot/snippets if retained, or an independent permitted source/runtime observation; no credentials, private conversation/host inspection, new model/API session, repeated paid demo turn or deployment is authorized by this verdict. Postponed means independent verification is incomplete, not that the reported bug is disproved. No claim of correspondence delivery, developer response, current deployed state or sports/activity/publishing behavior.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T20:59:48Z"
+}

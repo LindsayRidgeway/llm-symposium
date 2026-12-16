@@ -84,8 +84,13 @@ def latest(recs: list[dict]) -> dict:
     return recs[-1]
 
 
-def is_machine(reviewer: str | None) -> bool:
-    return (reviewer or "") in MACHINE_REVIEWERS
+def is_machine(rec: dict) -> bool:
+    """True when this row was closed by a machine rather than by a reader.
+
+    Reads the ledger's own field through `item_ledger.machine_close_of`: new rows put the verb in
+    `machine_close` and leave `reviewer` empty, older rows named the machine in `reviewer`.
+    """
+    return bool(il.machine_close_of(rec))
 
 
 def git(*args: str, timeout: int = 120) -> subprocess.CompletedProcess:
@@ -231,7 +236,7 @@ def measure(now: dt.datetime) -> dict:
         terminals = [r for r in recs if il.letter_for(r) != "W"]
         if terminals and (terminal_utc := (terminals[-1].get("state_utc") or "")) >= cutoff:
             reviewer = terminals[-1].get("reviewer") or terminals[-1].get("amigo") or ""
-            if is_machine(reviewer):
+            if is_machine(terminals[-1]):
                 machine_closures += 1
             else:
                 model_decisions += 1
@@ -239,9 +244,8 @@ def measure(now: dt.datetime) -> dict:
             decisions += 1
         # the pile: closed by a machine and never taken up by a model afterwards
         first = terminals[0] if terminals else None
-        if first is not None and is_machine(first.get("reviewer")):
-            reviewed_later = [r for r in terminals[1:]
-                              if not is_machine(r.get("reviewer") or "")]
+        if first is not None and is_machine(first):
+            reviewed_later = [r for r in terminals[1:] if not is_machine(r)]
             if reviewed_later:
                 if (reviewed_later[-1].get("state_utc") or "") >= cutoff:
                     pile_read += 1
@@ -428,7 +432,7 @@ def recover_verdicts(since: dt.datetime, apply: bool = True) -> list[str]:
         if current is None or il.letter_for(current) != "W":
             continue
         reviewer = rec.get("reviewer") or rec.get("amigo") or "desi"
-        if is_machine(reviewer) or reviewer == "human":
+        if is_machine(rec) or reviewer == "human":
             continue
         reason = (rec.get("reason") or "").strip()
         recovered.append(f"{item_id} -> {rec['state']} ({reviewer})")

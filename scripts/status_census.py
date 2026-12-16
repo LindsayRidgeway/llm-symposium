@@ -28,6 +28,22 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 LEDGER = REPO / "channels" / "items.jsonl"
+MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
+MACHINE_CLOSE_FIELD = "machine_close"
+PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"
+
+
+def machine_close_of(r: dict) -> str:
+    """The machine verb that closed this row, or "" for a reader (mirrors item_ledger's rule)."""
+    field = r.get(MACHINE_CLOSE_FIELD)
+    if field:
+        return str(field)
+    reviewer = (r.get("reviewer") or "").strip()
+    if reviewer in MACHINE_REVIEWERS:
+        return reviewer
+    if (r.get("reason") or "").startswith(PATH_CHECK_REASON_PREFIX):
+        return "auto:path"
+    return ""
 CENSUS_DIR = REPO / "channels" / "census"
 
 # The six statuses. One sentence each, and the old ledger word is named so the two records can be
@@ -90,13 +106,13 @@ def events(rows: list[dict]) -> dict[str, list[dict]]:
                          "actor": r.get("assigned_by") or "?", "status": "3",
                          "to": r["assigned_to"]})
         if r.get("state_utc") and r.get("state"):
-            st = {"accomplished": "2" if (r.get("reviewer") or "") == "auto:land" else "1",
+            st = {"accomplished": "2" if machine_close_of(r) == "auto:land" else "1",
                   "postponed": "5", "rejected": "6",
                   # S (2026-12-02): a duplicate whose work another row holds. Terminal like 6, and
                   # unmapped here it would crash the census on the first superseded row ever written.
                   "superseded": "6"}[r["state"]]
             item.append({"ts": _ts(r["state_utc"]), "seq": r["_seq"], "kind": "closed",
-                         "actor": r.get("reviewer") or "?", "status": st})
+                         "actor": r.get("reviewer") or machine_close_of(r) or "?", "status": st})
     for evs in out.values():
         evs.sort(key=lambda e: (e["ts"], e["seq"]))
         # The ledger can hold the same event twice (a `--collect` and a `--backfill` both appended
@@ -366,8 +382,8 @@ def main() -> int:
         into = outof = 0
         for rs in per_item.values():
             closed = sorted([x for x in rs if x.get("state_utc")], key=lambda x: x["state_utc"])
-            bot = [x for x in closed if (x.get("reviewer") or "") == "auto:land"]
-            model = [x for x in closed if (x.get("reviewer") or "") not in ("", "auto:land")]
+            bot = [x for x in closed if machine_close_of(x) == "auto:land"]
+            model = [x for x in closed if not machine_close_of(x) and (x.get("reviewer") or "")]
             if bot and bot[0]["state_utc"] > since:
                 into += 1
             if bot and model and model[-1]["state_utc"] > since and bot[0]["state_utc"] < model[-1]["state_utc"]:

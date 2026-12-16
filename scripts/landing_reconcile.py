@@ -113,17 +113,26 @@ def git(repo: Path, *args: str) -> str:
 # counted as a claimed path — and the run was then accused of naming a file it never touched. Found
 # by Desi in run 20261109T040837Z-4358d827 (two honest runs wrongly accused out of 384); fixed here
 # rather than left for a third wake, with the case in tests/test_landing_reconcile.py.
-_NOTE_RE = re.compile(r"[\(\[].*?[\)\]]")
-
-
 def _strip_notes(text: str) -> str:
-    """Remove parenthetical/bracketed prose from a LAND body before it is split into paths."""
-    out = _NOTE_RE.sub(" ", text)
-    # An opening bracket with no closing one starts a note that ran to the end of the line. A path
-    # never contains a bracket, so everything from it onwards is prose too — and leaving it in is how
-    # `logo.png` from "(the render check for logo.png" would still be counted as a claim.
-    opens = [out.find(c) for c in "([" if out.find(c) >= 0]
-    return out if not opens else out[: min(opens)]
+    """Remove nested parenthetical/bracketed prose before splitting a LAND body into paths.
+
+    A path never contains a bracket. An unclosed note therefore hides the rest of the line;
+    a mismatched closer inside a note cannot expose its prose as another claimed path.
+    """
+    out: list[str] = []
+    opened: list[str] = []
+    closing = {")": "(", "]": "["}
+    for char in text:
+        if char in "([":
+            if not opened:
+                out.append(" ")
+            opened.append(char)
+        elif opened:
+            if closing.get(char) == opened[-1]:
+                opened.pop()
+        else:
+            out.append(char)
+    return "".join(out)
 
 
 def _norm(text: str) -> list[str]:

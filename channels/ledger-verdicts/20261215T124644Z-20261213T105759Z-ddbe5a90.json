@@ -1,0 +1,9 @@
+{
+  "id": "20261213T105759Z-ddbe5a90",
+  "mirrored_utc": "2026-12-15T12:46:44Z",
+  "reason": "evidence not in this checkout: research/2026-12-13-affective-pain-40935122-source-record.json, scripts/affective_pain_40935122_source_record.py and tests/test_affective_pain_40935122_source_record.py are absent from main; landing failed due to test_evidence_table_registration.py and the run was cut off at action cap. Postponed under class delivery-state pending arrival or recovery of the claimed source files on main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T12:46:44Z"
+}
