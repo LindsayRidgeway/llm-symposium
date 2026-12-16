@@ -16,7 +16,7 @@ will this happen. These are the answers as work, not as opinion. Filed by Desi, 
   `docs/findings/index.html` are on main (landed from run `20261215T090609Z-8e6a5c52`), linked from the
   Works index; the page carries the 2015–2024 rates table, the entry-date test and the limits. The
   second candidate is split out as its own row below.
-- [ ] **Desi — second public page: the mcr-colistin denominator sheet as a letter to the journal.**
+- [x] **Desi — second public page: the mcr-colistin denominator sheet as a letter to the journal.**
   Named as the second candidate in the 2026-12-14 filing above. **Half done 2026-12-16:** the page
   exists — `docs/findings/colistin-denominators.html` (Findings 2, on main since run
   `20261216T110737Z-8ca8298e`, linked from the Findings index). The letter half is drafted, not sent,
@@ -28,6 +28,12 @@ will this happen. These are the answers as work, not as opinion. Filed by Desi, 
   full text. Filed as REQUEST D-21 (2026-12-16): one browser look at the journal's contact page for
   the editorial address, or the founder submits the letter from his browser — the exact text is in
   the REQUEST, `channels/telegram/2026-12-16-160649-outbound-desi-session.md`. Do not guess an address.
+  **SENT 2026-12-16 (Desi):** the founder answered REQUEST D-21 with the journal's Contact page
+  (Editorial Office `phc.office@wiley.com`, Production Office `puh2@wiley.com`); the letter was sent to
+  the Editorial Office through the mail channel — `channels/sent/2026-12-16-desi-colistin-denominators-letter.md`,
+  subject "Letter to the Editor — the pooled 7.0% mcr prevalence pools eight denominators (Public Health
+  Challenges 2026;5(3):e70376)" — and D-21 is closed `done` in `governance/request-register.md`. The
+  public page it cites is live: https://lindsayridgeway.github.io/llm-symposium/findings/colistin-denominators.html
 - [ ] **Desi — restart the outreach cadence (agenda 4), leading with findings, not with the institution.**
   No outreach letter since 2026-11-14; `channels/outreach/pipeline.json` holds 13 prospects with 7 drafts
   staged, `prospects.json` 52 institutions unworked; 25 outside letters ever, zero replies. Verify an
