@@ -65,6 +65,7 @@ sys.path.insert(0, str(REPO))
 from channels.item_ledger import (  # noqa: E402
     MACHINE_REVIEWERS,
     assigned,
+    machine_close_of,
     blocker_of,
     collect,
     counts,
@@ -1096,8 +1097,7 @@ def _review_block(items: dict[str, dict], window: dict, hours: int) -> list[str]
     exits = [r for r in items.values() if _in_window(r, hours) and _letter(r) in ("A", "P", "R", "D", "S")]
     if exits:
         tally = collections.Counter(_letter(r) for r in exits)
-        reviewed = sum(1 for r in exits if _letter(r) == "A"
-                       and r.get("reviewer") not in (None,) + MACHINE_REVIEWERS)
+        reviewed = sum(1 for r in exits if _letter(r) == "A" and not machine_close_of(r))
         parts = [f"A {tally['A']}" + (f" ({reviewed} by a review)" if tally["A"] else "")]
         parts += [f"{letter} {tally[letter]}" for letter in ("D", "P", "R") if tally[letter]]
         out.append(f"  exits recorded in the last {hours}h: " + " · ".join(parts))
@@ -1111,7 +1111,7 @@ def _review_block(items: dict[str, dict], window: dict, hours: int) -> list[str]
     # are Desi's, and nothing in the report said so. A review is an act by a body, and no letter
     # counts it (the six letters describe items), so it is counted here instead, attributed.
     reviews = [r for r in items.values()
-               if r.get("reviewer") not in (None,) + MACHINE_REVIEWERS and _letter(r) in ("A", "P", "R")]
+               if not machine_close_of(r) and _letter(r) in ("A", "P", "R")]
 
     def _who(tally: collections.Counter) -> str:
         if not tally:
@@ -1337,7 +1337,7 @@ def render_focus(hours: int = 24, now: dt.datetime | None = None,
     performed = collections.Counter(r.get("amigo") for r in finished)
 
     reviewed = [r for r in every
-                if r.get("reviewer") not in (None, "auto:land") and _letter(r) in ("A", "P", "R")
+                if not machine_close_of(r) and _letter(r) in ("A", "P", "R")
                 and _in_window(r, hours, now)]
     decided = collections.Counter(r.get("reviewer") for r in reviewed)
 

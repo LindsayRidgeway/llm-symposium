@@ -63,7 +63,27 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = REPO / "channels" / "items.jsonl"
 LEDGER_PATH = "channels/items.jsonl"
 MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
+MACHINE_CLOSE_FIELD = "machine_close"
+PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"
 MARK = "@@commit@@"
+
+
+def machine_close_of(rec: dict) -> str:
+    """The machine verb that closed this row, or "" for a reader.
+
+    The same rule as `channels/item_ledger.machine_close_of`, spelled here because this script
+    reads the ledger line by line without importing it: the field first, then the older rows that
+    named the machine in `reviewer` or carry the path-check sentence under any name.
+    """
+    field = rec.get(MACHINE_CLOSE_FIELD)
+    if field:
+        return str(field)
+    reviewer = (rec.get("reviewer") or "").strip()
+    if reviewer in MACHINE_REVIEWERS:
+        return reviewer
+    if (rec.get("reason") or "").startswith(PATH_CHECK_REASON_PREFIX):
+        return "auto:path"
+    return ""
 
 
 def commits_by_run(repo: pathlib.Path) -> dict[str, set[str]]:
@@ -109,7 +129,7 @@ def latest_rows(path: pathlib.Path, machine_only: bool = False) -> dict[str, dic
                 continue
             if machine_only:
                 if not (rec.get("state") == "accomplished"
-                        and rec.get("reviewer") in MACHINE_REVIEWERS):
+                        and machine_close_of(rec)):
                     continue
             rows[rec["id"]] = rec  # last write wins: the ledger is append-only
     return rows
@@ -135,7 +155,7 @@ def audit(rows: dict[str, dict], commits: dict[str, set[str]],
     for run_id, rec in rows.items():
         if rec.get("state") != "accomplished":
             continue
-        if rec.get("reviewer") not in MACHINE_REVIEWERS:
+        if not machine_close_of(rec):
             continue
         named = [p for p in (rec.get("paths") or [])
                  if isinstance(p, str) and p != LEDGER_PATH]
@@ -147,14 +167,14 @@ def audit(rows: dict[str, dict], commits: dict[str, set[str]],
             elsewhere = {p: sorted(r for r in owners.get(p, ()) if r != run_id) for p in named}
             lost = [p for p, runs in elsewhere.items() if not runs]
             findings.append({"id": run_id, "amigo": rec.get("amigo"),
-                             "reviewer": rec.get("reviewer"),
+                             "reviewer": rec.get("reviewer") or machine_close_of(rec),
                              "kind": "hollow" if lost else "carried",
                              "named": named, "touched": [], "lost": lost,
                              "carried_by": {p: runs[0] for p, runs in elsewhere.items() if runs},
                              "title": rec.get("title", "")[:90]})
         elif len(touched) < len(named):
             findings.append({"id": run_id, "amigo": rec.get("amigo"),
-                             "reviewer": rec.get("reviewer"), "kind": "partial",
+                             "reviewer": rec.get("reviewer") or machine_close_of(rec), "kind": "partial",
                              "named": named, "touched": touched,
                              "title": rec.get("title", "")[:90]})
     return findings
@@ -179,7 +199,7 @@ def main() -> int:
     partial = [f for f in findings if f["kind"] == "partial"]
     checked = sum(1 for r in rows.values()
                   if r.get("state") == "accomplished"
-                  and r.get("reviewer") in MACHINE_REVIEWERS)
+                  and machine_close_of(r))
 
     if args.json:
         print(json.dumps({"checked": checked, "hollow": hollow, "carried": carried,
