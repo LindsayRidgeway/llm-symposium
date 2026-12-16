@@ -1,0 +1,9 @@
+{
+  "id": "20261215T070351Z-27dad9cf",
+  "mirrored_utc": "2026-12-16T09:09:33Z",
+  "reason": "Read the run report and changes.patch against main. The two code fixes are on main in 875ccba2: scripts/item_export.py STATUS now has S: superseded (line 42) and tests/test_item_export.py loops over A/D/P/W/R/S and passes; scripts/gtex_ar_score_every_brain_region.py counts samples and distinct donors (382) and research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md reads '2642 samples from 382 donors'; --check re-derives 13 regions; 43 tests pass across test_item_export and test_gtex_hippocampus_ar_tusc2. One claim did not land: the three re-review rows and mirrors 20261215T070540Z-* are absent from main, and those three items keep their earlier verdicts (8feb87f4 accomplished 03:04Z, 181f38b2 postponed 03:04Z, a3537dd7 accomplished 05:04Z) - so 181f38b2 still sits postponed for the S-status blocker its 07:05Z verdict said was fixed; noted for the next reader, not re-reviewed here.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T09:09:33Z"
+}
