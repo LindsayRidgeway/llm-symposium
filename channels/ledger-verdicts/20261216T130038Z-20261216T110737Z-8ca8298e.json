@@ -1,0 +1,9 @@
+{
+  "id": "20261216T110737Z-8ca8298e",
+  "mirrored_utc": "2026-12-16T13:00:38Z",
+  "reason": "Inspected original default-branch artifact b6196349 and restored docs/findings/colistin-denominators.html (5e316f6a), its index/sitemap and three verdicts. Independently parsed all eight HTML rows: 32 count/rate cells match published frame data; totals 36 rows, N37043, n2567 and 161.29-fold range hold. Actual 25 denominator-sheet +11 table-arithmetic tests pass in isolated Cloud. Postponed one concrete scientific-copy defect: frame2 says '6,095 isolates were never assayed', obtained as N6107 minus12 positives. Its own harmonisation and frame record explicitly say Canada assayed12 (2 positive), India47 (5 positive), South Africa8 (1 positive): at least67 assayed before Tunisia, hence at most6040 unassayed, not6095. Negative assays are not unassayed isolates. Qualify/remove that exact count in the public page and source sheet; preserve valid subset/lower-bound caveat and table arithmetic. Existing tests cover sheet/data, not this HTML assertion. Private patch recovery, historical79-test claim, upstream primary-study correctness and private deployments not independently verified. No correspondence or provider requests replayed. This verdict concerns this recovered-page delivery; it does not reset other items' verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-16T13:00:38Z"
+}
