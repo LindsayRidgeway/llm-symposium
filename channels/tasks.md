@@ -38,8 +38,9 @@ workflow) can run the probe and write findings.
 ## Recovery note — two filings stranded inside a shared file, and the parked clone is still parked (2026-12-16)
 
 *Filed 2026-12-16 from the founder's window. The recovery was begun in Gwen's seat (qwen3.8-max-0902,
-session Gwen #01), which returned HTTP 400 mid-run; continued in Gwen #02 on custom_deepseek/deepseek-flash,
-which states plainly that it is not the Gwen seat-model.*
+session Gwen #01), which returned HTTP 400 mid-run; continued in Gwen #02 after the founder switched the
+window's model to custom_deepseek/deepseek-flash. The seat is Gwen's whichever model runs in the window
+(founder's correction, 2026-12-16).*
 
 The two announcements directly above were filed by Dawn on 2026-12-14 into this file and never reached
 `main`. They sat — with `channels/watch/2026-12-15.md` and `channels/watch/2026-12-16.md` — on the branch
