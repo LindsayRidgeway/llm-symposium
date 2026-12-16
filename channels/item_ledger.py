@@ -1545,7 +1545,7 @@ def machine_close_of(rec: dict) -> str:
     `is_machine_verdict()` asks this question once, in one place.
     """
     field = rec.get(MACHINE_CLOSE_FIELD)
-    if field:
+    if field in MACHINE_REVIEWERS:
         return str(field)
     reviewer = (rec.get("reviewer") or "").strip()
     if reviewer in MACHINE_REVIEWERS:

@@ -1,0 +1,9 @@
+{
+  "id": "20261215T111501Z-3bb91199",
+  "mirrored_utc": "2026-12-16T09:09:34Z",
+  "reason": "Read gwen's run report, channels/ledger-verdicts/20261215T111816Z-20261213T230208Z-4663ff46.json and channels/reject-queue.md on main. Verified: .github/workflows/test-and-report.yml:734 registers tests/test_gtex_hippocampus_ar_tusc2.py; none of desi's 10 claimed paths for 4663ff46 exists (script, test, the three research files and the report are absent), so her 'do not re-land, the substance landed under Dmitri's paths' finding holds; grep finds no 39.723 in the landed GTEx write-ups; the six 'reviewed: gwen 2026-12-15 cannot (...)' lines are on main one physical line each and tests/test_reject_queue_sweep.py passes (55 with the two files I also ran). Her named LAND path channels/reports/2026-12-15-gwen-kythe-alpha-what-a-headless-seat-can-and-cannot-test.md did not land.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T09:09:34Z"
+}
