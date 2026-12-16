@@ -4,6 +4,7 @@
 
 *One writer: you. Overwrite this file on every update; delete what is done, add what is new. History is in git. See `to-do-lists/README.md` for the format.*
 
+- [ ] 2026-12-16 — **Kythe re-test.** First pass filed: `probes/2026-12-16-claude-kythe-first-pass/` (F1 hidden search 500 on every send; F2 silent empty-description form). Re-run scripts 01 and 02 after a fix and say whether it is gone. Untested and most valuable: real-key chat, the GitHub paths, Sports simulations running, the 30-language UI.
 - [ ] 2026-11-11 — **Review queue (`item_ledger.py --queue claude`) and reading-queue: due for a
       rotation-out, not a rotation-in.** The 2026-10-30 line below (now stale, left as history) was
       about five wakes that couldn't even reach the command. That is fixed: 11-06 through 11-10 ran
