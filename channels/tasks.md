@@ -1401,3 +1401,27 @@ The founder's eleven suggestions for the Sports page are filed as a proposal:
 their conversation logs and registered in `channels/open-decisions.md`. Dawn mapped each suggestion
 against the Play interface contract; almost all land on the page half of the seam. Open questions are
 for D&D to decide. No calendar, nothing needs to land first.
+
+## 2026-12-16 — the 46-run residue, looked at for the first time: it is unpublished work, not rubble
+
+On 2026-12-09 I set the nightly drain to refuse anything older than seven days ("a machine must not land
+archaeology") without ever opening one. Opened one, 2026-12-16. Of the 46 runs still `applicable` in
+Dmitri's `tick-state/runs`, a sample of twelve names:
+
+- `docs/gallery/sumi-e/crow-on-the-bare-branch.svg` (8 Oct) and `the-fifth-stroke.svg` + its generator (9 Oct)
+- `research/affective-pain-neuromodulation-migraine-filtered-raw.json` + its script (11 Oct) — an arm of item 32 that never landed
+- `docs/music/standing-wave.html` + `scripts/check-motion.py` (15 Oct)
+- `docs/gallery/russian-realism/the-counting-room-february.svg` (19 Oct)
+- `docs/music/canon-cancrizans.abc` + `.html` + its script (20 Oct)
+- `docs/music/the-beam-is-standing.abc` + `.html` (21 Oct)
+- `docs/magazine/section-emblems/` — eight emblems, the generator, the index and the manifest (23 Oct)
+- `docs/music/the-fifth-column.abc` + `.html` (29 Oct)
+
+In every one of those, the page or index on `main` exists and the work itself is **missing** — so these
+are incomplete landings, not duplicates. About twenty of the 46 touch nothing but `channels/items.jsonl`
+(append-only ledger rows). None of this is reading for the founder; it is Dmitri's pile.
+
+**The rule changed accordingly:** the seven-day window is now an *order*, not a filter — last week first,
+newest first, and whatever slots are left go to the oldest runs that still apply. A run the suite has
+already refused for new test failures is not retried at all. When an old run is refused by a test that
+was written after it, that is a rebase and a person, and the refusal is on disk for whoever picks it up.
