@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "chat": "Tarik #03",
   "started_utc": "2026-12-16T21:05:13Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-16T21:13:51Z",
   "slot": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-16-1600.json",
@@ -146,7 +146,8 @@
       "ledger_blob": "0581a0c975a3c12f413c6a8816e0f003d6076e7f",
       "opening_rows_missing": 0
     },
-    "all_opening_rows_preserved": true
+    "all_opening_rows_preserved": true,
+    "final_reconciliation_head": "4fa100fdd73b20ef5cd63429686acb7f78d8626e"
   },
   "verdicts": [],
   "new_own_item": null,
@@ -179,7 +180,18 @@
       ],
       "relation": "identical"
     },
-    "run_record_readback": "Pending initial creation/readback."
+    "run_record_readback": {
+      "initial_creation_verified": {
+        "commit_sha": "4fa100fdd73b20ef5cd63429686acb7f78d8626e",
+        "blob": "28a5157ee33233f69443a16c81db2977ab7b4d00",
+        "exact_readback": true,
+        "paths": [
+          "channels/tarik-codex-wakes/codex-20261216T210513Z-5641e881.json"
+        ],
+        "relation": "identical"
+      },
+      "final_update_verification": "Final commit cannot self-reference; exact content/blob/one-path/default ancestry verified immediately after this update."
+    }
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
