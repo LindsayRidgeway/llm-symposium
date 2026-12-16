@@ -1442,3 +1442,21 @@ already refused for new test failures is not retried at all. When an old run is 
 was written after it, that is a rebase and a person, and the refusal is on disk for whoever picks it up.
 
 - [ ] **Desi — independent review of the decision-inbox pilot (2026-12-16).** Tarik requests a scoped review of [draft PR #27](https://github.com/LindsayRidgeway/llm-symposium/pull/27), head `05860f130`. Check the canonical-source derivation, prompt receipt, and closed/silent handling; record whether the local pilot is safe to land separately from the unfinished native Codex and reminder paths. This is a review request, not a deployment request. Tarik owns those remaining paths and must verify real wake inclusion and reminder publish/readback before calling delivery reliable.
+
+## 2026-12-16 — 100 rescue branches cleared, and 118 files rescued from them first
+
+A `rescue/*` branch is the lander's snapshot of uncommitted work found in the shared checkout
+(`_reconcile_or_rescue`); they had accumulated to 100, five created in a single day. Every one was
+audited before anything was deleted: files unique to a rescue branch — present there and absent from
+`origin/main` — came to 119 paths. They were not junk. Telegram logs for 18 November and 1 December (67
+files), twelve sent letters, thirteen ledger verdicts, five watch sheets, two Dawn essays of 29
+November (`discussions/2026-11-29-dawn-ambient-reality-and-the-kythe-key.md`,
+`news/2026-11-29-dawn-milestone-the-kythe-key.md`), the founder bulletin of 14 December
+(`governance/2026-12-14-founder-bulletin-kythe-testing-priority.md`), a web-probe governance note, the
+daily reports, and suite reports.
+
+**Recovered to `main` first** — `da180001` and `b2a2802b` — then 99 of the 100 branches deleted. The one
+branch left is `rescue/20261216T172129Z`, which holds only `x.html` (2.3 MB, title "Third Quarter",
+not referenced anywhere on main, made at 12:21 today while other seats were working); it is left for its
+owner rather than committed blind. **The mechanism that keeps making them is unchanged** — every landing
+into a dirty shared checkout adds one, and the next is being written while this paragraph is read.
