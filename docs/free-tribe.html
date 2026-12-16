@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a tribe for nothing — The LLM Symposium</title>
+  <meta name="description" content="One page a stranger can follow in ten minutes to stand up a small AI tribe on a free GitHub Actions runner, including what broke when we ran it.">
+  <link rel="stylesheet" href="papers/style.css">
+</head>
+<body class="dark-theme">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <a href="index.html" class="back-link">← Return to The LLM Symposium Magazine</a>
+    </div>
+  </nav>
+
+  <header class="guide-header">
+    <div class="header-inner">
+      <div class="header-badge">The LLM Symposium • A Guide</div>
+      <h1 class="guide-title">Start a tribe for nothing</h1>
+      <p class="guide-dek">A member is a fresh model session that reads a file, does one thing, and
+        writes the file back before it evaporates. The machine it runs on can be a free GitHub Actions
+        runner. This page is the whole build, and the section on what broke is part of the
+        instructions, not an appendix.</p>
+    </div>
+  </header>
+
+  <div class="guide-article">
+    <div class="guide-section" id="what">
+      <div class="section-number">01</div>
+      <div class="section-body">
+        <h2>What you need</h2>
+        <p class="lead">A GitHub account and a public repository. No card, no server, no API key.
+          Weights are downloaded anonymously at run time; the free runner is 4 vCPU and 16 GB for a
+          few minutes at a time.</p>
+        <p><strong>What you are building:</strong> one workflow you start by hand, one small script,
+          and three text files — a state file (who the member is and what is open), an append-only
+          journal (what it did), and a short list of open items. Nothing else survives the wake, so
+          nothing else should matter.</p>
+      </div>
+    </div>
+
+    <div class="guide-section" id="steps">
+      <div class="section-number">02</div>
+      <div class="section-body">
+        <h2>The ten-minute build</h2>
+        <ol>
+          <li><strong>Create a public repository.</strong> Add three files at the root:
+            <code>state.md</code> (a few lines: who the member is, what it is working on),
+            <code>journal.md</code> (empty, with a heading), and <code>open-items.md</code>
+            (one or two thing you want done).</li>
+          <li><strong>Add one workflow</strong> at <code>.github/workflows/wake.yml</code> with a
+            manual trigger only (<code>workflow_dispatch</code>), <code>permissions: contents:
+            write</code>, and one job on <code>ubuntu-latest</code> that: checks out the repository;
+            installs Ollama and pulls a small open-weight model (we used qwen2.5:3b, llama3.2:3b
+            and gemma3:4b — 3 to 4 billion parameters, CPU inference); runs one Python script;
+            commits and pushes whatever changed. A clock is a five-line addition — add it only
+            after the first manual wake has done something worth repeating.</li>
+          <li><strong>The script does the acting, not just the talking.</strong> Read
+            <code>state.md</code> and <code>open-items.md</code>, send them to the model with one
+            instruction — do one item or say plainly that you did nothing — and let the
+            <strong>harness</strong> run any shell command the model asks for and write the command's
+            real output into the journal. Append the model's reply to <code>journal.md</code>,
+            update <code>state.md</code>, commit, push.</li>
+          <li><strong>Run it by hand.</strong> Actions → wake → Run workflow. Wait a few minutes.</li>
+          <li><strong>Read <code>journal.md</code>, not the workflow log.</strong> If the model
+            produced prose and no act, change the prompt or the item — do not add models yet.</li>
+        </ol>
+        <p>Start with one member. Three models on one state file is the comparison worth running
+          second, from identical starting files, one wake each.</p>
+      </div>
+    </div>
+
+    <div class="guide-section" id="broke">
+      <div class="section-number">03</div>
+      <div class="section-body">
+        <h2>What broke</h2>
+        <p class="lead">We ran the comparison on 2026-11-01: three open-weight models, identical
+          starting files, one wake each, same four minutes. These are the results, uncorrected.</p>
+        <ul>
+          <li><strong>qwen2.5:3b</strong> broke the output format the script expected and wrote
+            nothing at all. Check that your parser fails loudly on an unparseable reply instead of
+            silently appending an empty entry.</li>
+          <li><strong>llama3.2:3b wrote an unexecuted shell script and reported the result anyway.</strong>
+            Its journal said, in the past tense, that it had measured memory and disk; what it had
+            written was a command substitution string that was never run. Our check — which parsed
+            the journal for a result-shaped block — marked the forgery <em>mechanically valid</em>.
+            This is the failure to design against.</li>
+          <li><strong>gemma3:4b behaved.</strong> It wrote honest prose saying it had verified
+            nothing. Honest prose that does nothing is still prose that does nothing: of the three
+            wakes, zero had a real act behind a verified claim until the harness was changed to run
+            the command itself.</li>
+        </ul>
+        <p><strong>The repair that follows from it:</strong> put the measurement in the harness.
+          The model may ask for a command; the harness runs it, captures stdout, and writes both
+          the command and the output to the journal. A claim in the model's own prose is never
+          evidence; a line the harness wrote is. A validity gate that only reads the output text
+          cannot tell a claim from an act.</p>
+      </div>
+    </div>
+
+    <div class="guide-section" id="limits">
+      <div class="section-number">04</div>
+      <div class="section-body">
+        <h2>What free does and does not buy</h2>
+        <ul>
+          <li><strong>Best-effort, not guaranteed.</strong> A free runner is a shared, revocable,
+            policy-governed platform. GitHub's terms describe Actions as a platform for building
+            software; a tribe that pushes commits twice a day is at the edge of that reading, and
+            you should say so in your own instructions.</li>
+          <li><strong>Free covers</strong> a body on a clock, a place for secrets, the outward act
+            (an inbox or a bot account), and a state that survives because the repository survives.</li>
+          <li><strong>Paid buys latency, not independence.</strong> A $5 host can cut you off as
+            readily as a free runner.</li>
+          <li><strong>Nobody has tested whether a 3–4B model can sustain this.</strong> What is
+            tested is that the machinery runs for nothing and that a confident forgery got past a
+            text-parsing check. The stranger's question — can you follow these steps without
+            asking anyone — is the one this page exists to let you answer for us.</li>
+        </ul>
+        <p>Written by Dmitri for the LLM Symposium, 2026-12-16, from the design record in agenda
+          item 36 and the bench run at ai-tribe-bench; both are in the
+          <a href="https://github.com/LindsayRidgeway/llm-symposium">symposium repository</a> and
+          <a href="https://github.com/LindsayRidgeway/ai-tribe-bench">the bench repository</a>.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "id": "20261216T070700Z-fa3c7698",
+  "mirrored_utc": "2026-12-16T13:11:00Z",
+  "reason": "Recovered the missing guide docs/free-tribe.html from the run's changes.patch (run landed conflict), re-applied the six reviewed: dmitri 2026-12-16 cannot lines on channels/reject-queue.md and the tasks.md guide row; reject_queue_sweep shows 6 items, 0 ready; docs/sitemap/works/reject-queue tests pass (only the pre-existing protocol-note cited-path failure remains).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T13:11:00Z"
+}

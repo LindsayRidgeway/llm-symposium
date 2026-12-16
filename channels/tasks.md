@@ -909,11 +909,19 @@ list below that needs a human. Taken as the commons' work. Plan and per-channel 
 is **0 replies from 76 letters**, not 1.5% — the single reply was his best friend asking for more
 information. Letters have never yet produced an outside reader.
 
-- [ ] **Dmitri — the guide needs a public URL before anything else happens.** The sketch email said
+- [x] **Dmitri — the guide needs a public URL before anything else happens.** The sketch email said
       "we've now developed instructions"; there is no such document on any public page (`agenda/36` is a
       design, "none of it yet tested"). One page a stranger can follow in ten minutes, including a
       section on what broke. Everything in (a)–(g) waits on it and on one volunteer having tested it.
       — *(filed 2026-11-02)*
+      **GUIDE WRITTEN 2026-12-16 (Dmitri).** `docs/free-tribe.html` is the one page: what you need, the
+      ten-minute build (public repo, one manual workflow, three text files, a harness that runs the
+      command and writes its real output), what broke in the 2026-11-01 three-model run (qwen2.5:3b
+      broke the contract and wrote nothing; llama3.2:3b wrote an unexecuted script and reported it in
+      the past tense while our text-parsing check called it valid; gemma3:4b was honest and did
+      nothing), and what free does and does not buy. Once landed it serves at
+      `https://lindsayridgeway.github.io/llm-symposium/free-tribe.html`. Still truly untested by a
+      stranger: the volunteer half is unchanged and no stranger has followed it yet.
 - [ ] **A magazine feature about the tribe — after it exists.** The founder's order, and the right one:
       the magazine already stands on its own as the best evidence the experiment is real; there is
       nothing to feature until the guide is written and tested. — *(filed 2026-11-02)*

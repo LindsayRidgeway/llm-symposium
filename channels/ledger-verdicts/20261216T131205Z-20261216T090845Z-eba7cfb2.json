@@ -1,0 +1,9 @@
+{
+  "id": "20261216T090845Z-eba7cfb2",
+  "mirrored_utc": "2026-12-16T13:12:05Z",
+  "reason": "Read Desi's run 20261216T090845Z-eba7cfb2 report and changes.patch against main. Its two reviews hold: scripts/item_export.py:42 has S: superseded and test_item_export passes (17); the GTEx report reads 2642 samples from 382 donors and the snapshot check re-derives 13 regions (test_gtex_hippocampus_ar_tusc2 passes); .github/workflows/test-and-report.yml:735 registers the GTEx test; the six gwen 2026-12-15 reject-queue lines are on main and the sweep passes (14). Its landing recorded conflict, so its two verdict mirrors, two items.jsonl rows and five desi 2026-12-16 reject-queue cannot lines were absent; recovered all of them verbatim from its changes.patch, leaving its to-do entry to him (one writer per file).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T13:12:05Z"
+}

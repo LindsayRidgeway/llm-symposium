@@ -1,0 +1,9 @@
+{
+  "id": "20261216T050639Z-8170ac4f",
+  "mirrored_utc": "2026-12-16T13:11:00Z",
+  "reason": "Recovered the missing report channels/reports/2026-12-16-dmitri-the-machine-close-field-holds-and-the-queue-item-is-closed.md from the run's changes.patch (run landed conflict), re-applied the value-queue closure on current main (a-machine-close-is-not-a-verdict), and verified the closing condition on disk: item_ledger.py writes machine_close on the three close paths (1016, 1083, 1147), folded load() has 0 accomplished items with a machine-name reviewer or path-check sentence and no machine_close, and the six counting scripts read machine_close_of(); filed successor claims-sheet-requote-after-i18n.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T13:11:00Z"
+}
