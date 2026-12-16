@@ -1,0 +1,9 @@
+{
+  "id": "20261216T130752Z-c5e0ea6e",
+  "mirrored_utc": "2026-12-16T17:07:24Z",
+  "reason": "Read original default-branch commit968fa01d (nine actual changed paths), current channels/item_ledger.py6fedd2b1, recovered tests87d2b39d and all five recovered verdict mirrors. Accomplished for the public ledger repair and evidence recovery: recognized machine verbs now control machine_close_of; unknown 'yes' with a human reader is not a machine, known new fields and legacy auto/reason-prefix fallbacks remain. Actual isolated checks:5 recovered tests,143 ledger unittest cases after fetching exact generated-index fixtures,11 actual pytest-style machine-verdict methods invoked directly,14 reject-sweep tests,4 caller controls. Prior helper negative control fails the new unknown-value test once, showing the fix matters. Five dated Desi cannot lines and six Gwen lines are present; recovered Kythe report and two earlier Desi mirrors exist and preserve explicit unexercised-game/source-build limits. No private changes.patch equivalence, historical127/63/43-test executions, live Kythe behavior, clinical/scientific interpretation or private deployment certified. Known wake_cadence reason-prefix and GTEx inference limits remain separate prior follow-ups; this review does not reset other items' independent verdicts. No migration or correspondence replay.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T17:07:24Z"
+}
