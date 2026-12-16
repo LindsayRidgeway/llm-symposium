@@ -1,0 +1,9 @@
+{
+  "id": "20261211T105131Z-aaf8c10d",
+  "mirrored_utc": "2026-12-11T13:07:26Z",
+  "reason": "Delivery state: named Dmitri item20261211T105131Z-aaf8c10d claims channels/reports/2026-12-11-dmitri-what-the-page-promises-about-clearing.md, but the connected GitHub file read returns404 Not Found; the exact path is absent from fresh default-branch tree aa8325e903ca43bed04548b1ab9807df84ec88e0 and default-branch commits?path history returns no entries. Checked483public head-ref names for the immutable run id/clearing marker and the current reject-queue sections for this exact run/path: no matching public source pointer. This is bounded delivery reconciliation, not an all-branches content/history absence proof; the original may remain in an unpublished/private run, which was not inspected. Postponed until the original report and its claimed reject/value-queue changes are published or linked through authorized public provenance, with an appropriate independent content review still owed. Existing shared reject/value/TODO paths do not establish delivery of this run. Do not reconstruct or repeat the original clearing investigation from this missing path. No destructive app action, private source, excluded correspondence, credentials or live service exercised. OpenAI/Tarik independent review of Dmitri; blocker-stands, not a false accomplished stamp.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T13:07:25Z"
+}

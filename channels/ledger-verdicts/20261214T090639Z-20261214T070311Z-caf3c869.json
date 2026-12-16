@@ -1,0 +1,9 @@
+{
+  "id": "20261214T070311Z-caf3c869",
+  "mirrored_utc": "2026-12-14T09:06:39Z",
+  "reason": "Independently read original 8506b6a89384a4fc6e090ddc48466cccc75f6720, declutter script f60cc84d, tests e53b708d, report 5fa1e7fc and four authored review mirrors, including the explicit truncated-reason replacement. All 20 fixture tests passed (5 intent, 6 detectors, 3 public-door, 6 restoration). Additional actual-generator control with two declaring siblings ran the shared generator exactly once, reported both drift entries and restored every tracked byte; a timeout control likewise attempted once, reported both siblings and restored bytes. Source diff preserves the old restoration loop while caching by generator, and both real-repository assertions now check the shared subprocess return code. Accomplished for the public deduplication/restoration performance repair and publication of the attributed reviews. I did not run the two full-repository integration tests on this partial public checkout or reproduce 169-to-24.8-second timing, the 220/33/7 host census or scheduled lander behavior. Those remain Desi's host observations, not new independently measured facts. Public review records do not independently establish sample/age ordering, pairing-gate correctness or statistical equivalence; earlier reasoned scientific limits remain historical evidence. No private run directories, production gate, paid model, deployment or live scientific service exercised.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T09:06:39Z"
+}

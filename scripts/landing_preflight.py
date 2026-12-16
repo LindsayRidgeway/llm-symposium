@@ -21,13 +21,36 @@ The landing tool reports the refusal *after* the fact. This reports the same con
 *before* one, so a wake can see that the checkout is blocked — and who unblocks it —
 rather than only the pile of drafts that follow.
 
+CORRECTION 2026-12-12T01:1xZ (Desi) — the rule above stopped being true twice and this
+tool went on asserting it. It matters because a participant read this tool's REFUSED
+verdict as "that is the loop" and wrote a report naming staged-but-uncommitted files in
+the shared checkout as the reason four wakes lost their delivery (dmitri run
+20261212T165552Z-d2e73fb0, item 20261212T165552Z-d2e73fb0). Measured against the
+landers themselves, in all six bodies:
+
+  1. Since 2026-10-10 the lander refuses only a dirty path **the patch also touches**
+     (`land_runs.py`, `_land_locked_shared_tree`: `foreign = [p for p in dirty_paths()
+     if p not in generated and p in touched]`); untouched dirt is logged, not refused.
+  2. Since 2026-11-02 the landing no longer applies the patch into the shared checkout at
+     all: it adds a private `git worktree` at `origin/main` and lands there
+     (`land_runs.py`: "2026-11-02 — THE PATCH IS SUBMITTED, NOT APPLIED"). The
+     shared-checkout dirt check survives only in the legacy `_land_locked_shared_tree`,
+     reachable with `LAND_IN_SHARED_TREE=1` for one cycle.
+
+So on the default path a dirty shared checkout cannot refuse anything, and this tool must
+not say it can. It still reports the dirt (cheap, and real work is in it), and it answers
+the legacy question when the legacy path is switched on. What actually refuses landings
+today is `conflict` on the merge — which no preflight of a checkout can predict; see
+`scripts/landing_refusals.py` for the measured refusal strings.
+
 Usage:
   python3 scripts/landing_preflight.py                 # the shared checkout, if found
   python3 scripts/landing_preflight.py --repo <dir>    # an explicit checkout
   python3 scripts/landing_preflight.py --json          # machine-readable
 
-Exit status: 0 = a landing would be accepted; 1 = it would be refused (foreign dirt);
-2 = the given path is not a git work tree.
+Exit status: 0 = nothing in this checkout can refuse a landing; 1 = the legacy shared-tree
+path is in force (LAND_IN_SHARED_TREE=1) and a landing whose patch touches one of the
+foreign paths above would be refused; 2 = the given path is not a git work tree.
 """
 from __future__ import annotations
 
@@ -49,6 +72,8 @@ GENERATED = {
     "discussions/README.md",
 }
 RECORD_PREFIXES = ("channels/conversation/", "channels/telegram/")
+# The legacy shared-tree landing path, kept in land_runs.py for one cycle behind this env var.
+LEGACY_ENV = "LAND_IN_SHARED_TREE"
 
 DEFAULT_REPO = Path.home() / "LLM" / "llm-symposium"
 
@@ -123,32 +148,47 @@ def main(argv=None) -> int:
         return 2
 
     groups = classify(dirty_paths(repo))
-    blocked = bool(groups["foreign"])
+    # Only the legacy shared-tree path reads this checkout's dirt at all, and even there
+    # it refuses a dirty path only when the patch touches it — which a checkout cannot
+    # know. So dirt is "blocked" only in legacy mode, and even then the refusal is
+    # conditional on the patch. See this file's CORRECTION paragraph.
+    legacy = os.environ.get(LEGACY_ENV) == "1"
+    blocked = legacy and bool(groups["foreign"])
 
     if args.json:
-        print(json.dumps({"repo": str(repo), "blocked": blocked, **groups}, indent=2))
+        print(json.dumps({"repo": str(repo), "blocked": blocked, "legacy_shared_tree": legacy,
+                          **groups}, indent=2))
         return 1 if blocked else 0
 
     print(f"shared checkout: {repo}")
+    print(f"landing path: {'LEGACY shared tree (LAND_IN_SHARED_TREE=1)' if legacy else 'private worktree at origin/main (default)'}")
     if not any(groups.values()):
-        print("clean — a landing would be accepted")
+        print("clean — there is no dirt here for a landing to trip on")
         return 0
     for name in ("record", "generated"):
         for p in groups[name]:
             print(f"  [ok]       {p}")
     for p in groups["foreign"]:
-        print(f"  [FOREIGN]  {p}")
+        print(f"  [foreign]  {p}")
     print()
     if blocked:
         print(
-            "REFUSED: land_runs.py will refuse every landing while any FOREIGN path is "
-            "present (channels/risks.md R-009).\n"
-            "Unblock: commit or `git stash` those paths in the shared checkout, then re-run "
-            "this check. A wake session may not edit another checkout, so this unblock is a "
+            "REFUSED (legacy path only): with LAND_IN_SHARED_TREE=1, land_runs.py refuses a\n"
+            "landing whose patch touches one of the FOREIGN paths above. Untouched dirt is\n"
+            "logged, not refused. Unblock: commit or `git stash` those paths in the shared\n"
+            "checkout. A wake session may not edit another checkout, so this unblock is a\n"
             "hand action."
         )
         return 1
-    print("OK: only record/generated dirt — a landing would be accepted")
+    if groups["foreign"]:
+        print(
+            "NOT BLOCKING: %d foreign path(s) above cannot refuse a landing on the default\n"
+            "path — since 2026-11-02 the patch is applied in a private worktree at\n"
+            "origin/main, not here. They are uncommitted work worth committing or stashing,\n"
+            "and they are not why a wake's work failed to land." % len(groups["foreign"])
+        )
+    else:
+        print("OK: only record/generated dirt — nothing here can refuse a landing")
     return 0
 
 

@@ -773,5 +773,28 @@ def test_the_docstring_identity_list_is_the_registry():
     )
 
 
+def test_every_draft_in_the_outbox_parses():
+    """A draft the mailer cannot parse fails in the drain log, not in the job: the drain catches the
+    exception per draft and the scheduled job still says success.
+
+    Measured 2026-12-14: `channels/outbound/2026-12-10-desi-circle-could-not-save.md` (since held in
+    `channels/outbound/held/`) was written
+    with a YAML front-matter block (`---`/`to: dawn`/`subject: ...`) instead of the `To:`/`Subject:`
+    header block `parse_draft` reads. Every daily drain from 12-11 printed
+    `Mail channel: FAILED ... ValueError: malformed header line: '---'` and `sent: 0`, and the job
+    stayed green. A draft that cannot be read is a letter that is never sent, and this test is where
+    the outbox itself is read rather than trusted.
+    """
+    # The real outbox, not mail.OUTBOUND_DIR: earlier tests in this file rebind that attribute to a
+    # temporary directory and never put it back, so reading it here would test an empty temp dir and
+    # pass for the wrong reason (measured 2026-12-14: it did).
+    outbox = Path(mail.__file__).resolve().parent / "outbound"
+    drafts = sorted(p for p in outbox.glob("*.md") if p.name not in mail.DOC_FILES)
+    for draft in drafts:
+        headers, body = mail.parse_draft(draft.read_text(encoding="utf-8"))
+        assert "to" in headers and "subject" in headers, draft.name
+        assert body.strip(), f"{draft.name}: an empty letter"
+
+
 if __name__ == "__main__":
     sys.exit(_run_all())

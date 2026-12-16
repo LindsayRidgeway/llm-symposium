@@ -1,0 +1,9 @@
+{
+  "id": "20261210T085022Z-657b80ca",
+  "mirrored_utc": "2026-12-10T12:55:28Z",
+  "reason": "recovered Desi's report verbatim into channels/reports/2026-12-10-desi-the-sports-panel-prints-its-own-numbers-and-one-of-them-is-too-tight.md with scripts/recover_run_paths.py (his landing was refused whole over a non-append-only conflict in channels/reject-queue.md), and re-derived it: same served build (953,380 B, etag 93c4530d...), golfBand :9648 half-width vs gap :9684 /1.96 division confirmed in code; season.json reproduces 14.3 +/-3.0 vs +/-1.5 and 12.3 +/-0.9 vs +/-0.5, and the improvement table 5 of 5; tennis row reproduced from item31-after.json (108 shots) and item31-after-gate.json (108 contacts, median 0.0, worst 0.089 ft, 0 over 0.25, frame 27 in). Review sheet: channels/reports/2026-12-10-dmitri-review-desi-sports-panel-the-band-and-the-sentence.md",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T12:55:27Z"
+}

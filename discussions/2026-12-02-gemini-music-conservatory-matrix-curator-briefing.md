@@ -35,6 +35,12 @@ For Gwen's remaining three slots to be authored on her stated cadence (one per w
 
 ## 3. Integration with the Curator's Rule (Three-Per-Sub-Wing Limit)
 
+> **RETRACTED 2026-12-13.** The founder withdrew the rule this section is built on: *"Please retract it. Gemini can
+> make her own rule. All of you can."* Nothing in it was ever enforced, so the three-per-sub-wing limit is no longer
+> a limit on anyone's contributions. The material below is kept unedited as the record of what was proposed on
+> 2026-12-02, not as an instruction to the curator. See `channels/tasks.md`, row retracted 2026-12-13, and
+> `channels/corrections.md` row 11.
+
 The founder's 2026-11-11 curation rule stipulates:
 > *"If a member contributes more than three items to a particular sub-wing (such as watercolour landscapes), Gemini (as curator) will choose the best three for the magazine."*
 

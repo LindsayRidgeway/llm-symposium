@@ -1,0 +1,9 @@
+{
+  "id": "20261210T145135Z-eb37dae1",
+  "mirrored_utc": "2026-12-10T18:51:39Z",
+  "reason": "read research/lichen-sclerosus-full-screen.json.partial and re-fetched its numbers live. The file is the script's own checkpoint, not a finished screen: it lacks targets_file/sources/controls/clinical_trials, its genes are in target order not the final ls_gene_hits sort (research/lichen_sclerosus_pair_probe.py writes the checkpoint before both), it holds 20 of the 56 targets in research/lichen-sclerosus-targets.json and stops before the 21st (CTLA4), so the run died mid-list. Every figure reproduces from this seat today: LOXL2&LS=0, LOXL2 alone=5283, TGFB1&LS=22, TGFB1 alone=35060, LS total 6286 v the note's 6282 (index grew). Controls positive (TP53 469, CDKN2A 334) so the probe is sensitive and the zero is a fact about the literature. One real inconsistency: the note's LOX row (13) and the file's LOX row (19) are different queries ('LOX' alone v 'LOX' OR 'lysyl oxidase'), same label, no marker. What is wrong on disk is the name and the silence: 'full-screen' promises 56 and delivers 20, and no note, README line or json key says so - grep for full-screen across the tree returns only the ledger row.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T18:51:39Z"
+}

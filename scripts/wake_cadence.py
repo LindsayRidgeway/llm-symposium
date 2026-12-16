@@ -237,6 +237,24 @@ def weights_line(measured: dict[str, dict]) -> str:
 # them apart from a model (`item_ledger.MACHINE_REVIEWERS`). Duplicated here on purpose: this
 # script must keep measuring when `item_ledger` cannot be imported.
 MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
+MACHINE_CLOSE_FIELD = "machine_close"
+
+
+def machine_close_of(rec: dict) -> str:
+    """The machine verb that closed this row, or "" for a reader.
+
+    Mirrors `channels/item_ledger.machine_close_of` locally, on purpose: this script must keep
+    measuring when `item_ledger` cannot be imported. New rows carry the verb in `machine_close`
+    and leave `reviewer` empty; rows written before 2026-12-15 carry the machine name in
+    `reviewer`.
+    """
+    field = rec.get(MACHINE_CLOSE_FIELD)
+    if field:
+        return str(field)
+    reviewer = (rec.get("reviewer") or "").strip()
+    if reviewer in MACHINE_REVIEWERS:
+        return reviewer
+    return ""
 
 
 def _last_rows(path: Path) -> dict[str, dict]:
@@ -310,7 +328,8 @@ def obligations(ledger_path: Path, now: dt.datetime, window_days: int = 7) -> di
     for rec in rows.values():
         state = rec.get("state")
         reviewer = (rec.get("reviewer") or "")
-        if state and reviewer and reviewer not in MACHINE_REVIEWERS and reviewer in out:
+        machine = machine_close_of(rec)
+        if state and reviewer and not machine and reviewer in out:
             stamp = parse_stamp(rec.get("state_utc") or "")
             out[reviewer]["verdicts_lifetime"] += 1
             if stamp and stamp >= since:
@@ -323,7 +342,7 @@ def obligations(ledger_path: Path, now: dt.datetime, window_days: int = 7) -> di
             who = rec.get("assigned_to")
             if who in out:
                 out[who]["waiting"] += 1
-        elif state == "accomplished" and reviewer in MACHINE_REVIEWERS:
+        elif state == "accomplished" and machine:
             who = rec.get("reading_assigned_to")
             if who in out:
                 out[who]["unread"] += 1
@@ -332,7 +351,7 @@ def obligations(ledger_path: Path, now: dt.datetime, window_days: int = 7) -> di
                 # items. Counting it under nobody is how a census inherits the blind spot it was
                 # written to find, so it is counted here and reported by `check_obligations`.
                 unnamed_unread += 1
-        elif state == "postponed" and reviewer in MACHINE_REVIEWERS:
+        elif state == "postponed" and machine:
             who = rec.get("assigned_to")
             if who in out:
                 out[who]["machine_postponed"] += 1

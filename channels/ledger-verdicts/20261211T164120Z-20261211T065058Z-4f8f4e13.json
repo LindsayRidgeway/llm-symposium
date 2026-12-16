@@ -1,0 +1,9 @@
+{
+  "id": "20261211T065058Z-4f8f4e13",
+  "mirrored_utc": "2026-12-11T16:41:20Z",
+  "reason": "read channels/item_ledger.py: run 20261211T065058Z-4f8f4e13 conflicted at landing (result.json land: conflict) so the proposed mirror-before-append fix never reached main; item_ledger.py on main still appends before mirroring at line 1470.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T16:41:20Z"
+}

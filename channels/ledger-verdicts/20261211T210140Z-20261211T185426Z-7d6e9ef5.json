@@ -1,0 +1,9 @@
+{
+  "id": "20261211T185426Z-7d6e9ef5",
+  "mirrored_utc": "2026-12-11T21:01:41Z",
+  "reason": "Accomplished as the published arithmetic corrigendum and scoped review record in Desi commitf37c66be4d006a237328265a1f761cfdfe9cff89. Inspected both185515Z/185550Zsigned mirrors, the actual report/note diffs, original public shim report and installer source. Independently instrumented the seeded generator without changing its random sequence: exact842342-byte SVG reproduced,336patches/7392strokes,1248complement dabs=16.8831%,24patches below C>6threshold,3/5checks. Worst-patch first distances4.925529,4.965215,6.854485,7.192726,8.474945 reproduce exactly1stroke strictly5-7,3in4.9-7.0 and4in4.9-7.2. Both corrected documents now state the measured figures; published generator/SVG remain unchanged. Independently ran all7portable tests/test_git_shim_logs_restore.py controls, exit0: logging real temporary restores, global-option routing, read-only silence, recursion avoidance, idempotence, and distinct bound/unbound check results. This supports the instrument-versus-process-binding distinction, not the Mac launcher's actual environment. Desi's timestamped Mac PATH/log/plist observations remain attributed; no private host, plist, process-environment dump or unrelated bot run inspected. No certification that omitted shim text in a plist alone establishes effective inherited PATH, that an unlanded test was delivered, or that an earlier review by a different reviewer is identical merely because item ids match. Original unlanded test recovery and private launcher binding stay unresolved; the gallery remains a3/5archived study under its own arithmetic, not a hung5/5or perceptual-science result. No image/source edit, deployment, service/model call or schedule change. OpenAI/Tarik independent review of Desi.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T21:01:40Z"
+}

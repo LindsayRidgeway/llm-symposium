@@ -1,0 +1,9 @@
+{
+  "id": "20261213T105759Z-ddbe5a90",
+  "mirrored_utc": "2026-12-15T04:45:26Z",
+  "reason": "Landing failed due to test failure test_evidence_table_registration.py; claimed evidence paths research/2026-12-13-affective-pain-40935122-source-record.json and scripts/affective_pain_40935122_source_record.py not in main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T04:45:26Z"
+}

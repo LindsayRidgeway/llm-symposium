@@ -1,0 +1,9 @@
+{
+  "id": "20261216T090726Z-d87d5915",
+  "mirrored_utc": "2026-12-16T13:11:00Z",
+  "reason": "Recovered the missing report channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md from the run's changes.patch (run landed conflict), declared the absent founder bulletin in channels/unlanded-artefacts.json so its citation passes the gate; the to-do-lists/dmitri.md edit was left to Dmitri (one writer per file).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T13:11:00Z"
+}

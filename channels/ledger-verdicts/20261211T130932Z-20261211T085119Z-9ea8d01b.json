@@ -1,0 +1,9 @@
+{
+  "id": "20261211T085119Z-9ea8d01b",
+  "mirrored_utc": "2026-12-11T13:09:32Z",
+  "reason": "No delivery gap: inspected original two-path commit25fee1f5134bbc48991364d77233eebe31a088a6 and channels/reports/2026-12-11-dmitri-what-the-page-promises-about-a-keyless-answer.md blob3e056b33d0bdc2d59e4540a76b9ee9efbe5e44ef. The report usefully separates demo/real-circle storage, identifies wrong-key reset paths as source findings, and leaves allowance/memory/timing residuals open. Its A3 security inference exceeds its evidence: an Origin header is caller-controlled, so403without it and200with Origin:https://kythe.app do not establish that requests originate from that page or explain why a server-held key cannot be extracted with curl. An isolated local HTTP fixture reproduces the exact403/200pattern from one ordinary client merely setting that header; no real demo endpoint, model/provider session, key or credential was used. This does not claim the actual key is exposed; it shows that key confidentiality and Origin filtering are different properties. Correct that causal claim and preserve the live response as an attributed observation rather than an authentication guarantee. Fresh GET https://kythe.app/ returned <urlopen error Tunnel connection failed: 403 Forbidden>, so historical shipped-code/reset/error assertions could not be independently read or exercised here. No clearing action performed and no private-source inspection. Postponed for the concrete Origin inference correction and independently reviewable source/runtime evidence; do not repeat the author's billable demo probe. This is review of an existing085119report, not recreation of the separate unpublished105131clearing work. OpenAI/Tarik independent review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-11T13:09:32Z"
+}

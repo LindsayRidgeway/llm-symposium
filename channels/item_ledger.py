@@ -440,19 +440,33 @@ def landing_gap(items: dict[str, dict], last: str | None) -> int:
     return sum(1 for r in items.values() if (r.get("filed_utc") or "") > last)
 
 
-VERDICT_KEYS = ("state", "state_utc", "reason", "reviewer",
+VERDICT_KEYS = ("state", "state_utc", "reason", "reviewer", "machine_close",
                 # Added 2026-12-02 (Desi). A class a reader records on a postponement belongs to
                 # that verdict, not to the item: it must come from the copy that decides, whole, so
                 # a later verdict that records no class cannot inherit the old one from `load()`'s
                 # field accumulation.
-                "postpone_klass", "postpone_klass_by", "postpone_klass_utc")
+                "postpone_klass", "postpone_klass_by", "postpone_klass_utc",
+                # Added 2026-12-13 (Dmitri). A mirror pointer is a fact about *which verdict file
+                # this row's decision came from*, so it is part of the verdict, not of the item.
+                # Measured on 20261211T205304Z-29f37a80 while reading desi's recovery of gwen's
+                # verdict: the item's leading row carried reviewer=tarik, state_utc 12:59:06Z,
+                # and `verdict_mirror` pointing at gwen's 20261212T112221Z file — a verdict the
+                # merge had rejected for being older. The pointer outlived the verdict it named,
+                # so the row named a file that does not contain its own reason, and
+                # `ledger_verdict_mirror.py check` passes it because the path resolves.
+                "verdict_mirror", "verdict_folded_from_mirror")
 
 # Of those keys, the three a verdict either sets or clears — never sets to `None` (2026-12-02,
 # Dmitri, while recovering this change from Desi's refused landing). Copying them verbatim put
 # `postpone_klass: None` on every decided row and broke `test_record_codex_wake`'s
 # round-trip equality; a null is not a verdict field, an absent key is. `_take_verdict()` is the
 # only place that writes them.
-CLEARED_VERDICT_KEYS = ("postpone_klass", "postpone_klass_by", "postpone_klass_utc")
+CLEARED_VERDICT_KEYS = ("postpone_klass", "postpone_klass_by", "postpone_klass_utc",
+                        "machine_close",
+                        # Added 2026-12-13 with the two keys above: a verdict that names no mirror
+                        # must *not* inherit the pointer of the verdict it replaced, and an absent
+                        # key is the honest way to say so. See VERDICT_KEYS.
+                        "verdict_mirror", "verdict_folded_from_mirror")
 
 
 _FRACTION = re.compile(r"\.(\d+)")
@@ -553,7 +567,7 @@ def is_machine_verdict(rec: dict) -> bool:
     """
     if not rec.get("state"):
         return False
-    return rec.get("reviewer") in MACHINE_REVIEWERS or is_path_check(rec)
+    return bool(machine_close_of(rec))
 
 
 def _human_verdict_beats_machine(merged: dict, prev: dict, rec: dict) -> None:
@@ -697,13 +711,16 @@ def fold_mirrors(items: dict[str, dict], path: Path = LEDGER) -> dict[str, dict]
             continue
         row_stamp, mirror_stamp = verdict_moment(row), verdict_moment(rec)
         unjudged = (row.get("state") is None
-                    or row.get("reviewer") in (None, "", "auto:land", "auto:path")
-                    or is_path_check(row))
+                    or not (row.get("reviewer") or "").strip()
+                    or bool(machine_close_of(row)))
         if not (unjudged or (mirror_stamp and (not row_stamp or mirror_stamp > row_stamp))):
             continue
         merged = dict(row)
-        for key in ("state", "state_utc", "reason", "reviewer"):
-            merged[key] = rec.get(key)
+        for key in ("state", "state_utc", "reason", "reviewer", MACHINE_CLOSE_FIELD):
+            if rec.get(key):
+                merged[key] = rec.get(key)
+            else:
+                merged.pop(key, None)
         merged["verdict_mirror"] = f"channels/ledger-verdicts/{f.name}"
         merged["verdict_folded_from_mirror"] = True
         items[item_id] = merged
@@ -919,6 +936,8 @@ def _keep_decisions(records: list[dict], path: Path = LEDGER) -> list[dict]:
             for field in DECISION_FIELDS:
                 if not rec.get(field):
                     rec[field] = old.get(field)
+            if old.get(MACHINE_CLOSE_FIELD):
+                rec[MACHINE_CLOSE_FIELD] = old[MACHINE_CLOSE_FIELD]
             rec["decision_preserved_from"] = old.get("state_utc")
         elif old and not is_machine_verdict(old) and verdict_stamp(old) and verdict_stamp(rec) \
                 and verdict_stamp(rec) < verdict_stamp(old):
@@ -929,6 +948,10 @@ def _keep_decisions(records: list[dict], path: Path = LEDGER) -> list[dict]:
             rec = dict(rec)
             for field in DECISION_FIELDS:
                 rec[field] = old.get(field)
+            if old.get(MACHINE_CLOSE_FIELD):
+                rec[MACHINE_CLOSE_FIELD] = old[MACHINE_CLOSE_FIELD]
+            else:
+                rec.pop(MACHINE_CLOSE_FIELD, None)
             rec["verdict_kept_from"] = old.get("state_utc")
         elif old and (old.get("assigned_to") or old.get("reading_assigned_to")) \
                 and not (rec.get("assigned_to") or rec.get("reading_assigned_to")):
@@ -988,7 +1011,9 @@ def collect(path: Path = LEDGER, since: str | None = None, amigo: str | None = N
                 item["state_utc"] = item["filed_utc"] if item["state"] else None
                 item["reason"] = ("landed on main (lander's test gate passed)"
                                   if item["state"] else None)
-                item["reviewer"] = "auto:land" if item["state"] else None
+                item["reviewer"] = None
+                if item["state"]:
+                    item[MACHINE_CLOSE_FIELD] = "auto:land"
                 fresh.append(item)
                 known[item["id"]] = item
     append(fresh, path)
@@ -1055,7 +1080,7 @@ def reconcile_landed(path: Path = LEDGER, repo: Path = REPO, landed: set[str] | 
         upd = dict(rec)
         upd.update(state="accomplished", state_utc=now,
                    reason="landed on main (lander's test gate passed)",
-                   reviewer="auto:land")
+                   reviewer=None, **{MACHINE_CLOSE_FIELD: "auto:land"})
         updates.append(upd)
     if updates:
         append(updates, path)
@@ -1118,7 +1143,8 @@ def reconcile_paths(path: Path = LEDGER, repo: Path = REPO, reviewer: str = "",
         machine value so `is_unread()` and every count built on it keep telling the truth.
         """
         row = dict(src)
-        row.update(state=state, state_utc=now, reviewer="auto:path", reason=reason)
+        row.update(state=state, state_utc=now, reviewer=None, reason=reason,
+                   **{MACHINE_CLOSE_FIELD: "auto:path"})
         if reviewer and reviewer not in MACHINE_REVIEWERS:
             row["checked_by"] = reviewer
         return row
@@ -1441,6 +1467,10 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     rec = dict(rec)
     rec.update(state=state, state_utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                reason=reason.strip(), reviewer=reviewer)
+    if reviewer in MACHINE_REVIEWERS:
+        rec[MACHINE_CLOSE_FIELD] = reviewer
+    else:
+        rec.pop(MACHINE_CLOSE_FIELD, None)
     # The reader's class travels on the verdict (2026-12-02, Desi). See `postpone_expired` for the
     # measurement: a careful reason names the file whose arrival did not answer it, and a machine
     # that reads the prose hands the row back to the next wake as "close this on file presence".
@@ -1466,8 +1496,30 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
     if rec.get("assign_kind") == "recheck" and rec.get("assigned_to") == reviewer:
         rec["assign_kind"] = "recheck-done"
         rec["recheck_done_utc"] = rec["state_utc"]
+    # The mirror's own name travels on the row that records it (2026-12-11, Dmitri). Measured on
+    # 2026-12-10: 606 of 2,195 items named at least one path that is not on main, and 1,325 of those
+    # missing paths were verdict mirrors — files that exist, under a name the row never wrote,
+    # because the name is built from the verdict's clock after the row has been typed. The
+    # absent-path classifier therefore reported a rename as a delivery failure, and 74 postponed
+    # rows wait on a "delivery state:" that no closer can ever settle. The mirror is written before
+    # the row is appended so its name can go into it; the never-raises rule is unchanged, because a
+    # mirror that cannot be written returns None and the row is appended without it.
+    #
+    # Two readers measured this defect before it was repaired and neither could fix it: Tarik, who
+    # executed `review()` against a temporary ledger and found the returned row and the appended
+    # row both carrying only the dummy artifact path, and Gemini, who found the same shape by
+    # reading the source. Their postponements on `20261211T065058Z-4f8f4e13` name this paragraph's
+    # claim as the one to check, and `TestReview.test_the_row_names_the_mirror_it_wrote` is the
+    # check.
+    mirror = _mirror_verdict(rec, path)
+    if mirror is not None:
+        try:
+            rel = str(Path(mirror).relative_to(path.parent.parent))
+        except ValueError:  # a relative ledger path: the mirror path is already repo-relative
+            rel = str(mirror)
+        if rel not in (rec.get("paths") or []):
+            rec["paths"] = list(rec.get("paths") or []) + [rel]
     append([rec], path)
-    _mirror_verdict(rec, path)
     return rec
 
 
@@ -1475,6 +1527,32 @@ def review(path: Path = LEDGER, item_id: str = "", state: str = "", reason: str 
 # exist and the suite passed); `auto:path` is the delivery check (every named path is on main).
 # Both are statements about the repository, not about the work, and neither is a review.
 MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
+
+# The field a machine close writes its verb to, instead of wearing the machine's name in
+# `reviewer` under the same `state: accomplished` a reader's verdict writes. Added 2026-12-15
+# (Dmitri) on the recommendation of the whole-repository review of 2026-12-13 (§2): until then
+# "a reader judged this" could only be answered by string tests on `reviewer` (spelled four ways
+# across four tools) or on the path-check sentence, and 13 rows named a person over a path check.
+MACHINE_CLOSE_FIELD = "machine_close"
+
+
+def machine_close_of(rec: dict) -> str:
+    """The machine verb that closed this row — `auto:land` or `auto:path` — or "" for a reader.
+
+    New rows carry the verb in `machine_close` and leave `reviewer` empty. Rows written before
+    2026-12-15 carry the machine name in `reviewer` (or the path-check sentence under any name)
+    and are read through this one function, so every count built on `is_unread()` and
+    `is_machine_verdict()` asks this question once, in one place.
+    """
+    field = rec.get(MACHINE_CLOSE_FIELD)
+    if field in MACHINE_REVIEWERS:
+        return str(field)
+    reviewer = (rec.get("reviewer") or "").strip()
+    if reviewer in MACHINE_REVIEWERS:
+        return reviewer
+    if is_path_check(rec):
+        return "auto:path"
+    return ""
 
 # The one sentence in this file that the *tool* writes into a row rather than a reader, which is
 # what makes it checkable against the disk. A row carrying it was closed by file existence.
@@ -1735,8 +1813,7 @@ def is_unread(rec: dict) -> bool:
     are not waiting) and `--draw` cannot see it either, which is why an instruction to "read one
     item from your review queue" can be obeyed perfectly and never touch it.
     """
-    return (rec.get("state") == "accomplished"
-            and ((rec.get("reviewer") or "") in MACHINE_REVIEWERS or is_path_check(rec)))
+    return rec.get("state") == "accomplished" and bool(machine_close_of(rec))
 
 
 # The ledger's own furniture — the paths a wake touches when what it did was write down that some
@@ -2040,8 +2117,8 @@ def unreplayed_verdicts(path: Path = LEDGER, vdir: Path = VERDICT_DIR) -> list[s
             # Keep it visible for reconciliation; never order malformed values as text.
             behind = True
         if (have.get("state") is None
-                or have.get("reviewer") in (None, "", "auto:land", "auto:path")
-                or is_path_check(have)
+                or not (have.get("reviewer") or "").strip()
+                or bool(machine_close_of(have))
                 or behind):
             if item_id not in out:
                 # Once per item, not once per mirror file. Two runs can mirror a verdict for the

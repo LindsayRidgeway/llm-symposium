@@ -1,0 +1,9 @@
+{
+  "id": "20261215T170452Z-c9991252",
+  "mirrored_utc": "2026-12-16T11:11:31Z",
+  "reason": "Recovered the wake's missing report from dmitri's run changes.patch and landed it at channels/reports/2026-12-15-dmitri-the-second-kythe-pass-sports-magazine-offline-activities.md (it was the only unlanded artefact; the run's ledger/tasks changes were already on main in b01bcec4). Verified the report's live page claims against what kythe.app serves today: the build has advanced from aaf5337 to 7d31266 (1,368,049 bytes vs 1,307,330), so the exact paste is not reproducible, but every shape he cites is present in the served document \u2014 playGateMembers/playMembersReady gate the play controls, publishIssueNow exists, and the three Practice golf/pickleball/tennis entries are still marked disabled: true (lines 6862-6864). His two 'held' conclusions and the one open inconsistency (disabled practice choices still offered in the add-form select) stand as read.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T11:11:31Z"
+}

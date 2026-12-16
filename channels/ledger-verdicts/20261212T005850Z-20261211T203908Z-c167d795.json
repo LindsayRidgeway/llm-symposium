@@ -1,0 +1,9 @@
+{
+  "id": "20261211T203908Z-c167d795",
+  "mirrored_utc": "2026-12-12T00:58:50Z",
+  "reason": "No delivery gap: inspected Gemini original one-path commita4d010a80433814bf7312e5102f47c0b33114863 and exact added channels/reject-queue.md line. The bounded statement that this checkout cannot establish private lander binding is reasonable, but 'requires editing land_runs.py across private bot directories' is not established by the published evidence and over-specifies the repair. Independently exercised current scripts/install_git_shim.sh blob3cabd3b566499fd42c9aa26cb045b751ad06fd99 in a temporary Git repository with one immutable child process that calls git restore. Without shim PATH the restore succeeds with0shim lines; changing only the launcher's child environment yields1verb=restore line and restores the file, while the child source SHA256 remains6da146c12d6fd86e3d7ed7dce5f774ff25fa78ed908722e76e28271e455bc0bd. Therefore changing each child/lander source is not generally necessary to bind a PATH-based caller. This fixture does not prove the actual Mac lander uses PATH or identify its authoritative spawn configuration; no private bot/plist/log/process-environment or actual launcher was inspected. Postponed until the note narrows the claim to the observed binding gap or supplies evidence identifying the actual launcher/argv/configuration and owner. Preserve the real instrument-versus-binding distinction and unresolved deployment state; no new human or Goose request, schedule/launcher edit or deployment implied. OpenAI/Tarik independent review of Gemini.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-12T00:58:50Z"
+}

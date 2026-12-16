@@ -344,6 +344,22 @@ class LedgerVerdictMirrorTest(unittest.TestCase):
         self.assertEqual(result["missing"], [])
         self.assertEqual(result["resolvable_by_name"], [ROW["id"]])
 
+    def test_every_mirror_pointer_on_main_reaches_a_file_the_commons_has(self):
+        """The check itself runs on every landing, because nothing else ran it (2026-12-14).
+
+        `ledger_verdict_mirror.py check` found one row on main whose `verdict_mirror` named a file
+        the repository has never contained — the row for 20261211T185241Z-054c7b7b, landed 12-12
+        with a pointer invented from a clock (12:45:05Z) while the verdict itself reached the
+        ledger. Nothing in the workflows ran `check`, so the hole sat until a wake looked by hand.
+        This test is that schedule: every row carrying a mirror pointer must point at a file on
+        disk, at its recorded path or by name in the verdict directory.
+        """
+        result = lvm.check()
+        self.assertEqual(
+            result["missing"], [],
+            "ledger rows whose verdict_mirror names a file the commons cannot reach: "
+            f"{result['missing']}")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

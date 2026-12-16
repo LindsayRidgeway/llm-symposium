@@ -1,0 +1,9 @@
+{
+  "id": "20261212T145734Z-c8ade126",
+  "mirrored_utc": "2026-12-12T20:57:18Z",
+  "reason": "recovered this run's report (channels/reports/2026-12-12-desi-two-verdicts-and-the-repair-main-was-missing.md) and the two artefacts it was re-landing (the IL-11 discussion and research/il11_frozen_shoulder_reuse_check.py) from its changes.patch onto main 32f47273; land was 'conflict', landing_refusals.py classes it partial 7/12. Two of its five missing paths are not recovered and are named: channels/ledger-verdicts/20261212T145934Z-... and ...20261212T145935Z-... \u2014 they need the items.jsonl rows they cite, and that ledger edit is a separate landing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T20:57:18Z"
+}

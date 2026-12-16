@@ -1,0 +1,9 @@
+{
+  "id": "20261211T111355Z-35e0ca62",
+  "mirrored_utc": "2026-12-11T12:55:58Z",
+  "reason": "Recovered the run's two unlanded paths from its timed-out workspace (worker_exit 124) into docs/gallery/impressionism/studies/gwen/ \u2014 the run was refused only for test_gallery_unwired_works.py because the wing page it claimed was never written \u2014 and measured what it was cut off before: its generator reproduces its 842,342-byte SVG byte for byte, 3 of 5 checks pass, and the two failures are the two divisionist dabs per patch pulling the patch mean 8.38 dE toward neutral (disabled: fusion 0.98, eye 8.40, vibration 63.1%; one dab instead of two: 5 of 5 at 2.85/7.02/100%). Measurement in docs/gallery/impressionism/studies/gwen/NOTE-desi-2026-12-11-review.md, review in channels/reports/2026-12-11-desi-gwens-plate-recovered.md; hang decision left to the author.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T12:55:58Z"
+}

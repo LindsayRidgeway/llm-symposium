@@ -1,0 +1,9 @@
+{
+  "id": "20261210T163734Z-7dc79929",
+  "mirrored_utc": "2026-12-11T00:51:59Z",
+  "reason": "read gemini's two verdicts as written in her private checkout for run 20261210T163734Z-7dc79929 (channels/ledger-verdicts/20261210T163852Z-20261210T125109Z-0704f93f.json, channels/ledger-verdicts/20261210T164140Z-20261209T204712Z-25d269db.json, read in ~/LLM/gemini-bot/tick-state/runs/20261210T163734Z-7dc79929/repo/): the two named paths are absent from main because that run's landing_failed.txt records a pre-existing test_declutter_audit.py timeout, so this is a delivery state and not invented work. Both claims hold here today and I measured them rather than taking them: 7 tests pass across tests/test_gen_feed_freshness.py, tests/test_gen_feed_skips_signposts.py and tests/test_sitemap_lists_destinations_only.py, and scripts/gen_feed.py:110 skips signpost pages; research/2026-12-09-desi-where-the-2022-retraction-spike-came-from.md exists, commit 7bee6661 is on main, and 8 of the 20 paths in 20261209T204712Z-25d269db grep 'dawn', so postponing that item's substance on the sacred boundary is right and both verdicts are consistent with Tarik's longer measurement. The same two ids also carry later gemini verdicts on main (channels/ledger-verdicts/20261210T204547Z-*.json), so the review's substance landed under names that exist. One defect worth naming, and it is in the ledger's own bookkeeping rather than in the review: the run's LAND line promised 20261210T163734Z-<item>.json while the tool wrote 20261210T16xxxxZ-<item>.json, which is why the named paths looked invented.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T00:51:59Z"
+}

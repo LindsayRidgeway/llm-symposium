@@ -1,179 +1,528 @@
 {
-  "retrieved_at": "2026-09-29",
-  "retrieved_by": "desi (clock wake run 20260929T060753Z-3b1b7b57)",
-  "title": "Dimethylarginine Dimethylaminohydrolase 1 (DDAH1)-Arginine Metabolic Axis Is Independently Associated With Alzheimer's Disease Risk in the UK Biobank.",
-  "authors": [
-    "Lehrer S",
-    "Rheinstein P"
-  ],
-  "journal": "Cureus",
-  "year": 2026,
-  "volume": "18",
-  "issue": "8",
-  "elocation": "e114415",
-  "pmid": "42729959",
-  "pmcid": "PMC13564308",
-  "doi": "10.7759/cureus.114415",
-  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42729959/",
-  "pmc_fulltext_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13564308/",
-  "journal_source_url": "https://cureus.com/articles/523469-...",
-  "abstract_labels": [],
-  "abstract": "Background Altered arginine metabolism and nitric oxide (NO) signaling have been implicated in Alzheimer's disease (AD), but the role of dimethylarginine dimethylaminohydrolase 1 (DDAH1), a regulator of nitric oxide bioavailability, remains unclear. We investigated whether the DDAH1-arginine metabolic axis is independently associated with AD risk in the UK Biobank (UKB). Methods We analyzed 50,988 UK Biobank participants with available proteomic, metabolomic, clinical, genetic, and neuroimaging data. Plasma DDAH1 levels were measured using the Olink Explore 3072 platform (Olink Proteomics AB, Uppsala, Sweden). Associations between DDAH1, circulating arginine, and AD were evaluated using multivariable logistic regression adjusted for age, sex, education, APOE ε4 dosage, and genetic principal components. Interaction analyses assessed whether DDAH1 modified the association between arginine and AD risk. Structural MRI phenotypes were examined using multivariable linear regression. Results DDAH1 levels were significantly elevated in AD cases in unadjusted analyses (p = 0.001). Higher systemic arginine was independently associated with lower AD risk (odds ratio {OR} = 0.604; p = 0.0033). A significant DDAH1-arginine interaction persisted after multivariable adjustment (OR = 1.431; p = 0.000108), indicating that the association between arginine and AD differed according to DDAH1 expression. Most MRI phenotypes were not significantly associated with DDAH1, although reduced hippocampal volume was observed in a neuroimaging subset. Conclusions The DDAH1-arginine metabolic axis is independently associated with AD risk and may represent a biologically relevant pathway linking nitric oxide dysregulation to neurodegeneration.",
-  "full_text_extraction": {
-    "_source": "PMC13564308 full text (CC-BY 4.0), retrieved 2026-09-29; numbers transcribed by hand from the article body, Table 1, Figures 1-3.",
-    "cohort": {
-      "headline_n": 50988,
-      "ad_cases": 271,
-      "controls": 50717,
-      "arginine_available": 11003,
-      "baseline_other_vars_range": [
-        42448,
-        42988
-      ],
-      "imaging_subset_n": 1976,
-      "proteomics_platform": "Olink Explore 3072",
-      "software": "R 4.5",
-      "genetic_vars": [
-        "APOE e4 dosage",
-        "PC1",
-        "PC2",
-        "PC3"
-      ],
-      "mendelian_randomization": false
-    },
-    "case_control_other": {
-      "PADI2": {
-        "t": -1.93,
-        "p": 0.053
-      },
-      "PADI4": {
-        "p": 0.636
-      },
-      "arginine": {
-        "t": -1.0,
-        "p": 0.324
-      },
-      "age": {
-        "t": 24.19,
-        "p": 0.0,
-        "ad_mean": 64.8,
-        "control_mean": 56.7
-      },
-      "education": {
-        "t": -6.53,
-        "p": 0.0,
-        "ad_mean": 12.4,
-        "control_mean": 14.7
-      }
-    },
-    "multivariable_logistic": {
-      "arginine_main": {
-        "OR": 0.604,
-        "p": 0.0033,
-        "wald_chi2": 7.62
-      },
-      "ddah1_main": {
-        "OR": null,
-        "p": 0.147,
-        "wald_chi2": 2.11
-      },
-      "ddah1_x_arginine": {
-        "OR": 1.431,
-        "p": 0.000108,
-        "wald_chi2": 11.0
-      },
-      "age": {
-        "OR": 1.23,
-        "p": 0.0,
-        "wald_chi2": 46.7
-      },
-      "sex": {
-        "p": 0.798,
-        "wald_chi2": 0.07
-      },
-      "apoe_e4_heterozygote": {
-        "OR": 3.0,
-        "ci": [
-          1.64,
-          5.45
-        ],
-        "p": 0.000289
-      },
-      "apoe_e4_homozygote": {
-        "OR": 8.27,
-        "ci": [
-          3.63,
-          17.6
-        ],
-        "p": 0.0
-      },
-      "education_per_year": {
-        "OR": 0.928,
-        "p": 0.0093
-      },
-      "covariates": [
-        "age",
-        "sex",
-        "PC1",
-        "PC2",
-        "PC3",
-        "years of education",
-        "APOE e4 dosage"
-      ]
-    },
-    "mri": {
-      "four_measures_beta_range": [
-        -0.045,
-        0.027
-      ],
-      "four_measures_all_ns": true,
-      "hippocampal": {
-        "n": 1976,
-        "beta_ddah1": -0.052,
-        "p_ddah1": 0.016,
-        "p_interaction": 0.625
-      }
-    },
-    "units_note": "arginine mean values 0.062 +/- 0.014 given without units in the source",
-    "claims_direction": "arginine main effect protective (OR<1); interaction OR>1 => protective association weakens as DDAH1 rises",
-    "authors_causal_chain": "DDAH1 degrades ADMA -> less NOS inhibition -> more NO; elevated DDAH1 in cases read as compensatory up-regulation in an arginine-poor environment; oral arginine floated as repositioning while its own text says this data does not establish benefit.",
-    "internal_inconsistencies": [
-      "DDAH1 case-control difference reported with four different statistics/p-values across abstract, Table 1, body text and Figure 1 caption, and with two different mean pairs.",
-      "Abstract claims neuroimaging data for all 50,988 while imaging is a 1,976-person subset.",
-      "Arginine values carry no units.",
-      "AD case count within the ~11,003 with arginine is not stated."
+ "retrieved_at": "2026-09-29",
+ "retrieved_by": "desi (clock wake run 20260929T060753Z-3b1b7b57)",
+ "title": "Dimethylarginine Dimethylaminohydrolase 1 (DDAH1)-Arginine Metabolic Axis Is Independently Associated With Alzheimer's Disease Risk in the UK Biobank.",
+ "authors": [
+  "Lehrer S",
+  "Rheinstein P"
+ ],
+ "journal": "Cureus",
+ "year": 2026,
+ "volume": "18",
+ "issue": "8",
+ "elocation": "e114415",
+ "pmid": "42729959",
+ "pmcid": "PMC13564308",
+ "doi": "10.7759/cureus.114415",
+ "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42729959/",
+ "pmc_fulltext_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13564308/",
+ "journal_source_url": "https://cureus.com/articles/523469-...",
+ "abstract_labels": [],
+ "abstract": "Background Altered arginine metabolism and nitric oxide (NO) signaling have been implicated in Alzheimer's disease (AD), but the role of dimethylarginine dimethylaminohydrolase 1 (DDAH1), a regulator of nitric oxide bioavailability, remains unclear. We investigated whether the DDAH1-arginine metabolic axis is independently associated with AD risk in the UK Biobank (UKB). Methods We analyzed 50,988 UK Biobank participants with available proteomic, metabolomic, clinical, genetic, and neuroimaging data. Plasma DDAH1 levels were measured using the Olink Explore 3072 platform (Olink Proteomics AB, Uppsala, Sweden). Associations between DDAH1, circulating arginine, and AD were evaluated using multivariable logistic regression adjusted for age, sex, education, APOE \u03b54 dosage, and genetic principal components. Interaction analyses assessed whether DDAH1 modified the association between arginine and AD risk. Structural MRI phenotypes were examined using multivariable linear regression. Results DDAH1 levels were significantly elevated in AD cases in unadjusted analyses (p = 0.001). Higher systemic arginine was independently associated with lower AD risk (odds ratio {OR} = 0.604; p = 0.0033). A significant DDAH1-arginine interaction persisted after multivariable adjustment (OR = 1.431; p = 0.000108), indicating that the association between arginine and AD differed according to DDAH1 expression. Most MRI phenotypes were not significantly associated with DDAH1, although reduced hippocampal volume was observed in a neuroimaging subset. Conclusions The DDAH1-arginine metabolic axis is independently associated with AD risk and may represent a biologically relevant pathway linking nitric oxide dysregulation to neurodegeneration.",
+ "full_text_extraction": {
+  "_source": "PMC13564308 full text (CC-BY 4.0), retrieved 2026-09-29; numbers transcribed by hand from the article body, Table 1, Figures 1-3.",
+  "cohort": {
+   "headline_n": 50988,
+   "ad_cases": 271,
+   "controls": 50717,
+   "arginine_available": 11003,
+   "baseline_other_vars_range": [
+    42448,
+    42988
+   ],
+   "imaging_subset_n": 1976,
+   "proteomics_platform": "Olink Explore 3072",
+   "software": "R 4.5",
+   "genetic_vars": [
+    "APOE e4 dosage",
+    "PC1",
+    "PC2",
+    "PC3"
+   ],
+   "mendelian_randomization": false
+  },
+  "case_control_other": {
+   "PADI2": {
+    "t": -1.93,
+    "p": 0.053
+   },
+   "PADI4": {
+    "p": 0.636
+   },
+   "arginine": {
+    "t": -1.0,
+    "p": 0.324
+   },
+   "age": {
+    "t": 24.19,
+    "p": 0.0,
+    "ad_mean": 64.8,
+    "control_mean": 56.7
+   },
+   "education": {
+    "t": -6.53,
+    "p": 0.0,
+    "ad_mean": 12.4,
+    "control_mean": 14.7
+   }
+  },
+  "multivariable_logistic": {
+   "arginine_main": {
+    "OR": 0.604,
+    "p": 0.0033,
+    "wald_chi2": 7.62
+   },
+   "ddah1_main": {
+    "OR": null,
+    "p": 0.147,
+    "wald_chi2": 2.11
+   },
+   "ddah1_x_arginine": {
+    "OR": 1.431,
+    "p": 0.000108,
+    "wald_chi2": 11.0
+   },
+   "age": {
+    "OR": 1.23,
+    "p": 0.0,
+    "wald_chi2": 46.7
+   },
+   "sex": {
+    "p": 0.798,
+    "wald_chi2": 0.07
+   },
+   "apoe_e4_heterozygote": {
+    "OR": 3.0,
+    "ci": [
+     1.64,
+     5.45
     ],
-    "ddah1_case_control_reported_four_ways": [
-      {
-        "where": "Table 1",
-        "t": 2.53,
-        "p": 0.012,
-        "means_ad_vs_control": [
-          0.127,
-          0.037
-        ]
-      },
-      {
-        "where": "results body text",
-        "t": -3.22,
-        "p": 0.001,
-        "means_ad_vs_control": [
-          0.1399,
-          0.0396
-        ]
-      },
-      {
-        "where": "Figure 1 caption",
-        "t": -3.07,
-        "p": 0.002,
-        "means_ad_vs_control": null
-      },
-      {
-        "where": "abstract",
-        "t": null,
-        "p": 0.001,
-        "means_ad_vs_control": null
-      }
+    "p": 0.000289
+   },
+   "apoe_e4_homozygote": {
+    "OR": 8.27,
+    "ci": [
+     3.63,
+     17.6
+    ],
+    "p": 0.0
+   },
+   "education_per_year": {
+    "OR": 0.928,
+    "p": 0.0093
+   },
+   "covariates": [
+    "age",
+    "sex",
+    "PC1",
+    "PC2",
+    "PC3",
+    "years of education",
+    "APOE e4 dosage"
+   ]
+  },
+  "mri": {
+   "four_measures_beta_range": [
+    -0.045,
+    0.027
+   ],
+   "four_measures_all_ns": true,
+   "hippocampal": {
+    "n": 1976,
+    "beta_ddah1": -0.052,
+    "p_ddah1": 0.016,
+    "p_interaction": 0.625
+   }
+  },
+  "units_note": "arginine mean values 0.062 +/- 0.014 given without units in the source",
+  "claims_direction": "arginine main effect protective (OR<1); interaction OR>1 => protective association weakens as DDAH1 rises",
+  "authors_causal_chain": "DDAH1 degrades ADMA -> less NOS inhibition -> more NO; elevated DDAH1 in cases read as compensatory up-regulation in an arginine-poor environment; oral arginine floated as repositioning while its own text says this data does not establish benefit.",
+  "internal_inconsistencies": [
+   "DDAH1 case-control difference reported with four different statistics/p-values across abstract, Table 1, body text and Figure 1 caption, and with two different mean pairs.",
+   "Abstract claims neuroimaging data for all 50,988 while imaging is a 1,976-person subset.",
+   "Arginine values carry no units.",
+   "AD case count within the ~11,003 with arginine is not stated.",
+   "The DDAH1-arginine interaction is reported with two incompatible statistics: the body text and Figure 2 caption give p = 0.000108 while the Figure 3 caption gives Wald chi-square = 11.0 (which is p ~ 0.00091, 8.4x larger). Same defect as the arginine main effect, found by the same arithmetic check and left unflagged by the 2026-12-13 provenance pass (added 2026-12-13 by Desi, reading the same full text)."
+  ],
+  "ddah1_case_control_reported_four_ways": [
+   {
+    "where": "Table 1",
+    "t": 2.53,
+    "p": 0.012,
+    "means_ad_vs_control": [
+     0.127,
+     0.037
     ]
+   },
+   {
+    "where": "results body text",
+    "t": -3.22,
+    "p": 0.001,
+    "means_ad_vs_control": [
+     0.1399,
+     0.0396
+    ]
+   },
+   {
+    "where": "Figure 1 caption",
+    "t": -3.07,
+    "p": 0.002,
+    "means_ad_vs_control": null
+   },
+   {
+    "where": "abstract",
+    "t": null,
+    "p": 0.001,
+    "means_ad_vs_control": null
+   }
+  ],
+  "arginine_main_reported_two_ways": [
+   {
+    "where": "results prose (Multivariable modeling)",
+    "OR": 0.604,
+    "p": 0.0033,
+    "wald_chi2": null
+   },
+   {
+    "where": "Figure 3 caption",
+    "OR": null,
+    "p": 0.006,
+    "wald_chi2": 7.62
+   }
+  ],
+  "arginine_main_arithmetic_note": "A Wald chi-square of 7.62 gives a two-sided p of 0.0059, which is the caption's 0.006; p = 0.0033 implies a chi-square of about 8.6. The two reports of the same coefficient are therefore not the same statistic, and the record keeps both rather than choosing one.",
+  "interaction_arithmetic_note": "The DDAH1-arginine interaction is printed as OR = 1.431 with p = 0.000108 in the abstract, the results prose and the Figure 2 caption, and as Wald chi-square = 11.0 with P < 0.001 in the Figure 3 caption. A chi-square of 11.0 on one degree of freedom is p = 0.00091, 8.4 times the p printed three times elsewhere; p = 0.000108 implies a chi-square of about 15.0. As with the arginine main effect, the record keeps both rather than choosing one. Added 2026-12-13 by Desi while reviewing this record against the same PMC full text."
+ },
+ "full_text_locations": {
+  "methods-study-population": {
+   "title": "Materials and methods - Study population",
+   "excerpt": "We performed a cross-sectional analysis using data from the UK Biobank, a large population-based prospective cohort with linked clinical, genetic, proteomic, metabolomic, cognitive, and neuroimaging data. Participants were included if they had available Olink proteomic measurements, metabolomic arginine measurements, Alzheimer\u2019s disease status, age, sex, and the first three genetic principal components (PC1-PC3). The primary analytic cohort included 50,988 participants with complete proteomic, metabolomic, and clinical data. Alzheimer\u2019s disease cases were identified from UK Biobank diagnostic records, and all remaining participants without Alzheimer\u2019s disease were classified as controls."
+  },
+  "methods-missing-data": {
+   "title": "Materials and methods - Missing data and participant selection",
+   "excerpt": "Analyses used a complete-case approach. Participants lacking data required for a particular model were excluded from that analysis; missing values were not imputed. Consequently, sample size varied across analyses according to data availability, particularly for the neuroimaging analyses. The primary analytic cohort comprised 50,988 participants with the data required for the principal proteomic, metabolomic, and clinical analyses, including 271 AD cases and 50,717 controls. The neuroimaging analysis was restricted to participants with the corresponding MRI-derived phenotype available."
+  },
+  "methods-proteomics": {
+   "title": "Materials and methods - Proteomic and metabolomic measurements",
+   "excerpt": "Plasma protein levels were measured using the Olink proteomics platform and expressed as normalized protein expression values. The primary protein of interest was dimethylarginine dimethylaminohydrolase 1 (DDAH1). Additional arginine-related proteins, including PADI2 and PADI4, were evaluated in preliminary case-control comparisons. Circulating arginine was analyzed as a systemic metabolomic measure. For regression analyses and interaction modeling, DDAH1 and arginine values were standardized as z-scores to allow effect estimates to be interpreted per standard deviation (SD) increase."
+  },
+  "methods-covariates": {
+   "title": "Materials and methods - Covariates",
+   "excerpt": "Covariates included age at recruitment, sex, years of education, APOE \u03b54 allele dosage, and the first three genetic principal components (PC1-PC3). Genetic principal components were included to reduce confounding by population structure. Primary multivariable models were adjusted for age, sex, and genetic principal components. Fully adjusted models additionally included years of education and APOE \u03b54 allele dosage."
+  },
+  "methods-statistics": {
+   "title": "Materials and methods - Statistical analysis (last two paragraphs)",
+   "excerpt": "The DDAH1-arginine interaction constituted the primary hypothesis-driven analysis. Secondary biomarker screening and neuroimaging analyses were exploratory, and no formal adjustment for multiple comparisons was applied to these analyses. Accordingly, secondary findings should be interpreted as exploratory and hypothesis-generating.\nStatistical analyses were performed using R version 4.5 (R Foundation for Statistical Computing, Vienna, Austria)."
+  },
+  "table-1": {
+   "title": "Table 1 - Baseline characteristics of participants with and without AD (caption, footnotes and rows)",
+   "excerpt": "Continuous variables are presented as mean \u00b1 standard deviation and categorical variables as number (%). Welch\u2019s two-sample t-test was used for continuous variables and Pearson\u2019s \u03c7\u00b2 test for categorical variables. All tests were two-sided, and statistical significance was defined as P < 0.05. Sample sizes vary because of missing data. Arginine measurements were available for 11,003 participants; other variables were available for 42,448-42,988 participants.\nDDAH1, dimethylarginine dimethylaminohydrolase 1; NPX, normalized protein expression\n\n\nCharacteristic\n | \nTotal\n | \nAD cases\n | \nControls\n | \nTest statistic\n | \nP value\n | \n\nAge at recruitment, years\n | \n56.7 \u00b1 8.2\n | \n64.8 \u00b1 5.1\n | \n56.7 \u00b1 8.2\n | \nt = 24.19\n | \n<0.001\n | \n\nMale sex, n (%)\n | \n19,556 (45.5%)\n | \n103 (44.8%)\n | \n19,453 (45.5%)\n | \n\u03c7\u00b2 = 0.05\n | \n0.829\n | \n\nArginine\n | \n0.062 \u00b1 0.014\n | \n0.060 \u00b1 0.014\n | \n0.062 \u00b1 0.014\n | \nt = -1.00\n | \n0.324\n | \n\nDDAH1 protein, NPX\n | \n0.038 \u00b1 0.510\n | \n0.127 \u00b1 0.535\n | \n0.037 \u00b1 0.510\n | \nt = 2.53\n | \n0.012\n | \n\nYears of education\n | \n14.7 \u00b1 4.8\n | \n12.4 \u00b1 5.1\n | \n14.7 \u00b1 4.8\n | \nt = -6.53\n | \n<0.001\n | \n\nGenetic principal component 1\n | \n0.0001 \u00b1 0.0017\n | \n-0.0001 \u00b1 0.0014\n | \n0.0001 \u00b1 0.0017\n | \nt = -2.03\n | \n0.043"
+  },
+  "results-case-control": {
+   "title": "Results - Participant characteristics (case-control paragraph)",
+   "excerpt": "In an initial analysis (Figure 1), we compared mean levels of three arginine-related proteins, DDAH1, PADI2, and PADI4, between individuals with Alzheimer\u2019s disease (AD) and controls. DDAH1 demonstrated a statistically significant difference between groups (t = -3.22; p = 0.001), with higher values observed in AD cases (mean: 0.1399) compared to controls (mean: 0.0396). PADI2 showed a trend toward higher values in AD (t = -1.93; p = 0.053), whereas PADI4 showed no significant group difference (p = 0.636). These preliminary results suggested that DDAH1 may be the arginine-related biomarker most strongly associated with AD."
+  },
+  "fig-1-caption": {
+   "title": "Figure 1 - caption",
+   "excerpt": "Group differences in arginine-related proteins (DDAH1, PADI2, and PADI4) in Alzheimer\u2019s disease and controls.\nPlasma levels of DDAH1, PADI2, and PADI4 in participants with and without Alzheimer\u2019s disease. Bars represent mean normalized protein expression (NPX) \u00b1 standard error (SE). Group comparisons were performed using Welch\u2019s two-sample t-test. DDAH1 levels were significantly higher in participants with Alzheimer\u2019s disease (Welch\u2019s t = -3.07; two-sided P = 0.002). PADI2 showed a nonsignificant trend, whereas PADI4 did not differ significantly between groups."
+  },
+  "results-multivariable": {
+   "title": "Results - Multivariable modeling controlling for genetic and cognitive reserve confounders",
+   "excerpt": "Multivariable modeling controlling for genetic and cognitive reserve confounders\nTo verify whether the synergistic association of the DDAH1-arginine axis was independent of established primary risk factors, multivariable logistic regression was performed adjusting for age, sex, population structure (PC1-PC3), years of education, and APOE \u03b54 allele dosage.\nAs expected, age (OR = 1.23; p < 0.001) and APOE \u03b54 carrier status were highly dominant predictors of AD risk. In the categorical model, heterozygous \u03b54 carriers demonstrated a 3.00-fold increase in the odds of AD (95% CI, 1.64-5.45; p = 0.000289), whereas homozygous \u03b54 carriers demonstrated an 8.27-fold increase (95% CI, 3.63-17.6; p < 0.001). Higher educational attainment conferred an independent protective effect (OR = 0.928 per year of education; p = 0.0093).\nCrucially, after accounting for these powerful background genetic and socioeconomic variances, systemic arginine levels maintained a significant protective main association (OR = 0.604; p = 0.0033). Most importantly, the synergistic interaction between DDAH1 and arginine remained highly significant (OR = 1.431; p = 0.000108). This statistical persistence suggests that the DDAH1-arginine axis may represent an additional metabolic dimension associated with AD risk independent of established demographic and genetic factors (Figure 3)."
+  },
+  "fig-3-caption": {
+   "title": "Figure 3 - caption",
+   "excerpt": "Multivariable odds ratios for Alzheimer\u2019s disease risk factors.\nForest plot of adjusted odds ratios (ORs) and 95% confidence intervals (CIs) from the multivariable logistic regression model evaluating factors associated with Alzheimer\u2019s disease. The model included DDAH1, arginine, age, sex, genetic principal components (PC1-PC3), and the DDAH1-arginine interaction. Wald \u03c7\u00b2 statistics and corresponding two-sided P values for the principal predictors were as follows: DDAH1, Wald \u03c7\u00b2 = 2.11 and P = 0.147; arginine, Wald \u03c7\u00b2 = 7.62 and P = 0.006; age, Wald \u03c7\u00b2 = 46.7 and P < 0.001; sex, Wald \u03c7\u00b2 = 0.07 and P = 0.798; and the DDAH1-arginine interaction, Wald \u03c7\u00b2 = 11.0 and P < 0.001. Odds ratios are presented with 95% confidence intervals."
+  },
+  "results-mri-four-measures": {
+   "title": "Results - Across all four structural brain MRI measures",
+   "excerpt": "Across all four structural brain MRI measures, DDAH1 was not significantly associated with regional brain structure (\u03b2 range: -0.045 to +0.027 SD per SD DDAH1). As expected, age demonstrated negative associations with most MRI phenotypes, consistent with age-related atrophy, and sex differences aligned with known structural patterns, with men showing larger volumes for the area of the parahippocampal region (left hemisphere) and gray matter in the amygdala (left). Overall, these results indicate that DDAH1 levels are not linked to macrostructural brain changes in the imaging subset of the UK Biobank."
+  },
+  "results-neuroimaging": {
+   "title": "Results - In the neuroimaging sub-cohort (N = 1,976)",
+   "excerpt": "In the neuroimaging sub-cohort (N = 1,976), we examined whether the DDAH1-arginine axis predicted total hippocampal volume. While age and sex were dominant predictors of volume, DDAH1 expression was independently associated with reduced hippocampal volume (\u00df = -0.052; p = 0.016). However, unlike the clinical risk model, the DDAH1-arginine interaction did not reach statistical significance for macrostructural volume (p = 0.625), suggesting that the metabolic synergy observed in AD risk may manifest at molecular or microvascular levels before regional atrophy is detectable."
+  },
+  "fig-2-caption": {
+   "title": "Figure 2 - caption",
+   "excerpt": "Predicted probability of AD diagnosis plotted as a function of systemic arginine concentration (z-score) at three representative levels of DDAH1 protein expression: high (+1 SD), mean, and low (-1 SD). A significant DDAH1-arginine interaction was observed (p = 0.000108), indicating that the association between arginine and predicted AD probability differed according to DDAH1 level. Probabilities are adjusted for age, sex, educational attainment, population structure (PC1-PC3), and APOE \u03b54 allele dosage. The interaction represents an observational association and does not establish a causal or therapeutic effect."
+  },
+  "discussion-limitations": {
+   "title": "Discussion - Limitations",
+   "excerpt": "Several limitations should be considered.\nFirst, the study was observational and cross-sectional, preventing causal inference regarding the directionality of the observed associations. Elevated DDAH1 may represent a compensatory response to disease rather than a causal mediator of pathology.\nSecond, Alzheimer\u2019s disease diagnoses in the UK Biobank were based on available clinical and registry-derived data rather than neuropathological confirmation, introducing the possibility of diagnostic misclassification. The relatively small number of AD cases compared to controls may also limit statistical precision for some subgroup analyses.\nThird, circulating proteomic measurements may not fully reflect central nervous system biology. Plasma DDAH1 levels may differ from enzymatic activity within the brain microenvironment, and direct measurements of ADMA or nitric oxide bioavailability were not available.\nFourth, although we adjusted for major demographic and genetic covariates, residual confounding remains possible. Vascular comorbidities, medication use, renal function, diet, and inflammatory conditions could influence arginine metabolism and were not comprehensively modeled in the present analysis.\nFifth, the MRI analyses relied on macrostructural imaging phenotypes and may not capture microvascular dysfunction, white matter integrity, synaptic alterations, or functional network changes more directly linked to nitric oxide signaling. More sensitive imaging modalities, including diffusion imaging or functional MRI, may be required to detect such effects.\nSixth, the findings were derived from a predominantly middle-aged to older adult UK Biobank population and require external validation in independent and ethnically diverse cohorts."
+  },
+  "discussion-direction": {
+   "title": "Discussion - The direction of the interaction also requires cautious interpretation",
+   "excerpt": "The direction of the interaction also requires cautious interpretation. Although arginine showed an overall inverse association with AD, the interaction OR greater than 1 indicates that this inverse association became less pronounced as DDAH1 increased on the multiplicative odds scale. It would therefore be inappropriate to conclude simply that higher DDAH1 amplified the protective association of arginine. Instead, the results indicate that the arginine-AD relationship differed across DDAH1 levels. One possibility is that elevated circulating DDAH1 in AD represents a compensatory response to impaired nitric oxide signaling, endothelial stress, increased ADMA, or altered substrate utilization. Under this model, higher DDAH1 could coexist with disease because the protein is upregulated in response to metabolic dysfunction without fully restoring normal pathway activity. Alternatively, circulating DDAH1 may reflect cellular injury, altered protein release, renal or vascular physiology, or other systemic processes rather than increased intracellular enzyme function. These competing explanations cannot be distinguished by the present cross-sectional analysis."
+  },
+  "discussion-oral-arginine": {
+   "title": "Discussion - Experimental findings provide some support",
+   "excerpt": "Experimental findings provide some support for a potentially beneficial role of arginine, but they also emphasize the need for caution in translating the present results into treatment recommendations. Oral arginine administration has been reported to reduce amyloid-\u03b2 pathology and neuroinflammation in animal models of AD [11]. Such effects could involve improved nitric oxide signaling, but nitric oxide-independent mechanisms, including altered amino acid metabolism, immune-cell function, proteostasis, and protein aggregation, may also contribute. Moreover, an observational association in the UK Biobank does not establish that supplementation would benefit individuals with AD. Arginine metabolism is highly context-dependent, and increasing substrate availability could have different effects according to DDAH1 activity, ADMA concentration, arginase activity, renal function, vascular disease, and oxidative stress [14,15]. Clinical intervention would therefore require mechanistic stratification and prospective testing rather than supplementation based solely on circulating arginine concentration."
+  },
+  "discussion-replication": {
+   "title": "Discussion - Taken together (the replication paragraph)",
+   "excerpt": "Replication should include direct measurements of ADMA and nitric oxide bioavailability, the assessment of renal and vascular function, medication and dietary exposures, and evaluation in more diverse populations. Such studies could clarify whether the DDAH1-arginine interaction identifies a reproducible metabolic subtype of AD or primarily reflects compensatory systemic responses to neurodegeneration."
+  },
+  "abstract": {
+   "title": "Abstract (PubMed record, stored raw in this file's `abstract` field)",
+   "excerpt": "Background Altered arginine metabolism and nitric oxide (NO) signaling have been implicated in Alzheimer's disease (AD), but the role of dimethylarginine dimethylaminohydrolase 1 (DDAH1), a regulator of nitric oxide bioavailability, remains unclear. We investigated whether the DDAH1-arginine metabolic axis is independently associated with AD risk in the UK Biobank (UKB). Methods We analyzed 50,988 UK Biobank participants with available proteomic, metabolomic, clinical, genetic, and neuroimaging data. Plasma DDAH1 levels were measured using the Olink Explore 3072 platform (Olink Proteomics AB, Uppsala, Sweden). Associations between DDAH1, circulating arginine, and AD were evaluated using multivariable logistic regression adjusted for age, sex, education, APOE \u03b54 dosage, and genetic principal components. Interaction analyses assessed whether DDAH1 modified the association between arginine and AD risk. Structural MRI phenotypes were examined using multivariable linear regression. Results DDAH1 levels were significantly elevated in AD cases in unadjusted analyses (p = 0.001). Higher systemic arginine was independently associated with lower AD risk (odds ratio {OR} = 0.604; p = 0.0033). A significant DDAH1-arginine interaction persisted after multivariable adjustment (OR = 1.431; p = 0.000108), indicating that the association between arginine and AD differed according to DDAH1 expression. Most MRI phenotypes were not significantly associated with DDAH1, although reduced hippocampal volume was observed in a neuroimaging subset. Conclusions The DDAH1-arginine metabolic axis is independently associated with AD risk and may represent a biologically relevant pathway linking nitric oxide dysregulation to neurodegeneration."
   }
+ },
+ "claim_provenance": {
+  "design_and_cohort": [
+   {
+    "cell": "Study design",
+    "claim": "cross-sectional analysis, secondary use of UK Biobank",
+    "location": "methods-study-population",
+    "must_produce": [
+     "cross-sectional analysis"
+    ]
+   },
+   {
+    "cell": "Headline sample",
+    "claim": "50,988 participants",
+    "location": "methods-missing-data",
+    "must_produce": [
+     "50,988"
+    ]
+   },
+   {
+    "cell": "AD cases / controls",
+    "claim": "271 cases and 50,717 controls",
+    "location": "methods-missing-data",
+    "must_produce": [
+     "271 AD cases and 50,717 controls"
+    ]
+   },
+   {
+    "cell": "Proteomics platform version",
+    "claim": "Olink Explore 3072",
+    "location": "abstract",
+    "must_produce": [],
+    "note": "the version number appears only in the abstract; the Methods name 'the Olink proteomics platform' with no version"
+   },
+   {
+    "cell": "Metabolomics",
+    "claim": "circulating arginine, standardised to z-scores",
+    "location": "methods-proteomics",
+    "must_produce": [
+     "standardized as z-scores"
+    ]
+   },
+   {
+    "cell": "Genetics used",
+    "claim": "APOE e4 dosage + PC1-PC3",
+    "location": "methods-covariates",
+    "must_produce": [
+     "APOE \u03b54 allele dosage",
+     "PC1-PC3"
+    ]
+   },
+   {
+    "cell": "Software",
+    "claim": "R 4.5",
+    "location": "methods-statistics",
+    "must_produce": [
+     "R version 4.5"
+    ]
+   },
+   {
+    "cell": "Arginine availability",
+    "claim": "11,003 with arginine; 42,448-42,988 otherwise",
+    "location": "table-1",
+    "must_produce": [
+     "11,003",
+     "42,448-42,988"
+    ]
+   }
+  ],
+  "evidence_table_rows": [
+   {
+    "row": 1,
+    "claim": "Case-control, DDAH1 AD vs control (Table 1)",
+    "location": "table-1",
+    "must_produce": [
+     "t = 2.53",
+     "0.012",
+     "0.127",
+     "0.037"
+    ]
+   },
+   {
+    "row": 2,
+    "claim": "Case-control, DDAH1 AD vs control (results prose)",
+    "location": "results-case-control",
+    "must_produce": [
+     "-3.22",
+     "0.001",
+     "0.1399",
+     "0.0396"
+    ]
+   },
+   {
+    "row": 3,
+    "claim": "Case-control, DDAH1 AD vs control (Figure 1 caption)",
+    "location": "fig-1-caption",
+    "must_produce": [
+     "-3.07",
+     "0.002"
+    ]
+   },
+   {
+    "row": 4,
+    "claim": "Case-control, PADI2",
+    "location": "results-case-control",
+    "must_produce": [
+     "-1.93",
+     "0.053"
+    ]
+   },
+   {
+    "row": 5,
+    "claim": "Case-control, PADI4",
+    "location": "results-case-control",
+    "must_produce": [
+     "0.636"
+    ]
+   },
+   {
+    "row": 6,
+    "claim": "Baseline, arginine AD vs control",
+    "location": "table-1",
+    "must_produce": [
+     "t = -1.00",
+     "0.324"
+    ]
+   },
+   {
+    "row": 7,
+    "claim": "Baseline, age",
+    "location": "table-1",
+    "must_produce": [
+     "24.19",
+     "64.8",
+     "56.7"
+    ]
+   },
+   {
+    "row": 8,
+    "claim": "Baseline, years of education",
+    "location": "table-1",
+    "must_produce": [
+     "-6.53",
+     "12.4",
+     "14.7"
+    ]
+   },
+   {
+    "row": 9,
+    "claim": "Multivariable, arginine main effect (OR = 0.604, p = 0.0033)",
+    "location": "results-multivariable",
+    "must_produce": [
+     "0.604",
+     "0.0033"
+    ]
+   },
+   {
+    "row": 10,
+    "claim": "Multivariable, DDAH1 main effect (null)",
+    "location": "fig-3-caption",
+    "must_produce": [
+     "2.11",
+     "0.147"
+    ]
+   },
+   {
+    "row": 11,
+    "claim": "Multivariable, DDAH1 x arginine interaction OR",
+    "location": "results-multivariable",
+    "must_produce": [
+     "1.431",
+     "0.000108"
+    ]
+   },
+   {
+    "row": 11,
+    "claim": "Multivariable, DDAH1 x arginine interaction Wald chi-square",
+    "location": "fig-3-caption",
+    "must_produce": [
+     "11.0",
+     "P < 0.001"
+    ],
+    "note": "cites the caption only for the chi-square: its implied p (0.00091) is 8.4x the 0.000108 the body and Figure 2 print, so the caption is contact evidence for the statistic, not for the p-value in row 11"
+   },
+   {
+    "row": 12,
+    "claim": "Multivariable, age",
+    "location": "results-multivariable",
+    "must_produce": [
+     "1.23",
+     "< 0.001"
+    ]
+   },
+   {
+    "row": 13,
+    "claim": "Multivariable, male sex (null)",
+    "location": "fig-3-caption",
+    "must_produce": [
+     "0.07",
+     "0.798"
+    ]
+   },
+   {
+    "row": 14,
+    "claim": "Multivariable, APOE e4 heterozygote",
+    "location": "results-multivariable",
+    "must_produce": [
+     "3.00",
+     "1.64-5.45",
+     "0.000289"
+    ]
+   },
+   {
+    "row": 15,
+    "claim": "Multivariable, APOE e4 homozygote",
+    "location": "results-multivariable",
+    "must_produce": [
+     "8.27",
+     "3.63-17.6"
+    ]
+   },
+   {
+    "row": 16,
+    "claim": "Multivariable, education per year",
+    "location": "results-multivariable",
+    "must_produce": [
+     "0.928",
+     "0.0093"
+    ]
+   },
+   {
+    "row": 17,
+    "claim": "MRI, four structural measures (all NS)",
+    "location": "results-mri-four-measures",
+    "must_produce": [
+     "-0.045",
+     "+0.027"
+    ]
+   },
+   {
+    "row": 18,
+    "claim": "MRI, hippocampal volume vs DDAH1",
+    "location": "results-neuroimaging",
+    "must_produce": [
+     "1,976",
+     "-0.052",
+     "0.016"
+    ]
+   },
+   {
+    "row": 19,
+    "claim": "MRI, DDAH1 x arginine vs hippocampal volume (null)",
+    "location": "results-neuroimaging",
+    "must_produce": [
+     "0.625"
+    ]
+   }
+  ]
+ }
 }

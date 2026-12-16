@@ -1,0 +1,48 @@
+[
+ {"category": "null control", "symbol": "XQZWKJ", "control": true},
+ {"category": "null control", "symbol": "zorbulane", "control": true},
+ {"category": "null control", "symbol": "flennec tide", "control": true},
+
+ {"category": "neuroinflammation / innate immune", "symbol": "IL1B", "names": ["interleukin-1 beta", "interleukin 1 beta"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "IL6", "names": ["interleukin-6", "interleukin 6"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "TNF", "names": ["tumor necrosis factor"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "TLR4", "names": ["toll-like receptor 4"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "NLRP3", "names": ["NLR family pyrin domain containing 3"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "C3", "names": ["complement component 3"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "C5", "names": ["complement component 5"]},
+ {"category": "neuroinflammation / innate immune", "symbol": "C5AR1", "names": ["C5a receptor", "complement C5a receptor"]},
+
+ {"category": "microglia / glial signalling", "symbol": "P2RX7", "names": ["P2X7 receptor", "purinergic receptor P2X 7"]},
+ {"category": "microglia / glial signalling", "symbol": "P2RY12", "names": ["P2Y12 receptor"]},
+ {"category": "microglia / glial signalling", "symbol": "CX3CR1", "names": ["CX3C chemokine receptor 1", "fractalkine receptor"]},
+ {"category": "microglia / glial signalling", "symbol": "CSF1R", "names": ["colony stimulating factor 1 receptor"]},
+ {"category": "microglia / glial signalling", "symbol": "GFAP", "names": ["glial fibrillary acidic protein"]},
+
+ {"category": "neurotrophin axis", "symbol": "NGF", "names": ["nerve growth factor"]},
+ {"category": "neurotrophin axis", "symbol": "NGFR", "names": ["p75 neurotrophin receptor", "p75NTR"]},
+ {"category": "neurotrophin axis", "symbol": "NTRK1", "names": ["TrkA", "tropomyosin receptor kinase A"]},
+ {"category": "neurotrophin axis", "symbol": "SORT1", "names": ["sortilin"]},
+
+ {"category": "central sensitisation / glutamate", "symbol": "GRIN2B", "names": ["NMDA receptor subunit 2B", "GluN2B"]},
+ {"category": "central sensitisation / glutamate", "symbol": "SLC1A2", "names": ["EAAT2", "excitatory amino acid transporter 2"]},
+ {"category": "central sensitisation / glutamate", "symbol": "SLC1A3", "names": ["EAAT1", "excitatory amino acid transporter 1"]},
+ {"category": "central sensitisation / glutamate", "symbol": "CAMK2A", "names": ["calcium/calmodulin dependent protein kinase II alpha", "CaMKII"]},
+
+ {"category": "sympathetic / adrenergic", "symbol": "ADRB2", "names": ["beta-2 adrenergic receptor"]},
+ {"category": "sympathetic / adrenergic", "symbol": "ADRA1A", "names": ["alpha-1A adrenergic receptor"]},
+ {"category": "sympathetic / adrenergic", "symbol": "COMT", "names": ["catechol-O-methyltransferase"]},
+
+ {"category": "oxidative and nitrosative stress", "symbol": "NOS1", "names": ["neuronal nitric oxide synthase"]},
+ {"category": "oxidative and nitrosative stress", "symbol": "HMOX1", "names": ["heme oxygenase 1", "heme oxygenase-1"]},
+ {"category": "oxidative and nitrosative stress", "symbol": "NQO1", "names": ["NAD(P)H quinone dehydrogenase 1", "quinone oxidoreductase 1"]},
+
+ {"category": "bone turnover (CRPS regional osteoporosis)", "symbol": "TNFSF11", "names": ["RANKL", "receptor activator of nuclear factor kappa-B ligand"]},
+ {"category": "bone turnover (CRPS regional osteoporosis)", "symbol": "TNFRSF11B", "names": ["osteoprotegerin"]},
+
+ {"category": "mitochondrial biogenesis", "symbol": "PPARGC1A", "names": ["PGC-1 alpha", "peroxisome proliferator-activated receptor gamma coactivator 1-alpha"]},
+
+ {"category": "nociceptor ion channels", "symbol": "SCN9A", "names": ["Nav1.7", "sodium voltage-gated channel alpha subunit 9"]},
+ {"category": "nociceptor ion channels", "symbol": "TRPV1", "names": ["transient receptor potential vanilloid 1"]},
+ {"category": "nociceptor ion channels", "symbol": "ASIC3", "names": ["acid sensing ion channel subunit 3", "ACCN3"]},
+ {"category": "nociceptor ion channels", "symbol": "PIEZO2", "names": ["piezo type mechanosensitive ion channel component 2"]}
+]

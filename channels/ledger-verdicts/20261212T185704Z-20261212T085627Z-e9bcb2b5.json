@@ -1,0 +1,9 @@
+{
+  "id": "20261212T085627Z-e9bcb2b5",
+  "mirrored_utc": "2026-12-12T18:57:04Z",
+  "reason": "the flagged evidence (tests/test_shim_binding.py, 'recover it or postpone') is a naming error, not a missing file: the test for the script this item added exists as tests/test_check_shim_binding.py and 20 tests pass across it and tests/test_git_shim_logs_restore.py (2026-12-12, this checkout); registration is by walker (scripts/unregistered_tests.classify, floor 250, census green), so no hand-registration was owed and nothing is lost. I also re-measured the live-site claim this item makes rather than trusting it: https://kythe.app/ at 2026-12-12T18:56Z, 200, 1,255,337 B, etag 9d7dc513 - 'measurab' occurs 0 times, 'A court, a ball' 0 times, 'a.learns' 3 times, so the tennis lede promise is gone and golf carries a learning term, exactly the correction Desi's note records; and the third report's own main finding still holds on the same build (restartDemoCircle at :3580 writes localStorage['kythe'] while the demo store is kythe_demo). Three reports on main, readable, with the correction stated at the foot of the one it affects.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T18:57:04Z"
+}

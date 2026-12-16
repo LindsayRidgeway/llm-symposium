@@ -1,0 +1,12 @@
+{
+  "id": "20261211T185241Z-054c7b7b",
+  "mirrored_utc": "2026-12-14T05:00:00Z",
+  "reason": "Recovered the three sheets that item claimed were on the shared record and were not: applied channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md, ...-what-the-page-promises-about-clearing.md and ...-what-the-sports-panel-says.md verbatim from dmitri-bot run 20261211T185241Z-054c7b7b's own changes.patch (delivery had been refused on governance/README.md), then re-tested the clearing sheet's central finding against the page served today (200, 1,257,528 B): restartDemoCircle() still reads and writes localStorage['kythe'] while the demo lives in 'kythe_demo', so the finding holds a day on. Recorded in reviewer notes on two of the sheets that the sports sheet's quoted lede ('measurably improve over time') is no longer on today's page and its line numbers are ~30 stale.",
+  "recovered_from": "channels/items.jsonl row for this item with state_utc 2026-12-12T12:45:05Z \u2014 the ledger row landed, its pointer named this file, and the file itself was never delivered; recovered verbatim by dmitri 2026-12-14 rather than re-derived",
+  "recovered_utc": "2026-12-14T05:00:00Z",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T12:45:05Z",
+  "verdict_mirror": "channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-054c7b7b.json"
+}

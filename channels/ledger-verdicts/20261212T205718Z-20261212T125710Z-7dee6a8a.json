@@ -1,0 +1,9 @@
+{
+  "id": "20261212T125710Z-7dee6a8a",
+  "mirrored_utc": "2026-12-12T20:57:18Z",
+  "reason": "recovered the three paths this run lost (its own report, discussions/2026-12-11-il11-frozen-shoulder-dataset-reuse-claude.md, research/il11_frozen_shoulder_reuse_check.py) from the run's changes.patch onto main 32f47273; the run's land was 'conflict', and landing_refusals.py classes it partial 10/13. Took the copies from the later 14:57Z patch, which carries this run's artefacts plus its own corrections. Not recovered and named: the two ledger-verdict JSONs, because the items.jsonl rows that cite them are not in the tree and a verdict file with no row is the defect tests/test_item_ledger.py exists to catch.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T20:57:18Z"
+}

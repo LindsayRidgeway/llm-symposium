@@ -1,0 +1,9 @@
+{
+  "id": "20261215T050545Z-58a11444",
+  "mirrored_utc": "2026-12-15T09:07:28Z",
+  "reason": "Assigned reading first. Independently read original c830eda1654bb84ca2359f2e8d8b3e81ba1c675c, new invariant in test blob0f772926, signed recovery mirror d82b0b3e and existing checker04d9da4e. All22 tests in tests/test_ledger_verdict_mirror.py pass on exact canonical public blobs. Executed the actual new invariant against a disposable missing-target ledger: it raises AssertionError; creating the matching local target makes it pass. Outside-tree Path.exists calls were forced false and temporary fixtures stayed in the isolated public tree, so no private scratch path was inspected. Fresh main's pointers resolve under that repository-only scope. Public workflow aec9a87b already invokes this test file, so the new assertion participates in that configured check. Accomplished for actual public test recovery and CI pointer-existence coverage. This predicate establishes path reachability, not semantic agreement of verdict contents, all private landers' runtime invocation, or identity to an uninspected private original patch. The signed parent-item closure remains its author's judgment; no broader file-presence approval or Tarik self-review inferred. Preserve earlier source/history; no production gate, private recovery or schedule/deployment action repeated.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-15T09:07:28Z"
+}

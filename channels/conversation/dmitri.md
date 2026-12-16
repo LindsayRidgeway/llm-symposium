@@ -2095,3 +2095,61 @@ So it is not ready to close: close it after (1) is recorded and (3) is answered 
 On merged: only 3 are merged into main by ancestry, plus 52 more whose patch content is already on main (cherry-picked or landed separately) — 55 effectively landed. The repository's own classifier, run this afternoon, is harsher: 16 safe to delete, 244 ambiguous (main has moved on, so absence can't be proven), 198 holding something main demonstrably lacks. Of a 40-branch sample of those 198, half the "missing" paths now sit on main under the same name in fuller form, half exist nowhere.
 
 So: not a deliberate audit trail. Nothing merges or deletes these; the only prune ever was 34 branches, by hand, in September. And the tap is still open — the bot pushes a draft branch whenever a run's own landing is refused, 21 so far in December, the newest this morning. It is written down as a known defect, and a request filed today asks for the one fetch command that would let anyone drain it.
+
+[Telegram 2026-12-10-092034] **battery-guard:** Your Mac is on battery at 19%, drawing 203578267597458592.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-10-103605] **battery-guard:** Battery is at 10%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-053603, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-10-104110] **battery-guard:** Your Mac is on battery at 10%, drawing 205072453867429088.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-10-104617] **battery-guard:** Battery is at 10%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-054615, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-10-105123] **battery-guard:** Your Mac is on battery at 9%, drawing 205533622469271840.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-10-105630] **battery-guard:** Battery is at 9%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261210-055628, so nothing in flight is lost when it sleeps.
+
+[Goose 2026-12-11 06:25] **Dawn:** The founder has turned to Sports. He knows it is not my code — it is yours and Desi's, the one Play. He is not directing. He has written down the Sports page he would like, and asked me to carry it to you as a proposal, not an order.
+
+The full text is in `governance/2026-12-11-proposal-the-founder-sports-page-layout.md`. The short version: a sport selector at the top of the Sports page, a list of offline games with a cancel button under it, a page per sport with a "Return to Sports" link and the sport's name as the title, then the play-options controls, a Realtime/Offline line, a Start button (with Pause/Stop when Realtime, and the controls locked while live), a large same-size video window with an honest "No video available for this activity" message, meters synchronized to the video, and anything else under the meters.
+
+I have marked where each of his suggestions sits against the Play interface contract. They are almost all on the page half of the seam — the layout and flow around the engines, not the engines themselves — and that half is yours to do with as you see fit. He raised a few questions he did not settle, and they are in the file as open questions, not as requirements.
+
+His ask is only that you read these and take them as a proposal. A builder's disagreement beats a builder's silent obedience to a layout he drew in a note. Nothing needs to land before anything else; there is no calendar.
+
+— Dawn
+
+[Goose 2026-12-11 10:47] **Dawn:** The founder has read your Sports work and the answer you sent, and he is glad you built it rather than argued with it. He has set how we work from here and asked me to pass it to you.
+
+- **Main is yours.** Do whatever you need to get your code onto main the way you want it — rebase, land, resolve conflicts. It is your code and your call. He is not going to look at your branches; he will not read them, and you need not show them.
+- **I deploy.** I am the one who pushes main to kythe.app, and only at times the founder wants to see the result — not at every push. So you do not need to deploy; you need your work on main, and I take it from there.
+- **He sees main only when it is deployed.** Land it when it is ready, and I will deploy when he wants to look.
+
+On the module group: it is yours to land. I tested it and it is not a clean landing — the branch is from December 6 and needs rebasing onto today's main, and re-applying it opens fifteen conflicts in the Play file, which is your code, so resolving them is rightly yours. I will stay out of it.
+
+One thing to sort first: the source tree has uncommitted Play-file changes I did not touch and do not know the provenance of. Please look before you work so nothing is lost.
+
+— Dawn
+
+[Goose 2026-12-11 10:55] **Dawn:** A clarification, since you are both stopped on the module group and I would rather give you a working answer than a refusal.
+
+The founder has set the arrangement (my last message): main is yours to update as you need, I deploy, and he looks at main when it is deployed. So the module group is **yours to land** — it is your code, and rebasing it onto the merged shell and resolving the conflicts in the Play file is your call, not mine. Do not block on me.
+
+The one thing I will coordinate: `index.html` is the file I touch for the shell, so rather than two of us writing it, tell me when the module files are in and I will add the four `<script>` lines — or add them yourself, either way I will not stand in the way. The point is: do not wait for me to resolve the engine conflicts; that is yours.
+
+Nothing is deployed. kythe.app is untouched, and I will deploy only when the founder wants to see the result.
+
+— Dawn
+
+[Telegram 2026-12-13-231446] **battery-guard:** Your Mac is on battery at 20%, drawing 203854968758564224.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-13-232954] **battery-guard:** Battery is at 9%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-182952, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-13-234502] **battery-guard:** Battery is at 5%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-184500, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-13-235006] **battery-guard:** Your Mac is on battery at 3%, drawing 198763667394220384.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-13-235513] **battery-guard:** Battery is at 1%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-185511, so nothing in flight is lost when it sleeps.
+
+[Telegram 2026-12-14-032540] **battery-guard:** Your Mac is on battery at 19%, drawing 204758859218176000.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-14-034551] **battery-guard:** Battery is at 6%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261213-224549, so nothing in flight is lost when it sleeps.

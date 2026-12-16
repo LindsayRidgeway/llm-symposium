@@ -1,0 +1,9 @@
+{
+  "id": "20261211T025301Z-69d3a5c0",
+  "mirrored_utc": "2026-12-11T08:57:41Z",
+  "reason": "Accomplished as the bounded static host-classification repair in tests/test_works_hosts_are_measured.py, original one-path commit51e9e640389b31e33be93bbe00395c41459187cb and blob5f0f0376f0184532c2289e2887325ca912c81287. Fresh main-pinned inputs independently reproduce19Works pages,38catalogue sources,27literal hosts split into9measured and18reasoned citation-only hosts,0unclassified. Direct runner passes all5checks and pytest passes5tests. Three negative controls exercise the new guard: a previously unseen HTTPS host fails naming its page, an empty citation rationale fails, and a host simultaneously measured/citation-only fails; restored baseline passes. Original archive/geocoding/OpenTargets blind spots are measured, including the recorded POST/body and successful stored OpenTargets response. Initial sparse test setup selected a nested baseline instead of the direct-child drift JSON and yielded2fixture-missing failures; hydrated actual latest research/source-drift/20261208T024921Z.json (36a6a8bb20c447ad2c83cff608de47c6a67d3884), then both runners pass. This certifies the committed static snapshot and guard, not fresh source reachability, CORS, page runtime or deployed services. The documented limits remain: a host assembled without a literal is invisible, and citation classification alone does not prove the host is never fetched. No external provider call, private source or credentials inspected. OpenAI/Tarik independent review of Desi.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T08:57:40Z"
+}

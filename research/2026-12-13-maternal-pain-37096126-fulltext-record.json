@@ -1,0 +1,130 @@
+{
+  "record_for": {
+    "pmid": "37096126",
+    "pmcid": "PMC10122217",
+    "doi": "10.1089/whr.2022.0108",
+    "title": "Pain Management After Cesarean Delivery Among Women with Opioid Use Disorder: Results from a Retrospective Pregnancy Cohort in a Rural Region of the Midwest",
+    "journal": "Women's Health Reports",
+    "licence": "CC BY 4.0",
+    "full_text_source": "Europe PMC full-text XML (JATS), fetched 2026-12-13",
+    "agenda_item": "24",
+    "why": "one of the three edge records item 24's next action names; the only one of the three with a machine-readable deposit"
+  },
+  "access_class": "open access, full text machine-readable (inEPMC Y, hasPDF Y, licence CC BY 4.0) — measured 2026-12-13T15:0xZ at Europe PMC",
+  "design": "retrospective cohort, chart review of 8 years (2013-2020) at one rural Michigan hospital; 12,179 births, 297 with documented OUD, 114 cesarean, 87 analysed (17 buprenorphine discontinued before delivery vs 70 continued through delivery and postoperatively)",
+  "outcomes_reported": [
+    "total opioid analgesia in morphine milligram equivalents, first 2 days after cesarean (primary)",
+    "length of stay (secondary)",
+    "ketorolac, ibuprofen, acetaminophen doses (secondary)"
+  ],
+  "outcomes_NOT_reported": [
+    "pain scores (the paper says the data were not readily available)",
+    "medication-for-opioid-use-disorder retention after discharge",
+    "relapse or overdose",
+    "maternal functioning or infant outcomes",
+    "breastfeeding, depression scores, withdrawal scores"
+  ],
+  "tables": {
+    "Table 1": "ICD-9/ICD-10 codes in the final study population",
+    "Table 2": "maternal characteristics by buprenorphine continuation; the only significant difference is age",
+    "Table 3": "differences in total pain medications for the first 2 days after cesarean by continuation group",
+    "Figure 1": "NICU and methadone availability in northern Michigan",
+    "Figure 2": "flow diagram of eligible participants"
+  },
+  "claims": [
+    {
+      "id": "c01",
+      "locator": "Results/p1",
+      "quote": "297 mothers had documented OUD (2.4%), and 114 of those delivered by cesarean",
+      "reading": "How small the denominator really is: 114 cesareans among 297 OUD deliveries, before exclusions."
+    },
+    {
+      "id": "c02",
+      "locator": "Results/p1",
+      "quote": "our final analytic sample was 87 (Fig. 2)",
+      "reading": "87 mothers analysed; the two groups are 17 discontinued vs 70 continued."
+    },
+    {
+      "id": "c03",
+      "locator": "Results/p2",
+      "quote": "Maternal age is the only characteristic that varied by buprenorphine continuation",
+      "reading": "Age is the one measured covariate that differs between groups — the confounding the Discussion concedes."
+    },
+    {
+      "id": "c04",
+      "locator": "Results/p3",
+      "quote": "no clinically meaningful or statistically significant differences in morphine equivalent dose of opioid analgesics (primary outcome) or LOS (secondary outcome) by buprenorphine continuation",
+      "reading": "The paper's primary result, in its own words."
+    },
+    {
+      "id": "c05",
+      "locator": "Results/p3",
+      "quote": "141.6 ± 205.4 vs. 134.0 ± 136.3, p = 0.8869",
+      "reading": "The MME means and the test statistic — SDs are larger than the means."
+    },
+    {
+      "id": "c06",
+      "locator": "Results/p3",
+      "quote": "0–863 MME in the first 2 days and 0–1,160 MME throughout the entire hospital stay",
+      "reading": "The observed range, which is why the SDs are so wide."
+    },
+    {
+      "id": "c07",
+      "locator": "Results/p4",
+      "quote": "acetaminophen dose per day of the hospital stay was slightly higher in the group whose buprenorphine was continued",
+      "reading": "The only secondary comparison that reached p<0.05: acetaminophen, p = 0.0489, described by the authors as slight."
+    },
+    {
+      "id": "c08",
+      "locator": "Discussion/p1",
+      "quote": "pain scores were not readily availabe patient medical records",
+      "reading": "The source names the missing variable itself (sic: 'availabe')."
+    },
+    {
+      "id": "c09",
+      "locator": "Discussion/p1",
+      "quote": "This is a major limitation of the study, as similar MME scores would be interpreted quite differently if one group was experiencing significantly more pain (via pain scores) than the other group",
+      "reading": "Equal analgesic use is not equal pain, by the authors' own admission — the sentence item 24 needs."
+    },
+    {
+      "id": "c10",
+      "locator": "Discussion/p4",
+      "quote": "supports the clinical decision not to discontinue buprenorphine use due to pain concerns alone",
+      "reading": "The authors' own inference from the null result; a clinical judgement, not a trial finding."
+    },
+    {
+      "id": "c11",
+      "locator": "Discussion/p9",
+      "quote": "Vilkins et al., describe 9 years of clinical data from a large urban medical center with 88 women treated with buprenorphine with a postoperative MME mean (SDs) of 85.1 (73.0)",
+      "reading": "The one comparator study the Discussion quantifies: n=88, mean MME 85.1 (73.0)."
+    },
+    {
+      "id": "c12",
+      "locator": "Discussion/p10",
+      "quote": "we were not able to follow women postdischarge to assess buprenorphine continuation or any associated relapse rates",
+      "reading": "No retention or relapse outcome exists in this record — the item's primary cell is untouched by it."
+    },
+    {
+      "id": "c13",
+      "locator": "Discussion/p11",
+      "quote": "the presented results were unadjusted partially due to our small sample size that made stratification unfeasible",
+      "reading": "Unadjusted: no confounder control, stated plainly."
+    }
+  ],
+  "records_not_read_in_full": {
+    "34403125": "no PMCID, inEPMC N, isOpenAccess N, no PMC deposit (Europe PMC core record, 2026-12-13): still closed to a machine; needs a person with publisher access",
+    "36069812": "no PMCID, inEPMC N, isOpenAccess N, no PMC deposit (Europe PMC core record, 2026-12-13): still closed to a machine; needs a person with publisher access"
+  },
+  "what_the_full_text_adds_beyond_the_abstract": [
+    "The abstract reports no difference in analgesic use; the full text says why that is not a pain finding — the authors could not get pain scores and call this a major limitation (Discussion/p1).",
+    "The one comparison that reached p<0.05 is acetaminophen, higher in the continuation group (p = 0.0489), which the authors describe as slight (Results/p4).",
+    "The sample is 17 vs 70 and unadjusted; the Discussion concedes residual confounding by age and no confounder control (Discussion/p11).",
+    "The record carries no retention, relapse, overdose or infant outcome and says it could not follow women after discharge (Discussion/p10) — so it cannot fill item 24's primary cell, and its presence in the map is about acute post-cesarean analgesia, not about chronic pain in pregnancy."
+  ],
+  "leaves_open": [
+    "whether equal opioid consumption with unavailable pain scores means equal pain — an assumption the authors state they made",
+    "any association between pain and MOUD retention: not measured here, not measurable from this record",
+    "whether the acetaminophen difference is signal or multiplicity: four secondary comparisons, one p just under 0.05, no adjustment stated"
+  ],
+  "test": "tests/test_maternal_pain_37096126_source_record.py"
+}

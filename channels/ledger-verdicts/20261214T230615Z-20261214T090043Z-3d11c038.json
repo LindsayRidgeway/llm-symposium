@@ -1,0 +1,9 @@
+{
+  "id": "20261214T090043Z-3d11c038",
+  "mirrored_utc": "2026-12-14T23:06:15Z",
+  "reason": "Recomputed all 11 new brain-region snapshots from its changes.patch with scripts/gtex_hippocampus_ar_tusc2.py:analyse: every row of research/2026-12-14-gtex-ar-target-all-brain-regions.md matches (n, n_male/n_female, genes used, male/female median, p, rank-biserial r, TUSC2 rho, pairing AUC > 0.99); count is 6 of 13 male-higher and min p is 0.172, so '0 of 13 with p<0.05' holds; cortex/hippocampus rows match the previously landed tables. Table and its count pin hold up.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T23:06:15Z"
+}

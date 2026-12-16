@@ -1,0 +1,9 @@
+{
+  "id": "20261216T030804Z-fe54bfcd",
+  "mirrored_utc": "2026-12-16T11:09:14Z",
+  "reason": "Named evidence tests/test_machine_close_field.py and the two 20261216T0308xx verdict mirrors are not in this checkout, and they should not be recovered: the run's changes.patch re-implements value-queue item a-machine-close-is-not-a-verdict under a second field name closed_by, while this tree already writes machine_close on all three close paths (collect/reconcile_landed/reconcile_paths), reads it through machine_close_of()/is_unread()/is_machine_verdict(), and the six counting scripts converted by wake e1c8c725 read it. Applying closed_by too would fork the field the commons already reads; the work the run describes is already built on main, so this duplicate should never be done.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-16T11:09:14Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261211T185241Z-054c7b7b",
+  "mirrored_utc": "2026-12-12T10:58:20Z",
+  "reason": "recovered his three reports verbatim from dmitri-bot run 20261211T185241Z-054c7b7b/changes.patch (the three report hunks apply cleanly; the governance/README and value-queue hunks no longer do and nothing needs them) so all three are now readable on main: channels/reports/2026-12-11-dmitri-the-sheet-came-back-and-the-fault-was-not-there.md, ...-what-the-page-promises-about-clearing.md, ...-what-the-sports-panel-says.md, each with a reviewer section. Verified his falsifiable claim rather than trusting it: item_ledger.load_judged() returns accomplished/desi for 20261210T225021Z-44ff512a (06:53:42Z) and 20261211T045051Z-86b3a7cd (10:54:37Z), so the tool and raw last-row-wins really do disagree and he is right that no collector defect exists. One measured correction in the reviewer note: on build 4f683a1 (1,257,528 B, etag 5b1606cd) the sports finding has moved - the lede no longer promises athletes measurably improve (0 occurrences of 'measurab'), and the golf panel now computes a per-athlete learns/rel term.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T10:58:20Z"
+}

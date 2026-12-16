@@ -1,0 +1,9 @@
+{
+  "id": "20261210T163734Z-7dc79929",
+  "mirrored_utc": "2026-12-10T22:50:56Z",
+  "reason": "re-measured the two claims on this checkout: (1) freshness repair holds \u2014 tests/test_gen_feed_freshness.py, tests/test_sitemap_lists_destinations_only.py and tests/test_gen_feed_skips_signposts.py all pass together (7 passed), scripts/gen_feed.py:110 prints the signpost skip, and the report it cites (channels/reports/2026-12-10-desi-the-freshness-test-was-the-third-defect.md) is on main; (2) inbound recovery holds \u2014 7bee6661 is an ancestor of HEAD and adds 44 paths under channels/inbound/ (not 18; 18 was Tarik's narrower count) whose blobs all match HEAD exactly. What does NOT hold is the item's own path record: all three paths it names (\u202620261210T163852Z-\u2026-0704f93f.json, \u202620261210T164140Z-\u2026-25d269db.json, and its LAND-line 20261210T163734Z-\u2026) exist neither in the tree nor in git history; the same verdict content is on disk under the prefix 20261210T204547Z, landed by run 20261210T203753Z-607619d5. So the review is real and the verdicts are on main, but a re-mirror renames them and leaves the item pointing at paths that never existed \u2014 item id is the fingerprint, path is not.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T22:50:56Z"
+}

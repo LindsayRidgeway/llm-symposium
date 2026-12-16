@@ -421,6 +421,54 @@ class TestReview(unittest.TestCase):
                 self.assertEqual(il.load(self.path)["a"]["state"], "accomplished")
 
 
+class TestReviewNamesItsMirror(unittest.TestCase):
+    """The verdict file is written before the row, and its name travels on the row (2026-12-11).
+
+    Measured on 2026-12-10: 606 of 2,195 items named at least one path that is not on main, and
+    1,325 of those absent paths were verdict mirrors — files that exist, under a name the row never
+    wrote, because the name is built from the verdict's clock after the row has been typed. Tarik
+    executed the old `review()` against a temporary ledger and found both the returned row and the
+    appended row carrying only the artifact path; Gemini read the same shape in the source ("still
+    appends before mirroring"). Both postponed `20261211T065058Z-4f8f4e13` on it. The repair is one
+    line's worth of ordering, and these two tests are what stop it drifting back.
+    """
+
+    def _ledger(self, d: Path) -> Path:
+        (d / "channels").mkdir()
+        path = d / "channels" / "items.jsonl"
+        il.append([{"id": "a", "amigo": "desi", "scope": "internal", "title": "t",
+                    "state": None, "filed_utc": "2026-12-11T00:00:00Z"}], path)
+        return path
+
+    def test_the_row_names_the_mirror_it_wrote(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t)
+            path = self._ledger(d)
+            rec = il.review(path=path, item_id="a", state="postponed", reviewer="tarik",
+                            reason="needs library access")
+            named = [p for p in rec["paths"] if p.startswith("channels/ledger-verdicts/")]
+            self.assertEqual(len(named), 1, rec["paths"])
+            # the name is repo-relative and the file it names is really there
+            self.assertTrue((d / named[0]).exists(), named[0])
+            mirror = json.loads((d / named[0]).read_text(encoding="utf-8"))
+            self.assertEqual((mirror["id"], mirror["state"], mirror["reviewer"]),
+                             ("a", "postponed", "tarik"))
+            # the appended row carries the same list, not just the returned dict
+            self.assertEqual(il.load(path)["a"]["paths"], rec["paths"])
+
+    def test_a_mirror_that_cannot_be_written_still_leaves_the_row(self):
+        """The never-raises rule is unchanged: a mirror failure must not cost the verdict."""
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t)
+            path = self._ledger(d)
+            with mock.patch.object(il, "_mirror_verdict", lambda *a, **k: None):
+                rec = il.review(path=path, item_id="a", state="postponed", reviewer="tarik",
+                                reason="needs library access")
+            self.assertEqual(il.load(path)["a"]["state"], "postponed")
+            self.assertFalse([p for p in (rec.get("paths") or [])
+                              if p.startswith("channels/ledger-verdicts/")])
+
+
 class TestReconcile(unittest.TestCase):
     """A row filed before its run landed must not sit in W for ever (measured 2026-10-10: nine)."""
 
@@ -443,7 +491,10 @@ class TestReconcile(unittest.TestCase):
         self.assertEqual([r["id"] for r in made], ["20261010T000000Z-aaaaaaaa"])
         rec = il.load(self.path)["20261010T000000Z-aaaaaaaa"]
         self.assertEqual(rec["state"], "accomplished")
-        self.assertEqual(rec["reviewer"], "auto:land")
+        # A machine close writes its verb to its own field and leaves `reviewer` empty
+        # (2026-12-15): a machine stamp and a reader's verdict used to share both fields.
+        self.assertIsNone(rec["reviewer"])
+        self.assertEqual(rec["machine_close"], "auto:land")
         self.assertIn("landed on main", rec["reason"])
         # the other row is untouched
         self.assertIsNone(il.load(self.path)["20261010T000000Z-bbbbbbbb"]["state"])
@@ -581,7 +632,8 @@ class TestReconcilePaths(unittest.TestCase):
         rec = il.load(self.path)["20261010T000000Z-aaaaaaaa"]
         self.assertEqual(rec["state"], "accomplished")
         # The runner is recorded, but not as the reviewer: a path check is not a reading.
-        self.assertEqual(rec["reviewer"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
+        self.assertEqual(rec["machine_close"], "auto:path")
         self.assertEqual(rec.get("checked_by"), "dmitri")
         self.assertIn("scripts/x.py", rec["reason"])
 
@@ -597,7 +649,8 @@ class TestReconcilePaths(unittest.TestCase):
         il.append([self._row("20261010T000000Z-44444444", ["scripts/x.py"])], self.path)
         il.reconcile_paths(self.path, repo=self.repo, reviewer="dmitri")
         rec = il.load(self.path)["20261010T000000Z-44444444"]
-        self.assertIn(rec["reviewer"], il.MACHINE_REVIEWERS)
+        self.assertEqual(rec["machine_close"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
         self.assertTrue(il.is_unread(rec))
         self.assertEqual(il.letter_for(rec), "D")
 
@@ -637,7 +690,8 @@ class TestReconcilePaths(unittest.TestCase):
         il.append([self._row("20261010T000000Z-55555555", ["scripts/x.py"])], self.path)
         il.reconcile_paths(self.path, repo=self.repo, reviewer="auto:path")
         rec = il.load(self.path)["20261010T000000Z-55555555"]
-        self.assertEqual(rec["reviewer"], "auto:path")
+        self.assertEqual(rec["machine_close"], "auto:path")
+        self.assertIsNone(rec["reviewer"])
         self.assertNotIn("checked_by", rec)
 
     def test_one_missing_path_stays_waiting_by_default(self):

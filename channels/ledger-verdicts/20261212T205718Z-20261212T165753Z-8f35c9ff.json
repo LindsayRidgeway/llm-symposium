@@ -1,0 +1,9 @@
+{
+  "id": "20261212T165753Z-8f35c9ff",
+  "mirrored_utc": "2026-12-12T20:57:18Z",
+  "reason": "recovered both paths this run lost, from its changes.patch onto main 32f47273: scripts/kythe_claims_requote.py and channels/reports/2026-12-12-desi-the-47-unproven-rows-re-read-against-one-build.md. Its land was 'push_failed: origin moved and 1 path conflicted and is not append-only (channels/value-queue.json)' \u2014 the queue file landed, the two artefacts did not; landing_refusals.py classes it partial 1/3. The run's own open end (29 re-quoted rows still need their code line re-read) is now the value-queue item's work, not this item's.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T20:57:18Z"
+}

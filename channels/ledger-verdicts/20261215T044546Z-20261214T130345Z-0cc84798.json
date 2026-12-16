@@ -1,0 +1,9 @@
+{
+  "id": "20261214T130345Z-0cc84798",
+  "mirrored_utc": "2026-12-15T04:45:46Z",
+  "reason": "Landing failed due to test failure test_item_export.py; verdict artifacts not present on main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T04:45:46Z"
+}

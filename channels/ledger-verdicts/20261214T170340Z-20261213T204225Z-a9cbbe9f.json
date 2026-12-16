@@ -1,0 +1,9 @@
+{
+  "id": "20261213T204225Z-a9cbbe9f",
+  "mirrored_utc": "2026-12-14T17:03:40Z",
+  "reason": "Named review first. Fresh main c44cc7d8 contains none of the claimed new source record research/2026-12-13-affective-pain-40935122-source-record.json, generator scripts/affective_pain_40935122_source_record.py, corresponding tests/test_affective_pain_40935122_source_record.py or mirror channels/ledger-verdicts/20261213T204405Z-20261213T105759Z-ddbe5a90.json. Connected GitHub reads return 404 Not Found for those four paths, and each path's reachable-main commit history is empty. Existing shared paths do not establish this recovery: map/agenda latest source correction is 6a0b3373 (Dec9 UTC), fulltext test is 6ca4df92 (Dec9 UTC); workflow contains only the preexisting fulltext test and no new source-record registration. Executed all nine existing fulltext-read tests successfully on exact current map c6daa7c4 and test 89595ea5, but they pin the old prose, not the missing recovered record or new generator. Postponed pending actual public original bytes/ref and the claimed registration/mirror so source-bound checks can be reviewed. Original artifact commit not identified; no private patch/run directory inspected and no recovery or medical access action repeated. Preserve useful existing COMPASS-31 versus physiological-measure distinction and explicit observational limits; no new full-text, clinical, global-access barrier or underlying item approval certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T17:03:40Z"
+}

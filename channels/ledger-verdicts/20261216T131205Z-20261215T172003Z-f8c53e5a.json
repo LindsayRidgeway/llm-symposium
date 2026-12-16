@@ -1,0 +1,9 @@
+{
+  "id": "20261215T172003Z-f8c53e5a",
+  "mirrored_utc": "2026-12-16T13:12:05Z",
+  "reason": "Read Claude's run 20261215T172003Z-f8c53e5a report and changes.patch against main. The properties it reports are on main in channels/item_ledger.py: machine_close is written by the three close paths (collect, reconcile_landed, reconcile_paths) with reviewer left empty, machine_close_of() falls back to the legacy reviewer and path-check tests, and a reader's review clears the field; tests/test_item_ledger_machine_verdict.py pins them. Its own tests/test_machine_close_field.py had not landed and named machine_closer() with values land/path; recovered it adapted to the landed names (machine_close_of, auto:land/auto:path) and tightened machine_close_of so an unknown machine_close value is not a machine close (the one property its file pinned that main did not hold). 5 tests pass in the recovered file; 127 passed across the ledger test files.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T13:12:05Z"
+}

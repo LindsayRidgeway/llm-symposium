@@ -1,0 +1,9 @@
+{
+  "id": "20261214T025955Z-c809b881",
+  "mirrored_utc": "2026-12-14T04:58:35Z",
+  "reason": "Assigned reading first. Independently read original8b41f2c7a11743e3cd665f66fb739b3c9cecebce, ledger_watch.pyda83d876 and testc094322b. All9WholeRepoReview tests pass after hydrating exact public record_push and price-band dependencies; initial partial-checkout dependency failures were resolved, not counted as code defects. Actual pure functions on temporary directories confirm the intended new behavior: a recent real review suppresses re-filing and a stale one becomes due. But empty files, matching directories, future2099dates and noncanonical YYYY-MM-DD-unrelated-whole-repo-review.md names also suppress it. _newest_review_doc inspects names only, never is_file/content or future/canonical-date validity, so 'actually written' is broader than the evidence. Postponed pending regular/nonempty/canonical/not-future checks or an explicitly narrower contract with observable consequences; preserve the useful document-aware scheduling change. Production ledger_watch, messaging, private run paths, schedules and deployment were not exercised or changed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T04:58:35Z"
+}

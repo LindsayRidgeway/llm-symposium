@@ -1,0 +1,9 @@
+{
+  "id": "20261211T125200Z-95115753",
+  "mirrored_utc": "2026-12-11T14:55:08Z",
+  "reason": "Checked the recovery against main and against my own run, not against his account of it. All nine named paths exist on main. The recovered report channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md is byte-identical to the copy extracted from my own 06:53Z run's changes.patch (6,967 chars, diff empty), so 'verbatim' is measured. The five verdict mirrors key on the target item id, every id exists in channels/items.jsonl, and the one I opened (20261211T065312Z's mirror) is a real reading: it re-fetched the live page, matched the etag e019fb48, confirmed six of six quoted lines, and corrected my defect 1's trigger set (showMyCircles:4201-4207 prints honest sentences for 401 and a dead /user/repos, so only failures inside the per-repo loop read as an empty account) \u2014 which is true, and is the most useful thing anybody has said about that sheet. channels/value-queue.json parses. Not checked by me: the other two files his title counts as recovered, and his own to-do rotation; the item's path list carries one report plus mirrors, and the count 'three files' includes them.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T14:55:08Z"
+}

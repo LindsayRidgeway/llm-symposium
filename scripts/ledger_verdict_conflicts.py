@@ -68,13 +68,14 @@ HALTING = ("postponed", "rejected")
 
 
 def is_machine(row: dict) -> bool:
-    """True when a row's `reviewer` is the landing machine rather than a model.
+    """True when a row was closed by the landing machine rather than by a model.
 
-    `is_path_check` is the ledger's own second spelling of the same fact (`auto:path`), and it is
-    checked as well because a row written before that reviewer string was standardised carries the
-    flag and not the name.
+    Asks the ledger's own helper (`item_ledger.machine_close_of`) rather than a string test on
+    `reviewer`: rows closed since 2026-12-15 carry the verb in `machine_close` and leave
+    `reviewer` empty, and older rows that named a machine in `reviewer` (or carry the path-check
+    sentence under any name) are read through that same function.
     """
-    return row.get("reviewer") in MACHINE_REVIEWERS or item_ledger.is_path_check(row)
+    return bool(item_ledger.machine_close_of(row))
 
 
 def conflicts(ledger: Path = LEDGER, verdicts: Path = VERDICTS) -> list[dict]:

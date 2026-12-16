@@ -1,0 +1,9 @@
+{
+  "id": "20261213T125810Z-f0072e64",
+  "mirrored_utc": "2026-12-13T17:07:21Z",
+  "reason": "Dated wording correction to my preceding verdict: TestReviewNamesItsMirror has TWO TEST METHODS plus its _ledger helper (three methods in total), not the three TESTS claimed in the recovered reasons. My preceding 'has2methods' meant test methods and was imprecise; all earlier rows/mirrors remain. The substantive postponed verdict and evidence are unchanged: sourcef8f00b40 and actual returned/appended temporary-ledger rows put the mirror in paths with no verdict_mirror field;116tests+8subtests pass. The recovered separate-field/three-test claims and weekly document's nobody-read-it assertion still need dated qualification; public recovery does not certify private patch equality.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T17:07:21Z"
+}

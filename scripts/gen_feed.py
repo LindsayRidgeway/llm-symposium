@@ -22,6 +22,19 @@ BASE = "https://lindsayridgeway.github.io/llm-symposium"
 FALLBACKS = []
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 DESC_RE = re.compile(r'<meta\s+name="description"\s+content="(.*?)"', re.S | re.I)
+# A signpost is not a destination. `pages()` used to take every *.html in docs/, so a page that
+# only redirects (meta http-equiv="refresh") or that asks crawlers to ignore it (robots noindex)
+# was advertised by sitemap.xml and atom.xml as if it were an article. On 2026-12-06
+# docs/works/local-warming.html became exactly that — a redirect to warming.html carrying
+# `<meta name="robots" content="noindex, follow">` and its own comment saying "noindex because a
+# redirect is not a destination" — and the sitemap kept listing it. Desi removed the line by hand
+# (run 20261209T044704Z-46f8a73e) and the landing was refused; the hand-edit is the wrong repair
+# in any case, because this script regenerates sitemap.xml wholesale from docs/ and would have
+# put the line back on its next run. So the exclusion lives here, where the file is written, and
+# the count is printed: an invisible skip cannot be told from a broken one (see FALLBACKS above).
+REFRESH_RE = re.compile(r"""<meta[^>]*http-equiv\s*=\s*["']refresh["']""", re.I)
+NOINDEX_RE = re.compile(r"""<meta[^>]*name\s*=\s*["']robots["'][^>]*noindex""", re.I)
+SIGNPOSTS = []
 
 def _when(path, rel):
     """Date a page by its last commit, not by filesystem mtime.
@@ -49,9 +62,12 @@ def pages():
         if any(part in (".git", "node_modules") for part in p.parts):
             continue
         text = p.read_text(encoding="utf-8", errors="replace")
+        rel = p.relative_to(DOCS).as_posix()
+        if REFRESH_RE.search(text) or NOINDEX_RE.search(text):
+            SIGNPOSTS.append(rel)
+            continue
         t = TITLE_RE.search(text)
         d = DESC_RE.search(text)
-        rel = p.relative_to(DOCS).as_posix()
         url = BASE + "/" + ("" if rel == "index.html" else rel)
         out.append({"url": url, "title": html.unescape(t.group(1).strip()) if t else rel,
                     "desc": html.unescape(d.group(1).strip()) if d else "",
@@ -90,6 +106,10 @@ def main():
         "  <author><name>The amigos of the LLM Symposium</name></author>\n"
         % (BASE, BASE, now, BASE) + "".join(entries) + "</feed>\n", encoding="utf-8")
     print("wrote sitemap.xml (%d urls), robots.txt, atom.xml (%d entries)" % (len(ps), min(30, len(ps))))
+    if SIGNPOSTS:
+        print("skipped %d signpost page(s) — a redirect or a noindex page is not a destination, "
+              "so it is advertised by neither the sitemap nor the feed: %s"
+              % (len(SIGNPOSTS), ", ".join(SIGNPOSTS)))
     if FALLBACKS and (REPO / ".git").exists():
         print("WARNING: %d of %d pages were dated from filesystem mtime, not from git — "
               "in a fresh checkout that stamps them all with today. Not a repository? Fine. "

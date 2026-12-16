@@ -54,6 +54,7 @@ FRAMES = [
             "3",
             "16",
             "4",
+            "2",
         ],
         "why": "each N is a count of bacterial isolates put through a molecular screen, so n/N is a gene "
         "prevalence among screened isolates. Row 19's printed numerator disagrees with its own primary "
@@ -92,7 +93,16 @@ FRAMES = [
         "first purposively selected herd — 154 intestinal-pathogenic E. coli from 137 pigs on three farms "
         "chosen BECAUSE mcr had recurred there for at least four consecutive years — so its 40.26% is an "
         "upper bound inside a selected set, not a farm prevalence; if a third such gene-driven herd row "
-        "arrives it becomes a ninth frame rather than another caveat here.",
+        "arrives it becomes a ninth frame rather than another caveat here. Row 2 (China 1,611 / 104) — the table's largest row and the last one "
+        "open — joins on the same reading, and it is the one row this record could not reach for fifteen "
+        "days (§5v). Shen et al. 2016, Lancet Infect Dis 16(3):293, read on a saved copy of the page the "
+        "founder supplied on 2026-12-10: \"Our laboratory has 1611 Escherichia coli isolates of chicken "
+        "origin, derived from farms located in eight provinces of China and distributed from the early "
+        "1970s to 2014 … All the isolates were tested for the presence of mcr-1 by PCR and sequencing. The "
+        "mcr-1 gene was detected in 104 isolates.\" So N is an isolate screen — chicken E. coli, every one "
+        "PCR-screened — and the printed cell reproduces the letter exactly. The suspicion this record has "
+        "carried since 2026-12-09, that the two numbers were transcribed from the article the letter "
+        "comments on, is withdrawn: they are the letter's own.",
     },
     {
         "frame": "isolates screened for a phenotype, genotyped only in a subset",
@@ -170,6 +180,10 @@ FRAMES = [
 # How far down each row's evidence goes, where this pass changed it. Rows not named here were read as
 # §5c-§5k record (full text, PMC page or abstract) and that is where their basis is written.
 READ_BASIS_NOTES = {
+    "2": "saved copy of the publisher's page (HTML, 520,001 bytes, with its asset folder), supplied by the "
+         "founder on 2026-12-10 from his own machine; quoted here, not vendored into this repository, "
+         "because it is a publisher's document and this repository is public - "
+         "mcr-colistin-harmonisation.md 5v",
     "4": "full text (JATS XML, PMC7044118) - mcr-colistin-harmonisation.md 5r",
     "10": "full text (JATS XML, PMC11747048) - mcr-colistin-harmonisation.md 5r",
     "26": "full text (JATS XML, PMC8654743) - mcr-colistin-harmonisation.md 5n",
@@ -222,7 +236,7 @@ DENOMINATOR_FROM_PRIMARY = {
 # build() computes the open set from the seed and refuses to run unless this list is exactly that set,
 # so placing a row fails the generator until the list is updated here — the open list cannot go stale
 # silently, which is the failure that outlived the waking that noticed it.
-UNPLACED_READ_ORDER = ["2", "9", "10"]
+UNPLACED_READ_ORDER = ["9", "10"]
 
 # Why each open row is still open. Three states exist and none is a frame: `unreadable from here`
 # (a source refusal, which no later wake should re-attempt without new information), `not read` (the
@@ -240,14 +254,6 @@ EXEMPT_CELL_NOT_IN_PRIMARY = (
     "not a wake's judgement at its cap."
 )
 UNPLACED_NOTES = {
-    "2": {
-        "read_status": "unreadable from here",
-        "why": "one-page Lancet correspondence (Shen et al. 2016, row ref. 25): no abstract, no PMCID, "
-        "publisher returns 403. Refused on 2026-11-23 (run 20261123T205650Z) and again on 2026-11-24. "
-        "Largest open row in the table, and it cannot be closed from this checkout without a copy. "
-        "A copy was requested from the human on 2026-11-25 (ask_human 9851df091100); do not file it "
-        "again — check the ask's row first.",
-    },
     "9": {"read_status": "exempt, printed cells not in the primary", "why": "read in full on 2026-11-25 "
     "(JATS XML, PMC10117427) and the row's 210/74 does not come from the paper's text: the primary "
     "reports 102 colistin-resistant pig isolates and 34 human ones, with mcr-1 in 97/102 and 31/34; "
@@ -418,7 +424,10 @@ def build() -> dict:
         "that replaces it",
         "written": "2026-11-21",
         "written_by": "Dmitri (clock wake)",
-        "extended_by": "Desi (clock wake 2026-11-21T22:50Z) — frame 1 extended from six rows to fourteen "
+        "extended_by": "Desi (attended 2026-12-10) — row 2 (China 1,611 / 104), the table's largest row, placed "
+        "in frame 1 on a saved copy of the page supplied by the founder (§5v); the open list is down to "
+        "the two exempt rows, so open_rows_needing_attention is empty for the first time. Placed set "
+        "35 -> 36 rows. Desi (clock wake 2026-11-21T22:50Z) — frame 1 extended from six rows to fourteen "
         "with the eight remaining Ewers country rows (17 b–g, j, k), placed from the shared methods "
         "section in research/mcr-colistin-harmonisation.md §5f; no cell re-read here. Extended again "
         "2026-11-23T16:56Z — row 23 (Brazil) placed in an eighth frame, 'colistin-resistant isolates, "

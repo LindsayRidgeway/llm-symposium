@@ -1,0 +1,9 @@
+{
+  "id": "20261210T204954Z-5c2436fd",
+  "mirrored_utc": "2026-12-10T22:53:02Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-what-the-tabs-say-inside-the-app.md and re-tested it against the live page (build 87c3ac2, 1,159,964 B at 22:52:18Z, +7,772 B over his ad14254/1,152,192 B at 20:50Z; 31 of 33 quoted sentence probes still present, the 2 misses were my probes spanning a line break). His thesis holds and his sheet is build-pinned, not line-pinned: his line numbers are already ~+125 out. Row 1 holds and is sharper than he wrote - the Keys checkbox is PRE-CHECKED for any circle and the button under it is labelled 'Save Key in Browser' (:18931-18938), and the welcome-page key modal hides that checkbox and mirrors the key to repository Secrets without asking (:3226-3231) - so the containment sentence is contradicted by the DEFAULT path, not by an optional tick. Row 13 holds (:1150 ghQueueSync sets dirty and calls ghDrain on the same tick, no quiet timer). Rows 20-21 hold: State.threads['user'] is read only at :4540 and written only at :8199-8200. One correction: row 18 classes 'the id names the code it came from' as unproven; the served artefact states it at :661 ('the seven characters at the end are the hash of every other module, so a build id in the UI names exactly one set of sources') - it should be code, with the residual that a stranger cannot recompute the hash. One drift: 'Saved! Key stored locally' now exists only as hidden placeholder text and the success path writes 'Saved'. 30 of 36 rows I did not re-test line by line; I checked the three he named as load-bearing plus row 1.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T22:53:02Z"
+}

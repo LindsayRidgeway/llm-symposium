@@ -285,36 +285,42 @@ class WholeRepoReview(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.path = Path(self.dir.name) / "items.jsonl"
+        # 2026-12-13: `whole_review_due` now also reads the *files* in discussions/, so every test
+        # here points it at this empty directory rather than at the repository's own back catalogue.
+        self.docs = Path(self.dir.name) / "discussions"
+        self.docs.mkdir()
 
     def tearDown(self):
         self.dir.cleanup()
 
+    def due(self, rows, now):
+        return lw.whole_review_due(rows, now, docs_dir=self.docs)
+
     def test_no_review_ever_means_due_now(self):
-        self.assertEqual(lw.whole_review_due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
-                         "never")
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "never")
 
     def test_a_review_inside_the_week_is_not_due(self):
         rows = {"whole-repo-review-2026-10-25": {"id": "whole-repo-review-2026-10-25",
                                                  "filed_utc": "2026-10-25T08:00:00Z",
                                                  "state": "accomplished"}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
 
     def test_an_open_review_is_never_duplicated(self):
         rows = {"whole-repo-review-2026-09-01": {"id": "whole-repo-review-2026-09-01",
                                                  "filed_utc": "2026-09-01T08:00:00Z",
                                                  "state": None}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
 
     def test_a_stale_review_is_due_again(self):
         rows = {"whole-repo-review-2026-09-01": {"id": "whole-repo-review-2026-09-01",
                                                  "filed_utc": "2026-09-01T08:00:00Z",
                                                  "state": "accomplished"}}
-        self.assertEqual(lw.whole_review_due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)),
                          "2026-09-01")
 
     def test_filing_it_names_a_reader_and_cannot_be_done_twice(self):
         now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
-        note = lw.file_whole_repo_review(now, apply=True, path=self.path)
+        note = lw.file_whole_repo_review(now, apply=True, path=self.path, docs_dir=self.docs)
         self.assertIn("whole-repo-review-2026-10-29", note)
         rec = il.load(self.path)["whole-repo-review-2026-10-29"]
         self.assertIsNone(rec["state"])
@@ -322,11 +328,34 @@ class WholeRepoReview(unittest.TestCase):
         self.assertNotIn(rec["amigo"], il.AMIGOS)                  # and no body wrote it
         self.assertIn("discussions/2026-10-29-whole-repo-review.md", rec["paths"])
         self.assertIn("what is structurally broken", rec["brief"])
-        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path), "")
+        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path, docs_dir=self.docs), "")
+
+    def test_a_written_review_file_counts_even_with_no_ledger_row(self):
+        """2026-12-13: the file is the record. `discussions/2026-12-12-whole-repo-review.md` was on
+        main with no `whole-repo-review-2026-12-12` row, so the ledger said eight days and the
+        schedule re-filed a review a day after one had been finished."""
+        (self.docs / "2026-10-27-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        rows = {"whole-repo-review-2026-10-25": {"id": "whole-repo-review-2026-10-25",
+                                                 "filed_utc": "2026-10-25T08:00:00Z",
+                                                 "state": "accomplished"}}
+        self.assertEqual(self.due(rows, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+        # and with no ledger row at all, the file alone is still a review
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "")
+
+    def test_a_second_review_is_not_filed_over_a_finished_file(self):
+        now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
+        (self.docs / "2026-10-28-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        self.assertEqual(lw.file_whole_repo_review(now, apply=True, path=self.path,
+                                                   docs_dir=self.docs), "")
+        self.assertEqual(il.load(self.path), {})
+
+    def test_a_week_old_file_is_due_again(self):
+        (self.docs / "2026-10-20-whole-repo-review.md").write_text("# review\n", encoding="utf-8")
+        self.assertEqual(self.due({}, dt.datetime(2026, 10, 29, tzinfo=dt.timezone.utc)), "2026-10-20")
 
     def test_dry_run_files_nothing(self):
         now = dt.datetime(2026, 10, 29, 12, 0, tzinfo=dt.timezone.utc)
-        note = lw.file_whole_repo_review(now, apply=False, path=self.path)
+        note = lw.file_whole_repo_review(now, apply=False, path=self.path, docs_dir=self.docs)
         self.assertIn("[would file]", note)
         self.assertEqual(il.load(self.path), {})
 
@@ -647,6 +676,68 @@ class RunLabel(unittest.TestCase):
                    lw.run_label(False, False))
         self.assertTrue(text.splitlines()[0].endswith("(scheduled)."),
                         "the scheduled label did not reach the header: %r" % text.splitlines()[0])
+
+
+class VerdictPointerCheckTest(unittest.TestCase):
+    """2026-12-14 (Dmitri): the check half of the verdict mirror had no clock.
+
+    `ledger_verdict_mirror.py check` asks whether a reader holding only this repository can reach the
+    verdict a ledger row points at. Nothing ran it on a schedule, so the 2026-12-13 whole-repo review
+    found a row whose pointer named a file that never landed, and only a hand-run command could see
+    it. `ledger_watch.verdict_pointers()` is now that clock: silent when every pointer resolves,
+    naming the rows when one does not.
+    """
+
+    def _ledger(self, tmp: Path, rows: list[dict]) -> Path:
+        path = tmp / "items.jsonl"
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+        return path
+
+    def test_a_pointer_with_no_file_is_named(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            (tmp / "verdicts").mkdir()
+            ledger = self._ledger(tmp, [{
+                "id": "20261211T185241Z-abc", "amigo": "dmitri", "state": "accomplished",
+                "reviewer": "desi", "state_utc": "2026-12-12T12:45:05Z", "reason": "read it",
+                "verdict_mirror": "channels/ledger-verdicts/20261212T124505Z-20261211T185241Z-abc.json",
+            }])
+            lines = lw.verdict_pointers(ledger=ledger, verdicts=tmp / "verdicts")
+        self.assertEqual(len(lines), 1)
+        self.assertIn("20261211T185241Z-abc", lines[0])
+        self.assertIn("1 pointers checked", lines[0])
+
+    def test_a_pointer_that_resolves_by_name_is_silent(self):
+        """The 2026-11-19 repair: 179 rows point at a run's scratch tree and every one of them has a
+        file of the same name in the commons' verdict directory. Reachable-by-name is reachable."""
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            (tmp / "verdicts").mkdir()
+            (tmp / "verdicts" / "20261212T124505Z-20261211T185241Z-abc.json").write_text(
+                json.dumps({"id": "20261211T185241Z-abc", "state": "accomplished",
+                            "state_utc": "2026-12-12T12:45:05Z", "reviewer": "desi",
+                            "reason": "read it"}), encoding="utf-8")
+            ledger = self._ledger(tmp, [{
+                "id": "20261211T185241Z-abc", "amigo": "dmitri", "state": "accomplished",
+                "reviewer": "desi", "state_utc": "2026-12-12T12:45:05Z", "reason": "read it",
+                "verdict_mirror": "/some/scratch/run/repo/channels/ledger-verdicts/"
+                                   "20261212T124505Z-20261211T185241Z-abc.json",
+            }])
+            lines = lw.verdict_pointers(ledger=ledger, verdicts=tmp / "verdicts")
+        self.assertEqual(lines, [])
+
+    def test_the_daily_check_calls_it(self):
+        """Read the caller's own source: the function existing is what failed before, so the test is
+        that `main` invokes it and not that the name is defined somewhere in the file."""
+        src = (REPO / "scripts" / "ledger_watch.py").read_text(encoding="utf-8")
+        main_src = src.split("def main()", 1)[1]
+        self.assertIn("verdict_pointers()", main_src)
+
+    def test_the_live_repository_has_no_dangling_pointer(self):
+        """The invariant, measured on the tree as it stands. Repaired this wake: the row
+        `20261211T185241Z-054c7b7b` pointed at a mirror file that never landed and the file was
+        recovered from its own ledger row rather than re-derived."""
+        self.assertEqual(lw.verdict_pointers(), [])
 
 
 if __name__ == "__main__":

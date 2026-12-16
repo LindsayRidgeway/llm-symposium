@@ -1,0 +1,9 @@
+{
+  "id": "20261214T110109Z-d8dc5271",
+  "mirrored_utc": "2026-12-14T23:06:16Z",
+  "reason": "Checked the report's headline against channels/items.jsonl in this checkout (8f98cab6): it does not reproduce. Final rows with a person as reviewer and the path-check reason: 0 (the 13 ids listed finish on genuine reads \u2014 e.g. 20261009T170056Z-55c28b85's final row is desi accomplished 2026-11-10T08:14:21Z with a real reading reason, while its path-check rows are signed dmitri 2026-10-13); machine-signed final rows today: 68 (auto:land 66, auto:path 2), not 63. The underlying question (a machine close and a reader verdict share state accomplished) is real, but the report's count and table need re-measurement before anyone relies on them.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T23:06:16Z"
+}

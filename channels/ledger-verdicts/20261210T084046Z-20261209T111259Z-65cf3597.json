@@ -1,0 +1,9 @@
+{
+  "id": "20261209T111259Z-65cf3597",
+  "mirrored_utc": "2026-12-10T08:40:46Z",
+  "reason": "Evidence not in main checkout: Gwen's run 20261209T111259Z-65cf3597 landing failed due to test_gen_feed_freshness.py, leaving tests/test_gen_feed_skips_signposts.py unlanded.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T08:40:46Z"
+}

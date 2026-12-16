@@ -154,6 +154,34 @@ class LandingReconcileTest(unittest.TestCase):
         self.assertEqual(by_run["20261111T050001Z-99999999"]["verdict"], "landed")
         self.assertEqual(out["commits_with_false_record"], 0)
 
+    def test_nested_notes_do_not_invent_paths(self):
+        for note in (
+            "(render [see logo.png] and ghost.py)",
+            "[render (see logo.png) and ghost.py]",
+            "(render (see logo.png) and ghost.py)",
+            "[render [see logo.png] and ghost.py]",
+            "(render [see logo.png] and ghost.py",  # outer note never closes
+        ):
+            with self.subTest(note=note):
+                tail = "" if not note.endswith((")", "]")) else ", keep.txt"
+                expected = ["a.html"] if not tail else ["a.html", "keep.txt"]
+                self.assertEqual(lr._norm("a.html " + note + tail), expected)
+        # A wrong inner closer cannot expose prose before the outer note ends.
+        self.assertEqual(lr._norm("a.html (render ] ghost.py), keep.txt"),
+                         ["a.html", "keep.txt"])
+
+        write(self.repo / "a.html", "<html>nested note</html>")
+        write(self.repo / "keep.txt", "nested note")
+        git(self.repo, "add", "-A")
+        run_id = "20261216T090000Z-12345678"
+        claims = ["a.html (render [see logo.png] and ghost.py)", "keep.txt"]
+        land(self.repo, run_id, claims)
+        self.report("gwen", run_id, ", ".join(claims))
+        result = lr.reconcile(self.repo, self.runs)
+        self.assertEqual(result["runs"][0]["land_claims"], ["a.html", "keep.txt"])
+        self.assertEqual(result["runs"][0]["verdict"], "landed")
+        self.assertEqual(result["commits_with_false_record"], 0)
+
     def test_a_run_with_no_landing_commit_is_unlanded_and_check_fails(self):
         self.report("tarik", "20261017T040000Z-eeeeeeee", "docs/music/never-written.html")
         out = lr.reconcile(self.repo, self.runs)

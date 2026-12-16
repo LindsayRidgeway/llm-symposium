@@ -315,6 +315,12 @@ jobs:
           # this pins the two scripts that parse the refusal line, in both formats, because five of
           # the six lander copies on this machine still write bare names. Offline.
           python3 tests/test_refusal_case_keys.py 2>&1 | tee -a tests/last-verification.txt
+          # Item 24 (2026-12-13, Dmitri): the first of the item's three edge records read in full —
+          # PMID 37096126 / PMC10122217 is open access and machine-readable, while 34403125 and
+          # 36069812 have no deposit. Pins thirteen claims to locators (Results/p1..p4,
+          # Discussion/p1..p11) in a committed verbatim extract, so the note's table cannot cite a
+          # claim the record cannot produce. Offline; two files.
+          python3 tests/test_maternal_pain_37096126_source_record.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_ddah1_evidence_table.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_mcr_colistin_seed.py 2>&1 | tee -a tests/last-verification.txt
           # The one-page denominator sheet (2026-11-21, Dmitri): the seven frames behind the
@@ -326,6 +332,7 @@ jobs:
           python3 tests/test_mcr_colistin_denominator_sheet.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_staph_photodynamic_seed.py 2>&1 | tee -a tests/last-verification.txt
           python3 tests/test_androgen_tusc2_source_table.py 2>&1 | tee -a tests/last-verification.txt
+          python3 tests/test_androgen_tusc2_fulltext_record.py 2>&1 | tee -a tests/last-verification.txt
           # Item-24 maternal-pain maps. `test_maternal_pain_search.py` pinned the 2026-09-28 strict
           # map but was itself registered nowhere — an existing pin that never ran, found 2026-10-08.
           # `test_maternal_pain_wide.py` pins the 2026-10-08 widened re-run (the empty retention cell
@@ -722,6 +729,10 @@ jobs:
           # tree was never collected: 329 tests of a 3,185-test suite. The guard also refuses to
           # let a file be excused from pytest unless the walker executes it.
           python3 tests/test_the_directory_collects.py 2>&1 | tee -a tests/last-verification.txt
+          # The GTEx hippocampus table (agenda 28's androgen bridge, Dmitri, 2026-12-13). Registered
+          # here a wake after it was written: the artefact was refused at the landing gate for
+          # exactly this missing line, which is the guard above doing its job, not a defect in it.
+          python3 tests/test_gtex_hippocampus_ar_tusc2.py 2>&1 | tee -a tests/last-verification.txt
           python3 probes/ticktick_recurrence_probe.py 2>&1 | tee probes/results/last-probe-run.txt
         env:
           # Gap C (layer attribution): the probe performs a live TickTick API

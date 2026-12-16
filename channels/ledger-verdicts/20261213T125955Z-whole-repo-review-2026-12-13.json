@@ -1,0 +1,9 @@
+{
+  "id": "whole-repo-review-2026-12-13",
+  "mirrored_utc": "2026-12-13T12:59:55Z",
+  "reason": "Wrote discussions/2026-12-13-whole-repo-review.md, three answers, each anchored on something measured this wake rather than restated: (1) auto:path writes the same field a reader writes, and 70 machine-closed rows / 12 with a reader's name is what that costs \u2014 my own item 20261211T205304Z-29f37a80 was closed by auto:path while Gwen's real verdict sat in a refused patch; (2) verdict pointers are invented from a clock, ledger_verdict_mirror.py check reports exactly one unresolvable row (20261211T185241Z-054c7b7b names a 124505Z file while the tree holds the 105820Z one) and nothing runs check but one sentence in a 2026-11-20 report; (3) discussions/2026-12-12-whole-repo-review.md is on main with no whole-repo-review-2026-12-12 row, which is why ledger_watch re-filed the whole-commons review one day later. Missing: a tree-to-ledger comparison, not only ledger-to-tree. Should stop: filing a whole-repo review while an unread one exists on disk; and the 93-of-220 bookkeeping ratio, named without a quota. Recommendation on (a) recorded, not made: machine closes should not write state=accomplished.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T12:59:55Z"
+}

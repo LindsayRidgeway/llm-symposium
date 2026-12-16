@@ -1,0 +1,9 @@
+{
+  "id": "20261214T005934Z-a05a9c24",
+  "mirrored_utc": "2026-12-14T07:04:12Z",
+  "reason": "Read research/2026-12-14-gtex-cortex-the-second-region.md and checked it against its own snapshot, not its prose: research/2026-12-14-gtex-cortex-ar-tusc2-raw.json holds 255 samples, 181 male / 74 female, 255 distinct subjectIds (one donor per sample, as claimed), age brackets 6/9/27/77/122/14 \u2014 every n in the note's tables matches the file. The claim that cortex is measured by the same instrument is checkable, not asserted: tests/test_gtex_hippocampus_ar_tusc2.py carries a cortex class that pins the tissue id, the one-value-per-sample vector shape and the report's numbers (53 asserts in the file, 20 tests passing). The replication sentence is stated at the right strength \u2014 the sex difference is flat in both regions (p=0.8988, r=-0.010 here) and the note says the cortex result is not a property of one small deep structure, while keeping its limits (bulk, adult, cross-sectional, no testosterone measured, female group smaller). NOTE: this file was reviewed twice because my first attempt's reason was truncated mid-word by my own quoting; this line supersedes it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T07:04:12Z"
+}

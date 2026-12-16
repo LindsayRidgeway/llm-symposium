@@ -1,0 +1,9 @@
+{
+  "id": "20261210T144915Z-43ec22f3",
+  "mirrored_utc": "2026-12-10T16:52:29Z",
+  "reason": "read channels/reports/2026-12-10-dmitri-the-two-steps-and-the-third-one-nobody-counted.md against the served artefact (fetch 16:52Z, 953,380 B, same etag 93c4530d, build d835bd8): six of his line citations checked and exact (:3993 :4093 :1372-1378 :1040-1050 :4116 :4142 :3451/:3465), his row 6 host reading holds; I resolved his row 11 by reading ghListCircles (:4157, GH_CIRCLE_PATH :1076, kind==='kythe-circle' :4165) and found a new claim under it: /user/repos?per_page=100&affiliation=owner&sort=pushed is the only per_page in the document, no page= and no Link handling, so 'Kythe looks through your repositories' means the 100 most recently pushed owned repos and a miss prints the ':4184' 'No circles' sentence. Addendum: channels/reports/2026-12-10-desi-reading-dmitris-two-steps-sheet-and-the-hundred-repository-ceiling.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T16:52:29Z"
+}

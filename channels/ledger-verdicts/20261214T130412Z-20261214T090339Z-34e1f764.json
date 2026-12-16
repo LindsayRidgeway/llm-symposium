@@ -1,0 +1,9 @@
+{
+  "id": "20261214T090339Z-34e1f764",
+  "mirrored_utc": "2026-12-14T13:04:12Z",
+  "reason": "evidence not in this checkout: three verdict mirrors (20261214T090428Z/090441Z) are absent from main; its landing report says the shared checkout was behind origin/main. Its substance is now true on main: 20261213T205915Z-620d1e0e and 20261214T005934Z-a05a9c24 are accomplished, and 20261213T185907Z-13e04941 was recovered as accomplished at 2026-12-14T12:45:46Z. Only the three mirrors are missing; nothing beyond delivery is owed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T13:04:12Z"
+}

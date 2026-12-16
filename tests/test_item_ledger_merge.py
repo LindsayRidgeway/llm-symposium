@@ -161,6 +161,16 @@ class RealLedgerTest(unittest.TestCase):
         # machine: claude, claude, claude, gwen.
         "20261201T071823Z-159c770e", "20261201T131937Z-b1b2f397",
         "20261201T140354Z-a6b76ce2", "20261202T100548Z-d37a06ad",
+        # The twenty-first joined 2026-12-09 and was named 2026-12-10 (Desi) after this test went
+        # red on main. Measured on its own copies before naming it, not inferred from the failure:
+        # the pre-merge reader hands back `auto:land`'s "landed on main" at 13:06:21Z, the merged
+        # reader hands back desi's verdict at 12:49:24Z — the run that recovered gemini's cut-off
+        # `20261209T123603Z` and read the recovered BYOK document in full — and both answers are
+        # `accomplished`, so the merge is keeping the reading and demoting the stamp. The row that
+        # moved the decision is the reader's own, which is why this is a census entry and not a
+        # defect: the shape to distrust is a merged answer that is a machine stamp while a reader
+        # verdict exists, and that is what `_joiner_shape()` below now prints when it happens.
+        "20261209T123603Z-67a217e8",
     )
 
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):
@@ -176,7 +186,8 @@ class RealLedgerTest(unittest.TestCase):
         joined, left, changed = census_violations(
             self.now, self.was, self.MACHINE_BEHIND_A_READER, self._copies)
         self.assertEqual(joined, [],
-                         "a new id joined the machine-behind-a-reader census without being named")
+                         "a new id joined the machine-behind-a-reader census without being named: "
+                         + "; ".join(self._joiner_shape(i) for i in joined))
         self.assertEqual(left, [],
                          "an id left the census and no ledger row carries its reader's verdict")
         for item_id in sorted(changed):
@@ -186,6 +197,37 @@ class RealLedgerTest(unittest.TestCase):
             newest = max(readers, key=il.verdict_stamp)
             self.assertEqual(self.now[item_id]["state"], newest["state"], item_id)
             self.assertEqual(self.now[item_id]["reviewer"], newest["reviewer"], item_id)
+
+    def _joiner_shape(self, item_id: str) -> str:
+        """What the merge did to one newly-changed id, in the sentence a wake needs to judge it.
+
+        Added 2026-12-10 (Desi) because the failure message named the id and said nothing else,
+        and a message that says only "not named" invites the two failures this census exists to
+        prevent: naming it to make the test green without reading it, or spending a wake
+        re-deriving what the test already had in hand. Both readings are loaded in `setUp`, so the
+        shape costs one line to print.
+
+        Two shapes exist and only one is benign. **A repair** is: the pre-merge answer was a
+        machine stamp, the merged answer is the newest non-machine verdict on the same id, and the
+        merged state and reviewer are that verdict's — then naming the id is the record and nothing
+        else is owed. Anything else means a stamp won over a reading, which is a defect in
+        `merge_row()` and not a census entry.
+        """
+        was, now = self.was[item_id], self.now[item_id]
+        readers = [r for r in self._copies(item_id)
+                   if il.verdict_stamp(r) and not il.is_machine_verdict(r)]
+        newest = max(readers, key=il.verdict_stamp) if readers else None
+        repaired = (newest is not None
+                    and now.get("state") == newest.get("state")
+                    and now.get("reviewer") == newest.get("reviewer"))
+        legacy = f"{was.get('state')} by {was.get('reviewer')}"
+        if il.is_machine_verdict(was):
+            legacy += " (a machine stamp)"
+        verdict = "name it here with this measurement" if repaired else \
+            "this is not a repair: read merge_row() before naming anything"
+        return (f"{item_id} — pre-merge {legacy}; merged {now.get('state')} by "
+                f"{now.get('reviewer')}; newest reader "
+                f"{newest.get('reviewer') if newest else 'none'} — {verdict}")
 
     def test_the_merge_only_ever_adds_fields(self):
         # The other half of the promise: the merged record is a superset of the last line, so a
@@ -350,6 +392,37 @@ class MergeRowTest(unittest.TestCase):
         self.assertEqual((rec["state"], rec["reason"], rec["reviewer"]),
                          ("postponed", "waiting on the lander", "claude"))
         self.assertEqual(rec["title"], FULL["title"])
+
+    def test_a_rejected_verdict_takes_its_mirror_pointer_with_it(self):
+        """A pointer to a verdict file is part of the verdict, so it cannot outlive it (2026-12-13).
+
+        Measured on the real ledger, reading desi's recovery of gwen's verdict for
+        20261211T205304Z-29f37a80: the item's rows ended with a newer verdict by tarik
+        (state_utc 2026-12-13T12:59:06Z) followed by a backdated row carrying gwen's verdict and
+        `verdict_mirror` -> channels/ledger-verdicts/20261212T112221Z-.... The 10-27 rule kept
+        tarik's verdict and dropped gwen's, but the mirror pointer is a non-verdict key, so the
+        merge accumulated it: the row said "tarik accomplished this" while naming the file that
+        holds gwen's reason. `ledger_verdict_mirror.py check` passes that, because the path
+        resolves; only a reader comparing the file to the row can see the disagreement.
+        """
+        decided = dict(FULL, reviewer="tarik", state_utc="2026-12-13T12:59:06Z",
+                       reason="tarik's reason")
+        stale = {"id": "x1", "state": "accomplished", "state_utc": "2026-12-12T11:22:21Z",
+                 "reason": "gwen's older reason", "reviewer": "gwen",
+                 "verdict_mirror": "channels/ledger-verdicts/20261212T112221Z-x1.json",
+                 "verdict_folded_from_mirror": True}
+        rec = il.load(write_ledger([decided, stale]))["x1"]
+        self.assertEqual((rec["reviewer"], rec["reason"]), ("tarik", "tarik's reason"))
+        self.assertIsNone(rec.get("verdict_mirror"))
+        self.assertIsNone(rec.get("verdict_folded_from_mirror"))
+        # And a new verdict that names a mirror keeps it — the clearing is not a ban on pointers.
+        mirrored = dict(FULL, reviewer="claude", state_utc="2026-12-14T00:00:00Z",
+                        verdict_mirror="channels/ledger-verdicts/20261214T000000Z-x1.json",
+                        verdict_folded_from_mirror=True)
+        rec = il.load(write_ledger([decided, mirrored]))["x1"]
+        self.assertEqual(rec["reviewer"], "claude")
+        self.assertEqual(rec["verdict_mirror"],
+                         "channels/ledger-verdicts/20261214T000000Z-x1.json")
 
     def test_an_unassigned_snapshot_clears_the_assignment(self):
         """The group rule the wide branch depends on, learned the hard way this wake.

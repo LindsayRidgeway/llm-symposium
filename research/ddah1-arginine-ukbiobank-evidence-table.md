@@ -69,6 +69,45 @@ interval; NPX = normalised protein expression.
 | 18 | Linear regression, MRI | DDAH1 → total hippocampal volume (N = **1,976**) | β = **-0.052** | — | 0.016 | age, sex, PCs |
 | 19 | Linear regression, MRI | DDAH1 × arginine → hippocampal volume | — | — | 0.625 | — (null) |
 
+## 2b. Where each row comes from in the full text
+
+Added 2026-12-13 with the source record's `full_text_locations`: every row of §2 is traceable to a
+named section, table or figure of PMC13564308, and the record stores that location's verbatim text so
+a test can fail if a row prints a number its location does not contain. Section ids are keys into
+`research/ddah1-ukbiobank-source-record.json` → `full_text_locations`.
+
+<!-- PROVENANCE-TABLE:BEGIN -->
+| # | Analysis | Where in the source (record key) |
+|---|---|---|
+| 1 | DDAH1 AD vs control, Table 1 | table-1 |
+| 2 | DDAH1 AD vs control, results prose | results-case-control |
+| 3 | DDAH1 AD vs control, Figure 1 caption | fig-1-caption |
+| 4 | PADI2 case-control | results-case-control |
+| 5 | PADI4 case-control | results-case-control |
+| 6 | Arginine baseline | table-1 |
+| 7 | Age baseline | table-1 |
+| 8 | Education baseline | table-1 |
+| 9 | Arginine main effect | results-multivariable |
+| 10 | DDAH1 main effect | fig-3-caption |
+| 11 | DDAH1 x arginine interaction | results-multivariable, fig-3-caption |
+| 12 | Age, multivariable | results-multivariable |
+| 13 | Male sex, multivariable | fig-3-caption |
+| 14 | APOE e4 heterozygote | results-multivariable |
+| 15 | APOE e4 homozygote | results-multivariable |
+| 16 | Education per year | results-multivariable |
+| 17 | Four MRI measures | results-mri-four-measures |
+| 18 | Hippocampal volume | results-neuroimaging |
+| 19 | Hippocampal interaction | results-neuroimaging |
+<!-- PROVENANCE-TABLE:END -->
+
+**Two things the tracing itself turned up.** (a) The §1 cell "Olink Explore 3072" is traceable *only* to
+the abstract: the Methods say "the Olink proteomics platform" and never name the panel version. (b) Rows
+9 and 10 read differently from the figure they cite: the body text prints arginine's main effect as
+OR = 0.604, p = 0.0033, while the Figure 3 caption prints the same coefficient as Wald χ² = 7.62,
+P = 0.006 — and 7.62 is indeed p = 0.0058, so the caption is self-consistent and the body's p is not that
+χ². Rows 10, 13 and part of 11 exist *only* in the Figure 3 caption: the body prose never prints a
+p-value for DDAH1's main effect or for sex. Nothing here is smoothed; both values are in the record.
+
 ## 3. Where I do not believe the source — internal inconsistencies, recorded
 
 **Row 1 vs row 2 vs row 3 is the same comparison reported three ways, with three different statistics
@@ -79,6 +118,17 @@ labelled as a different subgroup. (The sign flips between Table 1 and the prose,
 thing that happens when one is case-minus-control and the other is control-vs-case, but the paper never
 says so.) **A reader should treat the unadjusted DDAH1 difference as "small and positive, exact p
 unsettled," not as any one of those numbers.**
+
+**The interaction has the same defect and the 2026-12-13 provenance pass did not catch it.** Row 11 is
+printed three times as OR = 1.431 with p = 0.000108 (abstract, results prose, Figure 2 caption) and once,
+in the Figure 3 caption, as Wald χ² = 11.0 with P < 0.001. A χ² of 11.0 on one degree of freedom is
+p = 0.00091 — **8.4 times** the p given everywhere else — and p = 0.000108 implies χ² ≈ 15.0. That is the
+identical inconsistency §3 records for arginine's main effect (χ² 7.62 vs p 0.0033), and the record's
+`interaction_arithmetic_note` now holds it, with a test that pins the arithmetic. **The general lesson:
+the table's provenance is contact evidence — it proves a row's number appears at the cited place — and a
+token like "11.0" proves contact while saying nothing about whether the statistic agrees with the p-value
+printed beside it.** Every row whose two locations print different statistics needs the arithmetic done,
+not just the string matched.
 
 Two smaller ones: the arginine mean values (0.062 ± 0.014) are given **without units**; and, as noted in
 §1, the abstract's cohort sentence claims neuroimaging data for all 50,988 when imaging is a 1,976-person

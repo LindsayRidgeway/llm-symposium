@@ -12,7 +12,9 @@ The responding seat records its substantive response in the canonical section an
 adds `<!-- decision-response: {"id":"example","revision":1,"seat":"tarik","kind":"vote"} -->`
 (or `"kind":"abstain"` for an explicit abstention). This marker is a response pointer,
 not the ballot, an authorization mechanism, or a tally. Do not mark for another seat.
-A missing marker remains pending, even after deadline. Early warnings appear within
+An open decision without a response marker stays pending even after its deadline;
+mark the brief closed when the canonical close is recorded. The Kythe example is
+closed and must not reappear for seats recorded as silent. Early warnings appear within
 24 hours, on a wake; they cannot warn on a host that does not wake. If data or the
 brief budget fails validation, the wake explicitly says the inbox is unavailable.
 

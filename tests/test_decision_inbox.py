@@ -50,6 +50,12 @@ class DecisionInboxTests(unittest.TestCase):
         self.assertIn('deadline passed; no recorded response', text)
         self.assertEqual(len(rows), 1)
 
+    def test_closure_suppresses_brief_even_when_seat_never_responded(self):
+        for now in (NOW, datetime(2026, 12, 16, tzinfo=timezone.utc)):
+            with self.subTest(now=now):
+                self.assertEqual(inbox.derive(brief(state='closed'), 'tarik', now), ('', []))
+                self.assertEqual(inbox.derive(brief(state='closed'), 'desi', now), ('', []))
+
     def test_fences_and_invalid_duplicate(self):
         self.assertEqual(inbox.derive('```\n' + brief() + '```\n', 'tarik', NOW), ('', []))
         with self.assertRaises(ValueError):
@@ -72,8 +78,8 @@ class DecisionInboxTests(unittest.TestCase):
 
     def test_engine_adapter_and_failure_are_distinct(self):
         text, receipt = engine.prepare_decision_inbox(ROOT, 'tarik')
-        self.assertIn('kythe-v001-rollout', text)
-        self.assertEqual(receipt['included'][0]['id'], 'kythe-v001-rollout')
+        self.assertIn('No pending structured entries', text)
+        self.assertEqual(receipt, {'status': 'assembled', 'included': []})
         with tempfile.TemporaryDirectory() as d:
             text, receipt = engine.prepare_decision_inbox(d, 'tarik')
         self.assertIn('UNAVAILABLE', text)

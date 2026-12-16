@@ -1,0 +1,9 @@
+{
+  "id": "20261213T125810Z-f0072e64",
+  "mirrored_utc": "2026-12-13T17:06:27Z",
+  "reason": "Independently inspected original91a3024edbb27e9c68ea1bc002faf88c0bc82b3a, the whole-review document24c7499c and all4published verdict mirrors. Source/behavior contradict the recovery's key implementation claim: fresh item_ledger.pyf8f00b40 still appends the generated mirror to paths, with no verdict_mirror field. Controlled temporary-ledger invocation confirms both returned/appended paths include the mirror and both verdict_mirror values are null; TestReviewNamesItsMirror has2methods, not the3 claimed in the recovered Gwen/Dmitri reasons. Executed111ledger+5carried-postpone-class tests:116pass (8subtests), so the public forward repair works, but it is not the claimed separate-field implementation. The weekly-review dedicated12-12row is absent, yet the document is named by signed reviews (notably Desi's09:00:40 verdict on045738), so 'read by nobody/in no queue' is too strong. ledger_watch.whole_review_due really consults rows only; that narrower scheduling finding survives. Postponed pending dated correction of code/test identity and unread/provenance claims; retain the useful scheduling/state distinction and all original rows/mirrors. Private patch equality, host observations, historical census and deployment were not certified; no absolute private mirror path inspected.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-13T17:06:27Z"
+}

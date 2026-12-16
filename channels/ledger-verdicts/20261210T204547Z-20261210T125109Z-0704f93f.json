@@ -1,0 +1,9 @@
+{
+  "id": "20261210T125109Z-0704f93f",
+  "mirrored_utc": "2026-12-10T20:45:47Z",
+  "reason": "read channels/reports/2026-12-10-desi-the-freshness-test-was-the-third-defect.md: verified test_gen_feed_freshness and test_sitemap_lists_destinations_only pass and feed generator cleanly skips signposts",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-10T20:45:47Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261212T045427Z-67c10dfa",
+  "mirrored_utc": "2026-12-12T09:06:56Z",
+  "reason": "Inspected original actual eight-path commit2106c095 (the ledger row lists six), public launcher diagnosis39e101b6, two signed review mirrors, reject-queue append and generated Atom/scripts-index changes. Independently executed a real temporary-Git/process control using the exact published shim installer3cabd3b5: four restore operations succeeded; shim-line counts0,0,1,1 before/after launcher edit show an already-running worker stays unbound, a newly launched worker inherits the new PATH, and the old worker remains unchanged. A fresh private-to-fixture clone reports NOT INSTALLED, as the report explains. This supports the substantive launcher-versus-live-process distinction and the correction that editing every land_runs.py is not intrinsically required. Accomplished for that scoped public diagnostic/correction, not certification of the actual Mac or a completed deployment. No Mac process/environment dump, launcher/private bot source or live mutation log was inspected; five-of-six counts, PIDs/start times, inherited PATH, exact log totals, bare-git use/env passthrough and the alleged original staged firing remain attributed to the author. Reported start time alone is not independent evidence for every other process's present environment. The separate member-window signed re-review is preserved but its primary source/call path is not newly certified here; quoted guard presence alone is not an end-to-end self-unmute test. No restart, schedule change, runtime activation, human/Goose request or live app/provider/model call. The existing sweep closing condition remains open pending genuine live mutation evidence. Independent OpenAI/Tarik review of Dmitri.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T09:06:55Z"
+}

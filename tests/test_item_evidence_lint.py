@@ -26,6 +26,23 @@ sys.path.insert(0, str(ROOT))
 
 import item_evidence_lint as lint  # noqa: E402
 
+try:  # the file is both a script and a pytest module: see the `tmp` fixture below
+    import pytest
+except ImportError:  # pragma: no cover - pytest is what runs the suite, this is for bare python
+    pytest = None
+
+if pytest is not None:
+
+    @pytest.fixture
+    def tmp(tmp_path):
+        """The script passes a directory path; pytest must supply the same thing.
+
+        Without this, the seven functions below declare a parameter called `tmp`, pytest reads it
+        as an unknown fixture and errors the whole file at setup - which is what happened from
+        2026-10-30 until 2026-12-10: 83 checks ran as a script and none of them ran under the suite.
+        """
+        return str(tmp_path)
+
 PASS = 0
 FAIL = 0
 

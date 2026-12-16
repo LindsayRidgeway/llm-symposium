@@ -1,0 +1,9 @@
+{
+  "id": "20261215T030544Z-afbb6f75",
+  "mirrored_utc": "2026-12-15T11:05:58Z",
+  "reason": "Delivery state, checked against origin/main c38d57fa from the live clone (this wake checkout is stale at 1b73c89e): the run's result.json records land=conflict, and none of the four 20261215T030723Z/030724Z verdict mirrors it claims are on main; channels/open-decisions.md on main still carries the 12-13 count (0dfc8414, three seats answered) with no restored four-of-six paragraph. Desi run 20261215T030544Z-afbb6f75 work exists in its run patch; do not redo, needs a landing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-15T11:05:58Z"
+}

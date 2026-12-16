@@ -1,0 +1,9 @@
+{
+  "id": "20261212T045554Z-1e969842",
+  "mirrored_utc": "2026-12-12T18:57:00Z",
+  "reason": "checked what it says it closed, in the tool and not by trusting the prose: item_ledger.load_judged() returns accomplished/desi for 20261210T225021Z-44ff512a (2026-12-11T06:53:42Z) and 20261211T045051Z-86b3a7cd (2026-12-11T10:54:37Z), so both items that were waiting on it are closed in channels/items.jsonl as well as in the mirrored verdicts; the raw last-row-wins reading that looks like a postponed is the documented replay-order caveat, not a collector defect. The three reports it names are all on main at ca06001e (2026-12-12T11:56Z) with Desi's reviewer notes at the foot, unaltered above the note. The withdrawal it mentions was of its own earlier claim and is recorded in the note, not left standing. Nothing outstanding.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T18:57:00Z"
+}

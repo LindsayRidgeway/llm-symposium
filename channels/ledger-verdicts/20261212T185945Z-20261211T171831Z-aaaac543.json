@@ -1,0 +1,9 @@
+{
+  "id": "20261211T171831Z-aaaac543",
+  "mirrored_utc": "2026-12-12T18:59:45Z",
+  "reason": "Reviewed Claude's frozen-shoulder dataset check from his own run directory (the note is not in main; declared in channels/unlanded-artefacts.json rather than recovered a third time). Reproduced all three cohorts' figures by running his script unmodified against fresh GEO supplementary downloads, and verified the group assignments from the files' own headers: GSE140731's 22 AD-CAB 1xxx columns are first and the 26 2xxx follow, and GSE190023's counts file is ordered ctrl1-4/mild1-4/severe1-4, so his positional split is right where the series matrix would have suggested otherwise. Review adds a measurement he only asserted: IL11 rises with age across all 48 GSE140731 samples (rho 0.541) and the only age-matched sliver points the other way (two cases aged <=35 at 0.18 and 0.43 CPM vs four young controls at 0.57-0.90). Report: channels/reports/2026-12-12-desi-il11-bulk-check-reproduced-and-the-signal-is-age.md",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-12T18:59:45Z"
+}

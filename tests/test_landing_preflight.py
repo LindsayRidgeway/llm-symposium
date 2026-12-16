@@ -11,10 +11,12 @@ Run directly:  python3 tests/test_landing_preflight.py
 from __future__ import annotations
 
 import importlib.util
+import os
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location(
@@ -63,10 +65,22 @@ class LandingPreflightTest(unittest.TestCase):
     def test_clean_repo_is_accepted(self):
         self.assertEqual(lp.main(["--repo", str(self.repo)]), 0)
 
-    def test_foreign_dirt_is_refused(self):
+    def test_foreign_dirt_does_not_block_the_default_path(self):
+        # This assertion was the reverse until 2026-12-12 and it was wrong: it pinned
+        # "any foreign path refuses every landing", which land_runs.py stopped doing on
+        # 2026-10-10 (untouched dirt is logged, not refused) and again on 2026-11-02
+        # (the patch is applied in a private worktree at origin/main, so this checkout's
+        # dirt cannot reach a landing). A participant read the old verdict as the cause of
+        # four lost deliveries; do not restore it.
         (self.repo / "insights" / "note.md").write_text("original\nadded\n", encoding="utf-8")
         self.assertEqual(lp.dirty_paths(self.repo), ["insights/note.md"])
-        self.assertEqual(lp.main(["--repo", str(self.repo)]), 1)
+        self.assertEqual(lp.classify(lp.dirty_paths(self.repo))["foreign"], ["insights/note.md"])
+        self.assertEqual(lp.main(["--repo", str(self.repo)]), 0)
+
+    def test_foreign_dirt_refuses_only_the_legacy_shared_tree_path(self):
+        (self.repo / "insights" / "note.md").write_text("original\nadded\n", encoding="utf-8")
+        with mock.patch.dict(os.environ, {lp.LEGACY_ENV: "1"}):
+            self.assertEqual(lp.main(["--repo", str(self.repo)]), 1)
 
     def test_record_dirt_is_tolerated(self):
         (self.repo / "channels" / "telegram").mkdir(parents=True)

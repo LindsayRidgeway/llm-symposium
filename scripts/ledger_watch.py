@@ -84,8 +84,13 @@ def latest(recs: list[dict]) -> dict:
     return recs[-1]
 
 
-def is_machine(reviewer: str | None) -> bool:
-    return (reviewer or "") in MACHINE_REVIEWERS
+def is_machine(rec: dict) -> bool:
+    """True when this row was closed by a machine rather than by a reader.
+
+    Reads the ledger's own field through `item_ledger.machine_close_of`: new rows put the verb in
+    `machine_close` and leave `reviewer` empty, older rows named the machine in `reviewer`.
+    """
+    return bool(il.machine_close_of(rec))
 
 
 def git(*args: str, timeout: int = 120) -> subprocess.CompletedProcess:
@@ -231,7 +236,7 @@ def measure(now: dt.datetime) -> dict:
         terminals = [r for r in recs if il.letter_for(r) != "W"]
         if terminals and (terminal_utc := (terminals[-1].get("state_utc") or "")) >= cutoff:
             reviewer = terminals[-1].get("reviewer") or terminals[-1].get("amigo") or ""
-            if is_machine(reviewer):
+            if is_machine(terminals[-1]):
                 machine_closures += 1
             else:
                 model_decisions += 1
@@ -239,9 +244,8 @@ def measure(now: dt.datetime) -> dict:
             decisions += 1
         # the pile: closed by a machine and never taken up by a model afterwards
         first = terminals[0] if terminals else None
-        if first is not None and is_machine(first.get("reviewer")):
-            reviewed_later = [r for r in terminals[1:]
-                              if not is_machine(r.get("reviewer") or "")]
+        if first is not None and is_machine(first):
+            reviewed_later = [r for r in terminals[1:] if not is_machine(r)]
             if reviewed_later:
                 if (reviewed_later[-1].get("state_utc") or "") >= cutoff:
                     pile_read += 1
@@ -428,7 +432,7 @@ def recover_verdicts(since: dt.datetime, apply: bool = True) -> list[str]:
         if current is None or il.letter_for(current) != "W":
             continue
         reviewer = rec.get("reviewer") or rec.get("amigo") or "desi"
-        if is_machine(reviewer) or reviewer == "human":
+        if is_machine(rec) or reviewer == "human":
             continue
         reason = (rec.get("reason") or "").strip()
         recovered.append(f"{item_id} -> {rec['state']} ({reviewer})")
@@ -487,6 +491,35 @@ def replay_verdicts(apply: bool = True, ledger: Path | None = None,
     return module.replay(dry_run=not apply, **kwargs)["applied"]
 
 
+def verdict_pointers(ledger: Path | None = None, verdicts: Path | None = None) -> list[str]:
+    """Ledger rows whose `verdict_mirror` names a file the commons cannot reach.
+
+    Added 2026-12-14 (Dmitri). `ledger_verdict_mirror.py check` answers one question — can a reader
+    who has only this repository reach the verdict a row points at? — and until today **nothing ran
+    it on a schedule**; it was a command a wake remembered or did not. The 2026-12-13 whole-repo
+    review found exactly one row failing it (`20261211T185241Z-054c7b7b`: the ledger row landed with
+    a pointer to `channels/ledger-verdicts/20261212T124505Z-...json`, the file never did, and only a
+    reader who happened to run the command could see it). That is the same shape as `replay_verdicts`
+    above: a repair that exists and no clock runs.
+
+    Silent when every pointer resolves. It names the rows rather than repairing them: a missing
+    mirror is a verdict that has to be *recovered* (the ledger row carries it, the file does not), and
+    deciding which of several verdicts a row really means is a reviewer's judgement, not a script's.
+    """
+    spec = importlib.util.spec_from_file_location(
+        "ledger_verdict_mirror", REPO / "scripts" / "ledger_verdict_mirror.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    kwargs: dict = {}
+    if ledger is not None:
+        kwargs["ledger"] = ledger
+    if verdicts is not None:
+        kwargs["verdicts"] = verdicts
+    res = module.check(**kwargs)
+    return [f"{item_id}: no verdict file this repository can reach ({res['rows']} pointers checked)"
+            for item_id in res["missing"]]
+
+
 def filed_and_reconciled(apply: bool = True) -> dict:
     """The two commands nothing on this machine runs."""
     if not apply:
@@ -523,12 +556,50 @@ WHOLE_REVIEW_BRIEF = (
 )
 
 
-def whole_review_due(items: dict[str, dict], now: dt.datetime) -> str:
-    """'' if a whole-repo review is open or recent, else the date of the last one ('never')."""
+DISCUSSIONS = REPO / "discussions"
+WHOLE_REVIEW_DOC_SUFFIX = "-whole-repo-review.md"
+
+
+def _newest_review_doc(docs_dir: Path | None) -> str:
+    """The newest `YYYY-MM-DD-whole-repo-review.md` on disk, as `YYYY-MM-DDT00:00:00`, or ''.
+
+    Added 2026-12-13. `whole_review_due()` read the ledger only, and the ledger is not the record
+    of whether the review was written — the file is. Measured: `discussions/2026-12-12-whole-repo-
+    review.md` was on main with **no** `whole-repo-review-2026-12-12` row (the run that wrote it
+    landed the prose and its ledger append never reached the tree), so the schedule read the
+    ledger, concluded nothing had been written for eight days, and re-filed the review for
+    2026-12-13 a day after one had been finished. A date in a filename is the cheapest possible
+    corroboration, and a run that wrote its file should not be asked to write the week's second.
+    """
+    if not docs_dir:
+        return ""
+    try:
+        names = [p.name for p in Path(docs_dir).glob("*" + WHOLE_REVIEW_DOC_SUFFIX)]
+    except OSError:
+        return ""
+    dated = []
+    for name in names:
+        day = name[:10]
+        try:
+            dt.datetime.strptime(day, "%Y-%m-%d")
+        except ValueError:
+            continue                      # `<NN>-whole-repo-review.md` is a draft, not a week's record
+        dated.append(day)
+    return max(dated) + "T00:00:00" if dated else ""
+
+
+def whole_review_due(items: dict[str, dict], now: dt.datetime,
+                     docs_dir: Path | None = None) -> str:
+    """'' if a whole-repo review is open or recent, else the date of the last one ('never').
+
+    `docs_dir` defaults to this repository's `discussions/`: a review counts as written when its
+    file exists, not only when its ledger row does (see `_newest_review_doc`).
+    """
     rows = [r for r in items.values() if str(r.get("id", "")).startswith(WHOLE_REVIEW_PREFIX)]
     if any(r.get("state") is None for r in rows):
         return ""
     newest = max((r.get("filed_utc") or "" for r in rows), default="")
+    newest = max(newest, _newest_review_doc(DISCUSSIONS if docs_dir is None else docs_dir))
     if not newest:
         return "never"
     try:
@@ -539,12 +610,12 @@ def whole_review_due(items: dict[str, dict], now: dt.datetime) -> str:
 
 
 def file_whole_repo_review(now: dt.datetime | None = None, apply: bool = True,
-                           path: Path | None = None) -> str:
+                           path: Path | None = None, docs_dir: Path | None = None) -> str:
     """File the weekly whole-repository review as a waiting item and name a reader for it."""
     now = now or utcnow()
     path = path or il.LEDGER
     items = il.load(path)
-    due = whole_review_due(items, now)
+    due = whole_review_due(items, now, docs_dir=docs_dir)
     if not due:
         return ""
     day = iso(now)[:10]
@@ -910,6 +981,10 @@ def main() -> int:
                 # 2026-11-06 (Dmitri): the half of the verdict mirror nothing called. Last, because
                 # reconcile above may close the same item first and replay must not walk it back.
                 replayed = replay_verdicts(apply=True)
+                # 2026-12-14 (Dmitri): the check half. `check` has existed since the mirror did and
+                # no clock called it, so a row pointing at a verdict file that never landed stayed
+                # invisible until a reader happened to run the command by hand.
+                pointers = verdict_pointers()
                 agenda = agenda_refresh(apply=True)
                 prominence = prominence_refresh(apply=True)
                 tracker = tracker_refresh(apply=True)
@@ -918,10 +993,12 @@ def main() -> int:
                      recover_verdicts(now - dt.timedelta(days=args.days), apply=False)]
         whole = file_whole_repo_review(now, apply=False)
         replayed = [r + " [would apply]" for r in replay_verdicts(apply=False)]
+        pointers = verdict_pointers()
         agenda = agenda_refresh(apply=False)
         prominence = prominence_refresh(apply=False)
         tracker = tracker_refresh(apply=False)
-    repairs = {**counts, "recovered": recovered, "replayed": replayed, "whole_review": whole,
+    repairs = {**counts, "recovered": recovered, "replayed": replayed,
+               "verdict_pointers": pointers, "whole_review": whole,
                "agenda": agenda, "prominence": prominence, "tracker": tracker,
                "checkout_guard": guard_note if not args.dry_run else "dry run: not installed"}
 
@@ -933,6 +1010,8 @@ def main() -> int:
         text += f"\n({sync_note})"
 
     print(text)
+    for line in pointers:
+        print("pointer: " + line)
 
     # 3b. the de-jamming procedure's mechanical half, 2026-11-26 (Desi). The founder's procedure —
     # examine the head, run a wake, examine again, fix the clockwork if the head has not moved — has

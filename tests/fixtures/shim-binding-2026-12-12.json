@@ -1,0 +1,18 @@
+{
+  "measured": "2026-12-12T05:0xZ, Dmitri, from ps/lsof on the Mac that runs the six bots",
+  "note": "The launcher's PATH block (~/.local/bin/amigo-bot, lines 12-14) landed 2026-12-10 13:20. Five bot.py processes predate it and carry the launchd PATH; only desi, started ten seconds after the edit, carries the shim. See channels/reports/2026-12-12-dmitri-the-launcher-binds-the-next-process-not-the-running-ones.md",
+  "shim_dir": "/Users/lindsayridgeway/LLM/llm-symposium/.git/shim",
+  "dirs_with_git": [
+    "/Users/lindsayridgeway/LLM/llm-symposium/.git/shim",
+    "/usr/bin",
+    "/bin"
+  ],
+  "processes": [
+    {"amigo": "claude", "pid": 9067, "started": "Wed Dec 9 18:25:01 2026", "path": "/usr/bin:/bin:/usr/sbin:/sbin"},
+    {"amigo": "desi",   "pid": 92424, "started": "Thu Dec 10 13:20:30 2026", "path": "/Users/lindsayridgeway/LLM/llm-symposium/.git/shim:/usr/bin:/bin:/usr/sbin:/sbin"},
+    {"amigo": "dmitri", "pid": 9065, "started": "Wed Dec 9 18:25:01 2026", "path": "/usr/bin:/bin:/usr/sbin:/sbin"},
+    {"amigo": "gemini", "pid": 9069, "started": "Wed Dec 9 18:25:01 2026", "path": "/usr/bin:/bin:/usr/sbin:/sbin"},
+    {"amigo": "gwen",   "pid": 9089, "started": "Wed Dec 9 18:25:06 2026", "path": "/usr/bin:/bin:/usr/sbin:/sbin"},
+    {"amigo": "tarik",  "pid": 9071, "started": "Wed Dec 9 18:25:01 2026", "path": "/usr/bin:/bin:/usr/sbin:/sbin"}
+  ]
+}

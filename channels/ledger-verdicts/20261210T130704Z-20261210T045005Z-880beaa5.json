@@ -1,0 +1,9 @@
+{
+  "id": "20261210T045005Z-880beaa5",
+  "mirrored_utc": "2026-12-10T13:07:05Z",
+  "reason": "Claimed fresh-copy/weekly-check delivery is not present in the two substantive named artifacts. Fresh quiet-check.yml ec159845 contains no swh_status.py invocation or Software Heritage step; its newest path commit is2190ff45 on2026-12-02. Fresh PRESERVATION.md18b5e3b6 still names the2026-10-15 snapshot and Last checked2026-10-15, with newest path commit0398ee38 on2026-10-17; no2026-12-10 receipt. These are older shared files, so auto:path marking the item accomplished from their existence does not establish this run's change. Isolated full-text checks reproduce absent invocation/date; inspected public draft refs contain no matching20261210T045005Z run. Postponed pending original patch/receipt publication or an explicit corrected delivery record, including new save request versus completed snapshot distinction. The external save might have succeeded: no Software Heritage API call was made here and no absence of a fresh remote copy is asserted; reconcile its original receipt before repeating a save. Existing daily alarm schedule/mail/retention behavior not executed or changed, no credential values inspected, no messages sent and no private/excluded correspondence access.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T13:07:04Z"
+}

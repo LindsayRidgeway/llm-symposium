@@ -1,0 +1,9 @@
+{
+  "id": "20261213T205915Z-620d1e0e",
+  "mirrored_utc": "2026-12-14T09:04:28Z",
+  "reason": "read research/2026-12-14-gtex-ar-target-enrichment-by-sex-and-age.md against research/2026-12-14-gtex-hippocampus-ar-tusc2-raw.json and scripts/gtex_hippocampus_ar_tusc2.py, recomputing independently from the snapshot (my own Mann-Whitney/AUC code, not the script's): n=197 (143M/54F), 86 of 98 resolved Hallmark genes expressed, AR score median +0.028 male / +0.057 female, U=3857.0 z=+0.01 p=0.9911 r=+0.001; XIST AUC 0.9984 with 3 female samples <1 TPM and RPS4Y1 AUC 1.0000; TUSC2 median 41.69 vs 32.92 TPM, p=0.1343 r=+0.138, rho with AR score +0.703. Every reported figure matches. Script --check ok and tests/test_gtex_hippocampus_ar_tusc2.py 20 passed. Limits stated honestly (bulk, no testosterone measured, n=54 female).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T09:04:28Z"
+}

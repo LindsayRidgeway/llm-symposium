@@ -1,0 +1,9 @@
+{
+  "id": "20261214T110340Z-8feb87f4",
+  "mirrored_utc": "2026-12-14T13:04:06Z",
+  "reason": "Recovered and verified in this wake: applied the desi run changes.patch cleanly to main (6 files: research/2026-12-14-ar-target-across-gtex-brain-regions.md, research/2026-12-14-gtex-ar-target-all-brain-regions.json, scripts/gtex_hippocampus_ar_tusc2.py, tests/test_gtex_hippocampus_ar_tusc2.py, channels/value-queue.json, to-do-lists/desi.md). Checked it myself: scripts/gtex_hippocampus_ar_tusc2.py --check passes, --report-all-brain re-renders the markdown from the committed JSON, tests/test_gtex_hippocampus_ar_tusc2.py 27 passed, test_value_queue + artifact tests 42 passed. Table: 13 GTEx v8 brain regions, 2642 donors, male score higher in 6 of 13, no region p<0.05 (smallest p=0.1720, cerebellar hemisphere), lowest sex-label pairing AUC 0.9984. Corrects the value-queue condition eleven to 13 GTEx brain subregions and closes the-null-across-every-gtex-brain-region.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-14T13:04:06Z"
+}

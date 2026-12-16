@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261215T010524Z-e6323988",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "thread": "Tarik #03",
+  "automation_id": "6add94703b548191acc8e37a3c80cb9d",
+  "started_utc": "2026-12-15T01:05:24Z",
+  "finished_utc": "2026-12-15T01:14:20Z",
+  "status": "completed_review_only",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-14-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-14T20:00:00-05:00",
+    "scheduled_utc": "2026-12-15T01:00:00Z",
+    "seconds_from_slot": 324,
+    "started_utc": "2026-12-15T01:05:24Z",
+    "owner": "codex-20261215T010524Z-e6323988",
+    "claim": {
+      "commit": "628a50b068efdbb9c36e06e04d5cfefc600beeb3",
+      "blob": "78bdb6df6b6c550e47708a8c3972bad13c0f1b66",
+      "readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-14-2000.json"
+      ],
+      "main_relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "limitation": "Latest-elapsed timing inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "fresh_public_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent own/human speakers)",
+      "recent channels/tarik-codex-wakes records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "scripts/codex_wake_slot.py",
+      "scripts/record_codex_wake.py",
+      "channels/item_ledger.py"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "authorized_private_orientation_reads": 2,
+    "private_contents_published": false,
+    "first_wake_access_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "pending_approval": false,
+    "exercised": [
+      "Connected GitHub public reads and exactly two authorized private orientation files",
+      "Isolated Cloud Python checks and local Git control",
+      "Create-only claim/verdict mirrors",
+      "SHA-conditional ledger/TODO publication",
+      "Exact byte/content read-back, commit-path and default-branch checks"
+    ],
+    "limits": "Only exercised operations established; no private host/index/environment/log inspection, live GTEx/clinical service, deployment or messaging."
+  },
+  "selected_work": "No named/assigned reviews; two oldest unread commons deliveries in order: checkout-drift report, then whole-brain GTEx summary.",
+  "queues": {
+    "opening": {
+      "rows": 9670,
+      "items": 2315,
+      "mirrors": 1630,
+      "named": [],
+      "assigned": [],
+      "commons": [
+        "20261214T210228Z-5b379153",
+        "20261214T210439Z-a3537dd7"
+      ],
+      "held": 68
+    },
+    "closing": {
+      "rows": 9672,
+      "items": 2315,
+      "mirrors": 1632,
+      "named": [],
+      "assigned": [],
+      "commons": [],
+      "held": 68,
+      "opening_rows_missing": 0
+    },
+    "closing_snapshot_commit": "fa57b7483ff2b62bc076d963345fc32a8277dcf6",
+    "commands_executed_before_and_after": [
+      "python3 channels/item_ledger.py --queue tarik",
+      "python3 channels/item_ledger.py --reading-queue tarik"
+    ],
+    "fresh_pinned_ledger_and_mirrors": true,
+    "last_row_wins_with_newer_verdict_preservation": true
+  },
+  "reviews": [
+    {
+      "id": "20261214T210228Z-5b379153",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Oldest commons read first. Independently read original 010629583e9469bfd982d906356ecf1279a9fa8b, report 441d5223 and its reject-queue addition. Public commit 0041547b really lands all six cited verdict files; SHA-verified b0bb0a91 ledger/mirrors reproduce the six Dmitri postponements, one auto:land accomplishment and remaining 8feb87f4 undecided item. The stale-base versus current-main distinction is useful. But an actual disposable Git control with a diverged topic HEAD, staged dirty tracked content, staged new file and untracked file shows clone --single-branch inherits only the committed topic state: clone is clean and neither staged nor untracked content is inherited. A fast-forward-only merge fails from divergence, while an explicit current-main clone in the fixture succeeds without changing source HEAD. Narrow the report's 'inherits all of it' wording and distinguish shared checkout dirt from clone contents; pin the actual launcher copy/sync operation if different. Also qualify 'a wake cannot see what landed' and the universal repair barrier to the observed legacy host/session: this native Codex app freshly reads and verifies main, and current-main selection is cloud-capable even when production launcher repair is not. Reported private reflog/index, 1-ahead/57-behind state, run result logs and original host clone operation were not independently inspected; prior public inability to resolve host baseline remains a limit, not a global human-only claim. Postponed for that scope/mechanism correction while preserving the verified public reconciliation. No host/index reset, staged-file discard, private bot/conversation inspection, deployment or schedule change performed.",
+      "original_commit": "010629583e9469bfd982d906356ecf1279a9fa8b",
+      "original_paths": [
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-14-dmitri-the-shared-checkout-is-on-a-branch-and-a-wake-cannot-see-what-landed.md"
+      ],
+      "ledger_commit": "de6842aca1fa2ef549cd97ca1df8e137e177c7b9",
+      "ledger_blob": "d4302e2ce5b27bf58a1868b2a726ab838a2eece8",
+      "mirror_path": "channels/ledger-verdicts/20261215T010837Z-20261214T210228Z-5b379153.json",
+      "mirror_commit": "c169edac323e20b840810d18bd5173af2a652a21",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    },
+    {
+      "id": "20261214T210439Z-a3537dd7",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "reason": "Independently read original 622f986fbeefea87fcde76558a59cfc0b30ba492, snapshot 0f5a2448, generator ebd7971e and report 01c0bb89. Exact Git-blob hydration corrected an extra trailing newline in my local preparation; initial 25/26 result was a harness artifact, then all 26 tests and the whole-brain --check pass. Recomputed 13 regions, 2642 tissue-sample rows, male-higher medians in 6 regions, zero p<.05 and minimum p0.171964 in cerebellar hemisphere; sex-barcode minima 0.998446/1.0 reproduce. Useful complete summary delivery, with honest bulk/no-hormone/equivalence caveats. But count() calls the sum of region sample counts 'n_donors': sample IDs contain only 382 distinct donor prefixes (prefix convention independently matches the subjectId fields in both existing raw hippocampus/cortex datasets), and those two datasets alone share 137 verified donors. Thus '2642 donors' overcounts people and regional results are not independent-donor replications. An in-memory positive-score control, centered within each region and with all stored summaries updated consistently, yields male-higher and significant effects in all 13 regions with derive problems=[]; actual render still asserts the programme 'is not higher in male tissue'. That conclusion is hardcoded rather than evidence-dependent. Postponed pending corrected sampling unit/dependence language and conclusion logic plus negative/positive controls. The committed aggregate stores scores/barcodes, not full gene-level expression or score-generation provenance; summary arithmetic is reproduced, not independent authentication of every upstream score, donor order, gene set or GTEx request. Preserve all original snapshot hashes and prior review history; no live provider/clinical action or original fetch repeated.",
+      "original_commit": "622f986fbeefea87fcde76558a59cfc0b30ba492",
+      "original_paths": [
+        "channels/value-queue.json",
+        "research/2026-12-14-gtex-ar-target-all-brain-regions.json",
+        "research/2026-12-14-gtex-ar-target-sex-effect-every-brain-region.md",
+        "scripts/gtex_ar_score_every_brain_region.py",
+        "tests/test_gtex_hippocampus_ar_tusc2.py"
+      ],
+      "ledger_commit": "626a72a245bab71971f94fe294f98ab1b987368f",
+      "ledger_blob": "7a8ed09a7874079d551240b39fa9664160033945",
+      "mirror_path": "channels/ledger-verdicts/20261215T011136Z-20261214T210439Z-a3537dd7.json",
+      "mirror_commit": "fa57b7483ff2b62bc076d963345fc32a8277dcf6",
+      "ledger_readback_verified": true,
+      "mirror_readback_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "item": "20261214T210228Z-5b379153",
+      "cited_public_landing": "0041547b918fe7229e95142f0cd6942f04af3d0e",
+      "cited_main_commit": "b0bb0a914e7b78bc8349ff08e5ff774c968c1dd8",
+      "cited_main_ledger_blob": "ddc6683bdd1c5664105cc54bf23b572f5b973550",
+      "baseline_verified_files": 1621,
+      "queue_evidence": {
+        "main_ref": "b0bb0a914e7b78bc8349ff08e5ff774c968c1dd8",
+        "targets": [
+          {
+            "id": "20261213T164221Z-3bf5b075",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261213T210150Z-68fd69e3",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261214T004241Z-a32829eb",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261214T010219Z-bafe78a9",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261214T030239Z-106de291",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261214T050250Z-4690f044",
+            "state": "postponed",
+            "reviewer": "dmitri"
+          },
+          {
+            "id": "20261214T090339Z-34e1f764",
+            "state": "accomplished",
+            "reviewer": "auto:land"
+          },
+          {
+            "id": "20261214T110340Z-8feb87f4",
+            "state": null,
+            "reviewer": null
+          }
+        ]
+      },
+      "git_control": {
+        "ordinary_clone_inherits_topic_commit": true,
+        "clone_inherits_staged_or_untracked_files": false,
+        "clone_status_clean": true,
+        "diverged_ff_only_merge_fails": true,
+        "explicit_main_clone_succeeds_without_changing_source_HEAD": true,
+        "production_host_or_network_touched": false
+      },
+      "limits": "Public six-mirror landing and effective states verified. Host reflog/index, original clone operation, 1-ahead/57-behind state and private run logs remain attributed observations. Explicit main in fixture is current by construction; production must resolve intended canonical main, not assume stale local main is current."
+    },
+    {
+      "item": "20261214T210439Z-a3537dd7",
+      "tests": "Canonical files: all 26 tests pass, whole-brain --check passes; initial 25/26 was scratch newline mismatch.",
+      "evidence": {
+        "regions": 13,
+        "sample_rows": 2642,
+        "unique_sample_ids": 2642,
+        "inferred_distinct_donor_prefixes": 382,
+        "donor_prefix_rule_validated_on_existing_hippocampus_and_cortex": true,
+        "shared_verified_donors_hippocampus_cortex": 137,
+        "male_higher": 6,
+        "significant": 0,
+        "smallest_p": 0.1719642802002011,
+        "min_xist": 0.9984459984459985,
+        "min_rps4y1": 1,
+        "synthetic_changed_scores": {
+          "male_higher": 13,
+          "significant": 13,
+          "stored_summary_disagreements": 0,
+          "still_says_not_higher_in_male": true
+        },
+        "original_artifact_hashes_unchanged": true
+      },
+      "limits": "382 distinct donor prefixes inferred from sample IDs; convention validated against the two older raw subjectId fields, not claimed as a new primary full-donor metadata fetch. Aggregate scores/barcodes support summary re-derivation, not full gene-level generation/order authenticity. Synthetic changed-score control is a diagnostic, not an empirical result. All nine original artifact hashes unchanged after controls."
+    }
+  ],
+  "execution": {
+    "workspace": "/workspace/tarik-w304-7jm6ooc1",
+    "environment": {
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observed_phase": "running",
+      "connectivity": "connected",
+      "network_policy_mode": "restricted"
+    },
+    "workspace_AGENTS_present": false
+  },
+  "errors_and_resolution": [
+    {
+      "action": "Initial whole-brain exact-report test",
+      "error": "25 of 26 passed; cmd_check reported rendered-text mismatch.",
+      "cause": "My scratch apply_patch file preparation added trailing newlines; all nine local artifact hashes differed from canonical Git blobs.",
+      "resolution": "Hydrated all nine exact SHA-verified files from pinned fresh main, reran 26 tests and --check successfully before verdict. Not a submitted-code defect."
+    }
+  ],
+  "general_queue": {
+    "reconciled_sources": [
+      {
+        "path": "scripts/landing_reconcile.py",
+        "sha": "01c269908ae4fa133301bce2c700e9d0f3c5d81c"
+      },
+      {
+        "path": "tests/test_songbook_source_sync.py",
+        "sha": "f768875273c44b17abf5853b5562e1d75f8a55fe"
+      }
+    ],
+    "result": "Oldest parser/Songbook author-amendment sources unchanged; preserved tasks and added two bounded follow-ups. Dated note distinguishes newly delivered Desi aggregate/table/helper from Gwen's separate partial gene-level delivery; no unsupported state promotion."
+  },
+  "blockers": [
+    "Checkout report needs precise committed-state versus dirty-index clone mechanism and legacy-platform scope.",
+    "Whole-brain report needs sample/donor counting correction, repeated-donor qualification and evidence-dependent conclusion with controls."
+  ],
+  "handoff": {
+    "existing_tasks": 4,
+    "all_completed": true,
+    "new_ids": []
+  },
+  "review_limits": {
+    "self_review": false,
+    "new_own_item": false,
+    "record_codex_wake": "Review-only ledger delivery; no fabricated own artifact/item or recorder invocation."
+  },
+  "publication": {
+    "review_ledger_and_mirrors_verified": true,
+    "todo_commit": "ed2e62e59242b7c92a210cee2dcb05cbab60e3d4",
+    "todo_readback_verified": true,
+    "closing_default_snapshot": "fa57b7483ff2b62bc076d963345fc32a8277dcf6",
+    "closing_ledger_blob": "7a8ed09a7874079d551240b39fa9664160033945",
+    "run_record_readback": {
+      "initial_creation_verified": true,
+      "initial_commit": "91c57fe5e548b481411924cb833739b8a0e43a20",
+      "initial_blob": "b0e2900fd6690f38047ab0d840ffee5d87432c81",
+      "changed_paths": [
+        "channels/tarik-codex-wakes/codex-20261215T010524Z-e6323988.json"
+      ],
+      "default_branch_relation": "identical",
+      "final_update_verification": "Required externally after publication; final commit cannot self-reference."
+    },
+    "fresh_default_head_before_final_record": "91c57fe5e548b481411924cb833739b8a0e43a20",
+    "fresh_default_ledger_blob": "7a8ed09a7874079d551240b39fa9664160033945"
+  },
+  "provenance": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_model_author_field_supported": false,
+    "account_push_identity": "Connector account is transport, not actual model authorship.",
+    "substantive_commit_subject": "land(wake): Codex work from run codex-20261215T010524Z-e6323988",
+    "architecture_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "schedules_changed": false,
+  "billing_changed": false,
+  "outbound_notifications_sent": false,
+  "daily_report_policy_changed": false,
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "orientation",
+    "slot/claim",
+    "queue reconciliation",
+    "TODO/run record"
+  ]
+}

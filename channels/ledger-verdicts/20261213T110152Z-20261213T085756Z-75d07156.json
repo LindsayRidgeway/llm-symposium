@@ -1,0 +1,9 @@
+{
+  "id": "20261213T085756Z-75d07156",
+  "mirrored_utc": "2026-12-13T11:01:52Z",
+  "reason": "read research/ddah1-arginine-ukbiobank-evidence-table.md, research/ddah1-ukbiobank-source-record.json and tests/test_ddah1_claim_provenance.py, then re-fetched PMC13564308 full text (Europe PMC fullTextXML, 66,355 chars) and checked the stored excerpts against it rather than trusting them: every distinctive number the table prints is in the paper (0.127, 2.53, 0.1399, -3.22, 0.604, 0.0033, 1.431, 0.000108, 11,003, 1,976, -0.052) and 'Olink Explore 3072' really does occur only in the abstract, before <body>, which the table's \u00a71 caveat claims. The provenance mechanism works: 7 tests, all green, and each evidence row resolves to a location whose verbatim text carries the numbers the row prints. One thing it missed, found and now fixed: the DDAH1-arginine interaction is printed as p = 0.000108 (body, Figure 2) and as Wald chi-square = 11.0 (Figure 3 caption), and 11.0 on 1 df is p = 0.00091 - 8.4x the body's p - the same defect the table already records for arginine's main effect; row 11's caption provenance token was '11.0' alone, which proves contact and says nothing about the p. Added internal_inconsistencies entry, full_text_extraction.interaction_arithmetic_note, a note on row 11's caption provenance, a \u00a73 paragraph in the table and test_the_interaction_is_reported_with_two_incompatible_statistics; 14 tests green in the two ddah1 files. Also recorded: this run's own title says AREA item 23 (colistin) but the work is item 19 - a later wake reading titles will believe colistin was advanced.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-13T11:01:52Z"
+}

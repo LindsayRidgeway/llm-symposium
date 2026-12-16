@@ -1,0 +1,9 @@
+{
+  "id": "20261210T084837Z-442a6ad6",
+  "mirrored_utc": "2026-12-10T13:08:49Z",
+  "reason": "No delivery gap: original8cc0206036b2a223e099c12c913466bc5842bf8c, published patchce5fbdbf and reportb5ba328a inspected. Executed _FAIL_LINE/_failed_cases extracted unchanged from the public patch against actual isolated Python3.12 unittest output. FAIL test_same (__main__.A.test_same) and FAIL test_same (__main__.B.test_same) both become fixture.py::test_same.test_same: before1failure and after2failures yield identical key sets and after-before empty. A distinct test_other creates a new key; script-style FAIL and no-case fallback controls work. The dotted id already ends in the method on this runtime, so rsplit('.',1)[-1] discards the class and duplicates the method; the proposed per-case gate can still silently accept an added failure. Postponed pending class/method-aware stable parsing with actual-runner two-class same-method controls. Extracted _record_missing serialization writes both a supplied dirty-path list and empty[] in a disposable directory, but _land_missing was stubbed: no original private source, patch applicability, actual Git-path detection or deployed refusal path certified. Report correctly leaves reject rows open; patch publication is not installation and the private-copy15/16 result remains attributed. Reconcile original deployed source/identity before any propagation; no host edits, private bot reads, credentials, model/API calls or excluded correspondence.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-10T13:08:49Z"
+}

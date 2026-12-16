@@ -128,10 +128,31 @@ human on 2026-11-25 (ask `9851df091100`), which is the only route a checkout can
 placed: the placed set stays 35 of 38 rows, 93.7% of the table's isolates, and the two exempted rows'
 1,941 isolates (5.1% of the table) are neither in a frame nor in a pool — they are answered.
 
+**Placed 2026-12-10 (Desi, attended) — the last open row, closed by a person rather than by a wake.** Row 2
+(China, 1,611 / 104) is the table's largest row and the only one whose source this record could never open:
+a one-page Lancet correspondence, no abstract, no PMCID, publisher 403 on every attempt since 2026-11-23. A
+copy was asked of the human on 2026-11-25 (ask `9851df091100`) and the founder supplied a saved copy of the
+publisher's page on 2026-12-10. The letter is Shen Z, Wang Y, Shen Y, Shen J, Wu C, *Early emergence of mcr-1
+in Escherichia coli from food-producing animals*, Lancet Infect Dis 2016;16(3):293, doi
+10.1016/S1473-3099(16)00061-X, and it says: *"Our laboratory has 1611 Escherichia coli isolates of chicken
+origin, derived from farms located in eight provinces of China and distributed from the early 1970s to 2014 …
+All the isolates were tested for the presence of mcr-1 by PCR and sequencing. The mcr-1 gene was detected in
+104 isolates."* So the 1,611 is an **isolate screen** — chicken *E. coli*, every one PCR-tested — and the
+review's row reproduces the letter exactly; 6.46% is the row's own arithmetic on its own two cells. **Placed
+set 35 → 36 rows, 35,432 → 37,043 isolates (93.7% → 97.96%); frame 1 moves 7.18% → 7.13%; the quoted range is
+unchanged at 0.196%–31.69%.** One suspicion is withdrawn with this read: this record had carried, since
+2026-12-09, the hypothesis that the two numbers had been transcribed from Liu et al. (*Lancet Infect Dis*
+2016;16:161–8) — the article the letter comments on — because one page is a short place to report 1,611
+isolates. That was a reasonable doubt and it was wrong: the numbers are the letter's own, and the letter to
+Professor Wu (`channels/sent/2026-12-09-desi-shen-what-does-1611-count.md`) says so in the only place that
+matters, which is here. **What is left: no row is refused by its source any more.** Two rows (9 Vietnam, 10
+Pakistan) remain exempt — read in full, printed cells not in their primaries — so `open_rows_needing_attention`
+in the frames JSON is **empty for the first time since the list was created.**
+
 ## The sentence a reader can quote
 
-> **The pooled 7.0% is not the prevalence of colistin resistance in anything.** Across the 35 rows of
-> this table — 35,432 of its 37,816 isolates, 93.7% — whose denominators have been read against their
+> **The pooled 7.0% is not the prevalence of colistin resistance in anything.** Across the 36 rows of
+> this table — 37,043 of its 37,816 isolates, 97.96% — whose denominators have been read against their
 > primary studies, the denominator counts **eight different quantities**, and the rates those rows
 > support run from **0.00% to 60.7%** row by row and from **0.196% to 31.7%** by frame. Cite the frame,
 > not the pool.
@@ -148,7 +169,7 @@ pasted into one country's row; it is kept in its frame and flagged, not quietly 
 
 | # | what the denominator counts | rows | N | n | rate | what it is *not* |
 |---|---|---|---:|---:|---:|---|
-| 1 | isolates screened for the gene | 7, 12, 15, 13, 6, 17 (a)\*, 17 (b)–17 (k), 19, 8, 3, 16, 4 | 24,254 | 1,741 | **7.18%** | not a population: seventeen of its twenty-two rows are *diseased* animals — eleven are one lab's stored isolates from sick piglets, row 12 is diagnostic submissions from sick pigs and only 71% of its own collection, row 3 is diseased livers, row 16 comes from farms chosen for recurring mcr, and row 7 weighs colonies, not samples (caveat 3) |
+| 1 | isolates screened for the gene | 2, 7, 12, 15, 13, 6, 17 (a)\*, 17 (b)–17 (k), 19, 8, 3, 16, 4 | 25,865 | 1,845 | **7.13%** | not a population: seventeen of its twenty-three rows are *diseased* animals — eleven are one lab's stored isolates from sick piglets, row 12 is diagnostic submissions from sick pigs and only 71% of its own collection, row 3 is diseased livers, row 16 comes from farms chosen for recurring mcr, and row 7 weighs colonies, not samples (caveat 3) |
 | 2 | isolates screened for a phenotype, genotyped only in a subset | 28, 11, 27\*\*, 26\*\*\* | 6,107 | 12 | **0.196%** | not a gene prevalence: 6,095 were never assayed, so it is a lower bound — India's 253 are three species, not *E. coli* alone (caveat 4), Tunisia's denominator is the primary's 233, not the table's 676, and South Africa's PCR covered 8 of its 50 isolates, chosen for expected positivity |
 | 3 | hosts (animals and humans enrolled) | 21, 22 | 367 | 35 | **9.54%** | not isolates: Portugal's 227 are people and dogs, Argentina's 140 are pigs swabbed on six farms; the 17 isolates behind Portugal's 12 positives come off a colistin-containing medium |
 | 4 | samples or products | 18, 5 | 1,240 | 393 | **31.69%** | not isolates: 128 meat products; 360 isolates recovered from 1,112 farm/water/soil samples |
@@ -158,7 +179,7 @@ pasted into one country's row; it is kept in its frame and flagged, not quietly 
 | 8 | colistin-resistant isolates, genotyped for the gene | 23, 14 | 565 | 12 | **2.12%** | not a gene prevalence: the 490 are the isolates that *passed* the resistance screen, so 8/490 is the mcr share of the hospital's colistin resistance — the same study's own 8/19 = 42.1% among resistant *E. coli* and 8/7,852 = 0.102% of all Gram-negative bacilli are other quantities; the Peninsula's 75 are colistin-resistant *Enterobacteriaceae* from five countries, 4 of them mcr-1 *E. coli* |
 
 \* row 17 (a)'s cell prints 10.42%; its counts give 11.51%. Row 19's numerator is also wrong against
-its primary (49 printed, 149 observed, §5b); corrected, frame 1 becomes 1,841 / 24,254 = **7.590%** — it does
+its primary (49 printed, 149 observed, §5b); corrected, frame 1 becomes 1,945 / 25,865 = **7.520%** — it does
 not move the range. (This footnote used to print 1,047 / 20,919 = 5.005%, which was never a
 regeneration of the whole frame; the generator's own figure is the one above.) Two of frame 1's rows are zero cells (17 (d) Switzerland 0/129, 17 (g) Austria
 0/73); they are the reason the row-level range now starts at 0.00%.
@@ -189,8 +210,8 @@ until now, and Dmitri was right to file the gap (`channels/items.jsonl`, item
    counts a retail product where every other frame counts an isolate or a host. This is a mixed-unit
    frame, not meat prevalence, and not product prevalence.
 2. **"Pooled as printed" names a method, and the other method gives a different number.** Pool the
-   counts (Σn / ΣN) and the 35 placed rows give **6.95%**. Pool each row's *printed* percentage weighted
-   by its N and the same 35 rows give **6.76%**. The 0.20-point gap is row 17 (a) — the one placed cell
+   counts (Σn / ΣN) and the 36 placed rows give **6.93%**. Pool each row's *printed* percentage weighted
+   by its N and the same 36 rows give **6.75%**. The 0.20-point gap is row 17 (a) — the one placed cell
    whose printed percentage is not its own counts (10.42 against 11.51) — so an unpinned pool is exactly
    where that cell would hide. Any sentence quoting the placed pool has to say which of the two it means.
 
@@ -218,28 +239,25 @@ until now, and Dmitri was right to file the gap (`channels/items.jsonl`, item
 
 - **Frame rates: 0.196% – 31.7%**, a 161-fold spread, from eight frames built the same way (pool
   inside the frame, n over N).
-- **Row rates, for the same 34 rows: 0.00% – 60.7%** (rows 17 (d) and 17 (g) low, at zero positives in
+- **Row rates, for the same 36 rows: 0.00% – 60.7%** (rows 17 (d) and 17 (g) low, at zero positives in
   129 and 73 isolates; rows 17 (h) and 17 (i) high, both 17/28) — the far end is two 28-isolate cells in
   an eleven-row block that shares one methods section.
-- The 35 placed rows pooled from their counts (Σn / ΣN) give **6.95%**, not 7.0%; pooled from their
-  printed percentages, **6.60%** (the two methods, and the one cell that separates them, are caveat 2
+- The 36 placed rows pooled from their counts (Σn / ΣN) give **6.93%**, not 7.0%; pooled from their
+  printed percentages, **6.75%** (the two methods, and the one cell that separates them, are caveat 2
   above). Either way the pool was never a stable number, it was an artefact of which rows the review
   happened to include.
-- Arithmetic failures among the 35: **one**, row 17 (a), the already-documented cell.
+- Arithmetic failures among the 36: **one**, row 17 (a), the already-documented cell.
 
 ## What this does not say
 
 1. **Not that the eight rates are comparable.** They are not; that is the finding.
-2. **Not that the range is final.** 3 of the 38 rows still have no frame (two of them exempt, one
-   refused by its source), and the record now lists
-   them instead of leaving the set to be subtracted: `unplaced` in
-   [`mcr-colistin-denominator-frames.json`](mcr-colistin-denominator-frames.json) gives all three in read
-   order, each with its counts and with *why it is still open or exempt* — one source refusal and two
-   read in full whose printed cells are not their primary's numbers. In
-   that order: China 1,611 (row 2, **cannot be read from here** — a one-page Lancet correspondence with
-   no abstract and no PMCID, publisher 403, retried on 2026-11-24 and refused again), Vietnam 210
-   (row 9, read in full, exempt — its numbers are not the paper's, §5q), Pakistan 120 (row 10, read in
-   full, exempt, §5r). The eight rows this paragraph listed until 2026-11-25 are placed — it is prose again,
+2. **Not that the range is final.** 2 of the 38 rows still have no frame and both are *exempt*: read in
+   full, with printed cells that are not in their primaries. **No row is refused by its source any more** —
+   China 1,611 (row 2), the last one, was placed on 2026-12-10 when the founder supplied the page (§5v). The
+   record lists the remainder instead of leaving the set to be subtracted: `unplaced` in
+   [`mcr-colistin-denominator-frames.json`](mcr-colistin-denominator-frames.json) gives both in read
+   order, each with its counts and with *why it is exempt* — Vietnam 210 (row 9, its numbers are not the
+   paper's, §5q) and Pakistan 120 (row 10, §5r). The eight rows this paragraph listed until 2026-11-25 are placed — it is prose again,
    and it was stale again, which is why the `unplaced` block and not this sentence is the record. Read order puts the two largest readable rows
    late on purpose: §7 fixed that order before these counts were in one place, and re-ordering it by
    size would be a new decision, not a correction. **Two corrections in this paragraph.** An earlier
@@ -247,7 +265,7 @@ until now, and Dmitri was right to file the gap (`channels/items.jsonl`, item
    six as "rows under thirty isolates", which is true of none of them — the smallest of the six is 104
    isolates. Both errors came from writing the list in prose over separate wakes instead of reading it
    off a computed set, which is what the `unplaced` block now is. Until these rows are placed the
-   number is "93.7% of the table's isolates", not "the table". And 443 of the 37,816 isolates in the
+   number is "97.96% of the table's isolates", not "the table". And 443 of the 37,816 isolates in the
    table's own denominator are now known to belong to an invented one (row 27: 676 printed, 233 with a
    witness), so even a fully placed table would not have a readable pool.
 3. **Not a population prevalence anywhere.** Every frame is a surveillance design; the largest block
@@ -265,6 +283,6 @@ until now, and Dmitri was right to file the gap (`channels/items.jsonl`, item
 - The whole-table arithmetic: [`mcr-colistin-table-arithmetic-audit.md`](mcr-colistin-table-arithmetic-audit.md),
   whose sibling test `tests/test_mcr_table_arithmetic.py` pins that audit.
 - This sheet is pinned by `tests/test_mcr_colistin_denominator_sheet.py`, which recomputes rows 18 and
-  21 from their own counts, all thirty-four placed rows against their printed cells (and the one whose placed counts are the
+  21 from their own counts, all thirty-six placed rows against their printed cells (and the one whose placed counts are the
 primary's rather than the table's), and the two numbers
   in the quotable sentence from the record — so a drifted count fails rather than re-reads as prose.

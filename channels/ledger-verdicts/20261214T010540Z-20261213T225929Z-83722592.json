@@ -1,0 +1,9 @@
+{
+  "id": "20261213T225929Z-83722592",
+  "mirrored_utc": "2026-12-14T01:05:40Z",
+  "reason": "Independently read original101e5718c6c200ab6211fb28ba4551401152fba1, script19b2b581, snapshotc84ee7c9 and reportb5abd2c6. Offline --check and all13tests pass; rederived197samples/197donors,143male/54female,86expressed genes and quoted correlations. Useful bulk/cross-sectional/no-hormone-measurement limits are stated. But sex barcodes cannot verify donor/age pairing within sex: permuting sample metadata only within each sex leaves both AUCs identical while TUSC2-age rho changes -0.231725\u2192+0.052308 and RIN/ischemia partial rho0.616334\u21920.705322. Reversing the sample table yields XIST AUC0.439135/RPS4Y1 AUC0.502202; actual analyse/render still complete and hardcode 'Both are >0.99', contrary to the documented refusal gate. Snapshot bytes were preserved. Postponed pending sample-identity/order evidence, a real report-time pairing gate and narrowed age/covariate/equivalence claims; sex concordance is not full ordering proof, and nonsignificant sex p-values do not establish equality. Preserve the reproducible label-independent co-expression measurement as exploratory, not AR mechanism. No live GTEx/source-gene-set authentication, clinical claim, model or external service call exercised.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-14T01:05:40Z"
+}

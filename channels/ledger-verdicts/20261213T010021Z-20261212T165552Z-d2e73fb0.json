@@ -1,0 +1,9 @@
+{
+  "id": "20261212T165552Z-d2e73fb0",
+  "mirrored_utc": "2026-12-13T01:00:21Z",
+  "reason": "The finding is wrong and I measured it against both landers: 'staged-but-uncommitted files in the shared checkout block every delivery' stopped being true twice \u2014 since 2026-10-10 land_runs.py refuses only a dirty path the patch also touches (untouched dirt is logged), and since 2026-11-02 no landing applies into the shared checkout at all (private git worktree at origin/main). The REFUSED verdict this report leaned on was scripts/landing_preflight.py asserting the dead rule; I repaired that tool and its test this wake (6/6 green) so it cannot tell the next wake that again. What refuses landings today is 'conflict' on the merge.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-13T01:00:21Z"
+}

@@ -1,0 +1,156 @@
+{
+ "record_for": {
+  "pmid": "42763063",
+  "pmcid": "PMC13753851",
+  "doi": "10.1016/j.mad.2026.112253",
+  "title": "Mitochondrial Calcium Sensor Tusc2 Protects the Aging Hippocampus from Proteostasis Collapse in a Sex-Specific Manner",
+  "journal": "Mechanisms of Ageing and Development",
+  "agenda_item": "28",
+  "why": "the primary record of item 28, whose research question asks whether androgen signalling modifies TUSC2-mediated mitochondrial calcium regulation"
+ },
+ "full_text_source": {
+  "route": "NCBI E-utilities efetch, db=pmc, id=PMC13753851, retmode=xml",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13753851&retmode=xml",
+  "fetched": "2026-12-13T19:0xZ",
+  "bytes": 141010,
+  "sha256_of_fetched_file": "90aa82ab68a6f01c6690c38da5cad0cfae58b6c41ea7898bf3f77d8995679dd6",
+  "note": "the JATS XML is NOT committed: the article is not in the open-access subset (the PMC OA service returns 404 for PMC13753851, and Europe PMC answers supplementaryFiles with 'Article with id PMC13753851 is not open access one'), so redistribution is not ours to make. What is committed is a verbatim excerpt per locator, the access facts, and a hash of the file this record was read from."
+ },
+ "access_class": "free to read at PMC (E-utilities served the body XML, 141010 bytes); NOT open access — no redistribution licence, supplementary files withheld by licence class",
+ "design": "male and female systemic Tusc2 (Fus1) knockout mice, hippocampus, RNA-Seq plus proteomics at 4 months; human context from GTEx and AlzData expression",
+ "outcomes_reported": [
+  "hippocampal transcriptome (male vs female KO vs WT)",
+  "hippocampal proteome (male KO vs WT)",
+  "protein aggregate size and PSD-95 laminar distribution (imaging)",
+  "TUSC2 expression by age across 54 human tissues (GTEx)",
+  "TUSC2 and calcium-handling gene expression in Alzheimer's disease datasets (AlzData)"
+ ],
+ "outcomes_NOT_reported": [
+  "any androgen measurement (serum or tissue)",
+  "any androgen manipulation (gonadectomy, AR agonist or antagonist)",
+  "an androgen-receptor target-gene readout",
+  "sex chromosome complement vs gonadal hormone separation",
+  "cell-type-resolved responses",
+  "a completed protein-aggregation assay in males (the paper says it is under way)",
+  "any data accession or public deposit identifier"
+ ],
+ "term_counts": {
+  "method": "case-insensitive substring count on the whitespace-normalised text, tags stripped; body = everything before the reference list",
+  "body": {
+   "androgen": 0,
+   "testosterone": 0,
+   "dhea": 0,
+   "estrogen": 5,
+   "estradiol": 0,
+   "gonad": 0,
+   "sex hormone": 1,
+   "hormone": 2
+  },
+  "whole_article_including_references": {
+   "androgen": 0,
+   "testosterone": 0,
+   "dhea": 0,
+   "estrogen": 6,
+   "estradiol": 0,
+   "gonad": 0,
+   "sex hormone": 1,
+   "hormone": 2
+  }
+ },
+ "claims": [
+  {
+   "id": "c01",
+   "locator": "INTRODUCTION/p1",
+   "quote": "why males and females differ so profoundly in mitochondrial resilience and susceptibility to cognitive decline",
+   "reading": "The paper's own statement of the sex question is mitochondrial resilience, not hormones: no androgen, testosterone or DHEA appears anywhere in the text."
+  },
+  {
+   "id": "c02",
+   "locator": "INTRODUCTION/p6",
+   "quote": "we performed RNA-Seq and proteomic analyses of HP tissue from 4-month-old male and female mice",
+   "reading": "The entire experiment is two omics datasets at one age (4 months), in both sexes. There is no gonadectomy, no hormone assay, no receptor agonist or antagonist."
+  },
+  {
+   "id": "c03",
+   "locator": "RESULTS/MOUSE MODEL DATA/Male-Specific Endocrine Dysregulation./p1",
+   "quote": "Analysis of 24 endocrine-related DEGs revealed extensive neuroendocrine remodeling",
+   "reading": "The only section with 'endocrine' in its title reports 24 differentially expressed genes. A reader scanning for hormones will find gene expression, not circulating androgens."
+  },
+  {
+   "id": "c04",
+   "locator": "RESULTS/MOUSE MODEL DATA/Male-Specific Endocrine Dysregulation./p1",
+   "quote": "19 of 24, or 79.2%, of DEGs encode GPCRs",
+   "reading": "The finding underneath the label is GPCR and neuropeptide remodelling (dopamine, somatostatin); it is not a steroid-hormone result and the paper does not claim one."
+  },
+  {
+   "id": "c05",
+   "locator": "RESULTS/MOUSE MODEL DATA/Differential Gene Expression in Male and Female Tusc2 KO Hippocampi./Female DEGs: UPR Activation./p1",
+   "quote": "eight canonical UPR mediators",
+   "reading": "The female arm's relative protection is a transcript signature of the unfolded protein response — measured in females, not explained by any measured hormone."
+  },
+  {
+   "id": "c06",
+   "locator": "DISCUSSION/p4",
+   "quote": "estrogen-associated resilience may buffer mitochondrial and endoplasmic-reticulum stress responses in Tusc2 KO females",
+   "reading": "The only hormone the paper proposes is estrogen, in females, and the sentence is a 'may'. Nothing in the paper proposes an androgen mechanism in males."
+  },
+  {
+   "id": "c07",
+   "locator": "DISCUSSION/p5",
+   "quote": "sex hormones do not confer uniform protection or vulnerability",
+   "reading": "The general model the authors commit to is that hormones shift timing, not direction. That model is compatible with the item's hypothesis and does not test it."
+  },
+  {
+   "id": "c08",
+   "locator": "DISCUSSION/p2",
+   "quote": "Direct assessment of protein aggregation in male hippocampi using detergent-based sequential fractionation is currently under way",
+   "reading": "The aggregate-accumulation claim is explicitly unfinished in this paper; a table that treats it as a completed result would overstate the source."
+  },
+  {
+   "id": "c09",
+   "locator": "DISCUSSION/p6",
+   "quote": "they were performed on whole hippocampal tissue and therefore do not resolve cell type-specific responses",
+   "reading": "Whole-tissue omics: a cell-type-specific androgen effect on TUSC2 could not have been seen here even if it exists, so absence of an androgen signal is not evidence of absence."
+  },
+  {
+   "id": "c10",
+   "locator": "RESULTS/HUMAN DATA/TUSC2 Expression Progressively Declines with Aging./p1",
+   "quote": "Analysis across six age brackets and 54 tissues revealed progressive, significant decline in 11 of 13 brain regions",
+   "reading": "The human half is a GTEx expression survey of TUSC2 by age. Sex and hormone variables are not the subject of it, so it cannot carry the bridge either."
+  },
+  {
+   "id": "c11",
+   "locator": "METHODS/Bioinformatics and Pathway Analyses/Pathway Analysis./p1",
+   "quote": "Tusc2 expression levels in the context of aging and Alzheimer’s Disease were analyzed using human data from the GTEx and AlzData databases",
+   "reading": "The human data are named, which is what makes the next action on this item machine-doable at all: GTEx carries sex and age, so the androgen question can be asked of it directly."
+  },
+  {
+   "id": "c12",
+   "locator": "BACK/DATA AVAILABILITY STATEMENT/p1",
+   "quote": "The data that supports the findings of this study are available in the supplementary material of this article",
+   "reading": "No GEO, PRIDE, SRA or other accession appears anywhere in the text. The data statement points at supplementary files; there is no deposit to query, so the item's 'retrieve the public deposit' step has nothing to retrieve."
+  }
+ ],
+ "agenda_item_next_actions_after_this_reading": [
+  {
+   "was": "Retrieve full texts via institutional or interlibrary route",
+   "state": "done for 42763063, still open for 42763064",
+   "why": "the full text of 42763063 was read this wake through E-utilities; 42763064 has no deposit (pmcid null, inEPMC N) and remains a person's click"
+  },
+  {
+   "was": "Retrieve public Tusc2 data deposit once the accession is identified",
+   "state": "void, not blocked",
+   "why": "c12: the data statement names supplementary files and the text carries no accession; there is nothing to retrieve. Do not re-open this as human-blocked — it is answered."
+  },
+  {
+   "was": "Audit the PROSPERO registration of the Keren et al. review",
+   "state": "still open, blocked on an API key",
+   "why": "unaffected by this reading; PROSPERO's API refuses unkeyed requests and its UI is a JavaScript shell"
+  },
+  {
+   "was": null,
+   "state": "new, and this reading is what makes it possible",
+   "why": "the androgen question can be asked of the source the paper itself names (c11): test androgen-receptor target-gene enrichment in GTEx hippocampus by sex and age, then ask whether it co-varies with TUSC2 expression. That is machine work, and it is the first step on this item that is neither paywalled, keyed, nor waiting on a person."
+  }
+ ]
+}

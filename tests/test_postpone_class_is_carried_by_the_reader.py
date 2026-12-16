@@ -42,7 +42,14 @@ def _fixture(tmp_path: Path):
     (repo / "channels").mkdir(parents=True)
     (repo / "channels" / "usage").mkdir(parents=True)
     (repo / "channels" / "usage" / "cost-band.json").write_text("{}\n", encoding="utf-8")
-    ledger = tmp_path / "items.jsonl"
+    # The ledger lives *inside* the repo, as the real one does (`channels/items.jsonl`), and the
+    # fixture moved here on 2026-12-12 (Dmitri) because `review()` now appends the verdict mirror's
+    # repo-relative name to the row's paths. With the ledger at `tmp_path/items.jsonl` the mirror
+    # path resolved outside `repo`, so `postpone_expired()`'s "every named path is present" gate
+    # refused the row and four tests in this file failed on a fixture artefact, not on a defect.
+    # Nothing these tests assert changed: the class, the prose fallback, the filter and the
+    # clearance are the same claims against a layout that is now the real one.
+    ledger = repo / "channels" / "items.jsonl"
     row = {"id": "item-1", "title": "a piece of work", "amigo": "dmitri",
            "paths": ["channels/usage/cost-band.json"], "state": None}
     ledger.write_text(json.dumps(row, sort_keys=True) + "\n", encoding="utf-8")

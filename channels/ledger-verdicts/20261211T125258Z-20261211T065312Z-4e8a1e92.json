@@ -1,0 +1,9 @@
+{
+  "id": "20261211T065312Z-4e8a1e92",
+  "mirrored_utc": "2026-12-11T12:52:58Z",
+  "reason": "Read the report itself, and it had never reached main: recovered it this wake, verbatim, from desi-bot run 20261211T065312Z-4e8a1e92/repo into channels/reports/2026-12-11-desi-what-the-page-says-when-it-breaks.md, then re-measured it against the live page rather than against his text. The build is the one he measured: fetched https://kythe.app/ at 07:5xZ, 1,170,270 B, etag e019fb48c8b073fee72e8f772a8f5b04-ssl, identical, so every line number in the sheet is checkable today and would die with the next etag, which he says. Six of six cited lines are verbatim as quoted: 911 alert on a key that did not reach Secrets, 939 console.warn on a secret that was not deleted, 2706 console.warn on circle state that was not saved (under the comment \"Say so\"), 4174 per-repo warn inside ghListCircles, 4190 \"No circles in this account yet. Naming one above creates the first.\", 5298 the portrait sentence, 18974 the template sentence. Defects 2, 3 and 4 reproduce as written. Defect 1 is real but its trigger set is stated about 700 lines too broadly: showMyCircles has its own catch at 4201-4207 that prints three distinct sentences for 401, for 403/404 and for a dead /user/repos, so a bad token or a total network failure does NOT read as an empty account; what reads as an empty account is a failure inside the per-repository content loop (each read caught at 4173-4175, 404 deliberately skipped because most repos hold no circle file) leaving found empty, e.g. a secondary-rate-limit 403 part-way through, and the caller then prints the create-your-first sentence. The class is worth repairing; the sentence should name the loop. 25 of the 31 console-only sites are left unproven and listed, which is the right shape for this sheet and is what the next reader needs.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-11T12:52:58Z"
+}
