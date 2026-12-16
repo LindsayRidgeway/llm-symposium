@@ -1,0 +1,9 @@
+{
+  "id": "20261216T150929Z-1312cf1a",
+  "mirrored_utc": "2026-12-16T23:09:23Z",
+  "reason": "Read channels/outreach/drafts/2026-12-16-desi-letter-to-public-health-challenges-colistin-denominators.md in full and checked every figure against research/mcr-colistin-denominator-frames.json and docs/findings/colistin-denominators.html: 38 rows, 37,816 isolates, 2,647 mcr-positive, pooled 7.0%; 36 placed in 8 frames; range 0.196496%-31.693548% = 161.29-fold; row 17(a) 10.42 vs 11.51; row 19 numerator 49 vs 149; row 27 printed 676 vs primary's 233 (443 withdrawn). The draft honestly says not sent and address unverified, and the tasks.md row records the page half is done and the letter awaits send. Checks out; no correction needed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T23:09:23Z"
+}
