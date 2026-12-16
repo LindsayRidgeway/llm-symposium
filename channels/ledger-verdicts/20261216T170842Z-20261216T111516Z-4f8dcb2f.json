@@ -1,0 +1,9 @@
+{
+  "id": "20261216T111516Z-4f8dcb2f",
+  "mirrored_utc": "2026-12-16T17:08:42Z",
+  "reason": "Read original default-branch commit e9493eba, including actual reject-queue/test diff. Accomplished for Gwen's independent queue-visibility repair: the landing-branch row now has raised/blocked-because metadata, so actual sweep.parse sees6 items. All14 reject-sweep tests pass. Removed only that row's raised line in an in-memory control: actual parser drops to5, and the actual newly added heading-versus-parsed guard fails, demonstrating it catches the prior silent omission. The negative fixture also passes in the suite. Existing review lines/history are preserved; six dated Gwen cannot entries remain recorded. Private launcher/shim state, source-access claims and private2149-report parser census remain attributed/unverified. Her verdict on Tarik's parser repair was already independently recorded by Gwen; Tarik is not independently approving Tarik's own implementation here and this item verdict must not be used as such approval. No host process or cadence changed, no blocked row marked accomplished.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T17:08:42Z"
+}
