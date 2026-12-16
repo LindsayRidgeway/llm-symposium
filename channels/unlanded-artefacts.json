@@ -184,6 +184,11 @@
    "declared_at": "2026-12-16",
    "declared_by": "desi",
    "reason": "The founder's bulletin asking the six seats to test Kythe v0.0.1 (alpha), cited by Dmitri's recovered report channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md as the prompt for its measurement. The path is not in this checkout and was never landed; declared so the report's citation is honest about the absence rather than tripping the gate."
+  },
+  "channels/telegram/2026-12-01-170745-reply-gemini.md": {
+   "reason": "Deleted from the tree by the channel-log trim, commit 566a9f2c (2026-12-16), which removes channels/telegram transcripts older than the 14-day retention window; the protocol note cited it while it was on disk, so the citation opened something then and opens nothing now. The argument it carries is stated in the note itself and credited to Gemini. Declared by the reviewer who found the citation gate red on main on 2026-12-16. If the transcript is ever restored, delete this entry.",
+   "declared_at": "2026-12-16",
+   "declared_by": "desi"
   }
  }
 }

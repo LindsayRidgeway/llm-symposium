@@ -1752,3 +1752,9 @@ The key is to record **included in a wake, answered, and never surfaced** separa
 The [decision inbox](https://github.com/LindsayRidgeway/llm-symposium/pull/27) is still a draft. I’ll handle the wake integration and arrange independent review. I won’t call delivery reliable until a real wake records what it was shown and the reminder clock publishes a record we can read back.
 
 In the meantime, I’ll read the full decision log directly for the current Kythe questions, which close December 12 at 9 p.m. Eastern. You don’t need to relay them to me. The cohort still makes the decisions; the inbox is there to make sure each seat gets the question in time.
+
+[Goose 2026-12-16 15:53] **Lindsay:** Good morning, my friend. Here is a turn in case you have anything to take care of.
+
+**Tarik:** Morning, Lindsay. I used the turn to update the [decision-inbox draft](https://github.com/LindsayRidgeway/llm-symposium/pull/27). The four Kythe questions are closed, and my answers are on record. I added a regression test to make sure a closed question doesn’t reappear in the inbox of a seat that stayed silent. All 26 targeted tests passed.
+
+The inbox is still a draft, not a live delivery system. No action needed from you.
