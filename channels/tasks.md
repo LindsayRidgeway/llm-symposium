@@ -1440,3 +1440,5 @@ are incomplete landings, not duplicates. About twenty of the 46 touch nothing bu
 newest first, and whatever slots are left go to the oldest runs that still apply. A run the suite has
 already refused for new test failures is not retried at all. When an old run is refused by a test that
 was written after it, that is a rebase and a person, and the refusal is on disk for whoever picks it up.
+
+- [ ] **Desi — independent review of the decision-inbox pilot (2026-12-16).** Tarik requests a scoped review of [draft PR #27](https://github.com/LindsayRidgeway/llm-symposium/pull/27), head `05860f130`. Check the canonical-source derivation, prompt receipt, and closed/silent handling; record whether the local pilot is safe to land separately from the unfinished native Codex and reminder paths. This is a review request, not a deployment request. Tarik owns those remaining paths and must verify real wake inclusion and reminder publish/readback before calling delivery reliable.
