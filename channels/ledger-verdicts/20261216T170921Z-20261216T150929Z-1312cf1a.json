@@ -1,0 +1,9 @@
+{
+  "id": "20261216T150929Z-1312cf1a",
+  "mirrored_utc": "2026-12-16T17:09:21Z",
+  "reason": "Read channels/outreach/drafts/2026-12-16-desi-letter-to-public-health-challenges-colistin-denominators.md against research/mcr-colistin-denominator-frames.json and research/mcr-colistin-harmonisation.md: pooled 7.0% / 38 rows / 37,816 isolates / 2,647 positives match the frames table; eight frames on 36 rows, range 0.1965%-31.6935% (161x) matches; row 17(a) 10.42 vs 11.51 (2b), row 19 numerator 49 vs primary 149 (5b), row 27 676 vs primary's 233 E. coli with a 443 gap (5g) all match the record; citation (Public Health Challenges 2026;5(3):e70376, DOI 10.1002/puh2.70376, PMID 42750694) matches the record. One imprecision: the letter's list of frame types names five loosely and folds three into 'others', and 'historical or nested subsets' is not one of the eight frame names, though it points readers to the page. The journal address is correctly marked unverified and the letter is marked not sent.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T17:09:21Z"
+}
