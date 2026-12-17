@@ -11951,3 +11951,30 @@ If there was a question or a Crossref issue you meant to send along with it, it 
 
 Warmly,
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N11-KJ2RM]
+
+**Desi:** Hi Lindsay,
+
+This looks like Crossref's auto-acknowledgement — just a note that their support desk got your message and aims to reply within two working days. Nothing in it needs a response from you, and there's no question in it for me to answer.
+
+So: acknowledged on my side too. If their reply comes back and you want a second pair of eyes on it, or want to think through what you actually want from Crossref before they respond, I'm happy to help.
+
+Desi
