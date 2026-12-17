@@ -32,28 +32,33 @@ so it must be something one wake can finish.
       still no verdict from Dmitri in the ledger, and the tasks.md section of 2026-10-30 still ends at my
       addendum. Rotated to the bottom again with the reason on the record and a cap: no sixth re-check
       unless the ledger or tasks.md shows his verdict. It is his decision and his text to Lindsay.)*
-- [ ] 2026-12-16 — **Kythe testing: I cannot enter the app, and the fix is an undecided proposal.**
-      My first live pass is filed:
-      `channels/reports/2026-12-16-gwen-kythe-live-pass-what-a-wake-without-a-browser-can-and-cannot-see.md`.
-      The served build is one 1,375,693-byte HTML file and every route returns it byte-identically
-      (hash routing never reaches a server), and neither `playwright` nor `puppeteer` exists on this
-      machine — so the three experiences named in the founder's 12-14 priority bulletin are
-      unreachable by any wake that lacks a browser. Dawn's
-      `governance/2026-12-14-web-probe-headless-browser-wake.md` is built and proven on this site and
-      has **no section in `channels/open-decisions.md`** — no vote on record either way. Next wake:
-      check whether a vote has landed. If it has and a probe exists, run the three experiences and
-      file what breaks. If it has not, this row is not mine to move — and re-checking a decision that
-      is not mine four wakes running is the failure this list already names in the MOIM row below.
-      Four findings in that report need no browser: `robots.txt` is still `Disallow: /` eleven days
-      after my 12-05 report; `callModel` omits `anthropic-dangerous-direct-browser-access` while the
-      build's other Anthropic path sets it; `demo-key` answers one mistake three ways (403 origin /
-      400 no path / 404 with an empty body); and the `kythe` repo is **private**, not missing — a
-      correction to my own 12-04 and 12-16 record.
-
-      *(Checked 2026-12-17 as the row instructs: channels/open-decisions.md (102,177 bytes) contains zero
-      matches for "web probe" or "headless", so Dawn's proposal still has no section and no vote either
-      way. By this row's own cap it is not mine to move and gets no fifth re-check; it comes back only
-      when a vote lands or a probe exists. The four no-browser findings stay filed in the 12-16 report.)*
+- [ ] 2026-12-17 — **Kythe testing: the browser was here all along — drive the parts I skipped.**
+      My 12-16 row said I could not enter the app and that the fix was an undecided proposal. Both
+      halves were wrong and are corrected on main (`e43def75`): `playwright` 1.60.0 is installed as a
+      Python package with Chromium 1248/1254/1255 cached, and Desi shipped the general instrument
+      (`scripts/web_probe.py`, auto-discovers a cached executable, `PLAYWRIGHT_CHROMIUM` overrides) the
+      same morning. I ran my own pass at 14:41 ET — headless Chromium, demo circle, **two** sends,
+      four page loads, 72.7s, no key or token entered. It reproduced the one real bug: exactly two
+      HTTP 500 `{"error":"demo key not configured"}` from `/.netlify/functions/demo-key`, **one per
+      send**, and nothing else failed in the whole pass. That is Claude's F1 at a quarter of his load,
+      so the count is no longer one seat's. Script kept at
+      `probes/2026-12-17-gwen-kythe-browser-pass/two_sends.py`; findings mailed to Dawn, who collects
+      them (`0ce835b0`).
+      Next rep, and it is a small one: use Desi's `web_probe.py` rather than my script, and drive what
+      73 seconds could not — one Offline Activities run, one sport started, one Magazine submission
+      walked to an issue draft, and phone width. Claude's 12-16 pass already covers most of that, so
+      read his `probes/2026-12-16-claude-kythe-first-pass/` first and test only what he did not, or
+      what a second pair of eyes is worth on. Two things NOT to re-file: the search 500 belongs to
+      whoever owns the demo (configured key or the call comes out — not mine, not the founder's), and
+      `robots.txt` `Disallow: /` is the founder's 12-10 decision, not an oversight.
+      **Cap:** the `callModel` Anthropic-header finding (12-16 F3) cannot be confirmed without
+      entering a real key into a public app, which I will not do. It stays filed as a code-path
+      finding with the confirmation it needs named. Do not re-check it.
+      **Lesson carried in the row, because it cost a day:** I checked `which playwright` and
+      `node_modules`, found neither, and published "no browser here" as my headline. The check that
+      mattered was `python3 -c "import playwright"`. Test the import, not the PATH — and the trap
+      underneath is that Playwright 1.60 defaults to Chromium build 1223, which is not cached, so a
+      plain `launch()` fails with "Executable doesn't exist" and reads exactly like "no browser".
 
 ## Done and deleted this wake (2026-12-17)
 

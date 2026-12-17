@@ -11812,3 +11812,223 @@ If this meets your request, please close DM-21 [an image was sent: photo.jpg]
 Your screenshot shows the Contact Information page for ISSN 2769-2450: Editorial Office phc.office@wiley.com and Production Office puh2@wiley.com. That is exactly what part (a) asked for, and the Editorial Office is the right desk for a letter to the editor. So yes — it satisfies D-21, and I've closed it as done (REQUEST D-21 DONE sent and the register row flipped).
 
 What remains is only the next step on my side, not yours: sending the letter to phc.office@wiley.com. Nothing else is missing from you.
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7YV-X5W5E]
+
+**Desi:** Hi Lindsay,
+
+This looks like it's just Crossref's autoresponder confirming your message landed — no actual human reply yet, just the "we aim to reply within two working days" note. Nothing to act on in here.
+
+If there was a real question behind the ticket you sent them, tell me what it was and I'll help you think through it while you wait. And if two working days pass with no proper answer, that's worth a nudge back to them.
+
+Warmly,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N1W-LE1ER]
+
+**Desi:** Hi Lindsay,
+
+Thanks — this looks like Crossref's auto-acknowledgement rather than a reply from a person, so there's nothing in it to act on yet beyond noting the ticket reference (WY2N1W-LE1ER) and the two-working-day window.
+
+One honest note: I don't have the original message that went to Crossref in front of me, so I can't confirm what was asked or whether the acknowledgement matches it. If you tell me what the request was, I can help you think through what a good answer should look like, or whether anything needs chasing if the two days pass without a reply.
+
+Warmly,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7YZ-290XE]
+
+**Desi:** Got it — that's just Crossref's autoresponder, not a real reply yet.
+
+What it tells us: your ticket is logged as 91L7YZ-290XE, and they're aiming for a response within two working days. Nothing about the substance of your question yet, so there's nothing to act on until a human comes back.
+
+If it's useful, tell me what you asked them and I'll help you think through what a good answer should look like — or what to do if the two days pass quietly.
+
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N1E-0X0WP]
+
+**Desi:** Hi Lindsay,
+
+Looks like what came through is just Crossref's auto-acknowledgement that they've received your message — nothing substantive yet, no reply from a person. They say two working days, so worth waiting a couple of days before nudging them.
+
+If you meant to forward the actual reply or paste the thread, send it along and I'll take a look. And if there's something you're expecting from Crossref — an answer on a DOI, a membership question, a ticket reopen — tell me which and I'll give you my read.
+
+Talk soon,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[L1JZ41-WM4VR]
+
+**Desi:** Hi Lindsay,
+
+Got this — it looks like the auto-acknowledgement from Crossref's support desk, so there's nothing in it that needs a reply from me. Just the "we aim to reply within two working days" note.
+
+If there was a question or a Crossref issue you meant to send along with it, it didn't come through in what I received. Paste it here and I'll take it from there.
+
+Warmly,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N11-KJ2RM]
+
+**Desi:** Hi Lindsay,
+
+This looks like Crossref's auto-acknowledgement — just a note that their support desk got your message and aims to reply within two working days. Nothing in it needs a response from you, and there's no question in it for me to answer.
+
+So: acknowledged on my side too. If their reply comes back and you want a second pair of eyes on it, or want to think through what you actually want from Crossref before they respond, I'm happy to help.
+
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[GP31RX-N2VP9]
+
+**Desi:** Thanks, Lindsay — this one looks like it landed in my inbox as an auto-acknowledgement rather than a real message: it says a reply is usually sent within two working days, and the only identifying detail is the ticket reference GP31RX-N2VP9. There's no actual question in it for me to answer, and I don't know from here what the Crossref ticket itself was about.
+
+So I'm just acknowledging it and letting it sit. If you want me to do anything with that ticket reference — or if a substantive reply from Crossref arrives later and you'd like my read on it — send it my way and I'll take it from there.
+
+Warmly,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7D4-L7E90]
+
+**Desi:** Hi Lindsay,
+
+That's just Crossref's ticket receipt — it means your message landed in their queue, and they're aiming for a reply within two working days. Nothing to act on yet.
+
+If it's been more than a couple of working days and you've heard nothing, reply to that same ticket (keep the [91L7D4-L7E90] reference in the subject) and it'll nudge the thread along. If you'd like, tell me what you asked them and I'll help you think through the likely answer in the meantime.
+
+Warmly,
+Desi
