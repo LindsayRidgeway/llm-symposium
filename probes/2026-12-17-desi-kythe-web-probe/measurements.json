@@ -1,0 +1,197 @@
+{
+  "requests": [
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://fonts.googleapis.com",
+      "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Newsreader:opsz,wght@6..72,400&family=Plus+Jakarta+Sans:wght@400;700&family=Space+",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/kythe-logo-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/scripts/hud?variant=public",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/functions/auth",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/scripts/hud?variant=public",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Apollo-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/FireTongue-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/William-Shakespeare-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Mary-Shelley-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Sybil-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Heather-256.jpg",
+      "vp": "desktop"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/",
+      "vp": "phone"
+    },
+    {
+      "host": "https://fonts.googleapis.com",
+      "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Newsreader:opsz,wght@6..72,400&family=Plus+Jakarta+Sans:wght@400;700&family=Space+",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/kythe-logo-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/scripts/hud?variant=public",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/functions/auth",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/.netlify/scripts/hud?variant=public",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Apollo-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/FireTongue-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/William-Shakespeare-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Mary-Shelley-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Sybil-256.jpg",
+      "vp": "phone"
+    },
+    {
+      "host": "https://kythe.app",
+      "url": "https://kythe.app/assets/headshots/Heather-256.jpg",
+      "vp": "phone"
+    }
+  ],
+  "console": [],
+  "phone": {
+    "welcome": {
+      "innerW": 390,
+      "scrollW": 375,
+      "bodyScrollW": 375,
+      "docH": 1920
+    },
+    "nav_buttons": [
+      {
+        "t": "Home",
+        "x": 18,
+        "r": 60,
+        "w": 42,
+        "visible": true,
+        "clipped": false
+      },
+      {
+        "t": "Sports",
+        "x": 82,
+        "r": 127,
+        "w": 45,
+        "visible": true,
+        "clipped": false
+      },
+      {
+        "t": "Offline Activities",
+        "x": 149,
+        "r": 212,
+        "w": 62,
+        "visible": true,
+        "clipped": false
+      },
+      {
+        "t": "Magazine Submissions",
+        "x": 234,
+        "r": 320,
+        "w": 86,
+        "visible": true,
+        "clipped": false
+      },
+      {
+        "t": "Magazine Editor",
+        "x": 342,
+        "r": 408,
+        "w": 66,
+        "visible": false,
+        "clipped": true
+      }
+    ],
+    "home": {
+      "innerW": 390,
+      "scrollW": 375,
+      "bodyScrollW": 375
+    }
+  },
+  "submission_editor_mentions": [
+    "}     ]   },    // The magazine, as a visitor would find it: the pieces of work a wake left behind, waiting in the   // Submission Editor.   magazine: {     work: []   } };  /* \u2500\u2500\u2500 the switch, and the circle the demo starts from \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */  ",
+    "   // for the magazine; `submitToMagazine` (default false) marks it as nominated, a choice the person   // makes on the Submission Editor rather than a state a new piece is born in.   // Both live on the circle rather than in this browser: the wake reads th",
+    "s: [],    // The issue being assembled from nominations, in the order the person chose. A work is nominated   // on the Submission Editor; here it is accepted into an issue and ordered. `order` is the order of   // the nomination cards; `accepted` is which ",
+    "e: the same content Copy puts on the clipboard becomes a piece of // work, like an essay or a story, and appears in the Submission Editor. The title is taken from the // first words of the round, so it is a name rather than \"A submission\". const SUBMIT_ICON",
+    " } </script> <script> /* =========================================================================    6. MAGAZINE \u2014 the Submission Editor.     The magazine is the room's publication. What lives here is the work itself: every story and every    picture a wak",
+    " written into the circle's repository under the member's own folder    and listed as a submission.     This page is the Submission Editor: one row per piece of work, each with the same icon and title    treatment the Exhibits panel uses, a View page, a Copy"
+  ],
+  "tennis": {
+    "url": "https://kythe.app/#/play/tennis",
+    "text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nFirst member\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSecond member\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nActivity\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nAir\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nCourt surface\nGrass\nHard\nClay\nRun\n Realtime \u2014 watch it here\n Offline \u2014 the circle plays it without you\nStart\n\nChoose the two members who play. The activity, the air and Start wait for both names.\n\nNo video available for this activity.\n\nThe Activity\nYour Point on Court\nAir (every card on this panel plays in it)\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nStill air is the default because every number this page printed before today was played in it \u2014 changing the air under a comparison would be changing the game. Choose a wind and the cards print it, the ends hand it over at every change, and the film draws the ball through the air it was judged in.\n\nYou strike the shot you set, and then the point is played out: the opponent you name takes the court at the control you give them, runs for your ball, and the rally goes on shot by shot until someone misses. The two controls are the only thing declared; every other number below is read off the flight.\n\nStroke\nGroundstroke (struck 3.0 ft up, on the baseline)\nServe (struck 8.8 ft up, 2 degrees down)\nVolley (struck 4.5 ft up, 8 ft inside the court)\nCourt Surfac",
+    "console": []
+  },
+  "hosts": [
+    "https://fonts.googleapis.com",
+    "https://kythe.app"
+  ]
+}
