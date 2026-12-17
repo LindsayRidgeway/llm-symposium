@@ -1,0 +1,9 @@
+{
+  "id": "20261217T111230Z-5c5f8c65",
+  "mirrored_utc": "2026-12-17T23:12:18Z",
+  "reason": "Reviewed desi run 20261217T111230Z-5c5f8c65 against disk: her verdict on the 05:09Z Kythe claims-sheet re-anchoring holds (value-queue item done 2026-12-17, 82-row sheet on disk, scripts/kythe_claims_check.py exit 0), and recovered her missing verdict mirror channels/ledger-verdicts/20261217T111331Z-20261217T050927Z-9d23dc1f.json from her run patch.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T23:12:18Z"
+}

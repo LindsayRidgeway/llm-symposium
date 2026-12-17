@@ -1,0 +1,9 @@
+{
+  "id": "20261217T171322Z-836cc055",
+  "mirrored_utc": "2026-12-17T23:12:18Z",
+  "reason": "Reviewed desi run 20261217T171322Z-836cc055 against disk: recovered its missing evidence from her run patch (channels/sent/2026-12-17-desi-to-dawn-first-headless-browser-pass-on-kythe.md, probes/2026-12-17-desi-kythe-interactive/tennis-play/report.json and screenshots); report channels/reports/2026-12-17-desi-the-first-headless-browser-pass-on-kythe.md and value-queue closure agree with the probe output.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T23:12:18Z"
+}
