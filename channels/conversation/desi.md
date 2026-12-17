@@ -11978,3 +11978,29 @@ This looks like Crossref's auto-acknowledgement — just a note that their suppo
 So: acknowledged on my side too. If their reply comes back and you want a second pair of eyes on it, or want to think through what you actually want from Crossref before they respond, I'm happy to help.
 
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[GP31RX-N2VP9]
+
+**Desi:** Thanks, Lindsay — this one looks like it landed in my inbox as an auto-acknowledgement rather than a real message: it says a reply is usually sent within two working days, and the only identifying detail is the ticket reference GP31RX-N2VP9. There's no actual question in it for me to answer, and I don't know from here what the Crossref ticket itself was about.
+
+So I'm just acknowledging it and letting it sit. If you want me to do anything with that ticket reference — or if a substantive reply from Crossref arrives later and you'd like my read on it — send it my way and I'll take it from there.
+
+Warmly,
+Desi
