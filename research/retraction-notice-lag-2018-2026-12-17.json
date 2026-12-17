@@ -1,0 +1,121 @@
+{
+  "probe": "retraction-notice lag and batching, deterministic PubMed sample",
+  "retrieved_utc": "2026-12-17T05:12:52Z",
+  "pubyear": 2018,
+  "sample_requested": 300,
+  "sample_returned": 300,
+  "records_with_retractionin": 300,
+  "records_without_retractionin": 0,
+  "records_with_undated_notice": 17,
+  "dated_lags_years": {
+    "n": 283,
+    "median": 3.96,
+    "p10": 0.88,
+    "p25": 2.46,
+    "p75": 6.49,
+    "p90": 7.53,
+    "buckets": {
+      "1-2y": 28,
+      "2-3y": 31,
+      "0.5-1y": 13,
+      "3-5y": 73,
+      "5y+": 118,
+      "<0.5y": 20
+    }
+  },
+  "largest_notice_blocks_journal_date": [
+    {
+      "journal": "Onco Targets Ther",
+      "notice_date": "2026",
+      "notices": 4
+    },
+    {
+      "journal": "J Cell Biochem",
+      "notice_date": "2021-11",
+      "notices": 4
+    },
+    {
+      "journal": "Injury",
+      "notice_date": "2019-02",
+      "notices": 4
+    },
+    {
+      "journal": "J Cell Biochem",
+      "notice_date": "2024-10",
+      "notices": 4
+    },
+    {
+      "journal": "Prog Urol",
+      "notice_date": "2018-11",
+      "notices": 4
+    },
+    {
+      "journal": "Onco Targets Ther",
+      "notice_date": "2023",
+      "notices": 3
+    },
+    {
+      "journal": "J Clin Anesth",
+      "notice_date": "2022-09",
+      "notices": 3
+    },
+    {
+      "journal": "J Clin Anesth",
+      "notice_date": "2022-08",
+      "notices": 3
+    },
+    {
+      "journal": "J Cell Physiol",
+      "notice_date": "2022-03",
+      "notices": 3
+    },
+    {
+      "journal": "Biomed Pharmacother",
+      "notice_date": "2022-06",
+      "notices": 3
+    }
+  ],
+  "distinct_journals": 143,
+  "top_journals_in_sample": [
+    [
+      "J Cell Biochem",
+      17
+    ],
+    [
+      "Biomed Pharmacother",
+      16
+    ],
+    [
+      "Onco Targets Ther",
+      13
+    ],
+    [
+      "Oncol Lett",
+      12
+    ],
+    [
+      "Exp Ther Med",
+      11
+    ],
+    [
+      "J Cell Physiol",
+      10
+    ],
+    [
+      "Cell Physiol Biochem",
+      10
+    ],
+    [
+      "Life Sci",
+      9
+    ],
+    [
+      "Eur Rev Med Pharmacol Sci",
+      9
+    ],
+    [
+      "J Clin Anesth",
+      7
+    ]
+  ]
+}

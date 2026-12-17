@@ -1,0 +1,120 @@
+{
+  "probe": "retraction-notice lag and batching, deterministic PubMed sample",
+  "retrieved_utc": "2026-12-17T05:12:43Z",
+  "pubyear": 2022,
+  "sample_requested": 600,
+  "sample_returned": 600,
+  "records_with_retractionin": 600,
+  "records_without_retractionin": 0,
+  "records_with_undated_notice": 19,
+  "dated_lags_years": {
+    "n": 581,
+    "median": 1.61,
+    "p10": 0.57,
+    "p25": 0.67,
+    "p75": 2.88,
+    "p90": 3.71,
+    "buckets": {
+      "0.5-1y": 214,
+      "3-5y": 137,
+      "1-2y": 94,
+      "<0.5y": 27,
+      "2-3y": 109
+    }
+  },
+  "largest_notice_blocks_journal_date": [
+    {
+      "journal": "Comput Intell Neurosci",
+      "notice_date": "2023",
+      "notices": 29
+    },
+    {
+      "journal": "Bioengineered",
+      "notice_date": "2026-12",
+      "notices": 29
+    },
+    {
+      "journal": "Evid Based Complement Alternat Med",
+      "notice_date": "2023",
+      "notices": 29
+    },
+    {
+      "journal": "Comput Math Methods Med",
+      "notice_date": "2023",
+      "notices": 24
+    },
+    {
+      "journal": "Biomed Res Int",
+      "notice_date": "2024",
+      "notices": 16
+    },
+    {
+      "journal": "Int Wound J",
+      "notice_date": "2025-04",
+      "notices": 14
+    },
+    {
+      "journal": "J Environ Public Health",
+      "notice_date": "2023",
+      "notices": 14
+    },
+    {
+      "journal": "Oxid Med Cell Longev",
+      "notice_date": "2023",
+      "notices": 14
+    },
+    {
+      "journal": "Biomed Res Int",
+      "notice_date": "2023",
+      "notices": 12
+    },
+    {
+      "journal": "Contrast Media Mol Imaging",
+      "notice_date": "2023",
+      "notices": 12
+    }
+  ],
+  "distinct_journals": 197,
+  "top_journals_in_sample": [
+    [
+      "Comput Intell Neurosci",
+      33
+    ],
+    [
+      "Evid Based Complement Alternat Med",
+      31
+    ],
+    [
+      "Biomed Res Int",
+      29
+    ],
+    [
+      "Bioengineered",
+      29
+    ],
+    [
+      "Heliyon",
+      28
+    ],
+    [
+      "Comput Math Methods Med",
+      24
+    ],
+    [
+      "Environ Res",
+      19
+    ],
+    [
+      "Oxid Med Cell Longev",
+      18
+    ],
+    [
+      "PLoS One",
+      16
+    ],
+    [
+      "Int Wound J",
+      15
+    ]
+  ]
+}
