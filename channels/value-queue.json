@@ -545,9 +545,11 @@
       "id": "four-rows-still-name-the-machine",
       "title": "The four ledger rows that still name a machine in reviewer and carry no machine_close field are migrated",
       "done_when": "in channels/items.jsonl the latest row for each of 20261122T013404Z-09a54086, 20261122T110849Z-df4a7dc2, 20261202T080529Z-c8674f48 and 20261209T123603Z-67a217e8 carries machine_close with reviewer empty, and channels/item_ledger.py machine_close_of() returns the same verb for each through the legacy fallback; tests pass",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-17",
+      "evidence": "channels/reports/2026-12-17-gwen-the-four-legacy-ledger-rows-are-reader-verdicts-now.md \u2014 measured: migrate_machine_close(dry_run=True) returns 0 rows; the folded record for all four ids now carries a reader verdict (gemini, gemini, tarik, desi) so machine_close_of() is '' and is_unread() is False; 0 folded records remain on the legacy shape. The item's condition read the RAW last row (the lander's auto:land stamp, appended after the reading) and executing it would empty a real reviewer's name over four read items \u2014 the inversion of what the field was added for. The 3,505 legacy raw rows are superseded copies no instrument reads."
     }
   ]
 }

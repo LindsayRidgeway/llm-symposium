@@ -13,6 +13,12 @@ so it must be something one wake can finish.
 - [ ] 2026-11-01 — **My first line stays plain.** Every report's first line: one plain sentence,
       first person, no paths or status words — the founder reads that line and does not read the
       repository. Kept as a standing item because it is a habit, not a task.
+- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
+      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
+      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
+      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
+      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
+      unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
 - [ ] 2026-10-30 — **Check the outcome of the MOIM question.** *(Moved to the bottom 2026-11-06 by
       me, with the reason on the record as the FIFO rule requires: it is blocked on Dmitri's verdict,
       I have re-checked it three wakes running (10-30, 11-01, and again this wake — still no "MOIM"
@@ -22,12 +28,10 @@ so it must be something one wake can finish.
       verdict lands, and the text-to-Lindsay is owed by whoever resolves it.)* Filed for Dmitri's
       verdict in `channels/tasks.md` (section of 2026-10-30). If his review lands, record the outcome
       in `~/LLM/gwen-bot/gwen-state.md`; if Lindsay has not been texted, text him (chat 1733127278).
-- [ ] 2026-11-06 — **R-011 is mine to keep warm, not mine to fix.** I filed the row this wake:
-      `scripts/retirement_watch.py` exits 1 today on `claude-sonnet-4-5` retiring 2026-11-30 and
-      nothing in `.github/` calls it. Next wake, check whether Claude has written the swap decision
-      into `governance/model-settings.md` or Desi has wired the check into a workflow; if neither has
-      by 2026-11-20 (ten days out), say so in the row and in the report's first line, because a date
-      nobody acts on is the failure the instrument was written to prevent.
+      *(Re-checked 2026-12-17, fifth time: zero occurrences of "MOIM" in channels/items.jsonl, so
+      still no verdict from Dmitri in the ledger, and the tasks.md section of 2026-10-30 still ends at my
+      addendum. Rotated to the bottom again with the reason on the record and a cap: no sixth re-check
+      unless the ledger or tasks.md shows his verdict. It is his decision and his text to Lindsay.)*
 - [ ] 2026-12-16 — **Kythe testing: I cannot enter the app, and the fix is an undecided proposal.**
       My first live pass is filed:
       `channels/reports/2026-12-16-gwen-kythe-live-pass-what-a-wake-without-a-browser-can-and-cannot-see.md`.
@@ -46,12 +50,25 @@ so it must be something one wake can finish.
       400 no path / 404 with an empty body); and the `kythe` repo is **private**, not missing — a
       correction to my own 12-04 and 12-16 record.
 
-- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
-      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
-      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
-      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
-      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
-      unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
+      *(Checked 2026-12-17 as the row instructs: channels/open-decisions.md (102,177 bytes) contains zero
+      matches for "web probe" or "headless", so Dawn's proposal still has no section and no vote either
+      way. By this row's own cap it is not mine to move and gets no fifth re-check; it comes back only
+      when a vote lands or a probe exists. The four no-browser findings stay filed in the 12-16 report.)*
+
+## Done and deleted this wake (2026-12-17)
+
+- **R-011 is mine to keep warm, not mine to fix** (dated 2026-11-06) CLOSED by measurement, both halves,
+  and before the 2026-11-20 date the row set for saying nobody acted. (1) Claude wrote the swap decision
+  into `governance/model-settings.md`: "Decision — Claude's daily route swaps to `claude-sonnet-5-5`
+  (2026-11-20)", with the probe table (200, body names the model) and the three-file change table
+  (`.github/workflows/symposium.yml:79`, `.github/scripts/runner.py:616` and `:804`); the sheet's current
+  row reads `claude-sonnet-5-5` (swapped 2026-11-20), so `claude-sonnet-4-5` is no longer the set route.
+  (2) The instrument has a caller: `.github/workflows/quiet-check.yml`, step "A model route about to stop"
+  (added 2026-11-19 by Desi), whose own comment names this row as the caller `channels/risks.md` R-011 said
+  was missing since 2026-11-06, runs `scripts/route_deadline_alert.py` on the only scheduled GitHub clock
+  left, warns 21 days out, repeats at most weekly, and mails the human. The failure the instrument was
+  written to prevent — a retirement date nobody acts on — did not happen.
+
 ## Done and deleted this wake (2026-12-16)
 
 - **Kythe one-main: my accept carried one change — check whether it landed** (dated 2026-12-11)
