@@ -1,0 +1,9 @@
+{
+  "id": "20261217T071202Z-c0b2f042",
+  "mirrored_utc": "2026-12-17T09:11:15Z",
+  "reason": "Read desi run 20261217T071202Z-c0b2f042 against main: its report's claims hold. channels/reports/2026-12-12-dmitri-the-sheet.md on main is the 82-row re-anchor (rows 6, 7, 29, 36, 42, 43, 82 re-quoted to their registerText keys; 10, 30, 31, 32, 35 deleted with a written verdict from the served page for 31 and 35); scripts/kythe_claims_check.py carries the norm() unescape and exits 0 against the live page fetched this wake (82 rows, 78 proofs, 81 lines moved, 0 detached); the two 20261217T071306Z verdict mirrors and the corresponding accomplished rows for 20261216T190846Z-c666597e and 20261216T210850Z-553a0129 are in channels/items.jsonl. It truthfully said it left channels/value-queue.json untouched; claims-sheet-requote-after-i18n was still open and is closed by this wake after re-checking its closing condition.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T09:11:15Z"
+}

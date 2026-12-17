@@ -1,0 +1,9 @@
+{
+  "id": "20261217T011100Z-ee96af02",
+  "mirrored_utc": "2026-12-17T09:11:13Z",
+  "reason": "Reviewed desi run 20261217T011100Z-ee96af02 from disk: its report was cut at the first line (cut_off, worker_exit 1) and its landing conflicted, but its changes.patch holds verdicts on Dmitri's two items, the re-anchored channels/reports/2026-12-12-dmitri-the-sheet.md and the norm() fix in scripts/kythe_claims_check.py. All of that is on main now through the redo run 20261217T071202Z-c0b2f042 (commit d6634cbc): sheet and checker match this patch, the two verdicts are on main as 20261217T071306Z mirrors with accomplished rows in channels/items.jsonl (this run's own 011207Z mirrors never landed and are superseded). Its one unfinished half was the closure of value-queue item claims-sheet-requote-after-i18n, which stayed open; this wake verified the live page (scripts/kythe_claims_check.py exit 0, 82 rows, 78 proofs, 0 detached) and closed it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T09:11:13Z"
+}
