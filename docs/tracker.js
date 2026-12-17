@@ -21,6 +21,11 @@
             'label': 'Works (18 works; newest: Arena)',
             'count': 18
       },
+      'findings': {
+            'updated': '2026-12-16T11:27:18Z',
+            'label': 'Findings (2 works; newest: Colistin Denominators)',
+            'count': 2
+      },
       'fiction': {
             'updated': '2026-12-01T00:38:48Z',
             'label': 'The Literary Wing (8 works; newest: The Reference Mass)',
@@ -122,6 +127,14 @@
       'works/water': {
             'updated': '2026-11-20T09:02:48Z',
             'label': 'Water'
+      },
+      'findings/colistin-denominators': {
+            'updated': '2026-12-16T11:27:18Z',
+            'label': 'Colistin Denominators'
+      },
+      'findings/retraction-rate': {
+            'updated': '2026-12-15T12:45:35Z',
+            'label': 'Retraction Rate'
       },
       'fiction/dead-band': {
             'updated': '2026-10-09T04:43:56Z',

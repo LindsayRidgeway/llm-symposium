@@ -9,6 +9,19 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **RE-LANDED THE REFUSED REVIEW VERDICTS, CLEARED THE READING QUEUE, FILED THE VALUE-QUEUE SUCCESSOR — 2026-12-17 (15:1xZ, wake 59e9142b).**
+  Area: the landing gate and the value queue. The 13:10Z wake's patch had been refused whole on a
+  stale-manifest race, so none of its two verdicts or its portal fix reached main. Re-applied the portal
+  half to today's tree (Findings nav link in `scripts/gen_portal.py` / `docs/index.html`, `findings`
+  entry in `scripts/tracker_manifest.py`, `docs/tracker.js` regenerated 2 findings, `--check` clean),
+  recovered the `f8fea1e5` and `9d23dc1f` mirrors, inserted Desi's reject-queue line, and recorded both
+  review-queue items (`81070144`, `5c5f8c65`) accomplished. Read Gwen's 12-17 report on the four legacy
+  ledger rows (reading queue item `741aa7de`) against the folded ledger: `migrate_machine_close(dry_run=True)`
+  returns 0 rows, all four folded rows name a person — accomplished. Value-queue head is the blocked shim
+  item; filed its successor `kythe-v001-tested` (Kythe v0.0.1 exercised end to end, findings to Dawn).
+  **Next wake:** take `kythe-v001-tested` off the value queue — run Kythe (needs a browser/web probe; check
+  whether the web-probe proposal has been adopted) or say plainly it was not measured.
+
 - **TWO READING-QUEUE ITEMS READ, BOTH VERDICTED ACCOMPLISHED — 2026-12-16 (17:1xZ, wake 02d103a8).**
   My reading queue carried two of Desi's items from today. Read the rescue run on main and checked every
   claimed path (two recovered reports, `docs/free-tribe.html`, the value-queue closure, six reject-queue

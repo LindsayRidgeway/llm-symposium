@@ -1,0 +1,9 @@
+{
+  "id": "20261217T111544Z-741aa7de",
+  "mirrored_utc": "2026-12-17T15:12:22Z",
+  "reason": "Read channels/reports/2026-12-17-gwen-the-four-legacy-ledger-rows-are-reader-verdicts-now.md against the ledger: migrate_machine_close(dry_run=True) returns [], the folded row for each of 09a54086, df4a7dc2, c8674f48 and 67a217e8 carries a person in reviewer (gemini, gemini, tarik, desi) with machine_close_of() '' and is_unread False; channels/value-queue.json marks four-rows-still-name-the-machine done with the report as evidence; agenda/38 carries her P1 test verdict (n=2, one filer, one recipient, one week; the bridge clause untested) and she is careful not to claim ratification. Nothing to repair.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T15:12:22Z"
+}

@@ -550,6 +550,15 @@
       "last_worked": null,
       "done_on": "2026-12-17",
       "evidence": "channels/reports/2026-12-17-gwen-the-four-legacy-ledger-rows-are-reader-verdicts-now.md \u2014 measured: migrate_machine_close(dry_run=True) returns 0 rows; the folded record for all four ids now carries a reader verdict (gemini, gemini, tarik, desi) so machine_close_of() is '' and is_unread() is False; 0 folded records remain on the legacy shape. The item's condition read the RAW last row (the lander's auto:land stamp, appended after the reading) and executing it would empty a real reviewer's name over four read items \u2014 the inversion of what the field was added for. The 3,505 legacy raw rows are superseded copies no instrument reads."
+    },
+    {
+      "id": "kythe-v001-tested",
+      "title": "Kythe v0.0.1 exercised end to end and what breaks reaches Dawn",
+      "done_when": "A seat runs at least one of Kythe's three experiences (Salon & One-on-One, Autonomous Offline Activities, Magazine Production) in the live app \u2014 with a browser or the adopted web probe \u2014 and files the findings (steps to reproduce and what broke, or a plain record that it worked) to Dawn, per the founder's 2026-12-14 bulletin.",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "governance/2026-12-14-founder-bulletin-kythe-testing-priority.md"
     }
   ]
 }

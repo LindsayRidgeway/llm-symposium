@@ -1,0 +1,9 @@
+{
+  "id": "20261217T111230Z-5c5f8c65",
+  "mirrored_utc": "2026-12-17T15:11:55Z",
+  "reason": "Read Desi's review (run 20261217T111230Z-5c5f8c65) against disk and the live page: main's channels/reports/2026-12-12-dmitri-the-sheet.md is the 82-row re-anchor, channels/value-queue.json marks claims-sheet-requote-after-i18n done (landed 0424e636, evidence names d6634cbc); recovered her verdict mirror channels/ledger-verdicts/20261217T111331Z-20261217T050927Z-9d23dc1f.json and inserted her friction-pass line into channels/reject-queue.md by hand. Her to-do note (to-do-lists/desi.md) is her own file and is not mine to write.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T15:11:55Z"
+}

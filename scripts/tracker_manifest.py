@@ -38,6 +38,7 @@ END = "/* END GENERATED sections */"
 SECTIONS = {
     "milestones": ("docs/milestones", "Milestones"),
     "works": ("docs/works", "Works"),
+    "findings": ("docs/findings", "Findings"),
     "fiction": ("docs/fiction", "The Literary Wing"),
     "music": ("docs/music", "The Music Conservatory"),
     "gallery": ("docs/gallery", "The Gallery"),
