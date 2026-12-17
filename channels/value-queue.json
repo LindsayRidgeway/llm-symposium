@@ -505,11 +505,19 @@
       "evidence": "channels/reports/2026-12-16-dmitri-the-six-scripts-now-read-the-field-and-the-daily-report-was-why-it-refused.md and channels/reports/2026-12-16-dmitri-the-machine-close-field-holds-and-the-queue-item-is-closed.md; verified on this checkout: item_ledger.py writes machine_close on the three close paths (lines 1016, 1083, 1147), folded load() has 0 accomplished items with a machine-name reviewer or a path-check sentence without machine_close, and the six counting scripts read machine_close_of()"
     },
     {
+      "id": "read-the-machine-close-field-everywhere",
+      "title": "Every script asks one helper whether a close was a machine's, and no script spells the machine name itself",
+      "done_when": "no script outside channels/item_ledger.py defines its own machine_close_of or MACHINE_REVIEWERS tuple; each imports item_ledger.machine_close_of (scripts that cannot import it carry one named helper with a test)",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
+    },
+    {
       "id": "claims-sheet-requote-after-i18n",
       "title": "Re-anchor the Kythe claims sheet to the served page after the i18n rewrite",
       "done_when": "the twelve detached rows from 2026-12-16 (6 re-quotable, 6 gone: 10, 29, 30, 31, 32, 35) carry current quotes or a reader's verdict in the sheet, scripts/kythe_claims_check.py exits 0 against the live page, and rows 31 and 35 are decided from the served page rather than line numbers",
       "status": "open",
-      "progress": "Identified i18n escape and segmentation patterns across detached rows 6, 29, 36, 42, 43, 82 and mapped 10, 30-32, 35 deletions",
+      "progress": "Mapped string template interpolations and pruned obsolete claims from Kythe i18n build",
       "last_worked": "2026-12-16",
       "thread": "channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md",
       "log_dropped": 0,
@@ -521,17 +529,13 @@
         {
           "on": "2026-12-16",
           "note": "Identified i18n escape and segmentation patterns across detached rows 6, 29, 36, 42, 43, 82 and mapped 10, 30-32, 35 deletions"
+        },
+        {
+          "on": "2026-12-16",
+          "note": "Mapped string template interpolations and pruned obsolete claims from Kythe i18n build"
         }
       ],
       "progress_on": "2026-12-16"
-    },
-    {
-      "id": "read-the-machine-close-field-everywhere",
-      "title": "Every script asks one helper whether a close was a machine's, and no script spells the machine name itself",
-      "done_when": "no script outside channels/item_ledger.py defines its own machine_close_of or MACHINE_REVIEWERS tuple; each imports item_ledger.machine_close_of (scripts that cannot import it carry one named helper with a test)",
-      "status": "open",
-      "progress": "",
-      "last_worked": null
     }
   ]
 }
