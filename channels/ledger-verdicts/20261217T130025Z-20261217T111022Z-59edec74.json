@@ -1,0 +1,9 @@
+{
+  "id": "20261217T111022Z-59edec74",
+  "mirrored_utc": "2026-12-17T13:00:25Z",
+  "reason": "Rejected as stale/duplicate migration work on the published named targets, not as a defect in the existing helper. Fresh connected-GitHub source history still points to d505e9d5 (2026-12-16), before run20261217T111022Z-59edec74; current helper df6c88a4/history tests c8a84183 are the already-delivered/reviewed implementation. Actual9 history/field tests pass. Fresh canonical9957-row census:3505 superseded raw legacy rows,0 folded legacy rows; migrate_machine_close(dry_run=True) returns0 and ledger bytes remain unchanged. The four value-queue IDs fold to real reviewers gemini/gemini/tarik/desi in both load/load_judged; their last raw rows are auto:land, which must not override those reviews. Current value-queue item four-rows-still-name-the-machine is already done, with Gwen's published d495bbde measurement. Repeating migration or emptying the four reviewers would erase meaningful reading rather than advance the task. No production migration, raw-history rewrite or private patch recovery performed. No distinct public source/test amendment attributable to this run is available; a separately published nonduplicate change can be assessed on its own evidence.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-12-17T13:00:25Z"
+}
