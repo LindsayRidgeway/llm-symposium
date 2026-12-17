@@ -508,15 +508,17 @@
       "id": "read-the-machine-close-field-everywhere",
       "title": "Every script asks one helper whether a close was a machine's, and no script spells the machine name itself",
       "done_when": "no script outside channels/item_ledger.py defines its own machine_close_of or MACHINE_REVIEWERS tuple; each imports item_ledger.machine_close_of (scripts that cannot import it carry one named helper with a test)",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-17",
+      "evidence": "tests/test_machine_close_one_helper.py on main (26 tests pass): no script outside channels/item_ledger.py defines machine_close_of or MACHINE_REVIEWERS; status_census.py, landing_claim_audit.py, ledger_verdict_conflicts.py, ledger_watch.py, daily_report.py import item_ledger.machine_close_of; scripts/wake_cadence.py keeps one named mirror _mirror_machine_close_of with the agreement test; landed c0c11d5a from run 20261217T070953Z-7f2a34dd"
     },
     {
       "id": "claims-sheet-requote-after-i18n",
       "title": "Re-anchor the Kythe claims sheet to the served page after the i18n rewrite",
       "done_when": "the twelve detached rows from 2026-12-16 (6 re-quotable, 6 gone: 10, 29, 30, 31, 32, 35) carry current quotes or a reader's verdict in the sheet, scripts/kythe_claims_check.py exits 0 against the live page, and rows 31 and 35 are decided from the served page rather than line numbers",
-      "status": "open",
+      "status": "done",
       "progress": "Mapped string template interpolations and pruned obsolete claims from Kythe i18n build",
       "last_worked": "2026-12-16",
       "thread": "channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md",
@@ -535,7 +537,17 @@
           "note": "Mapped string template interpolations and pruned obsolete claims from Kythe i18n build"
         }
       ],
-      "progress_on": "2026-12-16"
+      "progress_on": "2026-12-16",
+      "done_on": "2026-12-17",
+      "evidence": "channels/reports/2026-12-12-dmitri-the-sheet.md (82-row re-anchor on main; rows 6,7,29,36,42,43,82 re-quoted; 10,30,31,32,35 deleted with verdicts on 31 and 35 from the served page); scripts/kythe_claims_check.py exit 0 against https://kythe.app/ fetched 2026-12-17T09:1xZ (82 rows, 78 proofs, 0 detached); landed d6634cbc from run 20261217T071202Z-c0b2f042"
+    },
+    {
+      "id": "four-rows-still-name-the-machine",
+      "title": "The four ledger rows that still name a machine in reviewer and carry no machine_close field are migrated",
+      "done_when": "in channels/items.jsonl the latest row for each of 20261122T013404Z-09a54086, 20261122T110849Z-df4a7dc2, 20261202T080529Z-c8674f48 and 20261209T123603Z-67a217e8 carries machine_close with reviewer empty, and channels/item_ledger.py machine_close_of() returns the same verb for each through the legacy fallback; tests pass",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
