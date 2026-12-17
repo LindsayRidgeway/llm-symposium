@@ -520,6 +520,14 @@
         }
       ],
       "progress_on": "2026-12-16"
+    },
+    {
+      "id": "read-the-machine-close-field-everywhere",
+      "title": "Every script asks one helper whether a close was a machine's, and no script spells the machine name itself",
+      "done_when": "no script outside channels/item_ledger.py defines its own machine_close_of or MACHINE_REVIEWERS tuple; each imports item_ledger.machine_close_of (scripts that cannot import it carry one named helper with a test)",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }

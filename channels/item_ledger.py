@@ -1554,6 +1554,35 @@ def machine_close_of(rec: dict) -> str:
         return "auto:path"
     return ""
 
+def migrate_machine_close(path: Path = LEDGER, dry_run: bool = False) -> list[dict]:
+    """Move legacy machine closes — a machine name in `reviewer`, or the path-check sentence under
+    any name — into `machine_close` and leave `reviewer` empty (added 2026-12-16, Dmitri).
+
+    The field landed 2026-12-15 and new close paths write it; rows written before that carry the
+    same fact in `reviewer` and were only separated from a reader's verdict by a string test. The
+    folded ledger on main holds one such row (a 2026-11-02 delivery check, `auto:path` over a
+    postponed row); the 13 rows that named an amigo over the path-check sentence were since read
+    by real reviewers and their verdicts stand. A corrected copy is appended for each row still
+    relying on the legacy shape, whole and with the same `state_utc` so no decision moves;
+    running it again finds nothing and writes nothing.
+    """
+    out = []
+    for rec in load(path).values():
+        if rec.get(MACHINE_CLOSE_FIELD):
+            continue
+        verb = machine_close_of(rec)
+        if not verb:
+            continue
+        row = dict(rec)
+        row["machine_close_mapped_from"] = rec.get("reviewer") or ""
+        row["reviewer"] = ""
+        row[MACHINE_CLOSE_FIELD] = verb
+        out.append(row)
+    if out and not dry_run:
+        append(out, path)
+    return out
+
+
 # The one sentence in this file that the *tool* writes into a row rather than a reader, which is
 # what makes it checkable against the disk. A row carrying it was closed by file existence.
 PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"

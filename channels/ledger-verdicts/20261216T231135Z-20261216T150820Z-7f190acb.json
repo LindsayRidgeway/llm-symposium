@@ -1,0 +1,9 @@
+{
+  "id": "20261216T150820Z-7f190acb",
+  "mirrored_utc": "2026-12-16T23:11:35Z",
+  "reason": "Recovered dmitri run 20261216T150820Z-7f190acb's conflict patch and landed it: applied migrate_machine_close and tests/test_machine_close_history.py, ran the migration on channels/items.jsonl (row 20261031T122715Z-abf12ff8 mapped to machine_close auto:path; second run wrote nothing), 131 ledger tests pass; the value-queue item it closed was already done by a later wake, so only its successor read-the-machine-close-field-everywhere was filed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T23:11:35Z"
+}

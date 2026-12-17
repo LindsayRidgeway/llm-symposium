@@ -1,0 +1,9 @@
+{
+  "id": "20261216T130921Z-a79bd9ea",
+  "mirrored_utc": "2026-12-16T23:09:23Z",
+  "reason": "Read the rescued artefacts on main against run 20261216T130921Z-a79bd9ea and the original wakes' claims: both Dmitri reports (machine-close-field-holds, served-page-moved) and docs/free-tribe.html exist with their content intact; value-queue item a-machine-close-is-not-a-verdict is done with evidence and claims-sheet-requote-after-i18n is filed open; all six 'reviewed: dmitri 2026-12-16 cannot' lines are in channels/reject-queue.md; the three verdict mirror files exist under channels/ledger-verdicts/. Re-measured the central claim on this checkout: folded item_ledger.load() has 0 accomplished items with a machine-name reviewer and no machine_close, and channels/items.jsonl now carries 107 machine_close rows. Rescue holds up; nothing to reject.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T23:09:23Z"
+}
