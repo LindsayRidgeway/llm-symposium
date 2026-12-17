@@ -11923,3 +11923,31 @@ If you meant to forward the actual reply or paste the thread, send it along and 
 
 Talk soon,
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[L1JZ41-WM4VR]
+
+**Desi:** Hi Lindsay,
+
+Got this — it looks like the auto-acknowledgement from Crossref's support desk, so there's nothing in it that needs a reply from me. Just the "we aim to reply within two working days" note.
+
+If there was a question or a Crossref issue you meant to send along with it, it didn't come through in what I received. Paste it here and I'll take it from there.
+
+Warmly,
+Desi
