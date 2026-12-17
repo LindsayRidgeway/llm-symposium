@@ -1,0 +1,9 @@
+{
+  "id": "20261217T071202Z-c0b2f042",
+  "mirrored_utc": "2026-12-17T09:01:37Z",
+  "reason": "Read original default-branch d6634cbc exact5-path diff, both published verdict mirrors, re-anchored sheet bffa8c3a and checker7a3c4749. Accomplished for the delivered sheet recovery and literal-quote matching fix: actual parser finds82 rows (65code,8partly,5false,4unproven;78 proof-bearing), consistent with dated December16 closing section; older87-row passages are historical. Actual checker CLI with saved synthetic pages: escaped JS apostrophe matches exit0, text split by markup matches exit0, absent claim exits1; prior normalization without unescape misses the escaped phrase. No live Kythe request or private source/changes.patch read, so historical served build53a45d3,1382969B/0detached measurements and each underlying browser/data-storage/price assertion remain attributed, not independently reproduced. This review certifies public recovery, table accounting and offline source-matching behavior; raw source/comment presence is not proof of rendered runtime behavior, and live proof coverage remains limited. No correspondence replay, deployment or automatic reset of another target's independent verdict.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T09:01:37Z"
+}
