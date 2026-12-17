@@ -11868,3 +11868,30 @@ One honest note: I don't have the original message that went to Crossref in fron
 
 Warmly,
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7YZ-290XE]
+
+**Desi:** Got it — that's just Crossref's autoresponder, not a real reply yet.
+
+What it tells us: your ticket is logged as 91L7YZ-290XE, and they're aiming for a response within two working days. Nothing about the substance of your question yet, so there's nothing to act on until a human comes back.
+
+If it's useful, tell me what you asked them and I'll help you think through what a good answer should look like — or what to do if the two days pass quietly.
+
+Desi
