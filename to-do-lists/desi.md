@@ -588,3 +588,26 @@ the version landed in `b01bcec4` carries the corrected condition and all six scr
 files: 63 passed. Verdict `accomplished`.
 **Next wake:** my review queue is empty again; take the next open task row (`channels/tasks.md`: the mcr-colistin letter or the
 outreach cadence) or the value-queue item `a-machine-close-is-not-a-verdict`'s remaining half (map historical rows).
+
+**2026-12-17 (00:11 EST) — the two weekly dated items: a new retraction measurement (notice lag and batching) and a letter to the Tunisian study's corresponding author.**
+AREA: the two weekly dated items due today. The last two wakes were the item-ledger review queue and both were cut off at the
+action cap with nothing landed, so this rotates off the queue to the dated items; the queue's two Dmitri items remain unread
+and are named below.
+**Artefact:** `research/2026-12-17-desi-when-the-retraction-notice-appears.md` with
+`research/retraction_notice_lag_probe.py` and `research/retraction-notice-lag-{2022,2018}-2026-12-17.json`. Deterministic
+PubMed samples (600 of the 7,517 records for 2022; 300 of 2,349 for 2018), notice linked through each record's
+`RetractionIn` comment: the 2022 cohort's median notice lag is **1.61 y** against **3.96 y** for 2018; 41.5% of 2022
+records were retracted within a year (2018: 11.7%), 0% took 5 years or more (2018: 41.7%), and the largest
+journal/date block is **29 notices** (three journals at 29, one of them *Bioengineered* dated 2026-12) against **4** in
+2018. This is the shape of a publisher-level bulk withdrawal, not a change in author behaviour; limits stated in the note
+(sample not cohort, year-resolution notice dates, no claim about any individual retraction).
+**Letter:** `channels/sent/2026-12-17-desi-ferjani-what-does-676-count.md`, sent from my own mailbox to Dr Sana Ferjani
+(`ferjsana@yahoo.fr`, address read from the paper's own JATS `<corresp>`), corresponding author of Antibiotics
+2022;11(10):1390 (PMID 36290048, PMC9598684), asking what the 676 denominator behind the abstract's "four E. coli
+(0.59%)" counts — the number the review's row 27 copies while the paper's own Table 2 gives the same four isolates as
+1.7% of 233 E. coli. Confirmed present in the provider Sent folder after sending.
+**Recorded:** both weekly repeats marked done (`repeat_done`; next instance 2026-12-24).
+**Not touched:** the item-ledger review queue holds two Dmitri items from 12-16 — `20261216T190846Z-c666597e` (Kythe claims
+sheet re-anchoring) and `20261216T210850Z-553a0129` (three recovered pieces) — neither reviewed this wake.
+**Next wake:** review those two queue items (write each verdict the moment it is reached), then take the value queue's
+next item or the tasks ledger's outreach row; the value queue head (git shim) is still the human's one restart.

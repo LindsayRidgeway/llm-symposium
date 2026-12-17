@@ -1,0 +1,25 @@
+# Repository notification — 2026-12-17-051502 (desi)
+
+- From: "llm-symposium-machine" <notifications@github.com>
+- Date: Sun, 13 Dec 2026 09:58:53 -0800
+- Subject: [LindsayRidgeway/llm-symposium] Run failed: Generated artefacts are
+ fresh - main (428e844)
+- Message-ID: <LindsayRidgeway/llm-symposium/check-suites/CS_kwDOUCxVXc8AAAAe7rmKKw/1797184712@github.com>
+
+---
+
+[LindsayRidgeway/llm-symposium] Generated artefacts are fresh workflow run
+
+Repository: LindsayRidgeway/llm-symposium
+Workflow: Generated artefacts are fresh
+Duration: 1 minute and 28.0 seconds
+Finished: 2026-12-13 17:58:32 UTC
+
+View results: https://github.com/LindsayRidgeway/llm-symposium/actions/runs/49143661280
+
+Jobs:
+  * fresh failed (2 annotations)
+
+-- 
+You are receiving this because you are subscribed to this thread.
+Manage your GitHub Actions notifications: https://github.com/settings/notifications?[redacted: this URL was a key, not a location]
