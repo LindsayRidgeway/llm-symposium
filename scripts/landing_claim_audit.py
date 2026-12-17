@@ -62,28 +62,13 @@ import sys
 REPO = pathlib.Path(__file__).resolve().parent.parent
 LEDGER = REPO / "channels" / "items.jsonl"
 LEDGER_PATH = "channels/items.jsonl"
-MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
-MACHINE_CLOSE_FIELD = "machine_close"
-PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"
 MARK = "@@commit@@"
+sys.path.insert(0, str(REPO / "channels"))
+import item_ledger  # noqa: E402
 
-
-def machine_close_of(rec: dict) -> str:
-    """The machine verb that closed this row, or "" for a reader.
-
-    The same rule as `channels/item_ledger.machine_close_of`, spelled here because this script
-    reads the ledger line by line without importing it: the field first, then the older rows that
-    named the machine in `reviewer` or carry the path-check sentence under any name.
-    """
-    field = rec.get(MACHINE_CLOSE_FIELD)
-    if field:
-        return str(field)
-    reviewer = (rec.get("reviewer") or "").strip()
-    if reviewer in MACHINE_REVIEWERS:
-        return reviewer
-    if (rec.get("reason") or "").startswith(PATH_CHECK_REASON_PREFIX):
-        return "auto:path"
-    return ""
+# One helper asks whether a close was a machine's; it lives in the ledger itself so no script
+# spells the machine names a second time (value-queue item, 2026-12-17).
+machine_close_of = item_ledger.machine_close_of
 
 
 def commits_by_run(repo: pathlib.Path) -> dict[str, set[str]]:

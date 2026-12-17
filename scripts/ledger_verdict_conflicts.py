@@ -61,8 +61,6 @@ import item_ledger  # noqa: E402
 LEDGER = REPO / "channels" / "items.jsonl"
 VERDICTS = REPO / "channels" / "ledger-verdicts"
 
-MACHINE_REVIEWERS = ("auto:land", "auto:path")
-
 #: An amigo's verdict that says *do not do this* — the ones a machine stamp can reverse.
 HALTING = ("postponed", "rejected")
 

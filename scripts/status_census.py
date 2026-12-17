@@ -28,22 +28,12 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 LEDGER = REPO / "channels" / "items.jsonl"
-MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
-MACHINE_CLOSE_FIELD = "machine_close"
-PATH_CHECK_REASON_PREFIX = "delivered: every path this item names is present on main"
+sys.path.insert(0, str(REPO / "channels"))
+import item_ledger  # noqa: E402
 
-
-def machine_close_of(r: dict) -> str:
-    """The machine verb that closed this row, or "" for a reader (mirrors item_ledger's rule)."""
-    field = r.get(MACHINE_CLOSE_FIELD)
-    if field:
-        return str(field)
-    reviewer = (r.get("reviewer") or "").strip()
-    if reviewer in MACHINE_REVIEWERS:
-        return reviewer
-    if (r.get("reason") or "").startswith(PATH_CHECK_REASON_PREFIX):
-        return "auto:path"
-    return ""
+# One helper asks whether a close was a machine's; it lives in the ledger itself so no script
+# spells the machine names a second time (value-queue item, 2026-12-17).
+machine_close_of = item_ledger.machine_close_of
 CENSUS_DIR = REPO / "channels" / "census"
 
 # The six statuses. One sentence each, and the old ledger word is named so the two records can be

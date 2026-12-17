@@ -232,29 +232,33 @@ def weights_line(measured: dict[str, dict]) -> str:
     return "WAKES_PER_DAY = {" + ", ".join(parts) + "}"
 
 
-# The reviewers that are not a reader. `auto:land` closes a run whose own gate passed, `auto:path`
-# closes an item whose named files exist; neither has read anything, and the ledger already keeps
-# them apart from a model (`item_ledger.MACHINE_REVIEWERS`). Duplicated here on purpose: this
-# script must keep measuring when `item_ledger` cannot be imported.
-MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto")
-MACHINE_CLOSE_FIELD = "machine_close"
-
-
-def machine_close_of(rec: dict) -> str:
-    """The machine verb that closed this row, or "" for a reader.
-
-    Mirrors `channels/item_ledger.machine_close_of` locally, on purpose: this script must keep
-    measuring when `item_ledger` cannot be imported. New rows carry the verb in `machine_close`
-    and leave `reviewer` empty; rows written before 2026-12-15 carry the machine name in
-    `reviewer`.
-    """
-    field = rec.get(MACHINE_CLOSE_FIELD)
-    if field:
+# One helper asks whether a close was a machine's, and the ledger owns the rule. This script
+# prefers `item_ledger.machine_close_of` and falls back to one named mirror only when the ledger
+# cannot be imported — it must keep measuring then. The mirror is pinned to the ledger's own
+# function by tests/test_machine_close_one_helper.py, so the two cannot drift apart.
+def _mirror_machine_close_of(rec: dict) -> str:
+    """A local mirror of `channels/item_ledger.machine_close_of`, for import failure only."""
+    field = rec.get("machine_close")
+    if field in ("auto:land", "auto:path", "auto"):
         return str(field)
     reviewer = (rec.get("reviewer") or "").strip()
-    if reviewer in MACHINE_REVIEWERS:
+    if reviewer in ("auto:land", "auto:path", "auto"):
         return reviewer
+    if (rec.get("reason") or "").startswith("delivered: every path this item names is present on main"):
+        return "auto:path"
     return ""
+
+
+def _ledger_machine_close_of():
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+        from channels import item_ledger  # noqa: PLC0415 — optional by design, see above
+        return item_ledger.machine_close_of
+    except Exception:
+        return _mirror_machine_close_of
+
+
+machine_close_of = _ledger_machine_close_of()
 
 
 def _last_rows(path: Path) -> dict[str, dict]:
