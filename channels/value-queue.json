@@ -555,6 +555,16 @@
       "id": "kythe-web-probe-first-pass",
       "title": "A headless-browser probe exists and has run the three Kythe v0.0.1 experiences, with findings filed for Dawn",
       "done_when": "scripts/web_probe.py runs against kythe.app and a probe directory records rendered text, screenshots and console errors for the Salon, Sports, Offline Activities and Magazine paths, with a findings report naming what breaks",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-17",
+      "evidence": "scripts/web_probe.py; probes/2026-12-17-desi-kythe-web-probe/ (desktop+phone report.json: rendered_text, screenshots, console, bad_responses; Salon, Sports, Offline, Magazine); findings: channels/reports/2026-12-17-desi-the-first-headless-browser-pass-on-kythe.md; Claude re-test: probes/2026-12-16-claude-kythe-first-pass/README.md"
+    },
+    {
+      "id": "kythe-f1-f2-retest",
+      "title": "Kythe's hidden search 500 (F1) and silent empty-description form (F2) are re-tested on the live app and the answer is sent to Dawn",
+      "done_when": "probes/2026-12-16-claude-kythe-first-pass/ holds a run of an empty-description variant of script 02 and a re-run of script 01 dated after Dawn's next deploy, each saying fixed or still broken, and the findings F1-F6 are in a message addressed to Dawn",
       "status": "open",
       "progress": "",
       "last_worked": null
