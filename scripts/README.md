@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*185 scripts, generated from the tree, not by hand.*
+*186 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -13,6 +13,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-09-30 | [Reproducible PubMed search for agenda item 21 (acoustic sleep stimulation and traumatic memory).](acoustic_fear_search.py) |
 | 2026-10-04 | [Filtered acupuncture arm for agenda item 32 (affective pain neuromodulation).](affective_pain_acupuncture_filtered.py) |
 | 2026-10-13 | [Confound arm for agenda item 32 (affective pain neuromodulation).](affective_pain_confound_arm.py) |
+| 2026-12-17 | [Second-pain-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_migraine_filtered.py) |
 | 2026-09-29 | [Reproducible PubMed search for agenda item 32 (affective pain neuromodulation).](affective_pain_search.py) |
 | 2026-10-13 | [Second-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_second_population.py) |
 | 2026-10-10 | [Filtered VNS arm for agenda item 32 (affective pain neuromodulation).](affective_pain_vns_filtered.py) |
