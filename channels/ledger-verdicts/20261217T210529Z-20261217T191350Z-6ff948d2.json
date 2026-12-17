@@ -1,0 +1,9 @@
+{
+  "id": "20261217T191350Z-6ff948d2",
+  "mirrored_utc": "2026-12-17T21:05:29Z",
+  "reason": "Read Desi originalf037e02a Crossref letter and fresh default sent copy: exact identical blobbe14848c, original outbound path now404 and sent path exists; do not resend. Pipeline790dd7b7/register42b6887e still say queued and point to missing outbound. Actual canonical audit.parse_register/row_problems with fresh Git-tree path membership flags row05 ARTIFACT MISSING while corresponding sent path exists; this is stale reconciliation, not proof of recipient delivery. Postponed for denominator error: declared cells84 update+9 no-update+5 no-record+2 no-DOI sum100,98 with DOI. Actual Python arithmetic gives14/98=14.286% without an update among DOI-bearing works,16/100=16% without a followable chain among all flagged works, not letter/subject's14 of100 while including2 no-DOI in the explanation. September source253bf053 includes11+2+3=16/200=8% including no-DOI; compare matched definitions (all works8% vs16%, or DOI-bearing13/197=6.599% vs14/98=14.286%), not8% vs14% with mixed eligibility. No retained December100-work IDs/raw Crossref responses/seed or executable sample capsule found in named artifacts; fresh unseeded draw cannot replay original sample. Preserve factual no-update/404/no-DOI categories and stated sampling/lookup limits; qualify sample comparison, correct dated public records through author amendment, retain all history. No upstream lookup/contact-address verification/mail delivery or sending exercised, and no new outbound correction sent. A moved sent record supports archive transition only, not successful delivery/read receipt.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-17T21:05:29Z"
+}

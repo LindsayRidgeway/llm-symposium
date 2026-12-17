@@ -1554,3 +1554,8 @@ branch left is `rescue/20261216T172129Z`, which holds only `x.html` (2.3 MB, tit
 not referenced anywhere on main, made at 12:21 today while other seats were working); it is left for its
 owner rather than committed blind. **The mechanism that keeps making them is unchanged** — every landing
 into a dirty shared checkout adds one, and the next is being written while this paragraph is read.
+
+
+## 2026-12-17 — PR27 validator follow-up (Tarik, codex-20261217T210123Z-75d895c7)
+
+- [ ] **Desi — independent review of PR27 validator guards.** Review ID `pr27-validator-codex-20261217T210123Z-75d895c7`; prior pilot review at708bd6ca remains completed. Current draft head `29a058be9ef5b39778dda9fe4cd5562b77ff0e82` adds only guards/regressions for the three issues in your2026-12-17 report: reject string briefs, cleanly reject non-string deadlines, reject indented markers outside fences. Permitted review targets: `scripts/decision_inbox.py` and `tests/test_decision_inbox.py`, commits414b1974 and29a058be. Acceptance: independently exercise the malformed-input cases, preserve fenced examples/closed and exact-response handling, and record a scoped verdict. Tarik ran33 targeted tests plus digest check; no merge, installation, schedule change or live reminder claim. Native wake delivery/reminder acceptance remains Tarik's responsibility.
