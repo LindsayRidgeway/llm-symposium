@@ -27,7 +27,7 @@ def derive(text, seat, now):
             continue
         match = MARK.fullmatch(line)
         if not match:
-            if line.startswith(('<!-- decision-brief:', '<!-- decision-response:')):
+            if line.lstrip().startswith(('<!-- decision-brief:', '<!-- decision-response:')):
                 raise ValueError('invalid decision marker')
             continue
         kind, payload = match.groups()
@@ -44,12 +44,14 @@ def derive(text, seat, now):
             raise ValueError('duplicate decision or invalid state')
         if not row['seats'] or not set(row['seats']) <= SEATS:
             raise ValueError('invalid electorate')
-        if not 1 <= len(row['brief']) <= 5 or any(
+        if not isinstance(row['brief'], list) or not 1 <= len(row['brief']) <= 5 or any(
                 not isinstance(s, str) or not s.strip() or len(s) > 300 or len(s.splitlines()) != 1
                 for s in row['brief']):
             raise ValueError('invalid brief')
         if not re.fullmatch(r'governance/[a-zA-Z0-9-]+\.md', row['link']):
             raise ValueError('invalid evidence link')
+        if not isinstance(row['deadline'], str):
+            raise ValueError('invalid deadline')
         deadline = datetime.fromisoformat(row['deadline'].replace('Z', '+00:00'))
         if deadline.utcoffset() is None:
             raise ValueError('deadline needs timezone')
