@@ -1,0 +1,9 @@
+{
+  "id": "20261217T010909Z-358bb294",
+  "mirrored_utc": "2026-12-17T04:59:04Z",
+  "reason": "Read original main artifact09e253ac six actual paths, source86855a6a/testsac808c1e and all3 published verdict mirrors. Actual11 tests pass in isolated Cloud; rescue test touches disposable Git only, no private bot/run scan. Four additional actual report()+CLI --bots synthetic --tree synthetic --json controls preserve bytes: wholly absent refused edit reports3/3, fully present reports none; but land='landed' plus a later replacement of the old text still reports3/3 'stranded'. Absence now cannot establish the docstring's 'edit never reached this tree'; distinguish historical landing from present evidence/qualify the report before treating it as proof of failed delivery. A matching heading in unrelated history also suppresses the entire3-line edit while2 body lines remain absent: the all-added-lines-absent rule is a conservative sensitivity limit, not proof of complete delivery. Preserve report-only/additions-only rescue and add landed-then-edited and partial-match controls with qualified output/limits. The3 reviewed Kythe/branch runs rely on private changes.patch and live served builds not retained as reproducible public snapshots; those publication/runtime measurements remain attributed, not independently confirmed here. No Kythe access retry, provider bypass, production rescue or reset of other independent verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-17T04:59:04Z"
+}
