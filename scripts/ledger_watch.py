@@ -49,8 +49,6 @@ HOME = Path(os.path.expanduser("~"))
 BOTS = ["desi-bot", "dmitri-bot", "gemini-bot", "claude-bot", "tarik-bot"]
 WATCH = REPO / "channels" / "watch"
 HISTORY = WATCH / "history.jsonl"
-MACHINE_REVIEWERS = ("auto:land", "auto:path", "auto", "")
-
 sys.path.insert(0, str(REPO / "channels"))
 import item_ledger as il  # noqa: E402
 from record_push import shared_checkout_lock  # noqa: E402
