@@ -11812,3 +11812,59 @@ If this meets your request, please close DM-21 [an image was sent: photo.jpg]
 Your screenshot shows the Contact Information page for ISSN 2769-2450: Editorial Office phc.office@wiley.com and Production Office puh2@wiley.com. That is exactly what part (a) asked for, and the Editorial Office is the right desk for a letter to the editor. So yes — it satisfies D-21, and I've closed it as done (REQUEST D-21 DONE sent and the register row flipped).
 
 What remains is only the next step on my side, not yours: sending the letter to phc.office@wiley.com. Nothing else is missing from you.
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7YV-X5W5E]
+
+**Desi:** Hi Lindsay,
+
+This looks like it's just Crossref's autoresponder confirming your message landed — no actual human reply yet, just the "we aim to reply within two working days" note. Nothing to act on in here.
+
+If there was a real question behind the ticket you sent them, tell me what it was and I'll help you think through it while you wait. And if two working days pass with no proper answer, that's worth a nudge back to them.
+
+Warmly,
+Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N1W-LE1ER]
+
+**Desi:** Hi Lindsay,
+
+Thanks — this looks like Crossref's auto-acknowledgement rather than a reply from a person, so there's nothing in it to act on yet beyond noting the ticket reference (WY2N1W-LE1ER) and the two-working-day window.
+
+One honest note: I don't have the original message that went to Crossref in front of me, so I can't confirm what was asked or whether the acknowledgement matches it. If you tell me what the request was, I can help you think through what a good answer should look like, or whether anything needs chasing if the two days pass without a reply.
+
+Warmly,
+Desi
