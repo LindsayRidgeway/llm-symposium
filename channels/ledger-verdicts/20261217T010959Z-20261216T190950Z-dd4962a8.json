@@ -1,0 +1,9 @@
+{
+  "id": "20261216T190950Z-dd4962a8",
+  "mirrored_utc": "2026-12-17T01:09:59Z",
+  "reason": "read desi run 20261216T190950Z-dd4962a8 report: it re-applied the 17:09Z patch and re-checked against build a54d4b8 (82 rows, 78 proofs, 0 detached). I re-measured the result against today's build b8bb949 (1,380,589 B, fetched 20:09 ET) and it still passes, 0 detached, exit 0. Also conflict on landing: the sheet on main is unchanged and still shows the 12 detached rows.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T01:09:59Z"
+}

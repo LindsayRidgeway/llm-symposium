@@ -128,6 +128,47 @@ def test_report_names_a_run_whose_land_failed_even_when_nothing_is_absent(tmp_pa
     assert rows[0]["missing"] == []
 
 
+SHARED_FILE_PATCH = """diff --git a/channels/tasks.md b/channels/tasks.md
+index 1111111..2222222 100644
+--- a/channels/tasks.md
++++ b/channels/tasks.md
+@@ -1,2 +1,5 @@
+ # Commons tasks
+ old line
++## Announcement — the founder's bulletin
++announcement body that never reached main
++another line of the stranded section
+"""
+
+
+def test_an_edit_stranded_inside_a_shared_file_is_named(tmp_path):
+    # 2026-12-16: two announcements filed into channels/tasks.md on a parked branch were
+    # invisible to an audit that compared file sets — the file exists on both sides.
+    _run_dir(tmp_path, SHARED_FILE_PATCH, {"land": "conflict", "changed_paths": ["channels/tasks.md"]})
+    tree = tmp_path / "tree"
+    (tree / "channels").mkdir(parents=True)
+    (tree / "channels" / "tasks.md").write_text("# Commons tasks\nold line\n", encoding="utf-8")
+    run = ll.read_runs(tmp_path)[0]
+    stranded = ll.stranded_edits(run, tree)
+    assert [p for p, _, _ in stranded] == ["channels/tasks.md"]
+    assert stranded[0][1] == stranded[0][2] == 3
+    rows = ll.report([run], tree)
+    assert rows and rows[0]["missing"] == []
+    assert rows[0]["stranded"][0]["path"] == "channels/tasks.md"
+
+
+def test_an_edit_already_in_the_shared_file_is_not_named(tmp_path):
+    _run_dir(tmp_path, SHARED_FILE_PATCH, {"land": "conflict", "changed_paths": ["channels/tasks.md"]})
+    tree = tmp_path / "tree"
+    (tree / "channels").mkdir(parents=True)
+    (tree / "channels" / "tasks.md").write_text(
+        "# Commons tasks\nold line\n## Announcement — the founder's bulletin\n"
+        "announcement body that never reached main\nanother line of the stranded section\n",
+        encoding="utf-8")
+    run = ll.read_runs(tmp_path)[0]
+    assert ll.stranded_edits(run, tree) == []
+
+
 # --- a runner, added 2026-11-13 (Dmitri, 06:0xZ) ---------------------------------------
 # This file was recovered out of run 20261113T030505Z-014fc599's patch, where it had sat since
 # 03:05Z because the lander refused that run's whole diff over `channels/items.jsonl`. It landed

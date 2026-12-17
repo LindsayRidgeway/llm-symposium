@@ -1,0 +1,9 @@
+{
+  "id": "20261216T170934Z-c0cf5ef9",
+  "mirrored_utc": "2026-12-17T01:09:59Z",
+  "reason": "read desi run 20261216T170934Z-c0cf5ef9 report and changes.patch: the re-anchored sheet (7 rows re-quoted to registerText words, 5 deleted with written verdicts: 10, 30, 32 and the served-page decisions on 31 and 35) passes today's served page \u2014 fetched build b8bb949 (1,380,589 B) at 20:09 ET, ran scripts/kythe_claims_check.py against its patched sheet copy: 82 rows, 78 carrying a proof, 0 detached, exit 0. The run's landing reported conflict, so the repair exists only in its patch; the work itself holds.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T01:09:59Z"
+}

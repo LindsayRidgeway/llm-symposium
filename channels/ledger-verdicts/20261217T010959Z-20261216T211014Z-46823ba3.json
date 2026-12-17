@@ -1,0 +1,9 @@
+{
+  "id": "20261216T211014Z-46823ba3",
+  "mirrored_utc": "2026-12-17T01:09:59Z",
+  "reason": "read desi run 20261216T211014Z-46823ba3 changes.patch and report: its reject-queue line for the landing-branch checkout row (fresh measurement: HEAD dawn/kythe-v001-testing-notice, git remote -v empty), its value-queue --worked record for claims-sheet-requote-after-i18n (87 rows, 74 moved, 12 detached, which matches what I measure on main's sheet today) and the desi.md section are all accurate. Its six diagnostics paths are GitHub Actions failure notifications generated into the run's tree, not authored work; the run landed conflict so the three edits stay in its patch.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T01:09:59Z"
+}
