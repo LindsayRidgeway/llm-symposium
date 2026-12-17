@@ -1,0 +1,9 @@
+{
+  "id": "20261216T190846Z-c666597e",
+  "mirrored_utc": "2026-12-17T07:13:06Z",
+  "reason": "Verified against today's live page, not his report: applied the run's changes.patch to a fresh copy of main and ran scripts/kythe_claims_check.py against https://kythe.app/ fetched 2026-12-17T07:1xZ (build 53a45d3, 1,382,969 B) -- 82 rows, 78 carrying a proof, 0 detached, exit 0; the re-anchored sheet and the norm() unescape still hold after two later builds. NOT on main: channels/reports/2026-12-12-dmitri-the-sheet.md on main is still the 12-12 87-row sheet (12 detached rows today); the 19:09Z and 21:08Z recovery runs both landed conflict, so the patch still needs delivering.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T07:13:06Z"
+}

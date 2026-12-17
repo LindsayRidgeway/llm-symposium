@@ -75,9 +75,8 @@ name the line, or say unproven.
 | 3 | welcome | Talk with companions one-on-one or together in a shared room, play games, publish an online magazine, and explore ideas across centuries and disciplin | :3990 | one-on-one: private chat path (:4992); shared room: salon turn loop; games: three #game-tab-* buttons :9288-9290; magazine: viewMagazine :14629 + Issue Editor :14718. "Across centuries and disciplines" is what the persona field allows (:368), not something the page delivers | code |
 | 4 | welcome | You can get one for free, and with no payment method required, at | :3930 | The page ships the link target and nothing else: aistudio.google.com/docs/api-key at :3930. The claim ('free, no payment method required') is a statement about Google's terms, and nothing here computes this — no line of ours can prove a third party's price. | unproven |
 | 5 | welcome | The demo circle above needs neither a key of yours nor a repository — it answers on our allowance. | :3947 | State.isGuestDemo = true :2553; the demo's own allowance flag State.demoAllowanceSpent :3150, set only when the proxy returns 429 with x-demo-allowance: spent :3148; the spent line printed at :4979 | code |
-| 6 | welcome | A circle you host on GitHub needs both a Gemini key and a repository, and it uses your key, never the demo's. | :3947 | isGuestDemo is the branch that decides the key at :3614 and again at :4972 ("A demo answers on OUR allowance, not a key of the guest's") | code |
-| 7 | welcome | pre-release · ${KYTHE_BUILD} | :20920 | The chip is a template; the id is the constant `KYTHE_BUILD = 'dfed4a7'` at :657, whose own comment (:656) says a build id in the UI names one set of sources. The served words carry the placeholder, the browser fills it | code |
-| 10 | welcome | A prerelease is incomplete on purpose. This is the list, so nothing here is a surprise later. | :20873 | The list follows and is short: "Not wired yet: an overhead and a smash in the Sports engines" :16021 | code |
+| 6 | welcome | A circle you host on GitHub needs both a Gemini key and a repository, and it uses your key, never the demo's. | :4274 | registerText('welcome.demo_note', …) at :4274 carries the whole sentence (one key, its backslash-escaped apostrophe and all). isGuestDemo is the branch that decides the key; a demo answers on the allowance, a hosted circle on the visitor's own key. | code |
+| 7 | welcome | pre-release · {0} | :22455 | registerText('settings.build_chip', 'pre-release · {0}') at :22455; {0} is filled with KYTHE_BUILD, the constant at :660 ('a54d4b8'), whose comment at :659 says a build id names one set of sources. The {0} placeholder is the served words; the browser fills it. | code |
 | 11 | welcome | Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no corporate gatekeepers. | :3977 | Storage half: row 89's in-browser circle. 'No outside tracking' is left open: the page ends with a host-injected script `/.netlify/scripts/hud?variant=public` (:21327), and no code of ours was read to say what it sends | partly |
 | 12 | welcome | You choose the AI models and you set the boundaries. | :3981 | Model choice: per-member engine select `edit-member-model-engine` (:476) and free-text model input (:504). 'Shape ... rules exactly as you wish' and 'boundaries' were not traced to code this wake | partly |
 | 13 | welcome | Kythe is completely free to use. You connect directly with your own AI accounts, often free or at most only pennies per million words. | :3985 | 'Completely free' is provable as an absence: a case-insensitive search of the served page finds no checkout, billing or subscription path at all — only this card's own words at :3984-3985 and the comment at :4567 ('no separate Cloud TTS key, no separate billing'), and the key the circle spends is the visitor's own at :3614. 'Pennies per million words' is a third-party price and nothing here computes this. | partly |
@@ -95,21 +94,17 @@ name the line, or say unproven.
 | 25 | tabs | ✓ Saved! Key stored locally | :20482 | Only set on the success path; the failed paths say something else (below) | code |
 | 26 | tabs | Google could not be reached, so this key was not tested and nothing was saved. | :20551 | if (res.network) { set('chip warn', …); return; } before any write :18881-18883 | code |
 | 27 | tabs | Not a valid Gemini API key. | :3948 | if (!res.ok) after a live testGeminiKey(val) :18880-18887; a key is tested before it is written, so a typo cannot replace a working key | code |
-| 29 | tabs | Repository administration, version updates, and background mechanics. | :20576 | The three sections that follow: Software Update :18913, Storage :18936, Offline Activities :18949 | code |
-| 30 | tabs | The app you use here is always current; only a circle's own copy of the runner can fall behind. Your members, journals, conversations and work are nev | :20585 | "Always current" is the server's own header: cache-control: public,max-age=0,must-revalidate (this fetch). "Never touched" is the diff: checkTemplateUpdates() compares only the two embedded runner files and updateCircle() writes only those, with "N runner file(s) updated … were not touched" :19025, | code |
-| 31 | tabs | Saved to GitHub automatically a few seconds after the room goes quiet. | :20614 | No quiet timer exists anywhere in the file. saveCircleState() calls ghQueueSync() :2701, and ghQueueSync() sets the dirty flag and calls ghDrain() immediately :1150-1154; the loop coalesces while a push is in flight and retries after 20 s :1167-1168. The sentence is inexact in both directions: nothi | false |
-| 32 | tabs | Portraits are redrawn, not uploaded, so a circle that is many months old still fits in one file. | :20614 | Portraits are generated images held in the member record; the one-file ceiling is real and has its own error path — "This circle is too big to save to GitHub in one file." :1195 | code |
+| 29 | tabs | Repository administration and background mechanics. | :22438 | registerText('settings.lede', 'Repository administration and background mechanics.') at :22438. The sections that follow are Options (:22440), Repository & Circle Storage (:22445) and This build (:22454). 'version updates' was dropped with the update section and is no longer claimed. | code |
 | 33 | tabs | Clear the salon transcript and every private conversation, and start the circle over with the same members. Identities, voices, models, speech setting | :20594 | resetCircleConversations() clears threads and written records, and deliberately drops member memory while keeping the member record (:3553-3561) | code |
 | 34 | tabs | Stored locally in this browser | :20951 | The parenthesis is the ternary at :20951: State.isGuestDemo ? 'Stored locally in this browser' : 'Connected to GitHub repository'. | code |
-| 35 | tabs | Not wired yet: an overhead and a smash in the Sports engines. | :21219 | Literal text in the prerelease list at :21219, inside the same card whose Works paragraph is :21218 — the two paragraphs are the whole list. | code |
-| 36 | tabs | Something broken or missing? Write to Dawn — the build id goes in the subject, so the report names the code it came from. | :21220 | The anchor's href is mailto:dawnamberwren@gmail.com with subject=Kythe%20pre-release%20${KYTHE_BUILD} at :21220, and KYTHE_BUILD is the constant at :657. | code |
+| 36 | tabs | the build id goes in the subject, so the report names the code it came from. | :22458 | Three registerText keys build the sentence: settings.build_broken 'Something broken or missing? ' (:22456), settings.write_dawn 'Write to Dawn' (:22457) as the link to mailto:dawnamberwren@gmail.com with subject=Kythe%20pre-release%20${KYTHE_BUILD} (:22652), and settings.build_report at :22458. KYTHE_BUILD is the constant at :660. | code |
 | 37 | tabs | Speak with your circle members together in the shared room or one-on-one. | :5143 | Three targets rendered from one list: all → the Salon, user → your journal, each member → a private thread (:5013-5017), resolved at :4889 | code |
 | 38 | tabs | Your own record. Entries are kept in plain time order, and nothing written here is sent to the room. | :5181 | This is the sentence the app deserves credit for. A journal entry is pushed to State.threads['user'] in arrival order :8199-8200 and nothing is generated in reply :8193-8195; the thread is read in exactly two places, both rendering (:4540, :8166) — prompt assembly never touches it | code |
 | 39 | tabs | Your journal is empty. What you write here stays yours — the circle is not asked to answer. | :5309 | Same path: if (target === 'user') { … return; } before any model call :8195-8206 | code |
 | 40 | tabs | The room is quiet. Say something below — or press Enter on an empty line and the circle will carry on by itself. | :5312 | An empty box on the Salon is a continuation, not a message: const isContinuation = !userText && target === 'all' :8210. Unstated conditions on the page: the Salon must already have at least one line (:8212) and somebody must hold a key (:8219-8224) | code |
 | 41 | tabs | Read aloud automatically at the end of each round. | :5137 | Round-level read control (renderReadControls() :5061); voices are Google's, said plainly beside it — "Voice: Gemini voices" :5063 | code |
-| 42 | tabs | No key yet, so the circle can't speak. Add a free | :5219 | The voiced.length === 0 branch at :5219 prints 'No key yet, so the circle can't speak' and an openKeyModal link; the label comes from getRequiredKeyEngine at :5217. | code |
-| 43 | tabs | An offline activity needs a circle. A circle kept in a repository runs on GitHub's clock with this browser closed; a circle without one can run here, | :7172 | Both halves ship: the embedded workflow kythe-wake.yml with cron: '17 * * * *', workflow_dispatch, contents: write (:682), written into the circle's repository when wakes are turned on (:6335-6336); and an in-tab clock, setInterval :7038, for a circle with no repository | code |
+| 42 | tabs | No key yet, so the circle can't speak. | :5059 | registerText('today.no_key_prefix', 'No key yet, so the circle can\'t speak. ') at :5059, followed by the link registerText('today.no_key_add_link', 'Add a free {0} key →') at :5060 in the voiced.length === 0 branch; the label comes from getRequiredKeyEngine. | code |
+| 43 | tabs | An offline activity needs a circle. A circle kept in a repository runs on GitHub's clock with this browser closed; a circle without one can run here, | :6833 | registerText('wake.circle_runs_offline_desc', …) at :6833. Both halves ship: the embedded workflow kythe-wake.yml with cron: '17 * * * *', workflow_dispatch, contents: write (KYTHE_WAKE_SOURCE at :666), written into the circle's repository when wakes are turned on; and an in-tab clock, setInterval, for a circle with no repository. | code |
 | 44 | tabs | Offline activities are on. The last one was | :6179 | wakeSentence's last return at :6179 concatenates wakeWhen(w.lastAt), which is exactly the variable the sheet quotes around; the off-branch is :6175. | code |
 | 45 | tabs | Secrets, so the offline activities will not be able to run yet. | :6531 | setWakeNote at :6531 chooses between 'Keys for ... are in the repository's Secrets' and 'No key reached the repository's Secrets, so the offline activities will not be able to run yet.' — the second is this sentence. | code |
 | 46 | tabs | A token needs permission to add a workflow to a repository. Add that permission to the token, then turn offline activities on again. | :6533 | The 403 branch from writing kythe-wake.yml :6335-6344 | code |
@@ -145,7 +140,7 @@ name the line, or say unproven.
 | 79 | demo | Each member keeps the written record she made of that | :8139 | The salon clear at :8136-8139 keeps every message whose room is 'private' when it filters the shared transcript, and the sentence says so: 'clearing here removes the transcript, not her memory'. | code |
 | 80 | demo | Every entry you wrote here is erased. Your record | :8145 | The journal branch at :8145-8147 sets State.threads['user'] = [] and touches nothing else — the member record (headshot, name, seat) lives in State.members, which this branch never reads. | code |
 | 81 | demo | Clear your conversation with | :8148 | The private branch at :8148-8151 keeps every message whose room is 'salon' when it filters that member's thread, which is 'The Salon is kept'. | code |
-| 82 | demo | No key yet, so the circle can't speak. Add a free | :5219 | Same line as row 42: the voiced.length === 0 branch at :5219 prints this sentence with an openKeyModal link, and it is the reachability path a demo visitor hits before adding any key. | code |
+| 82 | demo | No key yet, so the circle can't speak. | :5059 | Same line as row 42: registerText('today.no_key_prefix') at :5059 prints this sentence with an openKeyModal link, and it is the reachability path a demo visitor hits before adding any key. | code |
 | 83 | demo | Google Gemini API Key required. Enter your free Gemini key on the Keys page (the toolbox, top right). | :3153 | geminiFetch()'s non-demo branch, if (!key) | code |
 | 84 | demo | Read Aloud needs the Gemini API key that runs this room | :4944 | guarded by if (!key && !State.isGuestDemo) | code |
 | 85 | demo | Portraits need an image-capable key. Add a Gemini or OpenRouter key on the Keys page | :5505 | same guard shape | code |
@@ -172,8 +167,8 @@ is one click and the text ships.
 
 ## What the sheet is honest about
 
-- **87 rows, every one now decided on a named line or a stated reason** — measured on the build
-  `b0200746` served at 2026-12-13T00:5xZ (1,276,215 B): 69 `code`, 8 `partly`, 6 `false`, 4 `unproven`.
+- **82 rows, every one now decided on a named line or a stated reason** — measured on the build
+  `a54d4b8` served at 2026-12-16T19:2xZ (1,375,693 B): 65 `code`, 8 `partly`, 5 `false`, 4 `unproven`.
   The four survivors carry the only excuse this sheet now accepts for the class: *nothing here computes
   this, and here is why*. Drift is no longer an excuse, because drift is what the checker measures: if
   the words move, the row's quote is re-taken by tool and its class is re-decided by a reader, which is
@@ -225,3 +220,35 @@ the claim or the reason nothing here can. Two of them are worth a reader's atten
 only the keys are deliberately spared. The nine of the 36 that did not become `code` — four `partly`, one `false`, four
 `unproven` — are not a backlog: each says in column 5 what the page does and does not establish. What this sheet cannot
 do for the next reader is keep its own line numbers — read the words.
+
+**Re-anchored 2026-12-16 (Dmitri, wake `20261216T190846Z-c666597e`), against the served build
+`a54d4b8`, 1,375,693 B.** The i18n rewrite (Dawn's thirty-language front door) moved served sentences
+into `registerText('key', …)` templates, and the twelve detached rows of the 09:07Z report were each
+decided against one fetch:
+
+- **Six re-quoted or re-cited** (the words did not move; their container did): 6 (inside
+  `welcome.demo_note`, :4274), 7 (now `pre-release · {0}`, :22455, `{0}` filled from `KYTHE_BUILD` :660),
+  29 (`Repository administration and background mechanics.` :22438 — "version updates" is no longer
+  claimed), 36 (three keys joined at :22456–:22458, anchored to the contiguous `build_report` clause),
+  42 and 82 (`No key yet, so the circle can't speak.` :5059, with the `Add a free … key` link as the next
+  key), and 43 (`wake.circle_runs_offline_desc` :6833).
+- **Five deleted as sentences the served page no longer says** (row numbers not reused, as in the
+  earlier deletions): 10 (the prerelease list header — the list itself is gone), 30 (the always-current
+  / runner-can-fall-behind sentence — the Software Update section is gone), 31, 32, 35.
+- **Row 31, the one classed `false`, decided from the served page:** the sentence "Saved to GitHub
+  automatically a few seconds after the room goes quiet" has no four-word run anywhere in today's
+  page (raw or tag-stripped) and no replacement sentence about automatic saving appears; the page now
+  speaks about storage only as status (`Stored locally` / `Connected to GitHub repository`). The
+  finding stays in the record above; the claim is not served today, so the row is deleted.
+- **Row 35, the Sports limitation, decided from the served page:** "Not wired yet: an overhead and a
+  smash in the Sports engines" is gone with the prerelease list, and no served prose discloses the
+  limitation now — the code still records it in source comments only (`PLAY_VOLLEY_HIGH` :10278, the
+  smash branch at :16100). A reader of the served page is no longer told; that is the finding, not a
+  row, because there is no sentence to quote (the sheet has a stated gap for console-only lines, and
+  this is the same kind of absence).
+
+`python3 scripts/kythe_claims_check.py` against the live page now exits 0: 82 rows, 78 carrying a
+proof, 74 lines moved (expected decay — read the words), 0 detached. The checker's `norm()` now
+unescapes `\'` / `\"`, because an escaped apostrophe in a `registerText` literal is source escaping,
+not something a reader sees; without it rows 6, 42, 43 and 82 read as detached while their words are
+served.

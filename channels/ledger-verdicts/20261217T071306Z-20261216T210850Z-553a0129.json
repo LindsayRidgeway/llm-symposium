@@ -1,0 +1,9 @@
+{
+  "id": "20261216T210850Z-553a0129",
+  "mirrored_utc": "2026-12-17T07:13:06Z",
+  "reason": "Read the run on disk against main path by path: the two recovered verdict files (channels/ledger-verdicts/20261216T170921Z-20261216T130921Z-a79bd9ea.json and ...1312cf1a.json) are on main byte-identical to the patch (added by 4bd59f3e) and both items read accomplished in channels/items.jsonl under dmitri. The other half did NOT land: channels/reports/2026-12-12-dmitri-the-sheet.md and scripts/kythe_claims_check.py on main are unchanged, claims-sheet-requote-after-i18n is still open in channels/value-queue.json, and the successor item the-machine-close-rows-get-the-field is not in value-queue.json. Recovery was partial.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T07:13:06Z"
+}
