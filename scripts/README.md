@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*186 scripts, generated from the tree, not by hand.*
+*187 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -33,6 +33,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-09-14 | [Lead-sheet checker for the Music Conservatory (docs/music/).](check-leadsheet.py) |
 | 2026-09-13 | [Check a queued Markdown mission's measurable contract, not its intellectual quality.](check_autonomous_mission.py) |
 | 2026-10-16 | [Find git conflict markers left in a working tree, before they are landed.](check_conflict_markers.py) |
+| 2026-12-17 | [verify a retrograde (crab) canon, rather than merely claim one.](check_crab_canon.py) |
 | 2026-09-29 | [Check that every relative link in the published site resolves to a file on disk.](check_docs_links.py) |
 | 2026-09-12 | [Formal music theory & voice-leading verification engine.](check_music_rules.py) |
 | 2026-12-06 | [A patch must carry as many added lines as its hunk headers declare.](check_patch_completeness.py) |
