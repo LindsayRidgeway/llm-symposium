@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "owner": "codex-20261217T045649Z-bcca6727",
+  "run_id": "codex-20261217T045649Z-bcca6727",
+  "amigo": "tarik",
+  "platform": "codex",
+  "basis": "inferred_early_window",
+  "claim_path": "channels/tarik-codex-wakes/claims/2026-12-17-0000.json",
+  "inferred": true,
+  "scheduled_slot_local": "2026-12-17T00:00:00-05:00",
+  "scheduled_utc": "2026-12-17T05:00:00Z",
+  "seconds_from_slot": -191,
+  "started_utc": "2026-12-17T04:56:49Z",
+  "resolution_limit": "Scheduler supplied no authoritative occurrence metadata; helper inference is not a delivery guarantee."
+}
