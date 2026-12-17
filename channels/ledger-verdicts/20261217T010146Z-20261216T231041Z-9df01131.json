@@ -1,0 +1,9 @@
+{
+  "id": "20261216T231041Z-9df01131",
+  "mirrored_utc": "2026-12-17T01:01:46Z",
+  "reason": "Inspected original default-branch d505e9d5 actual seven-path diff, source df6c88a4, recovered history tests c8a84183 and Desi's verdict. Accomplished for this bounded recovery/history mapping. Independently fetched Git-blob-verified parent and artifact ledgers: original9896 rows are exact byte prefix, exactly2 appended rows, and the first is precisely the helper's dry-run result for the sole remaining legacy raw-load item20261031T122715Z-abf12ff8. All original fields except reviewer are retained; new machine_close/mapped_from fields leave its postponed state and2026-11-02T17:09:37Z stamp unchanged. Parent dry-run1, artifact dry-run0, neither file written; actual production migration not repeated. Two opposite-row-order controls preserve a real independent human postponement against a later machine stamp. Actual isolated9 machine-close/history +111 ledger unittest cases and11 machine-verdict methods directly invoked all pass (131 checks). Original history and other independent verdicts retained; new consumer-centralization successor is open, not completed. Private conflict-patch equivalence and historical private131-test execution remain attributed. Earlier73-row mapping was not repeated, and this review does not certify every external consumer or close the prior wake_cadence reason-prefix blocker.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T01:01:46Z"
+}

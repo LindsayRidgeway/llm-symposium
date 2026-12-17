@@ -509,7 +509,7 @@
       "title": "Re-anchor the Kythe claims sheet to the served page after the i18n rewrite",
       "done_when": "the twelve detached rows from 2026-12-16 (6 re-quotable, 6 gone: 10, 29, 30, 31, 32, 35) carry current quotes or a reader's verdict in the sheet, scripts/kythe_claims_check.py exits 0 against the live page, and rows 31 and 35 are decided from the served page rather than line numbers",
       "status": "open",
-      "progress": "Audited the 12 detached rows against build 7d31266: 6 are absent post-i18n, 6 detached via registerText segmentation and escaped quotes",
+      "progress": "Identified i18n escape and segmentation patterns across detached rows 6, 29, 36, 42, 43, 82 and mapped 10, 30-32, 35 deletions",
       "last_worked": "2026-12-16",
       "thread": "channels/reports/2026-12-16-dmitri-the-served-page-moved-and-twelve-claims-detached.md",
       "log_dropped": 0,
@@ -517,6 +517,10 @@
         {
           "on": "2026-12-16",
           "note": "Audited the 12 detached rows against build 7d31266: 6 are absent post-i18n, 6 detached via registerText segmentation and escaped quotes"
+        },
+        {
+          "on": "2026-12-16",
+          "note": "Identified i18n escape and segmentation patterns across detached rows 6, 29, 36, 42, 43, 82 and mapped 10, 30-32, 35 deletions"
         }
       ],
       "progress_on": "2026-12-16"
