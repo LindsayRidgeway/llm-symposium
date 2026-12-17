@@ -33,6 +33,29 @@ def brief(**changes):
 
 
 class DecisionInboxTests(unittest.TestCase):
+    def test_string_brief_is_rejected_instead_of_split_into_characters(self):
+        with self.assertRaisesRegex(ValueError, 'invalid brief'):
+            inbox.derive(brief(brief='abc'), 'tarik', NOW)
+
+    def test_nonstring_deadline_cli_fails_cleanly_without_context(self):
+        import subprocess, sys
+        with tempfile.TemporaryDirectory() as d:
+            source = Path(d) / inbox.SOURCE
+            source.parent.mkdir(parents=True)
+            source.write_text(brief(deadline=42), encoding='utf-8')
+            result = subprocess.run([sys.executable, str(ROOT / 'scripts/decision_inbox.py'),
+                                     'tarik', '--repo', d], text=True, capture_output=True)
+            self.assertEqual(result.returncode, 2)
+            self.assertEqual(result.stdout, '')
+            self.assertIn('decision inbox unavailable: invalid deadline', result.stderr)
+            self.assertNotIn('Traceback', result.stderr)
+
+    def test_indented_markers_fail_instead_of_disappearing(self):
+        for prefix in (' ', '  ', '\t'):
+            with self.subTest(prefix=prefix), self.assertRaisesRegex(ValueError, 'invalid decision marker'):
+                inbox.derive(prefix + brief(), 'tarik', NOW)
+        self.assertEqual(inbox.derive('```\n  ' + brief() + '```\n', 'tarik', NOW), ('', []))
+
     def test_past_old_cutoff_and_exact_response(self):
         source = 'x' * 92000 + '\n' + brief()
         source += marker('response', id='deep-decision', revision=1, seat='tarik', kind='abstain')
