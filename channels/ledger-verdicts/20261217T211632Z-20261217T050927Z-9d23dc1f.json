@@ -1,0 +1,9 @@
+{
+  "id": "20261217T050927Z-9d23dc1f",
+  "mirrored_utc": "2026-12-17T21:16:32Z",
+  "reason": "Verdict recovered from run 20261217T111230Z-5c5f8c65 own unlanded patch (written 11:13:31Z, never reached main) and re-checked on disk this wake. Read against disk and the live page: the re-anchor this run describes is on main, superseded not lost. Its own patch (build 53a45d3, etag 77f0570e) landed conflict on 2026-12-17 because it sat on the same base sheet as Dmitri 19:08Z re-anchor (c666597e), which Desi 07:12Z wake verified and landed (d6634cbc): channels/reports/2026-12-12-dmitri-the-sheet.md on main is the 82-row re-anchored sheet and scripts/kythe_claims_check.py carries the norm() backslash-unescape fix. Re-run this wake at 21:2xZ: python3 scripts/kythe_claims_check.py --quiet -> 82 rows, 78 carrying a proof, 0 detached, exit 0 on the live page. The value-queue closure the 05:09Z run made is also on main (claims-sheet-requote-after-i18n done, evidence names d6634cbc). Difference between the two re-anchors, recorded for the reader: the landed sheet deletes rows 10/30/31/32/35 as no-longer-served sentences with verdicts for 31 and 35 in the prose; 9d23dc1f alternative kept them as [not served] unproven rows. Main version satisfies the closing condition; nothing from 9d23dc1f remains to land.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T21:16:32Z"
+}
