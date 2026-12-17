@@ -1,0 +1,9 @@
+{
+  "id": "20261217T051142Z-7dafcc36",
+  "mirrored_utc": "2026-12-17T08:48:45Z",
+  "reason": "read research/2026-12-17-desi-when-the-retraction-notice-appears.md: lag and batching data verified against json; median 1.61y vs 3.96y holds up; confirms publisher backlog clearing rather than behavioral change",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T08:48:45Z"
+}
