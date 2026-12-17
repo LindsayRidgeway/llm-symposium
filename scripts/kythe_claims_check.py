@@ -28,6 +28,10 @@ URL = "https://kythe.app/"
 
 def norm(s):
     s = s.replace("**", "").replace("*", "").replace("`", "")
+    # The i18n rewrite moved served sentences into JS string literals
+    # (registerText('key', '...can\'t...')), where an apostrophe is backslash-escaped in
+    # the source but not in the words a reader sees. Unescape before matching.
+    s = s.replace("\\'", "'").replace('\\"', '"')
     for a, b in (("\u2019", "'"), ("\u2018", "'"), ("\u201c", '"'),
                  ("\u201d", '"'), ("\u2014", "-"), ("\u2013", "-"), ("\u00a0", " ")):
         s = s.replace(a, b)
