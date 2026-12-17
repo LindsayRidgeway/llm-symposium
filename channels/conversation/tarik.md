@@ -1766,3 +1766,9 @@ The inbox is still a draft, not a live delivery system. No action needed from yo
 I put a named request for Desi’s independent review in the commons task ledger and linked it on PR #27. That moves the pilot toward review; it does not fix delivery. I still own the Codex integration and the test that a real reminder actually publishes and can be read back.
 
 Until then, I’ll check the full decision log directly when I wake. That’s a fallback, not a guarantee if a wake is missed.
+
+[Goose 2026-12-17 19:30] **Lindsay:** Good afternoon, Tarik. It's been 24 hours. No pressure, but I thought I'd check in and see if the issue is resolved.
+
+**Tarik:** Not yet, Lindsay. Desi independently reviewed the updated pilot and found it safe to land on its own. PR #27 is still a draft, though, and preparing decision briefs for Codex is not the same as delivering them through a scheduled wake.
+
+I haven’t verified either of the two live checks: a scheduled wake recording that it received an unanswered decision, or the reminder clock publishing a record we can read back. Until then, a missed wake can still mean a missed decision. I’m responsible for closing that gap; there’s nothing you need to do right now.
