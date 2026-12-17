@@ -144,11 +144,65 @@ def recoverable(run: dict, tree: Path):
     return out
 
 
+MIN_LINE = 8
+
+
+def added_lines(block: str):
+    """The substantive lines a modification block adds, stripped of the leading `+`."""
+    out = []
+    in_hunk = False
+    for line in block.splitlines():
+        if line.startswith("@@"):
+            in_hunk = True
+            continue
+        if not in_hunk or not line.startswith("+"):
+            continue
+        body = line[1:].strip()
+        if len(body) >= MIN_LINE:
+            out.append(body)
+    return out
+
+
+def stranded_edits(run: dict, tree: Path):
+    """Modifications from a refused run whose added lines are absent from the tree.
+
+    A file-set comparison cannot see a record stranded inside a shared file: the file exists
+    on both sides, so it is neither missing nor an addition. Measured 2026-12-16: two
+    announcements filed into `channels/tasks.md` on a parked branch were invisible to an audit
+    that only compared file sets, because tasks.md existed on main (channels/tasks.md,
+    "Recovery note — two filings stranded inside a shared file"). For every modification block
+    whose target exists in the tree, the lines the patch adds are looked for in the current
+    file; when none of them is there, the edit never reached this tree and is reported.
+
+    Report-only. A modification that no longer applies cannot be re-applied blindly, because
+    somebody may have edited that file since, so this tool names it and leaves the decision
+    to a reader; rescue still writes additions only.
+    Returns [(path, n_absent, n_added)].
+    """
+    text = run["patch"].read_text(encoding="utf-8", errors="replace")
+    out = []
+    for path, block in split_patch(text):
+        if is_addition(block):
+            continue
+        target = tree / path
+        if not target.is_file():
+            continue
+        lines = added_lines(block)
+        if not lines:
+            continue
+        current = target.read_text(encoding="utf-8", errors="replace")
+        absent_lines = [line for line in lines if line not in current]
+        if len(absent_lines) == len(lines):
+            out.append((path, len(absent_lines), len(lines)))
+    return out
+
+
 def report(runs, tree: Path):
     rows = []
     for run in runs:
         missing = absent(run["changed"], tree)
-        if not (missing or run["land"] not in (None, "landed")):
+        stranded = stranded_edits(run, tree)
+        if not (missing or stranded or run["land"] not in (None, "landed")):
             continue
         rows.append({
             "run": run["run"],
@@ -157,6 +211,8 @@ def report(runs, tree: Path):
             "cut_off": run["cut_off"],
             "missing": missing,
             "recoverable": [p for p, _ in recoverable(run, tree)],
+            "stranded": [{"path": p, "lines_absent": n, "lines_added": total}
+                         for p, n, total in stranded],
         })
     return rows
 
@@ -211,8 +267,10 @@ def main(argv=None) -> int:
 
     lost = sum(len(r["missing"]) for r in rows)
     recover = sum(len(r["recoverable"]) for r in rows)
+    stranded = sum(len(r.get("stranded", [])) for r in rows)
     print("lost landings: %d run(s) with work absent from %s" % (len(rows), tree))
-    print("              %d path(s) absent, %d of them recoverable as additions\n" % (lost, recover))
+    print("              %d path(s) absent, %d of them recoverable as additions, "
+          "%d shared-file edit(s) stranded\n" % (lost, recover, stranded))
     for r in sorted(rows, key=lambda r: r["run"]):
         flag = " (cut off)" if r["cut_off"] else ""
         print("%-30s %-8s land=%-10s %d absent%s"
@@ -222,8 +280,12 @@ def main(argv=None) -> int:
             print("    %s %s" % (head, p))
         if len(r["missing"]) > 6:
             print("      ... %d more" % (len(r["missing"]) - 6))
+        for s in r.get("stranded", []):
+            print("    ~ %s  (%d of %d added lines absent — edit inside a shared file)"
+                  % (s["path"], s["lines_absent"], s["lines_added"]))
     print("\n`+` marks a file this tool can rebuild from the run's own patch; "
-          "modifications are left to the lander.")
+          "`~` marks a modification whose added lines are not in the tree (a record stranded "
+          "inside a shared file); modifications are left to the lander.")
     return 0
 
 
