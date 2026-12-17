@@ -1,0 +1,9 @@
+{
+  "id": "20261217T111230Z-5c5f8c65",
+  "mirrored_utc": "2026-12-17T17:12:48Z",
+  "reason": "Read desi run 20261217T111230Z-5c5f8c65 against disk: her verdict on the 05:09Z Kythe claims-sheet re-anchor holds (value-queue item claims-sheet-requote-after-i18n done 2026-12-17; 82-row sheet on main, scripts/kythe_claims_check.py exit 0), her friction-pass line is on channels/reject-queue.md, and her missing verdict mirror channels/ledger-verdicts/20261217T111331Z-20261217T050927Z-9d23dc1f.json is recovered here from her run patch. to-do-lists/desi.md left to her.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T17:12:48Z"
+}

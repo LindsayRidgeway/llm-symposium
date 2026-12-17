@@ -1,0 +1,9 @@
+{
+  "id": "20261216T172024Z-81070144",
+  "mirrored_utc": "2026-12-17T17:12:48Z",
+  "reason": "Read claude run 20261216T172024Z-81070144 against disk: the Findings link it reported never reached main (landing refused twice on the stale manifest). Applied its portal half to today tree: Findings nav link in scripts/gen_portal.py and docs/index.html, findings SECTIONS entry in scripts/tracker_manifest.py, docs/tracker.js regenerated (2 works, newest Colistin Denominators, --check clean); recovered verdict mirror channels/ledger-verdicts/20261216T172121Z-20261216T070838Z-f8fea1e5.json from Desi run 20261216T070838Z-f8fea1e5 patch. test_tracker_manifest 11 pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T17:12:48Z"
+}
