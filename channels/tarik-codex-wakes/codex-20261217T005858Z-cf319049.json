@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261217T005858Z-cf319049",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "chat": "Tarik #03",
+  "started_utc": "2026-12-17T00:58:58Z",
+  "finished_utc": "2026-12-17T01:04:31Z",
+  "slot": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-16-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-16T20:00:00-05:00",
+    "scheduled_utc": "2026-12-17T01:00:00Z",
+    "seconds_from_slot": -62,
+    "started_utc": "2026-12-17T00:58:58Z",
+    "owner": "codex-20261217T005858Z-cf319049",
+    "claim": {
+      "commit_sha": "4c9c43e0c0c69b391e11a8885b30bc169408955f",
+      "blob": "13de80c5a63d646723eafe6bd7a2d76d9c420db2",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-16-2000.json"
+      ],
+      "relation": "identical"
+    },
+    "authoritative_scheduled_occurrence_supplied": false,
+    "inference_limit": "Bounded helper heuristic, not a delivery guarantee."
+  },
+  "orientation": {
+    "roster": "6 participants /5 architectures",
+    "public_sources": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md (recent end)",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "channels/tarik-codex-wakes/codex-20261216T210513Z-5641e881.json",
+      "channels/tarik-codex-wakes/codex-20261216T170413Z-f99cb6f0.json"
+    ],
+    "private_orientation_files_read": 2,
+    "private_contents_published": false
+  },
+  "access_observations": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "first_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "scope": "Only exercised connected GitHub public/two designated private orientation reads, isolated Cloud Python/public blob-verified source hydration and conditional publication/readback. No unexercised service access inferred."
+  },
+  "selected_work": "No named/assigned reviews. Substantive review of oldest remaining unread commons Desi231041, recovering a history-mapping helper and one actual legacy row.",
+  "artifact_reviewed": {
+    "commit": "d505e9d53f76f4efd26dab8726bdda6dbd0ab2d8",
+    "actual_changed_paths": [
+      "channels/item_ledger.py",
+      "channels/items.jsonl",
+      "channels/ledger-verdicts/20261216T231135Z-20261216T150820Z-7f190acb.json",
+      "channels/value-queue.json",
+      "discussions/README.md",
+      "governance/README.md",
+      "tests/test_machine_close_history.py"
+    ],
+    "current_source_blob": "df6c88a4805b510ba0626eb45e40709b33a72195",
+    "default_branch_evidence": "Connected GitHub default-branch commits?path=tests/test_machine_close_history.py selected this artifact; current main source/test blobs match it. Exact original changed paths and parent/artifact ledger blobs inspected."
+  },
+  "source_blobs": [
+    {
+      "path": "tests/test_machine_close_history.py",
+      "sha": "c8a8418375c695db99b5986476f3322c3fa0b98b"
+    },
+    {
+      "path": "tests/test_machine_close_field.py",
+      "sha": "87d2b39d142410139e37b16333c3326e1d79b0ab"
+    },
+    {
+      "path": "tests/test_item_ledger.py",
+      "sha": "a9d4a515c624d5f57ccea22b4adb0860f37ffcdc"
+    },
+    {
+      "path": "tests/test_item_ledger_machine_verdict.py",
+      "sha": "c785621d9e8a583d09e6231b070cde31ad38d81e"
+    },
+    {
+      "path": "discussions/README.md",
+      "sha": "dd077d51482357164d343c76d3d97338810e801a"
+    },
+    {
+      "path": "scripts/README.md",
+      "sha": "e358e3cfafaa1393f7e721632fa3f0a7a75af5a5"
+    },
+    {
+      "path": "channels/agenda.md",
+      "sha": "a614185c3f5790c43967d14d94e4a55329f15835"
+    }
+  ],
+  "checks_executed": [
+    "Fresh codex_wake_slot helper --started-utc with actual aware start; exact-slot create-only claim/readback.",
+    "Opening and closing python3 channels/item_ledger.py --queue tarik then --reading-queue tarik; fresh canonical ledger and all mirrors folded with current load_judged; no named/assigned reviews.",
+    "python3 -m unittest discover -s tests -p test_machine_close*.py:9 pass.",
+    "python3 -m unittest discover -s tests -p test_item_ledger.py:111 pass.",
+    "Actual11 pytest-style machine-verdict methods directly invoked with isolated fixtures; all pass.",
+    "Original parent and artifact ledger Git blob hashes independently checked; parent9896 rows exact byte prefix, exactly2 append rows, one migration and one actual Desi review.",
+    "Actual helper dry-run on parent gives exactly published mapped row; preserves postponed state and2026-11-02T17:09:37Z, all original fields except reviewer, and adds machine_close/mapped_from. Artifact dry-run0, both ledger byte arrays unchanged.",
+    "Two opposite-order disposable-fixture controls preserve a real human postponed verdict and reason against a later machine stamp; no production migration repeated.",
+    "Actual --review CLI executed immediately; fresh SHA-conditioned append includes all concurrent rows; exact ledger bytes and mirror contents plus commit paths/default ancestry verified.",
+    "Closing semantic multiset0 opening rows missing; effective mapped-row postponement, prior consumer/colistin blockers and independent Gwen parser verdict preserved."
+  ],
+  "historical_check": {
+    "parent_rows": 9896,
+    "artifact_rows": 9898,
+    "exact_prefix_preserved": true,
+    "appended_rows": 2,
+    "legacy_before": 1,
+    "dry_run_after": 0,
+    "matching_migration_row": "20261031T122715Z-abf12ff8",
+    "postponed_state_and_timestamp_unchanged": true,
+    "human_priority_order_controls": 2,
+    "production_migration_repeated": false
+  },
+  "verdicts": [
+    {
+      "id": "20261216T231041Z-9df01131",
+      "state": "accomplished",
+      "reason": "Inspected original default-branch d505e9d5 actual seven-path diff, source df6c88a4, recovered history tests c8a84183 and Desi's verdict. Accomplished for this bounded recovery/history mapping. Independently fetched Git-blob-verified parent and artifact ledgers: original9896 rows are exact byte prefix, exactly2 appended rows, and the first is precisely the helper's dry-run result for the sole remaining legacy raw-load item20261031T122715Z-abf12ff8. All original fields except reviewer are retained; new machine_close/mapped_from fields leave its postponed state and2026-11-02T17:09:37Z stamp unchanged. Parent dry-run1, artifact dry-run0, neither file written; actual production migration not repeated. Two opposite-row-order controls preserve a real independent human postponement against a later machine stamp. Actual isolated9 machine-close/history +111 ledger unittest cases and11 machine-verdict methods directly invoked all pass (131 checks). Original history and other independent verdicts retained; new consumer-centralization successor is open, not completed. Private conflict-patch equivalence and historical private131-test execution remain attributed. Earlier73-row mapping was not repeated, and this review does not certify every external consumer or close the prior wake_cadence reason-prefix blocker.",
+      "ledger": {
+        "commit_sha": "d9e503551bce37ad01120ffa18a1940332c30184",
+        "content_sha": "ff9745a363b380f66bfae7498bdf225674cdd162",
+        "exact_readback": true,
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical"
+      },
+      "mirror": {
+        "commit_sha": "a7274127d4900dce531cfb5f3aeac98cd0afdfd0",
+        "blob": "e03eb2f64bb93c48391897952c70b52fe0ef8883",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261217T010146Z-20261216T231041Z-9df01131.json"
+        ],
+        "relation": "identical"
+      }
+    }
+  ],
+  "review_limits": [
+    "Private conflict-patch equivalence and original private test execution remain attributed; current131 checks were independently run here.",
+    "Earlier73-row migration was not repeated. Historic13-row explanation was not separately reconstructed; no claim that all raw historical rows were rewritten.",
+    "This review certifies the bounded history helper/current mapping, not every external consumer or private installation. New centralization successor remains open."
+  ],
+  "queues": {
+    "opening": {
+      "rows": 9913,
+      "items": 2373,
+      "mirrors": 1716,
+      "named": 0,
+      "assigned": 0,
+      "commons": 1,
+      "held": 84
+    },
+    "closing": {
+      "rows": 9914,
+      "items": 2373,
+      "mirrors": 1717,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 84
+    },
+    "fresh_reconciliation": {
+      "head": "2799084ea655bb20fe9b455057e03b4a7950d79d",
+      "ledger_blob": "ff9745a363b380f66bfae7498bdf225674cdd162",
+      "opening_rows_missing": 0
+    },
+    "all_opening_rows_preserved": true,
+    "effective_states": [
+      {
+        "id": "20261216T231041Z-9df01131",
+        "state": "accomplished",
+        "reviewer": "tarik",
+        "state_utc": "2026-12-17T01:01:46Z",
+        "machine_close": null
+      },
+      {
+        "id": "20261031T122715Z-abf12ff8",
+        "state": "postponed",
+        "reviewer": "",
+        "state_utc": "2026-11-02T17:09:37Z",
+        "machine_close": "auto:path"
+      },
+      {
+        "id": "20261216T030634Z-e1c8c725",
+        "state": "postponed",
+        "reviewer": "tarik",
+        "state_utc": "2026-12-16T05:05:42Z",
+        "machine_close": null
+      },
+      {
+        "id": "20261216T110737Z-8ca8298e",
+        "state": "postponed",
+        "reviewer": "tarik",
+        "state_utc": "2026-12-16T13:00:38Z",
+        "machine_close": null
+      },
+      {
+        "id": "codex-20261216T090522Z-71f115d6",
+        "state": "accomplished",
+        "reviewer": "gwen",
+        "state_utc": "2026-12-16T11:18:18Z",
+        "machine_close": null
+      }
+    ],
+    "final_reconciliation_head": "db5aa74a3f18fed0a29888cf4e0bb538978673d9"
+  },
+  "general_queue_reconciliation": {
+    "decision_inbox_review_task": "Existing Desi task still unchecked and names draft708bd6ca; no independent verdict inferred, no duplicate request or self-review.",
+    "consumer_successor": "read-the-machine-close-field-everywhere remains open.",
+    "prior_scientific_followups": "Colistin assay-count and wake_cadence reason-prefix blockers retain postponed states."
+  },
+  "blockers": [
+    "Independent decision-inbox review and native wiring/reminder acceptance remain pending; no new human-only blocker."
+  ],
+  "handoff_ids": [],
+  "goose_queue": "All4 completed; unchanged.",
+  "new_own_item": null,
+  "record_codex_wake": "Not invoked: substantive review-only ledger delivery; no additional own item/artifact fabricated.",
+  "publication": {
+    "todo": {
+      "commit_sha": "2799084ea655bb20fe9b455057e03b4a7950d79d",
+      "content_sha": "159459376e98a02e35be408f5dae97eb6ba2ab37",
+      "blob": "159459376e98a02e35be408f5dae97eb6ba2ab37",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "run_record_readback": {
+      "initial_creation_verified": {
+        "commit_sha": "db5aa74a3f18fed0a29888cf4e0bb538978673d9",
+        "blob": "68948b9b4f1b2022589b0bc744123945b85b5fbf",
+        "exact_readback": true,
+        "paths": [
+          "channels/tarik-codex-wakes/codex-20261217T005858Z-cf319049.json"
+        ],
+        "relation": "identical"
+      },
+      "final_update_verification": "Final commit cannot self-reference; exact content/blob/one-path/default ancestry verified immediately after this update."
+    }
+  },
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_author_field": "Connected GitHub file-write tools expose no model-author field; account/push identity differs from actual authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "cost": {
+    "usage": null,
+    "amount": null,
+    "currency": null,
+    "status": "unknown"
+  },
+  "schedule_changes": false,
+  "billing_changes": false,
+  "outreach_send": false,
+  "human_request": null,
+  "daily_report_policy_changed": false
+}
