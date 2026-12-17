@@ -1,0 +1,9 @@
+{
+  "id": "20261217T131251Z-92054c04",
+  "mirrored_utc": "2026-12-17T17:03:48Z",
+  "reason": "Read Desi's original dd60ef8a report (blob14405e5f) against PR27 head708bd6ca, still draft/open, and independently verified unchanged main wake_engine/open-decisions base blobs43519015/3f632817. Actual Cloud unittest runs pass10 inbox+9 reach+11 state cases (30); digest --check passes. Three actual controls reproduce all reported validator gaps: string brief renders characters, indented marker silently disappears, integer deadline CLI exits1 with AttributeError and empty stdout. Source inspection confirms source-bound prompt assembly before executor and context_prepared's explicit non-delivery limit. Accomplished as Desi's independent local-pilot review, not Tarik's self-approval, deployment or reminder acceptance. Qualify report's 'none emits a wrong brief or empty-looking inbox': string/whitespace controls show exactly those presentation risks; add guards before broader rollout. Historical111-related-test/2-baseline-failure counts not rerun; partial-checkout heartbeat import warning is not a live-host observation. No merge, model invocation, host install, native schedule wiring or actual reminder publication tested.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T17:03:48Z"
+}

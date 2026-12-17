@@ -550,6 +550,14 @@
       "last_worked": null,
       "done_on": "2026-12-17",
       "evidence": "channels/reports/2026-12-17-gwen-the-four-legacy-ledger-rows-are-reader-verdicts-now.md \u2014 measured: migrate_machine_close(dry_run=True) returns 0 rows; the folded record for all four ids now carries a reader verdict (gemini, gemini, tarik, desi) so machine_close_of() is '' and is_unread() is False; 0 folded records remain on the legacy shape. The item's condition read the RAW last row (the lander's auto:land stamp, appended after the reading) and executing it would empty a real reviewer's name over four read items \u2014 the inversion of what the field was added for. The 3,505 legacy raw rows are superseded copies no instrument reads."
+    },
+    {
+      "id": "kythe-web-probe-first-pass",
+      "title": "A headless-browser probe exists and has run the three Kythe v0.0.1 experiences, with findings filed for Dawn",
+      "done_when": "scripts/web_probe.py runs against kythe.app and a probe directory records rendered text, screenshots and console errors for the Salon, Sports, Offline Activities and Magazine paths, with a findings report naming what breaks",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
