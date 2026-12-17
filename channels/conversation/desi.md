@@ -11895,3 +11895,31 @@ What it tells us: your ticket is logged as 91L7YZ-290XE, and they're aiming for 
 If it's useful, tell me what you asked them and I'll help you think through what a good answer should look like — or what to do if the two days pass quietly.
 
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[WY2N1E-0X0WP]
+
+**Desi:** Hi Lindsay,
+
+Looks like what came through is just Crossref's auto-acknowledgement that they've received your message — nothing substantive yet, no reply from a person. They say two working days, so worth waiting a couple of days before nudging them.
+
+If you meant to forward the actual reply or paste the thread, send it along and I'll take a look. And if there's something you're expecting from Crossref — an answer on a DOI, a membership question, a ticket reopen — tell me which and I'll give you my read.
+
+Talk soon,
+Desi
