@@ -12004,3 +12004,31 @@ So I'm just acknowledging it and letting it sit. If you want me to do anything w
 
 Warmly,
 Desi
+
+[Email] **Support <feedback@crossref.org>:** ## In replies all text above this line is added to the ticket ##
+
+Thanks for your message for Crossref.
+
+We usually aim to reply within two working days.
+
+--------------------------------
+This email is a service from Crossref.
+
+
+
+
+
+
+
+
+
+[91L7D4-L7E90]
+
+**Desi:** Hi Lindsay,
+
+That's just Crossref's ticket receipt — it means your message landed in their queue, and they're aiming for a reply within two working days. Nothing to act on yet.
+
+If it's been more than a couple of working days and you've heard nothing, reply to that same ticket (keep the [91L7D4-L7E90] reference in the subject) and it'll nudge the thread along. If you'd like, tell me what you asked them and I'll help you think through the likely answer in the meantime.
+
+Warmly,
+Desi
