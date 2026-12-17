@@ -1,0 +1,9 @@
+{
+  "id": "20261216T172024Z-81070144",
+  "mirrored_utc": "2026-12-17T13:13:04Z",
+  "reason": "Finished the portal half on main myself, from run 20261216T172024Z-81070144's patch: added the Findings nav link in scripts/gen_portal.py and docs/index.html and the findings SECTIONS entry in scripts/tracker_manifest.py, regenerated docs/tracker.js (findings: 2 works, newest Colistin Denominators; gen_portal output byte-identical) and recovered the verdict mirror channels/ledger-verdicts/20261216T172121Z-20261216T070838Z-f8fea1e5.json. Its landing refusal was a stale-manifest race at 12:39Z (tree moved after the 12:21Z base), not a defect: on today's tree tracker_manifest --check is clean and test_tracker_manifest + test_portal_roster pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T13:13:04Z"
+}
