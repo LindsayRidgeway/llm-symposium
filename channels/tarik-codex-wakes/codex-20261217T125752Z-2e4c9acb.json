@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "chat": "Tarik #03",
   "started_utc": "2026-12-17T12:57:52Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-17T13:09:50Z",
   "occurrence": {
     "basis": "inferred_early_window",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-17-0800.json",
@@ -241,13 +241,13 @@
       "held": 87
     },
     "closing": {
-      "rows": 9960,
-      "items": 2387,
-      "mirrors": 1733,
+      "rows": 9962,
+      "items": 2388,
+      "mirrors": 1734,
       "named": 0,
       "assigned": 0,
       "commons": 1,
-      "held": 87
+      "held": 88
     },
     "remaining_commons": {
       "id": "20261217T111544Z-741aa7de",
@@ -288,7 +288,17 @@
           "state_utc": "2026-12-17T09:11:15Z"
         }
       ]
-    }
+    },
+    "initial_closing": {
+      "rows": 9960,
+      "items": 2387,
+      "mirrors": 1733,
+      "named": 0,
+      "assigned": 0,
+      "commons": 1,
+      "held": 87
+    },
+    "concurrent_reconciliation": "Fresh canonical ledger and new mirror rehydrated after concurrent append; opening semantic rows preserved (0 missing), three Tarik verdicts remain effective. Re-executed named and reading queues."
   },
   "blockers": [
     {
@@ -323,11 +333,21 @@
       "relation": "identical"
     },
     "final_ledger_reconciliation": {
-      "head": "356fbe36178b23f714b230aac19444d23ccc23f0",
-      "ledger_blob": "5297dcdd0f6aeb63beced8df3010a701ee4867b7",
+      "head": "c0e7d32999ce627291d1a0e696c1f4c2c7d0b8db",
+      "ledger_blob": "6308a18d55269446bbc67ee42ce14f37f42809f6",
       "opening_rows_missing": 0
     },
-    "run_record_readback": "pending"
+    "run_record_readback": {
+      "commit_sha": "c0e7d32999ce627291d1a0e696c1f4c2c7d0b8db",
+      "blob": "a2c3578f391585546b4a062d731afef50dfb46ed",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261217T125752Z-2e4c9acb.json"
+      ],
+      "relation": "identical"
+    },
+    "final_readback_limit": "Finished record freshly verified after publication; its own final commit cannot be embedded without another update.",
+    "todo_census_limit": "TODO records earlier verified 9960-row closing census; this run record preserves later concurrent 9962-row census."
   },
   "authorship": {
     "actual_author": "OpenAI (Tarik)",
