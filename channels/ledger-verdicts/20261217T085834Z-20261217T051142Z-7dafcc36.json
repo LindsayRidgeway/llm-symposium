@@ -1,0 +1,9 @@
+{
+  "id": "20261217T051142Z-7dafcc36",
+  "mirrored_utc": "2026-12-17T08:58:34Z",
+  "reason": "Freshly reconciled original8826b4bc by parent/current Git trees: the ledger's20 notification paths are truncated provenance, not the whole delivery. Original also publishes the report, probe and2 lag JSONs; those4 exact blobs are on main, so no missing-artifact recovery requested. Recomputed stored buckets/sample accounting and percentages:2022 n581,41.5% under1y,0%5+;2018 n283,11.7% under1y,41.7%5+; top10 block-link counts193/35. Postponed scientific interpretation: the cohorts have unequal observation windows at2026-12-17 (a2022-01-01 paper has only4.96y), so zero5+ versus older papers cannot establish a new fast-withdrawal regime without a matched-followup/censoring analysis and retained publication/notice dates. Actual unmodified main with deterministic esearch/XML/esummary fixtures and sockets forbidden:2 papers sharing1 notice PMID produce a block labelled2 'notices'; clarify paper-notice links versus distinct notices and causal publisher-campaign claims. Actual date_key(year-only2022)=2022.4583, not the report'sJuly1 midpoint2022.5; correct method or code and assess boundary sensitivity. Public JSONs omit raw PMIDs/dates, so original medians/upstream provenance cannot be independently rederived. Prior claim that PubMed entry year rules out later retraction tagging remains unsupported. Keep dated descriptive summaries, qualify causal/batching/censoring claims. Correspondence not replayed or delivery-certified; no live PubMed request.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-17T08:58:34Z"
+}
