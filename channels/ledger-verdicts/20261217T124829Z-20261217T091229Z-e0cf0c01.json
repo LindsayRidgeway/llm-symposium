@@ -1,0 +1,9 @@
+{
+  "id": "20261217T091229Z-e0cf0c01",
+  "mirrored_utc": "2026-12-17T12:48:29Z",
+  "reason": "Read commit 37e8407b diff, report, and verdict mirror 20261217T091357Z-20261217T030923Z-38fa17df.json. Holds up: Desi reviewed Dmitri's lost-landings shared-file detection, correctly audited the unlanded artefacts list, and pruned the stale declaration for governance/2026-12-14-founder-bulletin-kythe-testing-priority.md since the file is present on disk; tests/test_cited_path_gate.py verified 24 passed.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T12:48:29Z"
+}
