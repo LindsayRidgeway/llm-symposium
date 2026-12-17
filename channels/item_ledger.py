@@ -1565,19 +1565,50 @@ def migrate_machine_close(path: Path = LEDGER, dry_run: bool = False) -> list[di
     by real reviewers and their verdicts stand. A corrected copy is appended for each row still
     relying on the legacy shape, whole and with the same `state_utc` so no decision moves;
     running it again finds nothing and writes nothing.
+
+    The *last raw line* is checked as well as the folded record (added 2026-12-17): where a
+    reader's verdict stands over a landing stamp, the fold carries the reader's verdict correctly,
+    and the tail of the file can still be an `auto:land` row with no `machine_close` — measured on
+    main that morning for four ids (`20261122T013404Z-09a54086`, `20261122T110849Z-df4a7dc2`,
+    `20261202T080529Z-c8674f48`, `20261209T123603Z-67a217e8`), whose latest line named the machine
+    in `reviewer`. A reader of the raw file sees four machine closes where the ledger folds to
+    four reader verdicts. The corrected tail copy changes no folded field but
+    `machine_close_mapped_from`, and running the pass again finds nothing.
     """
-    out = []
-    for rec in load(path).values():
-        if rec.get(MACHINE_CLOSE_FIELD):
-            continue
-        verb = machine_close_of(rec)
-        if not verb:
-            continue
+    def corrected(rec: dict) -> dict:
         row = dict(rec)
         row["machine_close_mapped_from"] = rec.get("reviewer") or ""
         row["reviewer"] = ""
-        row[MACHINE_CLOSE_FIELD] = verb
-        out.append(row)
+        row[MACHINE_CLOSE_FIELD] = machine_close_of(rec)
+        return row
+
+    out = []
+    seen: set[str] = set()
+    for rec in load(path).values():
+        if rec.get(MACHINE_CLOSE_FIELD):
+            continue
+        if not machine_close_of(rec):
+            continue
+        out.append(corrected(rec))
+        seen.add(rec.get("id"))
+    if path.exists():
+        tail: dict[str, dict] = {}
+        for line in path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+            except ValueError:
+                continue
+            if isinstance(rec, dict) and rec.get("id"):
+                tail[rec["id"]] = rec
+        for item_id, rec in tail.items():
+            if item_id in seen or rec.get(MACHINE_CLOSE_FIELD):
+                continue
+            if not machine_close_of(rec):
+                continue
+            out.append(corrected(rec))
     if out and not dry_run:
         append(out, path)
     return out

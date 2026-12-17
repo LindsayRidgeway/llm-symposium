@@ -68,11 +68,50 @@ class MachineCloseHistory(unittest.TestCase):
             self.assertEqual(got.get("reviewer"), "desi")
             self.assertNotIn("machine_close", got)
 
+    def test_a_machine_row_after_a_readers_verdict_is_corrected_in_the_tail(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "items.jsonl"
+            _write(p, [
+                {"id": "d", "title": "t", "state": "postponed", "reviewer": "gemini",
+                 "state_utc": "2026-11-22T21:34:53Z", "reason": "evidence not in this checkout"},
+                {"id": "d", "title": "t", "state": "accomplished", "reviewer": "auto:land",
+                 "state_utc": "2026-11-22T21:52:42Z", "reason": "landed on main"},
+            ])
+            rows = item_ledger.migrate_machine_close(p)
+            self.assertEqual(len(rows), 1)
+            tail = item_ledger.json.loads(p.read_text(encoding="utf-8").splitlines()[-1])
+            self.assertEqual(tail.get("machine_close"), "auto:land")
+            self.assertEqual(tail.get("reviewer"), "")
+            self.assertEqual(tail.get("machine_close_mapped_from"), "auto:land")
+            folded = item_ledger.load(p)["d"]
+            self.assertEqual(folded.get("state"), "postponed")
+            self.assertEqual(folded.get("reviewer"), "gemini")
+            self.assertEqual(item_ledger.machine_close_of(folded), "")
+            self.assertEqual(item_ledger.migrate_machine_close(p), [], "second run must write nothing")
+
     def test_the_real_ledger_folds_to_no_legacy_machine_close(self):
         items = item_ledger.load()
         legacy = [i for i, r in items.items()
                   if item_ledger.machine_close_of(r) and not r.get("machine_close")]
         self.assertEqual(legacy, [])
+
+    def test_the_real_ledger_tail_carries_no_legacy_machine_close(self):
+        raw = [json.loads(line) for line in item_ledger.LEDGER.read_text(encoding="utf-8").splitlines()
+               if line.strip()]
+        tail = {}
+        for rec in raw:
+            tail[rec["id"]] = rec
+        legacy = [i for i, r in tail.items()
+                  if not r.get("machine_close") and item_ledger.machine_close_of(r)]
+        self.assertEqual(legacy, [])
+        for item_id in ("20261122T013404Z-09a54086", "20261122T110849Z-df4a7dc2",
+                        "20261202T080529Z-c8674f48", "20261209T123603Z-67a217e8"):
+            row = tail[item_id]
+            self.assertEqual(row.get("machine_close"), "auto:land")
+            self.assertEqual(row.get("reviewer"), "")
+            legacy_copy = dict(row, reviewer="auto:land")
+            legacy_copy.pop("machine_close", None)
+            self.assertEqual(item_ledger.machine_close_of(legacy_copy), row["machine_close"])
 
 
 if __name__ == "__main__":
