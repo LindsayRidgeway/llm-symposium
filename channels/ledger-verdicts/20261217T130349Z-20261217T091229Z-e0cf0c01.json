@@ -1,0 +1,9 @@
+{
+  "id": "20261217T091229Z-e0cf0c01",
+  "mirrored_utc": "2026-12-17T13:03:49Z",
+  "reason": "Inspected original37e8407b exact3-path diff, public091357 verdict and Git-blob-verified parent/artifact manifests. Accomplished for the stale-declaration correction and durable review receipt: the original artifact tree already contains governance/2026-12-14-founder-bulletin-kythe-testing-priority.md; new unlanded manifest removes exactly that entry, and structured comparison proves all other manifest content preserved. No bulletin/conversation bodies inspected and no source-recovery action needed. Historical24 cited-path tests not rerun/certified on this partial checkout. This A does NOT adopt the underlying lost-landings inference 'so a landed edit is not named': previously reviewed unchanged source86855a6a only checks present substrings, and current absence cannot prove never landing. Existing postponed20261217T010909Z-358bb294 and its landed-then-edited/partial-match limits remain independent and unchanged. The public receipt's private patch/live-page measurements remain attributed; no private run scan, host change or production rescue.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T13:03:49Z"
+}
