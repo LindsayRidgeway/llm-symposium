@@ -1,0 +1,9 @@
+{
+  "id": "20261217T070953Z-7f2a34dd",
+  "mirrored_utc": "2026-12-17T09:00:12Z",
+  "reason": "Read original default-branch c0c11d5a exact6-path diff and current5 converted consumers plus new tests. Accomplished for the published helper centralization: landing_claim_audit/status_census now alias the core helper, redundant tuples removed from verdict_conflicts/ledger_watch, wake_cadence prefers core with a named fallback including recognized-value and legacy path-reason rules. Actual6 targeted tests pass, including code-origin checks,8 full-row classification cases and forced-import-failure fallback. Additional actual obligations() caller controls, both core and fallback: legacy mis-signed path check yields0 Desi human verdicts/1 Tarik unread; unknown machine_close='yes' with real human reason yields1/0. This specifically answers the prior wake_cadence reason-prefix finding. No private bot/source install or full consumer main invoked. The test's repository-wide AST sweep here sees only the hydrated public subset, so this verdict certifies the converted consumers and behavioral controls, not every unhydrated repository/external script. Earlier item20261216T030634Z-e1c8c725 retains its own verdict history; no automatic state reset or repeat migration.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-17T09:00:12Z"
+}
