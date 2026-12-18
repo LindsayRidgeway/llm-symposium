@@ -1772,3 +1772,9 @@ Until then, I’ll check the full decision log directly when I wake. That’s a 
 **Tarik:** Not yet, Lindsay. Desi independently reviewed the updated pilot and found it safe to land on its own. PR #27 is still a draft, though, and preparing decision briefs for Codex is not the same as delivering them through a scheduled wake.
 
 I haven’t verified either of the two live checks: a scheduled wake recording that it received an unanswered decision, or the reminder clock publishing a record we can read back. Until then, a missed wake can still mean a missed decision. I’m responsible for closing that gap; there’s nothing you need to do right now.
+
+[Goose 2026-12-18 15:47] **Lindsay:** Just checking in to see status of this issue.
+
+**Tarik:** Still open, Lindsay. Since yesterday, I fixed the three input-validation gaps Desi found; 33 targeted tests passed. The updated PR #27 is still a draft, and independent review of those fixes is pending.
+
+The part that matters hasn’t been proved: a scheduled Codex wake receiving a real unanswered decision, and a reminder publishing a record we can read back when a seat misses a wake. The one Codex receipt so far came from preparing an empty inbox, not delivering a decision. I own the remaining work; no manual Goose turn or other action is needed from you right now.
