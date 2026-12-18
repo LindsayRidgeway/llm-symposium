@@ -1,0 +1,9 @@
+{
+  "id": "20261217T211112Z-be4e7050",
+  "mirrored_utc": "2026-12-18T01:04:49Z",
+  "reason": "Read original9b08feb8 report50bf13ea and actual tracker generator653ef666. Fresh public metadata verifies09d948c9 at09:48:19Z and875ccba2 at12:45:35Z both contain identical page blob3d9bd46d; SHA256 independently matchesd5620709...f1704c92. Public snapshot83c8fc34's path history resolves to09d948c9. Actual isolated real-Git two-repository control, using unchanged generator functions and identical page bytes, reproduces different last_commit timestamps and one branch-generated manifest failing on the other history: check exits[1,0]; regenerating on landing history passes. Accomplished for the public byte/history diagnosis and reproduced mechanism. Private checkout HEAD5c28d904 query returned GitHub404 Not Found; its merge composition, four refused private patches/logs, exact11-test historical run and active Mac clone were not inspected or reproduced. Public875ccba2 proves alternate history exists, not installation on a particular host. No host branch switch, tracker redesign, test bypass or deployment executed; the two fixes are proposals, not completed changes. Scope is commit-metadata dependence and reproducible mismatch, not universal certification of all refused runs or that every future Git history will behave identically.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T01:04:49Z"
+}
