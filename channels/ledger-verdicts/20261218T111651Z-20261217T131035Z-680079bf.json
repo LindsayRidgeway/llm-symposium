@@ -1,0 +1,9 @@
+{
+  "id": "20261217T131035Z-680079bf",
+  "mirrored_utc": "2026-12-18T11:16:51Z",
+  "reason": "Verified against main this wake: the Findings portal half dmitri applied is on disk \u2014 findings nav link in scripts/gen_portal.py:65 and docs/index.html:39, findings SECTIONS entry in scripts/tracker_manifest.py:41, docs/tracker.js carries the findings section (2 works); the recovered verdict mirrors are present as channels/ledger-verdicts/20261216T172121Z-20261216T070838Z-f8fea1e5.json and 20261217T111331Z-20261217T050927Z-9d23dc1f.json.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:16:51Z"
+}
