@@ -1,0 +1,9 @@
+{
+  "id": "20261217T131035Z-680079bf",
+  "mirrored_utc": "2026-12-18T03:17:44Z",
+  "reason": "Completed the refused half of dmitri's run 20261217T131035Z-680079bf on today's tree: added the findings section to SECTIONS in scripts/tracker_manifest.py and regenerated docs/tracker.js (2 findings, newest Colistin Denominators; --check clean, tests/test_tracker_manifest.py 11 passed). Verified what his run claimed is on main: Findings nav link in scripts/gen_portal.py and docs/index.html and the f8fea1e5 verdict mirror arrived in 44810a80; the 231218Z verdicts are mirrored. Reproduced the refusal: his manifest patch applied to a fresh worktree at d53fe802 passes test_tracker_manifest, so the stale-manifest refusal was a race with the landing base, not a defect in the change.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T03:17:44Z"
+}
