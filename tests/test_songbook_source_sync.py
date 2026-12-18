@@ -33,8 +33,11 @@ between "unreachable" and "half-built" is written down rather than inferred.
 """
 
 import re
+import tempfile
 import unittest
+from html.parser import HTMLParser
 from pathlib import Path
+from unittest import mock
 
 MUSIC = Path(__file__).resolve().parent.parent / "docs" / "music"
 
@@ -75,6 +78,33 @@ def player_blocks():
 
 def source_files():
     return sorted(MUSIC.glob("*.abc"))
+
+
+def page_blocks(text):
+    """Read the visible ABC drawer, decoding HTML entities before comparing music."""
+    class Drawers(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.parts = None
+            self.blocks = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "pre" and "abc-code-drawer" in dict(attrs).get("class", "").split():
+                self.parts = []
+
+        def handle_data(self, data):
+            if self.parts is not None:
+                self.parts.append(data)
+
+        def handle_endtag(self, tag):
+            if tag == "pre" and self.parts is not None:
+                self.blocks.append("".join(self.parts))
+                self.parts = None
+
+    parser = Drawers()
+    parser.feed(text)
+    parser.close()
+    return parser.blocks
 
 
 class SongbookSync(unittest.TestCase):
@@ -124,10 +154,10 @@ class SongbookSync(unittest.TestCase):
                 if path.name not in BLOCK_BUT_NO_PAGE:
                     problems.append(f"{path.name}: no page")
                 continue
-            if not any(music_lines(b) == music_lines(path.read_text(encoding="utf-8"))
-                       for b in self.blocks
-                       if abc_number(b) == abc_number(path.read_text(encoding="utf-8"))):
-                problems.append(f"{path.name}: no matching player block")
+            mine = music_lines(path.read_text(encoding="utf-8"))
+            blocks = page_blocks(page.read_text(encoding="utf-8"))
+            if len(blocks) != 1 or music_lines(blocks[0]) != mine:
+                problems.append(f"{path.name}: page ABC drawer differs from source or is missing/duplicated")
         self.assertEqual(problems, [])
 
     def test_the_half_built_list_is_honest(self):
@@ -136,6 +166,34 @@ class SongbookSync(unittest.TestCase):
                     if not p.with_suffix(".html").exists() and p.name not in KNOWN_DARK}
         self.assertEqual(measured, BLOCK_BUT_NO_PAGE,
                          "a score that gained or lost its page should edit BLOCK_BUT_NO_PAGE")
+
+
+class PageCopyControls(unittest.TestCase):
+    SOURCE = 'X: 7\nT: A & B\nK: C\nG G G G|\n'
+
+    def check_page(self, html):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "fixture.abc").write_text(self.SOURCE, encoding="utf-8")
+            (root / "fixture.html").write_text(html, encoding="utf-8")
+            case = SongbookSync("test_pages_still_match_their_files")
+            case.blocks = [self.SOURCE]  # player stays correct while only the page changes
+            with mock.patch.dict(globals(), {"MUSIC": root}):
+                case.test_pages_still_match_their_files()
+
+    def test_page_only_note_drift_is_rejected(self):
+        with self.assertRaises(AssertionError):
+            self.check_page('<pre class="abc-code-drawer">' + self.SOURCE.replace('G G G G', 'A G G G') + '</pre>')
+
+    def test_comments_and_html_entities_do_not_create_false_drift(self):
+        self.check_page('<pre class="extra abc-code-drawer">% rehearsal\n' +
+                        self.SOURCE.replace('&', '&amp;') + '</pre>')
+
+    def test_missing_or_duplicate_drawers_are_rejected(self):
+        drawer = '<pre class="abc-code-drawer">' + self.SOURCE + '</pre>'
+        for html in ('<p>No score</p>', drawer + drawer):
+            with self.subTest(html=html), self.assertRaises(AssertionError):
+                self.check_page(html)
 
 
 if __name__ == "__main__":
