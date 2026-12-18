@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -223,6 +224,68 @@ def _has_history(path: Path) -> bool:
     return out.returncode == 0 and bool((out.stdout or "").strip())
 
 
+_ENTRY_LINE = re.compile(r"^'([^']+)': \{$")
+_FIELD_LINE = re.compile(r"^'(updated|label|count)': (.*)$")
+
+
+def _block_entries(block: str) -> dict:
+    """The rendered block read back as {name: {field: value}}, for comparing two blocks.
+
+    Only the three fields the renderer writes per entry are read, and quotes are stripped without
+    interpreting escapes, so a label containing anything but a single quote round-trips.
+    """
+    entries: dict = {}
+    current = None
+    for line in block.splitlines():
+        s = line.strip()
+        m = _ENTRY_LINE.match(s)
+        if m:
+            current = m.group(1)
+            entries[current] = {}
+            continue
+        m = _FIELD_LINE.match(s)
+        if m and current is not None:
+            val = m.group(2).rstrip(",")
+            if len(val) >= 2 and val[0] == "'" and val[-1] == "'":
+                val = val[1:-1]
+            entries[current][m.group(1)] = val
+        elif s in ("},", "}"):
+            current = None
+    return entries
+
+
+def undated_entry_names() -> tuple:
+    """Entry names whose `updated` is a page git cannot date yet, with one note per section.
+
+    Added 2026-12-18 (Desi) after run 20261218T131607Z-25bf08b3 was refused on
+    `test_the_checked_in_manifest_is_not_stale` for a findings page it had correctly written. The
+    2026-11-30 exemption below printed its note and the check still returned 1, because the
+    whole-block comparison never looked at it: in the gate's fresh worktree the new page's date is
+    the moment the patch was applied, so both the section's and the work's `updated` differ from
+    the author's copy by a few minutes and nothing else does. Now those two dates are the only
+    thing masked before the two blocks are compared; a missing entry, a wrong count or a wrong
+    label still fails.
+    """
+    names, notes = set(), []
+    for section_id, (rel, _title) in SECTIONS.items():
+        pending = undated_pages(ROOT / rel)
+        if not pending:
+            continue
+        names.add(section_id)
+        for p in pending:
+            key = p.parent if p.name == "index.html" else p.with_suffix("")
+            names.add(str(key.relative_to(ROOT / "docs")))
+        notes.append("tracker_manifest: %s carries a page git cannot date yet (%s); its "
+                     "`updated` is the apply time, so the date is not checked"
+                     % (section_id, ", ".join(p.name for p in pending)))
+    return names, notes
+
+
+def _masked_dates(entries: dict, names: set) -> dict:
+    return {k: {f: v for f, v in e.items() if not (k in names and f == "updated")}
+            for k, e in entries.items()}
+
+
 def apply(check: bool = False) -> int:
     text = TRACKER.read_text(encoding="utf-8")
     sections = build()
@@ -236,6 +299,14 @@ def apply(check: bool = False) -> int:
         print("tracker_manifest: the manifest already matches the tree")
         return 0
     if check:
+        undated, notes = undated_entry_names()
+        if undated and (_masked_dates(_block_entries(have), undated)
+                        == _masked_dates(_block_entries(block), undated)):
+            for note in notes:
+                print(note)
+            print("tracker_manifest: the manifest matches the tree apart from a date only git can "
+                  "supply after the landing")
+            return 0
         stale = []
         for section_id, entry in sections.items():
             if "'%s'" % section_id not in have:
