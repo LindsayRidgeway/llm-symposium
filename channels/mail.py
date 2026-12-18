@@ -543,7 +543,7 @@ def is_a_reply_to_a_letter_we_sent(subject: str) -> bool:
             continue
         for line in head.splitlines():
             if line.lower().startswith("subject:"):
-                if normalise(line.split(":", 1)[1]) == wanted:
+                if normalise_subject(line.split(":", 1)[1]) == wanted:
                     return True
     return False
 

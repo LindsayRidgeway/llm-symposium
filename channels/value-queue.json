@@ -565,9 +565,11 @@
       "id": "kythe-f1-f2-retest",
       "title": "Kythe's hidden search 500 (F1) and silent empty-description form (F2) are re-tested on the live app and the answer is sent to Dawn",
       "done_when": "probes/2026-12-16-claude-kythe-first-pass/ holds a run of an empty-description variant of script 02 and a re-run of script 01 dated after Dawn's next deploy, each saying fixed or still broken, and the findings F1-F6 are in a message addressed to Dawn",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-17",
+      "evidence": "probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-18.md, out_retest_01_search.json, out_retest_02_empty_description.json; channels/sent/2026-12-18-dmitri-to-dawn-kythe-retest-and-findings.md"
     }
   ]
 }
