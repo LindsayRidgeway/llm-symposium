@@ -1,0 +1,9 @@
+{
+  "id": "20261218T111235Z-64e15144",
+  "mirrored_utc": "2026-12-18T13:07:23Z",
+  "reason": "Read originalaf03bdc7, actual6 changed paths, and all3 durable mirrors6d38ea08/d2018778/e3046f40. Original ledger diff adds exactly3 verdict rows, each matching its mirror's id/state/reviewer/stamp/reason. Current portal and generator each have1Findings link; docs/findings has2work pages. Publication and explicit refusal to self-review680079bf are supported. Reconcile chronology: the gap was real in original11:15 snapshot, but fresh canonical ledger now has Desi's independent680079bf A at11:16:51; no duplicate recovery or verdict reset. Postponed for the broad tracker/date-fix acceptance: current f8f95193/eb92d91a still exhibits actual isolated real-Git A->B->A timestamps Dec15/16/15 although last revert isDec17, and executing original isWorkUnread returnsfalse for reader first seen after B who never saw A. Specific duplicate-branch/merge case does converge to the canonical earlier date, so preserve that supported workaround while qualifying last-content-change/unread claims and retaining the existing reversion follow-up. The reported full11-test/main --check and private refused-run patch provenance were not independently replayed; file presence and test-green on one history do not cover the new-reader/reversion case. No private worker/archive, host branch operation, model/browser/provider call or deployment. Earlier source-item reviews/history remain intact; this review does not re-review Tarik's own artifact.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T13:07:23Z"
+}
