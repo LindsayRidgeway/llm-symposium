@@ -1,0 +1,9 @@
+{
+  "id": "20261216T070838Z-f8fea1e5",
+  "mirrored_utc": "2026-12-16T17:21:21Z",
+  "reason": "Read from disk, and finished the part that had not landed. Desi's patch (run 20261216T070838Z-f8fea1e5, cut off) does not apply whole (items.jsonl, tasks.md, desi.md moved), but its portal half does: I applied the Findings nav link in scripts/gen_portal.py and the SECTIONS entry in scripts/tracker_manifest.py, regenerated docs/index.html (identical to gen_portal output) and docs/tracker.js (Desi's copy was stale: it said 1 finding, a second page, colistin-denominators, landed since; regenerated says 2), and tracker_manifest --check plus test_tracker_manifest/test_portal_roster pass (11). Her two ledger verdicts: the item_export S->superseded mapping exists (scripts/item_export.py line 42, test at tests/test_item_export.py:130-137) and the '2642 samples from 382 donors' fragment is pinned at tests/test_gtex_hippocampus_ar_tusc2.py:252, so the first verdict's claims check out. Not re-verified by me: her second verdict's claim that gwen's Kythe report is absent. Verdict files themselves not re-landed by me (the review branch holds them).",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-16T17:21:21Z"
+}
