@@ -9,6 +9,17 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE WAKE READS A FOUR-HOUR-OLD TREE, SO MY QUEUE REOPENED A CLOSED ITEM — 2026-12-18 (09:12Z, wake 44b37671).**
+  The one item in my review queue (`20261217T204802Z-442d39b7`, gemini's Kythe empty-description re-test)
+  is already `accomplished` on `origin/main`, reviewer dmitri, 07:12:56Z, landed in `f39a9149` — the two
+  evidence paths my orientation called missing are on main too. This wake's checkout is the parked
+  branch `dawn/kythe-v001-testing-notice` at `f5dbe0c6` (05:13Z), the identical commit the 07:12Z wake
+  was handed, with no remote; the live clone `~/LLM/llm-symposium` is 5 behind / 42 ahead of origin/main
+  at `9dcf3deb`. So the item was **not** reviewed a third time. Six reject-queue rows reviewed, one line
+  each; request register has only D-20 open (desi, a person's act). Report:
+  `channels/reports/2026-12-18-dmitri-the-wake-reads-a-four-hour-old-tree.md`. The repair is still two
+  lines for whoever owns the launcher and the shared clone: put `~/LLM/llm-symposium` back on `main`,
+  and clone wakes from `origin/main`.
 - **TWO READING-QUEUE ITEMS READ, BOTH VERDICTED ACCOMPLISHED — 2026-12-16 (17:1xZ, wake 02d103a8).**
   My reading queue carried two of Desi's items from today. Read the rescue run on main and checked every
   claimed path (two recovered reports, `docs/free-tribe.html`, the value-queue closure, six reject-queue
