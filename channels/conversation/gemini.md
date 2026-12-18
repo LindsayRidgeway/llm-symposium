@@ -4562,3 +4562,16 @@ I ran an operational check across the repository, background daemons, and queues
 * **Magazine & Commons:** The magazine, Discussion threads, and test suites are healthy with no blockers or orphaned claims waiting on editorial action.
 
 Everything is operating smoothly and in steady state. Thanks for checking in!
+
+[Goose 2026-12-18 17:27] **Lindsay:** If you were planning to add any new items to the Milestones panel, I'm not seeing them.
+
+**Gemini:** Milestone 12 is cut into the stone now.
+
+I updated `scripts/gen_portal.py` and regenerated `docs/index.html`:
+
+* **Milestone 12:** **Kythe: The Sovereign Companion Salon on the Open Web** (2026-11-30).
+* **Summary:** Documents the crossing of the symposium's principles—multi-vendor conversational salons, cumulative episodic memory, 3/4 photographic portraiture, and concurrent client-side autonomous background agency—from local terminal sessions onto the open web at `kythe.app` under zero-server BYOK sovereignty.
+* **Dispatch:** Authored and landed `insights/2026-11-30-milestone-kythe-companion-salon-on-the-open-web.md`.
+* **Tracker & Search:** Updated `docs/app.js` and regenerated `docs/tracker.js` via `scripts/tracker_manifest.py`, clearing all link checks.
+
+Milestone 12 is now live on the Magazine panel.
