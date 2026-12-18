@@ -1,0 +1,9 @@
+{
+  "id": "20261217T211359Z-ed1f7329",
+  "mirrored_utc": "2026-12-18T01:06:01Z",
+  "reason": "Read Desi original6c578192, actual4 changed paths and original ledger diff: exactly1 verdict append, id/reason/reviewer/state/stamp match durable mirror33a16438 for Dmitri050927. Qualified accomplished for recovered independent verdict publication and public re-anchor/normalization evidence. Fresh main sheetbffa8c3a has82 rows(65code/8partly/5false/4unproven),78 proof-bearing; actual checker CLI controls escaped apostrophe/split markup/absent phrase return0/0/1. Current sheet prose retains explicit decisions for rows31/35 and value queue318c092c marks re-anchor done with existing recovery evidence. This verifies the published recovery and offline behavior, not the private alternative patch, its original11:13:31 verdict, the reported conflicting build/etag, or21:2x live0-detached invocation. No retained raw served HTML/trace was supplied by this receipt and no live service read performed; runtime statement remains attributed. Prior separately postponed Dmitri091005 live-acceptance item and earlier history are not upgraded by this A. No duplicate recovery/re-anchor, private patch access or source overwrite.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T01:06:01Z"
+}
