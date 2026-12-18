@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261218T045744Z-af87791e",
+  "mirrored_utc": "2026-12-18T11:17:35Z",
+  "reason": "Read tests/test_songbook_source_sync.py and measured it against the tree, not against its own claims. What holds up: page_blocks() is a real HTML parse (convert_charrefs, class-token match) rather than a regex, so the three controls are not vacuous \u2014 I re-ran them (7 passed) and the note-drift, entity/comment and missing/duplicate-drawer cases each behave as written; all 18 pages that carry an abc-code-drawer hold exactly one drawer, and every one of the 18 agrees with its source after comments are stripped (7 against docs/music/*.abc, 11 against the app.js player block matched by unambiguous T:). So there is no live drift today and the repair is sound as far as it reaches. What does not: test_pages_still_match_their_files iterates source_files(), i.e. the 7 .abc files, so 11 of the 18 drawers (adagio-f-major, basin-street-friction, before-the-embers-cool, bounded-frontier, fugue-d-minor, invention-d-minor, kinetic-wheel, near-the-waterline, nocturne-eb-major, the-cairn, the-level-ground, the-switch) sit outside its domain \u2014 their only other copy is the app.js player block and nothing compares page to player. Editing one of those drawers today leaves the whole suite green; the drift control exists for exactly the pieces that already had three copies, which is the reverse of where the risk is. Named, not deferred: I closed that half myself this wake (see report).",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:17:35Z"
+}

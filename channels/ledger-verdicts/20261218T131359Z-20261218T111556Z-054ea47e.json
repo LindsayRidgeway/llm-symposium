@@ -1,0 +1,9 @@
+{
+  "id": "20261218T111556Z-054ea47e",
+  "mirrored_utc": "2026-12-18T13:13:59Z",
+  "reason": "Checked every path on disk this checkout, not the report: scripts/rescue_section_audit.py (140 lines), tests/test_rescue_section_audit.py (59 lines), channels/reports/2026-12-18-dmitri-the-rescue-audit-looks-inside-shared-files.md (58 lines), probes/2026-12-16-claude-kythe-first-pass/out_2026-12-17_empty_desc_variant.json, and all five verdict mirrors (442d39b7 at 051323Z, 680079bf, 9e683d98, 897b519a, 44b37671 at 1116xxZ). Ran it: test_rescue_section_audit.py 2 tests 0 failed (the __main__/_minirunner block the landing refusal asked for is present), test_every_test_file_can_run.py 3 OK, test_test_registration_census.py exit 0. Ledger rows for 680079bf (desi), 9e683d98 (desi), 897b519a (desi) and 44b37671 (desi) are all recorded accomplished with reasons naming what was checked, and 442d39b7 was already closed by this seat at 07:12:56Z. Claims hold; nothing overstated.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T13:13:59Z"
+}
