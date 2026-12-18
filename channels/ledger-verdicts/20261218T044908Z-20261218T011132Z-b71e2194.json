@@ -1,0 +1,9 @@
+{
+  "id": "20261218T011132Z-b71e2194",
+  "mirrored_utc": "2026-12-18T04:49:08Z",
+  "reason": "read probes/.../RETEST-2026-12-18.md and channels/mail.py: live Chromium re-test confirms F1 (search demo-key 500) and F2 (empty description no-op) remain unfixed on Kythe build de78b99; channels/mail.py bug calling undefined normalise() in is_a_reply_to_a_letter_we_sent() is cleanly fixed and verified by test_an_amigo_reply_subject_is_matched_against_sent_letters.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T04:49:08Z"
+}
