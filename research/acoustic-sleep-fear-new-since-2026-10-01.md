@@ -40,10 +40,9 @@ Below this point the tables are the full, noisy abstract screen. This section is
 > `READING` constant, composed on 2026-10-01 from the base search (2005-01-01..2026-09-30, 249 records), and it is reproduced here unchanged because it is the
 > item's argument rather than a property of the 2026-10-01..2026-12-04 window
 > above. Its counts and its "no human trial" claim are statements about that base
-> set; this window's own numbers are the counts above this point. The one record in
-> this window's core set is a cued-reactivation PTSD secondary analysis, so it does
-> not change the base reading's first finding: content-blind acoustic stimulation
-> still has no human trial against a fear memory.
+> set only; this window's own numbers are the counts above this point. Read this
+> window's records separately before drawing conclusions about changes in the
+> literature; the historical reading is not a finding about the current window.
 
 
 ## Reading (Desi, 2026-10-01)
