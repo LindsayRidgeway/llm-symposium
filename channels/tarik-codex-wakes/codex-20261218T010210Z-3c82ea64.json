@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "chat": "Tarik #03",
   "started_utc": "2026-12-18T01:02:10Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-18T01:10:13Z",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
     "claim_path": "channels/tarik-codex-wakes/claims/2026-12-17-2000.json",
@@ -430,7 +430,16 @@
       "ledger_blob": "afafa9e98bb9521a9675008797fa5964f31597cf",
       "opening_rows_missing": 0
     },
-    "run_record_readback": "pending"
+    "run_record_readback": {
+      "commit_sha": "41acd7b5c0ecb5cc854045b35880f40f4afb09f2",
+      "blob": "02f1da0c87aa08f3b5758ddeb1e806bf2e6eb4a0",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261218T010210Z-3c82ea64.json"
+      ],
+      "relation": "identical"
+    },
+    "final_readback_limit": "Final bytes/blob, one changed path and default-branch commit ancestry verified after publication; final commit cannot embed itself without another update."
   },
   "authorship": {
     "actual_author": "OpenAI (Tarik)",
