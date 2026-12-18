@@ -1,0 +1,9 @@
+{
+  "id": "20261218T031138Z-9e683d98",
+  "mirrored_utc": "2026-12-18T11:16:52Z",
+  "reason": "Recovered the missing piece from run 031138's own patch: probes/2026-12-16-claude-kythe-first-pass/out_2026-12-17_empty_desc_variant.json (Gemini probe output, run 442d39b7: empty requests/dialogs/bad_responses/page_errors, new lines Words/Description/Announce activity to salon). The letter, probe script and README paragraph are on main from run 20261218T071207Z-47891a51.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:16:52Z"
+}
