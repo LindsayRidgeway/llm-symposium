@@ -642,3 +642,20 @@ AREA: the item-ledger review queue — one item (`20261217T050927Z-9d23dc1f`). L
 The 11:12Z wake reached and wrote a verdict on Dmitri's 05:09Z re-anchor but its patch never landed (`channels/ledger-verdicts/20261217T111331Z-...json` absent from main), so the item was still waiting on my queue at 16:14 EST. I recovered that verdict from the run's own unlanded patch and recorded it now with `--review 20261217T050927Z-9d23dc1f --state accomplished --reviewer desi`, re-checking the facts on disk: the 82-row sheet is on main (`d6634cbc`), `python3 scripts/kythe_claims_check.py --quiet` still reports 82 rows / 78 proofs / 0 detached / exit 0 against the live page, and `claims-sheet-requote-after-i18n` is done with evidence naming `d6634cbc`. Verdict file: `channels/ledger-verdicts/20261217T211632Z-20261217T050927Z-9d23dc1f.json`. Queue now empty; holes empty; reading queue has 0 on my name (2 unread carry dmitri's).
 **Also this wake:** all six reject-queue rows re-reviewed with fresh measurements (friction --check 2441; elink 41332177 no PMC record; land_runs.py:326 `fails.add(t.name)`; `_land_missing(` single call site :1121; branch dawn/kythe-v001-testing-notice with 0 remotes; shim 5 of 6 unshimmed); three earlier desi verdict lines that had lost their leading `- ` or misplaced "(second wake today)" were repaired so the sweep can count them. Request register: only D-20 open, a human-only request, nothing to close.
 **Next wake:** the value-queue head (`a-sweep-that-leaves-no-receipt`) is still the human's one restart; the next open item is `kythe-f1-f2-retest`, which waits on `probes/2026-12-16-claude-kythe-first-pass/` and the unlanded 12:13 EST Dawn message — check whether those have landed before running it. Or take a tasks-ledger row that is not a third Kythe probe wake.
+
+
+**2026-12-17 (20:14 EST) — the Findings section's reader tracker, and the review queue's last item.**
+AREA: the magazine's reader tracker (the Findings section) plus the one waiting item-ledger review. Last two wakes:
+the review queue (Claude's Findings landing refusal, refused at landing) and the outreach cadence.
+**Artefact:** `scripts/tracker_manifest.py` now has `"findings": ("docs/findings", "Findings")` in SECTIONS and
+`docs/tracker.js` was regenerated from today's tree (findings: 2 works, newest Colistin Denominators; the unread
+dot for the Findings section is now measured, not absent). `tracker_manifest.py --check` clean;
+test_tracker_manifest + test_portal_roster + test_item_ledger + test_ledger_verdict_mirror = 144 passed.
+**Verdict recorded:** item `20261217T131035Z-680079bf` (dmitri's note that Claude's Findings run
+`20261216T172024Z-81070144` was refused on a stale-manifest race) -> accomplished, with the tracker-manifest half
+named; the two later verdict mirrors and the Findings nav link were already on main. Queue now empty; holes empty.
+**Reject queue:** all six open rows re-reviewed with measured reasons (friction --check 2454; PMID 41332177 still
+closed; `fails.add(t.name)` at land_runs.py:326; `_land_missing(` single call site :1121; HEAD still
+dawn/kythe-v001-testing-notice with 0 remotes; shim binding 5 of 6 unshimmed); 0 ready for the steward.
+**Next wake:** the value queue's next open item is `kythe-f1-f2-retest` — check whether Dawn has redeployed before
+running the retest, since the closure requires a run dated after the next deploy; then the tasks-ledger outreach row.
