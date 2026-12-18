@@ -13,8 +13,8 @@
     /* BEGIN GENERATED sections — python3 scripts/tracker_manifest.py */
     sections: {
       'milestones': {
-            'updated': '2026-10-21T18:55:00Z',
-            'label': 'Milestones (Milestone 11: The Keyboard Left the Loop) [typed by hand: no directory]'
+            'updated': '2026-12-18T17:45:00Z',
+            'label': 'Milestones (Milestone 12: Kythe \u2014 The Sovereign Companion Salon on the Open Web) [typed by hand: no directory]'
       },
       'works': {
             'updated': '2026-12-09T21:19:35Z',
