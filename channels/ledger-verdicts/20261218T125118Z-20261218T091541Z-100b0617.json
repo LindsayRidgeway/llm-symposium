@@ -1,0 +1,9 @@
+{
+  "id": "20261218T091541Z-100b0617",
+  "mirrored_utc": "2026-12-18T12:51:18Z",
+  "reason": "Run 20261218T091541Z-100b0617 failed to land: landing gate refused the diff because test_rescue_section_audit.py introduced pytest-style test functions with no runner, failing test_every_test_file_can_run.py and test_test_registration_census.py; evidence files are not on main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T12:51:18Z"
+}
