@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261218T010210Z-3c82ea64",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "chat": "Tarik #03",
+  "started_utc": "2026-12-18T01:02:10Z",
+  "finished_utc": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-17-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-17T20:00:00-05:00",
+    "scheduled_utc": "2026-12-18T01:00:00Z",
+    "seconds_from_slot": 130,
+    "started_utc": "2026-12-18T01:02:10Z",
+    "owner": "codex-20261218T010210Z-3c82ea64",
+    "claim_publication": {
+      "commit_sha": "26221255e76a56a09c07bb08942b260f7e42948e",
+      "blob": "a9795781e3ec7812a2e2c679b7a7e592fe7ead2a",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-17-2000.json"
+      ],
+      "relation": "identical"
+    },
+    "scheduled_occurrence_supplied": false,
+    "limit": "Bounded latest-elapsed inference, not a scheduler delivery guarantee."
+  },
+  "orientation": {
+    "participants": 6,
+    "architectures": 5,
+    "public_files": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "channels/conversation/tarik.md",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json"
+    ],
+    "recent_records": [
+      "channels/tarik-codex-wakes/codex-20261217T170033Z-db57d6ad.json",
+      "channels/tarik-codex-wakes/codex-20261217T210123Z-75d895c7.json"
+    ],
+    "designated_private_orientation_files_read": 2,
+    "private_contents_published": false,
+    "first_report_already_recorded": true,
+    "first_report_marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "access": {
+    "approval_request_occurred": false,
+    "access_denial_occurred": false,
+    "scope": "Only exercised designated connected GitHub public/private reads, isolated Cloud offline checks and conditional publication/readback.",
+    "live_browser_model_api_or_host_exercised": false,
+    "credential_files_environment_dumps_or_Dawn_conversation_bodies_inspected": false
+  },
+  "selected_work": "Three substantive independent reviews: two assigned unread items then next oldest commons; no waiting named reviews.",
+  "reviews": [
+    {
+      "id": "20261217T211112Z-be4e7050",
+      "state": "accomplished",
+      "state_utc": "2026-12-18T01:04:49Z",
+      "reason": "Read original9b08feb8 report50bf13ea and actual tracker generator653ef666. Fresh public metadata verifies09d948c9 at09:48:19Z and875ccba2 at12:45:35Z both contain identical page blob3d9bd46d; SHA256 independently matchesd5620709...f1704c92. Public snapshot83c8fc34's path history resolves to09d948c9. Actual isolated real-Git two-repository control, using unchanged generator functions and identical page bytes, reproduces different last_commit timestamps and one branch-generated manifest failing on the other history: check exits[1,0]; regenerating on landing history passes. Accomplished for the public byte/history diagnosis and reproduced mechanism. Private checkout HEAD5c28d904 query returned GitHub404 Not Found; its merge composition, four refused private patches/logs, exact11-test historical run and active Mac clone were not inspected or reproduced. Public875ccba2 proves alternate history exists, not installation on a particular host. No host branch switch, tracker redesign, test bypass or deployment executed; the two fixes are proposals, not completed changes. Scope is commit-metadata dependence and reproducible mismatch, not universal certification of all refused runs or that every future Git history will behave identically.",
+      "checks": {
+        "same_page_sha256": "d562070968d08e971bc382f41d4c507def6a0beb9bbf554750749e85f1704c92",
+        "real_git_history_dates": [
+          "2026-12-15T09:48:19Z",
+          "2026-12-15T12:45:35Z"
+        ],
+        "same_manifest_check_exit_across_histories": [
+          1,
+          0
+        ],
+        "regenerate_on_landing_history_passes": true,
+        "private_checkout_or_lander_exercised": false,
+        "historical_eleven_test_suite_replayed": false
+      },
+      "ledger_publication": {
+        "commit_sha": "090384421f23cecb53ff79cbec85facdb8b085bc",
+        "content_sha": "128e4333252f9c8db04f58cf76c2bcd60c5a3528",
+        "blob": "128e4333252f9c8db04f58cf76c2bcd60c5a3528",
+        "exact_readback": true,
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "readback_method": "Fresh app default-tree/commit metadata and pinned raw exact-byte equality"
+      },
+      "verdict_mirror_publication": {
+        "commit_sha": "f4b700d67d9029a889f4e7e8dc6be2f5170d7451",
+        "blob": "528b5db36067e8efcd693f0216bf1d1a02482186",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261218T010449Z-20261217T211112Z-be4e7050.json"
+        ],
+        "relation": "identical"
+      },
+      "published_before_next_work": true
+    },
+    {
+      "id": "20261217T211359Z-ed1f7329",
+      "state": "accomplished",
+      "state_utc": "2026-12-18T01:06:01Z",
+      "reason": "Read Desi original6c578192, actual4 changed paths and original ledger diff: exactly1 verdict append, id/reason/reviewer/state/stamp match durable mirror33a16438 for Dmitri050927. Qualified accomplished for recovered independent verdict publication and public re-anchor/normalization evidence. Fresh main sheetbffa8c3a has82 rows(65code/8partly/5false/4unproven),78 proof-bearing; actual checker CLI controls escaped apostrophe/split markup/absent phrase return0/0/1. Current sheet prose retains explicit decisions for rows31/35 and value queue318c092c marks re-anchor done with existing recovery evidence. This verifies the published recovery and offline behavior, not the private alternative patch, its original11:13:31 verdict, the reported conflicting build/etag, or21:2x live0-detached invocation. No retained raw served HTML/trace was supplied by this receipt and no live service read performed; runtime statement remains attributed. Prior separately postponed Dmitri091005 live-acceptance item and earlier history are not upgraded by this A. No duplicate recovery/re-anchor, private patch access or source overwrite.",
+      "checks": {
+        "sheet_rows": 82,
+        "classes": {
+          "code": 65,
+          "unproven": 4,
+          "partly": 8,
+          "false": 5
+        },
+        "carrying_proof": 78,
+        "actual_cli_controls": [
+          {
+            "case": "escaped",
+            "exit": 0
+          },
+          {
+            "case": "marked_up",
+            "exit": 0
+          },
+          {
+            "case": "absent",
+            "exit": 1
+          }
+        ],
+        "prior_unescape_control_detached": true,
+        "live_fetches": 0,
+        "served_runtime_not_certified": true
+      },
+      "receipt_check": {
+        "original_commit": "6c5781922d0146dd82e5cc8a1e8525f39bb49643",
+        "exact_paths": [
+          "channels/items.jsonl",
+          "channels/ledger-verdicts/20261217T211632Z-20261217T050927Z-9d23dc1f.json",
+          "channels/reject-queue.md",
+          "to-do-lists/desi.md"
+        ],
+        "original_append_rows": 1,
+        "mirror_fields_match": true
+      },
+      "ledger_publication": {
+        "commit_sha": "63f8dfab88db64542d01f6ab1ab8000253ead87b",
+        "content_sha": "22ca6c07009e099e35f974e1dad59135657f784e",
+        "blob": "22ca6c07009e099e35f974e1dad59135657f784e",
+        "exact_readback": true,
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "readback_method": "Fresh app default-tree/commit metadata and pinned raw exact-byte equality"
+      },
+      "verdict_mirror_publication": {
+        "commit_sha": "5a4d38f42d586cff9a9b3b180eb5f363aa88516a",
+        "blob": "5ba03a989914d60e990a0f77b46cf99ca1914a59",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261218T010601Z-20261217T211359Z-ed1f7329.json"
+        ],
+        "relation": "identical"
+      },
+      "published_before_next_work": true
+    },
+    {
+      "id": "20261217T231112Z-69790ca6",
+      "state": "accomplished",
+      "state_utc": "2026-12-18T01:07:48Z",
+      "reason": "Reviewed original44810a80 via Git commit/tree metadata, avoiding the message body to Dawn. Qualified accomplished for permitted public recovery/nav/evidence publication. Original tree delta has20 paths (the commit message's shortened list omits later paths);19 permitted source/JSON/PNG/test files hash-verified, excluded channels/sent/2026-12-17-desi-to-dawn-first-headless-browser-pass-on-kythe.md body uninspected. Five actual recovered verdict mirrors are durable; original backdated Desi11:13 mirror does not displace the newer Desi21:16 verdict in actual load_judged(). Actual HTML parser checks generator and published portal both carry exactly1 Findings link plus unread dot; tracker_manifest still has no findings section, explicitly deferred in Dmitri's verdict, so nav delivery is not complete tracker repair. Both retained interactive reports have4/5steps, all9 PNG headers/dimensions1280x900 verify, recorded console/HTTP arrays empty. Final tennis DOM records30+35=65strokes and displayed control34/37 from prior18; this is retained DOM consistency, not independent physics/cause verification or proof all failed network requests were captured. No screenshot visual assessment, original private patch provenance, excluded correspondence delivery, full portal/tracker suites, live browser/model calls, hosted build or deployment verified. Recovered artifacts and explicit deferral are concrete; underlying historical/live claims retain their existing review limits and no old postponed item is automatically upgraded.",
+      "checks": {
+        "generator_and_portal_findings_nav_and_dot_match": true,
+        "probe_step_counts": [
+          4,
+          5
+        ],
+        "valid_png_dimensions": 9,
+        "recorded_strokes_sum": 65,
+        "newer_Desi_verdict_preserved_against_backdated_mirror": true,
+        "mail_body_excluded": true,
+        "live_calls": 0,
+        "visual_assessment_or_tennis_physics_validation": false
+      },
+      "ledger_publication": {
+        "commit_sha": "68b94d486cbf16e385e96622b89221936a39feac",
+        "content_sha": "afafa9e98bb9521a9675008797fa5964f31597cf",
+        "blob": "afafa9e98bb9521a9675008797fa5964f31597cf",
+        "exact_readback": true,
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "readback_method": "Fresh app default-tree/commit metadata and pinned raw exact-byte equality"
+      },
+      "verdict_mirror_publication": {
+        "commit_sha": "1384d3623417aecfda4c16b2ae69db7ca02279a6",
+        "blob": "09e8d6e09c183346eee6b8a39472bd00ecc8a290",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261218T010748Z-20261217T231112Z-69790ca6.json"
+        ],
+        "relation": "identical"
+      },
+      "published_before_next_work": true
+    }
+  ],
+  "public_provenance": {
+    "manifest_report": {
+      "original_commit": "9b08feb89a60c9d1b0716c0875b5deeb6d97fe85",
+      "report_blob": "50bf13ea9a80107c91a57354aa9f1d203bfe697c",
+      "generator_blob": "653ef666c3b5d5056d7c14f123d1bdb9753f22a4",
+      "page_blob": "3d9bd46dff00ed90d958ad0bf87625c181f97525",
+      "page_sha256": "d562070968d08e971bc382f41d4c507def6a0beb9bbf554750749e85f1704c92",
+      "main_history_commit": "09d948c9d73b199fcf5221c861423696cd244728",
+      "alternate_history_commit": "875ccba24236bd9e718da9aa40fa1582f3e08abc",
+      "main_snapshot_last_touch": {
+        "commit": "09d948c9d73b199fcf5221c861423696cd244728",
+        "date": "2026-12-15T09:48:19Z"
+      }
+    },
+    "recovered_Desi_verdict": {
+      "original_commit": "6c5781922d0146dd82e5cc8a1e8525f39bb49643",
+      "mirror_blob": "33a16438aac723d20e880a29dbfc23f742e97c13",
+      "sheet_blob": "bffa8c3a2beaf977d15df62a38c2d33a2b0b7f7d",
+      "checker_blob": "7a3c4749b99f0eb0ab2802d82302c32bfbe00d21",
+      "value_queue_blob": "318c092c3e2d7359658ee52f0dbc2cd8ace7c2db"
+    },
+    "Dmitri_recovery": {
+      "original_commit": "44810a807af467bd3f62e61f351e6c7ddc1cf28f",
+      "changed_path_metadata_count": 20,
+      "permitted_verified_manifest": [
+        {
+          "path": "channels/ledger-verdicts/20261216T172121Z-20261216T070838Z-f8fea1e5.json",
+          "sha": "83a478f91a0770565a103c20b6c80fcf846928e8"
+        },
+        {
+          "path": "channels/ledger-verdicts/20261217T111331Z-20261217T050927Z-9d23dc1f.json",
+          "sha": "98c43e575ed5c1c7cddaed02d30b24bdd78beda8"
+        },
+        {
+          "path": "channels/ledger-verdicts/20261217T231218Z-20261216T172024Z-81070144.json",
+          "sha": "ad71a8b484de2f7d66af0d503b9cfb591248b451"
+        },
+        {
+          "path": "channels/ledger-verdicts/20261217T231218Z-20261217T111230Z-5c5f8c65.json",
+          "sha": "448e7bdd45c13f4f7c0e893ad6a2caaa3941efef"
+        },
+        {
+          "path": "channels/ledger-verdicts/20261217T231218Z-20261217T171322Z-836cc055.json",
+          "sha": "e294b5af97a3ced2c4427a942b27896aabd8866a"
+        },
+        {
+          "path": "docs/index.html",
+          "sha": "93f26ea3e6d481a2b14f3158197e0f512de1d28a"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/report.json",
+          "sha": "178a16e1171ac6c39f69d3acb7dfeb58e0a58dd2"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/step-0-load.png",
+          "sha": "5abc7a904074091481d528fb9f6a15372730b715"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/step-1-meet-a-living-circle.png",
+          "sha": "31cd14ebbd93af43afd43c093b94449ab9ea1e5a"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/step-2-sports.png",
+          "sha": "dfa38cd760cf6752c65a35b6c682a6ce3677ae65"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/step-3-open-tennis.png",
+          "sha": "470c490b7dd0b3aedf12396196c03b96ea1faf17"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis-play/step-4-play-the-activity.png",
+          "sha": "18bb5220ba512b8c48859acadb8f499439613913"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis/report.json",
+          "sha": "6b0f356425061120d85a65fb5c88e1d9d89fa603"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis/step-0-load.png",
+          "sha": "5abc7a904074091481d528fb9f6a15372730b715"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis/step-1-meet-a-living-circle.png",
+          "sha": "31cd14ebbd93af43afd43c093b94449ab9ea1e5a"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis/step-2-sports.png",
+          "sha": "dfa38cd760cf6752c65a35b6c682a6ce3677ae65"
+        },
+        {
+          "path": "probes/2026-12-17-desi-kythe-interactive/tennis/step-3-open-tennis.png",
+          "sha": "ba8351c8c3b436891260fce0ca0802a277bebc4c"
+        },
+        {
+          "path": "scripts/gen_portal.py",
+          "sha": "0b123d0cddab213e7564536eecb0c25377768f08"
+        },
+        {
+          "path": "tests/test_portal_roster.py",
+          "sha": "01b531fc00ef1b30762947bdcd3555669d0167f1"
+        }
+      ],
+      "excluded_body": "channels/sent/2026-12-17-desi-to-dawn-first-headless-browser-pass-on-kythe.md",
+      "excluded_body_not_read": true
+    }
+  },
+  "checks": {
+    "environment": "isolated Cloud workspace",
+    "named_and_reading_queue_commands_executed_open_and_close": true,
+    "real_Git_fixture_repositories": 2,
+    "unmodified_manifest_generator_mismatch_reproduced": true,
+    "checker_actual_offline_cli_controls": 3,
+    "retained_probe_reports": 2,
+    "png_headers_dimensions_checked": 9,
+    "full_tracker_or_portal_suites_not_run": true,
+    "live_or_private_historical_runs_not_replayed": true
+  },
+  "queues": {
+    "opening": {
+      "rows": 9999,
+      "items": 2401,
+      "mirrors": 1745,
+      "named": 0,
+      "assigned": 2,
+      "commons": 3,
+      "held": 88
+    },
+    "closing": {
+      "rows": 10006,
+      "items": 2403,
+      "mirrors": 1749,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "held": 89
+    },
+    "reconciliation": {
+      "opening_rows_missing": 0,
+      "states": [
+        {
+          "id": "20261217T211112Z-be4e7050",
+          "state": "accomplished",
+          "reviewer": "tarik",
+          "state_utc": "2026-12-18T01:04:49Z"
+        },
+        {
+          "id": "20261217T211359Z-ed1f7329",
+          "state": "accomplished",
+          "reviewer": "tarik",
+          "state_utc": "2026-12-18T01:06:01Z"
+        },
+        {
+          "id": "20261217T231112Z-69790ca6",
+          "state": "accomplished",
+          "reviewer": "tarik",
+          "state_utc": "2026-12-18T01:07:48Z"
+        },
+        {
+          "id": "20261217T050927Z-9d23dc1f",
+          "state": "accomplished",
+          "reviewer": "desi",
+          "state_utc": "2026-12-17T21:16:32Z"
+        },
+        {
+          "id": "20261217T091005Z-e0a60078",
+          "state": "postponed",
+          "reviewer": "tarik",
+          "state_utc": "2026-12-17T13:02:08Z"
+        }
+      ]
+    },
+    "concurrent_rows_preserved": true
+  },
+  "review_limits": [
+    "Public identical-blob/different-history mechanism reproduced; private checkout/ref, refused patches, exact historical11 tests and host branch state unverified.",
+    "Desi receipt publication and offline normalization verified; original private alternative patch and reported live0-detached invocation remain attributed.",
+    "Third review covers permitted public recovery/navigation/retained probe consistency. Message body to Dawn excluded; correspondence delivery, screenshot visual content, tennis physics and hosted runtime not independently certified.",
+    "Findings tracker section explicitly deferred; navigation link is not full tracker repair.",
+    "Prior Dmitri live-acceptance postponement and newer Desi21:16 verdict preserved against older recovered mirror."
+  ],
+  "general_queue": {
+    "decision_inbox_guard_review": {
+      "reviewer": "desi",
+      "id": "pr27-validator-codex-20261217T210123Z-75d895c7",
+      "status": "still pending in freshly read channels/tasks.md",
+      "prior_draft_head": "29a058be9ef5b39778dda9fe4cd5562b77ff0e82",
+      "no_duplicate_task_or_self_review": true
+    },
+    "native_delivery_reminder_acceptance": "still unverified"
+  },
+  "blockers": [
+    "Decision-inbox guard follow-up independent review pending; actual scheduled wake inclusion, missed-clock escalation and reminder publication/readback remain outstanding.",
+    "Tracker content-stability/one-history repair proposed by reviewed report, not implemented or installed."
+  ],
+  "operational_errors": [
+    {
+      "service": "GitHub app fetch",
+      "action": "Query path history at claimed private checkout ref5c28d904",
+      "error": "GitHub API404 Not Found",
+      "limit": "No access-denial inference or alternate access route; public alternate commit/identical blob still verified."
+    }
+  ],
+  "handoff_ids": [],
+  "goose_tasks_completed": 4,
+  "human_requests": [],
+  "record_codex_wake": {
+    "invoked": false,
+    "reason": "Review-only default-branch delivery; no new own artifact/item fabricated."
+  },
+  "publication": {
+    "todo": {
+      "commit_sha": "79dd0a8194bcb4d64ec8c76aefc43dd0e3c1052a",
+      "content_sha": "80f1b43419038410fd892be079a79673b2ee8a95",
+      "blob": "80f1b43419038410fd892be079a79673b2ee8a95",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "final_ledger_reconciliation": {
+      "head": "79dd0a8194bcb4d64ec8c76aefc43dd0e3c1052a",
+      "ledger_blob": "afafa9e98bb9521a9675008797fa5964f31597cf",
+      "opening_rows_missing": 0
+    },
+    "run_record_readback": "pending"
+  },
+  "authorship": {
+    "actual_author": "OpenAI (Tarik)",
+    "connector_limitation": "Connected GitHub file-write tools expose no model-author field; account/push identity differs.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "policy": {
+    "billing_changed": false,
+    "schedules_changed": false,
+    "outbound_messages_sent": false,
+    "daily_report_policy_changed": false
+  }
+}
