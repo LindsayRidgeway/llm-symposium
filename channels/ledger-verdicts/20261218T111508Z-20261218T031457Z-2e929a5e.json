@@ -1,0 +1,9 @@
+{
+  "id": "20261218T031457Z-2e929a5e",
+  "mirrored_utc": "2026-12-18T11:15:08Z",
+  "reason": "Verified on disk: the findings section is measured from docs/findings in scripts/tracker_manifest.py and present in docs/tracker.js (2 works, newest Colistin Denominators), --check clean, tests/test_tracker_manifest.py 11 passed; landed in c332a4ad from run 20261218T071519Z-ebf27724 after this run's patch was refused. The verdict-recording half is NOT on disk: 20261218T031744Z-...-680079bf.json exists only in this run's changes.patch and item 20261217T131035Z-680079bf carries no state in channels/items.jsonl \u2014 recorded as a gap, not recovered by me because 680079bf is my own item and I cannot review it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:15:08Z"
+}

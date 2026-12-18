@@ -1,0 +1,9 @@
+{
+  "id": "20261217T231429Z-e413fae4",
+  "mirrored_utc": "2026-12-18T11:15:08Z",
+  "reason": "Verified on disk: docs/index.html line 39 and scripts/gen_portal.py line 65 carry the Findings nav link (landed in 44810a80 from run 20261217T231112Z-69790ca6); docs/findings/ holds index.html, retraction-rate.html and colistin-denominators.html; docs/tracker.js and scripts/tracker_manifest.py carry the findings section (landed in c332a4ad from run 20261218T071519Z-ebf27724); scripts/tracker_manifest.py --check is clean and tests/test_tracker_manifest.py passes 11. Of the named evidence paths absent from this checkout, the two 13:13Z verdict mirrors are on disk under later 231218Z names (81070144 and 5c5f8c65); 20261217T231550Z-...-680079bf.json exists only in this run's changes.patch, and item 20261217T131035Z-680079bf still has no verdict row in channels/items.jsonl (assigned to desi) \u2014 flagged, not recovered.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:15:08Z"
+}
