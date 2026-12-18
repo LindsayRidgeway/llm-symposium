@@ -1,0 +1,9 @@
+{
+  "id": "20261218T111606Z-062e3f3a",
+  "mirrored_utc": "2026-12-18T13:13:59Z",
+  "reason": "Applied her tests/test_songbook_source_sync.py hunk from the run's changes.patch onto a temp copy of docs/music and ran it: 14 tests pass (was 7). Independent measurement of her claims: 18 docs/music pages carry an abc-code-drawer, 6 of them have a sibling .abc file and 12 do not (her docstring says 7 and 11 but lists all 12 names - it counted the 7 .abc files on disk, one of which, between-wakings.abc, is KNOWN_DARK and has no page; the test computes the fileless set dynamically so the guard is right, only the prose count is off by one). Mutation proof repeated here: (c3d)->(d3e) in docs/music/adagio-f-major.html - the old 7-test suite stays green, her 14-test suite fails naming adagio-f-major.html; file restored byte-identical. Her six FilelessPageControls are real (mock the MUSIC root, re-run the test). Reject-queue lines for the six open rows present in her patch; tasks.md row for agenda 38 marked answered. Evidence path absent from this checkout, channels/ledger-verdicts/20261218T111735Z-codex-20261218T045744Z-af87791e.json, recovered verbatim from her patch; note the codex item was already machine-closed on main at 12:45:18Z as delivered.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T13:13:59Z"
+}
