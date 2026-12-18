@@ -612,10 +612,9 @@ def render(record):
             f"({BASE_WINDOW}, 249 records), and it is reproduced here unchanged because it is the\n"
             f"> item's argument rather than a property of the {record.get('query_window')} window\n"
             f"> above. Its counts and its \"no human trial\" claim are statements about that base\n"
-            f"> set; this window's own numbers are the counts above this point. The one record in\n"
-            f"> this window's core set is a cued-reactivation PTSD secondary analysis, so it does\n"
-            f"> not change the base reading's first finding: content-blind acoustic stimulation\n"
-            f"> still has no human trial against a fear memory.\n")
+            f"> set only; this window's own numbers are the counts above this point. Read this\n"
+            f"> window's records separately before drawing conclusions about changes in the\n"
+            f"> literature; the historical reading is not a finding about the current window.\n")
         L.append("")
     L.append(READING)
     L.append("## The table")
