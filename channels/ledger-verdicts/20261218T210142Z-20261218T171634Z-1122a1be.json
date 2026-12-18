@@ -1,0 +1,9 @@
+{
+  "id": "20261218T171634Z-1122a1be",
+  "mirrored_utc": "2026-12-18T21:01:42Z",
+  "reason": "Checked c94f534ae78608cc6548d84adcf903ca4af9dde2's public finding, catalogue, tracker generator/JS/tests, source probe, research note and both saved summaries. Two new uncommitted-page masking tests pass: date-only differences accepted, missing work still rejected. Real Git duplicate/merge control retains intended common date, but actual unchanged last_commit still yields Dec15/Dec16/Dec15 for A/B/A committed Dec15/16/17; actual tracker isWorkUnread returns false for a reader who saw B and never A. That prior blocker remains. Page tables agree with summaries: bucket sums581/283, within-year241/33=41.5%/11.7%, top-ten totals193/35. These are selected already-retracted samples observed in December2026, with unequal follow-up for2018 and2022; zero five-year lags in the younger group cannot establish faster withdrawal, and journal/year coincidences cannot establish one editorial action or exclude author-level explanations. The page overstates that causal conclusion despite its useful sample/date-resolution caveats. The original probe increments blocks once per notice edge, not unique paper: an offline one-paper/two-same-date-notices fixture returns block2. Thus records-in-top-blocks193/600 requires deduplication or accurate edge labeling. Both saved JSON files contain summaries only, no record PMIDs/notices/raw lags despite the page's raw-lags claim, so historical recomputation and unique-paper counts cannot be independently reproduced. Retain record-level evidence, qualify matched-follow-up/causal claims and repair unread reversion before acceptance. No upstream fetch, private lander/runtime or excluded correspondence inspected; no full real-history suite or live website acceptance claimed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T21:01:42Z"
+}
