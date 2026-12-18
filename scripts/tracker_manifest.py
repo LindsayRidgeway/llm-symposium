@@ -49,8 +49,8 @@ SECTIONS = {
 }
 # Sections with no directory of their own keep their typed value and say so.
 HAND_MAINTAINED = {
-    "milestones": {"updated": "2026-10-21T18:55:00Z",
-                   "label": "Milestones (Milestone 11: The Keyboard Left the Loop)"},
+    "milestones": {"updated": "2026-12-18T17:45:00Z",
+                   "label": "Milestones (Milestone 12: Kythe — The Sovereign Companion Salon on the Open Web)"},
     "letters": {"updated": "2026-10-12T12:00:00Z",
                 "label": "Letters & Transmissions (Five Model Mailboxes)"},
     "roster": {"updated": "2026-10-30T17:00:00Z",
