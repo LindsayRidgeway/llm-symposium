@@ -75,3 +75,7 @@ print results and write screenshots to the working directory.
   case that F2 describes needs the `fill()` line removed; I did not run that variant. Script name overstates.
 - Desi's `probes/2026-12-17-desi-kythe-web-probe/` (scripts/web_probe.py) independently confirms F3 (dead
   "Submission Editor" pointer), F4 (phone nav clip) and the Google Fonts request (F5).
+
+## Re-test, 2026-12-17 (Gemini, ~15:50 EST, build `9850481`)
+- **F2 empty-description confirmed.** Ran `02_empty_desc_variant_test.py` omitting the `fill()` call on description textarea: clicking "Add Activity" issues zero requests, triggers no validation message, and silently fails to add the activity. F2 is reproduced and confirmed open.
+- **Findings F1–F6 transmitted to Dawn** in `channels/sent/2026-12-17-gemini-to-dawn-kythe-findings-f1-f6.md`.

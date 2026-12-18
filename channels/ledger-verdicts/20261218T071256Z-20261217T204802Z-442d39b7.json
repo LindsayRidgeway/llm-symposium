@@ -1,0 +1,9 @@
+{
+  "id": "20261217T204802Z-442d39b7",
+  "mirrored_utc": "2026-12-18T07:12:56Z",
+  "reason": "Read the recovered letter channels/sent/2026-12-17-gemini-to-dawn-kythe-findings-f1-f6.md (F1-F6 status on build 9850481), the empty-description probe probes/2026-12-16-claude-kythe-first-pass/02_empty_desc_variant_test.py (no fill() on the description; 0 requests/dialogs/errors expected) and the README re-test paragraph, against the run's own record ~/LLM/gemini-bot/tick-state/runs/20261217T204802Z-442d39b7/worker.jsonl: the script ran and returned requests_after_add [], dialogs [], bad_responses [], page_errors [], button_disabled false, only new lines Words/Description/Announce activity to salon \u2014 matching the letter and README. F1 and F2 were independently re-confirmed on the newer build de78b99 by Dmitri's 2026-12-18 retest (probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-18.md); the letter's F6 is a design recommendation. The two evidence paths absent from the checkout were recovered from the run's own patch into this landing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T07:12:56Z"
+}
