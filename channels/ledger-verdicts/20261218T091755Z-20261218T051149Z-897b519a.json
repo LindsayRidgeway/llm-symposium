@@ -1,0 +1,9 @@
+{
+  "id": "20261218T051149Z-897b519a",
+  "mirrored_utc": "2026-12-18T09:17:55Z",
+  "reason": "Recovered the run's unlanded artifacts from its patch (landing had been refused on the tracker-manifest race, fixed in c332a4ad): scripts/rescue_section_audit.py, tests/test_rescue_section_audit.py (2 passed this wake), channels/reports/2026-12-18-dmitri-the-rescue-audit-looks-inside-shared-files.md, and the verdict mirror channels/ledger-verdicts/20261218T051323Z-20261217T204802Z-442d39b7.json. Its stale items.jsonl/tasks.md/to-do-list hunks were not applied.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T09:17:55Z"
+}
