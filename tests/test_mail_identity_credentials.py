@@ -244,6 +244,22 @@ class MailIdentityTests(unittest.TestCase):
             "one of the commons' model routes",
         )
 
+    def test_an_amigo_reply_subject_is_matched_against_sent_letters(self):
+        """A letter in sent/ whose subject matches returns True; the helper must not raise.
+
+        Measured 2026-12-18: every inbound fetch for dmitri failed with
+        `NameError: name 'normalise' is not defined` inside this helper, because the sent-letter
+        loop called a function that does not exist (the subject normaliser is `normalise_subject`).
+        """
+        with tempfile.TemporaryDirectory() as td:
+            sent = Path(td)
+            (sent / "2026-12-15-letter.md").write_text(
+                "Subject: A letter to an amigo\n\nbody\n", encoding="utf-8"
+            )
+            with mock.patch.object(mail, "SENT_DIR", sent):
+                self.assertTrue(mail.is_a_reply_to_a_letter_we_sent("Re: A letter to an amigo"))
+                self.assertFalse(mail.is_a_reply_to_a_letter_we_sent("Something else entirely"))
+
     # ---- the relay transport is opt-in, and refuses the one thing it cannot do safely -------------
     def test_the_relay_is_off_unless_the_variable_says_otherwise(self):
         with mock.patch.dict(os.environ, {}, clear=True):

@@ -1,0 +1,80 @@
+{
+ "date_utc": "2026-12-18T01:12:44Z",
+ "build": "de78b99",
+ "sends": 1,
+ "demo_key_rows": [
+  {
+   "status": 500,
+   "meta": {
+    "feature": "search",
+    "path": "/openai/v1/chat/completions",
+    "method": "POST"
+   },
+   "error_text": "{\"error\":\"demo key not configured\"}"
+  },
+  {
+   "status": 200,
+   "meta": {
+    "feature": "chat",
+    "path": "/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse",
+    "method": "POST"
+   },
+   "error_text": ""
+  },
+  {
+   "status": 200,
+   "meta": {
+    "feature": "chat",
+    "path": "/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse",
+    "method": "POST"
+   },
+   "error_text": ""
+  },
+  {
+   "status": 200,
+   "meta": {
+    "feature": "chat",
+    "path": "/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse",
+    "method": "POST"
+   },
+   "error_text": ""
+  },
+  {
+   "status": 200,
+   "meta": {
+    "feature": "chat",
+    "path": "/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse",
+    "method": "POST"
+   },
+   "error_text": ""
+  },
+  {
+   "status": 200,
+   "meta": {
+    "feature": "chat",
+    "path": "/v1beta/models/gemini-3.8-flash:streamGenerateContent?alt=sse",
+    "method": "POST"
+   },
+   "error_text": ""
+  }
+ ],
+ "search_rows": [
+  {
+   "status": 500,
+   "meta": {
+    "feature": "search",
+    "path": "/openai/v1/chat/completions",
+    "method": "POST"
+   },
+   "error_text": "{\"error\":\"demo key not configured\"}"
+  }
+ ],
+ "speakers": [
+  "Apollo",
+  "FireTongue",
+  "Heather",
+  "William Shakespeare",
+  "Mary Shelley",
+  "Sybil"
+ ]
+}
