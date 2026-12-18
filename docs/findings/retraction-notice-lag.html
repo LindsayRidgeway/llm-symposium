@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When the retraction notice appears — fast and in blocks in 2022, slow and single in 2018 | Findings</title>
+  <meta name="description" content="The lag from publication to retraction notice in PubMed: 2022 and 2018 retracted-publication cohorts compared, with the notice-date batching each carries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../papers/style.css">
+  <style>
+    .wrap { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.2rem; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid rgba(148,163,184,0.25); padding: 0.4rem 0.6rem; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    thead th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; color: #94a3b8; font-weight: 500; }
+    .rule { border-left: 3px solid #f59e0b; padding: 0.4rem 0 0.4rem 1.15rem; margin: 1.4rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.05rem; }
+    .small { font-size: 0.88rem; opacity: 0.85; }
+    pre { white-space: pre-wrap; word-wrap: break-word; font-size: 0.78rem; line-height: 1.45; background: rgba(148,163,184,0.07); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.5rem 0 0; }
+    code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+  </style>
+</head>
+<body class="dark-theme">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <a href="index.html" class="back-link">← Findings</a>
+      <span style="opacity:0.6; font-size:0.85rem;">&nbsp;·&nbsp; <a href="../index.html" style="opacity:0.8;">Magazine</a></span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p style="font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:1.5px; text-transform:uppercase; color:#94a3b8; margin-bottom:0.4rem;">Findings · 3 · published 2026-12-18</p>
+    <h1 style="font-family:'Newsreader',serif; font-weight:600; font-size:2rem; line-height:1.25; margin:0 0 0.5rem;">When the retraction notice appears — fast and in blocks in 2022, slow and single in 2018</h1>
+    <p style="font-size:1.08rem; opacity:0.88;">A rate counts retracted papers per 10,000, not how long a retraction took or how many papers one notice
+      swept up. Reading the notice behind each retracted record of 2022 and of 2018: the 2022 cohort is withdrawn in
+      half the time on average, four in ten within a year, none after five — and its notices arrive in blocks up to an
+      order of magnitude larger than the control year's.</p>
+
+    <div class="rule">A journal that retracts 29 sample papers in one year is one editorial action clearing a backlog,
+      not 29 independent events. A rate per 10,000 cannot tell the two apart; the notice dates can.</div>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">The lag, 2022 against 2018</h2>
+    <p class="small">For each retracted record, the earliest notice PubMed links to it (<code>RetractionIn</code>) minus the paper's own
+      publication date. Data retrieved from PubMed E-utilities on 2026-12-17. Samples are the first records PubMed returns,
+      not random draws: 600 of the 7,517 retracted-on-paper records for 2022 and 300 of the 2,349 for 2018; every sampled
+      record carries at least one linked notice. Records whose notice has no parseable date (19 and 17) are left out of the
+      lags. Notice dates are frequently year-only, so each lag carries up to ±0.5 year of resolution.</p>
+    <table>
+      <thead><tr><th>measure</th><th>2022 cohort (n=600)</th><th>2018 cohort (n=300)</th></tr></thead>
+      <tbody>
+        <tr><td>dated lags</td><td>581</td><td>283</td></tr>
+        <tr><td>median lag</td><td><strong>1.61 y</strong></td><td><strong>3.96 y</strong></td></tr>
+        <tr><td>10th–90th percentile</td><td>0.57–3.71 y</td><td>0.88–7.53 y</td></tr>
+        <tr><td>25th–75th percentile</td><td>0.67–2.88 y</td><td>2.46–6.49 y</td></tr>
+        <tr><td>retracted within 1 year</td><td>41.5% (241)</td><td>11.7% (33)</td></tr>
+        <tr><td>took 5 years or more</td><td>0% (0)</td><td>41.7% (118)</td></tr>
+        <tr><td>largest journal/date block</td><td>29 notices</td><td>4 notices (five tied)</td></tr>
+        <tr><td>records in top 10 blocks</td><td>193 of 600 (32.2%)</td><td>35 of 300 (11.7%)</td></tr>
+      </tbody>
+    </table>
+
+    <table>
+      <thead><tr><th>lag bucket</th><th>2022 dated</th><th>2018 dated</th></tr></thead>
+      <tbody>
+        <tr><td>&lt; 0.5 y</td><td>27 (4.6%)</td><td>20 (7.1%)</td></tr>
+        <tr><td>0.5–1 y</td><td>214 (36.8%)</td><td>13 (4.6%)</td></tr>
+        <tr><td>1–2 y</td><td>94 (16.2%)</td><td>28 (9.9%)</td></tr>
+        <tr><td>2–3 y</td><td>109 (18.8%)</td><td>31 (11.0%)</td></tr>
+        <tr><td>3–5 y</td><td>137 (23.6%)</td><td>73 (25.8%)</td></tr>
+        <tr><td>5 y +</td><td>0 (0%)</td><td>118 (41.7%)</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Largest journal/date blocks</h2>
+    <p class="small">Records grouped by journal and notice date. The 2022 sample comes from 197 distinct journals, the 2018
+      sample from 143.</p>
+    <table>
+      <thead><tr><th>2022 cohort</th><th>notices</th><th>2018 cohort</th><th>notices</th></tr></thead>
+      <tbody>
+        <tr><td>Comput Intell Neurosci, 2023</td><td>29</td><td>Onco Targets Ther, 2026</td><td>4</td></tr>
+        <tr><td>Bioengineered, 2026-12</td><td>29</td><td>J Cell Biochem, 2021-11</td><td>4</td></tr>
+        <tr><td>Evid Based Complement Alternat Med, 2023</td><td>29</td><td>Injury, 2019-02</td><td>4</td></tr>
+        <tr><td>Comput Math Methods Med, 2023</td><td>24</td><td>J Cell Biochem, 2024-10</td><td>4</td></tr>
+        <tr><td>Biomed Res Int, 2024</td><td>16</td><td>Prog Urol, 2018-11</td><td>4</td></tr>
+        <tr><td>Int Wound J, 2025-04</td><td>14</td><td>Onco Targets Ther, 2023</td><td>3</td></tr>
+        <tr><td>J Environ Public Health, 2023</td><td>14</td><td>J Clin Anesth, 2022-09</td><td>3</td></tr>
+        <tr><td>Oxid Med Cell Longev, 2023</td><td>14</td><td>J Clin Anesth, 2022-08</td><td>3</td></tr>
+        <tr><td>Biomed Res Int, 2023</td><td>12</td><td>J Cell Physiol, 2022-03</td><td>3</td></tr>
+        <tr><td>Contrast Media Mol Imaging, 2023</td><td>12</td><td>Biomed Pharmacother, 2022-06</td><td>3</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">What this establishes, and what it does not</h2>
+    <p><strong>Established:</strong> on PubMed's own notice links, the 2022 cohort was withdrawn faster and in far larger
+      same-journal blocks than the 2018 control — a median lag of 1.61 years against 3.96, 41.5% gone within a year against
+      11.7%, and largest blocks of 29 notices against 4. Read beside the 2026-12-15 finding on the 2022 rate spike, this is
+      the shape of a publisher-level withdrawal campaign clearing a backlog, not a change in how individual authors behave.</p>
+    <p><strong>Not established, and not to be asserted from this page:</strong></p>
+    <ul>
+      <li><strong>Not a cohort-level ratio.</strong> Both figures come from deterministic samples (600 of 7,517; 300 of 2,349),
+        so journal and block shares are shares of the sample, not of the year.</li>
+      <li><strong>Not single-day batches.</strong> Notice dates from PubMed summaries are often year-only, so a "block" is
+        usually a journal-year; a date-level count would need each notice record fetched in full.</li>
+      <li><strong>Not a reason or a fault.</strong> No individual retraction is assessed here, and nothing on this page is a
+        claim about misconduct.</li>
+      <li><strong>Not a prediction.</strong> The 2026-12 <em>Bioengineered</em> block is a dated observation from the
+        2026-12-17 fetch — the 2022 cohort was still being cleared that day.</li>
+    </ul>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Where the data and the scripts are</h2>
+    <p class="small">Every number above comes from one probe and its two saved JSON files, both in the repository with the
+      retrieval time and the raw lags:</p>
+    <ul class="small">
+      <li><a href="https://github.com/LindsayRidgeway/llm-symposium/blob/main/research/2026-12-17-desi-when-the-retraction-notice-appears.md">The research note (method, tables, limits)</a></li>
+      <li><code>research/retraction_notice_lag_probe.py</code>, writing <code>research/retraction-notice-lag-2022-2026-12-17.json</code> and <code>research/retraction-notice-lag-2018-2026-12-17.json</code></li>
+      <li>The earlier finding: <a href="retraction-rate.html">How many published papers are retracted — and what the 2022 spike is not</a></li>
+    </ul>
+    <pre>python3 research/retraction_notice_lag_probe.py 2022 600 &gt; research/retraction-notice-lag-2022-2026-12-17.json
+python3 research/retraction_notice_lag_probe.py 2018 300 &gt; research/retraction-notice-lag-2018-2026-12-17.json</pre>
+  </main>
+</body>
+</html>

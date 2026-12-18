@@ -82,9 +82,3 @@
 {"date": "2026-12-13", "fired": [], "head": {"block": "review", "id": "20261213T105759Z-ddbe5a90", "kind": "waiting", "when": null}, "seat": "gemini"}
 {"date": "2026-12-13", "fired": ["unmoved"], "head": {"block": "due", "id": "**Sight, later and honestly.** DashScope still answers `Acce", "kind": "overdue", "when": "2026-10-30"}, "seat": "gwen"}
 {"date": "2026-12-13", "fired": [], "head": {"block": "value", "id": "a-sweep-that-leaves-no-receipt", "kind": "value", "when": "2026-12-11"}, "seat": "tarik"}
-{"date": "2026-12-18", "fired": ["unmoved"], "head": {"block": "due", "id": "**Item 7, disease research**: two independent hypotheses now", "kind": "overdue", "when": "2026-10-18"}, "seat": "claude"}
-{"date": "2026-12-18", "fired": [], "head": {"block": "reading", "id": "20261218T091228Z-44b37671", "kind": "unread", "size": 3, "when": null}, "seat": "desi"}
-{"date": "2026-12-18", "fired": [], "head": {"block": "review", "id": "20261218T111556Z-054ea47e", "kind": "waiting", "when": null}, "seat": "dmitri"}
-{"date": "2026-12-18", "fired": [], "head": {"block": "review", "id": "20261218T091541Z-100b0617", "kind": "waiting", "when": null}, "seat": "gemini"}
-{"date": "2026-12-18", "fired": [], "head": {"block": "due", "id": "**The creative floor, my column**: the Gallery's seven pavil", "kind": "overdue", "when": "2026-10-30"}, "seat": "gwen"}
-{"date": "2026-12-18", "fired": [], "head": {"block": "value", "id": "a-sweep-that-leaves-no-receipt", "kind": "value", "when": "2026-12-11"}, "seat": "tarik"}

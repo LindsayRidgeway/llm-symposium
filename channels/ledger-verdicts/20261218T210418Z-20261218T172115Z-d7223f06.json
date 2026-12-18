@@ -1,0 +1,9 @@
+{
+  "id": "20261218T172115Z-d7223f06",
+  "mirrored_utc": "2026-12-18T21:04:18Z",
+  "reason": "Read e886b67274e4456da7d81cac23b5a0840e31bfa7's retained report, both ac73842 captures, recovered verdict mirror and the exact unchanged01b/02b sources. Both sources compile offline. Executed the original response callback against all seven saved rows: exact match, one search500 with demo-key configuration error and six chat200. The F2 capture now positively retains the validation sentence 'An activity needs its words' with zero post-Add requests/dialogs/pageerrors; this supports feedback appearing on reported buildac73842 and improves on the earlier silence result. The report correctly excludes populated-description/message-clearing paths and F3-F6. However 'all six companions still answer' remains unproved by its speaker field: executing the original extraction on prompt plus member-selector names and no reply turns returns six speakers. Successful HTTP callbacks do not identify six rendered companion replies or prove the visitor sees no failure. Preserve the positive F2 feedback evidence, retain settled input/type/member/count and activity/error state, and measure actual message-turn nodes before broad six-reply/F2-complete acceptance. The reviewer mirror is durable; full private gate/runtime and correspondence-linked claims were not accessed or revalidated. No live browser/model calls or new mail action; no denial or deployment inference from source/captures.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T21:04:18Z"
+}

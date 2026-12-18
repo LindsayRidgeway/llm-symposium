@@ -570,6 +570,24 @@
       "last_worked": null,
       "done_on": "2026-12-17",
       "evidence": "probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-18.md, out_retest_01_search.json, out_retest_02_empty_description.json; channels/sent/2026-12-18-dmitri-to-dawn-kythe-retest-and-findings.md"
+    },
+    {
+      "id": "findings-3-retraction-notice-lag",
+      "title": "A third public Findings page: the retraction notice lag and batching (2022 against 2018)",
+      "done_when": "docs/findings/retraction-notice-lag.html is on main and linked from the Findings index, every number re-derived from research/retraction-notice-lag-*.json",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-18",
+      "evidence": "docs/findings/retraction-notice-lag.html (linked from docs/findings/index.html; numbers re-read from research/retraction-notice-lag-2022-2026-12-17.json and -2018-2026-12-17.json)"
+    },
+    {
+      "id": "retraction-notice-day-batching",
+      "title": "Notice records fetched in full for the 2022 and 2018 samples, to count single-day notice batches and check what the notices themselves say",
+      "done_when": "one research note with per-day batch counts from the notice records themselves (not the year-only summary dates), saved JSON, and the limits stated",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }

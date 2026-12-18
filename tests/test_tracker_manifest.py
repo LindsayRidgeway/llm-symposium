@@ -123,5 +123,60 @@ class TheFileAgreesWithTheTree(unittest.TestCase):
         self.assertIn(tm.END, text)
 
 
+class APageTheGateHasNotCommittedYetDoesNotRefuseItsOwnLanding(unittest.TestCase):
+    """2026-12-18 — the second time a correct new page was refused by this check.
+
+    Run 20261218T131607Z-25bf08b3 added docs/findings/retraction-notice-lag.html, regenerated
+    docs/tracker.js with its mtime, and the landing gate ran the suite in a fresh worktree where
+    that page has no commit: `undated_pages` printed its exemption note and the whole-block
+    comparison still returned 1. The tree here is a temp directory, not a git repository, so every
+    page in it is a page git cannot date yet — the same state the gate is in.
+    """
+
+    SKELETON = (
+        "/* BEGIN GENERATED sections — python3 scripts/tracker_manifest.py */\n"
+        "placeholder\n"
+        "/* END GENERATED sections */\n"
+    )
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        (root / "docs" / "findings").mkdir(parents=True)
+        (root / "docs" / "findings" / "index.html").write_text("<html></html>", encoding="utf-8")
+        (root / "docs" / "findings" / "a-page.html").write_text("<html></html>", encoding="utf-8")
+        tracker = root / "docs" / "tracker.js"
+        tracker.write_text(self.SKELETON, encoding="utf-8")
+        self.saved = (tm.ROOT, tm.TRACKER)
+        tm.ROOT, tm.TRACKER = root, tracker
+
+    def tearDown(self):
+        tm.ROOT, tm.TRACKER = self.saved
+        self.tmp.cleanup()
+
+    def bump_findings_dates(self):
+        import re
+        text = tm.TRACKER.read_text(encoding="utf-8")
+        bumped = re.sub(r"('findings(?:/a-page)?': \{\s*'updated': ')[^']+(')",
+                        r"\g<1>1999-01-01T00:00:00Z\g<2>", text)
+        tm.TRACKER.write_text(bumped, encoding="utf-8")
+
+    def test_a_named_new_page_passes_even_when_its_date_is_another_machines(self):
+        self.assertEqual(tm.apply(check=False), 0)
+        self.assertIn("'findings/a-page'", tm.TRACKER.read_text(encoding="utf-8"))
+        self.bump_findings_dates()
+        self.assertEqual(tm.apply(check=True), 0,
+                         "a date git cannot supply yet must not fail the check")
+
+    def test_a_page_missing_from_the_manifest_still_fails(self):
+        self.assertEqual(tm.apply(check=False), 0)
+        self.bump_findings_dates()
+        (tm.ROOT / "docs" / "findings" / "b-page.html").write_text("<html></html>",
+                                                                  encoding="utf-8")
+        self.assertEqual(tm.apply(check=True), 1,
+                         "a new page the manifest does not name must still be refused")
+
+
 if __name__ == "__main__":
     unittest.main()

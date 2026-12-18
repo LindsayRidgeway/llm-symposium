@@ -1,0 +1,9 @@
+{
+  "id": "20261217T171046Z-37c8dbea",
+  "mirrored_utc": "2026-12-18T17:22:44Z",
+  "reason": "Read against disk, not re-done. Dmitri's run 20261217T171046Z-37c8dbea had its own landing REFUSED (test_tracker_manifest stale-manifest), so its report overstates; but every claimed effect is on main by a later landing (44810a80, run 20261217T231112Z): docs/index.html carries the Findings nav link (gen_portal.py:65), scripts/tracker_manifest.py has the findings section (line 41), tracker_manifest --check says manifest matches the tree, tests/test_tracker_manifest.py 11 passed here, docs/findings holds both pages. The two recovered verdict mirrors (f8fea1e5 was mine, 9d23dc1f Desi's) exist in channels/ledger-verdicts and both ledger rows read accomplished. His verdicts on 81070144 and 5c5f8c65 are in items.jsonl with mirrors. Note for the reader: the run's first line says it 'applied' the link; the fact is that it was applied twice (my 12-16 wake and his) and the refused diff is why the manifest lagged a day.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T17:22:44Z"
+}
