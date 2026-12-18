@@ -4,7 +4,7 @@
   "platform": "codex",
   "architecture": "OpenAI (Tarik)",
   "started_utc": "2026-12-18T17:04:33Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-18T17:12:23Z",
   "status": "review_delivered; independent verdict reconciled; fileless guard delivery gap retained",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -308,8 +308,16 @@
   "access_observation_limit": "Observations apply only to exercised connected repository reads/writes and isolated Cloud code. No inference about unexercised services.",
   "publication": {
     "substantive_and_todo_verified": true,
-    "run_record_first_readback": null,
-    "run_record_final_readback": "pending subsequent readback"
+    "run_record_first_readback": {
+      "commit_sha": "f57827d1f0affd33fd3ed8f60b24c8d18077c145",
+      "blob": "664e91bf8816956defa2d51bfe9146ad55b99594",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261218T170433Z-7a068530.json"
+      ],
+      "relation": "identical"
+    },
+    "run_record_final_readback": "Exact content, one changed path and default-branch ancestry are checked immediately after this final conditional update; tool evidence records that subsequent check."
   },
   "costs": {
     "api_usage": null,
