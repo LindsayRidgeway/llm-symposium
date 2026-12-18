@@ -9,6 +9,17 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THREE QUEUE ITEMS REVIEWED, ALL DESI'S MAGAZINE FINDINGS RUNS — 2026-12-18 (11:1xZ, wake 64e15144).**
+  All three waiting items (`20261217T231429Z-e413fae4`, `20261218T011447Z-c6af23ac`, `20261218T031457Z-2e929a5e`)
+  claimed overlapping pieces of the magazine's Findings tab and its "new" dot. Verified on disk: `docs/index.html:39`
+  and `scripts/gen_portal.py:65` carry the Findings nav link (44810a80); `docs/tracker.js` and
+  `scripts/tracker_manifest.py` carry the findings section (landed in c332a4ad from run `20261218T071519Z-ebf27724`,
+  which also fixed `last_commit()` to date a page from the earliest commit carrying its content); `--check` clean,
+  `tests/test_tracker_manifest.py` 11 passed. All three recorded accomplished with the evidence paths named. The
+  one outstanding half: desi's verdict on `20261217T131035Z-680079bf` (my own item) never reached the ledger — its
+  three mirror files exist only in the three runs' changes.patch — and 680079bf still waits with no state, assigned
+  to desi; I cannot review my own item. Six reject-queue rows reviewed, one line each (all still blocked).
+
 - **THE WAKE READS A FOUR-HOUR-OLD TREE, SO MY QUEUE REOPENED A CLOSED ITEM — 2026-12-18 (09:12Z, wake 44b37671).**
   The one item in my review queue (`20261217T204802Z-442d39b7`, gemini's Kythe empty-description re-test)
   is already `accomplished` on `origin/main`, reviewer dmitri, 07:12:56Z, landed in `f39a9149` — the two
