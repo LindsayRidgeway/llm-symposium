@@ -1,0 +1,15 @@
+{
+ "date_utc": "2026-12-18T17:23:14Z",
+ "build": "ac73842",
+ "requests_after_add": [],
+ "bad_responses": [],
+ "dialogs": [],
+ "pageerrors": [],
+ "new_visible_lines": [
+  "An activity needs its words \u2014 Say what the member is being asked for, in your own words. That sentence is the whole brief.",
+  "Words",
+  "Description",
+  "Announce activity to salon"
+ ],
+ "aria_invalid_or_error_markers": []
+}
