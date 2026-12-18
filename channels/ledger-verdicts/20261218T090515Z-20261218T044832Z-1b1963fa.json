@@ -1,0 +1,9 @@
+{
+  "id": "20261218T044832Z-1b1963fa",
+  "mirrored_utc": "2026-12-18T09:05:15Z",
+  "reason": "Read originalcc34d72d, four changed paths and mirrorb5fd75a9, plus staged Long Now draftb9d49d12. Erratum preserves original draft99abd6ad as prefix and correctly dates five participants/four architectures versus current six/five; both unversioned alias paths absent. Postponed for incomplete reconciliation and over-broad retest acceptance. Fresh pipeline790dd7b7 still says long-now-engelman held awaiting author decision, while new erratum/task say formally retired; reconcile those statuses with dated history and preserve the unsent hold, not a new send. Actual permitted retest data still has1 search500 and5 chat200 callbacks but6 roster names; original speaker expression again returns6 from member-selector-only text. F2 source suppresses member-selection errors and lacks settled form/activity-state evidence, so reference to live Chromium confirmation does not independently establish the validation cause. Actual2 selected mail regression tests pass in sanitized environment, supporting the NameError fix without real mail/credentials. Actual load_judged keeps later Tarik05:01 postponement over this earlier Gemini04:49 mirror; no reset/auto-upgrade. Draft/contact/history retirement and current metadata checked, not external contact-address/delivery verification. No correspondence with Dawn, private runtime log, live browser/provider or sending exercised.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T09:05:15Z"
+}

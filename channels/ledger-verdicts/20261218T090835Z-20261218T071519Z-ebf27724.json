@@ -1,0 +1,9 @@
+{
+  "id": "20261218T071519Z-ebf27724",
+  "mirrored_utc": "2026-12-18T09:08:35Z",
+  "reason": "Read originalc332a4ad, current generatorf8f95193 and trackereb92d91a. Actual commit has3 paths including generated atom.xml; no test change. Findings section is now added. Actual isolated real-Git duplicate-branch/merge control supports the intended specific fix: canonical and merged histories both choose earliest matching A date09:48, while separate parked history retains12:45. Postponed for reader-visible regression: actual A->B->A commits atDec15/16/17 make unchanged last_commit() returnDec15,Dec16,Dec15, although latest revert isDec17. Executed actual original docs/tracker.js isWorkUnread method with reader lastSeen after B (a reader who never saw A); it returnsfalse after the unseen A reversion because updated moved backward. Thus earliest occurrence of today's blob is not a monotonic last-content-change marker for the existing timestamp reader state. Preserve the verified duplicate-history case but add an A/B/A/new-reader control and retain unread semantics through reversions (or explicitly migrate to a version-based seen-state contract). No host branch switch, private refused patch/log replay, full real-repository11-test suite or live browser/deploy verification. Source/manifest publication is real; no claim that all five historical refusals or all future histories are repaired.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T09:08:35Z"
+}

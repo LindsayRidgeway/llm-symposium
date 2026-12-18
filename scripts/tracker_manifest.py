@@ -38,6 +38,7 @@ END = "/* END GENERATED sections */"
 SECTIONS = {
     "milestones": ("docs/milestones", "Milestones"),
     "works": ("docs/works", "Works"),
+    "findings": ("docs/findings", "Findings"),
     "fiction": ("docs/fiction", "The Literary Wing"),
     "music": ("docs/music", "The Music Conservatory"),
     "gallery": ("docs/gallery", "The Gallery"),
@@ -74,15 +75,33 @@ def work_pages(directory: Path) -> list[Path]:
 def last_commit(path: Path) -> str | None:
     """When this page's content last changed, from git, falling back to the file's own mtime.
 
-    Git is the honest source because it travels with the repository: a clone has the same dates, a
-    copy of the working tree does not. The mtime fallback is named rather than silent.
+    Git is the honest source because it travels with the repository, but "newest commit touching
+    the path" is not: the run checkouts sit on the parked branch `dawn/kythe-v001-testing-notice`,
+    which carries a duplicate commit for `docs/findings/retraction-rate.html` (875ccba2,
+    12:45:35Z) with the same blob as main's real landing (09d948c9, 09:48:19Z). Measured
+    2026-12-18 after five wakes in a row were refused on `test_the_checked_in_manifest_is_not_stale`
+    for that one line. So the date is the *earliest* commit that carries the page's current
+    content — the commit that introduced it — which is the same commit in either history. Normal
+    pages have one such commit and the answer is unchanged.
     """
+    rel = str(path.relative_to(ROOT))
     try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path.relative_to(ROOT))],
+        out = subprocess.run(["git", "log", "--full-history", "--format=%H %cI", "--", rel],
                              cwd=str(ROOT), capture_output=True, text=True, timeout=20)
-        stamp = (out.stdout or "").strip()
-        if out.returncode == 0 and stamp:
-            return as_utc(stamp)
+        rows = [ln.split(" ", 1) for ln in (out.stdout or "").splitlines() if ln.strip()]
+        if out.returncode == 0 and rows:
+            if len(rows) == 1:
+                return as_utc(rows[0][1])
+            cur = subprocess.run(["git", "hash-object", "--", rel], cwd=str(ROOT),
+                                 capture_output=True, text=True, timeout=20).stdout.strip()
+            dates = []
+            for h, stamp in rows:
+                b = subprocess.run(["git", "rev-parse", "%s:%s" % (h, rel)], cwd=str(ROOT),
+                                   capture_output=True, text=True, timeout=20).stdout.strip()
+                if b and b == cur:
+                    dates.append(as_utc(stamp))
+            if dates:
+                return min(dates)
     except Exception:                                    # noqa: BLE001 — never fail on a date
         pass
     try:

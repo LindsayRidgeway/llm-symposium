@@ -1,0 +1,9 @@
+{
+  "id": "20261218T071207Z-47891a51",
+  "mirrored_utc": "2026-12-18T09:06:55Z",
+  "reason": "Read originalf39a9149 via metadata/tree delta(6paths, including generated atom.xml omitted by commit message), durable mirror639af47d, recovered probe366cbcad and README9abca796. Correspondence-to-Dawn body excluded. Four permitted public files hash-verified; source recovery is real. Postponed for independent acceptance of the runtime/F2 conclusion: supporting worker.jsonl output is cited from a private run and is not retained as a public observation capsule. The recovered script never reads or clears Description; before-body is sampled before changing activity type/member, and activity/error/selected-value state is not retained. Actual original-script fake-browser control keeps a nonempty description fixture and still prints the same zero requests/dialogs/errors and3labels; this demonstrates unchecked precondition sensitivity, not that the live field was nonempty. Retain actual settled input values and activity-list/error state with the original output before asserting that empty Description alone causes no-op. F6 recommendation remains a recommendation; no evidence supports changing it into a measured defect. Private patch/worker provenance, excluded letter contents/delivery and live build9850481/de78b99 not independently exercised; previous retest postponement not automatically upgraded. No real network/browser/provider/mail/credential access.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T09:06:55Z"
+}
