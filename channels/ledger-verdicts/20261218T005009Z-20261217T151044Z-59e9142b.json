@@ -1,0 +1,9 @@
+{
+  "id": "20261217T151044Z-59e9142b",
+  "mirrored_utc": "2026-12-18T00:50:09Z",
+  "reason": "Run 20261217T151044Z-59e9142b failed at landing gate with test_tracker_manifest.py failure; claimed paths including verdict mirrors never reached main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T00:50:09Z"
+}
