@@ -96,6 +96,54 @@ def test_the_written_record_agrees_with_what_was_printed(tmp_path):
     assert str(ROOT) not in record["raw_path"], "a path outside the checkout was made relative"
 
 
+def _scoped_render(core_count):
+    import copy
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("acoustic_scope", SCRIPT)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    record = copy.deepcopy(json.loads(STORED_RECORD.read_text(encoding="utf-8")))
+    record["query_window"] = "2027-01-01..2027-01-31"
+    record["records"] = record["records"][:core_count]
+    for item in record["records"]:
+        item["title_core"] = True
+    record["tallies"] = module.tally(record["records"])
+    for arm, counts in record["arms"].items():
+        n = sum(arm in item["arms"] for item in record["records"])
+        counts.update(total_matching=n, fetched=n)
+    text = module.render(record)
+    return module, text, text.split(module.READING, 1)[0]
+
+
+def test_empty_future_window_does_not_inherit_the_december_finding():
+    module, text, prefix = _scoped_render(0)
+    assert "2027-01-01..2027-01-31" in prefix
+    assert "The one record in" not in prefix
+    assert "still has no human trial" not in prefix
+    assert "not a finding about the current window" in prefix
+    assert module.READING in text
+
+
+def test_two_record_future_window_has_the_same_provenance_limit():
+    _, _, prefix = _scoped_render(2)
+    assert "**Records fetched:** 2" in prefix
+    assert "The one record in" not in prefix
+    assert "still has no human trial" not in prefix
+    assert "249 records" in prefix  # explicitly attributed to the historical base
+
+
+def test_base_window_keeps_its_original_reading_without_scoped_caveat():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("acoustic_base", SCRIPT)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    record = json.loads((ROOT / "research/acoustic-sleep-fear-raw.json").read_text())
+    text = module.render(record)
+    assert record["query_window"] == module.BASE_WINDOW
+    assert module.READING in text
+    assert "The reading below was not written from this window" not in text
+
+
 if __name__ == "__main__":
     # 2026-12-05 (Dmitri): the census calls a bare pytest file dead, and it is right — the landing
     # gate runs each tests/test_*.py as a script. See tests/_minirunner.py.
