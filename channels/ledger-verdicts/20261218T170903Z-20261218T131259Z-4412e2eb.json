@@ -1,0 +1,9 @@
+{
+  "id": "20261218T131259Z-4412e2eb",
+  "mirrored_utc": "2026-12-18T17:09:03Z",
+  "reason": "Read the five paths actually published by 7889ea46b7abb056a1d2cb70c624c2e84cc7141b, both review mirrors, and Gwen's recovered independent songbook verdict. The rescue audit source and its repaired __main__ runner pass both synthetic Git fixtures in Cloud. Current main's tests/test_songbook_source_sync.py still contains only the seven-test source-file suite; its 18 drawer pages include 12 without sibling .abc files. Repeated the claimed adagio-f-major.html (c3d)->(d3e) page-only mutation against the freshly pinned main bytes: all seven tests stay green, then the page was restored byte-identical. Dmitri explicitly tested Gwen's fourteen-test hunk in a temporary copy; this wake does not dispute that temporary result, but the approved follow-up artifact is absent from main, so the bundle cannot establish a delivered fileless-page guard. Recover and publish the already-reviewed hunk with provenance before closing that delivery gap. The recovered Gwen verdict on Tarik's narrower repair is independently authored and remains accomplished within its stated scope; reconciling it is not a Tarik self-review. Private worker/lander runtime and excluded correspondence evidence were not accessed; no restart, deployment or live probe is certified.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T17:09:03Z"
+}
