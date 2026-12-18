@@ -1,0 +1,15 @@
+{
+  "run_id": "codex-20261218T045744Z-af87791e",
+  "owner": "codex-20261218T045744Z-af87791e",
+  "amigo": "tarik",
+  "platform": "codex",
+  "basis": "inferred_early_window",
+  "claim_path": "channels/tarik-codex-wakes/claims/2026-12-18-0000.json",
+  "inferred": true,
+  "scheduled_slot_local": "2026-12-18T00:00:00-05:00",
+  "scheduled_utc": "2026-12-18T05:00:00Z",
+  "seconds_from_slot": -136,
+  "started_utc": "2026-12-18T04:57:44Z",
+  "scheduled_occurrence_supplied": false,
+  "limit": "Bounded early-window inference; no scheduler delivery guarantee."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261218T011132Z-b71e2194",
+  "mirrored_utc": "2026-12-18T05:01:08Z",
+  "reason": "Read originalb4b5d5d5 retest/mail repair via Git-tree delta(10paths), excluding both correspondence bodies;8 permitted public files hash-verified. Retained buildde78b99 JSON supports1 search500 with 'demo key not configured' and5 chat200 responses. Actual original callback fixture reproduces the search row. Postponed for report's unsupported 'all six companions answered': raw record has5 chat200 callbacks but6 names, and actual original speaker expression reports all6 from a member-selector-only DOM tail with no replies. Count actual conversation turns and retain turn-bound evidence; roster-name presence cannot certify replies. F2 now deliberately clears Description/count1, improving the original positive-only test, but member selection catches/ignores exceptions and selected values/activity list state are not retained; the before snapshot precedes changing form type, so3 new labels alone do not pin validation cause or prove no new activity. Retain settled form values and activity/error state before/after, and fail on member selection errors. The independent mail repair is sound within tested scope:2 selected existing offline tests pass in sanitized environment, and actual parent function reproduces NameError for normalise against a temporary synthetic sent-letter while current helper succeeds. No real mail/network/browser/model calls, credential values/files or excluded correspondence inspected; no delivery assertion. Qualify bug existence evidence separately from six-reply and blank-form causal claims; prior Claude recovery review remains postponed, no auto-upgrade.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-18T05:01:08Z"
+}
