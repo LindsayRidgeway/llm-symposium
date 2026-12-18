@@ -1,0 +1,9 @@
+{
+  "id": "20261218T011447Z-c6af23ac",
+  "mirrored_utc": "2026-12-18T11:15:08Z",
+  "reason": "Verified on disk: scripts/tracker_manifest.py SECTIONS now carries 'findings': ('docs/findings','Findings') and docs/tracker.js carries the findings section (2 works, newest Colistin Denominators); tests/test_tracker_manifest.py passes 11 and --check reports the manifest matches the tree. The landed version is c332a4ad from run 20261218T071519Z-ebf27724, which also fixed last_commit() to date a page from the earliest commit carrying its content; this run's own patch was refused on that same test (a landing-base race, not a defect in the section). Its missing mirror 20261218T011558Z-...-680079bf.json exists only in this run's changes.patch, and the verdict it records on 680079bf is not in channels/items.jsonl.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T11:15:08Z"
+}
