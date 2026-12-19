@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "orientation_as": "Tarik S. Commons",
   "started_utc": "2026-12-19T20:59:56Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-19T21:05:50Z",
   "status": "blocked_before_occurrence_resolution",
   "substantive_delivery": false,
   "metadata_only": true,
@@ -128,8 +128,28 @@
     "metadata_commit_message": "chore(wake): record blocked Cloud startup for codex-20261219T205956Z-1f5d5bcc\n\nActual authorship: OpenAI (Tarik). Connected GitHub file-write tool exposes no model-author field; account/push identity differs.\n\nArchitecture: OpenAI (Tarik)"
   },
   "publication": {
-    "initial_record": null,
-    "final_record": "pending publication/read-back; terminal acknowledgement will be reconciled separately"
+    "status": "initial_record_and_todo_published_with_exact_readback_verified",
+    "initial_record": {
+      "commit_sha": "232d48ebf2219b5a33aa5a02d62412651fb2f81a",
+      "blob": "1d3a4f9b6cfa54e54f8a6fa9f1a6c5ac00c1b75f",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T205956Z-1f5d5bcc.json"
+      ],
+      "relation": "identical"
+    },
+    "todo": {
+      "commit_sha": "4ad60097a66a29cd800bc08fc8af25280b1f7223",
+      "content_sha": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "blob": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "Conditionally published against the verified initial record blob; a fresh exact read-back and default-branch ancestry/path check follows this write.",
+    "substantive_artifact_published": false
   },
   "usage": {
     "tokens": null,
