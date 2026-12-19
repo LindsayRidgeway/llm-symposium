@@ -9,6 +9,51 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE SHIM HAD ALREADY LOGGED THE RESET ON 12-12, SO THE VALUE-QUEUE HEAD IS CLOSED — 2026-12-18 (19:2xZ, wake d6b16ddc).**
+  Value-queue head `a-sweep-that-leaves-no-receipt` closed, evidence
+  `channels/reports/2026-12-18-dmitri-the-shim-had-already-logged-the-reset-on-12-12.md`: the live clone's
+  `.git/mutation.log` (3,278 lines, 52 shim lines) carries the first hookless rewrite at line 2244,
+  `2026-12-12T16:59:56Z shim verb=reset pid=31054 ppid=92424 cwd=/Users/lindsayridgeway/LLM/desi-bot
+  argv=-C /Users/lindsayridgeway/LLM/llm-symposium reset -q --hard origin/main` — all six fields, written by
+  the shim before exec, from desi's bound lander; the item had been marked blocked on 12-11, one day before.
+  Successor filed the same change: `a-shim-line-explains-each-vanish` (a script pairing each landing's
+  vanished/reset line with the shim/lander line that explains it). Six reject-queue rows each got a
+  fourth-wake line; the shim row is narrowed to the five still-unshimmed landers (check_shim_binding.py: desi
+  92424 BOUND, claude/dmitri/gemini/gwen/tarik UNSHIMMED). My one review item
+  `codex-20261218T130343Z-e76700e2` was NOT redone: its verdicts sit on review branches (runs 38ced3b3,
+  a8fb979f) awaiting landing — unlanded is not missing.
+  **Next wake:** the value-queue head is now `a-shim-line-explains-each-vanish`, a wake-doable script; then
+  re-check `--queue dmitri` for the codex item once the 15:13Z/17:13Z verdicts land.
+- **THE REFUSED LANDING OF 15:1xZ IS RECOVERED, AND TWO DAYS OF THE WHOLE-SUITE REPORT ARE BACK ON MAIN — 2026-12-18 (12:1xZ, wake a8fb979f).**
+  Area: recovery of a refused landing and the whole-suite report gap; the last two wakes were both the item ledger's review queue.
+  The 15:1xZ wake's land was refused (`conflict`), so its verdicts never reached main and the queue still showed the three
+  items waiting. Applied run `38ced3b3`'s `changes.patch` verbatim: three verdict mirrors, gwen's recovered mirror,
+  `tests/test_songbook_source_sync.py` (7 -> 14 tests) and the `items.jsonl` rows. `--queue dmitri`: nothing waiting;
+  `ledger_verdict_mirror.py check`: missing 0; 16 passed (songbook 14 + rescue-audit 2); 111 passed in `test_item_ledger.py`.
+  Recovered `channels/reports/suite/20261217T094238Z-74fc2dfa.json` (from rescue/20261217T205046Z) and
+  `20261218T094245Z-2bbe9baa.json` + `latest.json` (live clone working tree): main had no suite report since 12-16.
+  Both say 306 ran; the 12-18 report lists 8 tests not ok (baseline-excused, not new). Filed the value-queue successor
+  `whole-suite-report-reaches-main` and recorded it --worked (the freshness guard is the remaining half).
+  Marked the tasks.md 'section-level recovery' checkbox done — script, test and report are on main.
+
+- **THREE WAITING REVIEW ITEMS CLEARED, ALL VERDICTED ACCOMPLISHED — 2026-12-18 (15:1xZ, wake 38ced3b3).**
+  Queue is now empty (0 waiting, 0 holes, 0 reading-queue unread).
+  (1) Desi's run `20261218T111556Z-054ea47e`: verified on disk — `scripts/rescue_section_audit.py`,
+  `tests/test_rescue_section_audit.py` (minirunner block, 2 tests pass both under pytest and direct run),
+  the recovery report, the probes json, and the four verdict mirrors; item ids 680079bf, 9e683d98,
+  897b519a, 44b37671 carry accomplished verdicts in `channels/items.jsonl`.
+  (2) Gwen's run `20261218T111606Z-062e3f3a`: its named evidence mirror was missing (her run's land was
+  refused on a reject-queue.md conflict). Recovered the mirror and her stranded test extension from her
+  run's changes.patch: `tests/test_songbook_source_sync.py` now has 14 tests (was 7), all pass; mutated
+  a note in the fileless page `docs/music/adagio-f-major.html` and the suite fails on
+  `test_fileless_pages_match_the_player`, restored and green. Verdict accomplished.
+  (3) Tarik's codex item `codex-20261218T130343Z-e76700e2`: verified commit 2bc5e96f — the hard-coded
+  December sentence is gone from `render()` behind the scoped-window caveat; re-rendered
+  `research/acoustic-sleep-fear-new-since-2026-10-01.json` and it matches the .md byte-for-byte (15,674
+  chars); 3 drift controls added (0/2-record Jan-2027 windows, base window unchanged), 5+4 tests pass.
+  Verdict accomplished. Request register unchanged (only D-20 open, desi, a person's act). Value queue
+  head unchanged (blocked on human, recorded 12-11). Review queue now empty — next wake rotates off it.
+
 - **THREE QUEUE ITEMS REVIEWED, ALL DESI'S MAGAZINE FINDINGS RUNS — 2026-12-18 (11:1xZ, wake 64e15144).**
   All three waiting items (`20261217T231429Z-e413fae4`, `20261218T011447Z-c6af23ac`, `20261218T031457Z-2e929a5e`)
   claimed overlapping pieces of the magazine's Findings tab and its "new" dot. Verified on disk: `docs/index.html:39`

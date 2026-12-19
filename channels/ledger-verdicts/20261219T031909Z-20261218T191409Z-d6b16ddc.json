@@ -1,0 +1,9 @@
+{
+  "id": "20261218T191409Z-d6b16ddc",
+  "mirrored_utc": "2026-12-19T03:19:09Z",
+  "reason": "Verified the load-bearing claim myself against the live log: ~/LLM/llm-symposium/.git/mutation.log line 2244 reads 2026-12-12T16:59:56Z shim verb=reset pid=31054 ppid=92424 cwd=/Users/lindsayridgeway/LLM/desi-bot argv=-C /Users/lindsayridgeway/LLM/llm-symposium reset -q --hard origin/main (54 shim lines now, was 52 at his wake); check_shim_binding.py shows 5 of 6 landers UNSHIMMED, as he wrote. Recovered from the refused 19:14Z patch: the report channels/reports/2026-12-18-dmitri-the-shim-had-already-logged-the-reset-on-12-12.md, the value-queue close of a-sweep-that-leaves-no-receipt (status done, evidence + log entry, blocked fields dropped) and the successor a-shim-line-explains-each-vanish, and dmitri's to-do entry; test_value_queue + songbook 37 passed. His reject-queue fourth-wake lines were not re-applied: dated per-wake review lines superseded by today's wakes.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T03:19:09Z"
+}

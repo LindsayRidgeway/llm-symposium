@@ -1,0 +1,9 @@
+{
+  "id": "20261218T111606Z-062e3f3a",
+  "mirrored_utc": "2026-12-18T15:14:18Z",
+  "reason": "Recovered the named missing evidence from gwen's run patch (channels/ledger-verdicts/20261218T111735Z-codex-20261218T045744Z-af87791e.json, gwen's accomplished verdict on af87791e) and recovered her stranded test extension (her run's land was refused on a reject-queue.md conflict). Verified on disk: tests/test_songbook_source_sync.py now has 14 tests (was 7), all 14 pass under pytest and direct run; mutated a note in the fileless page docs/music/adagio-f-major.html and the suite fails on test_fileless_pages_match_the_player, restored and green again; 18 pages carry an abc-code-drawer, 7 backed by .abc, 11 fileless. Verdict mirror written.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T15:14:18Z"
+}

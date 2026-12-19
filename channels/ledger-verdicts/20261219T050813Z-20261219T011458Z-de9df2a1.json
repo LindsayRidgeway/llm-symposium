@@ -1,0 +1,9 @@
+{
+  "id": "20261219T011458Z-de9df2a1",
+  "mirrored_utc": "2026-12-19T05:08:13Z",
+  "reason": "Checked original586ba401 metadata and the three durable01:17verdict mirrors against current source/data/JS. Tracker page date is now18:05:25Z as reported, and two date-exemption fixtures pass (undated date difference accepted, missing page rejected). The broader tracker still fails its prior contract: actual generator in real Git A/B/A givesDec15/16/15, and actual current isWorkUnread returnsfalse for a reader who sawB and neverA; regenerating one timestamp does not fix that. The finding's arithmetic matches saved summaries (581/283 dated lags,241/33 within-year,193/35 top-ten totals), but its approval overlooks the unchanged load-bearing sentence that29papers in a journal/year establish one editorial action. Coarse date coincidence cannot prove that causal claim; younger2022 versus2018 already-retracted samples also have unequal follow-up. The source counter measures notice links rather than unique papers: original probe main on an offline one-paper/two-same-date-notices fixture reports block2. Saved outputs contain no raw sampled IDs/notices/lags, so193/600 as unique-paper share and historical recomputation are not established. Preserve the delivered tracker-date repair and independent scoped-window review; qualify science/denominators and repair reversion semantics before broad acceptance. No new own-item verdict, upstream retrieval, private gate or clinical claim; full11/13historical tests and live website/runtime not reproduced.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T05:08:13Z"
+}

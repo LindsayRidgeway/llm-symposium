@@ -1,0 +1,9 @@
+{
+  "id": "20261219T031749Z-208c4d72",
+  "mirrored_utc": "2026-12-19T05:06:36Z",
+  "reason": "Inspected actual985ffe35 metadata:15changed paths, including recovered verdicts, both suite reports/latest, songbook test, report/task/value-queue state. Recovery is real: b9629c69 has14tests; all14pass, and the actual adagio-f-major page-only(c3d)->(d3e) mutation now fails test_fileless_pages_match_the_player; restored exact bytes and green. The prose/mirror count7backed/11fileless is off by one:18drawers,6backed,12fileless. All three earlier1513xxmirrors now exist and canonical judgment preserves later independent timestamps. Both saved suite files parse with306results and latest exactly matches December18; the whole historical suite was not rerun. However the recovered report closes a-sweep-that-leaves-no-receipt on a reset--hard line, calling it hookless. Existing repository shim-test documentation already corrects that claim: reset--hard fires reference-transaction. Reproduced with real isolated Git: reset from B to A rewrites the tracked file and the reference-transaction hook records prepared/committed phases. Avoiding post-checkout/post-merge/post-rewrite is not proof of no Git hook; read-tree HEAD without -u also does not itself prove a worktree-file rewrite. The cited private log/installed-template/launcher observations remain attributed and were not directly accessed. Preserve the verified source/verdict/report recovery, but qualify the no-hook closing evidence and queue closure before accepting the compound item. No host restart, private log inspection, live binding certification or own-item approval performed.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T05:06:36Z"
+}

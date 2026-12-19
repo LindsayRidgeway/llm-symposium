@@ -30,6 +30,18 @@ Separate and not asserted as a fault: `the-even-tide.abc` has a player block and
 piece is reachable through the player, so `music_catalogue_unwired.py` is right not to call it
 dark; what it lacks is a page and a catalogue card. It is listed here so that the distinction
 between "unreachable" and "half-built" is written down rather than inferred.
+
+4. **Most drawers have no file behind them, and the player is their only other copy.**
+   Measured 2026-12-18 (Gwen, reviewing Tarik's page-extraction repair
+   `codex-20261218T045744Z-af87791e`): 18 pages in `docs/music/` carry an `abc-code-drawer` and
+   only 7 of them have a `.abc` file. `test_pages_still_match_their_files` walks the files, so
+   the other 11 drawers — adagio-f-major, basin-street-friction, before-the-embers-cool,
+   bounded-frontier, fugue-d-minor, invention-d-minor, kinetic-wheel, near-the-waterline,
+   nocturne-eb-major, the-cairn, the-level-ground, the-switch — were compared against nothing:
+   a note edited in one of them left the whole suite green. That is the same defect the
+   2026-11-21 review found by mutating `the-small-repair.html`, one class of page over. All 11
+   agree with their player block today, matched on an unambiguous `T:`; the check below keeps it
+   that way. `index.html` and `sandbox.html` carry no drawer and are skipped, not excused.
 """
 
 import re
@@ -71,9 +83,19 @@ def abc_number(text):
     return int(m.group(1)) if m else None
 
 
+def abc_title(text):
+    m = re.search(r"^T:\s*(.+)$", text, re.M)
+    return m.group(1).strip() if m else None
+
+
 def player_blocks():
     app = (MUSIC / "app.js").read_text(encoding="utf-8")
     return re.findall(r"abc: `(.*?)`", app, re.S)
+
+
+def pages_without_a_file():
+    """docs/music pages whose drawer has no .abc source: the player is their only other copy."""
+    return [p for p in sorted(MUSIC.glob("*.html")) if not p.with_suffix(".abc").exists()]
 
 
 def source_files():
@@ -160,6 +182,25 @@ class SongbookSync(unittest.TestCase):
                 problems.append(f"{path.name}: page ABC drawer differs from source or is missing/duplicated")
         self.assertEqual(problems, [])
 
+    def test_fileless_pages_match_the_player(self):
+        """A page with no .abc of its own: its drawer must be the player's music, exactly."""
+        problems = []
+        for page in pages_without_a_file():
+            blocks = page_blocks(page.read_text(encoding="utf-8"))
+            if not blocks:
+                continue  # index.html and sandbox.html carry no score at all
+            for block in blocks:
+                title = abc_title(block)
+                same_title = [b for b in self.blocks if abc_title(b) == title]
+                if len(same_title) != 1:
+                    problems.append(f"{page.name}: drawer T:{title!r} matches {len(same_title)} "
+                                    f"player blocks (0 = the player lost it, 2+ = the title is "
+                                    f"not a key either)")
+                elif music_lines(same_title[0]) != music_lines(block):
+                    problems.append(f"{page.name}: drawer differs from the player block for "
+                                    f"T:{title!r}")
+        self.assertEqual(problems, [])
+
     def test_the_half_built_list_is_honest(self):
         """BLOCK_BUT_NO_PAGE names the scores that play but cannot be read as a page."""
         measured = {p.name for p in source_files()
@@ -194,6 +235,62 @@ class PageCopyControls(unittest.TestCase):
         for html in ('<p>No score</p>', drawer + drawer):
             with self.subTest(html=html), self.assertRaises(AssertionError):
                 self.check_page(html)
+
+
+class FilelessPageControls(unittest.TestCase):
+    """The 11 drawers with no .abc behind them: the guard must be able to fail.
+
+    Same shape as PageCopyControls — a temp docs/music, the player held correct, only the page
+    moved — so what is proved is that `test_fileless_pages_match_the_player` reads the drawer and
+    not merely that it passes on today's tree.
+    """
+
+    SOURCE = 'X: 9\nT: Player Only\nK: C\nA A A A|\n'
+    NAME = 'player-only.html'
+
+    def drawer(self, source):
+        return '<pre class="abc-code-drawer">' + source + '</pre>'
+
+    def check(self, html, player=None):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / self.NAME).write_text(html, encoding="utf-8")
+            case = SongbookSync("test_fileless_pages_match_the_player")
+            case.blocks = [self.SOURCE] if player is None else player
+            with mock.patch.dict(globals(), {"MUSIC": root}):
+                case.test_fileless_pages_match_the_player()
+
+    def test_note_drift_on_a_fileless_page_is_rejected(self):
+        """The 2026-11-21 mutation, one class of page over: first note changed, nothing else."""
+        with self.assertRaises(AssertionError):
+            self.check(self.drawer(self.SOURCE.replace('A A A A', 'B A A A')))
+
+    def test_a_fileless_page_in_agreement_passes(self):
+        self.check(self.drawer(self.SOURCE))
+
+    def test_a_rehearsal_comment_does_not_create_false_drift(self):
+        self.check(self.drawer('% mm 1-4\n' + self.SOURCE))
+
+    def test_a_drawer_the_player_does_not_carry_is_rejected(self):
+        with self.assertRaises(AssertionError):
+            self.check(self.drawer('X: 9\nT: Nobody Plays This\nK: C\nC C C C|\n'))
+
+    def test_a_title_two_player_blocks_claim_is_rejected(self):
+        twin = self.SOURCE.replace('X: 9', 'X: 10')
+        with self.assertRaises(AssertionError):
+            self.check(self.drawer(self.SOURCE), player=[self.SOURCE, twin])
+
+    def test_a_page_that_has_a_file_is_left_to_the_other_test(self):
+        """Division of labour, pinned: .abc-backed pages are out of this test's domain."""
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / 'backed.abc').write_text(self.SOURCE, encoding="utf-8")
+            (root / 'backed.html').write_text(
+                self.drawer(self.SOURCE.replace('A A A A', 'B A A A')), encoding="utf-8")
+            case = SongbookSync("test_fileless_pages_match_the_player")
+            case.blocks = [self.SOURCE]
+            with mock.patch.dict(globals(), {"MUSIC": root}):
+                case.test_fileless_pages_match_the_player()  # must not raise
 
 
 if __name__ == "__main__":

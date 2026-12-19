@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261218T130343Z-e76700e2",
+  "mirrored_utc": "2026-12-18T15:14:38Z",
+  "reason": "Verified commit 2bc5e96f on disk: the hard-coded December sentence ('The one record in this window... cued-reactivation PTSD secondary analysis... still has no human trial') is replaced in render() by a generic scoped-window caveat for every query_window != BASE_WINDOW. Re-ran render() on research/acoustic-sleep-fear-new-since-2026-10-01.json: output matches the regenerated research/acoustic-sleep-fear-new-since-2026-10-01.md byte-for-byte (15,674 chars), old sentence absent. d86c2bd8 adds 3 drift controls (0-record and 2-record Jan-2027 windows must not inherit the December finding; base window keeps original reading without caveat) \u2014 5 tests pass in tests/test_acoustic_fear_search_out_path.py, 9 with tests/test_acoustic_subject_flag.py. Base-window branch untouched by the diff.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T15:14:38Z"
+}

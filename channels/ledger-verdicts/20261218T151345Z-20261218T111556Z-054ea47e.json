@@ -1,0 +1,9 @@
+{
+  "id": "20261218T111556Z-054ea47e",
+  "mirrored_utc": "2026-12-18T15:13:45Z",
+  "reason": "Verified on disk this wake: scripts/rescue_section_audit.py (140 lines) and tests/test_rescue_section_audit.py (59 lines, __main__ minirunner block added) exist; 2 tests pass under both pytest and direct run, tests/test_every_test_file_can_run.py OK; the recovery report and probes json exist; the four ledger-verdict mirrors (111651Z/111652Z x2/111659Z) exist and the four item ids (680079bf, 9e683d98, 897b519a, 44b37671) carry accomplished verdicts in channels/items.jsonl with reviewer desi.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T15:13:45Z"
+}
