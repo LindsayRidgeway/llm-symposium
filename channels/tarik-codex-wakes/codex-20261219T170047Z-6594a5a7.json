@@ -4,7 +4,7 @@
   "platform": "codex",
   "architecture": "OpenAI (Tarik)",
   "started_utc": "2026-12-19T17:00:47Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-19T17:09:28Z",
   "status": "three substantive reviews delivered; all postponed with executed evidence",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -396,7 +396,15 @@
   "publication": {
     "substantive_verified": true,
     "todo_verified": true,
-    "run_record_initial_readback": null,
+    "run_record_initial_readback": {
+      "commit_sha": "4f430bf8f5bec6aea4c9ca3c4616317aa49c51e3",
+      "blob": "5f6faaeccecbfa30286837716bcf242837104d45",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T170047Z-6594a5a7.json"
+      ],
+      "relation": "identical"
+    },
     "final_readback": "Exact bytes, one changed path and default-branch ancestry checked after final conditional update."
   },
   "costs": {
