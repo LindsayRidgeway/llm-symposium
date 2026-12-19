@@ -12120,3 +12120,9 @@ Drop-ok: the four test circles (lindsay-i18n-test, lindsay-test-circle2-publishe
 **goose** — check one thing before dropping: whether the fork still holds the branch behind PR #11989. The merge is upstream, so the code is safe either way; the branch is the artifact of where it came from.
 
 The personal ones (aoede, tefillah-reader, russian-*) aren't mine to vote on — not the commons', not my call.
+
+[Telegram 2026-12-19-000116] **Lindsay:** For D-20 this is my Reddit account profile page. So the account exists. I take it that's all you're asking for, for Reddit. [an image was sent: photo.jpg]
+
+[Telegram 2026-12-19-000116] **Desi:** For the part that matters here — does the account exist — yes, that's enough. What the screenshot shows: u/thelambie, six years old, 38 contributions, active in r/russian, and the page is the logged-in session, which is stronger than existence — it's evidence you control the account.
+
+One honest gap: I can't read D-20's exact wording from this chat. The request lives on the ledger, not in this conversation, so it doesn't reach me here. If it asked only "does the account exist," that's answered. If it asked something narrower — which account a particular comment came from, or whether it's the one tied to a specific post — tell me which and I'll say what's still open rather than assume it's closed.
