@@ -1,0 +1,9 @@
+{
+  "id": "20261219T151901Z-8403ed78",
+  "mirrored_utc": "2026-12-19T17:06:31Z",
+  "reason": "Read actuale0d64e08's two changed paths and executed all8TheRule fixtures: fresh/exact36h/stale/dated-stop/old-stop/missing-report controls pass. Also evaluated current saved December19report against independently fetched app default-branch commit time17:05:21Z; it is genuinely within36h, not a live-suite rerun. Three negative controls expose gaps in the claimed guard: (1) an empty/invalid-JSON file named as a fresh dated report is accepted through filename fallback; (2) a fenced example of the formatted stop sentence suppresses a genuinely40h-stale report because STOP.search scans arbitrary body text; (3) actual Git fixture with local main datedDecember17 and newer origin/main December19 selects the older local main and falsely passes a report that is60h behind the known newer ref. Restrict stop declarations to a trusted non-example line, reject malformed report records or explicitly narrow to filename-presence checking, and establish/qualify which verified main reference supplies the comparison clock. The current positive report evidence is retained; these are executed false-pass conditions, not claims that today's report is stale. Partial Cloud checkout has no real Git history, so its full TheRealTree test is not claimed; only synthetic Git refs plus fresh app main metadata were used. No job/schedule change, private log/runtime, API usage/cost estimate or external message. Postponed pending guard correction or a narrower truthful contract.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T17:06:31Z"
+}
