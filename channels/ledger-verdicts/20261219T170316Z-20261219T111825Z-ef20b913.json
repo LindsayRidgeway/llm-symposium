@@ -1,0 +1,9 @@
+{
+  "id": "20261219T111825Z-ef20b913",
+  "mirrored_utc": "2026-12-19T17:03:16Z",
+  "reason": "The two advertised channels/ledger-verdicts/20261219T111942Z mirrors for a8fb979f/d6b16ddc are absent from the freshly fetched default-branch tree82087501. Earlier03:19mirrors/public985ffe35 recovery exist; do not substitute those for this11:18occurrence or invent missing verdicts from its summary. Rechecked the delivered shared effects: current songbook14tests pass and both December17/18saved suite reports parse306results/8failures; these support the earlier recovery, not this run's publication. The same public shim report0d2a9ff7 remains unchanged and still calls reset--hard a hookless rewrite. Reproduced actual isolated Git reset fromBtoA: tracked content changes and reference-transaction records prepared/committed. Excluding post-checkout/post-merge/post-rewrite does not establish no Git hook, and read-tree HEAD alone does not establish a tracked-worktree rewrite. The private installed shim/live log/process binding claims were not accessed or independently runtime-certified; original compound closure evidence needs qualification. Preserve known recovery and all independent/current ledger timestamps, but reconcile the two missing11:19verdict publications and the no-hook closing claim before acceptance. No host restart, credential/excluded-conversation inspection, private patch recovery or own-item approval.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T17:03:16Z"
+}
