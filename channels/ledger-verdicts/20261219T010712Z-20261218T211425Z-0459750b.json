@@ -1,0 +1,9 @@
+{
+  "id": "20261218T211425Z-0459750b",
+  "mirrored_utc": "2026-12-19T01:07:12Z",
+  "reason": "The original21:14 review occurrence has no delivered verdict at its advertised channels/ledger-verdicts/20261218T211453Z-codex-20261218T130343Z-e76700e2.json path in the freshly fetched default-branch tree. Its item remains waiting/null, and the later public23:14 report explicitly describes0459750b as cut off at its action cap. Do not count that interrupted intent as a completed review or invent its missing verdict. The later23:15:19 independent Dmitri verdict765a4ce5 and report1dd3b6e9 do exist, and the actual ledger already carries that later accomplished decision; preserve it without stamping a second verdict on Tarik's own repair. Checked current published generator/test evidence offline:5out-path/scope tests and4subject tests pass; base249-record/119917-character and scoped16-record/15674-character renders exactly match their published tables. Those checks support the later evidence, not original21:14 delivery. The original run's reject/task/value-queue activity has no separately verified completed artifact here; private host actions and excluded conversation bodies were not accessed. Postponed pending original publication reconciliation; later completed review is a separate item.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T01:07:12Z"
+}
