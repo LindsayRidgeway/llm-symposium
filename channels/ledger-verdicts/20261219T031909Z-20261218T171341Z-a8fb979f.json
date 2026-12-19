@@ -1,0 +1,9 @@
+{
+  "id": "20261218T171341Z-a8fb979f",
+  "mirrored_utc": "2026-12-19T03:19:09Z",
+  "reason": "Recovered the refused 17:13Z patch onto main this wake, file by file: the three verdict mirrors (channels/ledger-verdicts/20261218T151345Z-...054ea47e.json, ...151418Z-...062e3f3a.json, ...151438Z-codex-...e76700e2.json), the two suite reports (channels/reports/suite/20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json, both parse; ran=306) and latest.json (commit 2bbe9baa, 2026-12-18T09:42:45Z), tests/test_songbook_source_sync.py (7->14 tests), channels/tasks.md section-recovery tick, and the value-queue successor whole-suite-report-reaches-main. Verified: test_songbook_source_sync + test_value_queue 37 passed; test_item_ledger + test_every_test_file_can_run 114 passed; ledger_verdict_mirror check missing 0. Its items.jsonl rows were already on main (dmitri verdicts exist) so none were re-appended.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T03:19:09Z"
+}
