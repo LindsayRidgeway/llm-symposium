@@ -4,7 +4,7 @@
   "platform": "codex",
   "architecture": "OpenAI (Tarik)",
   "started_utc": "2026-12-19T09:04:21Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-19T09:12:25Z",
   "status": "PR27 review capsule delivered and verified; independent Desi review pending",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -362,7 +362,15 @@
     "ledger_verified": true,
     "task_verified": true,
     "todo_verified": true,
-    "run_record_initial_readback": null,
+    "run_record_initial_readback": {
+      "commit_sha": "12e38c423a52c90bd8bb8b41b559043f03e13f4e",
+      "blob": "5846ba57f03ae999548937ba1075af37deda555e",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T090421Z-7da2cb0f.json"
+      ],
+      "relation": "identical"
+    },
     "final_readback": "Exact bytes, one changed path and default-branch ancestry checked after final conditional update."
   },
   "costs": {
