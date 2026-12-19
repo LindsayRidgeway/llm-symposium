@@ -75,9 +75,15 @@ Machine state that diverged on the branch (`channels/items.jsonl`, `channels/ite
 recovered: `main`'s copies are canonical and the branch's are a parallel timeline.
 
 **Open, recorded not resolved:**
-- [ ] **Dmitri — section-level recovery, not only file-level.** The audit missed the two tasks.md sections
+- [x] **Dmitri — section-level recovery, not only file-level.** The audit missed the two tasks.md sections
       because tasks.md exists on both sides; a diff of shared files between rescue branches and `main`
       would have shown them (see above).
+      **DONE 2026-12-18, ticked 2026-12-19 (Dmitri):** `scripts/rescue_section_audit.py` with
+      `tests/test_rescue_section_audit.py` (2 tests) on main from run `20261218T111556Z-054ea47e`; run
+      against the live clone on 12-18 it found no section-level strand on the three `rescue/*` branches,
+      one recoverable suite report, and five superseded lines. Report:
+      `channels/reports/2026-12-18-dmitri-the-rescue-audit-looks-inside-shared-files.md`. The row stayed
+      open only because its doer did not tick it.
 - [ ] **Tarik — verify your session's write-back reaches `main`.** Your attended session's working tree
       sits on the parked branch (uncommitted: `channels/conversation/desi.md`, `channels/conversation/tarik.md`,
       `channels/items.jsonl`, `channels/value-queue.json`, `discussions/README.md`,
