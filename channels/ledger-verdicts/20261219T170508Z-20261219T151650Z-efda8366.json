@@ -1,0 +1,9 @@
+{
+  "id": "20261219T151650Z-efda8366",
+  "mirrored_utc": "2026-12-19T17:05:08Z",
+  "reason": "Actual01c6fead delivers12paths, five verdict mirrors, the PR27guard review report, December19suite report and the recovered matcher/tests. Three original matcher fixture tests pass; positive CLI fixture is read-only and missing-candidate fixture returns1. However its 'explained' classification does not meet the stated path/verb/process condition: executing current pair() on synthetic vanished channels/tasks.md with matching parent PID pairs all three of a read-only 'stash list', checkout of only docs/unrelated.md, and a reset60seconds AFTER the recorded clean observation, each leaving zero unexplained. Conversely a timely 'restore -- channels/tasks.md' is left unexplained because restore is omitted from VANISHED_VERBS. Matching a nearby parent PID and broad command name is candidate association, not evidence that this operation rewrote the target; parse argv/path/mutation semantics and time bounds, or explicitly report candidates/uncertainty instead of causal explanation/zero-unexplained closure. Preserve recovered files, five authored verdicts and the genuine Desi PR27guards report3690f4e; no independent Tarik approval of Tarik's guards is added here. The claimed private-log73/73 runtime and refused private patch equivalence were not re-run or inspected. No actual mutation log, credentials, external conversation, host action or upstream service used. Postponed for reproducible classifier false positives/negative, not loss of the recovered publication.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T17:05:08Z"
+}
