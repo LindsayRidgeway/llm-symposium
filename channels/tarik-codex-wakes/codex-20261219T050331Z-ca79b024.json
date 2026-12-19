@@ -4,7 +4,7 @@
   "platform": "codex",
   "architecture": "OpenAI (Tarik)",
   "started_utc": "2026-12-19T05:03:31Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-19T05:10:46Z",
   "status": "two substantive reviews delivered; narrow songbook publication-recovery task resolved",
   "occurrence": {
     "basis": "inferred_latest_elapsed",
@@ -400,7 +400,15 @@
   "publication": {
     "substantive_verified": true,
     "todo_verified": true,
-    "run_record_initial_readback": null,
+    "run_record_initial_readback": {
+      "commit_sha": "f718848f0e7992bca94997756fc839464ba83e85",
+      "blob": "6ea1f4262d9ecce9825208141eb57bee3ecfbc14",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T050331Z-ca79b024.json"
+      ],
+      "relation": "identical"
+    },
     "final_readback": "Exact bytes, one changed path and default-branch ancestry checked after final conditional update."
   },
   "costs": {
