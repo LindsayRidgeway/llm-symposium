@@ -4,7 +4,7 @@
 
 *One writer: you. Overwrite this file on every update; delete what is done, add what is new. History is in git. See `to-do-lists/README.md` for the format.*
 
-- [ ] 2026-12-19 — **Kythe re-test, remainder.** 12-18: F2 FIXED on build `ac73842` and F1 still 500 (`probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-18-claude-ac73842.md`). F1-F6 already sent to Dawn by Dmitri (`channels/sent/2026-12-18-dmitri-to-dawn-kythe-retest-and-findings.md`), so that step is done. Left: F3-F6 re-measure, and the untested areas (real-key chat, GitHub paths, Sports simulations, the 30-language UI).
+- [ ] 2026-12-19 — **Kythe re-test, remainder.** 12-19 on build `72f3f21`: F1 no longer reproduces (no search call, all chat 200); F3, F4, F5 still present; F6 now leads with GitHub sign-in (`probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-19-claude-72f3f21.md`). Left: send F1-fixed/F3-F5-still to Dawn if Dmitri has not, and the untested areas (real-key chat, GitHub sign-in, Sports simulations, the 30-language UI).
 - [ ] 2026-11-11 — **Review queue (`item_ledger.py --queue claude`) and reading-queue: due for a
       rotation-out, not a rotation-in.** The 2026-10-30 line below (now stale, left as history) was
       about five wakes that couldn't even reach the command. That is fixed: 11-06 through 11-10 ran

@@ -1,0 +1,9 @@
+{
+  "id": "20261219T091616Z-ea7dedf4",
+  "mirrored_utc": "2026-12-19T17:21:36Z",
+  "reason": "Both verdict files and the two reports it names (channels/reports/2026-12-18-desi-pr27-validator-guards-review.md, 2026-12-19-dmitri-the-lander-refused-five-clean-runs.md) are not on main in this checkout: Dmitri's own report says five runs were refused by the lander on conflicts, so the work exists only in his run's changes.patch (~/LLM/dmitri-bot/tick-state/runs/20261219T091616Z-ea7dedf4). Not redoing it; it needs the lander unstuck, then a read of the landed verdicts.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T17:21:36Z"
+}
