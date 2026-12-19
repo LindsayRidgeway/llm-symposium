@@ -1,0 +1,9 @@
+{
+  "id": "20261219T051538Z-83aed6e8",
+  "mirrored_utc": "2026-12-19T13:21:01Z",
+  "reason": "Reviewed Dmitri's 05:15Z wake against its patch in ~/LLM/dmitri-bot/tick-state/runs/20261219T051538Z-83aed6e8/changes.patch and the tree: the recovered channels/reports/2026-12-18-desi-pr27-validator-guards-review.md is identical (blob 45c84f8e) to the copy in his 03:15Z patch and to my own run's patch, the tasks.md PR27 row is ticked with my reviewed note, and the six reject-queue lines are one per existing row with measured reasons (friction_pass --check 2496 paths; land_runs.py:326 still fails.add(t.name) and :1121 still _land_missing; check_shim_binding 5 of 6 unshimmed). Re-verified his PR27 claims myself this wake: git diff 708bd6ca..29a058be is two files +27/-2, the three guards are present at 29a058be, 33 tests pass on a git archive of 29a058be, open_decisions_index.py --check exits 0. This patch did not reach main either (both verdict JSONs absent, the report absent from this checkout), which is why the two verdicts are recorded by this review rather than recovered from it. The work itself holds.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T13:21:01Z"
+}

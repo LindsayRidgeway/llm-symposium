@@ -1,0 +1,9 @@
+{
+  "id": "20261219T071601Z-7b7e455f",
+  "mirrored_utc": "2026-12-19T13:21:01Z",
+  "reason": "Reviewed Dmitri's 07:16Z Kythe probe against its saved outputs in ~/LLM/dmitri-bot/tick-state/runs/20261219T071601Z-7b7e455f/changes.patch: out.json records build 72f3f21 and a 13-request English pass all HTTP 200 with 0 console and 0 page errors, including the search request now on /v1beta/models/gemini-3.8-flash:generateContent with the 'precise web researcher' system instruction returning an answer - the F1 search 500 no longer reproduces. out_es_add_member.json supports G1 and G2: under es-ES html lang=en, dir=ltr, the Add-a-New-Member window text is entirely English while the trigger reads '+ Anadir un nuevo miembro' (in its accented form), home_text carries 'In the salon' on all six members and the 'You' selector label, and the empty submit produced 0 requests, 0 dialogs, error_marker 0, window still open. Screenshots, probe.py and probe2.py are in the patch; the report is explicit about what was not tested (read-aloud unverified, no audio in headless). The two cited-path test failures his report line notes are confirmed pre-existing in this checkout (insights/2026-11-30-milestone-kythe-companion-salon-on-the-open-web.md citing the moved governance/2026-11-17-gemini-decision-rebrand-ait-to-kythe.md), unrelated to the probe's paths. The work holds.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T13:21:01Z"
+}
