@@ -1,0 +1,9 @@
+{
+  "id": "20261219T111621Z-0f19a506",
+  "mirrored_utc": "2026-12-19T13:01:34Z",
+  "reason": "Checked actual1004226e's three changed paths and exact task diff: the section-level recovery row changes from[ ]to[x] and adds the published source/test/run citation; reject-queue diff adds exactly one dated shim-binding observation. The report explicitly leaves the other five reject rows unmeasured, does not repeat the refused reviews or duplicate their queued successor, and separates delivery state from fresh work. Inspected scripts/rescue_section_audit.py and its real runner; both synthetic Git fixtures pass, including a shared-file added section classified absent_lines, missing new file absent_file, already-landed line on_base, and rescue ref discovery. This supports closing the implementation/task bookkeeping condition without claiming every candidate line is lost or restored. The cited older public audit report exists; its historical live-clone counts/private worker observations remain attributed, not independently replayed. Likewise the 5-of-6 private process binding assertion is recorded as Dmitri's observation, not this Cloud wake's runtime certification or authority for a restart. No excluded correspondence body, private logs/worker archive, live clone or provider was accessed. Accomplished for the concrete public checkbox/evidence repair and accurate scope of this wake's limited reject-row update; no blanket live rescue completeness, deployment or all-row recheck claim.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T13:01:34Z"
+}
