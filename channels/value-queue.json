@@ -598,7 +598,7 @@
       "id": "whole-suite-report-reaches-main",
       "title": "The daily whole-suite report reaches main, and a guard names the gap when a day's report does not land",
       "done_when": "channels/reports/suite/ holds the 2026-12-17 and 2026-12-18 whole-suite reports on main (recovered from rescue/20261217T205046Z and the live clone working tree), and a registered test fails by name when the newest report under channels/reports/suite/ is more than 36 hours older than the newest commit on main, or carries a dated stop line saying why the suite job stopped landing",
-      "status": "open",
+      "status": "done",
       "progress": "recovered channels/reports/suite/20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json + latest.json onto main (none since 12-16, both 306 ran); the freshness guard is not written yet",
       "last_worked": "2026-12-18",
       "log_dropped": 0,
@@ -608,7 +608,9 @@
           "note": "recovered channels/reports/suite/20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json + latest.json onto main (none since 12-16, both 306 ran); the freshness guard is not written yet"
         }
       ],
-      "progress_on": "2026-12-18"
+      "progress_on": "2026-12-18",
+      "done_on": "2026-12-19",
+      "evidence": "tests/test_suite_report_gap.py \u2014 9 tests green: fails by name when the newest report in channels/reports/suite/ is >36h older than the newest commit on main and no dated stop line (channels/reports/suite/stop-line.md) explains it; reports 20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json are on main (measured gap today 27.7h)"
     },
     {
       "id": "a-shim-line-explains-each-vanish",
