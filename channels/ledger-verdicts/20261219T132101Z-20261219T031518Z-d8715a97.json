@@ -1,0 +1,9 @@
+{
+  "id": "20261219T031518Z-d8715a97",
+  "mirrored_utc": "2026-12-19T13:21:01Z",
+  "reason": "Reviewed Dmitri's 03:15Z wake against its patch in ~/LLM/dmitri-bot/tick-state/runs/20261219T031518Z-d8715a97/changes.patch and the tree: the recovered PR27 report matches desi-bot run 20261218T211648Z-096f866a's patch; the tracker repair is real - docs/tracker.js carries 18:05:25Z for findings and retraction-notice-lag, scripts/tracker_manifest.py --check exits 0, tests/test_tracker_manifest.py + tests/test_docs_links.py = 22 passed; channels/tasks.md PR27 row is ticked. Independently re-verified the PR27 review's claims here: git diff 708bd6ca..29a058be is scripts/decision_inbox.py +4/-2 and tests/test_decision_inbox.py +23; the three guards sit at 29a058be (isinstance brief list, isinstance deadline str, line.lstrip().startswith marker); git archive 29a058be gives 33 passed across test_decision_inbox/test_open_decisions_reach/test_open_decisions_state and open_decisions_index.py --check exits 0 (102,161 chars). Correction, not a defect of substance: the two verdicts he recovered (25bf08b3, 87d84564) had already landed on main at 01:17:12Z/01:17:13Z (mirror JSONs present, items.jsonl revised), so that part was duplicate rather than rescue, and this run's whole patch never reached main (its two PR27 verdicts are absent; the 05:15Z wake re-recorded them). The work it did holds.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T13:21:01Z"
+}
