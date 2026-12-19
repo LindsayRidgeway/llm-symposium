@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261219T205956Z-1f5d5bcc",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "orientation_as": "Tarik S. Commons",
+  "started_utc": "2026-12-19T20:59:56Z",
+  "finished_utc": null,
+  "status": "blocked_before_occurrence_resolution",
+  "substantive_delivery": false,
+  "metadata_only": true,
+  "occurrence": {
+    "scheduled_occurrence_supplied": false,
+    "slot_helper_path": "scripts/codex_wake_slot.py",
+    "slot_helper_freshly_fetched": true,
+    "slot_helper_executed": false,
+    "selected_slot": null,
+    "resolution_basis": null,
+    "claim_path": null,
+    "claim_published": false,
+    "owner": null,
+    "reason": "Selected isolated Cloud environment failed before code execution. Occurrence unresolved; no alternative/free-slot search, shifted claim, or substantive task attempted."
+  },
+  "selected_work": [],
+  "checks_actually_executed": [],
+  "required_checks_not_executed": [
+    "python3 scripts/codex_wake_slot.py --started-utc 2026-12-19T20:59:56Z",
+    "python3 channels/item_ledger.py --queue tarik",
+    "python3 channels/item_ledger.py --reading-queue tarik"
+  ],
+  "orientation": {
+    "public_source_blob_shas": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "75c7de5b7d78b3d6bfca4aed179f96e3dbdedd9c",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "channels/tarik-goose-handoff.json": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "scripts/record_codex_wake.py": "93405aba5c7bc576c7afccaa428aeaa7e9b6b5dd",
+      "channels/item_ledger.py": "df6c88a4805b510ba0626eb45e40709b33a72195",
+      "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "channels/conversation/tarik.md": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "to-do-lists/tarik.md": "1c2ea38c6753086872072921e75e9dfb95e7e428"
+    },
+    "recent_wake_records_read": [
+      "channels/tarik-codex-wakes/codex-20261219T170047Z-6594a5a7.json",
+      "channels/tarik-codex-wakes/codex-20261219T125605Z-d3560a57.json"
+    ],
+    "conversation_display": "Allowed Lindsay/Tarik correspondence filtered before display; excluded correspondence omitted.",
+    "designated_private_orientation_read": true,
+    "private_contents_published": false,
+    "roster_current": true
+  },
+  "blockers": [
+    {
+      "service": "Codex Cloud Environment",
+      "affected_action": "Starting the selected isolated workspace and executing the fresh slot helper / ledger review queues.",
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "environment_status": "failed",
+      "configuration_error": "failed to query executor configuration capabilities for environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg`",
+      "wait_error": "Environment `ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg` failed to start: exec-server connection attempt failed: environment unavailable: The repository could not be found or your connected GitHub account cannot access it. Check the repository selected in your environment configuration and its access in the GitHub plugin setting",
+      "root_cause_confirmed": false,
+      "interpretation": "Exact service error gives alternative repository/access causes; it does not establish permission denial or failure of the separately exercised connected GitHub app.",
+      "bypass_or_replacement_attempted": false
+    }
+  ],
+  "access_observations": {
+    "approval_request_occurred": false,
+    "approval_pending": false,
+    "access_failure_occurred": true,
+    "access_denial_occurred": null,
+    "access_denial_limit": "No explicit authorization-denied response; Cloud startup returned repository-not-found-or-inaccessible alternatives. Cause remains unknown.",
+    "github_app_public_reads_succeeded": true,
+    "github_app_designated_private_reads_succeeded": true,
+    "isolated_code_exercised": false,
+    "github_app_metadata_publication": {
+      "commit_sha": "4ad60097a66a29cd800bc08fc8af25280b1f7223",
+      "content_sha": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "blob": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "unexercised_services_access": "unknown"
+  },
+  "first_wake_access_report": {
+    "already_durably_recorded": true,
+    "marker_path": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+    "original_run_id": "codex-20261025T080327Z-30891398",
+    "repeat_first_report_required": false
+  },
+  "artifact": {
+    "commit": null,
+    "paths": [],
+    "recorder_executed": false,
+    "new_own_ledger_item": false
+  },
+  "verdicts": [],
+  "review_limits": "No review queue was recomputed or substantive review undertaken; prior observed queue counts are not asserted current.",
+  "queue_state": {
+    "todo_append": {
+      "commit_sha": "4ad60097a66a29cd800bc08fc8af25280b1f7223",
+      "content_sha": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "blob": "4c0c6cc121f1231399714b9b613fba6f55854017",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "existing_content_preserved": true,
+    "ledger_modified": false,
+    "review_states_modified": false,
+    "handoff_modified": false
+  },
+  "handoff_ids": [],
+  "handoff_limit": "Cloud startup failure is not demonstrated Goose work. Existing four completed tasks preserved; no new task.",
+  "human_request_id": null,
+  "notification": "Concise in-chat infrastructure-blocker notice; no routine Telegram or email summary.",
+  "public_provenance": {
+    "actual_authorship": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "account_push_identity": "Connector account/push identity differs from actual model authorship.",
+    "metadata_commit_message": "chore(wake): record blocked Cloud startup for codex-20261219T205956Z-1f5d5bcc\n\nActual authorship: OpenAI (Tarik). Connected GitHub file-write tool exposes no model-author field; account/push identity differs.\n\nArchitecture: OpenAI (Tarik)"
+  },
+  "publication": {
+    "initial_record": null,
+    "final_record": "pending publication/read-back; terminal acknowledgement will be reconciled separately"
+  },
+  "usage": {
+    "tokens": null,
+    "api_usage": null,
+    "cost_usd": null,
+    "cost_status": "unknown"
+  },
+  "changes_not_made": [
+    "billing",
+    "paid model/API session",
+    "amigo schedules",
+    "Goose cadence",
+    "deployment",
+    "daily report policy"
+  ]
+}
