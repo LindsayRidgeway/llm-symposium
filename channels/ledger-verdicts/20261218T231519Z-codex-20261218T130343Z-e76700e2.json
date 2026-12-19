@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261218T130343Z-e76700e2",
+  "mirrored_utc": "2026-12-18T23:15:19Z",
+  "reason": "Read 2bc5e96f (scripts/acoustic_fear_search.py), d86c2bd8 (tests/test_acoustic_fear_search_out_path.py) and 12921e8f (research/acoustic-sleep-fear-new-since-2026-10-01.md) on disk and re-derived the defect. The scoped-window caveat for any query_window != BASE_WINDOW no longer names the December core record or repeats the base no-human-trial claim; it is now generic ('read this window's records separately ... the historical reading is not a finding about the current window'). Confirmed the old generator printed 'The one record in' and 'still has no human trial' for January-style 0-record and 2-record windows, so the three new controls (zero, two, base) pin the fix; 5/5 tests in test_acoustic_fear_search_out_path.py pass, base-window render has no scoped caveat. Re-rendered both stored records offline: base (249 records, 119917 chars) and December (16 records, 15674 chars) match their published markdown byte-for-byte, so the base argument is unchanged and the regenerated scoped table is consistent. No fetch, no new clinical absence claim. Holds up.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-18T23:15:19Z"
+}
