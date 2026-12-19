@@ -83,9 +83,14 @@ FLOW_K = 0.22                      # downhill conductance
 DIFFUSE = 0.055                    # pigment diffusion in a full film
 EVAP = 0.0052                      # base evaporation per step
 EVAP_THIN = 0.055                  # extra evaporation as the film thins
-SETTLE_DEPTH = 0.16                # below this film thickness pigment starts to drop
+SETTLE_DEPTH = 0.34                # below this film thickness pigment starts to drop
 SETTLE_RATE = 0.16                 # fraction of suspended pigment settling per step
 PIT_GAIN = 1.55                    # how much harder pigment settles in a pit
+STAIN_DEPTH = 0.46                 # below this film thickness the fibre reaches the pigment
+BIND_RATE = 0.045                  # fraction of suspended pigment staining the fibre per step
+LIFT_DEPTH = 0.50                  # a film deeper than this re-dissolves stain it stands on
+TOOTH_IN_FLOW = 2.00                # how much the paper's relief counts against the film
+LIFT_RATE = 0.15                   # fraction of the stain under a full film lifted per step
 CHARGE = 1.0                       # pigment amount laid with the wash
 
 LEVELS = 22                        # render quantisation of the deposit
@@ -202,15 +207,21 @@ def _ramp(t: float) -> float:
 def solve(z: list[float], h: list[float], c: list[float]) -> dict:
     """Advance the sheet to dryness. Returns the deposit and the drying record."""
     n = W * H
-    s = [0.0] * n            # settled (granulated) pigment
+    s = [0.0] * n            # settled (granulated) pigment: the coarse grade, sorted by tooth
+    st = [0.0] * n           # stain: pigment bound to the fibre, which the tooth does not sort
     dry_at = [0] * n         # step at which each cell's film went to zero
     ever_wet = [h[i] > 0.0 for i in range(n)]
     total0 = sum(c)
     min_h = 0.0
     pit_flux = 0.0           # accumulated flux . (-grad z): the tooth-following measure
     flux_abs = 0.0
-    r2_start = None
-    r2_end = None
+    settle_total = 0.0       # mass that settled through the pit-weighted term
+    bind_total = 0.0         # mass that stained while there was still water to move in
+    dump_total = 0.0         # mass still suspended when its cell went dry: dries in place
+    lift_total = 0.0         # mass the drop lifted off the fibre and put back in the water
+    r2_start = None          # radius of gyration^2 of the WHOLE deposit at the drop step
+    r2_susp_start = None     # ... and of the suspended pigment alone, kept because the front
+    r2_end = None            #     check used to compare these two different fields
 
     # Neighbour index tables, built once: pure-Python stencils are the whole cost
     # of this file and a list comprehension over a precomputed index list is the
@@ -226,18 +237,20 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
 
     cx = sum(i % W for i in range(n) if c[i] > 0) / max(1, sum(1 for i in range(n) if c[i] > 0))
     cy = sum(i // W for i in range(n) if c[i] > 0) / max(1, sum(1 for i in range(n) if c[i] > 0))
+    r2_charge = _second_moment(c, cx, cy)   # the wash as the brush laid it, step 0
 
     for step in range(STEPS):
         if step == DROP_STEP:
             # Clean water, no pigment: it dilutes and it pushes.
-            r2_start = _second_moment(c, cx, cy)
+            r2_susp_start = _second_moment(c, cx, cy)
+            r2_start = _second_moment([s[i] + st[i] + c[i] for i in range(n)], cx, cy)
             dcx, dcy = int(DROP_CX * W), int(DROP_CY * H)
             for y in range(H):
                 for x in range(W):
                     if (x - dcx) ** 2 + (y - dcy) ** 2 <= DROP_R * DROP_R:
                         h[y * W + x] += DROP_AMOUNT
 
-        surf = [h[i] + 0.55 * z[i] for i in range(n)]
+        surf = [h[i] + TOOTH_IN_FLOW * z[i] for i in range(n)]
 
         # --- flow, four faces ---
         moved = [0.0] * n
@@ -279,26 +292,33 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
                 min_h = h[i]
 
         # --- diffusion of what is still suspended, throttled by film thickness ---
+        # Written as a face flux, applied once with opposite signs to the two cells the face
+        # separates, so mass is conserved exactly. It was a Laplacian increment with the
+        # negative results clamped to zero afterwards: the clamp is where 3.39e-03 of the
+        # charge went, and a wash that loses pigment is not a wash. Cells with no pigment
+        # are no longer skipped either — a cell at zero concentration must still receive.
         if step % 2 == 0:
-            dnew = [0.0] * n
+            dmove = [0.0] * n
             for i in range(n):
-                if c[i] <= 0.0 or h[i] <= 0.0:
-                    continue
-                rate = DIFFUSE * min(1.0, h[i]) * DT
-                lap = 0.0
-                k = 0
-                for j, ok in ((left[i], has_left[i]), (right[i], has_right[i]),
-                              (up[i], has_up[i]), (down[i], has_down[i])):
-                    if ok:
-                        lap += c[j] - c[i]
-                        k += 1
-                if k:
-                    dnew[i] = rate * lap / k
+                for j, ok in ((right[i], has_right[i]), (down[i], has_down[i])):
+                    if not ok:
+                        continue
+                    film = 0.5 * (h[i] + h[j])
+                    if film <= 0.0:
+                        continue          # no water across this face: nothing diffuses
+                    k = 0.5 * DIFFUSE * min(1.0, film) * DT
+                    flux = k * (c[i] - c[j])
+                    if flux > c[i]:
+                        flux = c[i]
+                    elif flux < -c[j]:
+                        flux = -c[j]
+                    if flux == 0.0:
+                        continue
+                    dmove[i] -= flux
+                    dmove[j] += flux
             for i in range(n):
-                if dnew[i]:
-                    c[i] += dnew[i]
-                    if c[i] < 0.0:
-                        c[i] = 0.0
+                if dmove[i]:
+                    c[i] += dmove[i]
 
         # --- evaporation, settling, and the drying record ---
         for i in range(n):
@@ -309,6 +329,18 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
             if lost > h[i]:
                 lost = h[i]
             h[i] -= lost
+            # Clean water standing over a dried deposit lifts what is only stained: the fine
+            # grade re-dissolves, the coarse grain that settled into a pit does not. Without
+            # this term the mid-dry drop could not make a bloom at all — measured 2026-12-19,
+            # the radius of gyration^2 of the whole deposit was 1493.8 before the drop and
+            # 1493.8 after it, unchanged to four figures, because every cell the drop landed
+            # on had already deposited all its pigment and clean water over c = 0 carries
+            # nothing. The "bloom is a ring" check was passing on the wash's own shore.
+            if h[i] > LIFT_DEPTH and st[i] > 0.0 and dry_at[i] == 0:
+                lift = st[i] * LIFT_RATE * DT
+                st[i] -= lift
+                c[i] += lift
+                lift_total += lift
             if c[i] > 0.0:
                 if h[i] <= SETTLE_DEPTH:
                     pit = 1.0 + PIT_GAIN * (1.0 - z[i])   # low z = a pit = settles harder
@@ -317,9 +349,27 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
                         settle = c[i]
                     c[i] -= settle
                     s[i] += settle
+                    settle_total += settle
+                # Staining: the fibre binds pigment it can reach, which is a thin film, and it
+                # binds without asking where the tooth is. This is the term the model was
+                # missing — it settled everything and stained nothing, so 100% of the pigment
+                # "reached the floor of a pit" and the pit contrast had nothing to contrast
+                # with. The two are a race: what binds early can never granulate later.
+                if c[i] > 0.0 and h[i] <= STAIN_DEPTH:
+                    bind = c[i] * BIND_RATE * DT
+                    if bind > c[i]:
+                        bind = c[i]
+                    c[i] -= bind
+                    st[i] += bind
+                    bind_total += bind
             if h[i] <= 1e-9:
                 h[i] = 0.0
-                s[i] += c[i]
+                # Still suspended when the last water went: it dries where it lies. Sorting
+                # into pits needs water to settle through, so the residual stains rather than
+                # granulates — and the share that takes this path is a measured outcome of the
+                # race above, not a constant of the paint.
+                st[i] += c[i]
+                dump_total += c[i]
                 c[i] = 0.0
                 if ever_wet[i]:
                     dry_at[i] = step
@@ -328,12 +378,13 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
                 ever_wet[i] = True
 
         if step == STEPS - 1:
-            r2_end = _second_moment([s[i] + c[i] for i in range(n)], cx, cy)
+            r2_end = _second_moment([s[i] + st[i] + c[i] for i in range(n)], cx, cy)
 
-    d = [s[i] + c[i] for i in range(n)]
+    d = [s[i] + st[i] + c[i] for i in range(n)]
     return {
         "d": d,
         "s": s,
+        "st": st,
         "z": z,
         "dry_at": dry_at,
         "total0": total0,
@@ -341,7 +392,13 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
         "min_h": min_h,
         "pit_flux": pit_flux,
         "flux_abs": flux_abs,
+        "settle_total": settle_total,
+        "bind_total": bind_total,
+        "dump_total": dump_total,
+        "lift_total": lift_total,
+        "r2_charge": r2_charge,
         "r2_start": r2_start,
+        "r2_susp_start": r2_susp_start,
         "r2_end": r2_end,
     }
 
@@ -544,9 +601,24 @@ def checks(rec: dict) -> list[tuple[bool, str]]:
 
     dmax = max(z) - min(z)
     settled_frac = sum(s) / rec["total1"]
+    stain_frac = sum(rec["st"]) / rec["total1"]
     out.append((0.25 < settled_frac < 1.0 and dmax > 0,
                 f"the deposit is granulated, not dissolved: {settled_frac * 100:.1f}% of the "
-                f"pigment reached the floor of a pit and stayed"))
+                f"pigment reached the floor of a pit and stayed, "
+                f"{stain_frac * 100:.1f}% bound to the fibre where it dried"))
+
+    # The new term has to be falsifiable, or adding it is decoration: settled grain must read
+    # the tooth and the stain must not, and the grain's contrast must be the stronger of the
+    # two. A "stain" that came out tooth-sorted would be a second settling term wearing a hat.
+    s_deep = sum(s[i] for i in order[:k]) / k
+    s_high = sum(s[i] for i in order[-k:]) / k
+    t_deep = sum(rec["st"][i] for i in order[:k]) / k
+    t_high = sum(rec["st"][i] for i in order[-k:]) / k
+    s_ratio = s_deep / s_high if s_high else float("inf")
+    t_ratio = t_deep / t_high if t_high else float("inf")
+    out.append((s_ratio > 1.15 and t_ratio < s_ratio,
+                f"the two grades separate: settled grain reads {s_ratio:.2f}x between the "
+                f"deepest and highest tenth of the paper, the stain reads {t_ratio:.2f}x"))
 
     dried = [i for i in range(n) if rec["dry_at"][i] > 0]
     last = max(rec["dry_at"]) if dried else 0
@@ -565,8 +637,11 @@ def checks(rec: dict) -> list[tuple[bool, str]]:
     r2s, r2e = rec["r2_start"], rec["r2_end"]
     spread = (r2e / r2s) if r2s else 0.0
     out.append((r2s is not None and r2e is not None and r2e > r2s,
-                f"the pigment front moved outward while it dried: radius of gyration^2 "
-                f"{r2s:.1f} -> {r2e:.1f} ({spread:.3f}x)"))
+                f"the pigment front moved outward while it dried: radius of gyration^2 of the "
+                f"whole deposit {r2s:.1f} -> {r2e:.1f} ({spread:.3f}x). The check measured "
+                f"{rec['r2_susp_start']:.1f} -> {r2e:.1f} until 2026-12-19, comparing the "
+                f"suspended field at mid-dry with the whole deposit at the end: two different "
+                f"fields, so its 0.693x could not tell a contracting front from a settling one"))
 
     dot = rec["pit_flux"] / rec["flux_abs"] if rec["flux_abs"] else 0.0
     out.append((dot > 0.0,
