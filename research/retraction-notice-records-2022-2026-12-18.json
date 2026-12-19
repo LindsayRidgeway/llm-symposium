@@ -1,0 +1,568 @@
+{
+  "probe": "retraction notice records fetched in full: own dates and what they say",
+  "retrieved_utc": "2026-12-18T23:18:42Z",
+  "pubyear": 2022,
+  "sample_requested": 600,
+  "sample_returned": 600,
+  "papers_with_retractionin_link": 600,
+  "papers_without_retractionin_link": 0,
+  "notice_links_total": 600,
+  "distinct_notice_pmids": 581,
+  "notice_links_without_pmid": 19,
+  "notice_records_fetched": 581,
+  "notice_pmids_missing_from_efetch": [],
+  "date_precision": {
+    "day": 533,
+    "none": 19,
+    "month": 42,
+    "year": 6
+  },
+  "date_source": {
+    "article_date": 526,
+    "journal_pubdate": 55,
+    "none": 19
+  },
+  "batching": {
+    "notices_with_day_precision": 533,
+    "distinct_journal_day_blocks": 357,
+    "largest_journal_day_block": 14,
+    "notices_in_blocks_of_2_plus": 236,
+    "notices_in_blocks_of_5_plus": 119,
+    "notices_in_blocks_of_10_plus": 63,
+    "notices_in_blocks_of_20_plus": 0,
+    "share_of_day_notices_in_blocks_of_10_plus": 0.118,
+    "top_journal_day_blocks": [
+      {
+        "journal": "Evid Based Complement Alternat Med",
+        "date": "2023-07-19",
+        "notices": 14,
+        "examples": [
+          {
+            "notice_pmid": "37501835",
+            "paper_pmid": "36523420",
+            "title": "Retracted: KCNQ1OT1 Influences HK-2 Apoptosis and Inflammation in LPS-Induced Acute Renal "
+          },
+          {
+            "notice_pmid": "37501843",
+            "paper_pmid": "36425259",
+            "title": "Retracted: Study on the Mechanism of miR-146a in Gingival Mesenchymal Stem Cells."
+          },
+          {
+            "notice_pmid": "37501822",
+            "paper_pmid": "36408346",
+            "title": "Retracted: A Cohort Study of Surgical Indexes, Postoperative Complications, Recovery Speed"
+          }
+        ]
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-01-09",
+        "notices": 14,
+        "examples": [
+          {
+            "notice_pmid": "38230123",
+            "paper_pmid": "36471686",
+            "title": "Retracted: Ecotoxicological Assessment of Heavy Metal and Its Biochemical Effect in Fishes"
+          },
+          {
+            "notice_pmid": "38230171",
+            "paper_pmid": "36440367",
+            "title": "Retracted: Phyto-Extract-Mediated Synthesis of Silver Nanoparticles (AgNPs) and Their Biol"
+          },
+          {
+            "notice_pmid": "38230076",
+            "paper_pmid": "36411770",
+            "title": "Retracted: Multifunctional Drug-Loaded Phase-Change Nanoparticles Inhibit the Epithelial-M"
+          }
+        ]
+      },
+      {
+        "journal": "Bioengineered",
+        "date": "2026-05-21",
+        "notices": 13,
+        "examples": [
+          {
+            "notice_pmid": "42165363",
+            "paper_pmid": "36708242",
+            "title": "Statement of Retraction: In vivo and in vitro studies of Alloimperatorin induced autophagy"
+          },
+          {
+            "notice_pmid": "42165600",
+            "paper_pmid": "36694912",
+            "title": "Statement of Retraction: Geniposide\u00a0promotes splenic Treg differentiation to alleviate col"
+          },
+          {
+            "notice_pmid": "42165366",
+            "paper_pmid": "36694911",
+            "title": "Statement of Retraction: CircRNA\u00a0hsa_circ_0070659 predicts poor prognosis and promotes non"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-11-29",
+        "notices": 11,
+        "examples": [
+          {
+            "notice_pmid": "38077897",
+            "paper_pmid": "36299682",
+            "title": "Retracted: Effect of Core Stability Training on Unstable Support Surfaces in Postoperative"
+          },
+          {
+            "notice_pmid": "38077900",
+            "paper_pmid": "36299680",
+            "title": "Retracted: Identification of lncRNAs Associated with the Pathogenesis of Diabetic Retinopa"
+          },
+          {
+            "notice_pmid": "38077893",
+            "paper_pmid": "36277024",
+            "title": "Retracted: Study on the Effect of B-Ultrasound NT Scan in Early Pregnancy Combined with Se"
+          }
+        ]
+      },
+      {
+        "journal": "Dis Markers",
+        "date": "2023-06-21",
+        "notices": 11,
+        "examples": [
+          {
+            "notice_pmid": "37387757",
+            "paper_pmid": "36284992",
+            "title": "Retracted: The Efficacy of Rosuvastatin, Amlodipine, and Aspirin in the Treatment of Hyper"
+          },
+          {
+            "notice_pmid": "37387769",
+            "paper_pmid": "36284988",
+            "title": "Retracted: A Meta-analysis: Cost Comparison of Flow Diversion and Coil Embolization for In"
+          },
+          {
+            "notice_pmid": "37387749",
+            "paper_pmid": "36277987",
+            "title": "Retracted: A Mixed Methods Investigation of the Prevalence and Influencing Factors of Comp"
+          }
+        ]
+      },
+      {
+        "journal": "Front Psychol",
+        "date": "2025-08-07",
+        "notices": 7,
+        "examples": [
+          {
+            "notice_pmid": "40851573",
+            "paper_pmid": "36582329",
+            "title": "Retraction: The impact of environmental information disclosure quality on green innovation"
+          },
+          {
+            "notice_pmid": "40851604",
+            "paper_pmid": "36353083",
+            "title": "Retraction: Does industrial up-gradation, environment regulations, and resource allocation"
+          },
+          {
+            "notice_pmid": "40851563",
+            "paper_pmid": "36329739",
+            "title": "Retraction: Analysis of the influence of enterprise managers' overconfidence on the overin"
+          }
+        ]
+      },
+      {
+        "journal": "Bioengineered",
+        "date": "2026-03-12",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "41817396",
+            "paper_pmid": "37105900",
+            "title": "Statement of Retraction: MicroRNA-592 serves as a novel tumor suppressor in Uveal melanoma"
+          },
+          {
+            "notice_pmid": "41817679",
+            "paper_pmid": "37105770",
+            "title": "Statement of Retraction: Biochar-based compost: a bibliometric and visualization analysis."
+          },
+          {
+            "notice_pmid": "41817378",
+            "paper_pmid": "37105769",
+            "title": "Statement of Retraction: Deciphering cell-cell interactions and communication in the tumor"
+          }
+        ]
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2023-07-12",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "37475800",
+            "paper_pmid": "36440365",
+            "title": "Retracted: Clinical Value of Growth Differentiation Factor 15 Detection in the Diagnosis o"
+          },
+          {
+            "notice_pmid": "37475817",
+            "paper_pmid": "36277890",
+            "title": "Retracted: Adipose-Derived Stem Cell Exosomes Inhibit Hypertrophic Scaring Formation by Re"
+          },
+          {
+            "notice_pmid": "37475785",
+            "paper_pmid": "36277878",
+            "title": "Retracted: Effects of Clopidogrel Rehabilitation on Cardiac Protein Kinase C, Cardiac Heat"
+          }
+        ]
+      },
+      {
+        "journal": "Contrast Media Mol Imaging",
+        "date": "2023-07-19",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "37502561",
+            "paper_pmid": "36304778",
+            "title": "Retracted: A Metadecomposition of Clinical Value Assessed Using aEEG in Severe Neonatal Hy"
+          },
+          {
+            "notice_pmid": "37502539",
+            "paper_pmid": "36304776",
+            "title": "Retracted: Characterization of Clinical Symptoms of Cervical Spondylotic Myelopathy Based "
+          },
+          {
+            "notice_pmid": "37502563",
+            "paper_pmid": "36304773",
+            "title": "Retracted: Influence of Taijiquan Exercise on Mentality and Emotion Regulation by Intellig"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-12-13",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "38124915",
+            "paper_pmid": "36285283",
+            "title": "Retracted: Role of GLI1 in Hypoxia-Driven Endometrial Stromal Cell Migration and Invasion "
+          },
+          {
+            "notice_pmid": "38124956",
+            "paper_pmid": "36277021",
+            "title": "Retracted: Relationship between Severity of Lumbar Spinal Stenosis and Ligamentum Flavum H"
+          },
+          {
+            "notice_pmid": "38124976",
+            "paper_pmid": "36277012",
+            "title": "Retracted: Effects of Nifedipine and Labetalol Combined with Magnesium Sulfate on Blood Pr"
+          }
+        ]
+      },
+      {
+        "journal": "Bioengineered",
+        "date": "2026-10-01",
+        "notices": 5,
+        "examples": [
+          {
+            "notice_pmid": "42820766",
+            "paper_pmid": "36700476",
+            "title": "Statement of Retraction: CRISPR/Cas9 (D10A) nickase-mediated Hb CS gene editing and geneti"
+          },
+          {
+            "notice_pmid": "42821465",
+            "paper_pmid": "36700475",
+            "title": "Statement of Retraction: Long noncoding RNA BBOX1-AS1 promotes the progression of gastric "
+          },
+          {
+            "notice_pmid": "42821781",
+            "paper_pmid": "36700474",
+            "title": "Statement of Retraction: Gypenosides regulate autophagy through Sirt1 pathway and the anti"
+          }
+        ]
+      },
+      {
+        "journal": "Bioengineered",
+        "date": "2026-11-20",
+        "notices": 5,
+        "examples": [
+          {
+            "notice_pmid": "43059418",
+            "paper_pmid": "36700473",
+            "title": "Statement of Retraction: A novel ribosomal protein S6 kinase 2 inhibitor attenuates the ma"
+          },
+          {
+            "notice_pmid": "43059517",
+            "paper_pmid": "36700472",
+            "title": "Statement of Retraction: N6-methyladenine- induced LINC00667 promoted breast cancer progre"
+          },
+          {
+            "notice_pmid": "43059590",
+            "paper_pmid": "36700470",
+            "title": "Statement of Retraction: Overcoming chemoresistance to b-raf inhibitor in melanoma via tar"
+          }
+        ]
+      }
+    ],
+    "distinct_days_any_journal": 267,
+    "largest_single_day_any_journal": 27,
+    "top_single_days_any_journal": [
+      {
+        "journal": null,
+        "date": "2023-11-29",
+        "notices": 27
+      },
+      {
+        "journal": null,
+        "date": "2023-07-19",
+        "notices": 23
+      },
+      {
+        "journal": null,
+        "date": "2023-06-21",
+        "notices": 18
+      },
+      {
+        "journal": null,
+        "date": "2024-01-09",
+        "notices": 17
+      },
+      {
+        "journal": null,
+        "date": "2023-07-12",
+        "notices": 15
+      },
+      {
+        "journal": null,
+        "date": "2023-09-27",
+        "notices": 14
+      },
+      {
+        "journal": null,
+        "date": "2026-05-21",
+        "notices": 13
+      },
+      {
+        "journal": null,
+        "date": "2023-08-02",
+        "notices": 12
+      },
+      {
+        "journal": null,
+        "date": "2023-08-09",
+        "notices": 12
+      },
+      {
+        "journal": null,
+        "date": "2023-10-04",
+        "notices": 10
+      }
+    ],
+    "top_journal_month_blocks": [
+      {
+        "journal": "Evid Based Complement Alternat Med",
+        "date": "2023-07",
+        "notices": 16
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-01",
+        "notices": 16
+      },
+      {
+        "journal": "Int Wound J",
+        "date": "2025-04",
+        "notices": 14
+      },
+      {
+        "journal": "Bioengineered",
+        "date": "2026-05",
+        "notices": 13
+      },
+      {
+        "journal": "Comput Intell Neurosci",
+        "date": "2023-08",
+        "notices": 11
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-11",
+        "notices": 11
+      },
+      {
+        "journal": "Dis Markers",
+        "date": "2023-06",
+        "notices": 11
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-12",
+        "notices": 8
+      }
+    ]
+  },
+  "journal_year_blocks_resolved_to_days": [
+    {
+      "journal": "Comput Intell Neurosci",
+      "year": 2023,
+      "notices": 29,
+      "with_day_precision": 29,
+      "distinct_days": 14,
+      "largest_day": "2023-08-09",
+      "largest_day_notices": 5
+    },
+    {
+      "journal": "Bioengineered",
+      "year": 2026,
+      "notices": 29,
+      "with_day_precision": 29,
+      "distinct_days": 4,
+      "largest_day": "2026-05-21",
+      "largest_day_notices": 13
+    },
+    {
+      "journal": "Evid Based Complement Alternat Med",
+      "year": 2023,
+      "notices": 29,
+      "with_day_precision": 29,
+      "distinct_days": 9,
+      "largest_day": "2023-07-19",
+      "largest_day_notices": 14
+    },
+    {
+      "journal": "Comput Math Methods Med",
+      "year": 2023,
+      "notices": 24,
+      "with_day_precision": 24,
+      "distinct_days": 6,
+      "largest_day": "2023-11-29",
+      "largest_day_notices": 11
+    },
+    {
+      "journal": "Heliyon",
+      "year": 2025,
+      "notices": 21,
+      "with_day_precision": 21,
+      "distinct_days": 15,
+      "largest_day": "2025-12-30",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "Biomed Res Int",
+      "year": 2024,
+      "notices": 16,
+      "with_day_precision": 16,
+      "distinct_days": 2,
+      "largest_day": "2024-01-09",
+      "largest_day_notices": 14
+    },
+    {
+      "journal": "Int Wound J",
+      "year": 2025,
+      "notices": 15,
+      "with_day_precision": 0,
+      "distinct_days": 0,
+      "largest_day": null,
+      "largest_day_notices": 0
+    },
+    {
+      "journal": "J Environ Public Health",
+      "year": 2023,
+      "notices": 14,
+      "with_day_precision": 14,
+      "distinct_days": 8,
+      "largest_day": "2023-08-02",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "Oxid Med Cell Longev",
+      "year": 2023,
+      "notices": 14,
+      "with_day_precision": 14,
+      "distinct_days": 4,
+      "largest_day": "2023-12-29",
+      "largest_day_notices": 5
+    },
+    {
+      "journal": "Biomed Res Int",
+      "year": 2023,
+      "notices": 12,
+      "with_day_precision": 12,
+      "distinct_days": 6,
+      "largest_day": "2023-07-12",
+      "largest_day_notices": 6
+    },
+    {
+      "journal": "Contrast Media Mol Imaging",
+      "year": 2023,
+      "notices": 12,
+      "with_day_precision": 12,
+      "distinct_days": 4,
+      "largest_day": "2023-07-19",
+      "largest_day_notices": 6
+    },
+    {
+      "journal": "Dis Markers",
+      "year": 2023,
+      "notices": 11,
+      "with_day_precision": 11,
+      "distinct_days": 1,
+      "largest_day": "2023-06-21",
+      "largest_day_notices": 11
+    }
+  ],
+  "notice_record_content": {
+    "publication_types": {
+      "Retraction Notice": 581,
+      "Journal Article": 259,
+      "Historical Article": 1,
+      "Video-Audio Media": 1,
+      "News": 1,
+      "Letter": 1
+    },
+    "title_families": {
+      "Retracted: <title>": 231,
+      "Retraction: <title>": 137,
+      "Retraction Note: <title>": 54,
+      "Statement of Retraction: <title>": 32,
+      "(no title in record)": 19,
+      "Retraction notice to <title>": 82,
+      "title is the article's own (no retraction prefix)": 11,
+      "Retraction statement / for <author>": 3,
+      "Retraction of <author/title>": 16,
+      "bare 'Retraction.'": 8,
+      "Withdrawal / removal notice": 6,
+      "Erratum / corrigendum (not a retraction title)": 1
+    },
+    "abstract_shapes": {
+      "[This retracts the article ...]": 335,
+      "empty": 198,
+      "other text": 67
+    },
+    "abstract_tags": {
+      "statem: this retracts the article": 335,
+      "mentions a publisher investigation": 19,
+      "mentions author request/retraction": 25,
+      "mentions concerns": 9,
+      "mentions images/figures": 7,
+      "mentions duplication": 2,
+      "mentions loss of confidence": 2,
+      "mentions data/reliability": 9,
+      "mentions integrity": 2,
+      "mentions error/mistake": 1,
+      "mentions plagiarism": 1
+    },
+    "abstract_other_examples": [
+      "An investigation by the publisher found a number of articles, including this one, published in",
+      "S. Li, Y. Li, L. Wei, F. Fang, Y. Jiang, K. Chen, X. Yang, and H. Liu, \"27-Gauge Microincision Vitrectomy Surgery Compared With 25-Gauge Microincision Vitrectomy Surgery on Wound Closure and Need for Wound Suture and Other Postoperative Par",
+      "The journal retracts the article titled \"A Feature Extraction Using Probabilistic Neural Network and BTFSC-Net Model with Deep Learning for Brain Tumor Classification\" [...].",
+      "The journal retracts the article titled \"Design and Evaluation of Solid Lipid Nanoparticles Loaded Topical Gels: Repurpose of Fluoxetine in Diabetic Wound Healing\" [...].",
+      "The journal retracts the article titled \"Capacitive Behavior of Aqueous Electrical Double Layer Based on Dipole Dimer Water Model\" [...].",
+      "Following publication, concerns were brought to the attention of the Editorial Office regarding image inconsistencies within this study [...].",
+      "Following publication, the authors of \"Clinical Effect of Arthroscopic Resection of Extra-Articular Knee Osteochondroma\" by Chen et al. [...].",
+      "The journal retracts the article \"Variability in Enteric Methane Emissions among Dairy Cows during Lactation\" [...]."
+    ],
+    "retractionof_link_present": 581,
+    "retractionof_link_matches_paper": 581,
+    "retractionof_mismatch_examples": []
+  },
+  "limits": [
+    "Sample, not cohort: esearch top-N by the default order, deterministic for one fetch; the set size moves day to day, so a later fetch is a fresh sample of the same query.",
+    "A PubMed notice record is a citation plus a one-line abstract statement (often just '[This retracts the article DOI: ...]'); it does not carry the notice's full text, so 'what the notices say' here means what the PubMed record says, not the publisher's reason.",
+    "Notice dates are the notice record's own ArticleDate (electronic) or journal PubDate; the two can differ by days or months, and ArticleDate was preferred.",
+    "Batches are notices sharing one journal and one day in this sample; a publisher's batch of notices that is only partly in the sample will appear smaller than it is."
+  ]
+}

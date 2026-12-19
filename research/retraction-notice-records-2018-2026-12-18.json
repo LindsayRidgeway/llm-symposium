@@ -1,0 +1,523 @@
+{
+  "probe": "retraction notice records fetched in full: own dates and what they say",
+  "retrieved_utc": "2026-12-18T23:18:50Z",
+  "pubyear": 2018,
+  "sample_requested": 300,
+  "sample_returned": 300,
+  "papers_with_retractionin_link": 300,
+  "papers_without_retractionin_link": 0,
+  "notice_links_total": 300,
+  "distinct_notice_pmids": 283,
+  "notice_links_without_pmid": 17,
+  "notice_records_fetched": 283,
+  "notice_pmids_missing_from_efetch": [],
+  "date_precision": {
+    "none": 17,
+    "day": 228,
+    "month": 41,
+    "year": 14
+  },
+  "date_source": {
+    "none": 17,
+    "article_date": 221,
+    "journal_pubdate": 62
+  },
+  "batching": {
+    "notices_with_day_precision": 228,
+    "distinct_journal_day_blocks": 209,
+    "largest_journal_day_block": 4,
+    "notices_in_blocks_of_2_plus": 34,
+    "notices_in_blocks_of_5_plus": 0,
+    "notices_in_blocks_of_10_plus": 0,
+    "notices_in_blocks_of_20_plus": 0,
+    "share_of_day_notices_in_blocks_of_10_plus": 0.0,
+    "top_journal_day_blocks": [
+      {
+        "journal": "Prog Urol",
+        "date": "2019-08-23",
+        "notices": 4,
+        "examples": [
+          {
+            "notice_pmid": "31610874",
+            "paper_pmid": "30473002",
+            "title": "[French ccAFU guidelines\u00a0-\u00a0Update 2018-2020: Management of kidney cancer]."
+          },
+          {
+            "notice_pmid": "31610872",
+            "paper_pmid": "30473001",
+            "title": "[French ccAFU guidelines - Update 2018-2020: Adrenal cancer]."
+          },
+          {
+            "notice_pmid": "31610871",
+            "paper_pmid": "30473000",
+            "title": "[French ccAFU guidelines -\u00a0Update 2018-2020: Retroperitoneal sarcoma]."
+          }
+        ]
+      },
+      {
+        "journal": "J Clin Anesth",
+        "date": "2022-05-09",
+        "notices": 3,
+        "examples": [
+          {
+            "notice_pmid": "35551823",
+            "paper_pmid": "30579154",
+            "title": "Retraction notice to \"An erector spinae plane block for chronic pain management after tiss"
+          },
+          {
+            "notice_pmid": "35551826",
+            "paper_pmid": "30553223",
+            "title": "Retraction notice to \"Scalp nerves block for surgical clipping of cerebral aneurysms in pa"
+          },
+          {
+            "notice_pmid": "35551827",
+            "paper_pmid": "30553221",
+            "title": "Retraction notice to \"Successful cases of bilateral erector spinae plane block for treatme"
+          }
+        ]
+      },
+      {
+        "journal": "J Cell Physiol",
+        "date": "2021-07-20",
+        "notices": 3,
+        "examples": [
+          {
+            "notice_pmid": "34287868",
+            "paper_pmid": "30569456",
+            "title": "Retraction."
+          },
+          {
+            "notice_pmid": "34287887",
+            "paper_pmid": "30515805",
+            "title": "Retraction."
+          },
+          {
+            "notice_pmid": "34287878",
+            "paper_pmid": "30480801",
+            "title": "Retraction."
+          }
+        ]
+      },
+      {
+        "journal": "Life Sci",
+        "date": "2023-02-18",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "36804894",
+            "paper_pmid": "30597174",
+            "title": "Retraction notice to \"EPO protects mesenchymal stem cells from hyperglycaemic injury via a"
+          },
+          {
+            "notice_pmid": "36804896",
+            "paper_pmid": "30471283",
+            "title": "Retraction notice to \"Osthole decreases tau protein phosphorylation via PI3K/AKT/GSK-3\u03b2 si"
+          }
+        ]
+      },
+      {
+        "journal": "Onco Targets Ther",
+        "date": "2023-07-26",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "37525847",
+            "paper_pmid": "30588034",
+            "title": "Long Noncoding RNA SNHG15 Serves as an Oncogene and Predicts Poor Prognosis in Epithelial "
+          },
+          {
+            "notice_pmid": "37525846",
+            "paper_pmid": "30519037",
+            "title": "lncRNA Differentiation Antagonizing Nonprotein Coding RNA Overexpression Accelerates Progr"
+          }
+        ]
+      },
+      {
+        "journal": "Onco Targets Ther",
+        "date": "2021-09-19",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "34602822",
+            "paper_pmid": "30588014",
+            "title": "microRNA-769 is Downregulated in Colorectal Cancer and Inhibits Cancer Progression by Dire"
+          },
+          {
+            "notice_pmid": "34584424",
+            "paper_pmid": "30588009",
+            "title": "miRNA-641 Inhibits the Proliferation, Migration, and Invasion and Induces Apoptosis of Cer"
+          }
+        ]
+      },
+      {
+        "journal": "J Cell Biochem",
+        "date": "2021-08-03",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "34342909",
+            "paper_pmid": "30582209",
+            "title": "Retraction."
+          },
+          {
+            "notice_pmid": "34342903",
+            "paper_pmid": "30520120",
+            "title": "Retraction."
+          }
+        ]
+      },
+      {
+        "journal": "Cancer Biol Ther",
+        "date": "2026-09-29",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "42808424",
+            "paper_pmid": "30580676",
+            "title": "Statement of retraction: Long non-coding RNA LINC01133 silencing exerts antioncogenic effe"
+          },
+          {
+            "notice_pmid": "42811790",
+            "paper_pmid": "30489194",
+            "title": "Statement of Retraction: Upregulation of long non-coding RNA NNT-AS1 promotes osteosarcoma"
+          }
+        ]
+      },
+      {
+        "journal": "J Clin Anesth",
+        "date": "2022-04-04",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "35393175",
+            "paper_pmid": "30579153",
+            "title": "Retraction notice to \"Thoracoabdominal nerves block through perichondral approach for tran"
+          },
+          {
+            "notice_pmid": "35393179",
+            "paper_pmid": "30551010",
+            "title": "Retraction notice to \"Rhomboid Intercostal and Subserratus Plane Block for Transapical Tra"
+          }
+        ]
+      },
+      {
+        "journal": "J Cell Biochem",
+        "date": "2021-07-19",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "34288053",
+            "paper_pmid": "30569505",
+            "title": "Retraction."
+          },
+          {
+            "notice_pmid": "34288077",
+            "paper_pmid": "30556206",
+            "title": "Retraction."
+          }
+        ]
+      },
+      {
+        "journal": "Biomed Pharmacother",
+        "date": "2022-03-24",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "35341632",
+            "paper_pmid": "30551506",
+            "title": "Retraction notice to \"Icariin inhibits cell proliferation, migration and invasion by down-"
+          },
+          {
+            "notice_pmid": "35341636",
+            "paper_pmid": "30551356",
+            "title": "Retraction notice to \"Ailanthone exerts anticancer effect by up-regulating miR-148a expres"
+          }
+        ]
+      },
+      {
+        "journal": "Life Sci",
+        "date": "2022-04-08",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "35410708",
+            "paper_pmid": "30550887",
+            "title": "Retraction notice to \"LncRNA PMS2L2 protects ATDC5 chondrocytes against lipopolysaccharide"
+          },
+          {
+            "notice_pmid": "35410709",
+            "paper_pmid": "30472296",
+            "title": "Retraction notice to \"Geniposide protects PC-12 cells against oxygen and glucose deprivati"
+          }
+        ]
+      }
+    ],
+    "distinct_days_any_journal": 201,
+    "largest_single_day_any_journal": 4,
+    "top_single_days_any_journal": [
+      {
+        "journal": null,
+        "date": "2019-08-23",
+        "notices": 4
+      },
+      {
+        "journal": null,
+        "date": "2022-05-09",
+        "notices": 3
+      },
+      {
+        "journal": null,
+        "date": "2021-07-20",
+        "notices": 3
+      },
+      {
+        "journal": null,
+        "date": "2025-10-06",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2024-07-23",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2026-06-05",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2023-02-18",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2023-07-26",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2021-09-19",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2021-08-03",
+        "notices": 2
+      }
+    ],
+    "top_journal_month_blocks": [
+      {
+        "journal": "Injury",
+        "date": "2019-02",
+        "notices": 4
+      },
+      {
+        "journal": "Prog Urol",
+        "date": "2019-08",
+        "notices": 4
+      },
+      {
+        "journal": "J Clin Anesth",
+        "date": "2022-05",
+        "notices": 3
+      },
+      {
+        "journal": "J Clin Anesth",
+        "date": "2022-04",
+        "notices": 3
+      },
+      {
+        "journal": "J Cell Physiol",
+        "date": "2021-07",
+        "notices": 3
+      },
+      {
+        "journal": "Biomed Pharmacother",
+        "date": "2022-03",
+        "notices": 3
+      },
+      {
+        "journal": "Exp Ther Med",
+        "date": "2024-07",
+        "notices": 2
+      },
+      {
+        "journal": "Exp Ther Med",
+        "date": "2025-11",
+        "notices": 2
+      }
+    ]
+  },
+  "journal_year_blocks_resolved_to_days": [
+    {
+      "journal": "J Clin Anesth",
+      "year": 2022,
+      "notices": 7,
+      "with_day_precision": 7,
+      "distinct_days": 4,
+      "largest_day": "2022-05-09",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "J Cell Biochem",
+      "year": 2024,
+      "notices": 6,
+      "with_day_precision": 6,
+      "distinct_days": 6,
+      "largest_day": "2024-04-03",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "J Cell Biochem",
+      "year": 2021,
+      "notices": 5,
+      "with_day_precision": 5,
+      "distinct_days": 3,
+      "largest_day": "2021-08-03",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "J Cell Physiol",
+      "year": 2021,
+      "notices": 5,
+      "with_day_precision": 5,
+      "distinct_days": 2,
+      "largest_day": "2021-07-20",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "Exp Ther Med",
+      "year": 2025,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2025-10-06",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Oncol Lett",
+      "year": 2025,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2025-03-04",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Oncol Lett",
+      "year": 2026,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2026-07-13",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Onco Targets Ther",
+      "year": 2026,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2026-05-20",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Biomed Pharmacother",
+      "year": 2024,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2024-03-05",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Injury",
+      "year": 2019,
+      "notices": 4,
+      "with_day_precision": 0,
+      "distinct_days": 0,
+      "largest_day": null,
+      "largest_day_notices": 0
+    },
+    {
+      "journal": "Eur Rev Med Pharmacol Sci",
+      "year": 2020,
+      "notices": 4,
+      "with_day_precision": 0,
+      "distinct_days": 0,
+      "largest_day": null,
+      "largest_day_notices": 0
+    },
+    {
+      "journal": "J Cell Biochem",
+      "year": 2022,
+      "notices": 4,
+      "with_day_precision": 0,
+      "distinct_days": 0,
+      "largest_day": null,
+      "largest_day_notices": 0
+    }
+  ],
+  "notice_record_content": {
+    "publication_types": {
+      "Journal Article": 169,
+      "Retraction Notice": 283,
+      "Published Erratum": 1,
+      "English Abstract": 5,
+      "Editorial": 1
+    },
+    "title_families": {
+      "(no title in record)": 21,
+      "bare 'Retraction.'": 33,
+      "Retraction: <title>": 44,
+      "Erratum / corrigendum (not a retraction title)": 6,
+      "Retraction Note: <title>": 27,
+      "Retraction notice to <title>": 61,
+      "title is the article's own (no retraction prefix)": 43,
+      "[Retracted] <title>": 36,
+      "Retracted: <title>": 8,
+      "other retraction-worded title": 3,
+      "Statement of Retraction: <title>": 5,
+      "Retraction of <author/title>": 10,
+      "Retraction statement / for <author>": 2,
+      "Withdrawal / removal notice": 1
+    },
+    "abstract_shapes": {
+      "empty": 153,
+      "[This retracts the article ...]": 85,
+      "other text": 62
+    },
+    "abstract_tags": {
+      "statem: this retracts the article": 85,
+      "mentions a publisher investigation": 19,
+      "mentions author request/retraction": 35,
+      "mentions concerns": 29,
+      "mentions images/figures": 23,
+      "mentions plagiarism": 1,
+      "mentions integrity": 1,
+      "mentions data/reliability": 39,
+      "mentions error/mistake": 5,
+      "mentions duplication": 8
+    },
+    "abstract_other_examples": [
+      "Retraction for 'Development of functional hydrogels for heart failure' by Yanxin Han et al., J. Mater. Chem. B, 2019, 7, 1563-1580, DOI: .",
+      "[This corrects the article DOI: 10.4103/2045-9912.248262].",
+      "The article entitled \"Differential expression of exosomal miRNAs in osteoblasts in osteoarthritis\" published on Journal of Central South University (Medical Science), in Volume 43, Issue 12, 2018 (DOI: 10.11817/j.issn.1672-7347.2018.12.003)",
+      "This article titled \"Phytosomal Curcumin Elicits Anti-tumor Properties Through Suppression of Angiogenesis, Cell Proliferation and Induction of Oxidative Stress in Colorectal Cancer\", published in Volume 24, Issue 39, 2018 of Current Pharma",
+      "Following the publication of this article, a concerned reader drew to the Editor's attention that the image showing silica nanoparticles in Fig. 1 on p. 1232 had also been used to show the same data in another paper published by the same re",
+      "Following the publication of this paper, it was drawn to the Editors' attention by a concerned reader that the histological data shown in Fig. 7E were strikingly similar to data appearing in different form in an article written by different",
+      "Following the publication of this paper, it was drawn to the Editor's attention by a concerned reader that, for the Transwell cell migration and invasion assay experiments shown in Fig.\u00a03 on p.\u00a01650, there were several panels showing overla",
+      "Retraction: \"Epigallocatechin gallate ameliorates morphological changes of pancreatic islets in diabetic mice and downregulates blood sugar level by inhibiting the accumulation of AGE-RAGE,\" by Zhongtao Feng, Xiumei Hou, Chuanan Zhu, Jiabin"
+    ],
+    "retractionof_link_present": 283,
+    "retractionof_link_matches_paper": 283,
+    "retractionof_mismatch_examples": []
+  },
+  "limits": [
+    "Sample, not cohort: esearch top-N by the default order, deterministic for one fetch; the set size moves day to day, so a later fetch is a fresh sample of the same query.",
+    "A PubMed notice record is a citation plus a one-line abstract statement (often just '[This retracts the article DOI: ...]'); it does not carry the notice's full text, so 'what the notices say' here means what the PubMed record says, not the publisher's reason.",
+    "Notice dates are the notice record's own ArticleDate (electronic) or journal PubDate; the two can differ by days or months, and ArticleDate was preferred.",
+    "Batches are notices sharing one journal and one day in this sample; a publisher's batch of notices that is only partly in the sample will appear smaller than it is."
+  ]
+}
