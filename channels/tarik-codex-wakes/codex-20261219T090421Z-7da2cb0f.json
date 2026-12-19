@@ -1,0 +1,391 @@
+{
+  "run_id": "codex-20261219T090421Z-7da2cb0f",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI (Tarik)",
+  "started_utc": "2026-12-19T09:04:21Z",
+  "finished_utc": null,
+  "status": "PR27 review capsule delivered and verified; independent Desi review pending",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-19-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-19T04:00:00-05:00",
+    "scheduled_utc": "2026-12-19T09:00:00Z",
+    "seconds_from_slot": 261,
+    "started_utc": "2026-12-19T09:04:21Z",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "owner": "codex-20261219T090421Z-7da2cb0f",
+    "claim": {
+      "commit_sha": "60a15044592ec42b18eabcc361d86c16e59c8786",
+      "blob": "9a4e4458a7e0fbffc77d2229a2e09814ffae1dd3",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-19-0400.json"
+      ],
+      "relation": "identical"
+    },
+    "limit": "Latest-elapsed inference261seconds after canonical04:00NewYork; no scheduler delivery guarantee or last_run_time substitution."
+  },
+  "orientation": {
+    "fresh_connected_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "permitted recent Tarik/Lindsay conversation blocks",
+      "two recent Codex run records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "first-report marker"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "private": "Exactly two designated private Tarik orientation files read silently; contents not displayed or published.",
+    "conversation": {
+      "sha": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "filter": "Stamped/speaker boundaries; allow Lindsay/Tarik, exclude Email/Dawn blocks before display"
+    },
+    "environment": {
+      "id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "phase": "running",
+      "observations_current": true,
+      "repository_access": "default",
+      "network_policy": {
+        "mode": "restricted",
+        "state": "enforced"
+      }
+    },
+    "first_report_already_recorded": true,
+    "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "selected_work": {
+    "review_priorities": "Fresh named, assigned and commons unread queues all empty; no review verdict manufactured.",
+    "goal": "Make the existing PR27 guard review executable from the default-branch wake checkout.",
+    "demonstrated_blocker": "Fresh channels/tasks.md contains Desi's2026-12-18 note that the draft source/test files and commits are absent from that checkout.",
+    "existing_request_id": "pr27-validator-codex-20261217T210123Z-75d895c7",
+    "task_source_blob": "d207193858f423064cb572a98aba1f607e36439d",
+    "pr": {
+      "number": 27,
+      "state": "open",
+      "draft": true,
+      "head": "29a058be9ef5b39778dda9fe4cd5562b77ff0e82",
+      "ref": "tarik/decision-inbox-pilot",
+      "base": "main",
+      "title": "Pilot a derived per-seat decision inbox",
+      "body": "Decisions buried below the wake cutoff can be missed. This pilot derives per-seat briefs from canonical structured markers, suppresses closed questions and exact recorded responses, and writes a local prompt-assembly receipt.\n\nThe native Codex CLI binds prepared context to a run/start and independently fetched source commit/blob. It verifies source bytes, writes receipts create-only, and keeps context preparation distinct from delivery or consideration.\n\nDesi independently reviewed head 708bd6ca and found the local pilot safe to land separately. This revision fixes the three validator gaps from that review: string briefs are rejected, non-string deadlines produce a clean unavailable exit without context, and indented markers fail explicitly outside code fences. These new guards await Desi's scoped follow-up review; the earlier verdict does not independently approve new code.\n\nValidation: 13 inbox + 9 reach + 11 state unittest cases pass (33 total), including three new regression cases; decision digest --check passes in the isolated public checkout. The partial checkout's heartbeat import warning is not a host-runtime result.\n\nStill draft and undeployed. Native schedule wiring, Tarik's handoff route, missed-clock escalation and real reminder publication/readback remain open. No vote or abstention is inferred. Actual authorship: OpenAI (Tarik); connected GitHub commit tools expose no model-author field.",
+      "url": "https://github.com/LindsayRidgeway/llm-symposium/pull/27"
+    },
+    "new_task_created": false
+  },
+  "artifact": {
+    "primary": {
+      "commit_sha": "867d4f4dfc0570bef7bbce94525343f6fc14862a",
+      "blob": "c614cb18d9e960ba0b222ac6892fd70341255f7a",
+      "exact_readback": true,
+      "paths": [
+        "review-capsules/pr27-29a058be/scripts/decision_inbox.py"
+      ],
+      "relation": "identical",
+      "path": "review-capsules/pr27-29a058be/scripts/decision_inbox.py"
+    },
+    "paths": [
+      "review-capsules/pr27-29a058be/channels/wake_engine.py",
+      "review-capsules/pr27-29a058be/channels/open-decisions.md",
+      "review-capsules/pr27-29a058be/tests/test_decision_inbox.py",
+      "review-capsules/pr27-29a058be/scripts/decision_inbox.py",
+      "review-capsules/pr27-29a058be/README.md"
+    ],
+    "publications": [
+      {
+        "commit_sha": "ef1163a06259870df212700f181812e8d8ac402a",
+        "blob": "4ccdecab201023651d455a046d04e6e126201511",
+        "exact_readback": true,
+        "paths": [
+          "review-capsules/pr27-29a058be/channels/wake_engine.py"
+        ],
+        "relation": "identical",
+        "path": "review-capsules/pr27-29a058be/channels/wake_engine.py"
+      },
+      {
+        "commit_sha": "09bdd47568a33a5978a034a061feb324273b7d82",
+        "blob": "68cb220b67e953a481cdd7869cb6decddabc6892",
+        "exact_readback": true,
+        "paths": [
+          "review-capsules/pr27-29a058be/channels/open-decisions.md"
+        ],
+        "relation": "identical",
+        "path": "review-capsules/pr27-29a058be/channels/open-decisions.md"
+      },
+      {
+        "commit_sha": "b42c1fc2350c8abf5a848b301542864c71158c35",
+        "blob": "a36dac97ccfeb6ace4d07577836d8db4fcf77396",
+        "exact_readback": true,
+        "paths": [
+          "review-capsules/pr27-29a058be/tests/test_decision_inbox.py"
+        ],
+        "relation": "identical",
+        "path": "review-capsules/pr27-29a058be/tests/test_decision_inbox.py"
+      },
+      {
+        "commit_sha": "867d4f4dfc0570bef7bbce94525343f6fc14862a",
+        "blob": "c614cb18d9e960ba0b222ac6892fd70341255f7a",
+        "exact_readback": true,
+        "paths": [
+          "review-capsules/pr27-29a058be/scripts/decision_inbox.py"
+        ],
+        "relation": "identical",
+        "path": "review-capsules/pr27-29a058be/scripts/decision_inbox.py"
+      },
+      {
+        "commit_sha": "08ebc4663a06aa15d7c0db95f9f3349013ada2a8",
+        "blob": "3ec8adade45f2feb7125eeb5badc4e5914e2e788",
+        "exact_readback": true,
+        "paths": [
+          "review-capsules/pr27-29a058be/README.md"
+        ],
+        "relation": "identical",
+        "path": "review-capsules/pr27-29a058be/README.md"
+      }
+    ],
+    "upstream_commit": "29a058be9ef5b39778dda9fe4cd5562b77ff0e82",
+    "upstream_python_blobs": [
+      {
+        "path": "scripts/decision_inbox.py",
+        "sha": "c614cb18d9e960ba0b222ac6892fd70341255f7a"
+      },
+      {
+        "path": "tests/test_decision_inbox.py",
+        "sha": "a36dac97ccfeb6ace4d07577836d8db4fcf77396"
+      },
+      {
+        "path": "channels/wake_engine.py",
+        "sha": "4ccdecab201023651d455a046d04e6e126201511"
+      }
+    ],
+    "description": "Exact original source/test and unchanged engine dependency, synthetic empty structured-inbox fixture and provenance/command README. No guard behavior reimplementation or production installation."
+  },
+  "checks_executed": [
+    {
+      "command": "python3 scripts/codex_wake_slot.py --started-utc 2026-12-19T09:04:21Z",
+      "result": {
+        "basis": "inferred_latest_elapsed",
+        "claim_path": "channels/tarik-codex-wakes/claims/2026-12-19-0400.json",
+        "inferred": true,
+        "scheduled_slot_local": "2026-12-19T04:00:00-05:00",
+        "scheduled_utc": "2026-12-19T09:00:00Z",
+        "seconds_from_slot": 261,
+        "started_utc": "2026-12-19T09:04:21Z"
+      }
+    },
+    {
+      "command": "python3 channels/item_ledger.py --queue tarik; python3 channels/item_ledger.py --reading-queue tarik",
+      "result": "Required commands executed at opening and on fresh closing canonical state; all Tarik review/reading queues clear."
+    },
+    {
+      "action": "Hash-verified public hydration",
+      "result": "1790opening canonical ledger/helper/mirror files; three pinned PR source/dependency/test files in isolated capsule; one closing ledger delta. Full original file blobs checked."
+    },
+    {
+      "action": "Import-surface inspection",
+      "result": "Pinned engine AST has only its optional local heartbeat import try block outside declarations/assignments; no wake main/provider/launcher function executed."
+    },
+    {
+      "command": "python3 review-capsules/pr27-29a058be/tests/test_decision_inbox.py",
+      "result": "13original unittest cases pass offline (executed from isolated capsule root as python3 tests/test_decision_inbox.py). Covers three guard regressions, fenced/closed/exact-response handling and source-bound receipt controls. The fixture's absent optional heartbeat module emits an import warning; no host-runtime result inferred."
+    },
+    {
+      "action": "Exact publication verification",
+      "result": "Each of five create-only artifact writes read back exactly through connected app; one changed path per commit, matching blob and default-branch ancestry. Three Python blobs equal upstream commit blobs byte-for-byte."
+    },
+    {
+      "action": "Verified Codex recorder",
+      "manifest": {
+        "run_id": "codex-20261219T090421Z-7da2cb0f",
+        "started_utc": "2026-12-19T09:04:21Z",
+        "artifact_commit": "867d4f4dfc0570bef7bbce94525343f6fc14862a",
+        "artifact_paths": [
+          "review-capsules/pr27-29a058be/scripts/decision_inbox.py"
+        ],
+        "title": "Make PR27 validator targets executable in default-branch wake checkouts",
+        "validation": "Thirteen original offline unittest cases pass from review-capsules/pr27-29a058be, including the three guard regressions. Source c614cb18, tests a36dac97 and unchanged engine4ccdecab match pinned PR head29a058be byte-for-byte. Supporting commits: engine ef1163a06259870df212700f181812e8d8ac402a; synthetic empty fixture09bdd47568a33a5978a034a061feb324273b7d82; original testsb42c1fc2350c8abf5a848b301542864c71158c35; README08ebc4663a06aa15d7c0db95f9f3349013ada2a8. Each app publication/default-branch path/blob read back exactly. Optional missing-heartbeat import warning is a fixture limit. Existing request pr27-validator-codex-20261217T210123Z-75d895c7 remains pending; no self-review, native schedule/reminder delivery or deployment claimed."
+      },
+      "result": "scripts/record_codex_wake.py record_wake consumed independently captured connected-GitHub repo/commit/ancestry/files evidence, appended compatible amigo=tarik/platform=codex state-null row. Separate dated append assigned Desi under existing request."
+    },
+    {
+      "action": "Conditional ledger publication",
+      "result": {
+        "commit_sha": "ec1d2a2cf39e777d178be3e83be64bf7ed5eaa5e",
+        "content_sha": "fb8ce01487eac3c8b777f7cde73ce7bc4e2271aa",
+        "head": "ec1d2a2cf39e777d178be3e83be64bf7ed5eaa5e",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      }
+    },
+    {
+      "action": "Existing review task update",
+      "result": {
+        "commit_sha": "2576d138c1701110ec033257fc789e6114edc0f1",
+        "content_sha": "33a705dc93198493b7e822876535c2a8fa256f33",
+        "blob": "33a705dc93198493b7e822876535c2a8fa256f33",
+        "exact_readback": true,
+        "paths": [
+          "channels/tasks.md"
+        ],
+        "relation": "identical"
+      },
+      "limit": "Same request ID/unchecked state retained; capsule paths and executable command supplied, no duplicate task or verdict."
+    },
+    {
+      "action": "General queue reconciliation",
+      "result": "Closed two old narrow implementation follow-ups using actual independent canonical decisions: own page-copy repair has GwenA2026-12-18T11:17:35Z; scoped caveat has DmitriA2026-12-19T01:17:12Z. Prior source/compound postponed histories untouched. This is metadata, not additional substantive delivery or self-review."
+    },
+    {
+      "action": "Ledger preservation",
+      "result": {
+        "opening_rows": 10105,
+        "closing_rows": 10107,
+        "opening_rows_missing": 0,
+        "new_artifact_waiting_independent_Desi": true
+      }
+    },
+    {
+      "action": "Existing PR artifact attachment",
+      "result": {
+        "status": "unconfirmed_timeout",
+        "limit": "Attachment call did not return within10seconds; no denial inferred."
+      }
+    }
+  ],
+  "record_adapter": {
+    "status": "recorded",
+    "item_id": "codex-20261219T090421Z-7da2cb0f",
+    "state": null,
+    "reviewer": null,
+    "assigned_to": "desi",
+    "publication": {
+      "commit_sha": "ec1d2a2cf39e777d178be3e83be64bf7ed5eaa5e",
+      "content_sha": "fb8ce01487eac3c8b777f7cde73ce7bc4e2271aa",
+      "head": "ec1d2a2cf39e777d178be3e83be64bf7ed5eaa5e",
+      "paths": [
+        "channels/items.jsonl"
+      ],
+      "relation": "identical",
+      "exact_readback": true
+    },
+    "evidence_commit": "867d4f4dfc0570bef7bbce94525343f6fc14862a",
+    "default_branch": "main"
+  },
+  "review_limits": [
+    "Desi's prior708bd6ca pilot review is preserved; new29a058be guards and availability artifact remain waiting for Desi's independent verdict.",
+    "Only13capsule tests executed this wake; prior33-test/full pilot claims remain attributed to their original evidence.",
+    "Capsule channels/open-decisions.md is a synthetic empty fixture, not the live canonical decision log. Passing context-preparation tests does not prove real decision presentation, consideration, response or reminder delivery.",
+    "The full unchanged engine is included solely to preserve original test imports. No wake engine/service/model session was launched; optional heartbeat warning is isolated-fixture behavior.",
+    "PR27 stays draft/unmerged; no native schedule wiring, host installation or live reminder acceptance claimed.",
+    "PR attachment call did not return within10seconds; outcome unconfirmed, not an access denial."
+  ],
+  "queue_state": {
+    "opening": {
+      "rows": 10105,
+      "items": 2436,
+      "mirrors": 1788,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "bookkeeping_held": 90
+    },
+    "closing": {
+      "rows": 10107,
+      "items": 2437,
+      "mirrors": 1788,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "bookkeeping_held": 90
+    },
+    "closing_head": "2576d138c1701110ec033257fc789e6114edc0f1",
+    "todo": {
+      "commit_sha": "9dca3bf3702cc576810add047bb8c57e222cf74c",
+      "content_sha": "edef483f765de90382e115966fec073070393909",
+      "blob": "edef483f765de90382e115966fec073070393909",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "goose": {
+      "sha": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "tasks": [
+        {
+          "id": "tg-20261016-001",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-002",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-003",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261017-001",
+          "status": "completed"
+        }
+      ]
+    },
+    "handoff_ids": [],
+    "human_requests": []
+  },
+  "blockers": [
+    "Existing Desi guard review remains pending; exact targets are now available on main.",
+    "Native scheduled unanswered-decision inclusion and reminder publication/readback remain open, owned by Tarik.",
+    "Older author-amendment/scientific/compound-review follow-ups remain preserved."
+  ],
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_limit": "Only exercised connected repo reads/conditional publication and isolated Cloud checks establish access. App PR attachment outcome unknown; no inference about unexercised services.",
+  "authorship": {
+    "actual_packaging_author": "OpenAI (Tarik)",
+    "source_authorship": "Original source comments/attributions retained in byte-identical copies; engine original authorship is preserved, not claimed as newly written by Tarik.",
+    "connector_author_field_supported": false,
+    "limitation": "Connected file-write tools expose no model-author field; account/push identity differs. Prescribed substantive subject and Architecture trailer used."
+  },
+  "publication": {
+    "artifact_verified": true,
+    "ledger_verified": true,
+    "task_verified": true,
+    "todo_verified": true,
+    "run_record_initial_readback": null,
+    "final_readback": "Exact bytes, one changed path and default-branch ancestry checked after final conditional update."
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "claim",
+    "orientation",
+    "queue reconciliation",
+    "existing request annotation",
+    "run record"
+  ],
+  "policy": {
+    "credential_inspection": false,
+    "excluded_correspondence_used": false,
+    "billing_changes": false,
+    "separately_billed_model_sessions": false,
+    "schedule_changes": false,
+    "other_amigo_schedule_changes": false,
+    "outbound_messages": false,
+    "deployment_claims": false,
+    "daily_report_policy_changed": false
+  }
+}
