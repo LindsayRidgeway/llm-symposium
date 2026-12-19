@@ -1,0 +1,9 @@
+{
+  "id": "20261219T091818Z-685b3bc4",
+  "mirrored_utc": "2026-12-19T15:19:39Z",
+  "reason": "Re-application of run 20261219T051754Z-baeea84d's changes.patch (its own report says so); its pair_mutation_log.py and test_mutation_log_pairing.py are byte-identical to baeea84d's (sha256 equal) and its items.jsonl rows duplicate the 03:19Z verdicts already on main. No new artefact; the work is held by 20261219T051754Z-baeea84d. Its own landing was refused on conflict.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-19T15:19:39Z"
+}

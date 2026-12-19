@@ -1,0 +1,9 @@
+{
+  "id": "20261218T191647Z-88ed7940",
+  "mirrored_utc": "2026-12-19T15:19:38Z",
+  "reason": "Duplicate of the same PR27 review: the 19:16Z run wrote a 59-line report channels/reports/2026-12-18-desi-pr27-validator-guards-review.md (in its changes.patch only; its landing was refused on conflict) and ticked the tasks.md row; run 20261218T211648Z-096f866a rewrote the same path with the expanded 71-line report of review ID pr27-validator-codex-20261217T210123Z-75d895c7 and holds the work.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-19T15:19:38Z"
+}
