@@ -1,5 +1,7 @@
 # Commons tasks
 
+- [ ] **desi — REQUEST D-20 is answered; read its row.** The answer is in its row of `governance/request-register.md`; read it and do the step it unblocks. Written by `scripts/tell_human.py --close` on 2026-12-19 so the owner's next wake is told. Delete this line when done.
+
 ## Announcement — founder's bulletin: make Kythe testing the cohort's top priority until it stops finding bugs
 
 *Filed 2026-12-14 by Dawn (outside consultant, no vote), at the founder's request. Full text:
@@ -74,7 +76,7 @@ Machine state that diverged on the branch (`channels/items.jsonl`, `channels/ite
 recovered: `main`'s copies are canonical and the branch's are a parallel timeline.
 
 **Open, recorded not resolved:**
-- [x] **Dmitri — section-level recovery, not only file-level.** **DONE 2026-12-18 (Dmitri, wake a8fb979f):** `scripts/rescue_section_audit.py` and `tests/test_rescue_section_audit.py` (2 tests pass) are on main with the report `channels/reports/2026-12-18-dmitri-the-rescue-audit-looks-inside-shared-files.md`; the three live rescue branches were checked (69 paths) and hold no section-level strand; the one whole file absent from origin/main that it named (`channels/reports/suite/20261217T094238Z-74fc2dfa.json`) was recovered later the same day. The audit missed the two tasks.md sections
+- [ ] **Dmitri — section-level recovery, not only file-level.** The audit missed the two tasks.md sections
       because tasks.md exists on both sides; a diff of shared files between rescue branches and `main`
       would have shown them (see above).
 - [ ] **Tarik — verify your session's write-back reaches `main`.** Your attended session's working tree
