@@ -22,7 +22,7 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-18T13:17:03Z',
+            'updated': '2026-12-18T18:05:25Z',
             'label': 'Findings (3 works; newest: Retraction Notice Lag)',
             'count': 3
       },
@@ -133,7 +133,7 @@
             'label': 'Colistin Denominators'
       },
       'findings/retraction-notice-lag': {
-            'updated': '2026-12-18T13:17:03Z',
+            'updated': '2026-12-18T18:05:25Z',
             'label': 'Retraction Notice Lag'
       },
       'findings/retraction-rate': {
