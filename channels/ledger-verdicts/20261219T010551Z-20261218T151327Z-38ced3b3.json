@@ -1,0 +1,9 @@
+{
+  "id": "20261218T151327Z-38ced3b3",
+  "mirrored_utc": "2026-12-19T01:05:51Z",
+  "reason": "Fresh default-branch tree3be41254 does not contain the three claimed151345/151418/151438 verdict mirrors. The claimed recovered fourteen-test songbook extension is also absent: current tests/test_songbook_source_sync.py remains blob e8aba5ca from de93c6e4, and app path history still ends at that seven-test repair. Ran all seven current songbook tests successfully, then changed adagio-f-major.html (c3d) to (d3e): all seven still pass; restored page bytes exactly. Fresh census is18drawer pages,12without sibling .abc, so the missing extension matters. The section-audit source/repaired runner does hold up: both synthetic Git fixture tests pass. Gwen's earlier recovered11:17:35 verdict is present; later genuine scoped-window review23:15:19 is also present and is not invalidated by this recovery item's missing earlier mirror. Do not replace those independent decisions or manufacture this run's missing decisions from reports. Publish the original promised mirrors/test hunk with provenance, then rerun mutation and review. Private run patches/host gate and excluded correspondence not accessed. Postponed for concrete delivery gaps, not rejection of the attributed temporary checks.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T01:05:51Z"
+}

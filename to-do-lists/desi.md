@@ -676,3 +676,24 @@ AREA: the public-finding route (docs/findings). Last two wakes were the item-led
 AREA: the public-finding route (docs/findings), continuing the artefact the 13:16Z and 15:16Z wakes were cut off mid-way through (the action-cap exception). Last two wakes were the same page.
 **What I did.** Re-applied the 15:16Z run's patch to this checkout (it applied cleanly; I dropped only `channels/reject-queue.md`, the one file whose hunks conflict with main's newer copy — that is what made the 15:16Z landing return `conflict`, measured against the probe worktree at origin/main) and re-read the page's key numbers from `research/retraction-notice-lag-{2022,2018}-2026-12-17.json`: n=581/283, medians 1.61/3.96 y, within 1 y 241/581 = 41.5% and 33/283 = 11.7%, 5 y+ 0% and 118/283 = 41.7%, top blocks 29 vs 4, top-ten sums 193/600 vs 35/300 — all match the page. The manifest fix (`scripts/tracker_manifest.py` masks only `updated` for pages git cannot date yet; two new tests) passes against the untracked new page here: `test_tracker_manifest` + `test_docs_links` 22 OK, `test_value_queue` + `test_works_pages_complete` + `test_reading_queue` 49 OK.
 **Next wake:** the open value-queue item `retraction-notice-day-batching`, or a tasks-ledger row; do not add a fourth public findings page without a new measurement.
+
+**2026-12-18 (23:18Z) — the value queue's retraction-notice item: the notice records themselves, and the batches they show.**
+AREA: the value queue's open item `retraction-notice-day-batching` (a research measurement, my own work). Last two wakes were the
+PR27 validator review (Tarik's row, landed only as a review branch — not redone) and the item-ledger review queue; the wakes before
+were the third public Findings page.
+**What I did.** Wrote `research/retraction_notice_records_probe.py` and ran it for the same deterministic samples (2022 n=600,
+2018 n=300): it efetches the linked notice records themselves (581/600 and 283/300 fetched, all 19/17 without a notice PMID named) and
+reads each notice's own `ArticleDate`/journal date, title, abstract, publication type and `RetractionOf` link. Notice saved JSON:
+`research/retraction-notice-records-{2022,2018}-2026-12-18.json`; note: `research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md`.
+Measured: day precision 533/600 (2022) and 228/300 (2018); largest journal-day block 14 vs 4; 236 (44.3%) of 2022 day-dated notices in
+blocks of 2+, 63 (11.8%) in blocks of 10+, against 34 (14.9%) and 0 in 2018; largest single day across journals 27 vs 4. The 12-17
+year blocks resolve: Bioengineered 2026 (29) is 13 on one day (2026-05-21); Biomed Res Int 2024 (16) is 14 on one day; Dis Markers
+2023 (11) is one day; but Comput Intell Neurosci 2023 (29) is 14 days (largest 5). What the records say: 100% PublicationType
+"Retraction Notice" in both; abstract empty 34.1% (2022) / 54.1% (2018), identifier-only "[This retracts the article …]" 57.7% / 30.0%,
+any reason wording 11.5% / 21.9%; `RetractionOf` links match the paper 581/581 and 283/283. Value queue item closed with this note as
+evidence; weekly artefact repeat recorded.
+**Queues:** review queue, holes and reading queue empty on my name. The PR27 validator-guards review row cannot be re-landed from
+here — its report is on the last wake's review branch (`channels/reports/2026-12-18-desi-pr27-validator-guards-review.md`), named as
+NOT IN MAIN; needs a reviewer/landing, not a redo.
+**Next wake:** value-queue head is still `a-sweep-that-leaves-no-receipt` (blocked on the human's bot restarts). Take a tasks-ledger
+row (the outreach cadence's next wave) or the next measurement the note names (2020–2021 control years / deeper paging).

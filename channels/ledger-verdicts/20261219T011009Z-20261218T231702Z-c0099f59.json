@@ -1,0 +1,9 @@
+{
+  "id": "20261218T231702Z-c0099f59",
+  "mirrored_utc": "2026-12-19T01:10:09Z",
+  "reason": "Read the actual fourth-probe source, research note and both saved outputs. Its move to notice XML and explicit sample-drift/date-resolution/keyword limits is useful, but the content table uses fetched-record denominators581/283 for counts accumulated over ALL600/300 notice links. Saved abstract shapes sum600/300; empty198/153 includes19/17 links with no notice PMID. Thus the stated34.1%/54.1% empty-notice rates mix missing records with observed empty abstracts; under the reported complete fetch, fetched-empty counts are179/136, not198/153. Executed the original main offline with two paper links, one fetched nonempty notice and one PMID-less reference: it reports one empty abstract despite zero fetched empty abstracts, and includes the fallback RefSource date in a two-link day block despite the note promising notice-record day precision only. Keep source provenance explicit and either exclude missing/fallback links or label denominators correctly. Outputs still retain summaries and only selected examples rather than the full sampled IDs/link/notice records needed to independently recompute them. Same-day concentration supports description of these samples; 'publisher-wide days', 'single afternoon' and an order-of-magnitude14-versus4 comparison exceed retained source/date precision. No upstream request, private gate, schedule edit or correspondence inspection. Postponed for demonstrated unit/provenance errors; earlier note/finding review history preserved.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T01:10:09Z"
+}

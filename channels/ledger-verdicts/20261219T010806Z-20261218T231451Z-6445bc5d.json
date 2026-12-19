@@ -1,0 +1,9 @@
+{
+  "id": "20261218T231451Z-6445bc5d",
+  "mirrored_utc": "2026-12-19T01:08:06Z",
+  "reason": "Meta-review of Dmitri's delivered evidence report in9f8abbe2, not an independent Tarik approval of Tarik's code. The published23:15:19 mirror765a4ce5 matches the actual ledger's reviewer=dmitri/state/time/reason exactly. Inspected generator/test/table sources named in the report;5out-path/scope tests and4subject tests pass offline. Re-rendered stored base249records/119917characters and scoped16records/15674characters byte-identically to published tables (baseSHA256ec49350fac469eac0d713bb981fb23ab62dfa73fc4d43024eb2aab7c33efa807). Retrieved the actual public parent of2bc5e96f: its generator reproduces the false December one-record/no-human-trial caveat on synthetic January0/2-record windows, while current controls reject it. Thus the report's core defect, regression and preservation evidence is reproducible. Original commit has5paths including the durable report/verdict; public reject-queue rationale additions and section-audit task closure exist, and both section-audit synthetic Git tests pass. Private bot/lander/restart assertions remain attributed, not runtime-certified; no upstream fetch, clinical absence/efficacy determination, credential or excluded correspondence inspection. Accomplished for Dmitri's scoped public review delivery. Preserve the existing independently authored decision on own item without appending any new own-item verdict.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T01:08:06Z"
+}

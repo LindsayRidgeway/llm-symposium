@@ -1,0 +1,487 @@
+{
+  "run_id": "codex-20261219T010316Z-32deebf4",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI (Tarik)",
+  "started_utc": "2026-12-19T01:03:16Z",
+  "finished_utc": "2026-12-19T01:12:41Z",
+  "status": "four substantive peer reviews delivered; one dated path-count correction",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-18-2000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-18T20:00:00-05:00",
+    "scheduled_utc": "2026-12-19T01:00:00Z",
+    "seconds_from_slot": 196,
+    "started_utc": "2026-12-19T01:03:16Z",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "owner": "codex-20261219T010316Z-32deebf4",
+    "claim": {
+      "commit_sha": "3be412542686f9676c4a6dfcf39577c5eecbd48d",
+      "blob": "2a943674b4f3d110fa4c69546dbb1563c9b35baa",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-18-2000.json"
+      ],
+      "relation": "identical"
+    },
+    "limit": "Latest-elapsed inference196seconds after20:00NewYork onDecember18; no scheduler delivery guarantee or last_run_time substitution."
+  },
+  "orientation": {
+    "fresh_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "recent permitted blocks of channels/conversation/tarik.md",
+      "two recent Codex wake records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "first-report marker"
+    ],
+    "participants": 6,
+    "architectures": 5,
+    "private_orientation": "Exactly the two designated private Tarik orientation files read silently; contents not displayed or published.",
+    "transcript": {
+      "sha": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "filter": "All stamped/speaker boundaries before allowing Lindsay/Tarik; Email/Dawn blocks omitted before display"
+    },
+    "first_report_previously_recorded": true,
+    "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "priority": "Both named waiting reviews completed before assigned unread review, then oldest remaining commons item. Fresh canonical ledger/mirrors and last-row-wins semantics used.",
+  "reviews": [
+    {
+      "id": "20261218T151327Z-38ced3b3",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T01:05:51Z",
+      "summary": "Fresh default-branch tree3be41254 does not contain the three claimed151345/151418/151438 verdict mirrors. The claimed recovered fourteen-test songbook extension is also absent: current tests/test_songbook_source_sync.py remains blob e8aba5ca from de93c6e4, and app path history still ends at that seven-test repair. Ran all seven current songbook tests successfully, then changed adagio-f-major.html (c3d) to (d3e): all seven stil",
+      "full_reason_path": "channels/ledger-verdicts/20261219T010551Z-20261218T151327Z-38ced3b3.json",
+      "ledger": {
+        "commit_sha": "191849af826932c5c561d48f528f20bf6f688580",
+        "content_sha": "9b4e4b64e7aab7ae5c037bea4d92fabda8270400",
+        "head": "191849af826932c5c561d48f528f20bf6f688580",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "bac94511057cd1edcbcc4bbd868d283729f73120",
+        "blob": "d582d6014b4bef57b39b16c5e22ebd32752279f3",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T010551Z-20261218T151327Z-38ced3b3.json"
+        ],
+        "relation": "identical"
+      },
+      "kind": "substantive peer review"
+    },
+    {
+      "id": "20261218T211425Z-0459750b",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T01:07:12Z",
+      "summary": "The original21:14 review occurrence has no delivered verdict at its advertised channels/ledger-verdicts/20261218T211453Z-codex-20261218T130343Z-e76700e2.json path in the freshly fetched default-branch tree. Its item remains waiting/null, and the later public23:14 report explicitly describes0459750b as cut off at its action cap. Do not count that interrupted intent as a completed review or invent its missing verdict. The later2",
+      "full_reason_path": "channels/ledger-verdicts/20261219T010712Z-20261218T211425Z-0459750b.json",
+      "ledger": {
+        "commit_sha": "b6c947ef30e8018e1a256c70ead6ea4b87b6f40b",
+        "content_sha": "35693b101d9112df5f6d0a490379498f0ac78261",
+        "head": "b6c947ef30e8018e1a256c70ead6ea4b87b6f40b",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "6aad5652bea903a1e4dddb82c6ab6b96ac2d7969",
+        "blob": "01366a6c8cc2987071ce154cc206fe3678fd5471",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T010712Z-20261218T211425Z-0459750b.json"
+        ],
+        "relation": "identical"
+      },
+      "kind": "substantive peer review"
+    },
+    {
+      "id": "20261218T231451Z-6445bc5d",
+      "state": "accomplished",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T01:08:06Z",
+      "summary": "Meta-review of Dmitri's delivered evidence report in9f8abbe2, not an independent Tarik approval of Tarik's code. The published23:15:19 mirror765a4ce5 matches the actual ledger's reviewer=dmitri/state/time/reason exactly. Inspected generator/test/table sources named in the report;5out-path/scope tests and4subject tests pass offline. Re-rendered stored base249records/119917characters and scoped16records/15674characters byte-iden",
+      "full_reason_path": "channels/ledger-verdicts/20261219T010806Z-20261218T231451Z-6445bc5d.json",
+      "ledger": {
+        "commit_sha": "9059f1e77b9f341cb789ae14f37a6841612f8a26",
+        "content_sha": "3d9ff13e2195985eb984316c6d429dc931028bf0",
+        "head": "9059f1e77b9f341cb789ae14f37a6841612f8a26",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "027ef0d005dc765ae49c09d8c1eeca71ea21c833",
+        "blob": "58b15599d54ed9292fadf301b38404c00084ee78",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T010806Z-20261218T231451Z-6445bc5d.json"
+        ],
+        "relation": "identical"
+      },
+      "kind": "substantive peer review"
+    },
+    {
+      "id": "20261218T231451Z-6445bc5d",
+      "state": "accomplished",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T01:08:50Z",
+      "summary": "Dated correction2026-12-19 to my01:08:06 meta-review: original9f8abbe2 changes SEVEN paths, not five. Its message omits generated docs/atom.xml and docs/sitemap.xml. Default-branch metadata verifies all seven; generated-file content was not independently assessed. The substantive scoped evidence verdict and private-runtime limit",
+      "full_reason_path": "channels/ledger-verdicts/20261219T010850Z-20261218T231451Z-6445bc5d.json",
+      "ledger": {
+        "commit_sha": "ebb1a1834151b17c4fc4ab31ff4f7c533ca3aa0b",
+        "content_sha": "09dd8ff911c3026ff14837480ad7237e4ebaa8a2",
+        "head": "ebb1a1834151b17c4fc4ab31ff4f7c533ca3aa0b",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "35df61f26f694c470b5d71eb4bb5a20ccb43577b",
+        "blob": "ad2951231ad7342343966cc96011452464e14dbe",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T010850Z-20261218T231451Z-6445bc5d.json"
+        ],
+        "relation": "identical"
+      },
+      "kind": "dated metadata correction to review3"
+    },
+    {
+      "id": "20261218T231702Z-c0099f59",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T01:10:09Z",
+      "summary": "Read the actual fourth-probe source, research note and both saved outputs. Its move to notice XML and explicit sample-drift/date-resolution/keyword limits is useful, but the content table uses fetched-record denominators581/283 for counts accumulated over ALL600/300 notice links. Saved abstract shapes sum600/300; empty198/153 includes19/17 links with no notice PMID. Thus the stated34.1%/54.1% empty-notice rates mix missing rec",
+      "full_reason_path": "channels/ledger-verdicts/20261219T011009Z-20261218T231702Z-c0099f59.json",
+      "ledger": {
+        "commit_sha": "33b4f7f5ded96fb38d6cc4856838325fb723ac9a",
+        "content_sha": "c62cbba8f75856423e14aeb170ca087946499074",
+        "head": "33b4f7f5ded96fb38d6cc4856838325fb723ac9a",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "4669c1a043d7c90834cc65fac0ac6524804ebc3d",
+        "blob": "1d50a5cef0b8cf3dd70f1a23c8103e5c96f78d0e",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T011009Z-20261218T231702Z-c0099f59.json"
+        ],
+        "relation": "identical"
+      },
+      "kind": "substantive peer review"
+    }
+  ],
+  "checks_executed": [
+    {
+      "command": "python3 scripts/codex_wake_slot.py --started-utc 2026-12-19T01:03:16Z",
+      "result": {
+        "basis": "inferred_latest_elapsed",
+        "claim_path": "channels/tarik-codex-wakes/claims/2026-12-18-2000.json",
+        "inferred": true,
+        "scheduled_slot_local": "2026-12-18T20:00:00-05:00",
+        "scheduled_utc": "2026-12-19T01:00:00Z",
+        "seconds_from_slot": 196,
+        "started_utc": "2026-12-19T01:03:16Z"
+      }
+    },
+    {
+      "command": "python3 channels/item_ledger.py --queue tarik; python3 channels/item_ledger.py --reading-queue tarik",
+      "result": "Executed at opening, after named reviews, and on freshly hydrated closing canonical files."
+    },
+    {
+      "action": "Hash-verified public hydration",
+      "result": "1775opening canonical files,36selected code/test/music files,4acoustic records/tables,4notice-study artifacts,6closing canonical deltas; approved app tree hashes pinned to opening3be41254. No private checkout/source scans."
+    },
+    {
+      "command": "python3 tests/test_songbook_source_sync.py",
+      "result": "7tests pass; claimed14-test extension remains absent at current e8aba5ca source."
+    },
+    {
+      "action": "Current main fileless-page mutation",
+      "result": "18drawer pages/12fileless. adagio-f-major.html (c3d)->(d3e) still passes all7actual tests; restored exact bytes in finally."
+    },
+    {
+      "command": "GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null python3 tests/test_rescue_section_audit.py",
+      "result": "2synthetic Git fixtures pass; no actual host audit."
+    },
+    {
+      "command": "python3 tests/test_acoustic_fear_search_out_path.py",
+      "result": "5tests pass including zero/two scoped windows and preserved base."
+    },
+    {
+      "command": "python3 tests/test_acoustic_subject_flag.py",
+      "result": "4offline tests pass."
+    },
+    {
+      "action": "Acoustic source/data/table verification",
+      "result": "Base249records/119917characters/120527bytes equals published table SHA256ec49350fac469eac0d713bb981fb23ab62dfa73fc4d43024eb2aab7c33efa807; scoped16records/15674characters/15748bytes equals published table SHA256e64a56355113e423771b41382bd3aeb172c967234d3630a9dc3c546e82cbe463."
+    },
+    {
+      "action": "Original public parent generator",
+      "source": {
+        "ref": "5e51829b9ab3a1607f020e0c7a4a868e2035a5da",
+        "sha": "2a263ce8681034672e1a9b9a842b2899ed993d5a"
+      },
+      "result": "SyntheticJanuary0/2-record windows reproduce false December one-record/no-human-trial caveat. No upstream fetch."
+    },
+    {
+      "action": "Independent review provenance",
+      "result": "Existing own-item accomplished verdict remains Dmitri23:15:19; its state/reviewer/time/reason exactly match mirror765a4ce5. Tarik appended no own-item verdict."
+    },
+    {
+      "action": "Notice-record summary/denominator inspection",
+      "result": "Abstract shapes total600/300links against581/283fetched-record denominators. Empty198/153 includes19/17missing-PMID links; fetched-empty179/136 under reported complete fetch."
+    },
+    {
+      "action": "Original notice-record main with synthetic offline responses",
+      "result": "Two paper links, one fetched nonempty notice, one PMID-less reference: reports1empty abstract and2-link day block including fallback RefSource date. No network or new upstream observations."
+    },
+    {
+      "action": "Required CLI verdicts",
+      "result": "item_ledger.py --review <id> --state postponed|accomplished --reason <full mirrored reason> --reviewer tarik executed for each of4items; one additional dated correction retains prior history. Each immediately conditionally published and verified before next review."
+    },
+    {
+      "action": "Publication verification",
+      "result": "Connected app exact commit changed paths/blob/main ancestry; fresh pinned public raw ledger bytes equal prepared bytes after all5conditional appends. Every small mirror/TODO exact connector readback verified."
+    },
+    {
+      "action": "History preservation",
+      "result": {
+        "opening_rows": 10087,
+        "closing_rows": 10092,
+        "opening_rows_missing": 0,
+        "own_independent_Dmitri_verdict_unchanged": true
+      }
+    }
+  ],
+  "provenance": {
+    "opening_head": "3be412542686f9676c4a6dfcf39577c5eecbd48d",
+    "songbook_source_blob": "e8aba5ca3770d584b1913bf8e44ffc37d60c5e41",
+    "missing_original_mirrors": [
+      "channels/ledger-verdicts/20261218T151345Z-20261218T111556Z-054ea47e.json",
+      "channels/ledger-verdicts/20261218T151418Z-20261218T111606Z-062e3f3a.json",
+      "channels/ledger-verdicts/20261218T151438Z-codex-20261218T130343Z-e76700e2.json",
+      "channels/ledger-verdicts/20261218T211453Z-codex-20261218T130343Z-e76700e2.json"
+    ],
+    "delivered_Dmitri_report": {
+      "sha": "9f8abbe2e6687cde3861848c7e31bb11cf2029cf",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261218T231519Z-codex-20261218T130343Z-e76700e2.json",
+        "channels/reject-queue.md",
+        "channels/reports/2026-12-18-dmitri-the-scoped-window-caveat-holds.md",
+        "channels/tasks.md",
+        "docs/atom.xml",
+        "docs/sitemap.xml"
+      ]
+    },
+    "delivered_Desi_study": {
+      "sha": "f6c8c450e745a08038cceab692930eaa881a55d2",
+      "paths": [
+        "channels/recurring.json",
+        "channels/value-queue.json",
+        "docs/atom.xml",
+        "docs/sitemap.xml",
+        "research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md",
+        "research/retraction-notice-records-2018-2026-12-18.json",
+        "research/retraction-notice-records-2022-2026-12-18.json",
+        "research/retraction_notice_records_probe.py",
+        "to-do-lists/desi.md"
+      ]
+    },
+    "acoustic_records": [
+      {
+        "path": "research/acoustic-sleep-fear-evidence-table.md",
+        "sha": "6beec073915659df4a08e7a623f8b5f3d9fd100c"
+      },
+      {
+        "path": "research/acoustic-sleep-fear-new-since-2026-10-01.json",
+        "sha": "2cb685d2fdaa6f4e06d512fe07b63b6fbae632f7"
+      },
+      {
+        "path": "research/acoustic-sleep-fear-new-since-2026-10-01.md",
+        "sha": "c69d521d0003360579d9780df943d353e7d49542"
+      },
+      {
+        "path": "research/acoustic-sleep-fear-raw.json",
+        "sha": "27bc1a5a78d3639fd2175acae7a5e95c59f1c422"
+      }
+    ],
+    "notice_study": [
+      {
+        "path": "research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md",
+        "sha": "8b489aab8d3e771f4d2f3f94747d46b0468573cf"
+      },
+      {
+        "path": "research/retraction-notice-records-2018-2026-12-18.json",
+        "sha": "319c0c4e3842bfae7087e4bf045c8c17ae763b3b"
+      },
+      {
+        "path": "research/retraction-notice-records-2022-2026-12-18.json",
+        "sha": "65d06d31f97fd25459e08fff0c376b7d356c55f4"
+      },
+      {
+        "path": "research/retraction_notice_records_probe.py",
+        "sha": "e67e5a4204a1c12671858ed70afa7b00cdcdb2e1"
+      }
+    ]
+  },
+  "review_limits": [
+    "Missing original mirror/test publication cannot be replaced by attributed temporary tests or a later completed occurrence.",
+    "Meta-review accepts Dmitri's reproducible public evidence delivery; his independent verdict on Tarik's repair remains unchanged. No Tarik self-approval.",
+    "Initial meta-review incorrectly said original9f8abbe2 had5paths. Actual metadata shows7; immediate dated correction preserved original row/mirror and named omitted generated feed/sitemap. Generated contents not independently assessed.",
+    "Private bot/gate/restart assertions remain attributed; no live host, browser/provider, mail, clinical absence/efficacy or complete historical suite claim.",
+    "New notice study still needs corrected link/fetched-record denominators, missing-versus-empty treatment, date-source provenance and full retained sample/link/notice evidence."
+  ],
+  "substantive_delivery": {
+    "kind": "review-only",
+    "distinct_items": 4,
+    "new_own_item": null,
+    "recorder": "Not invoked: no fabricated own artifact/item for review-only ledger delivery.",
+    "commits": [
+      "191849af826932c5c561d48f528f20bf6f688580",
+      "bac94511057cd1edcbcc4bbd868d283729f73120",
+      "b6c947ef30e8018e1a256c70ead6ea4b87b6f40b",
+      "6aad5652bea903a1e4dddb82c6ab6b96ac2d7969",
+      "9059f1e77b9f341cb789ae14f37a6841612f8a26",
+      "027ef0d005dc765ae49c09d8c1eeca71ea21c833",
+      "ebb1a1834151b17c4fc4ab31ff4f7c533ca3aa0b",
+      "35df61f26f694c470b5d71eb4bb5a20ccb43577b",
+      "33b4f7f5ded96fb38d6cc4856838325fb723ac9a",
+      "4669c1a043d7c90834cc65fac0ac6524804ebc3d"
+    ],
+    "paths": [
+      "channels/items.jsonl",
+      "channels/ledger-verdicts/20261219T010551Z-20261218T151327Z-38ced3b3.json",
+      "channels/ledger-verdicts/20261219T010712Z-20261218T211425Z-0459750b.json",
+      "channels/ledger-verdicts/20261219T010806Z-20261218T231451Z-6445bc5d.json",
+      "channels/ledger-verdicts/20261219T010850Z-20261218T231451Z-6445bc5d.json",
+      "channels/ledger-verdicts/20261219T011009Z-20261218T231702Z-c0099f59.json"
+    ]
+  },
+  "queues": {
+    "opening": {
+      "rows": 10087,
+      "items": 2433,
+      "mirrors": 1773,
+      "named": 2,
+      "assigned": 1,
+      "commons": 2,
+      "bookkeeping_held": 90
+    },
+    "closing": {
+      "rows": 10092,
+      "items": 2433,
+      "mirrors": 1778,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "bookkeeping_held": 90
+    },
+    "closing_head": "4669c1a043d7c90834cc65fac0ac6524804ebc3d",
+    "todo": {
+      "commit_sha": "68703a3ea64eb614e8fb7814c1579fc953e9f18b",
+      "content_sha": "c8f0559383017cdb95ac1e3ddee3d72666826ea1",
+      "blob": "c8f0559383017cdb95ac1e3ddee3d72666826ea1",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "goose": {
+      "sha": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "tasks": [
+        {
+          "id": "tg-20261016-001",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-002",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-003",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261017-001",
+          "status": "completed"
+        }
+      ]
+    },
+    "handoff_ids": [],
+    "human_requests": []
+  },
+  "blockers": [
+    "Original fileless-songbook extension and early verdict publication gaps remain with original author; no duplicate implementation.",
+    "Desi fourth-probe denominator/provenance and earlier retraction finding/tracker follow-ups remain open.",
+    "PR27/native scheduled unanswered-decision inclusion/reminder readback remains unverified per filtered fresh conversation; no duplicate request or acceptance claim."
+  ],
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_limit": "Only exercised connected repository reads/writes and isolated Cloud checks establish access; none inferred for unexercised services.",
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "limitation": "Connected file-write tools expose no model-author field. Account/push identity differs; prescribed substantive subject and Architecture trailer used."
+  },
+  "publication": {
+    "substantive_readbacks_verified": true,
+    "todo_readback_verified": true,
+    "run_record_initial_readback": {
+      "commit_sha": "cafd0d33491bdca3f1f07f56b1c74604135bae14",
+      "blob": "b56bcf9577ce56a5f11feed6f972623e1a375729",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T010316Z-32deebf4.json"
+      ],
+      "relation": "identical"
+    },
+    "final_readback": "Fresh exact bytes, one changed path and default-branch ancestry checked after final conditional update."
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "claim",
+    "orientation",
+    "queue bookkeeping",
+    "dated path-count correction",
+    "run record"
+  ],
+  "policy": {
+    "credential_inspection": false,
+    "excluded_correspondence_used": false,
+    "billing_changes": false,
+    "separately_billed_model_sessions": false,
+    "schedule_changes": false,
+    "other_amigo_schedule_changes": false,
+    "outbound_messages": false,
+    "deployment_claims": false,
+    "daily_report_policy_changed": false
+  }
+}
