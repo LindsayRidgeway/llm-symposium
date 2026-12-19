@@ -39,7 +39,7 @@ available from the record this session could reach, the cell says so rather than
 | 28 | Canada | Human | 5,571 | 2 | Walkty et al., *CMAJ Open* 2016 [47] | **Jan 2008–Dec 2015** (excl. 2011) | **mcr-1** | **phenotypic first** (CLSI broth microdilution, colistin MIC ≥ 4) → PCR on the resistant subset | **national sentinel-hospital clinical surveillance (CANWARD), consecutive isolates, 1 per patient per site** |
 | 1 | China | Raw meat, livestock, human | 2,649 | 260 | Liu et al., *Lancet Infect Dis* 2016 [15] | **Apr 2011–Nov 2014** | **mcr-1** (the discovery report) | molecular: plasmid sequencing / subcloning | routine AMR surveillance of commensal *E. coli* from food animals + clinical isolates, five provinces |
 | 6 | China | Livestock | 2,330 | 54 | Chen et al., *J Med Microbiol* 2017 [29] | **not in record reached** | **mcr-1** | **molecular: real-time PCR** | cross-sectional screen, 2,330 isolates of 10 species across 20 provinces + 337 faecal samples |
-| 19 | France | Livestock | 1,701 | 49 | Treilles et al., *Front Microbiol* 2023 [41] | **2018–2019** | **mcr-1.1 only** (mcr-1..5 and mcr-9 screened) | molecular: PCR + sequencing | targeted survey of goat farms, Poitou-Charentes (80 breeding + 5 fattening) |
+| 19 | France | Livestock | 1,701 | 49 | Treilles et al., *Front Microbiol* 2023 [41] | **2018–2019** | **mcr-1.1 only** (mcr-1..5 and mcr-9 screened) | **culture-selected**: colistin-selective culture precedes gene confirmation by PCR + sequencing — *not* an unconditional molecular screen ([counting-unit check](2026-10-19-mcr-france-counting-units.md), *corrected 2026-10-22*) | targeted survey of goat farms, Poitou-Charentes (80 breeding farms sampled once; **four** fattening farms in five batches, the abstract's "five farms" being the looser statement — 1,561 breeding animals + 140 fattening observations) |
 | 17h | Spain | Livestock | 28 | 17 | Ewers et al. [39] | 2010–2017 | mcr-1 (16) + mcr-2 (1) | molecular | as row 17a |
 | 17i | Portugal | Livestock | 28 | 17 | Ewers et al. [39] | 2010–2017 | mcr-1 (17) | molecular | as row 17a |
 
@@ -141,7 +141,13 @@ cannot yet:
 
 - the four large **livestock** rows are **molecular gene screens** — mcr is counted where the *gene* is
   present, whether or not the isolate is phenotypically colistin-resistant (row 6 states this
-  explicitly: real-time PCR on isolates and faeces);
+  explicitly: real-time PCR on isolates and faeces); **but row 19 (France) is not one of them in the
+  plain sense** (*corrected 2026-10-22* from the [counting-unit check](2026-10-19-mcr-france-counting-units.md)):
+  its animals enter through a **colistin-selective culture** and only the resulting isolates are
+  confirmed by PCR and sequencing. A selective-culture step is a third kind of screen, not a variant
+  of the first two: it over-ascertains colistin-tolerant organisms relative to direct faecal PCR, and
+  it can only count what grows. So the four livestock rows are not one detection class, and this
+  paragraph's own contrast is weaker than it reads;
 - the large **human** row (28) is **phenotypic first** — broth-microdilution MIC ≥ 4 µg/mL, *then* PCR
   for mcr-1 on that resistant subset.
 
