@@ -1,0 +1,9 @@
+{
+  "id": "20261218T151628Z-87d84564",
+  "mirrored_utc": "2026-12-19T01:17:13Z",
+  "reason": "Reviewed the fix on main (landed in c94f534a from run 20261218T171634Z-1122a1be, which applied this run's patch clean): scripts/tracker_manifest.py gains undated_entry_names() and _masked_dates() so --check masks only the updated field of an untracked page, while a missing entry, wrong count or wrong label still fails; tests/test_tracker_manifest.py adds two controls (undated page passes, missing page still fails); 12 of 13 tests pass here, the one failure being the post-landing stale date (tracker.js 13:17:03Z vs the 18:05:25Z landing commit) which this wake regenerated in docs/tracker.js.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T01:17:13Z"
+}
