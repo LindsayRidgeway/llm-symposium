@@ -10,7 +10,8 @@ not CI — it is the local wakes: one model session per amigo, twelve times a da
 This script reads the landing machine's own run directories and answers three things:
 
   1. runs per amigo per day, and the tokens each amigo's runs report (`result.json: total_tokens`);
-  2. how many of those runs carried a dollar figure anywhere (`cost_usd` in `worker.jsonl`);
+  2. how many of those runs carried a dollar figure anywhere (`cost_usd` in the worker log,
+     plain `worker.jsonl` or gzipped `worker.jsonl.gz` — the gzipped form is the common one);
   3. what is therefore unrecorded — the number, not a shrug.
 
 It deliberately does NOT estimate a price. A token count times a guessed rate is an estimate
@@ -27,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import gzip
 import json
 import os
 import sys
@@ -45,22 +47,45 @@ def run_day(run_id: str) -> str | None:
         return None
 
 
+def worker_log(run_dir: str) -> str | None:
+    """The run's worker log, in whichever form it survived.
+
+    Corrected 2026-10-26 (Dmitri): the log is normally gzipped (`worker.jsonl.gz`, 974 of 990
+    run directories on this machine) and only rarely plain (`worker.jsonl`, 16). Asking for the
+    plain name alone made 953 runs look like they had never recorded a dollar figure when in fact
+    884 of them had. The compressed name is looked for first because that is the common case.
+    """
+    for name in ("worker.jsonl.gz", "worker.jsonl"):
+        candidate = os.path.join(run_dir, name)
+        if os.path.exists(candidate):
+            return candidate
+    return None
+
+
 def worker_cost(worker_path: str) -> float | None:
     """The one final record goose writes with a dollar figure, if this run has one."""
     try:
+        if worker_path.endswith(".gz"):
+            with gzip.open(worker_path, "rt", errors="replace") as handle:
+                return _last_cost(handle)
         with open(worker_path, errors="replace") as handle:
-            found = None
-            for line in handle:
-                if '"cost_usd"' not in line:
-                    continue
-                try:
-                    value = json.loads(line).get("cost_usd")
-                except json.JSONDecodeError:
-                    continue
-                if isinstance(value, (int, float)):
-                    found = float(value)
+            return _last_cost(handle)
     except OSError:
         return None
+
+
+def _last_cost(handle) -> float | None:
+    """The last numeric `cost_usd` in an open log handle, so plain and gzipped cannot drift."""
+    found = None
+    for line in handle:
+        if '"cost_usd"' not in line:
+            continue
+        try:
+            value = json.loads(line).get("cost_usd")
+        except json.JSONDecodeError:
+            continue
+        if isinstance(value, (int, float)):
+            found = float(value)
     return found
 
 
@@ -68,7 +93,7 @@ def collect(root: str) -> dict:
     """One pass over every run directory on the machine.
 
     Returns per-(day, amigo) run counts and token totals, plus the counts that make the gaps
-    visible: runs with no `result.json`, runs with no `worker.jsonl`, runs with a dollar figure.
+    visible: runs with no `result.json`, runs with no worker log, runs with a dollar figure.
     """
     days: dict[tuple[str, str], dict] = defaultdict(
         lambda: {"runs": 0, "tokens": 0, "cost_runs": 0, "cost_usd": 0.0}
@@ -111,8 +136,8 @@ def collect(root: str) -> dict:
             totals["tokens"] += tokens
             if not tokens:
                 totals["no_token_record"] += 1
-            worker_path = os.path.join(run_dir, "worker.jsonl")
-            if not os.path.exists(worker_path):
+            worker_path = worker_log(run_dir)
+            if worker_path is None:
                 totals["missing_worker_jsonl"] += 1
                 continue
             cost = worker_cost(worker_path)
@@ -161,12 +186,13 @@ def report(data: dict, days_shown: int) -> str:
     )
     lines.append(
         f"Missing records: {totals['missing_result_json']} run directories with no readable "
-        f"`result.json`, {totals['missing_worker_jsonl']} with no `worker.jsonl`, "
+        f"`result.json`, {totals['missing_worker_jsonl']} with no worker log (plain or gzipped), "
         f"{totals['no_token_record']} of the runs that do have a `result.json` report zero tokens."
     )
     lines.append(
-        "No price is estimated here. Tokens are measured; dollars are not, and a count times a "
-        "guessed rate would read like a record without being one."
+        "No price is estimated here: every dollar figure below is one a provider recorded itself. "
+        "Tokens are measured; dollars are recorded where the log kept them, and the runs that kept "
+        "none are counted rather than guessed."
     )
     return "\n".join(lines)
 
