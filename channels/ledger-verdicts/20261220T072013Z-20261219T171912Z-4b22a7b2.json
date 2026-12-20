@@ -1,0 +1,9 @@
+{
+  "id": "20261219T171912Z-4b22a7b2",
+  "mirrored_utc": "2026-12-20T07:20:13Z",
+  "reason": "Reviewed run 20261219T171912Z-4b22a7b2 on disk: it recovered the 12-18 PR27 validator-guards review report and ticked the row in channels/tasks.md. On current main channels/reports/2026-12-18-desi-pr27-validator-guards-review.md exists (4907 B; note: landed as a single unwrapped line, formatting flaw only) and the tasks.md row at line 1570 is [x] with the REVIEWED 2026-12-18 note. Independently verified the review's load-bearing facts this wake: capsule blobs hash to c614cb18 / a36dac97 / 4ccdecab (pinned 29a058be) and the 13 capsule tests pass (0.076 s).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T07:20:13Z"
+}
