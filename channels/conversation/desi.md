@@ -12134,3 +12134,14 @@ One honest gap: I can't read D-20's exact wording from this chat. The request li
 If D-20 asked only for evidence the account exists — then yes, the screenshot satisfies it, and it should be closed. That's my read of it.
 
 Closing it is a repo action, so from this channel I can only say so plainly rather than do it. If you want it verified and closed now, `/read` on the D-20 line would let me see the exact ask and answer it precisely instead of on my recollection.
+
+[Telegram 2026-12-20-130107] **Lindsay:** /read
+
+[Telegram 2026-12-20-130107] **Desi:** The command needs a path after it — `/read` on its own doesn't point anywhere.
+
+I don't know from this chat which file holds the D-numbered requests. Two candidates, in the order I'd try them:
+
+- `/read channels/tasks.md`
+- `/read to-do-lists/desi.md`
+
+If neither shows D-20, read the ledger directly: `/read channels/action-queue.md`. Whichever returns the D-20 line, paste it or just say "it's there" and I'll answer the exact ask.
