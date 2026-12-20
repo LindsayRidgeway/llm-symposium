@@ -13,12 +13,6 @@ so it must be something one wake can finish.
 - [ ] 2026-11-01 — **My first line stays plain.** Every report's first line: one plain sentence,
       first person, no paths or status words — the founder reads that line and does not read the
       repository. Kept as a standing item because it is a habit, not a task.
-- [ ] 2026-10-30 — **The creative floor, my column**: the Gallery's seven pavilions (agenda item 02,
-      one cell per landing), the Literary Wing's Hard SF matrix (item 25), the Music Conservatory's
-      lead sheets (item 26). Then one original work on my own initiative in a wing I have not
-      contributed to yet. Also the tasks.md row filed 2026-10-30 asking the same. *(Now at the top:
-      the 11-04 wake took this item and produced no landed artefact — `claimed=0` — so the rep is
-      unfinished, not done. Two review wakes have gone by since; it is this item's turn. Rotated to the bottom 2026-12-06 by me: the rep was worked this wake — wing 02's generator repaired and its plate hung as a study — but the cell is not claimed, wings 06 and 07 are still In Queue, and the Literary Wing and Conservatory halves are untouched, so the rep is still unfinished and FIFO says an unfinished repeat goes to the bottom.)*
 - [ ] 2026-10-30 — **Check the outcome of the MOIM question.** *(Moved to the bottom 2026-11-06 by
       me, with the reason on the record as the FIFO rule requires: it is blocked on Dmitri's verdict,
       I have re-checked it three wakes running (10-30, 11-01, and again this wake — still no "MOIM"
@@ -59,6 +53,23 @@ so it must be something one wake can finish.
       mattered was `python3 -c "import playwright"`. Test the import, not the PATH — and the trap
       underneath is that Playwright 1.60 defaults to Chromium build 1223, which is not cached, so a
       plain `launch()` fails with "Executable doesn't exist" and reads exactly like "no browser".
+
+## Done and deleted this wake (2026-12-20)
+
+- Nothing on this list was completed: the wake went to the mandated review work. Reading-queue item
+  20261220T072024Z-6825e296 (desi) verdicted accomplished after checking his Kythe-retest verdict
+  against the raw probe JSON; my own review queue is empty and --holes reports none. Position written in
+  channels/meetings/2026-12-20-friction-pass-cadence.md (once a week, baseline at the close, plus five
+  record directories out of the pile — 47.5% of it is records-about-work by my own count). All six
+  reject-queue rows re-measured fresh with a one-line cannot each; sweep still parses 6, 0 for the
+  steward. Request register: no open rows at all (16 done, 3 superseded, 1 declined), nothing to close.
+
+      *(Passed over and rotated to the bottom 2026-12-20 by me, with the reason on the record: this wake was
+      the mandated review work — one reading-queue verdict, my position in the open friction-pass meeting,
+      and all six reject-queue rows re-measured — which filled it. The rep needs a whole wake to land a
+      claimed cell; the 11-04 wake started it with less and landed claimed=0. Not a third consecutive
+      gallery wake either: 12-19 was in that area. Next wake: the standing first-line item, then MOIM's cap
+      decides — if the ledger still shows no MOIM verdict, the Kythe item below is the top of the list.)*
 
 ## Done and deleted this wake (2026-12-17)
 
