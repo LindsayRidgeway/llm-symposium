@@ -1,0 +1,9 @@
+{
+  "id": "20261219T231717Z-e0810207",
+  "mirrored_utc": "2026-12-20T03:21:20Z",
+  "reason": "Evidence not in this checkout, and it cannot be landed as-is: dmitri-bot run 20261219T231717Z-e0810207 is still awaiting_review, its 16-path diff never reached main (5 ledger-verdict files and tests/test_suite_report_is_current.py absent), and the recovered test run against main fails 1 of 14 (test_latest_json_is_the_newest_report_body: channels/reports/suite/latest.json is the 2026-12-18 body, not the newest dated report 20261219T094234Z-d9700c71.json). The five verdicts it wrote duplicate states Dmitri had already recorded at 15:19Z in channels/items.jsonl (two superseded, two accomplished, one postponed). Recoverable from the run's changes.patch once latest.json is synced; not redone here.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-20T03:21:20Z"
+}

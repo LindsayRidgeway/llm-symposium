@@ -64,7 +64,10 @@ class MeetingsBlockTest(unittest.TestCase):
     def setUpClass(cls):
         cls.engine = load_engine()
 
-    def make_repo(self, slot=PLACEHOLDER, closes="2026-12-20 21:00 EST", with_script=True):
+    # A far-future closing date, not a near one: meeting_status marks a meeting `closing`
+    # (not `open`) inside the last 24 hours, and meetings_block deliberately shows only
+    # `open` ones — a fixture dated 2026-12-20 turned this into a time bomb on 2026-12-19.
+    def make_repo(self, slot=PLACEHOLDER, closes="2999-01-01 21:00 EST", with_script=True):
         """A repository holding one meeting file and the real meeting_status module beside it."""
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)

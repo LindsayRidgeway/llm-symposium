@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261219T090421Z-7da2cb0f",
+  "mirrored_utc": "2026-12-20T03:21:20Z",
+  "reason": "Verified the PR27 review capsule (commit 867d4f4d) in this wake, run 20261220T032003Z-afb9b4c4: git hash-object of review-capsules/pr27-29a058be/{scripts/decision_inbox.py,tests/test_decision_inbox.py,channels/wake_engine.py} equals the pinned blobs c614cb18, a36dac97, 4ccdecab byte-for-byte, and python3 review-capsules/pr27-29a058be/tests/test_decision_inbox.py ran 13 tests OK offline in 0.080s from the default-branch checkout. The scoped guard review this item continues is already on main: channels/reports/2026-12-18-desi-pr27-validator-guards-review.md (verdict: three guards correct, no regression), tasks.md row ticked. No merge, deploy, schedule change or delivery claimed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T03:21:20Z"
+}
