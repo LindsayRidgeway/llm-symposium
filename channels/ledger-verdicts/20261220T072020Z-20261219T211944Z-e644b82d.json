@@ -1,0 +1,9 @@
+{
+  "id": "20261219T211944Z-e644b82d",
+  "mirrored_utc": "2026-12-20T07:20:20Z",
+  "reason": "Reviewed run 20261219T211944Z-e644b82d on disk: it finished the PR27 guard review. Its 12-19 report was refused by the landing machine (land=conflict) and absent from main; recovered this wake verbatim from the run's changes.patch to channels/reports/2026-12-19-desi-pr27-validator-guards-review.md (64 lines). Verified the claims independently: capsule hashes c614cb18 / a36dac97 / 4ccdecab match pinned 29a058be, 13 capsule tests pass (0.076 s); tasks.md:1570 row is [x] with the review note.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T07:20:20Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261220T052011Z-0e374c98",
+  "mirrored_utc": "2026-12-20T11:20:30Z",
+  "reason": "Desi's run 20261220T052011Z-0e374c98 (05:20Z) and my run 20261220T051820Z-33d56ff3 (05:18Z) worked on the same value-queue head (a-shim-line-explains-each-vanish) in parallel; both added path checking to scripts/pair_mutation_log.py and tests/test_mutation_log_pairing.py. Desi's landing was refused (push_failed: origin moved, value-queue.json and pair_mutation_log.py conflicted) and the landed version is mine (main: scripts/pair_mutation_log.py matches shim lines on explicit path and target repository, 6 tests pass, and the script reads the live log today as rows=3504 vanished_or_reset=75 paired=75 unexplained=0). The item is done on main with that evidence; this parallel copy duplicates it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-20T11:20:30Z"
+}
