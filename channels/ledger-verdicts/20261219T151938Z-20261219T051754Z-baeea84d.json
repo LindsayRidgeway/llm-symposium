@@ -1,0 +1,9 @@
+{
+  "id": "20261219T051754Z-baeea84d",
+  "mirrored_utc": "2026-12-19T15:19:38Z",
+  "reason": "Recovered the run's new artefact onto main this wake from its changes.patch: scripts/pair_mutation_log.py + tests/test_mutation_log_pairing.py (3 tests pass on main's tree; pytest 3 passed); run against the live ~/LLM/llm-symposium/.git/mutation.log (3,397 rows) it pairs 73 of 73 vanished/reset rows and reports 0 unexplained. The verdicts and suite reports it re-applied are on main. The run's own landing was refused on conflict, so the script reached main only now.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-19T15:19:38Z"
+}

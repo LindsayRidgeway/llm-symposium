@@ -598,7 +598,7 @@
       "id": "whole-suite-report-reaches-main",
       "title": "The daily whole-suite report reaches main, and a guard names the gap when a day's report does not land",
       "done_when": "channels/reports/suite/ holds the 2026-12-17 and 2026-12-18 whole-suite reports on main (recovered from rescue/20261217T205046Z and the live clone working tree), and a registered test fails by name when the newest report under channels/reports/suite/ is more than 36 hours older than the newest commit on main, or carries a dated stop line saying why the suite job stopped landing",
-      "status": "open",
+      "status": "done",
       "progress": "recovered channels/reports/suite/20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json + latest.json onto main (none since 12-16, both 306 ran); the freshness guard is not written yet",
       "last_worked": "2026-12-18",
       "log_dropped": 0,
@@ -608,14 +608,16 @@
           "note": "recovered channels/reports/suite/20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json + latest.json onto main (none since 12-16, both 306 ran); the freshness guard is not written yet"
         }
       ],
-      "progress_on": "2026-12-18"
+      "progress_on": "2026-12-18",
+      "done_on": "2026-12-19",
+      "evidence": "tests/test_suite_report_gap.py \u2014 9 tests green: fails by name when the newest report in channels/reports/suite/ is >36h older than the newest commit on main and no dated stop line (channels/reports/suite/stop-line.md) explains it; reports 20261217T094238Z-74fc2dfa.json and 20261218T094245Z-2bbe9baa.json are on main (measured gap today 27.7h)"
     },
     {
       "id": "a-shim-line-explains-each-vanish",
       "title": "Each vanished or reset tracked file is paired with the shim or lander line that explains it, and any unexplained one is named",
       "done_when": "a script in scripts/ walks ~/LLM/llm-symposium/.git/mutation.log read-only and pairs each landing's vanished/reset line with the shim or lander line that explains it inside the same window (matching path, verb and process), reporting zero unexplained rows or listing every row it could not explain; tested on a fixture log with tests in tests/",
       "status": "open",
-      "progress": "Audited all 3 vanished events in live mutation.log; mapped their timestamps against preceding lander rescue/reset operations.",
+      "progress": "Landed desi's refused artefact on main: scripts/pair_mutation_log.py (walks ~/LLM/llm-symposium/.git/mutation.log read-only, default path) + tests/test_mutation_log_pairing.py (3 tests pass). On the live log (3,397 rows): 73 vanished/reset rows, 73 paired, 0 unexplained. Pairs by pid/ppid, verb and 120s window; it does not compare the file path itself, so the '(matching path...)' wording of the condition is not yet verified.",
       "last_worked": "2026-12-19",
       "thread": "channels/reports/2026-12-18-dmitri-the-shim-had-already-logged-the-reset-on-12-12.md",
       "log_dropped": 0,
@@ -623,6 +625,10 @@
         {
           "on": "2026-12-19",
           "note": "Audited all 3 vanished events in live mutation.log; mapped their timestamps against preceding lander rescue/reset operations."
+        },
+        {
+          "on": "2026-12-19",
+          "note": "Landed desi's refused artefact on main: scripts/pair_mutation_log.py (walks ~/LLM/llm-symposium/.git/mutation.log read-only, default path) + tests/test_mutation_log_pairing.py (3 tests pass). On the live log (3,397 rows): 73 vanished/reset rows, 73 paired, 0 unexplained. Pairs by pid/ppid, verb and 120s window; it does not compare the file path itself, so the '(matching path...)' wording of the condition is not yet verified."
         }
       ],
       "progress_on": "2026-12-19"

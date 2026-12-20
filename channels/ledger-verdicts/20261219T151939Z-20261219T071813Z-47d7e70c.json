@@ -1,0 +1,9 @@
+{
+  "id": "20261219T071813Z-47d7e70c",
+  "mirrored_utc": "2026-12-19T15:19:39Z",
+  "reason": "Run cut off at its action cap; its only artefact failed the lander's new-test gate (new_test_failures: test_suite_report_gap.py, nothing landed). Reproduced this wake on a scratch tree: tests/test_suite_report_gap.py::test_fresh_daily_reports_pass fails because setUp() writes days 7..2 back and skips yesterday (range(7,1,-1)), so check() reports 'no suite report for 2026-12-18 (gap before 2026-12-19)'; the script also compares against wall-clock now, not the newest commit on main as value-queue item whole-suite-report-reaches-main asks. The guard is not accepted and is still owed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-19T15:19:39Z"
+}

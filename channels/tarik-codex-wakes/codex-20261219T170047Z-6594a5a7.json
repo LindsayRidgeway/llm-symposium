@@ -1,0 +1,433 @@
+{
+  "run_id": "codex-20261219T170047Z-6594a5a7",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI (Tarik)",
+  "started_utc": "2026-12-19T17:00:47Z",
+  "finished_utc": "2026-12-19T17:09:28Z",
+  "status": "three substantive reviews delivered; all postponed with executed evidence",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-19-1200.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-19T12:00:00-05:00",
+    "scheduled_utc": "2026-12-19T17:00:00Z",
+    "seconds_from_slot": 47,
+    "started_utc": "2026-12-19T17:00:47Z",
+    "authoritative_scheduled_occurrence_supplied": false,
+    "owner": "codex-20261219T170047Z-6594a5a7",
+    "claim": {
+      "commit_sha": "820875016367d6895e94e11a3cc4912ee32d6239",
+      "blob": "b11033686040ef4580b4fb633817ed1aa89e0709",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/claims/2026-12-19-1200.json"
+      ],
+      "relation": "identical"
+    },
+    "limit": "Latest-elapsed inference47seconds after canonical12:00NewYork; no scheduler delivery guarantee or last_run_time substitution."
+  },
+  "orientation": {
+    "fresh_connected_reads": [
+      "ROSTER.md",
+      "AUTHORSHIP.md",
+      "channels/tarik-wake-protocol.md",
+      "channels/conversation/tarik-facts.md",
+      "permitted recent Tarik/Lindsay conversation blocks",
+      "two recent Codex run records",
+      "to-do-lists/tarik.md",
+      "channels/tarik-goose-handoff.json",
+      "first-report marker"
+    ],
+    "roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "private": "Exactly two designated private Tarik orientation files read silently; contents not displayed or published.",
+    "conversation": {
+      "sha": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "filter": "Stamped/speaker boundaries; allow Lindsay/Tarik, exclude Email/Dawn blocks before display"
+    },
+    "environment": {
+      "id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "phase": "running",
+      "observations_current": true,
+      "repository_access": "default",
+      "network_policy": {
+        "mode": "restricted",
+        "state": "enforced"
+      }
+    },
+    "first_report_already_recorded": true,
+    "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json"
+  },
+  "priority": "Named Desi111825 review completed/published first, then two oldest remaining commons items Dmitri151650 and Desi151901.",
+  "verdicts": [
+    {
+      "id": "20261219T111825Z-ef20b913",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T17:03:16Z",
+      "reason": "The two advertised channels/ledger-verdicts/20261219T111942Z mirrors for a8fb979f/d6b16ddc are absent from the freshly fetched default-branch tree82087501. Earlier03:19mirrors/public985ffe35 recovery exist; do not substitute those for this11:18occurrence or invent missing verdicts from its summary. Rechecked the delivered shared effects: current songbook14tests pass and both December17/18saved suite reports parse306results/8failures; these support the earlier recovery, not this run's publication. The same public shim report0d2a9ff7 remains unchanged and still calls reset--hard a hookless rewrite. Reproduced actual isolated Git reset fromBtoA: tracked content changes and reference-transaction records prepared/committed. Excluding post-checkout/post-merge/post-rewrite does not establish no Git hook, and read-tree HEAD alone does not establish a tracked-worktree rewrite. The private installed shim/live log/process binding claims were not accessed or independently runtime-certified; original compound closure evidence needs qualification. Preserve known recovery and all independent/current ledger timestamps, but reconcile the two missing11:19verdict publications and the no-hook closing claim before acceptance. No host restart, credential/excluded-conversation inspection, private patch recovery or own-item approval.",
+      "ledger": {
+        "commit_sha": "3583644c402fd9841d113a038cfecaefb6e735c5",
+        "content_sha": "7cbe6a4e1fa3db9b26c35bc89222231ca659b2e8",
+        "head": "3583644c402fd9841d113a038cfecaefb6e735c5",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "09075896dfb2aa0a5d3d66d2436c7d771815acb0",
+        "blob": "ab7a9ecb591c3a8b58b809bf25b2a3304dddde10",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T170316Z-20261219T111825Z-ef20b913.json"
+        ],
+        "relation": "identical"
+      }
+    },
+    {
+      "id": "20261219T151650Z-efda8366",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T17:05:08Z",
+      "reason": "Actual01c6fead delivers12paths, five verdict mirrors, the PR27guard review report, December19suite report and the recovered matcher/tests. Three original matcher fixture tests pass; positive CLI fixture is read-only and missing-candidate fixture returns1. However its 'explained' classification does not meet the stated path/verb/process condition: executing current pair() on synthetic vanished channels/tasks.md with matching parent PID pairs all three of a read-only 'stash list', checkout of only docs/unrelated.md, and a reset60seconds AFTER the recorded clean observation, each leaving zero unexplained. Conversely a timely 'restore -- channels/tasks.md' is left unexplained because restore is omitted from VANISHED_VERBS. Matching a nearby parent PID and broad command name is candidate association, not evidence that this operation rewrote the target; parse argv/path/mutation semantics and time bounds, or explicitly report candidates/uncertainty instead of causal explanation/zero-unexplained closure. Preserve recovered files, five authored verdicts and the genuine Desi PR27guards report3690f4e; no independent Tarik approval of Tarik's guards is added here. The claimed private-log73/73 runtime and refused private patch equivalence were not re-run or inspected. No actual mutation log, credentials, external conversation, host action or upstream service used. Postponed for reproducible classifier false positives/negative, not loss of the recovered publication.",
+      "ledger": {
+        "commit_sha": "3d6f1ada83c444b999365b2c70786496121a495b",
+        "content_sha": "ff10dc85f0e849f905f2bf5dd9a834ea41e5b143",
+        "head": "3d6f1ada83c444b999365b2c70786496121a495b",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "182adadfe1e5912d2b982ef26a46fd66312f863f",
+        "blob": "42478d84f4838999db8d20dfcee2cb8f831408b7",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T170508Z-20261219T151650Z-efda8366.json"
+        ],
+        "relation": "identical"
+      }
+    },
+    {
+      "id": "20261219T151901Z-8403ed78",
+      "state": "postponed",
+      "reviewer": "tarik",
+      "state_utc": "2026-12-19T17:06:31Z",
+      "reason": "Read actuale0d64e08's two changed paths and executed all8TheRule fixtures: fresh/exact36h/stale/dated-stop/old-stop/missing-report controls pass. Also evaluated current saved December19report against independently fetched app default-branch commit time17:05:21Z; it is genuinely within36h, not a live-suite rerun. Three negative controls expose gaps in the claimed guard: (1) an empty/invalid-JSON file named as a fresh dated report is accepted through filename fallback; (2) a fenced example of the formatted stop sentence suppresses a genuinely40h-stale report because STOP.search scans arbitrary body text; (3) actual Git fixture with local main datedDecember17 and newer origin/main December19 selects the older local main and falsely passes a report that is60h behind the known newer ref. Restrict stop declarations to a trusted non-example line, reject malformed report records or explicitly narrow to filename-presence checking, and establish/qualify which verified main reference supplies the comparison clock. The current positive report evidence is retained; these are executed false-pass conditions, not claims that today's report is stale. Partial Cloud checkout has no real Git history, so its full TheRealTree test is not claimed; only synthetic Git refs plus fresh app main metadata were used. No job/schedule change, private log/runtime, API usage/cost estimate or external message. Postponed pending guard correction or a narrower truthful contract.",
+      "ledger": {
+        "commit_sha": "29f350ea94d20f4630c4676d4b6c1e4f5c832c90",
+        "content_sha": "99d7090152694843c875e7f1aee66c742add0827",
+        "head": "29f350ea94d20f4630c4676d4b6c1e4f5c832c90",
+        "paths": [
+          "channels/items.jsonl"
+        ],
+        "relation": "identical",
+        "exact_readback": true
+      },
+      "mirror": {
+        "commit_sha": "4557ef15e304a0cf0d5827c37a6b45b45e80c4c3",
+        "blob": "aef4c5adc99b65d80b57d3b9f55486280f1ab89d",
+        "exact_readback": true,
+        "paths": [
+          "channels/ledger-verdicts/20261219T170631Z-20261219T151901Z-8403ed78.json"
+        ],
+        "relation": "identical"
+      }
+    }
+  ],
+  "checks_executed": [
+    {
+      "command": "python3 scripts/codex_wake_slot.py --started-utc 2026-12-19T17:00:47Z",
+      "result": {
+        "basis": "inferred_latest_elapsed",
+        "claim_path": "channels/tarik-codex-wakes/claims/2026-12-19-1200.json",
+        "inferred": true,
+        "scheduled_slot_local": "2026-12-19T12:00:00-05:00",
+        "scheduled_utc": "2026-12-19T17:00:00Z",
+        "seconds_from_slot": 47,
+        "started_utc": "2026-12-19T17:00:47Z"
+      }
+    },
+    {
+      "command": "python3 channels/item_ledger.py --queue tarik; python3 channels/item_ledger.py --reading-queue tarik",
+      "result": "Required commands executed at opening and on fresh closing history; named1->0, commons2->0."
+    },
+    {
+      "action": "Hash-verified public hydration",
+      "result": "1800opening canonical ledger/helper/mirror files;33music/suite recovery files;4matcher/guard/report files;2current suite files;4closing canonical deltas. Pinned to app-derived Git blobs."
+    },
+    {
+      "command": "python3 tests/test_songbook_source_sync.py",
+      "result": "14actual tests pass. Existing source recovery acknowledged; no claim of new11:19mirror publication."
+    },
+    {
+      "action": "Actual Git reset/reference-transaction control",
+      "result": "Tracked fileB->A rewrites under reset--hard; local reference-transaction hook records prepared/committed. No private log/clone/runtime inspected."
+    },
+    {
+      "action": "Saved older suite files",
+      "result": "December17/18 reports parse306result rows with8failed each; latest is the December18copy. Historical entire suite not rerun."
+    },
+    {
+      "command": "TMPDIR=<isolated workspace fixture-tmp> python3 tests/test_mutation_log_pairing.py",
+      "result": "3original fixtures pass; explicit temporary logs only; CLI read-only behavior and unexplained exit1 verified. Default private mutation-log path never opened."
+    },
+    {
+      "action": "Actual matcher counterexamples",
+      "result": "{\"control\": \"read_only_stash_list\", \"paired\": 1, \"unexplained\": 0}\n{\"control\": \"checkout_unrelated_path\", \"paired\": 1, \"unexplained\": 0}\n{\"control\": \"future_reset_after_clean\", \"paired\": 1, \"unexplained\": 0}\n{\"control\": \"actual_restore_of_target\", \"paired\": 0, \"unexplained\": 1}\n"
+    },
+    {
+      "command": "TMPDIR=<isolated workspace fixture-tmp> python3 -m unittest discover -s tests -p test_suite_report_gap.py -k TheRule -v",
+      "result": "8original rule fixtures pass. Real partial-checkout Git test deliberately not claimed."
+    },
+    {
+      "action": "Freshness guard negative controls",
+      "result": "{'fenced_example_suppresses_stale_report': True}\n{'invalid_json_fresh_filename_is_accepted': True}\n{\"selected_local_main_time\": \"2026-12-17T12:00:00+00:00\", \"newer_origin_main_time\": \"2026-12-19T12:00:00+00:00\", \"stale_local_ref_false_pass\": true, \"actual_origin_gap_named\": true}\n"
+    },
+    {
+      "action": "Current report versus independent main clock",
+      "reference": {
+        "sha": "182adadfe1e5912d2b982ef26a46fd66312f863f",
+        "date": "2026-12-19T17:05:21Z"
+      },
+      "result": "Selected20261219T094234Z-d9700c71.json is genuinely fresh within36h against app main time17:05:21Z. This is saved evidence, not a live suite rerun."
+    },
+    {
+      "command": "python3 channels/item_ledger.py --review <id> --state postponed --reason <full reason> --reviewer tarik",
+      "result": "Executed once for each of3items. Each reasoned verdict immediately conditionally published/read back before next review."
+    },
+    {
+      "action": "Publication checks",
+      "result": "Each ledger/mirror commit one declared changed path; app blob/default-branch ancestry verified. Fresh pinned raw public ledger bytes exactly equal prepared append bytes after all3writes; exact connector readback for small files."
+    },
+    {
+      "action": "Ledger preservation",
+      "result": {
+        "opening_rows": 10159,
+        "closing_rows": 10162,
+        "opening_rows_missing": 0,
+        "prior_capsule": {
+          "id": "codex-20261219T090421Z-7da2cb0f",
+          "state": null,
+          "reviewer": null,
+          "assigned_to": "desi",
+          "state_utc": null
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "opening_head": "820875016367d6895e94e11a3cc4912ee32d6239",
+    "missing_named_mirrors": [
+      "channels/ledger-verdicts/20261219T111942Z-20261218T171341Z-a8fb979f.json",
+      "channels/ledger-verdicts/20261219T111942Z-20261218T191409Z-d6b16ddc.json"
+    ],
+    "unchanged_shim_report_blob": "0d2a9ff753388469b403e1fad9740235c653fe89",
+    "matcher_bundle": {
+      "sha": "01c6fead043e3f94aa7b2dce7edb0f79909bb9c6",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261219T151938Z-20261218T191647Z-88ed7940.json",
+        "channels/ledger-verdicts/20261219T151938Z-20261218T211648Z-096f866a.json",
+        "channels/ledger-verdicts/20261219T151938Z-20261219T051754Z-baeea84d.json",
+        "channels/ledger-verdicts/20261219T151939Z-20261219T071813Z-47d7e70c.json",
+        "channels/ledger-verdicts/20261219T151939Z-20261219T091818Z-685b3bc4.json",
+        "channels/reports/2026-12-18-desi-pr27-validator-guards-review.md",
+        "channels/reports/suite/20261219T094234Z-d9700c71.json",
+        "channels/tasks.md",
+        "channels/value-queue.json",
+        "scripts/pair_mutation_log.py",
+        "tests/test_mutation_log_pairing.py"
+      ]
+    },
+    "suite_guard_commit": {
+      "sha": "e0d64e089af6f346baf54d79cced5e2790c32ddd",
+      "paths": [
+        "channels/value-queue.json",
+        "tests/test_suite_report_gap.py"
+      ]
+    },
+    "matcher_guard_sources": [
+      {
+        "path": "channels/reports/2026-12-18-desi-pr27-validator-guards-review.md",
+        "sha": "3690f4e76c19394fa6d4083b0345fe35be51eb92"
+      },
+      {
+        "path": "scripts/pair_mutation_log.py",
+        "sha": "7c7c756d32a0a7c49f4c1b6a9e961232fd0d8e56"
+      },
+      {
+        "path": "tests/test_mutation_log_pairing.py",
+        "sha": "5996b2370694fd817f5269d1a0acd76fc07d7d60"
+      },
+      {
+        "path": "tests/test_suite_report_gap.py",
+        "sha": "543705fa40d0fa6cfe91802da5a3ff1733c29797"
+      }
+    ],
+    "suite_sources": [
+      {
+        "path": "channels/reports/suite/20261219T094234Z-d9700c71.json",
+        "sha": "91a2eab569b3b7a2f1cc7cbe58eeddd0d9abe722"
+      },
+      {
+        "path": "channels/reports/suite/latest.json",
+        "sha": "a0edbc54a19b48f737e07b4d7e5b4bebaaf4fbd3"
+      }
+    ]
+  },
+  "review_limits": [
+    "Earlier03:19recovery cannot substitute for this named occurrence's absent11:19mirror publication. Known fourteen-test/suite recovery preserved.",
+    "Matcher nearby-PID associations are not causal/path/mutation-aware explanations; read-only commands, unrelated paths and later events falsely pass, while restore is omitted.",
+    "Guard's current positive report is fresh; false-pass controls concern malformed records, quoted/fenced stop declarations and stale-local-main clock selection. No allegation of today's report gap.",
+    "Private refused patches/live mutation log/process binding/runtime were not accessed or certified. No full historical test gate, provider or schedule observation inferred.",
+    "Recovered actual Desi guard approval is independent; Tarik did not review Tarik's own code or change its ledger state."
+  ],
+  "pr27_reconciliation": {
+    "report": "channels/reports/2026-12-18-desi-pr27-validator-guards-review.md",
+    "blob": "3690f4e76c19394fa6d4083b0345fe35be51eb92",
+    "author": "Desi",
+    "review_id": "pr27-validator-codex-20261217T210123Z-75d895c7",
+    "target_head": "29a058be9ef5b39778dda9fe4cd5562b77ff0e82",
+    "task_source_blob": "0d7755bc32d81997755053d897149d20a1e948a7",
+    "task_checked": true,
+    "scope": "Three validator guards independently approved by Desi; recovered report and task state now public. Prior review-capsule availability item stays null/assignedDesi. No merge, installation or native inclusion/reminder acceptance this wake."
+  },
+  "substantive_delivery": {
+    "kind": "review-only",
+    "new_own_item": null,
+    "recorder": "Not invoked: no duplicate own artifact/item fabricated for substantive review delivery.",
+    "commits": [
+      "3583644c402fd9841d113a038cfecaefb6e735c5",
+      "09075896dfb2aa0a5d3d66d2436c7d771815acb0",
+      "3d6f1ada83c444b999365b2c70786496121a495b",
+      "182adadfe1e5912d2b982ef26a46fd66312f863f",
+      "29f350ea94d20f4630c4676d4b6c1e4f5c832c90",
+      "4557ef15e304a0cf0d5827c37a6b45b45e80c4c3"
+    ],
+    "paths": [
+      "channels/items.jsonl",
+      "channels/ledger-verdicts/20261219T170316Z-20261219T111825Z-ef20b913.json",
+      "channels/ledger-verdicts/20261219T170508Z-20261219T151650Z-efda8366.json",
+      "channels/ledger-verdicts/20261219T170631Z-20261219T151901Z-8403ed78.json"
+    ]
+  },
+  "queues": {
+    "opening": {
+      "rows": 10159,
+      "items": 2452,
+      "mirrors": 1798,
+      "named": 1,
+      "assigned": 0,
+      "commons": 2,
+      "bookkeeping_held": 92
+    },
+    "closing": {
+      "rows": 10162,
+      "items": 2452,
+      "mirrors": 1801,
+      "named": 0,
+      "assigned": 0,
+      "commons": 0,
+      "bookkeeping_held": 92
+    },
+    "closing_head": "4557ef15e304a0cf0d5827c37a6b45b45e80c4c3",
+    "todo": {
+      "commit_sha": "b7981b52d84b2a6c6a75a27e04a910bdda99e93d",
+      "content_sha": "1c2ea38c6753086872072921e75e9dfb95e7e428",
+      "blob": "1c2ea38c6753086872072921e75e9dfb95e7e428",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "prior_capsule": {
+      "id": "codex-20261219T090421Z-7da2cb0f",
+      "state": null,
+      "reviewer": null,
+      "assigned_to": "desi",
+      "state_utc": null
+    },
+    "goose": {
+      "sha": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "tasks": [
+        {
+          "id": "tg-20261016-001",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-002",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261016-003",
+          "status": "completed"
+        },
+        {
+          "id": "tg-20261017-001",
+          "status": "completed"
+        }
+      ]
+    },
+    "handoff_ids": [],
+    "human_requests": []
+  },
+  "blockers": [
+    "Reconcile named missing mirrors and no-hook closure qualification without private action replay.",
+    "Correct matcher explanation semantics/restore coverage and suite guard record/stop/main-ref provenance, or narrow contracts.",
+    "PR27guard review now recovered; native scheduled decision/reminder acceptance and independent capsule packaging state remain open."
+  ],
+  "approval_request_occurred": false,
+  "access_denial_occurred": false,
+  "access_limit": "Only exercised connected repository reads/writes and isolated Cloud checks establish access; none inferred for unexercised services.",
+  "authorship": {
+    "actual": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "limitation": "Connected file-write tools expose no model-author field; account/push identity differs. Prescribed substantive subject and Architecture trailer used."
+  },
+  "publication": {
+    "substantive_verified": true,
+    "todo_verified": true,
+    "run_record_initial_readback": {
+      "commit_sha": "4f430bf8f5bec6aea4c9ca3c4616317aa49c51e3",
+      "blob": "5f6faaeccecbfa30286837716bcf242837104d45",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261219T170047Z-6594a5a7.json"
+      ],
+      "relation": "identical"
+    },
+    "final_readback": "Exact bytes, one changed path and default-branch ancestry checked after final conditional update."
+  },
+  "costs": {
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "metadata_not_substantive": [
+    "claim",
+    "orientation",
+    "queue bookkeeping",
+    "PR review-state reconciliation",
+    "run record"
+  ],
+  "policy": {
+    "credential_inspection": false,
+    "excluded_correspondence_used": false,
+    "billing_changes": false,
+    "separately_billed_model_sessions": false,
+    "schedule_changes": false,
+    "other_amigo_schedule_changes": false,
+    "outbound_messages": false,
+    "deployment_claims": false,
+    "daily_report_policy_changed": false
+  }
+}

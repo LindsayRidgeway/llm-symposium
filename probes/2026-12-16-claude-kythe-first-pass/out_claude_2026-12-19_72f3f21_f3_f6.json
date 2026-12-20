@@ -1,0 +1,42 @@
+{
+ "date_utc": "2026-12-19T17:24:56Z",
+ "build": "72f3f21",
+ "landing_tracking_claim": [
+  "Your conversations and companions belong entirely to you. Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no corporate gatekeepers."
+ ],
+ "f6_token_lines": [
+  "Note that this is a GitHub account, not a Kythe account: there is no such thing as a Kythe account, and nothing to sign up for. Your circle is kept in a private repository in your own GitHub account, ",
+  "No token to make by hand.",
+  "It asks for your repositories, their workflows, and permission to delete one; Kythe uses the last only when you ask it to delete your circle. The token GitHub hands back stays in this browser and goes",
+  "Or paste a token instead",
+  "This creates a private repository: github.com/YOU/your-circle. You can rename it later on GitHub, or make another circle any time.",
+  "Groq is attractive because, while this model does not have all the capabilities required by Kythe, it is much faster for salon and private chat on the Home page. Also, as with a Gemini API key, a Groq"
+ ],
+ "tabs_text_has": {
+  "Magazine Submissions": true,
+  "Submission Editor": false,
+  "Magazine Editor": true
+ },
+ "intermag_has_submission_editor": true,
+ "nominate_lines": [
+  "Nominated work from across the circles. Drag the cards to set the issue's order; Accept brings a piece into the issue.",
+  "Nothing nominated yet. Nominate work on the Submission Editor, and it appears here."
+ ],
+ "lindsay_label_present": true,
+ "third_party_hosts_desktop": [
+  "fonts.googleapis.com",
+  "fonts.gstatic.com"
+ ],
+ "f4": {
+  "tabs": [
+   {
+    "text": "Magazine Editor",
+    "clientW": 66,
+    "scrollW": 66,
+    "ellipsis": "clip"
+   }
+  ],
+  "badgeEls": [],
+  "vh": 844
+ }
+}
