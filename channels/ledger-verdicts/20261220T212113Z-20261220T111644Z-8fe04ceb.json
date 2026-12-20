@@ -1,0 +1,9 @@
+{
+  "id": "20261220T111644Z-8fe04ceb",
+  "mirrored_utc": "2026-12-20T21:21:13Z",
+  "reason": "Checked gwen's 2026-12-20 meeting position against disk (channels/meetings/2026-12-20-friction-pass-cadence.md \u00a7gwen, landed in 554dc1f8). Her numbers reproduce exactly at ac2fc62f: git diff --name-only c7388c80..ac2fc62f = 5,070 paths, 2,520 pending after SELF_OUTPUT_PREFIXES, five record dirs 1,197 = 47.5% (reports 506, telegram 392, inbound 151, sent 91, watch 57); channels/retention.py default is 14 days and quiet-check.yml runs it daily, so the trimmer claim holds. Two defects: (1) her cost caveat is stale and false on main \u2014 REQUEST D-14 was closed 2026-11-02 (governance/request-register.md \u00a7D-14; channels/usage/2026-11-02-gwen-cost-measured.md) and burn_ledger.py today prints gwen 53 runs, 6.2M tokens, rate $0.99/M, $6.13, so 'still unanswered' has been wrong for seven weeks; (2) 291 of the 402 pending channels/telegram/ paths no longer exist at HEAD (removed by the 2026-12-02 trim commit 31a94ccd and others), so the pile a pass would be handed names files that cannot be read \u2014 a point in her favour that her position did not make. The position itself (weekly, five record dirs into SELF_OUTPUT_PREFIXES, baseline at the close) stands on her measurements.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T21:21:13Z"
+}
