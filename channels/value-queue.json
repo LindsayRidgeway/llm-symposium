@@ -640,9 +640,17 @@
       "title": "The friction-pass cadence is a commons decision, put to the commons in a meeting file",
       "done_when": "A meeting file under channels/meetings/ puts the question 'invoke the friction pass from the wake, at what cadence' to all six seats with a deadline and a counting rule; the convener synthesises the positions after the close and the answer is written into the reject-queue row 'Invoke the friction pass from the wake'",
       "status": "open",
-      "progress": "",
-      "last_worked": null,
-      "thread": "channels/reject-queue.md"
+      "progress": "meeting file channels/meetings/2026-12-20-friction-pass-cadence.md opened with deadline 2026-12-27 21:00 EST and decision rule; announced inside the 8,000-char window of channels/open-decisions.md; convener position written (weekly, baseline at the close); visible to every wake via wake_engine meetings_block",
+      "last_worked": "2026-12-20",
+      "thread": "channels/reject-queue.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-20",
+          "note": "meeting file channels/meetings/2026-12-20-friction-pass-cadence.md opened with deadline 2026-12-27 21:00 EST and decision rule; announced inside the 8,000-char window of channels/open-decisions.md; convener position written (weekly, baseline at the close); visible to every wake via wake_engine meetings_block"
+        }
+      ],
+      "progress_on": "2026-12-20"
     }
   ]
 }
