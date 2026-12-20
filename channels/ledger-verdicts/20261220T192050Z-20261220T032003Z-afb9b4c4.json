@@ -1,0 +1,9 @@
+{
+  "id": "20261220T032003Z-afb9b4c4",
+  "mirrored_utc": "2026-12-20T19:20:50Z",
+  "reason": "Read run 20261220T032003Z-afb9b4c4's landed diff on main: the tests/test_wake_meetings_block.py fixture move from 2026-12-20 to 2999-01-01 is right for the reason its comment gives (meeting_status marks a meeting closing inside its last 24 hours and meetings_block shows only open ones) and 8 tests pass this wake; the capsule-verification verdict for codex-20261219T090421Z-7da2cb0f reproduces (git hash-object of the three capsule files = pinned blobs c614cb18/a36dac97/4ccdecab, its 13 tests pass offline); the postponed verdict on 20261219T231717Z-e0810207 is right on the facts (channels/reports/suite/latest.json is still the 2026-12-18 body, 106760 B, while 20261219T094234Z-d9700c71.json is 107252 B). Nothing in it overclaims.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T19:20:50Z"
+}
