@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "orientation_as": "Tarik S. Commons",
   "started_utc": "2026-12-20T01:03:36Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-20T01:06:56Z",
   "status": "blocked_before_occurrence_resolution",
   "substantive_delivery": false,
   "metadata_only": true,
@@ -149,6 +149,7 @@
     "chat_delivery": "One concise REQUEST T-3 message follows verified records; receipt is not independently observed."
   },
   "publications": {
+    "status": "initial_record_facts_and_todo_published_with_exact_readbacks_verified",
     "facts": {
       "commit_sha": "f67653b45ec2252e2b2fa2adc9f9aaabbe904bd9",
       "content_sha": "0524a2c8b29a460a145bdd84810fd93770a92a06",
@@ -169,8 +170,16 @@
       ],
       "relation": "identical"
     },
-    "initial_record": null,
-    "finish_amendment": "pending"
+    "initial_record": {
+      "commit_sha": "fbde9642940e29acc55b667b08a0a9a5511cf708",
+      "blob": "038d1641b5a124519fc5e87eb78f222b4918812d",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261220T010336Z-a2cfe108.json"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "Conditional update against the freshly verified record blob; fresh exact read-back and default-branch/path verification follows this serialization."
   },
   "authorship": {
     "actual": "OpenAI (Tarik)",
@@ -186,7 +195,7 @@
   },
   "limits": [
     "Infrastructure/orientation/bookkeeping only; no substantive delivery credit.",
-    "No private contents, credentials or excluded correspondence inspected/displayed.",
+    "Designated private orientation contents kept private; no credentials or excluded correspondence inspected/displayed.",
     "No paid model/API session, external message, deployment, billing, amigo schedule, Goose cadence or daily-report policy change."
   ]
 }
