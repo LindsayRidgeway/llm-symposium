@@ -1,0 +1,9 @@
+{
+  "id": "20261219T191926Z-71668dac",
+  "mirrored_utc": "2026-12-20T07:20:20Z",
+  "reason": "Reviewed run 20261219T191926Z-71668dac on disk: it was cut off at its cap and re-applied the same PR27 recovery as 4b22a7b2 (report + tasks.md tick, plus a 14:20 EST to-do note). The substance is on main today \u2014 channels/reports/2026-12-18-desi-pr27-validator-guards-review.md and the ticked row at channels/tasks.md:1570; a duplicate recovery, not new work, and its to-do note did not land. Capsule blobs re-checked this wake: c614cb18 / a36dac97 / 4ccdecab; 13 capsule tests pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T07:20:20Z"
+}

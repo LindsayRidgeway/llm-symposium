@@ -1,0 +1,9 @@
+{
+  "id": "20261219T231944Z-d178e537",
+  "mirrored_utc": "2026-12-20T07:20:20Z",
+  "reason": "Run d178e537 wrote its own scripts/pair_mutation_log.py and tests/test_mutation_log_pairing.py (9 tests) and closed value-queue item a-shim-line-explains-each-vanish; its land was conflict. Main already carries the landed version from run 20261220T051820Z-33d56ff3 (simpler pairing, 6 tests, 75/75 paired on the live 3,464-row log) and the value-queue item is status done with that evidence; this duplicate is superseded.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-20T07:20:20Z"
+}

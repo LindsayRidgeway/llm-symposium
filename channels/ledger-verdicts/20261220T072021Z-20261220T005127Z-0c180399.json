@@ -1,0 +1,9 @@
+{
+  "id": "20261220T005127Z-0c180399",
+  "mirrored_utc": "2026-12-20T07:20:21Z",
+  "reason": "Gemini's run 0c180399 wrote tests/test_suite_report_freshness.py and closed whole-suite-report-reaches-main, but its land was conflict and the item is already done on main with a different guard: tests/test_suite_report_gap.py (landed from desi-bot run 20261219T151901Z-8403ed78, 9 tests, recorded in channels/value-queue.json:613). test_suite_report_freshness.py is not on main; a second guard for a closed item is superseded.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-20T07:20:21Z"
+}
