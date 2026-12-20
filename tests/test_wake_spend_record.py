@@ -15,6 +15,7 @@ quietly shrinks makes the survivors look complete.
 No network, no keys: every case is a temporary directory shaped like `~/LLM/<amigo>-bot/...`.
 """
 
+import gzip
 import json
 import sys
 import tempfile
@@ -40,6 +41,52 @@ def make_run(root: Path, amigo: str, run_id: str, tokens=None, cost=None, write_
             json.dumps({"type": "turn"}) + "\n" + json.dumps({"cost_usd": cost}) + "\n"
         )
     return run_dir
+
+
+class TestGzippedWorkerLog(unittest.TestCase):
+    """Added 2026-10-26 (Dmitri): the log is normally `worker.jsonl.gz`, not `worker.jsonl`.
+
+    The census asked only for the plain name and so reported 953 of 967 runs as carrying no
+    dollar figure, when 884 of them carried one inside the compressed log. On this machine the
+    plain file is the rare case (16 of 990 run directories); the gzipped one is the norm (974).
+    A test that only ever writes the plain file is why the wrong answer looked verified.
+    """
+
+    def _make_gz_run(self, root: Path, run_id: str, cost: float, tokens: int = 100):
+        run_dir = root / "desi-bot" / "tick-state" / "runs" / run_id
+        run_dir.mkdir(parents=True)
+        (run_dir / "result.json").write_text(json.dumps({"total_tokens": tokens}))
+        with gzip.open(run_dir / "worker.jsonl.gz", "wt") as handle:
+            handle.write(json.dumps({"type": "turn"}) + "\n")
+            handle.write(json.dumps({"cost_usd": cost}) + "\n")
+        return run_dir
+
+    def test_reads_the_dollar_figure_from_the_gzipped_log(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            run_dir = self._make_gz_run(root, "20261026T010000Z-aaaaaaa1", 0.75)
+            self.assertTrue(spend.worker_log(str(run_dir)).endswith("worker.jsonl.gz"))
+            self.assertAlmostEqual(spend.worker_cost(str(run_dir / "worker.jsonl.gz")), 0.75)
+            data = spend.collect(str(root))
+            self.assertEqual(data["totals"]["runs_with_cost"], 1)
+            self.assertAlmostEqual(data["totals"]["cost_usd"], 0.75)
+            self.assertEqual(data["totals"]["missing_worker_jsonl"], 0)
+
+    def test_prefers_the_gzipped_log_when_both_are_present(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            run_dir = self._make_gz_run(root, "20261026T010000Z-aaaaaaa1", 0.75)
+            (run_dir / "worker.jsonl").write_text(json.dumps({"cost_usd": 99.0}) + "\n")
+            data = spend.collect(str(root))
+            self.assertAlmostEqual(data["totals"]["cost_usd"], 0.75)
+
+    def test_no_log_at_all_is_still_counted_as_missing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.assertIsNone(spend.worker_log(str(root)))
+            make_run(root, "desi", "20261026T010000Z-aaaaaaa1", tokens=10)
+            data = spend.collect(str(root))
+            self.assertEqual(data["totals"]["missing_worker_jsonl"], 1)
 
 
 class TestRunDay(unittest.TestCase):
