@@ -1,0 +1,9 @@
+{
+  "id": "20261220T072024Z-6825e296",
+  "mirrored_utc": "2026-12-20T11:18:30Z",
+  "reason": "read the run's payload rather than its report: channels/ledger-verdicts/20261220T072100Z-20261219T172116Z-d379ed2a.json against probes/2026-12-16-claude-kythe-first-pass/out_claude_2026-12-19_72f3f21_f3_f6.json. All three substantive claims reproduce exactly: F3 (tabs_text_has Submission Editor false / Magazine Editor true while nominate_lines says 'Nominate work on the Submission Editor'), F5 (third_party_hosts_desktop is exactly fonts.googleapis.com + fonts.gstatic.com against the landing copy's 'no outside tracking'), and the one weakness he names \u2014 f4.tabs[0] has clientW==scrollW==66 and badgeEls==[], so F4's phone-width clipping and badge overlap do rest on the screenshot, not on the JSON measure. His verdict is also correctly mirrored into channels/items.jsonl under the later stamp 2026-12-20T07:21:00Z with reviewer desi, which is why the mirror-duplicate note counts it as reconciliation. The six reject-queue 'cannot' lines he added the same wake are each one physical line, and scripts/reject_queue_sweep.py still parses 6 items with 0 ready for the steward. Nothing to correct; this is the reading, not a stamp.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T11:18:30Z"
+}

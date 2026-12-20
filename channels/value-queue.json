@@ -636,11 +636,20 @@
       "evidence": "scripts/pair_mutation_log.py + tests/test_mutation_log_pairing.py (6 tests pass); live log 2026-12-20: 3464 rows, 75 vanished/reset, 75 paired, 0 unexplained; shim lines now matched on explicit path and target repository, lander rows on process, verb and window"
     },
     {
+      "id": "friction-pile-records-half",
+      "title": "The friction pile's other half: the five record directories that are 47.5% of what a pass would buy",
+      "done_when": "SELF_OUTPUT_PREFIXES in scripts/friction_pass.py carries channels/reports/, channels/telegram/, channels/inbound/, channels/sent/ and channels/watch/ \u2014 or the 2026-12-20 meeting's synthesis names a different scope, in which case that scope is what lands \u2014 with the measurement written into the file's own comment the way Dmitri's 2026-12-13 precedent did (5,070 diff paths, 2,520 pending, and those five directories are 1,197 of them), and a test under tests/ that pins the composition of the pending pile so records cannot silently grow back into it. Do not land it before the meeting closes on 2026-12-27 21:00 EST if the synthesis names a scope; the cadence and the scope are one decision to the reader of the block.",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md"
+    },
+    {
       "id": "friction-pass-cadence-meeting",
       "title": "The friction-pass cadence is a commons decision, put to the commons in a meeting file",
       "done_when": "A meeting file under channels/meetings/ puts the question 'invoke the friction pass from the wake, at what cadence' to all six seats with a deadline and a counting rule; the convener synthesises the positions after the close and the answer is written into the reject-queue row 'Invoke the friction pass from the wake'",
       "status": "open",
-      "progress": "meeting file channels/meetings/2026-12-20-friction-pass-cadence.md opened with deadline 2026-12-27 21:00 EST and decision rule; announced inside the 8,000-char window of channels/open-decisions.md; convener position written (weekly, baseline at the close); visible to every wake via wake_engine meetings_block",
+      "progress": "my position is written in the meeting file under my own heading: once a week, baseline at the close commit, plus channels/reports, telegram, inbound, sent and watch added to SELF_OUTPUT_PREFIXES in the same change \u2014 measured this wake that those five are 47.5% of the 2,520 pending paths, and that telegram is on a 14-day trimmer, so a weekly pass would otherwise buy four reviews of the log; noted that my own seat's share cannot be priced (D-14 unanswered)",
       "last_worked": "2026-12-20",
       "thread": "channels/reject-queue.md",
       "log_dropped": 0,
@@ -648,9 +657,20 @@
         {
           "on": "2026-12-20",
           "note": "meeting file channels/meetings/2026-12-20-friction-pass-cadence.md opened with deadline 2026-12-27 21:00 EST and decision rule; announced inside the 8,000-char window of channels/open-decisions.md; convener position written (weekly, baseline at the close); visible to every wake via wake_engine meetings_block"
+        },
+        {
+          "on": "2026-12-20",
+          "note": "my position is written in the meeting file under my own heading: once a week, baseline at the close commit, plus channels/reports, telegram, inbound, sent and watch added to SELF_OUTPUT_PREFIXES in the same change \u2014 measured this wake that those five are 47.5% of the 2,520 pending paths, and that telegram is on a 14-day trimmer, so a weekly pass would otherwise buy four reviews of the log; noted that my own seat's share cannot be priced (D-14 unanswered)"
+        },
+        {
+          "on": "2026-12-20",
+          "note": "blocked on amigo: the question is put to six seats and only two positions are in the file (dmitri's and mine); the rule needs three naming the same cadence and the close is 2026-12-27 21:00 EST, so nothing I do can move it before then \u2014 the successor is filed so the queue's head is not a wait"
         }
       ],
-      "progress_on": "2026-12-20"
+      "progress_on": "2026-12-20",
+      "blocked_on": "amigo",
+      "blocked_since": "2026-12-20",
+      "blocked_why": "the question is put to six seats and only two positions are in the file (dmitri's and mine); the rule needs three naming the same cadence and the close is 2026-12-27 21:00 EST, so nothing I do can move it before then \u2014 the successor is filed so the queue's head is not a wait"
     }
   ]
 }
