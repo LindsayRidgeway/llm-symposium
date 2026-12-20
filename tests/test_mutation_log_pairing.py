@@ -48,6 +48,16 @@ def test_fixture_without_explainer_is_reported():
     assert "92424" in why
 
 
+def test_vanished_paths_are_parsed_and_explainers_name_none():
+    rows = pml.parse_rows(FIXTURE_EXPLAINED + "2026-12-12T16:59:57Z vanished  modified at 2026-12-12T16:42:04Z, clean at 2026-12-12T16:59:57Z, HEAD unmoved \u2014 a.md; b.md (landing 20261212T165753Z-8f35c9ff) by=land_runs(desi@x) pid=92424\n")
+    van = [r for r in rows if r["kind"] == "vanished"]
+    assert van[0]["paths"] == ["channels/tasks.md"]
+    assert van[1]["paths"] == ["a.md", "b.md"]
+    target_paths, named_explainers = pml.path_match_basis(rows)
+    assert target_paths == 3
+    assert named_explainers == 0  # shim is argv only; rescue/reset carry paths=<count>
+
+
 def test_cli_exit_status_and_read_only(tmp_path):
     good = tmp_path / "good.log"
     good.write_text(FIXTURE_EXPLAINED)

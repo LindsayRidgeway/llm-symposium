@@ -33,6 +33,8 @@ ROW_RE = re.compile(r"^(\S+Z) (\w+)\s+(.*)$")
 PID_RE = re.compile(r"\bpid=(\d+)")
 PPID_RE = re.compile(r"\bppid=(\d+)")
 VERB_RE = re.compile(r"\bverb=(\S+)")
+VANISHED_PATHS_RE = re.compile(r"\u2014 (.+?) \(landing ")
+LANDER_PATHS_RE = re.compile(r"\bpaths=(\S+)")
 
 
 def _parse_time(ts: str) -> _dt.datetime:
@@ -54,6 +56,10 @@ def parse_rows(text: str):
         pid_m = PID_RE.search(rest)
         ppid_m = PPID_RE.search(rest)
         verb_m = VERB_RE.search(rest)
+        paths = []
+        pm = VANISHED_PATHS_RE.search(rest)
+        if pm:
+            paths = [x.strip() for x in pm.group(1).split(";") if x.strip()]
         rows.append({
             "line": n,
             "time": t,
@@ -63,8 +69,30 @@ def parse_rows(text: str):
             "pid": pid_m.group(1) if pid_m else None,
             "ppid": ppid_m.group(1) if ppid_m else None,
             "verb": verb_m.group(1) if verb_m else None,
+            "paths": paths,
+            "lander_paths_field": (LANDER_PATHS_RE.search(rest).group(1)
+                                   if kind in ("rescue", "reset") and LANDER_PATHS_RE.search(rest) else None),
         })
     return rows
+
+
+def path_match_basis(rows):
+    """What the log carries for the path half of the pairing rule.
+
+    Vanished rows name the tracked files that changed. Every explaining row
+    (shim, rescue, reset, checkout, merge) carries no tracked-file names: a shim
+    row is argv only, and lander rescue/reset rows carry paths=<count>. Returns
+    (target_paths, explaining_paths) where explaining_paths counts explaining
+    rows whose paths= field is not a bare integer, i.e. actually names files.
+    """
+    targets = sum(len(r["paths"]) for r in rows if r["kind"] == "vanished")
+    named_explainers = sum(
+        1 for r in rows
+        if r["kind"] in ("shim", "rescue", "reset", "checkout", "merge")
+        and r.get("lander_paths_field") is not None
+        and not r["lander_paths_field"].isdigit()
+    )
+    return targets, named_explainers
 
 
 def pair(rows, window_seconds: int = WINDOW_SECONDS):
@@ -126,6 +154,15 @@ def main(argv=None):
     targets = sum(1 for r in rows if r["kind"] in ("vanished", "reset"))
     print("rows=%d vanished_or_reset=%d paired=%d unexplained=%d (window=%ss)"
           % (len(rows), targets, len(pairs), len(unexplained), args.window))
+    target_paths, named_explainers = path_match_basis(rows)
+    if named_explainers == 0:
+        print("path_match: NOT AVAILABLE from this log — vanished rows name %d path(s), "
+              "explaining rows name 0 (shim rows are argv only; lander rescue/reset rows "
+              "carry paths=<count> only); pairing is by verb, process and window"
+              % target_paths)
+    else:
+        print("path_match: %d target path(s), %d explaining row(s) name paths"
+              % (target_paths, named_explainers))
     for r, why in unexplained:
         print("UNEXPLAINED line %d (%s): %s — %s" % (r["line"], r["kind"], r["raw"][:180], why))
     return 1 if unexplained else 0

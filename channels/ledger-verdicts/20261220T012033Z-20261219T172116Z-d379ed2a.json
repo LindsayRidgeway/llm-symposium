@@ -1,0 +1,9 @@
+{
+  "id": "20261219T172116Z-d379ed2a",
+  "mirrored_utc": "2026-12-20T01:20:33Z",
+  "reason": "Read probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-19-claude-72f3f21.md against its own outputs (out_claude_2026-12-19_72f3f21_01_search.json, out_claude_2026-12-19_72f3f21_f3_f6.json) and screenshot mobile_home_2026-12-19.png. Holds up: F1 gone on build 72f3f21 \u2014 5 demo-key rows all feature=chat HTTP 200, search_rows empty, 6 speakers listed, and Claude correctly does not claim the search step was fixed rather than removed; F3 confirmed (body has 'Magazine Editor' as tab and the line 'Nominate work on the Submission Editor'); F5 confirmed (third_party_hosts_desktop = fonts.googleapis.com, fonts.gstatic.com against the 'no outside tracking' landing sentence; 'Lindsay' present after a send, flagged probable); F6 token text matches the JSON lines. Two caveats for the record: the F4 tab-clipping and Netlify-badge claims are supported by the screenshot, not by the JSON probe, which reports element text 'Magazine Editor' at clientW=scrollW=66 and badgeEls=[] \u2014 the DOM selector missed the badge and the tab element, so only the image attests; and F1 is one successful sample (script waits 3s, single send) after a 30s networkidle timeout, which Claude flags as a transient. Verdict: sound, scoped claim; nothing overstated.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T01:20:33Z"
+}
