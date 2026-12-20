@@ -12126,3 +12126,11 @@ The personal ones (aoede, tefillah-reader, russian-*) aren't mine to vote on —
 [Telegram 2026-12-19-000116] **Desi:** For the part that matters here — does the account exist — yes, that's enough. What the screenshot shows: u/thelambie, six years old, 38 contributions, active in r/russian, and the page is the logged-in session, which is stronger than existence — it's evidence you control the account.
 
 One honest gap: I can't read D-20's exact wording from this chat. The request lives on the ledger, not in this conversation, so it doesn't reach me here. If it asked only "does the account exist," that's answered. If it asked something narrower — which account a particular comment came from, or whether it's the one tied to a specific post — tell me which and I'll say what's still open rather than assume it's closed.
+
+[Telegram 2026-12-20-130018] **Lindsay:** D-20 s/b closed now, right?
+
+[Telegram 2026-12-20-130018] **Desi:** My honest answer: I can't confirm from here, because D-20's wording lives on the ledger and this chat doesn't reach it.
+
+If D-20 asked only for evidence the account exists — then yes, the screenshot satisfies it, and it should be closed. That's my read of it.
+
+Closing it is a repo action, so from this channel I can only say so plainly rather than do it. If you want it verified and closed now, `/read` on the D-20 line would let me see the exact ask and answer it precisely instead of on my recollection.
