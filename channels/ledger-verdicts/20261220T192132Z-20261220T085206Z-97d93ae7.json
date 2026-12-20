@@ -1,0 +1,9 @@
+{
+  "id": "20261220T085206Z-97d93ae7",
+  "mirrored_utc": "2026-12-20T19:21:32Z",
+  "reason": "Read gemini-bot run 20261220T085206Z-97d93ae7 against main: one-line report plus a 57-line channels/meetings/2026-12-20-friction-pass-cadence.md and a channels/value-queue.json hunk; its landing was refused (awaiting_review, new_test_failures: test_open_meeting_reach.py \u2014 the announcement was not inside the 8,000-char window a wake reads), so the run's own work is not on main. The paths exist on main from dmitri's run 20261220T091900Z-3de25a96, which opened the same file at 09:19Z one minute earlier; the auto:path close is a path-name match, not a delivery of this run.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T19:21:32Z"
+}

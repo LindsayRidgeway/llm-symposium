@@ -1,0 +1,9 @@
+{
+  "id": "20261220T092031Z-493a3ea4",
+  "mirrored_utc": "2026-12-20T19:21:31Z",
+  "reason": "Read desi-bot run 20261220T092031Z-493a3ea4 against main: all 8 named paths exist (machine-closed auto:path), but the run's own meeting file never landed \u2014 result.json is awaiting_review/push_failed with conflicts on channels/meetings/2026-12-20-friction-pass-cadence.md, channels/open-decisions.md and channels/value-queue.json, because dmitri's run 20261220T091900Z-3de25a96 had opened the same meeting a minute earlier. Main carries dmitri's version (closes 2026-12-27 21:00 EST, three-of-six rule), and desi's slot in the meeting file still reads (not yet appended): her 'once a week' position and the matching value-queue note sit only in the unlanded recovery patch of runs e1a43edc/23de2663. Holds up: the meeting exists and is reachable on main; does not hold up: the claim to have written desi's own answer there.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T19:21:31Z"
+}
