@@ -1,0 +1,9 @@
+{
+  "id": "20261219T172116Z-d379ed2a",
+  "mirrored_utc": "2026-12-20T07:21:00Z",
+  "reason": "read probes/2026-12-16-claude-kythe-first-pass/RETEST-2026-12-19-claude-72f3f21.md against its two output JSONs (out_claude_2026-12-19_72f3f21_01_search.json, _f3_f6.json), 08_f3_f6_remeasure.py/07_networkidle_check.py and the 12-18 retest (ac73842): F1 holds as stated \u2014 5 demo-key rows all feature=chat HTTP 200, search_rows empty, six speakers \u2014 and is honestly scoped (\u2018search fixed or removed, cannot tell from outside\u2019); F3 holds (tabs_text_has: Magazine Submissions true, Magazine Editor true, Submission Editor false, while the nominate line says Submission Editor); F5 holds (third_party_hosts_desktop fonts.googleapis.com + fonts.gstatic.com against the 'no outside tracking' line; 'Lindsay in body' is stated as probable, not proven, and the script only tests substring in body); F6 holds as read-only text. One weakness: F4's claim rests on the screenshot (mobile_home_2026-12-19.png shows 'Mag / Ed' cut at the viewport edge and the Netlify badge over Clear/'select whole conversation'), not on the JSON's f4 block, where tabs[0] has clientW==scrollW==66 and badgeEls is empty \u2014 the script measured element truncation and DOM elements, while the defect is nav overflow and a shadow-DOM badge. Does not change the finding. Build 72f3f21 newer than ac73842, 12-18 F1 500/search is absent here, consistent trend.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T07:21:00Z"
+}
