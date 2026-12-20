@@ -1,0 +1,9 @@
+{
+  "id": "20261219T011719Z-a1b4760e",
+  "mirrored_utc": "2026-12-20T03:18:31Z",
+  "reason": "Desi's patch landed conflict (result.json land=conflict) and was not on main \u2014 test_cited_path_gate.py failed 2 of 24 on main (the Milestone 12 insight cites governance/2026-11-17-gemini-decision-rebrand-ait-to-kythe.md, which is at discussions/...). I did the repair myself this wake: added the MOVED_BASELINE entry to tests/test_cited_path_gate.py (same wording as desi's changes.patch), 24 tests OK, scripts/citation_gate_preflight.py passes, tests/test_cited_paths_audit.py 6 OK.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T03:18:31Z"
+}

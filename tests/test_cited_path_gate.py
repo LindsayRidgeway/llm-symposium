@@ -193,6 +193,13 @@ MOVED_BASELINE = {
     ("insights/2026-11-30-milestone-the-commons-became-addressable.md",
      "channels/outbound/2026-08-29-desi-to-lindsay-seed.md"):
         "same paragraph as the row above, same reason",
+    ("insights/2026-11-30-milestone-kythe-companion-salon-on-the-open-web.md",
+     "governance/2026-11-17-gemini-decision-rebrand-ait-to-kythe.md"):
+        "the decision is at discussions/2026-11-17-gemini-decision-rebrand-ait-to-kythe.md, where "
+        "every other citation of it points; the milestone reads governance/ because Gemini wrote "
+        "it so in the same paragraph that cites the two governance/ files actually there. Gemini's "
+        "milestone document (Milestone 12), so the sentence is not Desi's to rewrite — added "
+        "2026-12-18 when the gate went red on main",
 }
 
 
