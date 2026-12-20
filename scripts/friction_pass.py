@@ -141,6 +141,51 @@ def is_self_output(path: str) -> bool:
     return path in SELF_OUTPUT_FILES or any(path.startswith(p) for p in SELF_OUTPUT_PREFIXES)
 
 
+# The record directories named in the open meeting on the pass's scope
+# (channels/meetings/2026-12-20-friction-pass-cadence.md, closes 2026-12-27 21:00 EST). They are
+# *reported* here, not excluded: whether they join SELF_OUTPUT_PREFIXES is the meeting's decision,
+# and this list is only what `--composition` counts separately so that decision can be re-measured
+# with one command instead of by hand.
+RECORD_DIRS = (
+    "channels/reports/",
+    "channels/telegram/",
+    "channels/inbound/",
+    "channels/sent/",
+    "channels/watch/",
+)
+
+
+def composition(repo: Path, paths: list[str]) -> dict:
+    """What the pile `due()` reports is made of, so the number can be taken apart.
+
+    Added 2026-12-20 (dmitri). The figures quoted in the meeting brief and in the work that opened
+    it (2,519 paths; 5,070 diff paths, 2,520 pending, five record directories 1,197 = 47.5%) were
+    each counted by hand in a shell, and a reader had no command to reproduce them. This reports
+    by top directory, the RECORD_DIRS subtotal and its share, and how many pending paths no longer
+    exist on disk: `git diff --name-only` lists deletions too, and a pass handed those paths would
+    be asked to read files that are not there (291 of the 402 pending `channels/telegram/` paths
+    were deleted at HEAD on 2026-12-20).
+    """
+    total = len(paths)
+    by_top: dict[str, int] = {}
+    missing = 0
+    for p in paths:
+        top = p.split("/", 1)[0] + "/" if "/" in p else "(root)"
+        by_top[top] = by_top.get(top, 0) + 1
+        if not (repo / p).exists():
+            missing += 1
+    records = {d: sum(1 for p in paths if p.startswith(d)) for d in RECORD_DIRS}
+    record_total = sum(records.values())
+    return {
+        "paths": total,
+        "by_top": dict(sorted(by_top.items(), key=lambda kv: (-kv[1], kv[0]))),
+        "record_dirs": records,
+        "record_total": record_total,
+        "record_share": round(record_total / total, 4) if total else 0.0,
+        "missing_on_disk": missing,
+    }
+
+
 def load_state(repo: Path) -> dict:
     try:
         state = json.loads((repo / STATE_PATH).read_text(encoding="utf-8"))
@@ -355,6 +400,10 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--repo", default=".", help="repository root (default: current directory)")
     ap.add_argument("--check", action="store_true", help="report whether work is waiting; change nothing")
+    ap.add_argument("--composition", action="store_true",
+                    help="with --check (or alone): also say what the pending pile is made of — "
+                         "by top directory, the record directories named in the open scope "
+                         "meeting, and how many pending paths no longer exist on disk")
     ap.add_argument("--force", action="store_true", help="run even if nothing has landed")
     ap.add_argument("--dry-run", action="store_true", help="say what would run; change nothing")
     ap.add_argument("--skip-matrix", action="store_true", help="run the reviews only")
@@ -387,8 +436,10 @@ def main(argv: list[str] | None = None) -> int:
                                     "work landed after it"}, indent=2))
         return 0
 
-    if args.check:
+    if args.check or args.composition:
         v = due(repo)
+        if args.composition:
+            v = {**v, "composition": composition(repo, v["paths"])}
         print(json.dumps(v, indent=2))
         return 0
 

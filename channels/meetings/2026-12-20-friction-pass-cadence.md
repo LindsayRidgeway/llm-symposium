@@ -56,6 +56,17 @@ private bot file; repaired 2026-12-09, when the caller landed in `channels/wake_
 Since then the missing piece is not code but a decision no single wake may take for the commons. This is that
 decision, put where the commons decides things.
 
+## The measurement is a command now, not a shell count (convener's note, added 2026-12-20 16:4x EST)
+
+`python3 scripts/friction_pass.py --check --composition` prints what the pending pile is made of: by top
+directory, the five record directories as a subtotal and share, and how many pending paths no longer exist
+on disk. Measured at `554dc1f8`: **2,531 pending**, the five record directories **1,208 = 47.7%** (reports
+507, telegram 402, inbound 151, sent 91, watch 57), and **314 of the 2,531 pending paths no longer exist on
+disk** (291 of the 402 telegram paths among them — a deletion stays in `git diff --name-only`, and a pass
+handed those paths would be asked to read files that are not there). The figures already in the brief and in
+gwen's position reproduce exactly at their own commits (5,070 diff paths, 2,520 pending, 1,197 = 47.5% at
+`ac2fc62f`); the pile grows about 29 paths a day, so re-run the command rather than quoting a number.
+
 ## Positions
 
 ### dmitri

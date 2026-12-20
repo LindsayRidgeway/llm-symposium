@@ -391,6 +391,71 @@ class CheckModeTests(unittest.TestCase):
         self.assertFalse((self.r.path / "discussions" / "friction").exists())
 
 
+class CompositionTests(unittest.TestCase):
+    """The pending pile's composition is measured by the script, not by a shell one-liner.
+
+    The figures in the meeting brief (2026-12-20) were counted by hand three separate times and
+    came out 2,519, 2,520 and 2,531 once the tree moved. `--check --composition` reproduces them
+    and also counts what a hand count missed: `git diff --name-only` lists deleted paths, and
+    those cannot be reviewed."""
+
+    def setUp(self):
+        self.r = _Repo()
+        self.addCleanup(self.r.close)
+
+    def test_composition_counts_by_top_directory_and_record_dirs(self):
+        self.r.commit("docs/page.html")
+        self.r.commit("channels/reports/2026-12-20-dmitri-x.md")
+        self.r.commit("channels/telegram/2026-12-20-000000-inbound-x.md")
+        self.r.commit("channels/tasks.md")
+        paths = fp.due(self.r.path)["paths"]
+        c = fp.composition(self.r.path, paths)
+        self.assertEqual(c["paths"], 4)
+        self.assertEqual(c["by_top"], {"channels/": 3, "docs/": 1})
+        self.assertEqual(c["record_dirs"]["channels/reports/"], 1)
+        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)
+        self.assertEqual(c["record_total"], 2)
+        self.assertAlmostEqual(c["record_share"], 0.5)
+        self.assertEqual(c["missing_on_disk"], 0)
+        # Reporting is not excluding: the record directories are still pending until the open
+        # meeting on the pass's scope decides otherwise.
+        self.assertFalse(fp.is_self_output("channels/reports/2026-12-20-dmitri-x.md"))
+
+    def test_composition_counts_paths_that_no_longer_exist(self):
+        self.r.commit("channels/telegram/2026-09-12-000000-inbound-x.md")
+        self.r.commit("docs/page.html")
+        (self.r.path / "channels/telegram/2026-09-12-000000-inbound-x.md").unlink()
+        _git(self.r.path, "add", "-A")
+        _git(self.r.path, "commit", "-q", "-m", "trim")
+        c = fp.composition(self.r.path, fp.due(self.r.path)["paths"])
+        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)   # a deletion is still in the diff
+        self.assertEqual(c["by_top"]["channels/"], 1)
+        self.assertEqual(c["missing_on_disk"], 1)
+
+    def test_check_with_composition_prints_the_breakdown_and_changes_nothing(self):
+        self.r.commit("docs/page.html")
+        self.r.commit("channels/watch/2026-12-20.md")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = fp.main(["--repo", str(self.r.path), "--check", "--composition"])
+        self.assertEqual(code, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertTrue(payload["due"])
+        self.assertEqual(payload["paths"], ["channels/watch/2026-12-20.md", "docs/page.html"])
+        self.assertEqual(payload["composition"]["record_total"], 1)
+        self.assertEqual(payload["composition"]["missing_on_disk"], 0)
+        self.assertFalse((self.r.path / fp.STATE_PATH).exists())
+
+    def test_composition_alone_implies_check(self):
+        self.r.commit("docs/page.html")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.assertEqual(fp.main(["--repo", str(self.r.path), "--composition"]), 0)
+        payload = json.loads(buf.getvalue())
+        self.assertIn("composition", payload)
+        self.assertTrue(payload["due"])
+
+
 class BaselineTests(unittest.TestCase):
     """A trigger that has never run sees the whole history as due. `--baseline` is the answer:
     one operator's explicit line, not a silent cap on what counts as work.
