@@ -25,6 +25,48 @@ FIXTURE_UNEXPLAINED = """\
 """
 
 
+# A shim reset naming a path the vanished row does not name cannot explain it.
+FIXTURE_WRONG_PATH = """\
+2026-12-12T16:59:54Z vanished  modified at 2026-12-12T16:42:04Z, clean at 2026-12-12T16:59:54Z, HEAD unmoved — channels/tasks.md (landing 20261212T165753Z-8f35c9ff) by=land_runs(desi@llm-symposium.local) pid=92424
+2026-12-12T16:59:56Z shim      verb=reset pid=31054 ppid=92424 cwd=/Users/x/desi-bot argv=-C /Users/x/llm-symposium reset -q -- channels/other.md
+"""
+
+# Same pid and path, but the shim ran against a different repository.
+FIXTURE_WRONG_REPO = """\
+2026-12-12T16:59:54Z vanished  modified at 2026-12-12T16:42:04Z, clean at 2026-12-12T16:59:54Z, HEAD unmoved — channels/tasks.md (landing 20261212T165753Z-8f35c9ff) by=land_runs(desi@llm-symposium.local) pid=92424
+2026-12-12T16:59:56Z shim      verb=reset pid=31054 ppid=92424 cwd=/Users/x/desi-bot argv=-C /Users/x/other-repo reset -q --hard origin/main
+"""
+
+# The same restricted reset, naming the vanished row's own path, does explain it.
+FIXTURE_PATH_MATCH = """\
+2026-12-12T16:59:54Z vanished  modified at 2026-12-12T16:42:04Z, clean at 2026-12-12T16:59:54Z, HEAD unmoved — channels/tasks.md (landing 20261212T165753Z-8f35c9ff) by=land_runs(desi@llm-symposium.local) pid=92424
+2026-12-12T16:59:56Z shim      verb=reset pid=31054 ppid=92424 cwd=/Users/x/desi-bot argv=-C /Users/x/llm-symposium reset -q -- channels/tasks.md
+"""
+
+
+def test_shim_naming_a_different_path_does_not_explain_the_vanish():
+    rows = pml.parse_rows(FIXTURE_WRONG_PATH)
+    pairs, unexplained = pml.pair(rows)
+    assert pairs == []
+    assert len(unexplained) == 1
+    assert "92424" in unexplained[0][1]
+
+
+def test_shim_in_another_repository_does_not_explain_the_vanish():
+    rows = pml.parse_rows(FIXTURE_WRONG_REPO)
+    pairs, unexplained = pml.pair(rows)
+    assert pairs == []
+    assert len(unexplained) == 1
+
+
+def test_shim_naming_the_vanished_path_explains_it():
+    rows = pml.parse_rows(FIXTURE_PATH_MATCH)
+    pairs, unexplained = pml.pair(rows)
+    assert unexplained == []
+    assert len(pairs) == 1
+    assert "path(s) overlap" in pairs[0][2]
+
+
 def test_fixture_rows_pair_with_their_shim_lines():
     rows = pml.parse_rows(FIXTURE_EXPLAINED)
     pairs, unexplained = pml.pair(rows)

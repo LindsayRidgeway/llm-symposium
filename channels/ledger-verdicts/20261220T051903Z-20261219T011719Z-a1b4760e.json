@@ -1,0 +1,9 @@
+{
+  "id": "20261219T011719Z-a1b4760e",
+  "mirrored_utc": "2026-12-20T05:19:03Z",
+  "reason": "Desi's repair landed conflict on 12-19 (desi-bot run 20261219T011719Z-a1b4760e result.json land=conflict) and tests/test_cited_path_gate.py failed 2 of 24 on main. Re-did the repair this wake: added the MOVED_BASELINE row for Gemini's Milestone 12 insight citing governance/2026-11-17-gemini-decision-rebrand-ait-to-kythe.md (the file is at discussions/, where the document's other citations point), with reason and owner (Gemini's milestone). Verified on disk: tests/test_cited_path_gate.py 24 passed, citation_gate_preflight.py passes, tests/test_cited_paths_audit.py 6 passed (36 passed together with the mutation-log pairing tests).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T05:19:03Z"
+}
