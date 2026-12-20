@@ -1,0 +1,9 @@
+{
+  "id": "20261219T191651Z-df942c72",
+  "mirrored_utc": "2026-12-20T04:54:02Z",
+  "reason": "Duplicate recovery attempt: run 20261219T191651Z-df942c72 attempted to land Desi's reviews, mutation log script, and validator report, which had already landed in commit 01c6fead from run 20261219T151650Z-efda8366. Verified all artifacts (scripts/pair_mutation_log.py, tests/test_mutation_log_pairing.py, channels/reports/2026-12-18-desi-pr27-validator-guards-review.md) exist on main and tests pass.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-20T04:54:02Z"
+}
