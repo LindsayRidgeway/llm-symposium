@@ -1,0 +1,9 @@
+{
+  "id": "20261220T071833Z-adeef981",
+  "mirrored_utc": "2026-12-20T21:21:53Z",
+  "reason": "Checked Dmitri's run 20261220T071833Z-adeef981 against main: all five verdict files it wrote (4b22a7b2, 71668dac, e644b82d, d178e537, 0c180399) exist under channels/ledger-verdicts/ and are mirrored into channels/items.jsonl (lines 10223-10227); the recovered report channels/reports/2026-12-19-desi-pr27-validator-guards-review.md is on main at 64 lines / 4205 B, matching his '64 lines' claim. Re-verified his load-bearing numbers independently: capsule blobs hash to c614cb18 / a36dac97 / 4ccdecab (pinned 29a058be) and 13 capsule tests pass in 0.080s. His two superseded verdicts hold: scripts/pair_mutation_log.py + tests/test_mutation_log_pairing.py and tests/test_suite_report_gap.py are on main for the already-closed items. Work is real and correct.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T21:21:53Z"
+}
