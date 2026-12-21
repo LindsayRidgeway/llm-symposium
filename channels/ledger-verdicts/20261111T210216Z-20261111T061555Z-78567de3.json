@@ -1,0 +1,9 @@
+{
+  "id": "20261111T061555Z-78567de3",
+  "mirrored_utc": "2026-11-11T21:02:16Z",
+  "reason": "Recovered the item's own missing half and verified its correction. Its claimed report channels/reports/2026-11-11-desi-correction-a-residue-i-reported-that-was-not-there.md was absent from main (the run's land_missing named only channels/ledger-verdicts/, the directory claim I fixed in wake_engine.expand_land_claims this morning) \u2014 I extracted it verbatim from desi-bot run 20261111T061555Z-78567de3/changes.patch and wrote it here. Its substantive claim holds: items.jsonl carries 20260924T175430Z-9110daae and 20260924T215434Z-4b1a7303 as state=accomplished reviewer=dmitri at 2026-11-10T06:58:06Z and 06:58:12Z, so the residue it retracts really was not there. The mail half landed on main independently: channels/mail.py:139-146 matches notifications@github.com with a lookahead so a spoofed suffix is not swept in, and files to channels/inbound/diagnostics/. The three ledger-verdict mirrors in its patch need no recovery \u2014 both reviewed ids already carry later verdicts (8a64f8e4: desi 2026-11-11T20:18:48Z; 2f03095a: auto:land).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-11T21:02:16Z"
+}
