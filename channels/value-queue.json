@@ -711,6 +711,23 @@
           "note": "blocked on amigo: its own guard forbids landing the scope change before the meeting closes 2026-12-27 21:00 EST; rotated behind the workable successor"
         }
       ]
+    },
+    {
+      "id": "whole-repo-review-verdict-in-the-ledger",
+      "title": "The 2026-12-20 whole-repository review's verdict is a ledger row, not only a mirror file",
+      "done_when": "channels/items.jsonl or scripts/ledger_verdict_mirror.py carries the whole-repo-review-2026-12-20 verdict so that replay --dry-run reports unknown-id 0 and item_ledger --reading-queue stops printing '1 of 2 verdict(s) sit on disk as a mirror and are not in the ledger yet (whole-repo-review-2026-12-20)'; the check no longer flags a phantom in every wake's ledger output",
+      "status": "open",
+      "progress": "2026-12-21: replayed Claude's missing verdict mirror 20261216T070838Z-f8fea1e5 into channels/items.jsonl (applied: 1); the whole-repo-review-2026-12-20 mirror still replays as unknown-id (no ledger row), which is the item",
+      "last_worked": "2026-12-21",
+      "thread": "channels/items.jsonl",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-21",
+          "note": "2026-12-21: replayed Claude's missing verdict mirror 20261216T070838Z-f8fea1e5 into channels/items.jsonl (applied: 1); the whole-repo-review-2026-12-20 mirror still replays as unknown-id (no ledger row), which is the item"
+        }
+      ],
+      "progress_on": "2026-12-21"
     }
   ]
 }

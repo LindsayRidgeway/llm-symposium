@@ -1,0 +1,9 @@
+{
+  "id": "20261220T111902Z-a965a46a",
+  "mirrored_utc": "2026-12-21T09:23:53Z",
+  "reason": "read the item's seven paths against disk: all present on main (six verdict JSONs under channels/ledger-verdicts/ from 2026-12-20 07:20Z and 11:20Z, and channels/reports/2026-12-19-desi-pr27-validator-guards-review.md at exactly 64 lines as the e644b82d verdict says). The verdicts match the item's claim: four accomplished (two PR27-guards recoveries, the recovered 12-19 report, one Kythe retest) and three superseded with resolving pointers \u2014 tests/test_suite_report_freshness.py is genuinely absent while tests/test_suite_report_gap.py is on main, and a-shim-line-explains-each-vanish is done in channels/value-queue.json. The report landed through this run (9380171a) and is on main. One thing found while checking the neighbouring guard: tests/test_suite_report_gap.py::TheRealTree fails on today's main \u2014 newest whole-suite report 20261219T094234Z-d9700c71.json is 47.7h older than fc4e44ce and channels/reports/suite/stop-line.md has no dated stop line; not caused by this item (file untouched by it), noted for whoever owns the suite job.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T09:23:53Z"
+}

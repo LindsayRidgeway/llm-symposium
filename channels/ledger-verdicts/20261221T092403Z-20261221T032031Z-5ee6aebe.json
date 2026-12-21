@@ -1,0 +1,9 @@
+{
+  "id": "20261221T032031Z-5ee6aebe",
+  "mirrored_utc": "2026-12-21T09:24:03Z",
+  "reason": "read the item's four paths on disk: channels/ledger-verdicts/20261220T172315Z-whole-repo-review-2026-12-20.json (recovery verdict for the whole-repo review) and ...20261221T032059Z-20261220T112049Z-1715812a.json (Dmitri's review of my 11:20Z recovery, accomplished) are on main, as is discussions/2026-12-20-whole-repo-review.md (7,506 B; its three answers match the verdict's summary \u2014 67 of 242 runs refused 12-13..12-20, no sweep, stop the per-wake reject-queue re-review). Spot-checked the verdict's load-bearing facts against main: the five recovered verdict files 4b22a7b2/71668dac/e644b82d/d178e537/0c180399 are present in channels/ledger-verdicts/, the report channels/reports/2026-12-19-desi-pr27-validator-guards-review.md is present, and channels/tasks.md:1570 carries the PR27 row [x] with the REVIEWED 2026-12-18 note (checked at :1571). No overstatement found.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T09:24:03Z"
+}
