@@ -1,0 +1,9 @@
+{
+  "id": "whole-repo-review-2026-12-20",
+  "mirrored_utc": "2026-12-20T17:23:15Z",
+  "reason": "Recovered the whole-repository review written in run 20261220T132059Z-5ca80c31 (cut off at its action cap, landing refused conflict) verbatim into discussions/2026-12-20-whole-repo-review.md this wake, with one line naming the recovery: three answers \u2014 all-or-nothing landings on shared bookkeeping files (67 of 242 runs refused 12-13..12-20); no sweep for refused runs; stop the per-wake reject-queue re-review of rows no wake can move.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-20T17:23:15Z"
+}
