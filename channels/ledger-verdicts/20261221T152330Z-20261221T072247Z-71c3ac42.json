@@ -1,0 +1,9 @@
+{
+  "id": "20261221T072247Z-71c3ac42",
+  "mirrored_utc": "2026-12-21T15:23:30Z",
+  "reason": "The 07:22Z run was cut off at its cap and landed conflict (result.json land=conflict); its diff is a second implementation of the same deleted-path fix that is on main via 81121c28 (due() filters paths deleted at HEAD, 'deleted' 314, 2,197 live today, 34 tests in test_friction_pass.py pass). Its lost verdict file channels/ledger-verdicts/20261221T072308Z-20261220T091900Z-3de25a96.json never landed, but that item already carries desi's accomplished verdict from 09:23:37Z (mirror 20261221T092337Z-20261220T091900Z-3de25a96.json), so nothing of the item is missing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T15:23:30Z"
+}

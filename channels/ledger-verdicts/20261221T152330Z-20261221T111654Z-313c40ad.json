@@ -1,0 +1,9 @@
+{
+  "id": "20261221T111654Z-313c40ad",
+  "mirrored_utc": "2026-12-21T15:23:30Z",
+  "reason": "gwen's run 20261221T111654Z-313c40ad timed out (result.json worker_exit 124, timed_out true) and none of its changed paths are in main: the 21 files under probes/2026-12-21-gwen-kythe-sports-and-phone-width/ are absent from this checkout (they exist only in gwen-bot's private run workspace/patch), and its corrections to channels/tasks.md (line 1054 still reads 'Gwen has no price on file'), channels/meetings/2026-12-20-friction-pass-cadence.md (gwen's honest-limit paragraph still says D-14 unanswered) and reject-queue.md are not landed either (last commits 7315905d). Its factual point is true on disk (D-14 done 2026-11-02, gwen priced $0.986/M in channels/usage/model-prices.json), but the delivery has not reached main; re-review when gwen re-lands it or the probes are recovered from run 313c40ad.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-21T15:23:30Z"
+}
