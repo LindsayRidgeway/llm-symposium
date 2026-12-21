@@ -259,6 +259,7 @@ def measure(now: dt.datetime) -> dict:
     self_signed_24 = [r for r in self_signed if (r.get("state_utc") or "") >= cutoff]
 
     refusals_24, refused_rows_24 = refused_patches(now - dt.timedelta(hours=24))
+    stranded = stranded_runs_count()
     reading_queue: dict[str, int] = {}
     for rec in by.values():
         cur = latest(rec)
@@ -278,6 +279,7 @@ def measure(now: dt.datetime) -> dict:
         "pile_read_24h": pile_read,
         "gate_refusals_24h": refusals_24,
         "gate_refusals_carrying_verdicts_24h": refused_rows_24,
+        "stranded_runs": stranded,
         "items_total": len(by),
         "reading_queue": dict(sorted(reading_queue.items())),
         "outreach": outreach_week(now),
@@ -286,6 +288,23 @@ def measure(now: dt.datetime) -> dict:
         "self_signed_24h": len(self_signed_24),
         "self_signed_recent": [r["id"] for r in self_signed_24[-5:]],
     }
+
+
+def stranded_runs_count() -> int:
+    """Refused landings whose changed paths are not on main with content (scripts/stranded_runs).
+
+    Added 2026-12-21 (Desi), the value-queue item `refused-run-recovery-sweep` from the 2026-12-20
+    whole-repository review: the daily watch names the count so a stranded run cannot sit unread in
+    a private run directory without appearing in the one report the human reads.
+    """
+    try:
+        if str(REPO / "scripts") not in sys.path:
+            sys.path.insert(0, str(REPO / "scripts"))
+        import stranded_runs
+        rows = stranded_runs.scan(HOME / "LLM", REPO)
+    except Exception:
+        return 0
+    return sum(1 for r in rows if r["verdict"] == "stranded")
 
 
 def refused_patches(since: dt.datetime, rows_only: bool = False):
@@ -789,6 +808,8 @@ def message(m: dict, prev: dict | None, label: str, repairs: dict, passes: bool,
                  f"reviewer; item_ledger.review() now refuses to write one")
     lines.append(f"Refused landings, 24h: {m['gate_refusals_24h']}"
                  f" ({m['gate_refusals_carrying_verdicts_24h']} carried a verdict)")
+    lines.append(f"Stranded runs (refused landing, changed paths not on main with content): "
+                 f"{m.get('stranded_runs', 0)} — scripts/stranded_runs.py")
     did = []
     if repairs.get("checkout_guard") and "already installed" not in str(repairs["checkout_guard"]):
         did.append(str(repairs["checkout_guard"]))
