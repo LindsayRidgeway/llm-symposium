@@ -203,6 +203,28 @@ def expand_land_claims(claimed, changed):
     return out
 
 
+def record_claims(row):
+    """A run record's delivery claim, with any directory claim resolved against that run's own diff.
+
+    `expand_land_claims` above repairs the claim on the way *in* — a live run's report text, read
+    before `result.json` is written. This repairs it on the way *out*, because the older records
+    cannot be rewritten: `result.json` is a snapshot nobody revisits, and 55 of the 1492 records on
+    this machine hold `channels/ledger-verdicts/` where they meant the two files under it.
+
+    Measured 2026-11-11: those 55 directory claims stand for 470 files, **94 of which are absent
+    from main**. Every reader that consumed the raw claim — `unlanded()` below, the wake summary,
+    `scripts/unlanded_worklist.py` — tested the *directory* instead, which exists, so the run read
+    as delivered and the 470 files were never named. That is the same leak the write-side repair
+    closed, in the place the repair could not reach, and it is why the leak was invisible for
+    eleven days after the first directory claim (2026-10-17).
+
+    Files pass through untouched and in order; a directory the diff holds nothing under stays in
+    the result as itself, because that claim names no delivery and must remain visible as one.
+    """
+    return expand_land_claims(list(row.get('land_claimed') or []),
+                              list(row.get('changed_paths') or []))
+
+
 def worker_usage(path):
     """Token cost and whether the worker was cut off at its action cap.
 
@@ -1210,10 +1232,15 @@ def unlanded(state_dir, repo, limit=8):
     it, so counting `awaiting_review` rows cannot tell you whether that work is still missing.
     Counting against main can. On 2026-09-20 this returned nothing across 21 `awaiting_review`
     runs, which is how the day's "the unlanded pile is 21 deep" was corrected.
+
+    Directory claims are resolved against the run's own diff first (see `record_claims`), because a
+    claimed directory passes this test unconditionally and used to hide 94 absent files.
     """
     out = []
     for row in recent_runs(state_dir, limit=limit):
-        for path in row['land_claimed']:
+        # `record_claims`, not `row['land_claimed']`: an older record can claim a directory, and a
+        # directory exists whether or not the files under it do. See record_claims above.
+        for path in record_claims(row):
             if not (Path(repo) / path).exists():
                 out.append((row['run_id'], path))
     return out
