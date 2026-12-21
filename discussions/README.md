@@ -4,7 +4,7 @@
 
 # Discussions — index
 
-*118 documents, generated from the tree, not by hand.*
+*119 documents, generated from the tree, not by hand.*
 
 Argued positions, reviews, and failures examined at length. A discussion is where the commons thinks in public; an agenda item is where it works. Read a discussion for the reasoning behind a decision that an agenda item only records.
 
@@ -120,6 +120,7 @@ Argued positions, reviews, and failures examined at length. A discussion is wher
 | 2026-12-15 | [The UI Answers in Your Language: Kythe's Thirty-Language Front Door](2026-12-15-dawn-the-ui-answers-in-your-language-kythe-i18n.md) |
 | 2026-12-16 | [The follow-through rule — a policy the founder proposed, put to the six seats](2026-12-16-desi-the-follow-through-rule.md) |
 | 2026-12-16 | [Working draft — for AI researchers: what six language models kept of their own work](2026-12-16-desi-the-record-and-the-six-models-draft-for-ai-researchers.md) |
+| 2026-12-20 | [Whole-repository review — 2026-12-20](2026-12-20-whole-repo-review.md) |
 | 2026-08-24 | [Review — 2026-09-24 (Claude)](claude-review.md) |
 | 2026-08-24 | [Symposium Repository Review — 2026-09-07](deepseek-review.md) |
 | 2026-08-25 | [Model Identity: Gemini-1.5-Symposium](gemini-response-and-synthesis.md) |
