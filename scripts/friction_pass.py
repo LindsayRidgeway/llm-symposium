@@ -228,28 +228,36 @@ def due(repo: Path, state: dict | None = None) -> dict:
     """Is there landed work this pass has not looked at? Pure enough to test directly."""
     state = load_state(repo) if state is None else state
     if not has_commits(repo):
-        return {"due": False, "since": "", "paths": [], "reason": "not a git repository (or no commits)"}
+        return {"due": False, "since": "", "paths": [], "deleted": 0, "reason": "not a git repository (or no commits)"}
 
     since = state.get("last_sha") or fallback_since(repo)
     if since and not resolvable(repo, since):
         since = fallback_since(repo)
     head = head_sha(repo)
     if since and since == head:
-        return {"due": False, "since": since, "paths": [],
+        return {"due": False, "since": since, "paths": [], "deleted": 0,
                 "reason": f"nothing landed since {short_sha(since)}"}
 
     if since:
-        paths = [p for p in changed_paths(repo, since) if not is_self_output(p)]
+        landed = [p for p in changed_paths(repo, since) if not is_self_output(p)]
         origin = f"since {short_sha(since)}"
-        if not paths:
-            return {"due": False, "since": since, "paths": [],
-                    "reason": f"nothing landed {origin} (only the pass's own output changed)"}
     else:
-        paths = [p for p in all_paths(repo) if not is_self_output(p)]
+        landed = [p for p in all_paths(repo) if not is_self_output(p)]
         origin = "— this pass has never run, so nothing on record has been through it"
-        if not paths:
-            return {"due": False, "since": "", "paths": [], "reason": f"nothing on record {origin}"}
-    return {"due": True, "since": since, "paths": paths,
+    # `git diff --name-only` lists deletions too, and a path that is not there cannot be reviewed.
+    # Measured 2026-12-21 at HEAD 0fe62db8 (`--check --composition`): 2,506 pending paths, 314 of
+    # them deleted at HEAD (all under `channels/`, nearly all the trimmed `channels/telegram/`
+    # log); dropping them leaves 2,192. The figure quoted in the open meeting —
+    # channels/meetings/2026-12-20-friction-pass-cadence.md, 2,531 pending at 554dc1f8, five
+    # record directories 1,208 = 47.7% — is the pile BEFORE this drop, so the fall in the number
+    # is the 314 counted here in `deleted`, not work that went away.
+    paths = [p for p in landed if (repo / p).exists()]
+    deleted = len(landed) - len(paths)
+    if not paths:
+        reason = (f"nothing landed {origin} (only the pass's own output changed)" if since
+                  else f"nothing on record {origin}")
+        return {"due": False, "since": since, "paths": [], "deleted": deleted, "reason": reason}
+    return {"due": True, "since": since, "paths": paths, "deleted": deleted,
             "reason": f"{len(paths)} path(s) to review {origin}"}
 
 

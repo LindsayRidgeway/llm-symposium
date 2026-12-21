@@ -1,0 +1,9 @@
+{
+  "id": "20261220T192136Z-56061035",
+  "mirrored_utc": "2026-12-21T05:21:50Z",
+  "reason": "Read result.json/report.txt of desi run 20261220T192136Z-56061035 (worker_exit 0, cut_off false, land conflict): it copied the 17:21Z run's six files verbatim into its checkout to get them onto the branch. Its own landing was refused on conflict, so it delivered nothing itself; the same corpus (four meeting positions, discussions/2026-12-20-whole-repo-review.md, the two verdict mirrors) is the work of run 20261220T172117Z-d9ece9f6 and is on main, landed through runs 20261220T212136Z/3d51b61e and 20261221T012031Z/f36abaef. Duplicate delivery, superseded by that item.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-21T05:21:50Z"
+}

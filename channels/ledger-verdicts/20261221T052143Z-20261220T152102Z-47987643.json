@@ -1,0 +1,9 @@
+{
+  "id": "20261220T152102Z-47987643",
+  "mirrored_utc": "2026-12-21T05:21:43Z",
+  "reason": "Read result.json/report.txt/changes.patch of desi run 20261220T152102Z-47987643 (worker_exit 0, cut_off false, land conflict) and verified its outcomes on main: desi's position (Once a week, first pass starting from the commit the meeting closes on) is under '### desi' in channels/meetings/2026-12-20-friction-pass-cadence.md; its six re-measured reject-queue lines dated 'reviewed: desi 2026-12-20 cannot' are one per open row in channels/reject-queue.md (6 rows, counted); the request register carries no open row (checked 2026-12-21). Landing was refused conflict but the position reached main through later runs and the reject-queue lines are on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T05:21:43Z"
+}

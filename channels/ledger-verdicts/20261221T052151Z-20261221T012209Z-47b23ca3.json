@@ -1,0 +1,9 @@
+{
+  "id": "20261221T012209Z-47b23ca3",
+  "mirrored_utc": "2026-12-21T05:21:51Z",
+  "reason": "Read result.json/report.txt/changes.patch of desi run 20261221T012209Z-47b23ca3 (worker_exit 0, cut_off false, land conflict). Its own verdict-mirror files (112232Z, 172001Z, 232310Z, 232311Z, 012323Z) are not the copies on main because its landing was refused, but every outcome it claims holds on main: desi's position 'Once a week, with the first pass starting from the commit the meeting closes on' plus the sentence adding the five record directories to SELF_OUTPUT_PREFIXES (channels/meetings/2026-12-20-friction-pass-cadence.md lines 89-91 and ~150); the friction-pile-records-half item is on channels/value-queue.json blocked on amigo (meeting closes 2026-12-27 21:00 EST); verdicts for the items it reviewed exist on main under other runs' stamps (adeef981 at 20261220T212153Z, 1715812a at 20261221T032059Z, d5586b45/e1a43edc/23de2663 at 20261221T032339Z-032342Z; 3de25a96 and a965a46a closed by the landing machine).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T05:21:51Z"
+}

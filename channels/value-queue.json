@@ -650,10 +650,12 @@
       "id": "friction-pending-paths-exist",
       "title": "The pending pile stops naming paths that no longer exist",
       "done_when": "due() (scripts/friction_pass.py) no longer hands the pass paths that are deleted at HEAD \u2014 314 of the 2,531 pending paths on 2026-12-20, 291 of them channels/telegram/ \u2014 counting them in a stated field rather than in the pile, with the measurement in the file's comment and a test under tests/ that pins it; the meeting's quoted figure is cross-referenced so the change in the number is traceable",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md"
+      "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md",
+      "done_on": "2026-12-21",
+      "evidence": "scripts/friction_pass.py: due() now drops paths deleted at HEAD and counts them in a 'deleted' field (measurement in its comment: 2026-12-21, 2,506 pending, 314 deleted, 2,192 remain); tests/test_friction_pass.py test_due_drops_paths_deleted_at_head_and_counts_them pins it"
     },
     {
       "id": "friction-pass-cadence-meeting",
