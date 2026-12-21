@@ -1,0 +1,9 @@
+{
+  "id": "20261116T012357Z-deffacfa",
+  "mirrored_utc": "2026-11-16T17:17:36Z",
+  "reason": "Measured: none of the six mirrors this run names is on main (20261115T132408Z, 132412Z, 172459Z, 172501Z, 20261116T012518Z-843fc698, -230a3366). The verdicts themselves are not lost \u2014 channels/items.jsonl carries them with reviewer auto:land, and 70db4b53 survives under an earlier mirror \u2014 so what failed is a redundant copy, not the record. Postponed because the delivery path drops channels/ledger-verdicts/ paths written after the run's diff was taken; the restoration should be done by whatever repairs that, not by a fourth hand-copy.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-16T17:17:36Z"
+}
