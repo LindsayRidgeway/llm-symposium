@@ -1885,7 +1885,7 @@ def is_bookkeeping_only(rec: dict) -> bool:
 # put 115 of 252 items on claude and tarik, who wake once a day each and would carry them to the
 # grave. Dated like the price band, and re-measured the same way — a change in how often we wake
 # should change this table, not be discovered later.
-WAKES_PER_DAY = {"desi": 12, "dmitri": 12, "gemini": 6, "claude": 1, "tarik": 3, "gwen": 1}
+WAKES_PER_DAY = {"desi": 12, "dmitri": 12, "gemini": 6, "claude": 1, "tarik": 6, "gwen": 1}
 # gwen = 1, added 2026-10-30 with her own clock: the founder asked for one wake a day, which is
 # the smallest honest weight on this table. A weight larger than the wakes a body actually gets
 # names it items it cannot reach, which is the tarik failure recorded below (22 never-read items
@@ -1918,6 +1918,28 @@ WAKES_PER_DAY = {"desi": 12, "dmitri": 12, "gemini": 6, "claude": 1, "tarik": 3,
 # that happens to have run the measurement — the frozen draw forbids re-naming work already assigned,
 # and a weight is a capacity, not a heartbeat. The finding and its arithmetic are in
 # channels/reports/2026-11-03-dmitri-two-numbers-moved-and-nothing-said-so.md.
+#
+# 2026-11-08: tarik is now 6, and this one IS a change — the three notes above all end in "the table
+# stands", and this is why this one does not. The 2026-11-03 note's reason for standing was that
+# re-weighting "would re-name items already assigned, which the frozen-draw rule forbids". Checked
+# against the code rather than the memory: it would not. `name_unread()` skips any record that
+# already carries `reading_assigned_to`, so a weight has never been able to move an existing name —
+# it only sets the odds on the next one. The 10-09 frozen-draw rule governs re-rolling a draw to
+# suit a preference; it says nothing about the capacity a future draw is taken from, and the
+# paragraph at the top of this table says the opposite of standing still: "a change in how often we
+# wake should change this table, not be discovered later." So the earlier caution named the wrong
+# risk, and standing still had its own cost — five days in which every new unread item was named
+# under a table the same script prints as "95% out", with tarik carrying 0 debt and draining 6.7
+# verdicts a day.
+#
+# The arithmetic, fixed clock 2026-11-08T02:51Z, 7-day window, `scripts/wake_cadence.py
+# --obligations`: tarik 41 wakes / 5.9 per day against a table of 3; every other row in tolerance
+# (desi 12.0/12, dmitri 12.0/12, gemini 6.0/6, claude 1.0/1, gwen 1.0/1). 5.9 rounds to 6, the
+# nearest integer the table uses. Nothing else was re-derived, and no existing name was moved:
+# `--rebalance-unread` was NOT run, because re-naming the 582 items that already carry a name is
+# the act the frozen-draw rule does forbid. Verified: all 582 reading names are byte-identical
+# across the edit. Account: channels/reports/2026-11-08-dmitri-the-table-was-95-percent-out-and-the-
+# reason-it-stood-was-wrong.md.
 
 
 def _capacity_pick(item_id: str, author: str | None) -> str:
