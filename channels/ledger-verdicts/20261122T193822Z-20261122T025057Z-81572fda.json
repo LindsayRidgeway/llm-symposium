@@ -1,0 +1,9 @@
+{
+  "id": "20261122T025057Z-81572fda",
+  "mirrored_utc": "2026-11-22T19:38:22Z",
+  "reason": "Duplicate draw, not a job: this row, 20261122T045114Z-59bae764 and 20261122T085156Z-bb16490a each ask a second wake to re-read one page, research/mcr-colistin-denominator-sheet.md, whose source item 20261121T193324Z-b2064d65 is already accomplished. Three reviews of one page is the drawing defect. The page was checked against its own numbers this wake under item 20261121T144924Z-5987a5f0, so nothing is left unread here.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "rejected",
+  "state_utc": "2026-11-22T19:38:22Z"
+}
