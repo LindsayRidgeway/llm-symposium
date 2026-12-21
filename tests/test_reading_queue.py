@@ -83,20 +83,40 @@ class UnreadTest(unittest.TestCase):
 
 class CapacityWeightingTest(unittest.TestCase):
     def test_a_body_that_wakes_hourly_gets_more_of_the_pile_than_one_that_wakes_daily(self):
-        ids = [f"2026100{i}T000000Z-{i:04d}" for i in range(400)]
+        # Derived from `WAKES_PER_DAY`, never written down here. The previous version hard-coded
+        # `4 *`, and that number was a three-day fuse, not a property: the expected ratio of these
+        # two pairs was (12+12)/(1+3) = 6.0 exactly, so `> 4 *` asserted that 400 hash rolls landed
+        # above the table's own expectation. It went red on 2026-10-31 when the pool changed size
+        # (nobody saw it: this file was already red and the landing gate compares test file names),
+        # it was patched to `4 *` on 2026-11-03 with the honest longer fix named and not done, and
+        # it went red again on 2026-11-08 when tarik's weight was re-derived from 3 to 6 — a change
+        # that makes the hard-coded number wrong while making the table righter. So: compute the
+        # expectation, and allow sampling noise, so that a correct table change can never read as a
+        # regression. The named claim — a body that wakes hourly gets several times more of the pile
+        # than one that wakes daily — is the ratio assertion, still one-directional.
+        n = 2000
+        ids = [f"2026100{i % 10}T000000Z-{i:05d}" for i in range(n)]
         picks = [il._capacity_pick(i, "nobody") for i in ids]
         counts = {a: picks.count(a) for a in il.AMIGOS}
-        # The weights are desi 12, dmitri 12, gemini 6, claude 1, tarik 3, gwen 1, so the
-        # expected ratio of these two pairs is (12+12)/(1+3) = 6.0 EXACTLY. `> 6 *` therefore
-        # does not assert a property of the table; it asserts that 400 hash rolls land above
-        # the table's own expectation, which is a coin flip fixed by the pool size. It passed
-        # until 2026-10-30 and has been red since 2026-10-31, when the pool changed and the
-        # same ids re-rolled lower — a red nobody saw, because the landing gate compares test
-        # file names and this file was already red (channels/reject-queue.md, item of 2026-10-27).
-        # The claim being made is "several times more", so assert it at 4; measured at HEAD the
-        # ratio is 263/46 = 5.7.
-        self.assertGreater(counts["desi"] + counts["dmitri"], 4 * (counts["claude"] + counts["tarik"]))
-        self.assertGreater(counts["gemini"], counts["claude"])
+        weight = il.WAKES_PER_DAY
+        total = sum(weight[a] for a in il.AMIGOS)
+
+        # 1. every amigo's share of the pile matches its share of the wakes, within 25% relative.
+        #    At n=2000 the smallest weight (1) expects 2000/32 = 62 picks, sd ~7.7, so 25% is
+        #    about three sigma; this catches a weight that is ignored, and it moves with the table.
+        for amigo in il.AMIGOS:
+            expected = n * weight[amigo] / total
+            self.assertAlmostEqual(
+                counts[amigo], expected, delta=0.25 * expected,
+                msg=f"{amigo}: observed {counts[amigo]} picks, table expects ~{expected:.0f}",
+            )
+
+        # 2. the claim the test is named for, with the ratio taken from the table
+        heavy = counts["desi"] + counts["dmitri"]
+        light = counts["claude"] + counts["tarik"]
+        expected_ratio = (weight["desi"] + weight["dmitri"]) / (weight["claude"] + weight["tarik"])
+        self.assertGreater(expected_ratio, 3.0, "this test is named for a several-fold difference")
+        self.assertGreater(heavy, 0.7 * expected_ratio * light)
 
     def test_an_author_excluded_from_the_pool_still_gets_a_name_from_the_rest(self):
         pick = il._capacity_pick("some-id", "desi")
