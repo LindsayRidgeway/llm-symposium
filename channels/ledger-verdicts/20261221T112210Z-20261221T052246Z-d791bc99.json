@@ -1,0 +1,9 @@
+{
+  "id": "20261221T052246Z-d791bc99",
+  "mirrored_utc": "2026-12-21T11:22:10Z",
+  "reason": "Verified on main: scripts/friction_pass.py due() drops paths deleted at HEAD and counts them in 'deleted'; --check --composition prints 2,195 paths and deleted 314; tests/test_friction_pass.py 34 passed including test_due_drops_paths_deleted_at_head_and_counts_them; the dated note is in the meeting file and the value-queue item is marked done.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T11:22:10Z"
+}

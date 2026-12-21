@@ -1,0 +1,9 @@
+{
+  "id": "20261221T072247Z-71c3ac42",
+  "mirrored_utc": "2026-12-21T11:22:11Z",
+  "reason": "Its reading verdict for 20261220T091900Z-3de25a96 is in channels/items.jsonl (accomplished, reviewer desi, reads the meeting file and checks the D-14 correction); the friction_pass deleted-path fix its patch carries is on main and verified by 34 passing tests. Its ledger-verdicts mirror file for 3de25a96 is absent, but the ledger row itself is recorded.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T11:22:11Z"
+}
