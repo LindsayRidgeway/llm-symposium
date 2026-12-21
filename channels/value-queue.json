@@ -735,10 +735,20 @@
       "id": "refused-run-recovery-sweep",
       "title": "The refused runs no one recovered: a sweep over the run directories for work stranded by a refused landing",
       "done_when": "A script under scripts/ with a test scans ~/LLM/*-bot/tick-state/runs/*/result.json for runs whose landing was refused or empty with non-empty changed_paths and whose paths are not on main with content, prints the stranded list, and files one recovery item per stranded run keyed by run id so a re-scan cannot duplicate it; a line in the daily watch names the count",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "discussions/2026-12-20-whole-repo-review.md"
+      "thread": "discussions/2026-12-20-whole-repo-review.md",
+      "done_on": "2026-12-21",
+      "evidence": "scripts/stranded_runs.py + tests/test_stranded_runs.py (3 pass) + ledger_watch line in scripts/ledger_watch.py; measured on the machine: 1,361 refused/empty awaiting_review runs, 638 stranded (work absent from main), 715 landed (content matches), 8 diverged, 21 stranded since 2026-12-20; --file writes one recovery item per run keyed 'stranded-<run id>', dedupe tested, not run wholesale because 638 items would flood the review queue"
+    },
+    {
+      "id": "stranded-runs-recovery-batch",
+      "title": "Recover recent stranded runs: file and clear the recovery items for runs the sweep names since 2026-12-20",
+      "done_when": "scripts/stranded_runs.py --since <watermark> --file has filed the recovery items for refused runs whose work is absent from main, and each of those items carries a verdict (recovered or a stated reason it cannot be)",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
