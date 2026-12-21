@@ -1,0 +1,9 @@
+{
+  "id": "20261220T091900Z-3de25a96",
+  "mirrored_utc": "2026-12-21T09:23:37Z",
+  "reason": "read channels/meetings/2026-12-20-friction-pass-cadence.md in full, and checked each claim against disk: the question, the closes date (2026-12-27 21:00 EST) and the three-of-six counting rule are at the head; five seats carry positions (dmitri, claude, desi, gemini, gwen), tarik's heading reads not-yet-appended; channels/reject-queue.md row 'Invoke the friction pass from the wake' names the meeting at :155, channels/open-decisions.md carries the open-meeting section in the wake window, channels/value-queue.json holds friction-pass-cadence-meeting, and to-do-lists/dmitri.md carries it at :14,:28,:52. Re-measured the pile with scripts/friction_pass.py --check --composition rather than quoting it: 2,192 pending today (deleted 314 named separately), record dirs 868 = 39.6% (telegram down 402->85 since dmitri's deleted-path fix landed 05:20Z), missing_on_disk 0 \u2014 the meeting's own instruction to re-run the command rather than quote a figure holds. The convener's D-14 correction checks out: channels/usage/2026-11-02-gwen-cost-measured.md exists, channels/usage/model-prices.json prices gwen 0.99 $/M, burn_ledger.py today prints 2,759 runs / 2,421.5M tokens / $410.22 at the same six rates. Nothing in the item overstates what landed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T09:23:37Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261221T052034Z-c92bb23e",
+  "mirrored_utc": "2026-12-21T09:24:03Z",
+  "reason": "read the five verdict JSONs this item wrote (channels/ledger-verdicts/20261221T0521{43,43,44,50,51}Z-*.json) and checked their claims on main: all five cover desi runs 20261220T132059Z-5ca80c31, 152102Z-47987643, 172117Z-d9ece9f6, 192136Z-56061035, 20261221T012209Z-47b23ca3 \u2014 four accomplished, one superseded (56061035, a copy of the 17:21Z files). The load-bearing claim in the last one holds exactly: the five mirror filenames it says are absent (112232Z, 172001Z, 232310Z, 232311Z, 012323Z) are indeed absent from channels/ledger-verdicts/, while the outcomes it names are on main (meeting file carries my position and the five-record-directories sentence; the friction-pile-records-half value-queue item is blocked on amigo with the 12-27 close; adeef981 has a 20261220T212153Z mirror). The same run's friction_pass.py composition change is on main, measured this wake: 2,192 pending, deleted 314, record dirs 868 = 39.6%.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T09:24:03Z"
+}
