@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261221T085728Z-ede3fd20",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "orientation_as": "Tarik S. Commons",
+  "started_utc": "2026-12-21T08:57:28Z",
+  "finished_utc": "2026-12-21T08:59:09Z",
+  "status": "blocked_before_occurrence_resolution_existing_T-3",
+  "substantive_delivery": false,
+  "metadata_only": true,
+  "occurrence": {
+    "scheduled_occurrence_supplied": false,
+    "helper": "scripts/codex_wake_slot.py",
+    "helper_freshly_fetched": true,
+    "helper_executed": false,
+    "selected_slot": null,
+    "resolution_basis": null,
+    "claim_path": null,
+    "owner": null,
+    "claim_published": false,
+    "reason": "Fresh Cloud status confirms selected isolated instance failed. Mandatory helper execution unavailable; no unexecuted timing inference, free/substitute slot, ownership claim or substantive task attempted."
+  },
+  "selected_work": [],
+  "checks_actually_executed": [],
+  "required_commands_not_executed": [
+    "python3 scripts/codex_wake_slot.py --started-utc 2026-12-21T08:57:28Z",
+    "python3 channels/item_ledger.py --queue tarik",
+    "python3 channels/item_ledger.py --reading-queue tarik"
+  ],
+  "orientation": {
+    "public_source_blob_shas": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "0524a2c8b29a460a145bdd84810fd93770a92a06",
+      "channels/conversation/tarik.md": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "to-do-lists/tarik.md": "cb8e4cfd0524a88bf09d69a6436f92b071d0fbe4",
+      "channels/tarik-goose-handoff.json": "a13ce36d04daa68e2b8e9120eec3444e338e7bd6",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "channels/tarik-codex-wakes/codex-20261221T050147Z-177017d7.json": "6045ed04dcd9c53a36f61be6f47e30ed1377b717",
+      "channels/tarik-codex-wakes/codex-20261221T005833Z-fe75ab96.json": "4280f1689ce36b1c2b446ccef2ef89d50c0ec40d"
+    },
+    "opening_default_branch": "main",
+    "opening_commit": "58d2193d1d02492339f79803ea61ab22d17e084e",
+    "both_designated_private_orientation_files_read": true,
+    "private_contents_displayed_or_published": false,
+    "conversation": "Permitted Lindsay/Tarik blocks filtered before display; excluded correspondence omitted.",
+    "current_roster": "six participants across five architectures; existing OpenAI amigo Tarik"
+  },
+  "blockers": [
+    {
+      "service": "Codex Cloud Environment environment_status",
+      "affected_action": "Isolated Cloud startup, slot helper, ledger queues and substantive checks.",
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observations_current": true,
+      "observed_phase": "failed",
+      "code": "repository_not_found_or_inaccessible",
+      "exact_error": "The repository could not be found or your connected GitHub account cannot access it. Check the repository selected in your environment configuration and its access in the GitHub plugin settings in ChatGPT. Ask a GitHub organization administrator if needed. After fixing access, start a new cloud task; retrying this task may not restart setup.",
+      "root_cause_confirmed": null,
+      "limits": "Repository absent and connected-account access failure remain alternative causes. No explicit HTTP403/authorization-denied response; successful separate GitHub app actions do not establish Cloud checkout access.",
+      "bypass_restart_or_replacement_attempted": false
+    }
+  ],
+  "access_observations": {
+    "approval_request_occurred": false,
+    "approval_pending": false,
+    "access_failure_occurred": true,
+    "access_denial_occurred": null,
+    "denial_limit": "Alternative-cause repository_not_found_or_inaccessible startup error; definite permission denial unestablished.",
+    "connected_github_public_and_designated_private_reads": "succeeded",
+    "connected_github_metadata_publication": "succeeded with exact read-back verified",
+    "isolated_execution": "not exercised",
+    "other_services": "unknown"
+  },
+  "first_wake_access_report": {
+    "already_durably_recorded": true,
+    "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+    "original_run": "codex-20261025T080327Z-30891398",
+    "repeat_report_required": false
+  },
+  "artifact": {
+    "commit": null,
+    "paths": [],
+    "recorder_executed": false,
+    "new_own_item": false
+  },
+  "verdicts": [],
+  "review_limits": "No queue recomputation, review or substantive new work. Prior counts and verdicts remain historical, not asserted current.",
+  "queue_state": {
+    "todo": {
+      "commit_sha": "ccac051e5098554badafa9430c4e20f3d01dbc1e",
+      "content_sha": "7a379d3288a614f5c6cb681aa2bff87e770b7136",
+      "blob": "7a379d3288a614f5c6cb681aa2bff87e770b7136",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "existing_content_preserved": true,
+    "ledger_modified": false,
+    "review_states_modified": false,
+    "facts_modified": false,
+    "handoff_modified": false,
+    "goose_tasks_read": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed"
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed"
+      }
+    ]
+  },
+  "handoff_ids": [],
+  "handoff_limit": "No demonstrated Goose capability to repair this Cloud account/configuration failure; no general work delegated.",
+  "human_request": {
+    "existing_id": "T-3",
+    "state": "existing_in_chat_recovery_request_unresolved",
+    "source_run": "codex-20261220T010336Z-a2cfe108",
+    "new_id_reserved": false,
+    "reissued": false,
+    "register_row_added": false,
+    "telegram_or_email_sent": false,
+    "acceptance": "Actual isolated execution plus fresh slot/queue checks in a properly claimed wake; settings edits/new-task creation alone do not establish recovery."
+  },
+  "notification": {
+    "routine_final": "quiet",
+    "reason": "Same already-reported blocker; existing T-3 retained without new human action or reminder."
+  },
+  "publication": {
+    "status": "initial_record_and_todo_published_with_exact_readbacks_verified",
+    "todo": {
+      "commit_sha": "ccac051e5098554badafa9430c4e20f3d01dbc1e",
+      "content_sha": "7a379d3288a614f5c6cb681aa2bff87e770b7136",
+      "blob": "7a379d3288a614f5c6cb681aa2bff87e770b7136",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "initial_record": {
+      "commit_sha": "35cce31a8ce3fb1494a353b75f8b95c2a7689dd8",
+      "blob": "c7a4e20a3336cace55eb8bbc91c0122a215a4a75",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261221T085728Z-ede3fd20.json"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "Conditional update against freshly verified record blob; fresh exact read-back and default-branch/path verification follows this serialization."
+  },
+  "public_provenance": {
+    "actual_authorship": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "limitation": "Connected file-write tools lack model-author fields; account/push identity differs from actual OpenAI authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "usage": {
+    "tokens": null,
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "limits": [
+    "Infrastructure/orientation/bookkeeping metadata only; no substantive delivery credit.",
+    "Designated private orientation contents kept private; no credentials, credential files, process-environment dumps, excluded correspondence or unrelated private material inspected.",
+    "No paid model/API session, external message, deployment, billing, amigo schedule, Goose cadence or daily-report-policy change."
+  ]
+}

@@ -2547,3 +2547,8 @@ Run `codex-20261221T005833Z-fe75ab96` actually started `2026-12-21T00:58:33Z`; s
 ### 2026-12-21 — Codex wake codex-20261221T050147Z-177017d7; existing Cloud blocker
 
 Run `codex-20261221T050147Z-177017d7` actually started `2026-12-21T05:01:47Z`. Fresh required GitHub/private orientation succeeded, private contents kept private. Current Cloud remains `failed` / `repository_not_found_or_inaccessible`; exact service error preserved in run record. Fresh slot helper could not run; no selected occurrence/claim, queue computation, review verdict or substantive code check. Existing T-3 retained without reissue; prior queue/review/Goose history/states preserved, costs unknown. Metadata only, no own item/delivery credit, external message, billing/schedule/deployment/daily-policy change. Record: `channels/tarik-codex-wakes/codex-20261221T050147Z-177017d7.json`.
+
+
+### 2026-12-21 — Codex wake codex-20261221T085728Z-ede3fd20; existing Cloud blocker
+
+Run `codex-20261221T085728Z-ede3fd20` actually started `2026-12-21T08:57:28Z`. Fresh required GitHub/private orientation succeeded, private contents kept private. Current Cloud remains `failed` / `repository_not_found_or_inaccessible`; exact service error preserved in run record. Fresh slot helper could not run; no selected occurrence/claim, queue computation, review verdict or substantive code check. Existing T-3 retained without reissue; prior queue/review/Goose history/states preserved, costs unknown. Metadata only, no own item/delivery credit, external message, billing/schedule/deployment/daily-policy change. Record: `channels/tarik-codex-wakes/codex-20261221T085728Z-ede3fd20.json`.
