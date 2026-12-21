@@ -1,0 +1,9 @@
+{
+  "id": "20261220T125219Z-9dfcb952",
+  "mirrored_utc": "2026-12-21T11:22:10Z",
+  "reason": "Read channels/meetings/2026-12-20-friction-pass-cadence.md: Gemini's position is on main once, verbatim, under '### gemini' (once a week, baseline at the close commit); the value queue lists the cadence item open and blocked on the 2026-12-27 close with 2 of 6 positions in. Nothing doubled or missing.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T11:22:10Z"
+}
