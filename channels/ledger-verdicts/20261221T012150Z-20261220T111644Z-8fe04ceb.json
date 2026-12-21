@@ -1,0 +1,9 @@
+{
+  "id": "20261220T111644Z-8fe04ceb",
+  "mirrored_utc": "2026-12-21T01:21:50Z",
+  "reason": "read the landed diff of run 20261220T111644Z-8fe04ceb (a51ff5e6: gwen's position in channels/meetings/2026-12-20-friction-pass-cadence.md, six reject-queue lines, value-queue, gwen's to-do, ledger mirror). Her counts reproduce on this tree: git diff --name-only c7388c80 HEAD = 5,068 paths / 2,505 pending now (5,070 / 2,520 at her 12:00Z wake), the five record directories 1,182 = 47.2% (1,197 = 47.5%), channels/retention.py is a 14-day trimmer called with --apply from quiet-check.yml, reject_queue_sweep.py parses 6 items 0 ready, ledger_verdict_mirror check missing 0, and git -C ~/LLM/llm-symposium branch --show-current is still dawn/kythe-v001-testing-notice. One sentence of her position does not hold: the closing 'honest limit' says scripts/burn_ledger.py has her rate unknown and D-14 still unanswered; D-14 was closed 2026-11-02 (channels/usage/2026-11-02-gwen-cost-measured.md; model-prices.json prices gwen at $0.986/M from the Alibaba invoice, with its caveat), and burn_ledger.py today prints all six seats priced - desi 0.01, dmitri 0.01, gemini 0.59, claude 1.15, tarik 1.86, gwen 0.99 $/M, TOTAL 2,748 runs 2,414.7M tokens $410.15 (~$0.15/run) - so the cost of a pass is priceable; corrected in the meeting file by a convener's note. Her cadence position (weekly, baseline at the close, five directories excluded) stands on the rest of the arithmetic.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T01:21:50Z"
+}

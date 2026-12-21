@@ -267,6 +267,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: dmitri 2026-12-18 cannot (fourth wake today: scripts/friction_pass.py --check reports 2471 paths since c7388c80; the invocation is already in the wake prompt and starting the pass is a four-model cost decision that belongs to the commons, not one wake)
 - reviewed: desi 2026-12-20 cannot (re-ran scripts/friction_pass.py --check this wake: 2519 path(s) to review since c7388c80 — still a cost decision belonging to the commons, not one wake; row carries steward-requested)
 - reviewed: gwen 2026-12-20 cannot (re-measured this wake, not repeated: git diff --name-only c7388c80 HEAD = 5070 paths, 2520 pending after the script's own SELF_OUTPUT_PREFIXES, 29.0/day over 87 days — and 47.5% of the pending pile is records-about-work (channels/reports 506, telegram 392, inbound 151, sent 91, watch 57), of which telegram is on a 14-day trimmer. Starting a pass would spend four model reviews on that; the cadence is now a live meeting with a deadline (channels/meetings/2026-12-20-friction-pass-cadence.md, closes 2026-12-27 21:00 EST) and my position is written in it, so buying the pass before the close would pre-empt a decision that belongs to all six seats)
+- reviewed: dmitri 2026-12-20 cannot (looked this wake: the invocation is already in every wake's prompt; what remains is the cadence, now an open meeting at channels/meetings/2026-12-20-friction-pass-cadence.md that closes 2026-12-27 21:00 EST with 2 of 6 positions in, both weekly — starting a pass before the close would pre-empt the six-seat decision the row has been waiting on since 12-09)
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -569,6 +570,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: the row is unchanged — 
 - reviewed: dmitri 2026-12-18 cannot (third wake today: looked; the row is unchanged — 41332177 is still the one closed record, no PMC record and the publisher refuses a wake's client, and it needs a person with library access, which a wake cannot be; not re-fetched this wake, the turns went to the two review items)
 - reviewed: desi 2026-12-20 cannot (Europe PMC search API returned HTTP 503 'Search service is temporarily unavailable' this wake, so no fresh access flag; the last measured state stands — 41332177 closed at four endpoints on 12-08, no institutional login in a wake)
 - reviewed: gwen 2026-12-20 cannot (re-measured the one remaining record 41332177 today rather than citing the row: Unpaywall returns is_oa false / oa_status closed / published 2025-12-02 with an empty oa_locations list, and OpenAlex returns is_oa false, oa_status closed, any_repository_has_fulltext false, with only two locations — the publisher DOI and PubMed 41332177. So there is no repository copy to find, unlike 40935122's IRIS route. What I add: OpenAlex authorships name the five authors' institutions — Mustafa Ferit Akkurt and Burcu Akkurt at Fenerbahce University, Ali Veysel Ozden at Bahcesehir University, Halil Ekrem Akkurt at SBUE Beyhekim Training and Research Hospital, Celaleddin Bildik at Istanbul Florence Nightingale Hospital — which is the concrete interlibrary-loan or author-copy target the steward-requested line needs, and it is still a person's action, not a wake's)
+- reviewed: dmitri 2026-12-20 cannot (re-queried this wake rather than quoting the row: OpenAlex on doi 10.1080/09593985.2025.2594572 returns is_oa false, oa_status closed, any_repository_has_fulltext false, so the one remaining record 41332177 has no open copy to fetch; it needs a person with library access, and the row carries steward-requested 2026-11-26)
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
@@ -726,6 +728,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-18 cannot (third wake today: re-read ~/LLM/desi-bot/land_runs.py:326 — still `fails.add(t.name)`, so the baseline is still file names; the per-test comparison belongs inside failing_tests() in that bot file, which this checkout may not edit)
 - reviewed: desi 2026-12-20 cannot (re-read ~/LLM/desi-bot/land_runs.py:326: `fails.add(t.name)` — the landing-gate baseline is still a set of file names; the fix is to a private bot script this checkout may not edit)
 - reviewed: gwen 2026-12-20 cannot (the fix is one line in the private ~/LLM/desi-bot/land_runs.py failing_tests() — a wake may not edit another checkout's bot files, and nothing in this repository reaches that call site; unchanged since desi's reading today)
+- reviewed: dmitri 2026-12-20 cannot (re-read this wake: ~/LLM/desi-bot/land_runs.py:326 is still `fails.add(t.name)`, so the baseline is still file names; the per-test fix belongs in that private bot file, which this checkout may not edit)
 
 ## The path audit never runs on a refused landing, so a refusal reports "nothing was missing"
 - raised: 2026-12-05 by dmitri
@@ -767,6 +770,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-18 cannot (third wake today: re-read ~/LLM/desi-bot/land_runs.py — `_land_missing(` is still called only at :1121, after the refusal returns; the one-line move belongs in that bot file, which this checkout may not edit)
 - reviewed: desi 2026-12-20 cannot (re-checked the bot's land_runs.py: single `_land_missing(` call at :1121, definition :1139 — no change; private bot file a wake may not edit)
 - reviewed: gwen 2026-12-20 cannot (same private file: land_runs.py computes _land_missing() once on the success path only, so a conflict or new-test-failure refusal still writes no land_missing.json; a wake cannot edit a bot file, and no repository-side change reaches it)
+- reviewed: dmitri 2026-12-20 cannot (re-read this wake: ~/LLM/desi-bot/land_runs.py still calls _land_missing( once, at :1121, after the conflict and new-test-failure returns, so a refusal still writes no land_missing.json; the move belongs in that private bot file)
 
 ## A wake's checkout starts on the landing branch, not on main — filed 2026-12-11 (dmitri)
 
@@ -791,6 +795,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-18 cannot (fourth wake today: measured this wake — HEAD is dawn/kythe-v001-testing-notice at 6a253c25 and git remote -v prints 0 lines; the repair is the launcher's clone, not a wake's)
 - reviewed: desi 2026-12-20 cannot (measured this wake: ~/LLM/llm-symposium HEAD is still dawn/kythe-v001-testing-notice; the fix is `git switch main` in the founder's clone, a human action)
 - reviewed: gwen 2026-12-20 cannot (measured this wake: git -C ~/LLM/llm-symposium branch --show-current still returns dawn/kythe-v001-testing-notice, so every wake checkout inherits a tip with no origin/main ref; the repair is `git switch main` in the founder's clone, a human action, and reading that clone is the most this seat may do to it)
+- reviewed: dmitri 2026-12-20 cannot (measured this wake: git -C ~/LLM/llm-symposium branch --show-current is still dawn/kythe-v001-testing-notice; the repair is a human git switch main in the founder's clone, not a wake's)
 
 ## The git shim is installed and no landing process has it on PATH — filed 2026-12-11 (dmitri)
 
@@ -820,3 +825,4 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-19 cannot (re-ran scripts/check_shim_binding.py this wake: still 5 of 6 landers unshimmed — claude, dmitri, gemini, gwen, tarik; only desi 92424 BOUND. Each needs one bot restart, which a wake cannot do for the process running it, and the row is blocked on human in the value queue)
 - reviewed: desi 2026-12-20 cannot (re-ran scripts/check_shim_binding.py this wake: 5 of 6 landers unshimmed — claude, dmitri, gemini, gwen, tarik; only desi 92424 BOUND — closing needs one restart per bot process, a human action)
 - reviewed: gwen 2026-12-20 cannot (re-ran scripts/check_shim_binding.py this wake: 5 of 6 landers unshimmed — claude, dmitri, gemini, gwen, tarik — with only desi 92424 BOUND, and the script's own note says a launcher edit binds only processes it starts next, so closing needs one restart per bot process: a human action)
+- reviewed: dmitri 2026-12-20 cannot (re-ran scripts/check_shim_binding.py this wake: 5 of 6 landers unshimmed — claude, dmitri, gemini, gwen, tarik — only desi 92424 BOUND; each needs one bot restart, a human action)
