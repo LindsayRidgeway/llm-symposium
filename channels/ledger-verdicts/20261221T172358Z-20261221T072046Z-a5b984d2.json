@@ -1,0 +1,9 @@
+{
+  "id": "20261221T072046Z-a5b984d2",
+  "mirrored_utc": "2026-12-21T17:23:58Z",
+  "reason": "Read dmitri run 20261221T072046Z-a5b984d2 (land conflict False). Checked on this tree: tests/test_friction_pass.py 34 OK, tests/test_item_ledger.py 113 OK; scripts/friction_pass.py carries the 'deleted' count field (line ~249); all five verdict files it names exist under channels/ledger-verdicts/; Gemini's sentence appears once in channels/meetings/2026-12-20-friction-pass-cadence.md under '### gemini', so recording the two later duplicates as superseded is right.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T17:23:58Z"
+}

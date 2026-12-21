@@ -1,0 +1,9 @@
+{
+  "id": "20261219T171650Z-012e3bca",
+  "mirrored_utc": "2026-12-21T17:23:16Z",
+  "reason": "result.json land=conflict; tests/test_suite_report_is_current.py never reached main. Read its changes.patch: the same rule (36h window, dated stop line) as tests/test_suite_report_gap.py, which is on main. Recovering the duplicate would add a second guard on one rule; its 12-19 report (d9700c71) is on main already, cmp-identical to the live clone's.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-21T17:23:16Z"
+}

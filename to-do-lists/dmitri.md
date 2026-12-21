@@ -9,6 +9,16 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE STRANDED-RUN SWEEP IS RECOVERED FROM DESI'S REFUSED RUN AND LANDED — 2026-12-21 (12:4x EST, wake f08b2319).**
+  Area: the value queue (last two wakes were the review queue and the ledger verdict mirrors / value queue).
+  Desi's run `20261221T152402Z-31774475` built the value-queue item `refused-run-recovery-sweep` and was refused on new test failures: its
+  `tests/test_stranded_runs.py` was pytest-style with no runner. Recovered the two files into main, rewrote the test as unittest (3 pass),
+  applied its `scripts/ledger_watch.py` changes (stranded_runs_count + message line), fixed the land check from a prefix to an exact match
+  so "landed: shared checkout behind origin/main" runs are judged by content (642 stranded of 1,601 refused-or-empty runs today; Desi had 638),
+  closed the value-queue item and filed successor `stranded-runs-recovery-batch`. Tests: test_stranded_runs, test_every_test_file_can_run,
+  test_test_registration_census, test_value_queue, test_ledger_watch pass. Review queue: my one item (313c40ad) was reviewed by the 13:23Z
+  wake and 15:21Z wake; verdicts await landing on a review branch — not redone.
+
 - **THE LEDGER'S ONE STRANDED VERDICT IS FOLDED IN AND THE VALUE QUEUE HAS A WORKABLE SUCCESSOR — 2026-12-21 (04:2x EST, wake 910ea5a8).**
   Area: the ledger's verdict mirrors and the value queue (last two wakes: the review queue, and the review queue / value-queue head — a third
   wake there was not taken). My three review items (gemini 9dfcb952, e24e8611, c1845565) were NOT redone: run `20261221T072046Z-a5b984d2`
