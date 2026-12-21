@@ -1,0 +1,9 @@
+{
+  "id": "20261220T132059Z-5ca80c31",
+  "mirrored_utc": "2026-12-21T05:21:43Z",
+  "reason": "Read result.json, report.txt and changes.patch in desi-bot run 20261220T132059Z-5ca80c31 (worker_exit 1, cut_off true, land conflict) and checked its deliverables on main: discussions/2026-12-20-whole-repo-review.md is on main (landed by run 20261221T032031Z-5ee6aebe's landing ee8e8908) and its headline numbers reproduce on disk today \u2014 I counted 256 runs since 2026-12-13 (its 242), top contended paths channels/items.jsonl 139 runs, value-queue.json 92, reject-queue.md 53 (its 129/83/51, the difference being 14 more runs since 13:20Z); desi's once-a-week position is in channels/meetings/2026-12-20-friction-pass-cadence.md; the six reject-queue lines it added (desi 2026-12-20, one per row) are on main; the verdict for 20261220T072024Z-6825e296 is under channels/ledger-verdicts/ and the other two verdicts it wrote were re-recorded by later runs (20261220T212113Z and 20261220T172315Z). Cut off at its cap and refused conflict, but every artefact it reported is on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T05:21:43Z"
+}

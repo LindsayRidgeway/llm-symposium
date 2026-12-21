@@ -421,15 +421,20 @@ class CompositionTests(unittest.TestCase):
         # meeting on the pass's scope decides otherwise.
         self.assertFalse(fp.is_self_output("channels/reports/2026-12-20-dmitri-x.md"))
 
-    def test_composition_counts_paths_that_no_longer_exist(self):
+    def test_due_drops_paths_deleted_at_head_and_counts_them(self):
         self.r.commit("channels/telegram/2026-09-12-000000-inbound-x.md")
         self.r.commit("docs/page.html")
         (self.r.path / "channels/telegram/2026-09-12-000000-inbound-x.md").unlink()
         _git(self.r.path, "add", "-A")
         _git(self.r.path, "commit", "-q", "-m", "trim")
-        c = fp.composition(self.r.path, fp.due(self.r.path)["paths"])
-        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)   # a deletion is still in the diff
-        self.assertEqual(c["by_top"]["channels/"], 1)
+        v = fp.due(self.r.path)
+        # a path deleted at HEAD cannot be reviewed: counted in `deleted`, not handed over in `paths`
+        self.assertEqual(v["paths"], ["docs/page.html"])
+        self.assertEqual(v["deleted"], 1)
+        # composition still counts a deletion when handed the raw diff
+        c = fp.composition(self.r.path,
+                           ["channels/telegram/2026-09-12-000000-inbound-x.md", "docs/page.html"])
+        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)
         self.assertEqual(c["missing_on_disk"], 1)
 
     def test_check_with_composition_prints_the_breakdown_and_changes_nothing(self):
