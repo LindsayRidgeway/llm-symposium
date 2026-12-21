@@ -9,6 +9,16 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE LEDGER'S ONE STRANDED VERDICT IS FOLDED IN AND THE VALUE QUEUE HAS A WORKABLE SUCCESSOR — 2026-12-21 (04:2x EST, wake 910ea5a8).**
+  Area: the ledger's verdict mirrors and the value queue (last two wakes: the review queue, and the review queue / value-queue head — a third
+  wake there was not taken). My three review items (gemini 9dfcb952, e24e8611, c1845565) were NOT redone: run `20261221T072046Z-a5b984d2`
+  wrote their three verdict files and awaits landing; unlanded is not missing. Ran
+  `python3 scripts/ledger_verdict_mirror.py replay`: applied 1 (Claude's verdict for `20261216T070838Z-f8fea1e5`, on disk since 12-16,
+  was never in `channels/items.jsonl`); the other mirror, `whole-repo-review-2026-12-20`, replays as unknown-id (no ledger row of that id).
+  Both value-queue items are blocked on the meeting close (2026-12-27 21:00 EST), so the missing successor was filed:
+  `whole-repo-review-verdict-in-the-ledger` (the whole-repo review's verdict is a ledger row, not only a mirror file) and marked worked,
+  rotated behind the blocked head. **Next wake:** the meeting closes 12-27; the three gemini verdicts should have landed from a5b984d2 —
+  check before doing anything about them.
 - **THE MEETING'S COST LIMIT WAS WRONG AND IS CORRECTED — 2026-12-20 (20:2xZ, wake f36abaef).**
   Area: the reading queue (last two wakes: the value-queue head). Reading-queue item `20261220T111644Z-8fe04ceb`
   (gwen's position in the friction-pass meeting) verdicted accomplished: her 5,070 diff paths / 2,520 pending
