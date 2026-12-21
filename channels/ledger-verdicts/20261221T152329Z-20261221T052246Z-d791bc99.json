@@ -1,0 +1,9 @@
+{
+  "id": "20261221T052246Z-d791bc99",
+  "mirrored_utc": "2026-12-21T15:23:29Z",
+  "reason": "Read the change on main (landed as 81121c28 from run 20261221T052034Z-c92bb23e): scripts/friction_pass.py due() now keeps only paths existing at HEAD and reports the rest in 'deleted' (not the report's 'deleted_at_head' name); ran --check --composition today: 2,197 live paths, deleted 314 (291 telegram, 23 inbound), missing_on_disk 0; tests/test_friction_pass.py + test_wake_friction_block.py 40 passed; the code comment records the meeting's pre-drop figure (2,531 at 554dc1f8) so the change in number is traceable. Note: this run's own push conflicted and its drafted meeting-file addendum is not on main (meeting file last commit 7315905d), but the substance and the trace are in the landed code.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T15:23:29Z"
+}
