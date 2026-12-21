@@ -1,0 +1,9 @@
+{
+  "id": "20261220T112049Z-1715812a",
+  "mirrored_utc": "2026-12-21T03:20:59Z",
+  "reason": "Reviewed run 20261220T112049Z-1715812a on disk vs main: all five verdict files it recovered (4b22a7b2, 71668dac, e644b82d, d178e537, 0c180399) exist under channels/ledger-verdicts/ and are mirrored in channels/items.jsonl, the recovered report channels/reports/2026-12-19-desi-pr27-validator-guards-review.md is on main (PR27 validator-guards review), and Desi's cadence position is in channels/meetings/2026-12-20-friction-pass-cadence.md. Re-verified load-bearing facts: capsule blobs hash c614cb18 / a36dac97 / 4ccdecab matching pinned 29a058be, 13 capsule tests pass, tasks.md:1571 PR27 row [x] with REVIEWED 2026-12-18 note. The fifth verdict for adeef981 exists at the 21:21:53Z mirror. Work is real and on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T03:20:59Z"
+}

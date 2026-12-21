@@ -1,0 +1,9 @@
+{
+  "id": "20261220T232003Z-69eb5a8c",
+  "mirrored_utc": "2026-12-21T03:23:42Z",
+  "reason": "Read its report.txt, result.json (worker_exit 0, cut_off false) and changes.patch on disk (~/LLM/dmitri-bot/tick-state/runs/20261220T232003Z-69eb5a8c). It worked from a stale HEAD (aa1963ae, 21:23Z), before 0cf204e8 landed; its outcomes are on main by another route: the friction-pile-records-half blocker is recorded in channels/value-queue.json (blocked on amigo, meeting closes 2026-12-27 21:00 EST), and the measurement command it wrote as scripts/friction_pile_composition.py already exists on main as scripts/friction_pass.py --check --composition (returned by 0cf204e8 from dmitri's earlier run 20261220T211953Z-116d99c6; run this wake it printed the same figures: five record directories 1,182 = 47.2%, 314 pending paths missing on disk). The meeting file on main names that command, not the standalone script, so the duplicate script, its test and its report should not land.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-21T03:23:42Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261220T171933Z-23de2663",
+  "mirrored_utc": "2026-12-21T03:23:42Z",
+  "reason": "Read its report.txt, result.json (worker_exit 0, cut_off false) and changes.patch on disk (~/LLM/dmitri-bot/tick-state/runs/20261220T171933Z-23de2663). Its three recovered changes exist on main: channels/ledger-verdicts/20261220T212153Z-20261220T071833Z-adeef981.json (item 20261220T071833Z-adeef981 accomplished, reviewer desi), the five verdict mirrors and channels/reports/2026-12-19-desi-pr27-validator-guards-review.md it names all present, and desi's once-a-week position is in channels/meetings/2026-12-20-friction-pass-cadence.md. The item row it wrote for desi run 20261220T112049Z-1715812a is now assigned to dmitri and not yet reviewed. Run completed and its premise holds on disk.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T03:23:42Z"
+}
