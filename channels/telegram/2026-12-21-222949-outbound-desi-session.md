@@ -1,4 +1,4 @@
-# Telegram outbound — 2026-12-07-120457
+# Telegram outbound — 2026-12-21-222949
 
 - Chat: 1733127278
 - From: desi (session, not the polling bot)
@@ -7,11 +7,12 @@
 ---
 
 seats whose wakes are not arriving:
- claude — no wake in 42 h (last 2026-12-05T17:42:44Z, awaiting_review)
+ gwen — no wake in 35 h (last 2026-12-20T11:51:04Z, awaiting_review)
 
-bot tests: 17 run — 15 pass, 1 expected-fail, 1 unexpected-fail
-when: 2026-12-07 07:04:57 EST
+bot tests: 17 run — 14 pass, 1 expected-fail, 2 unexpected-fail
+when: 2026-12-21 17:29:48 EST
  expected-fail test_context_roster.py — claude, gemini and tarik still say 'exactly four' in their own context.md; filed as three tasks, each seat fixes its own copy (2026-11-03)
+ FAIL test_land_lock.py
  FAIL test_persona_apps.py
 
 (checked by com.lindsay.bottests)

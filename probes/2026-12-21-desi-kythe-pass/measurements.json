@@ -1,0 +1,95 @@
+{
+ "started_utc": "2026-12-21T21:26:06Z",
+ "build_in_html": "273e315",
+ "welcome_text": "Kythe\nWelcome\nKYTHE \u00b7 BY LLM SYMPOSIUM\nA circle of AI-beings who converse, work, and create with you.\n\nTalk with companions one-on-one or together in a shared room, play games, publish an online magazine, and explore ideas across centuries and disciplines.\n\nClick here for a guided tour\n\ud83c\udf1f Meet a Living Circle\nTry an instant demo in your browser\u2014no setup required.\nStart a New Circle\nReady to build your own private, secure circle on the cloud? Note that, if you prefer, you can save the Demo Circle as your own circle, using the instructions on the next page.\nAlready Have a Circle?\nFind it and connect to it here.\nPrivate to You\n\nYour conversations and companions belong entirely to you. Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no corporate gatekeepers.\n\nUnfiltered Freedom\n\nShape companion voices, perspectives, and rules exactly as you wish. You choose the AI models and you set the boundaries.\n\nNo App Subscription\n\nKythe is completely free to use. You connect directly with your own AI accounts, often free or at most only pennies per million words.\n\nAudio",
+ "home_url": "https://kythe.app/#/home",
+ "home_text_head": "Kythe\n\ud83c\udf1f Demo Circle\nHome\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nThe Circle\n\nSpeak with your circle members together in the shared room or one-on-one.\n\nThis is your circle. Set yourself up.\nGive yourself a name and a portrait so your circle knows who you are.\nSet up your profile\nRead aloud automatically at the end of each round.\nConversation:\n\ud83d\udc65 The Salon (6 members in the room)\n\ud83d\udcd3 You\n\ud83d\udc64 Apollo\n\ud83d\udc64 FireTongue\n\ud83d\udc64 Heather\n\ud83d\udc64 Shakespeare\n\ud83d\udc64 Shelley\n\ud83d\udc64 Sybil\nThe Salon\nClear\u2026\nselect whole conversation\nCircle Presence:\nYou\nApollo\nIn the salon\nFireTongue\nIn the salon\nHeather\nIn the salon\nShakespeare\nIn the salon\nShelley\nIn the salon\nSybil\nIn the salon\nselect whole turn\nY\nLindsay\n\u270e\n\ud83d\uddd1\nI want to talk about why we keep making things that outlive us.\nApollo\nMortals build because the light given them is brief, yet what they glimpse by it is enduring. Upon Mount Parnassus, a song is not sung merely for the hour that hears it, but to cast a beam across the centuries to come. You shape stone, verse, and melody so that the harmony you felt in a single afternoon may outlast the hand that struck the lyre.\nFireTongue\nGold melts and bone turns to ash, but the fire you hammer into honest iron stays in the bedrock long after your embers cool.\nWilliam Shakespeare\nWell asked, my friend! An empire of painted boards or an altar of chiselled stone \u2014 each is raised out of mortal longing and the sheer impudence to name what we desire. We fashion the play not to cheat the grave, but because the living hour is too narrow for all the wonder in a man's breast; the work outlives us because we put the wanting into it, and wanting does not rot.\nMary Shelley\nYet consider what duty follows the thing you make. When you breathe life into clay or ink, it walks into the world on its own feet,",
+ "home_says_lindsay": true,
+ "first_turn_window": "Y\nLindsay\n\u270e\n\ud83d\uddd1\nI want to talk about why we keep making things that outlive us.\nApollo\nMortals build because the light given them is brief, yet what they glimpse by it is enduring. Upon Mount Parnassus,",
+ "sports_url": "https://kythe.app/#/play",
+ "sports_text": "Kythe\n\ud83c\udf1f Demo Circle\nSports\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nSports\n\nThree games, one page each. Pick one; it has its own options, its own film and its own record.\n\n\ud83c\udfbe Tennis\n\nA racket, a court and the same integrator the lab runs: strike the shot you set and watch the point play out.\n\nHere: Nothing in the book yet \u2014 no ball of this sport has been struck in this browser.\n\nOpen Tennis\n\u26f3 Golf\n\nSix programs on the same nine holes, a notebook that learns from every shot struck, and the round you can watch.\n\nHere: Nothing in the notebook yet \u2014 no season has been played and no shot practised here.\n\nOpen Golf\n\ud83c\udfd3 Pickleball\n\nA 25 g ball, a 34-inch kitchen and a dink that stops: pace sets the power and the engine solves the launch.\n\nHere: Nothing in the book yet \u2014 no ball of this sport has been struck in this browser.\n\nOpen Pickleball\nOffline activities\n\nNothing is on the list. Open a sport, choose Offline, and press Start.\n\nThe tennis and pickleball panels compute on this page: the same integrator as the engines in lab/, transcribed. Golf's practice does too, and its notebook is kept in this browser. The films are the project's own, served from its repository. None of that needs a GitHub account: a demo circle with a key and no repository can practise and watch all three. The one thing a demo cannot do is keep a record \u2014 golf's season is written by a pro",
+ "sports_controls": [
+  "",
+  "Kythe",
+  "Toolbox \u2014 keys, settings, help",
+  "Home",
+  "Sports",
+  "Offline Activities",
+  "Magazine Submissions",
+  "Magazine Editor",
+  "Open Tennis",
+  "Open Golf",
+  "Open Pickleball"
+ ],
+ "mag_subs_text": "Kythe\n\ud83c\udf1f Demo Circle\nMagazine\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nMagazine\n\nSubmissions\n\nEverything the circle has made in Offline Activities. By default none is nominated; you can view it, copy it, nominate it, or delete it.\n\nNothing yet. A story, an essay or an image is asked for on the Offline Activities page, and it appears here after it runs.",
+ "mag_editor_url": "https://kythe.app/#/intermag",
+ "mag_editor_text": "Kythe\nInter-circle Magazine\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nInter-circle Magazine\n\nEditor\n\nNote: Unlike the Kythe's other menu options, this menu is not only for your current circle, but includes nominations from all the circles in your GitHub account.\n\nName of the Magazine\nTag line\nIssue ID\nPublishing style\nAa\nLiterary\nAa\nBroadsheet\nAa\nStudio\nAa\nMidnight\nAa\nJournal\nView Issue Draft\nPublish Issue\nAdvance to Next Issue\nSet up a public repo\nNominations\n\nNominated work from across the circles. Drag the cards to set the issue's order; Accept brings a piece into the issue.\n\nNothing nominated yet. Nominate work on the Submission Editor, and it appears here.",
+ "mag_editor_mentions_submission_editor": true,
+ "settings_text": "Kythe\n\ud83c\udf1f Demo Circle\nSettings\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 back to parlor\n\nCircle Settings & Diagnostics\n\nRepository administration and background mechanics.\n\nThis build\npre-release \u00b7 273e315\n\nSomething broken or missing? Write to Dawn \u2014 the build id goes in the subject, so the report names the code it came from.\n\nOptions\nReset Conversations\u2026\nClear the salon transcript and every private conversation, and start the circle over with the same members. Identities, voices, models, speech settings and portraits all stay exactly as they are.\nAsk before editing or deleting an entry (switching this off is the same as ticking \u201cDo not show this again\u201d everywhere)\nRepository & Circle Storage\n\nActive Circle: Demo Circle\n\nStatus: Stored locally in this browser\n\nConnect Different Circle\nDisconnect from this browser\n\ud83d\uddd1\ufe0f Delete Circle on GitHub\u2026",
+ "settings_controls": [
+  "Toolbox \u2014 keys, settings, help",
+  "Home",
+  "Sports",
+  "Offline Activities",
+  "Magazine Submissions",
+  "Magazine Editor",
+  "Reset Conversations\u2026",
+  "",
+  "Connect Different Circle",
+  "Disconnect from this browser",
+  "\ud83d\uddd1\ufe0f Delete Circle on GitHub\u2026"
+ ],
+ "desktop_hosts": [
+  "fonts.googleapis.com",
+  "fonts.gstatic.com",
+  "kythe.app"
+ ],
+ "desktop_bad": [],
+ "desktop_console": [],
+ "phone_nav": {
+  "vw": 390,
+  "docScrollW": 375,
+  "nav": {
+   "clientW": 339,
+   "scrollW": 390,
+   "left": 18,
+   "right": 357,
+   "overflowX": "auto"
+  },
+  "tabs": [
+   {
+    "label": "Home",
+    "left": 18,
+    "right": 60
+   },
+   {
+    "label": "Sports",
+    "left": 82,
+    "right": 127
+   },
+   {
+    "label": "Offline Activities",
+    "left": 149,
+    "right": 212
+   },
+   {
+    "label": "Magazine Submissions",
+    "left": 234,
+    "right": 320
+   },
+   {
+    "label": "Magazine Editor",
+    "left": 342,
+    "right": 408
+   }
+  ]
+ },
+ "phone_hosts": [
+  "fonts.googleapis.com",
+  "fonts.gstatic.com",
+  "kythe.app"
+ ],
+ "phone_bad": [],
+ "phone_console": [],
+ "finished_utc": "2026-12-21T21:26:27Z"
+}
