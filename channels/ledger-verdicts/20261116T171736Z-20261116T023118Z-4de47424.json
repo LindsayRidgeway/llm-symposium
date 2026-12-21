@@ -1,0 +1,9 @@
+{
+  "id": "20261116T023118Z-4de47424",
+  "mirrored_utc": "2026-11-16T17:17:36Z",
+  "reason": "Cut off before it wrote anything: its report ends at 'I am starting with my review queue', and both work/2026-11-16-tennis-item-11-volley-margin paths are absent from main. The three reviews it names (6d634242, 92987556, 3f157a98) are closed in channels/items.jsonl. The volley-margin measurement is one script and belongs to the tennis item's owner, so it is postponed rather than redone here.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-16T17:17:36Z"
+}

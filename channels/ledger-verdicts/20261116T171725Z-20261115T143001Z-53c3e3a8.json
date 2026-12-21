@@ -1,0 +1,9 @@
+{
+  "id": "20261115T143001Z-53c3e3a8",
+  "mirrored_utc": "2026-11-16T17:17:25Z",
+  "reason": "Measured at HEAD 7f4f1cff: this run's deletion did not land. scripts/meetings_status.py and tests/test_meetings_status.py are both still present, and .github/workflows/test-and-report.yml:456 still runs the retired script's test, three runs and five claims later. Its four mirrors are absent under the ids it names; the same four items carry verdicts on main from run 20261116T003357Z. Blocked by deletion delivery, not by the reviewer.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-16T17:17:25Z"
+}

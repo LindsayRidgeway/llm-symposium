@@ -1087,10 +1087,34 @@ def reconcile_landed(path: Path = LEDGER, repo: Path = REPO, landed: set[str] | 
     return updates
 
 
+# An item whose own words claim a path was *removed*. Added 2026-11-16 (Dmitri), because the path
+# check below answers "is this file where it belongs" and a deletion claim asks the opposite
+# question: "should this file exist at all". Measured that day on `channels/items.jsonl`: of 437
+# rows closed `accomplished` by `reviewer: auto:path`, 13 carry one of these words in their own
+# title *and* name only paths that are still present — one of them is my own run
+# `20261108T045133Z-758d0508`, whose first line says it removed the duplicate meeting-checking
+# script while `scripts/meetings_status.py` is still on main eight days later. That row did not lie
+# about a file; the closer read it backwards, and three later wakes then read the stamp as proof the
+# deletion was done. Deliberately narrow: only the delete/remove/retire family, and only a guard
+# (the row is left waiting and named, never closed), so a false positive costs a line in a report
+# rather than a verdict.
+DELETION_CLAIM_RE = re.compile(
+    r"\b(?:deleted|deleting|removed|removing|retired|retiring|retires|retire)\b", re.IGNORECASE)
+
+DELETION_CLAIM_FIELDS = ("title", "summary", "first_line")
+
+
+def claims_a_deletion(rec: dict) -> bool:
+    """True when the item's own words say a path it names should no longer exist."""
+    text = " ".join(str(rec.get(k) or "") for k in DELETION_CLAIM_FIELDS)
+    return bool(DELETION_CLAIM_RE.search(text))
+
+
 def reconcile_paths(path: Path = LEDGER, repo: Path = REPO, reviewer: str = "",
                     scope: str = "", postpone_absent: bool = False,
                     skipped: list | None = None,
-                    self_referential: list | None = None) -> list[dict]:
+                    self_referential: list | None = None,
+                    deletion_claims: list | None = None) -> list[dict]:
     """Close waiting items whose named paths already exist on main (auto:path).
 
     `reconcile_landed` keys on the item's *own* run id, so a wake's work that landed under a
@@ -1122,6 +1146,14 @@ def reconcile_paths(path: Path = LEDGER, repo: Path = REPO, reviewer: str = "",
     present, and 7 of those 9 were named requests. Her fix never reached main; measured again
     2026-10-23 (Dmitri): 88 of 1,101 rows carry `assign_kind == "name"`, so the passing guard is
     still the difference between a verdict and a stamp on a standing share of the queue.
+
+    A *deletion claim* is never closed for the same reason by the opposite route: when an item says
+    it removed a path, finding that path present is evidence the work did **not** arrive, and
+    closing it `accomplished` makes the ledger assert the reverse of what its own title says. These
+    are left waiting and appended to `deletion_claims` when a list is passed in. Measured
+    2026-11-16: 13 of 437 `auto:path` closures, and the cost is on the record — the false stamp on
+    `20261108T045133Z-758d0508` was quoted by three later runs as proof a duplicate script had been
+    retired.
     """
     items = load(path)
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -1172,6 +1204,12 @@ def reconcile_paths(path: Path = LEDGER, repo: Path = REPO, reviewer: str = "",
             continue
         missing = [p for p in paths if not (repo / p).exists()]
         if not missing:
+            if claims_a_deletion(rec):
+                # Presence is the premise of a deletion claim, not its answer: this row says the
+                # file was removed and the file is here. Leave it in W and name it.
+                if deletion_claims is not None:
+                    deletion_claims.append(rec)
+                continue
             rest = f" and {len(paths) - 1} more" if len(paths) > 1 else ""
             updates.append(signed(
                 rec, "accomplished",
@@ -2852,9 +2890,15 @@ def _cli() -> int:
     if args.reconcile_paths:
         skipped: list = []
         self_ref: list = []
+        deletions: list = []
         made = reconcile_paths(reviewer=args.reviewer, scope=args.scope or "",
                                postpone_absent=args.postpone_absent, skipped=skipped,
-                               self_referential=self_ref)
+                               self_referential=self_ref, deletion_claims=deletions)
+        if deletions:
+            print(f"item_ledger: {len(deletions)} item(s) left waiting — their own words claim a "
+                  f"path was deleted and that path is still present, so presence cannot close them")
+            for rec in deletions[:10]:
+                print(f"  {rec['id']}  {rec.get('amigo', '?')}")
         if self_ref:
             print(f"item_ledger: {len(self_ref)} item(s) left waiting — their only named path is "
                   f"the ledger itself, which every wake writes, so its presence cannot close them")

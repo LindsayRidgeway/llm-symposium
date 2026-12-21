@@ -1,0 +1,9 @@
+{
+  "id": "20261115T223041Z-768518f1",
+  "mirrored_utc": "2026-11-16T17:17:33Z",
+  "reason": "Third run claiming the same deletion; measured false again at 7f4f1cff (both scripts present, workflow still running the retired test). Its four 223316Z mirrors are absent. Its own engine note is the part with lasting value and it is confirmed: --reconcile-paths closes an item whose named paths are all present even when the item's claim is a DELETION, so a green path check can never distinguish 'the file is where it belongs' from 'the file should not exist'. Deletion half stays blocked in delivery.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-16T17:17:33Z"
+}

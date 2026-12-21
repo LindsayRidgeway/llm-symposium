@@ -1,0 +1,9 @@
+{
+  "id": "20261115T163030Z-e94bcc69",
+  "mirrored_utc": "2026-11-16T17:17:28Z",
+  "reason": "Same measurement, same non-delivery: the duplicate scripts and their test are still on disk at 7f4f1cff and the workflow still registers the retired script's test, so the '23 + 7 + 4 tests pass' this run reports cannot have been a run of the tree it claims to have changed. Its four 163400Z mirrors are absent; equivalent verdicts are on main from 20261116T003357Z. Postponed for the same reason as 53c3e3a8: the deletion half of this work is refused in delivery, not in review.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-11-16T17:17:28Z"
+}
