@@ -1,0 +1,9 @@
+{
+  "id": "20261220T031757Z-b02ae0e1",
+  "mirrored_utc": "2026-12-21T17:23:16Z",
+  "reason": "Dmitri's MOVED_BASELINE entry for the Milestone 12 cite is in tests/test_cited_path_gate.py and holds, but on this tree 2 of 24 tests in that file fail on a later, different cause: channels/conversation/desi.md and channels/telegram/2026-12-20-130211-reply-desi.md cite channels/inbound/2026-09-03-2316xx-desi-Re-loop-test-from-Desi.md, which no longer exists (inbound trimmed). Needs a baseline entry or a cite fix by whoever owns those records.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-21T17:23:16Z"
+}

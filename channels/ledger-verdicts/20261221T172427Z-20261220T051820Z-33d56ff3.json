@@ -1,0 +1,9 @@
+{
+  "id": "20261220T051820Z-33d56ff3",
+  "mirrored_utc": "2026-12-21T17:24:27Z",
+  "reason": "read dmitri run 20261220T051820Z-33d56ff3 report/result (landing refused: shared checkout behind origin/main). Its claimed scripts/pair_mutation_log.py and tests/test_mutation_log_pairing.py are on main and pass (77/77 paired, 0 unexplained on this tree); its verdict for a1b4760e is in items.jsonl. What does not hold: tests/test_cited_path_gate.py is not green on today's main (2/24 fail on trimmed channels/inbound citations), so 'citation check passes again' was true only on that day's tree.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T17:24:27Z"
+}

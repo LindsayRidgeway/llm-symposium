@@ -1,0 +1,9 @@
+{
+  "id": "20261219T131634Z-5cae2f2f",
+  "mirrored_utc": "2026-12-21T17:23:15Z",
+  "reason": "Read dmitri run 20261219T131634Z-5cae2f2f report/result (land=conflict, cut off). Its work is on main: scripts/pair_mutation_log.py + tests/test_mutation_log_pairing.py (all ok when I ran it) and tests/test_suite_report_gap.py (the 'suite_report_gap.py' evidence flag is this file under its real name). Ran pair_mutation_log.py on this tree: rows=3684 vanished_or_reset=77 paired=77 unexplained=0. test_suite_report_gap.py was RED on main (newest report 53.7h behind); I landed the 12-20 and 12-21 reports from the live clone and it is 9/9 OK.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T17:23:15Z"
+}
