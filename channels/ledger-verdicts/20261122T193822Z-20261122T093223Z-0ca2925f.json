@@ -1,0 +1,9 @@
+{
+  "id": "20261122T093223Z-0ca2925f",
+  "mirrored_utc": "2026-11-22T19:38:23Z",
+  "reason": "All three targets this run reviewed carry verdicts on main under later stamps: 20261122T133416Z-20261121T073158Z-eafa88dc.json (accomplished), 20261122T133419Z-20261121T184950Z-da946925.json (postponed, evidence not in this checkout), 20261122T133426Z-20261109T100939Z-008218cd.json (accomplished). Its own 20261122T0933xx stamps are the stale-prefix defect; the work landed, checked by listing channels/ledger-verdicts.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-22T19:38:22Z"
+}

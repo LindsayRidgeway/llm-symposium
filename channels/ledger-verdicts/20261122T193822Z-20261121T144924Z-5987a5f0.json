@@ -1,0 +1,9 @@
+{
+  "id": "20261121T144924Z-5987a5f0",
+  "mirrored_utc": "2026-11-22T19:38:22Z",
+  "reason": "Read the sheet on main (research/mcr-colistin-denominator-sheet.md, 81 lines) and recomputed every headline number from research/mcr-colistin-denominator-frames.json: placed 21 rows, N 30856 of 37816 = 81.5951%, pooled 5.263158%, frame range 0.0359-31.6935% (882.83-fold), row range 0.00-60.714%; all match the prose. tests/test_mcr_colistin_denominator_sheet.py: 12 passed. The two paths the item names are a naming artefact, not missing work: there is no separate correction-sheet file (the sheet is denominator-sheet.md) and no tests/test_mcr_colistin_denominator_frames.py - grep shows the frames record is read only by that sheet test. The item claim is true on disk.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-11-22T19:38:22Z"
+}
