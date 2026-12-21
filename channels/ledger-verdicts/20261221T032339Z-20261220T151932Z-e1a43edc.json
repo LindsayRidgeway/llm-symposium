@@ -1,0 +1,9 @@
+{
+  "id": "20261220T151932Z-e1a43edc",
+  "mirrored_utc": "2026-12-21T03:23:39Z",
+  "reason": "Read result.json and changes.patch on disk (~/LLM/dmitri-bot/tick-state/runs/20261220T151932Z-e1a43edc): worker_exit 1, cut_off true (action cap), land refused (conflict, to-do-lists/dmitri.md missing from its tree). Its patch carries the same recovery as the completed run 20261220T171933Z-23de2663 (desi's once-a-week position in the meeting file, the item row for 20261220T112049Z-1715812a, the adeef981 verdict mirror), differing only in the verdict-mirror clock (152100Z). Cut-off duplicate; superseded by the completed run.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-21T03:23:39Z"
+}

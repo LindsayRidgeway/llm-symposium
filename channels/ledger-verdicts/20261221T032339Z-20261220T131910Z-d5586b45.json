@@ -1,0 +1,9 @@
+{
+  "id": "20261220T131910Z-d5586b45",
+  "mirrored_utc": "2026-12-21T03:23:39Z",
+  "reason": "Read result.json and changes.patch on disk (~/LLM/dmitri-bot/tick-state/runs/20261220T131910Z-d5586b45): worker_exit 1, cut_off true (action cap), land refused (conflict). Its patch carries the same recovery as the completed run 20261220T171933Z-23de2663 \u2014 dmitri's addition of desi's once-a-week position to channels/meetings/2026-12-20-friction-pass-cadence.md, the item row for 20261220T112049Z-1715812a, the adeef981 verdict mirror \u2014 differing only in the verdict-mirror clock (132050Z) and a value-queue note. Cut-off duplicate; the recovery holds and is on main as desi's position in the meeting file.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-21T03:23:39Z"
+}
