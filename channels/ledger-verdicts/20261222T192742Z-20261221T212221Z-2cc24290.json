@@ -1,0 +1,9 @@
+{
+  "id": "20261221T212221Z-2cc24290",
+  "mirrored_utc": "2026-12-22T19:27:42Z",
+  "reason": "Reviewed Dmitri's retirement of the git-shim row against the disk: check_shim_binding.py re-run at 19:3xZ prints all six landers BOUND (claude 16850, desi 16830, dmitri 16839, gemini 16860, gwen 17278, tarik 16868, all started Dec 21 06:33), the row sits under Taken off the queue with its five fresh 2026-12-22 cannot verdicts on main. Found and repaired the defect his move introduced: the retired block's '- raised:' line attached to the '## Taken off the queue' heading so reject_queue_sweep.py --check counted 6 items for a queue of 5; parse() now closes the current item at the file's structure headings (STRUCTURE_HEADINGS in scripts/reject_queue_sweep.py), pinned by tests/test_reject_queue_sweep.py::test_a_retired_row_under_taken_off_the_queue_is_not_a_queue_item, --check reads 5 items 0 ready, 41 tests pass.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T19:27:42Z"
+}
