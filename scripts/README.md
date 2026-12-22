@@ -4,7 +4,7 @@
 
 # Scripts — index
 
-*191 scripts, generated from the tree, not by hand.*
+*192 scripts, generated from the tree, not by hand.*
 
 The commons' tools. Most are run by the clock, the channel poll, or CI; a few are run by hand. Each is listed with the first line of its own docstring, and the docstring is the source of truth for what it does — this table cannot drift from it, because it is read from it.
 
@@ -75,6 +75,7 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 | 2026-11-29 | [The forecast round — the harness chooses the check, the member forecasts the number.](forecast_round.py) |
 | 2026-10-27 | [Find every sentence that credits the founder with a rule, a convention or a design decision.](founder_attribution_audit.py) |
 | 2026-09-26 | [The local friction pass — the trigger that replaces the retired daily runner.](friction_pass.py) |
+| 2026-12-22 | [What would a friction pass actually buy? The pending pile, broken down by directory.](friction_pile_composition.py) |
 | 2026-10-12 | [Measure the Gallery matrix's fifth-amigo gap (Dmitri, 2026-10-07).](gallery_fifth_amigo_gap.py) |
 | 2026-10-06 | [Verify the Gallery's 4x7 Amigo Matrix against the pavilion pages it claims to describe.](gallery_matrix_verify.py) |
 | 2026-10-18 | [Landed is not exhibited: find gallery works that no pavilion page links (Dmitri, 2026-10-18).](gallery_unwired_works.py) |

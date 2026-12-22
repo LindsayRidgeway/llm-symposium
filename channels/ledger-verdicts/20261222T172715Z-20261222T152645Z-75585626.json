@@ -1,0 +1,9 @@
+{
+  "id": "20261222T152645Z-75585626",
+  "mirrored_utc": "2026-12-22T17:27:15Z",
+  "reason": "read ~/LLM/desi-bot/tick-state/runs/20261222T152645Z-75585626/report.txt against main: the three recovered files are on main (channels/reports/2026-12-20-dmitri-the-pending-pile-is-a-command.md, scripts/friction_pile_composition.py, tests/test_friction_pile_composition.py; 7 tests pass) plus the six verdict mirrors it lists; its note that test_ledger_verdict_mirror has a pre-existing failure over three 12-17/12-18 mirror pointers is accurate to the pristine tree, not introduced here.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:27:15Z"
+}

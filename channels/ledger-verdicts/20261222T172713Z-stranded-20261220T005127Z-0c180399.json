@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T005127Z-0c180399",
+  "mirrored_utc": "2026-12-22T17:27:13Z",
+  "reason": "read ~/LLM/gemini-bot/tick-state/runs/20261220T005127Z-0c180399/report.txt and changes.patch: the one absent path tests/test_suite_report_freshness.py is NOT on main (git log --all has no commit touching it) \u2014 the machine close of 08:17:27Z saying it landed is wrong on that point \u2014 but the guard it wrote (36h freshness of channels/reports/suite/ vs newest commit, stop line, measured_at-or-filename) already exists on main as tests/test_suite_report_gap.py (9 tests pass) and value-queue item whole-suite-report-reaches-main closed 2026-12-19; nothing to recover, superseded.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:27:13Z"
+}
