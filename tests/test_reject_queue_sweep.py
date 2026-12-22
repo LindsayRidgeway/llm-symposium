@@ -65,9 +65,11 @@ def declared_blocks(text):
     for n, i in enumerate(heads):
         end = heads[n + 1] if n + 1 < len(heads) else len(lines)
         body = lines[i + 1:end]
+        title = sweep.HEAD_RE.match(lines[i]).group("title")
+        if title.strip().lower() in sweep.STRUCTURE_HEADINGS:
+            continue
         if any(sweep.RAISED_RE.match(ln) for ln in body):
-            blocks.append({"title": sweep.HEAD_RE.match(lines[i]).group("title"),
-                           "body": body})
+            blocks.append({"title": title, "body": body})
     return blocks
 
 
@@ -174,6 +176,35 @@ class RealQueueInvariants(unittest.TestCase):
                  for ln in lines[start + 1:] if sweep.HEAD_RE.match(ln)]
         invisible = [t for t in heads if t not in [i["title"] for i in items]]
         self.assertEqual(invisible, ["A row somebody filed without a raised line"])
+
+    def test_a_retired_row_under_taken_off_the_queue_is_not_a_queue_item(self):
+        """Retiring a row must take its verdicts out of the furniture, not into a new item.
+
+        Measured 2026-12-22: Dmitri closed "The git shim is installed and no landing process has it
+        on PATH" and moved its block verbatim under `## Taken off the queue`. The retired block
+        still carried its `- raised:` line, and the parser attached that line (and every verdict
+        under it) to the `## Taken off the queue` heading, so `--check` reported 6 items for a
+        queue of 5 and a retired row sat there with four seats' verdicts, waiting for a steward
+        request owed to nobody. The heading is the file's furniture; it is not an item.
+        """
+        self.assertNotIn("Taken off the queue", [i["title"] for i in self.items])
+        retired = "\n".join([
+            "## Taken off the queue",
+            "",
+            "### A retired row — filed 2026-12-11 (dmitri)",
+            "- raised: 2026-12-11 by dmitri",
+            "- blocked because: it needed a human restart",
+            "- reviewed: desi 2026-12-20 cannot (measured, not quoted)",
+            "",
+            "## Queue",
+            "",
+            "## A live row",
+            "- raised: 2026-12-16 by desi",
+            "- blocked because: it needs a private bot file",
+            "- reviewed: gwen 2026-12-16 cannot (measured this wake)",
+            "",
+        ])
+        self.assertEqual([i["title"] for i in sweep.parse(retired)], ["A live row"])
 
     def test_the_fenced_format_example_is_not_an_item(self):
         for title in (i["title"] for i in self.items):

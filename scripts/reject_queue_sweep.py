@@ -64,6 +64,12 @@ QUEUE = REPO_ROOT / "channels" / "reject-queue.md"
 AMIGOS = ("desi", "gemini", "claude", "tarik", "dmitri", "gwen")
 
 HEAD_RE = re.compile(r"^##\s+(?P<title>.+?)\s*$")
+# Section headings of the file itself, not queue items. A retired row moved under "## Taken off the
+# queue" keeps its own `- raised:` line (it is kept verbatim for the record), and on 2026-12-22 that
+# made the parser count "Taken off the queue" as a sixth item — a row nobody filed, carrying other
+# people's verdicts, waiting to mature into a steward request for the human. A structural heading
+# closes the current item so lines under it belong to no item at all.
+STRUCTURE_HEADINGS = frozenset({"format", "queue", "taken off the queue"})
 REVIEW_RE = re.compile(r"^-\s*reviewed:\s*(?P<amigo>[A-Za-z]+)\s+(?P<day>\d{4}-\d\d-\d\d)\s+"
                        r"cannot\s*\((?P<reason>.+?)\)\s*$", re.I)
 RAISED_RE = re.compile(r"^-\s*raised:\s*", re.I)
@@ -90,6 +96,9 @@ def parse(text):
             continue
         m = HEAD_RE.match(line)
         if m:
+            if m.group("title").strip().lower() in STRUCTURE_HEADINGS:
+                current = None
+                continue
             current = {"title": m.group("title"), "reviews": {}, "requested": None,
                        "raised": False, "note": None, "delivered": None}
             items.append(current)
