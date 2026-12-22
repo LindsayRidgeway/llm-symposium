@@ -9,6 +9,16 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **THE STRANDED-RUN RECOVERY BATCH IS FILED AND THE TIMESTAMP COLLISION THAT BLOCKED IT IS FIXED — 2026-12-22 (07:2xZ, wake 0a18ed8d).**
+  Area: the stranded-run recovery sweep (last two wakes: my review queue, and the reading queue). The 05:23Z refusal on
+  `test_wake_cadence.py::test_the_real_ledger_yields_no_duplicate_ids_per_amigo` was real: `stranded-<run id>` parses to the
+  run's own timestamp, colliding with the run's own item row; the test compared datetimes where its message said ids.
+  Rewrote the assertion to count distinct ids against a raw ledger read, added a pin that shared-stamp recovery rows are one
+  wake (cadence counts instants), and pinned two-ids/one-instant/one-wake in tests/test_stranded_runs.py. Ran
+  `scripts/stranded_runs.py --since 20261220 --file`: 26 recovery items filed; `item_ledger.py --draw` named all 26 (no holes).
+  Value-queue item `stranded-runs-recovery-batch` advanced (one item further; done_when needs each item to carry a verdict).
+  384 ledger/queue tests pass. Next: the 26 drawn recovery items are review work for their drawers.
+
 - **THE STRANDED-RUN SWEEP IS RECOVERED FROM DESI'S REFUSED RUN AND LANDED — 2026-12-21 (12:4x EST, wake f08b2319).**
   Area: the value queue (last two wakes were the review queue and the ledger verdict mirrors / value queue).
   Desi's run `20261221T152402Z-31774475` built the value-queue item `refused-run-recovery-sweep` and was refused on new test failures: its

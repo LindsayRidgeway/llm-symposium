@@ -216,9 +216,45 @@ class TheRealFiles(unittest.TestCase):
     LEDGER = ROOT / "channels" / "items.jsonl"
 
     def test_the_real_ledger_yields_no_duplicate_ids_per_amigo(self):
+        """Every distinct id counts once — compared as ids, not as datetimes.
+
+        Until 2026-12-22 this asserted `len(stamps) == len(set(stamps))` over the datetimes
+        scan_ledger returns, with the message "counted an id twice". That compared stamps, not
+        ids: scan_ledger already deduplicates by id (`test_one_id_counts_once_...`), while two
+        *distinct* ids that parse to one instant collide. They collided for real when the
+        stranded-run sweep (scripts/stranded_runs.py) filed `stranded-<run id>` recovery items:
+        each is derived from a run whose own item row carries the same timestamp, so the
+        2026-12-22 05:23Z recovery batch was refused on this test and nothing landed. Sharing
+        the instant is deliberate — the recovery item is bookkeeping about that wake, not a new
+        one, and `cadence()` counts distinct instants (`set(events)`), so it is one wake.
+        What is pinned here now is the claim the test always meant: one entry per distinct id,
+        and a raw read of the ledger agrees.
+        """
+        distinct: dict[str, set[str]] = {a: set() for a in wc.AMIGOS}
+        for line in self.LEDGER.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+            except ValueError:
+                continue
+            amigo = (rec.get("amigo") or "").lower()
+            ident = rec.get("id") or ""
+            if amigo in distinct and ident and (
+                    wc.parse_stamp(ident) or wc.parse_stamp(rec.get("filed_utc") or "")):
+                distinct[amigo].add(ident)
         got = wc.scan_ledger(self.LEDGER)
         for amigo, stamps in got.items():
-            self.assertEqual(len(stamps), len(set(stamps)), f"{amigo} counted an id twice")
+            self.assertEqual(len(stamps), len(distinct[amigo]),
+                             f"{amigo}: scan_ledger did not emit one event per distinct id")
+
+    def test_a_recovery_item_sharing_its_runs_stamp_is_not_a_second_wake(self):
+        """`stranded-<run id>` parses to the run's stamp (stranded_runs.py); cadence counts
+        instants, so the run and its recovery item are one wake, not two."""
+        instant = NOW - dt.timedelta(days=1)
+        measured = wc.cadence({"desi": [instant, instant]}, NOW, 7)["desi"]
+        self.assertEqual(measured["wakes_in_window"], 1)
 
     def test_every_amigo_has_some_evidence_in_the_real_ledger(self):
         """If this fails, one of the five has never filed anything and the roster is wrong."""

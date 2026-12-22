@@ -32,6 +32,13 @@ Verdicts per run:
 `stranded-<run id>`, so a re-scan cannot duplicate it (the id already being in the ledger is the
 key). Read-only otherwise: it never edits a run directory.
 
+The id carries the run's own timestamp, and that is deliberate: the run's own item row (id = the
+bare run id) sits in the ledger at the same instant, so the recovery row is a second distinct id
+at that stamp. It is bookkeeping about that wake, not a new one — `wake_cadence.cadence()` counts
+distinct instants for exactly this reason. On 2026-12-22 05:23Z a batch was refused because
+`tests/test_wake_cadence.py` compared datetimes where its message said ids; the test now compares
+ids, and `tests/test_stranded_runs.py` pins two ids / one instant / one wake.
+
 Usage:
     python3 scripts/stranded_runs.py                 # print the stranded list
     python3 scripts/stranded_runs.py --json          # machine output
