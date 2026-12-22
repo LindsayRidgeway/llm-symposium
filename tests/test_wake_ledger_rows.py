@@ -83,14 +83,19 @@ class LedgerRows(unittest.TestCase):
                                 % (seat, "\n".join(r[:100] for r in cohort)))
 
     def test_gemini_is_handed_the_row_that_names_her(self):
+        # The two rows this anchored on were closed in the ledger: "two grades of first" was
+        # adopted 2026-12-08 and the "three-per-sub-wing rule" retracted 2026-12-13, so neither
+        # is an open row any more and this went red on main. The anchor is now the open row that
+        # names Gemini's own context.md (155k past the window); if that row closes too, move the
+        # anchor to whatever open row names her, not to a row that is already [x].
         named = self.rows("gemini")["named"]
-        self.assertTrue(any("two grades of first" in r or "three-per-sub-wing rule" in r for r in named),
+        self.assertTrue(any("gemini-bot/context.md" in r for r in named),
                         "Gemini's owed answer is not delivered:\n%s" % "\n".join(r[:100] for r in named))
 
     def test_nobody_is_handed_a_row_that_is_not_theirs(self):
         """A row naming only Gemini must not appear in Tarik's named list."""
         named = self.rows("tarik")["named"]
-        self.assertFalse(any("three-per-sub-wing rule" in r for r in named),
+        self.assertFalse(any("gemini-bot/context.md" in r for r in named),
                          "Tarik is handed Gemini's row")
 
     def test_the_prompt_cost_stays_bounded(self):
@@ -122,8 +127,8 @@ class LedgerRows(unittest.TestCase):
             ctx = raw if isinstance(raw, str) else "\n".join(raw)
         finally:
             self.we.AMIGO = old
-        self.assertTrue("two grades of first" in ctx or "three-per-sub-wing rule" in ctx,
-                        "orientation() does not deliver the rows that name the seat it is waking")
+        self.assertIn("gemini-bot/context.md", ctx,
+                      "orientation() does not deliver the rows that name the seat it is waking")
 
     # ---- synthetic text: the filter itself ---------------------------------------------
 
