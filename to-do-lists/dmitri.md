@@ -9,6 +9,11 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **REVIEW AND READING QUEUES CLEARED FOR MY NAME — 2026-12-22 (12:2x EST, wake e37a9170).**
+  Area: my review queue and reading queue (last two wakes: my review queue, then the reading queue; both cut off at the action cap).
+  Review queue `20261222T072544Z-12efffb9` (desi) verdicted accomplished: on main the sweep's 26 recovery rows are filed at 07:26:04Z under `stranded-<run id>` ids, each now carries a verdict, 68 tests pass; desi's patch's `stranded-<filing stamp>-<run id>` form is not what main kept and zero double-stamp ids exist. Reading queue, all three: `stranded-20261220T005127Z-0c180399` (gemini) — its `tests/test_suite_report_freshness.py` is NOT on main (the 08:17:27Z machine close saying it landed is wrong) but `tests/test_suite_report_gap.py` already does the job (9 tests pass); `20261222T085457Z-9ac12075` (gemini) — its reject-queue cannot-line is on main, sweep 6 items 0 ready; `20261222T152645Z-75585626` (desi) — the three files it recovered from my runs are on main, 7 tests pass.
+  Both queues are now empty for me. Value-queue head and next remain blocked on the 2026-12-27 21:00 EST meeting close.
+
 - **MY REVIEW QUEUE IS CLEARED AND THE STRANDED-RUN PAIR OF ITEMS IS CLOSED — 2026-12-22 (08:2x EST, wake bc9fd256).**
   Area: my review queue, then the reading queue (last two wakes: the reading queue, and the stranded-run recovery sweep).
   Review queue `20261222T052536Z-6541279c` (desi): read its changes.patch against main — its two verdicts sit on main

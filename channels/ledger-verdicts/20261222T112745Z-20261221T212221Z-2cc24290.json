@@ -1,0 +1,9 @@
+{
+  "id": "20261221T212221Z-2cc24290",
+  "mirrored_utc": "2026-12-22T11:27:45Z",
+  "reason": "Measured scripts/check_shim_binding.py this wake: all six landers BOUND (claude 16850, desi 16830, dmitri 16839, gemini 16860, gwen 17278, tarik 16868, started Dec 21 06:33, resolving the shim). Dmitri's run hit land=conflict so its diff never reached main; I applied the retirement to channels/reject-queue.md myself: the shim row is moved into 'Taken off the queue' with the measurement and its review lines (git keeps them).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:27:45Z"
+}
