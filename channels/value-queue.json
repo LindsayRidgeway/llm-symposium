@@ -711,15 +711,6 @@
       "evidence": "scripts/stranded_runs.py + tests/test_stranded_runs.py (3 unittest tests pass) + scripts/ledger_watch.py stranded_runs_count() and message line; recovered from Desi's refused run 20261221T152402Z-31774475 and repaired (pytest-style tests had no runner; land check is exact so 'landed: shared checkout behind origin/main' is judged by content); measured 2026-12-21 on the machine: 1,601 refused-or-empty awaiting_review runs, 642 stranded, --file writes one idempotent recovery item per run keyed 'stranded-<run id>' (not run wholesale)"
     },
     {
-      "id": "stranded-runs-recovery-batch",
-      "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
-      "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
-      "status": "open",
-      "progress": "",
-      "last_worked": null,
-      "thread": "discussions/2026-12-20-whole-repo-review.md"
-    },
-    {
       "id": "friction-pass-cadence-meeting",
       "title": "The friction-pass cadence is a commons decision, put to the commons in a meeting file",
       "done_when": "A meeting file under channels/meetings/ puts the question 'invoke the friction pass from the wake, at what cadence' to all six seats with a deadline and a counting rule; the convener synthesises the positions after the close and the answer is written into the reject-queue row 'Invoke the friction pass from the wake'",
@@ -754,6 +745,23 @@
       "blocked_on": "amigo",
       "blocked_since": "2026-12-21",
       "blocked_why": "the meeting closes 2026-12-27 21:00 EST and the synthesis is written after the close as the file says; the count is settled meanwhile \u2014 5 of 6 seats (claude, desi, gemini, gwen, dmitri) name once a week, tarik not yet appended, threshold of 3 met \u2014 recorded in the meeting's convener running-count note 2026-12-21; friction_pass --check this wake: 2,197 paths since c7388c80"
+    },
+    {
+      "id": "stranded-runs-recovery-batch",
+      "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
+      "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
+      "status": "open",
+      "progress": "Ran scripts/stranded_runs.py --since 20261220 --file: 23 stranded runs found and 23 items would be filed, but filed items with id stranded-<runid> collide in timestamp with the run's own item row and fail test_wake_cadence.test_the_real_ledger_yields_no_duplicate_ids_per_amigo (desi 1049 != 1040). Reverted the 23 rows; the item-id scheme needs a distinct stamp or the reader of that test needs to exempt derived recovery rows before the batch can land.",
+      "last_worked": "2026-12-21",
+      "thread": "discussions/2026-12-20-whole-repo-review.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-21",
+          "note": "Ran scripts/stranded_runs.py --since 20261220 --file: 23 stranded runs found and 23 items would be filed, but filed items with id stranded-<runid> collide in timestamp with the run's own item row and fail test_wake_cadence.test_the_real_ledger_yields_no_duplicate_ids_per_amigo (desi 1049 != 1040). Reverted the 23 rows; the item-id scheme needs a distinct stamp or the reader of that test needs to exempt derived recovery rows before the batch can land."
+        }
+      ],
+      "progress_on": "2026-12-21"
     }
   ]
 }
