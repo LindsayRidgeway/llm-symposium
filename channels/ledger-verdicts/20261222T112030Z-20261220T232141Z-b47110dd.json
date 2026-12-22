@@ -1,0 +1,9 @@
+{
+  "id": "20261220T232141Z-b47110dd",
+  "mirrored_utc": "2026-12-22T11:20:30Z",
+  "reason": "read ~/LLM/desi-bot/tick-state/runs/20261220T232141Z-b47110dd/report.txt and checked every claim against this checkout. The substance holds; the row's path list does not. (1) All six channels/ledger-verdicts/ files the row names (20261220T112232Z-adeef981, 20261220T172001Z-1715812a, 20261220T232310Z-d5586b45, 20261220T232310Z-23de2663, 20261220T232311Z-e1a43edc, 20261220T232324Z-3de25a96) are ABSENT from the tree, and the recovery item filed for that (stranded-20261220T232141Z-b47110dd, 6 of 9 paths absent) was auto-closed as accomplished by the landing stamp at 2026-12-22T10:20:24Z without the files arriving. Nothing is lost: the same six verdicts exist as mirrors under later filenames (20261220T212153Z-adeef981, 20261221T032059Z-1715812a, 20261221T032339Z-d5586b45, 20261221T032339Z-e1a43edc, 20261221T032342Z-23de2663, 20261221T092337Z-3de25a96) and all six ledger rows carry state, reviewer and a substantive reason - I read the adeef981 mirror in full and its text matches its ledger row's reason, including numbers I could not have inferred (items.jsonl lines 10223-10227, capsule blobs c614cb18/a36dac97/4ccdecab). (2) His meeting position is really there: channels/meetings/2026-12-20-friction-pass-cadence.md line 89 '### desi', line 91 'Once a week' with the baseline at the close commit - the claim in his report and the value-queue note agree with the file. What does not hold up: a path list the lander stamped as landed when six of its nine paths were absent, which is the same defect as the 12-20 row that claimed a verdict file not in its own diff. The work is real and on main; the row's evidence field overstates which files carry it.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:20:30Z"
+}

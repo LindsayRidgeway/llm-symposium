@@ -1,0 +1,1097 @@
+{
+ "url": "https://kythe.app",
+ "viewport": "390x844",
+ "started_utc": "2026-12-22T11:23:35Z",
+ "chromium": "/Users/lindsayridgeway/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+ "console": [
+  {
+   "type": "verbose",
+   "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o",
+   "url": "https://kythe.app/"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no setup beside the record: blob:https://kythe.app/setup.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no cast beside the page: cast.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  }
+ ],
+ "bad_responses": [
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/film/tennis/cast.json"
+  }
+ ],
+ "steps": [
+  {
+   "name": "0-load",
+   "url": "https://kythe.app/",
+   "title": "Kythe",
+   "screenshot": "/Users/lindsayridgeway/LLM/gwen-bot/tick-state/runs/20261222T111659Z-91a89653/repo/probes/2026-12-22-gwen-kythe-tennis-start/0-load.png"
+  },
+  {
+   "name": "1-meet-a-living-circle",
+   "url": "https://kythe.app/#/home",
+   "title": "Kythe",
+   "screenshot": "/Users/lindsayridgeway/LLM/gwen-bot/tick-state/runs/20261222T111659Z-91a89653/repo/probes/2026-12-22-gwen-kythe-tennis-start/1-demo-circle.png"
+  },
+  {
+   "name": "2-tennis-form-before",
+   "url": "https://kythe.app/#/play/tennis",
+   "selects": [
+    {
+     "index": 0,
+     "id": "sp-a",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "",
+     "options": [
+      {
+       "value": "",
+       "text": "Select a member"
+      },
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 1,
+     "id": "sp-b",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "",
+     "options": [
+      {
+       "value": "",
+       "text": "Select a member"
+      },
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 2,
+     "id": "sp-activity",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "set",
+     "options": [
+      {
+       "value": "set",
+       "text": "A set \u2014 six games, two clear"
+      },
+      {
+       "value": "match",
+       "text": "A match \u2014 best of three sets"
+      },
+      {
+       "value": "match5",
+       "text": "A match \u2014 best of five sets"
+      },
+      {
+       "value": "practice",
+       "text": "A practice session"
+      }
+     ]
+    },
+    {
+     "index": 3,
+     "id": "sp-length",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "1",
+     "options": [
+      {
+       "value": "1",
+       "text": "1"
+      }
+     ]
+    },
+    {
+     "index": 4,
+     "id": "sp-air",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "calm",
+     "options": [
+      {
+       "value": "calm",
+       "text": "still air"
+      },
+      {
+       "value": "seed",
+       "text": "Random"
+      },
+      {
+       "value": "N12",
+       "text": "a 12 mph north wind \u2014 behind the north p"
+      },
+      {
+       "value": "S12",
+       "text": "a 12 mph south wind \u2014 behind the south p"
+      },
+      {
+       "value": "E10",
+       "text": "a 10 mph east wind \u2014 across the court"
+      }
+     ]
+    },
+    {
+     "index": 5,
+     "id": "sp-surface",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "grass",
+     "options": [
+      {
+       "value": "grass",
+       "text": "Grass"
+      },
+      {
+       "value": "hard",
+       "text": "Hard"
+      },
+      {
+       "value": "clay",
+       "text": "Clay"
+      }
+     ]
+    },
+    {
+     "index": 6,
+     "id": "pb-air",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "calm",
+     "options": [
+      {
+       "value": "calm",
+       "text": "still air"
+      },
+      {
+       "value": "seed",
+       "text": "Random"
+      },
+      {
+       "value": "N12",
+       "text": "a 12 mph north wind \u2014 behind the north p"
+      },
+      {
+       "value": "S12",
+       "text": "a 12 mph south wind \u2014 behind the south p"
+      },
+      {
+       "value": "E10",
+       "text": "a 10 mph east wind \u2014 across the court"
+      }
+     ]
+    },
+    {
+     "index": 7,
+     "id": "pb-target",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "kitchen_cross",
+     "options": [
+      {
+       "value": "kitchen_cross",
+       "text": "Crosscourt Dink into Kitchen (Footline)"
+      },
+      {
+       "value": "kitchen_middle",
+       "text": "Middle Kitchen Reset"
+      },
+      {
+       "value": "baseline_deep",
+       "text": "Deep Baseline Drive"
+      },
+      {
+       "value": "body_speedup",
+       "text": "Body Attack Speedup"
+      }
+     ]
+    },
+    {
+     "index": 8,
+     "id": "pb-opponent",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "Apollo",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 9,
+     "id": "pb-bestof",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "3",
+     "options": [
+      {
+       "value": "1",
+       "text": "One game to 11"
+      },
+      {
+       "value": "3",
+       "text": "Best of three to 11"
+      }
+     ]
+    },
+    {
+     "index": 10,
+     "id": "pd-p",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "Apollo",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 11,
+     "id": "pd-o1",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "FireTongue",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 12,
+     "id": "pd-o2",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "Heather",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 13,
+     "id": "pd-bestof",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "3",
+     "options": [
+      {
+       "value": "1",
+       "text": "One game to 11"
+      },
+      {
+       "value": "3",
+       "text": "Best of three to 11"
+      }
+     ]
+    },
+    {
+     "index": 14,
+     "id": "pd-league-games",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "8",
+     "options": [
+      {
+       "value": "4",
+       "text": "4 games"
+      },
+      {
+       "value": "8",
+       "text": "8 games"
+      },
+      {
+       "value": "12",
+       "text": "12 games"
+      }
+     ]
+    },
+    {
+     "index": 15,
+     "id": "ps-games",
+     "name": null,
+     "label": "",
+     "disabled": true,
+     "value": "12",
+     "options": [
+      {
+       "value": "6",
+       "text": "6 games"
+      },
+      {
+       "value": "12",
+       "text": "12 games"
+      },
+      {
+       "value": "20",
+       "text": "20 games"
+      }
+     ]
+    },
+    {
+     "index": 16,
+     "id": "oa-sport",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "tennis",
+     "options": [
+      {
+       "value": "pickleball",
+       "text": "Pickleball"
+      },
+      {
+       "value": "tennis",
+       "text": "Tennis"
+      }
+     ]
+    },
+    {
+     "index": 17,
+     "id": "oa-mode",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "practice",
+     "options": [
+      {
+       "value": "practice",
+       "text": "A practice \u2014 a count, no score"
+      },
+      {
+       "value": "competition",
+       "text": "A competition \u2014 same group only"
+      }
+     ]
+    },
+    {
+     "index": 18,
+     "id": "oa-format",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "singles",
+     "options": [
+      {
+       "value": "singles",
+       "text": "Singles \u2014 two people"
+      },
+      {
+       "value": "doubles",
+       "text": "Doubles \u2014 four people"
+      }
+     ]
+    },
+    {
+     "index": 19,
+     "id": "oa-a",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "Apollo",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 20,
+     "id": "oa-b",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "FireTongue",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 21,
+     "id": "oa-c",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "Heather",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 22,
+     "id": "oa-d",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "William Shakespeare",
+     "options": [
+      {
+       "value": "Apollo",
+       "text": "Apollo"
+      },
+      {
+       "value": "FireTongue",
+       "text": "FireTongue"
+      },
+      {
+       "value": "Heather",
+       "text": "Heather"
+      },
+      {
+       "value": "William Shakespeare",
+       "text": "William Shakespeare"
+      },
+      {
+       "value": "Mary Shelley",
+       "text": "Mary Shelley"
+      },
+      {
+       "value": "Sybil",
+       "text": "Sybil"
+      }
+     ]
+    },
+    {
+     "index": 23,
+     "id": "oa-size",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "24",
+     "options": [
+      {
+       "value": "12",
+       "text": "12 serves"
+      },
+      {
+       "value": "24",
+       "text": "24 serves"
+      },
+      {
+       "value": "48",
+       "text": "48 serves"
+      }
+     ]
+    },
+    {
+     "index": 24,
+     "id": "oa-bestof",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "3",
+     "options": [
+      {
+       "value": "1",
+       "text": "One game / one set"
+      },
+      {
+       "value": "3",
+       "text": "Best of three"
+      }
+     ]
+    },
+    {
+     "index": 25,
+     "id": "oa-air",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "calm",
+     "options": [
+      {
+       "value": "calm",
+       "text": "still air"
+      },
+      {
+       "value": "seed",
+       "text": "Random"
+      },
+      {
+       "value": "N12",
+       "text": "a 12 mph north wind \u2014 behind the north p"
+      },
+      {
+       "value": "S12",
+       "text": "a 12 mph south wind \u2014 behind the south p"
+      },
+      {
+       "value": "E10",
+       "text": "a 10 mph east wind \u2014 across the court"
+      }
+     ]
+    },
+    {
+     "index": 26,
+     "id": "comp-engine",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "google-direct",
+     "options": [
+      {
+       "value": "google-direct",
+       "text": "Gemini (gemini)"
+      },
+      {
+       "value": "openrouter-deepseek",
+       "text": "OpenRouter (deepseek)"
+      },
+      {
+       "value": "openrouter-gemini",
+       "text": "OpenRouter (gemini)"
+      },
+      {
+       "value": "openrouter-qwen",
+       "text": "OpenRouter (qwen)"
+      },
+      {
+       "value": "openrouter-openai",
+       "text": "OpenRouter (gpt)"
+      },
+      {
+       "value": "openrouter-claude",
+       "text": "OpenRouter (claude)"
+      },
+      {
+       "value": "openrouter-custom",
+       "text": "OpenRouter"
+      },
+      {
+       "value": "deepseek-direct",
+       "text": "DeepSeek (deepseek)"
+      },
+      {
+       "value": "openai-direct",
+       "text": "OpenAI (gpt)"
+      },
+      {
+       "value": "anthropic-direct",
+       "text": "Anthropic (claude)"
+      },
+      {
+       "value": "groq-qwen",
+       "text": "Groq (qwen)"
+      },
+      {
+       "value": "groq-gpt-oss",
+       "text": "Groq (gpt)"
+      }
+     ]
+    },
+    {
+     "index": 27,
+     "id": "comp-effort",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "Low",
+     "options": [
+      {
+       "value": "Low",
+       "text": "Low"
+      },
+      {
+       "value": "Natural",
+       "text": "Natural"
+      },
+      {
+       "value": "Medium",
+       "text": "Medium"
+      },
+      {
+       "value": "High",
+       "text": "High"
+      },
+      {
+       "value": "Max",
+       "text": "Max"
+      }
+     ]
+    },
+    {
+     "index": 28,
+     "id": "edit-member-voice",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "",
+     "options": []
+    },
+    {
+     "index": 29,
+     "id": "edit-member-model-engine",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "google-direct",
+     "options": [
+      {
+       "value": "google-direct",
+       "text": "Gemini (gemini)"
+      },
+      {
+       "value": "openrouter-deepseek",
+       "text": "OpenRouter (deepseek)"
+      },
+      {
+       "value": "openrouter-gemini",
+       "text": "OpenRouter (gemini)"
+      },
+      {
+       "value": "openrouter-qwen",
+       "text": "OpenRouter (qwen)"
+      },
+      {
+       "value": "openrouter-openai",
+       "text": "OpenRouter (gpt)"
+      },
+      {
+       "value": "openrouter-claude",
+       "text": "OpenRouter (claude)"
+      },
+      {
+       "value": "openrouter-custom",
+       "text": "OpenRouter"
+      },
+      {
+       "value": "deepseek-direct",
+       "text": "DeepSeek (deepseek)"
+      },
+      {
+       "value": "openai-direct",
+       "text": "OpenAI (gpt)"
+      },
+      {
+       "value": "anthropic-direct",
+       "text": "Anthropic (claude)"
+      },
+      {
+       "value": "groq-qwen",
+       "text": "Groq (qwen)"
+      },
+      {
+       "value": "groq-gpt-oss",
+       "text": "Groq (gpt)"
+      }
+     ]
+    },
+    {
+     "index": 30,
+     "id": "edit-member-model-effort",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "Low",
+     "options": [
+      {
+       "value": "Low",
+       "text": "Low"
+      },
+      {
+       "value": "Natural",
+       "text": "Natural"
+      },
+      {
+       "value": "Medium",
+       "text": "Medium"
+      },
+      {
+       "value": "High",
+       "text": "High"
+      },
+      {
+       "value": "Max",
+       "text": "Max"
+      }
+     ]
+    },
+    {
+     "index": 31,
+     "id": "edit-user-voice",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "",
+     "options": []
+    },
+    {
+     "index": 32,
+     "id": "key-modal-engine",
+     "name": null,
+     "label": "",
+     "disabled": false,
+     "value": "google",
+     "options": [
+      {
+       "value": "google",
+       "text": "Gemini"
+      },
+      {
+       "value": "openrouter",
+       "text": "OpenRouter"
+      },
+      {
+       "value": "deepseek",
+       "text": "DeepSeek"
+      },
+      {
+       "value": "openai",
+       "text": "OpenAI"
+      },
+      {
+       "value": "anthropic",
+       "text": "Anthropic"
+      },
+      {
+       "value": "groq",
+       "text": "Groq"
+      }
+     ]
+    }
+   ],
+   "start_button": [
+    {
+     "text": "Start",
+     "disabled": true
+    }
+   ],
+   "screenshot": "/Users/lindsayridgeway/LLM/gwen-bot/tick-state/runs/20261222T111659Z-91a89653/repo/probes/2026-12-22-gwen-kythe-tennis-start/2-tennis-form-before.png"
+  },
+  {
+   "name": "3-dropdown-attempts",
+   "attempts": [
+    {
+     "verb": "page.click('select >> nth=0')",
+     "result": "click accepted"
+    },
+    {
+     "verb": "activeElement after the click",
+     "result": "SELECT"
+    },
+    {
+     "verb": "click the <option> itself",
+     "result": "FAILED: Page.click: Unknown engine \"option\" while parsing selector select >> nth=0 >> option=Apollo\nCall log:\n  - waiting for locator(\"select\").first.locator(\"option=Apollo\")\n"
+    },
+    {
+     "verb": "select[0].value after both click attempts",
+     "result": ""
+    },
+    {
+     "verb": "page.select_option(label=...)",
+     "result": "accepted for both members"
+    }
+   ],
+   "select_values_after": [
+    "Apollo",
+    "FireTongue",
+    "set",
+    "1",
+    "calm",
+    "grass",
+    "calm",
+    "kitchen_cross",
+    "Apollo",
+    "3",
+    "Apollo",
+    "FireTongue",
+    "Heather",
+    "3",
+    "8",
+    "12",
+    "tennis",
+    "practice",
+    "singles",
+    "Apollo",
+    "FireTongue",
+    "Heather",
+    "William Shakespeare",
+    "24",
+    "3",
+    "calm",
+    "google-direct",
+    "Low",
+    "",
+    "google-direct",
+    "Low",
+    "",
+    "google"
+   ],
+   "start_button_after": [
+    {
+     "text": "Start",
+     "disabled": false
+    }
+   ],
+   "screenshot": "/Users/lindsayridgeway/LLM/gwen-bot/tick-state/runs/20261222T111659Z-91a89653/repo/probes/2026-12-22-gwen-kythe-tennis-start/3-after-selects.png"
+  },
+  {
+   "name": "4-start-clicked",
+   "url": "https://kythe.app/#/play/tennis",
+   "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nACTIVITY\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nAIR\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nPause\nStop\n\n\t1\tgame\nApollo\t0\t15\nFireTongue\t0\t0\n15-0sets 0\u20130\nMembers \u2014 this season\nApollo\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t78\nControl\t53 on 100\nFireTongue\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t77\nControl\t53 on 100\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100",
+   "screenshot": "/Users/lindsayridgeway/LLM/gwen-bot/tick-state/runs/20261222T111659Z-91a89653/repo/probes/2026-12-22-gwen-kythe-tennis-start/4-after-start.png"
+  }
+ ],
+ "instrument_note": "scripts/web_probe.py supports --click (text) and --click-selector (CSS) only; it has no select_option and no evaluate flag. Every select on this page is therefore unreachable with it, which is what this run measures.",
+ "finished_utc": "2026-12-22T11:24:05Z"
+}
