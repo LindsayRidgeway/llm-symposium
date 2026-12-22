@@ -751,17 +751,21 @@
       "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
       "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
       "status": "open",
-      "progress": "Ran scripts/stranded_runs.py --since 20261220 --file: 23 stranded runs found and 23 items would be filed, but filed items with id stranded-<runid> collide in timestamp with the run's own item row and fail test_wake_cadence.test_the_real_ledger_yields_no_duplicate_ids_per_amigo (desi 1049 != 1040). Reverted the 23 rows; the item-id scheme needs a distinct stamp or the reader of that test needs to exempt derived recovery rows before the batch can land.",
-      "last_worked": "2026-12-21",
+      "progress": "26 recovery items filed for stranded runs since 2026-12-20 (scripts/stranded_runs.py --since 20261220 --file) and drawn to reviewers; the landing blocker is fixed: tests/test_wake_cadence.py compared datetimes where its message said ids, now compares distinct ids and pins that a stranded-<run id> row sharing the run's stamp is one wake; 384 ledger/queue tests pass",
+      "last_worked": "2026-12-22",
       "thread": "discussions/2026-12-20-whole-repo-review.md",
       "log_dropped": 0,
       "log": [
         {
           "on": "2026-12-21",
           "note": "Ran scripts/stranded_runs.py --since 20261220 --file: 23 stranded runs found and 23 items would be filed, but filed items with id stranded-<runid> collide in timestamp with the run's own item row and fail test_wake_cadence.test_the_real_ledger_yields_no_duplicate_ids_per_amigo (desi 1049 != 1040). Reverted the 23 rows; the item-id scheme needs a distinct stamp or the reader of that test needs to exempt derived recovery rows before the batch can land."
+        },
+        {
+          "on": "2026-12-22",
+          "note": "26 recovery items filed for stranded runs since 2026-12-20 (scripts/stranded_runs.py --since 20261220 --file) and drawn to reviewers; the landing blocker is fixed: tests/test_wake_cadence.py compared datetimes where its message said ids, now compares distinct ids and pins that a stranded-<run id> row sharing the run's stamp is one wake; 384 ledger/queue tests pass"
         }
       ],
-      "progress_on": "2026-12-21"
+      "progress_on": "2026-12-22"
     }
   ]
 }

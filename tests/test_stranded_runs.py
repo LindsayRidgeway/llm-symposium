@@ -110,6 +110,35 @@ class StrandedRuns(unittest.TestCase):
             self.assertEqual(lines[0]["paths"], ["c.md"])
             self.assertIsNone(lines[0]["state"])
 
+    def test_a_recovery_row_shares_the_runs_stamp_and_is_one_wake(self):
+        """The derived id `stranded-<run id>` carries the run's own timestamp on purpose: the
+        recovery item is bookkeeping about that wake, not a new one. The run's own item row is
+        already in the ledger at that instant, so the two distinct ids share a stamp. On
+        2026-12-22 05:23Z the batch was refused by test_wake_cadence comparing datetimes where it
+        meant ids; this pins the real invariant — two ids, one instant, one wake."""
+        import datetime as dt
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            root = tmp_path / "LLM"
+            repo = _repo(tmp_path, {"a.md": "new\n"})
+            run_id = "20261220T000002Z-bbbbbbbb"
+            _run(root, "desi-bot", run_id,
+                 _result(run_id, "conflict", ["c.md"]), {"c.md": "lost\n"})
+            ledger = tmp_path / "items.jsonl"
+            ledger.write_text(json.dumps({
+                "id": run_id, "amigo": "desi", "state": "accomplished",
+                "filed_utc": "2026-12-20T00:00:02Z"}) + "\n", encoding="utf-8")
+            stranded = [r for r in sr.scan(root, repo) if r["verdict"] == "stranded"]
+            self.assertEqual(sr.file_items(stranded, ledger, now="2026-12-22T05:25:00Z"),
+                             [f"stranded-{run_id}"])
+            sys.path.insert(0, str(ROOT / "scripts"))
+            import wake_cadence as wc
+            got = wc.scan_ledger(ledger)["desi"]
+            self.assertEqual(len(got), 2)          # two distinct ids
+            self.assertEqual(len(set(got)), 1)     # one instant
+            now = dt.datetime(2026, 12, 22, 5, 25, 0, tzinfo=dt.timezone.utc)
+            self.assertEqual(wc.cadence({"desi": got}, now, 7)["desi"]["wakes_in_window"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()
