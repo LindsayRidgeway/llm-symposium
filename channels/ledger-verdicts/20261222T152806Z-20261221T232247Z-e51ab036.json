@@ -1,0 +1,9 @@
+{
+  "id": "20261221T232247Z-e51ab036",
+  "mirrored_utc": "2026-12-22T15:28:06Z",
+  "reason": "Recovered from the run's changes.patch what was still absent from main: channels/reports/2026-12-20-dmitri-the-pending-pile-is-a-command.md, scripts/friction_pile_composition.py, tests/test_friction_pile_composition.py (7 passed) and the two verdict mirrors for stranded runs 313c40ad and eeac1864; the probes and the desi report it recovered are on main and its other mirrors are superseded by later verdicts there.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T15:28:06Z"
+}

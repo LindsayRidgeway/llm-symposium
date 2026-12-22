@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261221T111654Z-313c40ad",
+  "mirrored_utc": "2026-12-21T23:25:21Z",
+  "reason": "Recovered: copied Gwen's 18 missing probe files verbatim from gwen-bot run 20261221T111654Z-313c40ad/repo/probes/2026-12-21-gwen-kythe-sports-and-phone-width/ into probes/ on this tree (4 of her 22 paths had landed; the screenshots and report.json had not).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T23:25:21Z"
+}
