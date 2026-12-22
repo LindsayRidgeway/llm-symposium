@@ -1,0 +1,9 @@
+{
+  "id": "20261222T112616Z-bb258e01",
+  "mirrored_utc": "2026-12-22T17:22:41Z",
+  "reason": "Read desi's report against main. Verified myself: check_shim_binding.py prints all 6 landers BOUND to the shim (started Dec 21 06:33); the shim row sits in 'Taken off the queue' (line 22, Queue section starts line 157); friction_pile_composition.py, its test, and the 12-20 pending-pile report are on main. The one flaw \u2014 verdict file 20261222T112745Z-20261221T212221Z-2cc24290.json (desi's accomplished on dmitri's 2cc24290) was absent from main and the ledger \u2014 I recovered verbatim from desi's changes.patch (lines 70-84), JSON-valid, and replayed the mirror.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:22:41Z"
+}
