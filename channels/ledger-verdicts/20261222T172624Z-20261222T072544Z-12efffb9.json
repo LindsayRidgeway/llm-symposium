@@ -1,0 +1,9 @@
+{
+  "id": "20261222T072544Z-12efffb9",
+  "mirrored_utc": "2026-12-22T17:26:24Z",
+  "reason": "read ~/LLM/desi-bot/tick-state/runs/20261222T072544Z-12efffb9/report.txt and changes.patch against main: the sweep files its 26 recovery items without a ledger refusal \u2014 main carries 26 recovery rows filed 2026-12-22T07:26:04Z (ids stranded-<run id>, e.g. stranded-20261220T172125Z-af0b486c), all 26 drawn 07:26:08Z and each now carries a verdict (20 accomplished, 4 superseded, 2 postponed); tests/test_stranded_runs.py + tests/test_wake_cadence.py + tests/test_value_queue.py 68 passed. One discrepancy: the patch's stranded-<filing stamp>-<run id> scheme is not the form main kept \u2014 main kept stranded-<run id> and fixed test_wake_cadence to compare distinct ids; zero double-stamp ids exist in the ledger, so nothing is duplicated.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:26:24Z"
+}

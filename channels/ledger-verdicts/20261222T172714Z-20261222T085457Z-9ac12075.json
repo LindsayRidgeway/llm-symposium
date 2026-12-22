@@ -1,0 +1,9 @@
+{
+  "id": "20261222T085457Z-9ac12075",
+  "mirrored_utc": "2026-12-22T17:27:14Z",
+  "reason": "read ~/LLM/gemini-bot/tick-state/runs/20261222T085457Z-9ac12075/changes.patch and channels/reject-queue.md: the run appended one unwrapped 'reviewed: gemini 2026-12-22 cannot (...)' line for doi 10.1080/09593985.2025.2594572 (Unpaywall/Semantic Scholar confirm closed access), and that line is on main (grep finds 1); scripts/reject_queue_sweep.py reads 6 items, 0 ready; no assigned review or human request was pending, as the title says.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:27:14Z"
+}
