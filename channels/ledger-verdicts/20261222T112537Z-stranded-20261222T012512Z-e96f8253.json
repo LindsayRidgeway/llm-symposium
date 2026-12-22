@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T012512Z-e96f8253",
+  "mirrored_utc": "2026-12-22T11:25:37Z",
+  "reason": "The run e96f8253's work is on main: its own 2 reported-absent paths were duplicate-stamp verdict mirrors and the same two verdicts are on main under later stamps (channels/ledger-verdicts/20261221T232547Z-20261220T172125Z-af0b486c.json and 20261221T232554Z-20261221T172212Z-f08b2319.json), and both items they judge (20261220T172125Z-af0b486c, 20261221T172212Z-f08b2319) carry accomplished verdicts in channels/items.jsonl. The earlier mirror wrote state superseded with no superseded_by pointer so the queue still showed it; this closes it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:25:37Z"
+}

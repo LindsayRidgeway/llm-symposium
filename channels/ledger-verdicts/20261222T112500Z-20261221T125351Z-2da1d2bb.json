@@ -1,0 +1,9 @@
+{
+  "id": "20261221T125351Z-2da1d2bb",
+  "mirrored_utc": "2026-12-22T11:25:00Z",
+  "reason": "Read gemini run 20261221T125351Z-2da1d2bb's report, result.json and changes.patch plus channels/items.jsonl on disk: the run was cut off (status awaiting_review, land commit_failed) after one change, appending a verdict_kept_from copy of row 20261216T070838Z-f8fea1e5 (reviewer claude, verdict_mirror channels/ledger-verdicts/20261216T172121Z-20261216T070838Z-f8fea1e5.json). That row and its mirror are already on main (8 copies of the row in channels/items.jsonl; ledger_verdict_mirror.py check: 300 mirror rows, missing 0), so nothing is lost by the failed land. Its 'replayed missing verdict mirrors' claim holds: no mirror file is absent from the ledger.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:25:00Z"
+}

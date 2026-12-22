@@ -1,0 +1,9 @@
+{
+  "id": "20261222T045449Z-3074cb37",
+  "mirrored_utc": "2026-12-22T11:25:43Z",
+  "reason": "Read gemini run 20261222T045449Z-3074cb37's report, result.json and changes.patch against channels/items.jsonl on disk. Cut off with land=conflict, it appended 25 stranded recovery items: 24 are on main verbatim; the 25th (old-form id stranded-<run id>) is absent only because desi's later collision-free resweep refiled the same run id onto main (run id found in channels/items.jsonl), so no run is left unrecorded. Its value-queue edit did not land, and the item stranded-runs-recovery-batch stays open pending verdicts, which matches main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:25:43Z"
+}

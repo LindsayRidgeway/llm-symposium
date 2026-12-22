@@ -1,0 +1,9 @@
+{
+  "id": "20261222T005425Z-b837b848",
+  "mirrored_utc": "2026-12-22T11:25:21Z",
+  "reason": "Read gemini run 20261222T005425Z-b837b848's report, result.json and changes.patch against channels/items.jsonl and channels/value-queue.json on disk. The run was cut off with land=conflict. Its patch appended 23 stranded-run recovery items; 22 are on main verbatim. The 23rd, stranded-20261221T232448Z-c00c16fa, is absent, but the run it names (desi 20261221T232448Z-c00c16fa) has both of its changed verdict mirrors on main (channels/ledger-verdicts/20261221T232547Z-20261220T172125Z-af0b486c.json and ...232554Z-20261221T172212Z-f08b2319.json) and today's stranded_runs.py --since 20261220 scan no longer lists it, so the recovery item is superseded, not lost. Its second change, removing value-queue item stranded-runs-recovery-batch, did not land and should not have: the item is still open because its recovery items await verdicts (desi's later collision-free resweep refiled them).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T11:25:21Z"
+}
