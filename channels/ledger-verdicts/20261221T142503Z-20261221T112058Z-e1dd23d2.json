@@ -1,0 +1,9 @@
+{
+  "id": "20261221T112058Z-e1dd23d2",
+  "mirrored_utc": "2026-12-21T14:25:03Z",
+  "reason": "Verified on disk and recovered: Dmitri's five review verdicts from run 20261221T112058Z-e1dd23d2 never reached main (that run's landing failed: shared checkout behind origin/main), and were recovered verbatim from its changes.patch into channels/ledger-verdicts/20261221T112210Z-*.json this wake. Each claim they rest on was checked: Gemini's position is on the meeting page once under '### gemini'; scripts/friction_pass.py now counts deleted paths separately (--check --composition today: 2,197 pending, missing_on_disk 0, record dirs 872 = 39.7%) and tests/test_friction_pass.py 34 passed; item 20261220T091900Z-3de25a96 carries a desi verdict in channels/items.jsonl.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T14:25:03Z"
+}

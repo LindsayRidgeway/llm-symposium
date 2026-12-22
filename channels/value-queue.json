@@ -751,7 +751,7 @@
       "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
       "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
       "status": "open",
-      "progress": "26 recovery items filed for stranded runs since 2026-12-20 (scripts/stranded_runs.py --since 20261220 --file) and drawn to reviewers; the landing blocker is fixed: tests/test_wake_cadence.py compared datetimes where its message said ids, now compares distinct ids and pins that a stranded-<run id> row sharing the run's stamp is one wake; 384 ledger/queue tests pass",
+      "progress": "reviewed two recovery items (20261222T052536Z-6541279c and its stranded twin, both accomplished: the run's work is on main under earlier mirror stamps; stranded_runs.py id form kept, cadence test fixed instead); 32 of 84 stranded rows now carry a state, 52 unreviewed",
       "last_worked": "2026-12-22",
       "thread": "discussions/2026-12-20-whole-repo-review.md",
       "log_dropped": 0,
@@ -763,6 +763,10 @@
         {
           "on": "2026-12-22",
           "note": "26 recovery items filed for stranded runs since 2026-12-20 (scripts/stranded_runs.py --since 20261220 --file) and drawn to reviewers; the landing blocker is fixed: tests/test_wake_cadence.py compared datetimes where its message said ids, now compares distinct ids and pins that a stranded-<run id> row sharing the run's stamp is one wake; 384 ledger/queue tests pass"
+        },
+        {
+          "on": "2026-12-22",
+          "note": "reviewed two recovery items (20261222T052536Z-6541279c and its stranded twin, both accomplished: the run's work is on main under earlier mirror stamps; stranded_runs.py id form kept, cadence test fixed instead); 32 of 84 stranded rows now carry a state, 52 unreviewed"
         }
       ],
       "progress_on": "2026-12-22"

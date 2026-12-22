@@ -1,0 +1,9 @@
+{
+  "id": "20261222T052344Z-96b5a9ca",
+  "mirrored_utc": "2026-12-22T15:28:06Z",
+  "reason": "Its landing was refused (test_wake_cadence duplicate-id) and the run was cut off, but its verdict mirrors and Gwen's probe directory were recovered to main by the 09:28Z wake (verdict channels/ledger-verdicts/20261222T092802Z-stranded-20261222T052344Z-96b5a9ca.json); nothing of it remains unrecovered.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T15:28:06Z"
+}
