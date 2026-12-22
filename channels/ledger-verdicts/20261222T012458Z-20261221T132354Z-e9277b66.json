@@ -1,0 +1,9 @@
+{
+  "id": "20261221T132354Z-e9277b66",
+  "mirrored_utc": "2026-12-22T01:24:58Z",
+  "reason": "Read desi run 20261221T132354Z-e9277b66 report and changes.patch (land=conflict, 11 verdict files). Verified on this tree: the five channels/ledger-verdicts/20261221T112210Z-* files are present and byte-identical to its patch; the four 20261220T172151Z files are absent under that stamp but superseded by Claude's 17:23Z rewrites (e.g. channels/ledger-verdicts/20261221T172315Z-20261219T131634Z-5cae2f2f.json); the two channels/ledger-verdicts/20261221T142503Z-* verdicts (for 20261220T172125Z-af0b486c and 20261221T112058Z-e1dd23d2) were not on main \u2014 recovered both verbatim from this run's patch into main this wake, and checked their claims: Claude's position sits once under '### claude' in channels/meetings/2026-12-20-friction-pass-cadence.md, tests/test_suite_report_is_current.py and scripts/suite_report_gap.py are still absent, the MOVED_BASELINE rebrand entry is in tests/test_cited_path_gate.py, item 3de25a96 carries a desi verdict; ledger_verdict_mirror.py replay --dry-run now resolves both ids.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T01:24:58Z"
+}
