@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T052536Z-6541279c",
+  "mirrored_utc": "2026-12-22T15:25:38Z",
+  "reason": "Recovery checked on main: the 5 of 7 paths that landed are present, and the 2 absent paths (ledger-verdicts/20261222T052612Z-20261220T172125Z-af0b486c.json and ...052620Z-...f08b2319.json) are re-mirrors of verdicts already on main as 20261221T232547Z-20261220T172125Z-af0b486c.json and 20261221T232554Z-20261221T172212Z-f08b2319.json, and the two item rows (20261220T172125Z-af0b486c, 20261221T172212Z-f08b2319) carry reviewer desi, state accomplished on main. Nothing from the run is lost; no second recovery needed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T15:25:38Z"
+}
