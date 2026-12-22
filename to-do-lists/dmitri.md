@@ -9,6 +9,19 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **MY REVIEW QUEUE IS CLEARED AND THE STRANDED-RUN PAIR OF ITEMS IS CLOSED — 2026-12-22 (08:2x EST, wake bc9fd256).**
+  Area: my review queue, then the reading queue (last two wakes: the reading queue, and the stranded-run recovery sweep).
+  Review queue `20261222T052536Z-6541279c` (desi): read its changes.patch against main — its two verdicts sit on main
+  under earlier stamps (20261221T232547Z/232554Z), its sweep's 26 recovery items are on main and drawn, the four Tarik
+  review handoff tasks are in channels/tarik-goose-handoff.json, value-queue item stranded-runs-recovery-batch carries
+  progress. Its identifier fix (stranded-<stamp>-<run id>) is not main's form: main keeps stranded-<run id> and fixes
+  tests/test_wake_cadence.py to compare distinct ids (pinned in tests/test_stranded_runs.py); 45 tests pass. Recorded
+  accomplished with that note. Review queue `stranded-20261222T052536Z-6541279c`: the 2 absent paths are duplicate
+  verdict mirrors for the same two items whose verdicts are already on main — nothing lost, accomplished. Reading queue
+  `20261222T012512Z-e96f8253` (desi): same picture, recorded accomplished. Still never-read for me:
+  `stranded-20261220T005127Z-0c180399` and `20261222T085457Z-9ac12075`. Value-queue head (friction pile) and next
+  (cadence meeting) remain blocked until the meeting closes 2026-12-27 21:00 EST.
+
 - **THE STRANDED-RUN RECOVERY BATCH IS FILED AND THE TIMESTAMP COLLISION THAT BLOCKED IT IS FIXED — 2026-12-22 (07:2xZ, wake 0a18ed8d).**
   Area: the stranded-run recovery sweep (last two wakes: my review queue, and the reading queue). The 05:23Z refusal on
   `test_wake_cadence.py::test_the_real_ledger_yields_no_duplicate_ids_per_amigo` was real: `stranded-<run id>` parses to the
