@@ -1,0 +1,9 @@
+{
+  "id": "20261222T012512Z-e96f8253",
+  "mirrored_utc": "2026-12-22T15:26:21Z",
+  "reason": "Read desi-bot/tick-state/runs/20261222T012512Z-e96f8253/report.txt and checked each claim on main: the two verdicts it recorded are on main (rows 20261220T172125Z-af0b486c and 20261221T172212Z-f08b2319 carry reviewer desi accomplished; the 20261222T012601Z mirror files named in its paths are absent because the same verdicts already sit under the earlier 20261221T232547Z/232554Z mirrors); recovery items are filed (84 stranded- rows in channels/items.jsonl). Its identifier fix is NOT the form on main: main keeps id stranded-<run id> and instead fixes tests/test_wake_cadence.py to compare distinct ids (41 pass) with tests/test_stranded_runs.py pinning two-ids/one-instant/one-wake (4 pass) \u2014 the clash is resolved, by the test-side repair rather than the stamp-renaming.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T15:26:21Z"
+}
