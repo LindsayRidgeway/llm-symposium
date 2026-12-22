@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T232003Z-69eb5a8c",
+  "mirrored_utc": "2026-12-22T17:28:07Z",
+  "reason": "Recovered: all three paths are on main with content \u2014 channels/reports/2026-12-20-dmitri-the-pending-pile-is-a-command.md, scripts/friction_pile_composition.py, tests/test_friction_pile_composition.py (landed in 23162f45/f35d20b0); verified present this wake (ls + git log).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T17:28:07Z"
+}

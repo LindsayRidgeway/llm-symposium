@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T031757Z-b02ae0e1",
+  "mirrored_utc": "2026-12-22T17:28:05Z",
+  "reason": "Superseded on main: the one absent path is a verdict mirror for item 20261219T011719Z-a1b4760e, which already carries a reviewer verdict on main (dmitri, accomplished); the mirror copy is redundant history.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-22T17:28:05Z"
+}

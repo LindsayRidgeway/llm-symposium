@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T005127Z-0c180399",
+  "mirrored_utc": "2026-12-22T17:28:04Z",
+  "reason": "Superseded on main: the freshness guard this refused run was writing already exists as tests/test_suite_report_gap.py (9 tests, 36-hour rule, done 2026-12-19 under value-queue item whole-suite-report-reaches-main); the value-queue.json edit is already true on main; this duplicate test file is not needed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-22T17:28:04Z"
+}

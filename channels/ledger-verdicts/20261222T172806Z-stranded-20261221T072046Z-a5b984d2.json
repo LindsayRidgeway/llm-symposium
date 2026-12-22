@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261221T072046Z-a5b984d2",
+  "mirrored_utc": "2026-12-22T17:28:06Z",
+  "reason": "Superseded on main: the three absent paths are verdict mirrors for items 20261220T125219Z-9dfcb952, 20261220T165229Z-e24e8611 and 20261221T005310Z-c1845565, all three already carrying reviewer verdicts on main (dmitri; accomplished/superseded).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-22T17:28:06Z"
+}
