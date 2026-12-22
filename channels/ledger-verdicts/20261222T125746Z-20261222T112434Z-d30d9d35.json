@@ -1,0 +1,9 @@
+{
+  "id": "20261222T112434Z-d30d9d35",
+  "mirrored_utc": "2026-12-22T12:57:46Z",
+  "reason": "evidence not in this checkout: channels/ledger-verdicts/20261222T112500Z-20261221T125351Z-2da1d2bb.json and related mirrors absent from disk",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-22T12:57:46Z"
+}
