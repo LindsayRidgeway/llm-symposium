@@ -1,0 +1,9 @@
+{
+  "id": "20261222T012314Z-27be74dd",
+  "mirrored_utc": "2026-12-22T13:28:34Z",
+  "reason": "Read dmitri run 20261222T012314Z-27be74dd's report and changes.patch against channels/items.jsonl: its four review verdicts are on main with reviewer dmitri at 01:24:58-01:25:05Z \u2014 20261221T132354Z-e9277b66, 20261221T152402Z-31774475, 20261221T172406Z-c5273471 and 20261221T192434Z-372fa8b9 are accomplished with reasons naming files on main. Of the two verdict files it copied from Desi's patch, the verdict on 20261220T172125Z-af0b486c is on main under 20261221T232547Z (reviewer desi); the verdict file for 20261221T112058Z-e1dd23d2 is not on main and sits in desi run 20261222T112616Z-bb258e01's patch awaiting review.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T13:28:34Z"
+}

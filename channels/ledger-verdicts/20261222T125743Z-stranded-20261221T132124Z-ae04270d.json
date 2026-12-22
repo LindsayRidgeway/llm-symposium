@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261221T132124Z-ae04270d",
+  "mirrored_utc": "2026-12-22T12:57:43Z",
+  "reason": "evidence not in this checkout: channels/ledger-verdicts/20261221T142228Z-20261221T111654Z-313c40ad.json is absent; probe files were recovered in 70ea57d6 but the verdict file was not landed",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-22T12:57:43Z"
+}

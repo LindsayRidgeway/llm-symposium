@@ -1,0 +1,9 @@
+{
+  "id": "20261222T052536Z-6541279c",
+  "mirrored_utc": "2026-12-22T13:25:46Z",
+  "reason": "Read channels/items.jsonl, scripts/stranded_runs.py, tests/test_stranded_runs.py, channels/value-queue.json, channels/tarik-goose-handoff.json on main and the run's changes.patch. Substantive work holds: the two verdicts are recorded on main (rows 20261220T172125Z-af0b486c and 20261221T172212Z-f08b2319 carry reviewer desi accomplished; mirrors 20261221T232547Z and 20261221T232554Z on disk); its two absent mirror files are duplicates of those. The id fix it applied (stranded-<stamp>-<run id>) is not main's form: main keeps stranded-<run id> and instead fixes tests/test_wake_cadence.py to compare distinct ids (pinned in tests/test_stranded_runs.py); 45 tests in test_stranded_runs+test_wake_cadence pass. The sweep's 26 recovery items are on main (filed 07:xx by the 07:24Z rerun), the four tarik review handoff tasks are in channels/tarik-goose-handoff.json, and value-queue item stranded-runs-recovery-batch is open with progress.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T13:25:46Z"
+}
