@@ -14,8 +14,16 @@ Usage:
   python3 scripts/web_probe.py --url https://kythe.app/ --out probes/2026-12-17-desi-kythe-probe
   python3 scripts/web_probe.py --url https://kythe.app/ --out DIR --click "Meet a Living Circle" \
       --click "Offline Activities" --viewport 390x844
-  options: --step-name NAME (label the screenshot of the preceding click), --wait MS,
-           --click-selector CSS, --allow-failures "pattern" (substring, repeatable)
+  options: --wait MS, --viewport WxH, --step-prefix NAME,
+           --click TEXT, --click-selector CSS, --select "CSS=label-or-value"
+           (all three repeatable and run in the order given on the command line, so a flow can
+           choose a dropdown and then click Start)
+
+--select was added 2026-12-22 (Dmitri) from Gwen's 2026-12-22 finding F4: every Kythe sport and the
+Offline Activities and Magazine forms gate their action behind <select> dropdowns, and clicking a
+dropdown chooses nothing — Playwright's select_option is the only verb that does. The option is
+matched against each <option>'s value, then its (case-insensitive) label, then a numeric index, and
+the step records which option the browser actually selected.
 """
 import argparse
 import json
@@ -53,15 +61,65 @@ def find_chromium():
     return None  # let playwright pick its default
 
 
-def main():
+class _OrderedAction(argparse.Action):
+    """Append (kind, value) to namespace.actions so --click, --click-selector and --select interleave."""
+
+    def __init__(self, option_strings, dest, kind="click", **kwargs):
+        self.kind = kind
+        super().__init__(option_strings, dest, **kwargs)
+
+    def __call__(self, parser, namespace, values, option_string=None):
+        if getattr(namespace, "actions", None) is None:
+            namespace.actions = []
+        namespace.actions.append((self.kind, values))
+
+
+def build_parser():
     ap = argparse.ArgumentParser()
     ap.add_argument("--url", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--click", action="append", default=[], help="click the first button/link containing this text")
-    ap.add_argument("--click-selector", action="append", default=[], help="click this CSS selector")
-    ap.add_argument("--wait", type=int, default=3000, help="ms to wait after load and after each click")
+    ap.add_argument("--click", dest="actions", action=_OrderedAction, kind="click", default=[],
+                    help="click the first visible button/link containing this text")
+    ap.add_argument("--click-selector", dest="actions", action=_OrderedAction, kind="click-selector",
+                    default=argparse.SUPPRESS, help="click this CSS selector")
+    ap.add_argument("--select", dest="actions", action=_OrderedAction, kind="select",
+                    default=argparse.SUPPRESS, help='choose an option: "CSS=label-or-value" (repeatable)')
+    ap.add_argument("--wait", type=int, default=3000, help="ms to wait after load and after each action")
     ap.add_argument("--viewport", default="1280x900")
     ap.add_argument("--step-prefix", default="step")
+    return ap
+
+
+def parse_select_spec(spec):
+    """Split 'CSS=label-or-value' into (selector, target). Raises ValueError on a malformed spec."""
+    if "=" not in spec:
+        raise ValueError(f"--select needs CSS=label-or-value, got {spec!r}")
+    selector, target = spec.split("=", 1)
+    selector, target = selector.strip(), target.strip()
+    if not selector or not target:
+        raise ValueError(f"--select needs a selector and an option, got {spec!r}")
+    return selector, target
+
+
+def choose_option(options, target):
+    """Match target against a select's options: exact value, then label ignoring case, then index.
+
+    options: list of {"value": str, "label": str} in DOM order. Returns (how, index) or (None, None).
+    """
+    for i, o in enumerate(options):
+        if o.get("value") == target:
+            return "value", i
+    lower = target.lower()
+    for i, o in enumerate(options):
+        if (o.get("label") or "").strip().lower() == lower:
+            return "label", i
+    if target.isdigit() and int(target) < len(options):
+        return "index", int(target)
+    return None, None
+
+
+def main():
+    ap = build_parser()
     args = ap.parse_args()
 
     os.makedirs(args.out, exist_ok=True)
@@ -114,45 +172,95 @@ def main():
         page.wait_for_timeout(args.wait)
         snap(f"{args.step_prefix}-0-load")
 
-        n = 1
-        for text in args.click:
-            target = None
-            for sel in ("button", "a", "[role=button]", "[role=tab]"):
-                for el in page.query_selector_all(sel):
-                    try:
-                        if el.is_visible() and text.lower() in ((el.inner_text() or "").strip().lower()):
-                            target = el
-                            break
-                    except Exception:  # noqa: BLE001
-                        continue
-                if target:
-                    break
-            if target is None:
-                report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "click": text,
-                                        "error": "no visible control contained that text"})
-                print(f"[click {n}] NOT FOUND: {text!r}")
-                n += 1
-                continue
-            try:
-                target.click(timeout=10000)
-            except Exception as e:  # noqa: BLE001
-                report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "click": text, "error": str(e)})
-                print(f"[click {n}] FAILED: {text!r}: {e}")
-                n += 1
-                continue
-            page.wait_for_timeout(args.wait)
-            step = snap(f"{args.step_prefix}-{n}-{(text.replace(' ', '-').replace('/', '-')[:30].lower())}")
-            step["click"] = text
-            n += 1
+        def safe(text):
+            return text.replace(" ", "-").replace("/", "-")[:30].lower()
 
-        for sel in args.click_selector:
-            try:
-                page.click(sel, timeout=10000)
+        n = 1
+        for kind, value in args.actions:
+            if kind == "click":
+                target = None
+                for sel in ("button", "a", "[role=button]", "[role=tab]"):
+                    for el in page.query_selector_all(sel):
+                        try:
+                            if el.is_visible() and value.lower() in ((el.inner_text() or "").strip().lower()):
+                                target = el
+                                break
+                        except Exception:  # noqa: BLE001
+                            continue
+                    if target:
+                        break
+                if target is None:
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "click": value,
+                                            "error": "no visible control contained that text"})
+                    print(f"[click {n}] NOT FOUND: {value!r}")
+                    n += 1
+                    continue
+                try:
+                    target.click(timeout=10000)
+                except Exception as e:  # noqa: BLE001
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "click": value,
+                                            "error": str(e)})
+                    print(f"[click {n}] FAILED: {value!r}: {e}")
+                    n += 1
+                    continue
                 page.wait_for_timeout(args.wait)
-                snap(f"{args.step_prefix}-{n}-selector")
-            except Exception as e:  # noqa: BLE001
-                report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "selector": sel, "error": str(e)})
-            n += 1
+                step = snap(f"{args.step_prefix}-{n}-{safe(value)}")
+                step["click"] = value
+                n += 1
+
+            elif kind == "click-selector":
+                try:
+                    page.click(value, timeout=10000)
+                    page.wait_for_timeout(args.wait)
+                    step = snap(f"{args.step_prefix}-{n}-selector")
+                    step["click_selector"] = value
+                except Exception as e:  # noqa: BLE001
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-click-failed", "selector": value,
+                                            "error": str(e)})
+                    print(f"[click-selector {n}] FAILED: {value!r}: {e}")
+                n += 1
+
+            elif kind == "select":
+                try:
+                    selector, target = parse_select_spec(value)
+                except ValueError as e:
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-select-failed", "select": value,
+                                            "error": str(e)})
+                    print(f"[select {n}] BAD SPEC: {value!r}: {e}")
+                    n += 1
+                    continue
+                try:
+                    options = page.eval_on_selector(
+                        selector,
+                        "el => Array.from(el.options).map(o => ({value: o.value, "
+                        "label: (o.textContent || '').trim()}))")
+                except Exception as e:  # noqa: BLE001
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-select-failed", "select": value,
+                                            "error": str(e)})
+                    print(f"[select {n}] FAILED: {value!r}: {e}")
+                    n += 1
+                    continue
+                how, idx = choose_option(options, target)
+                if how is None:
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-select-failed", "select": value,
+                                            "error": "no option matches that value, label or index",
+                                            "options": options})
+                    print(f"[select {n}] NO OPTION: {value!r} among {len(options)}")
+                    n += 1
+                    continue
+                try:
+                    page.select_option(selector, index=idx, timeout=10000)
+                    page.wait_for_timeout(args.wait)
+                    actual = page.eval_on_selector(selector, "el => el.value")
+                    step = snap(f"{args.step_prefix}-{n}-select-{safe(target)}")
+                    step["select"] = {"spec": value, "selector": selector, "target": target, "matched_by": how,
+                                      "index": idx, "selected_value": actual,
+                                      "selected_label": options[idx].get("label", "")}
+                except Exception as e:  # noqa: BLE001
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-select-failed", "select": value,
+                                            "error": str(e)})
+                    print(f"[select {n}] FAILED: {value!r}: {e}")
+                n += 1
 
         report["finished_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
         browser.close()
