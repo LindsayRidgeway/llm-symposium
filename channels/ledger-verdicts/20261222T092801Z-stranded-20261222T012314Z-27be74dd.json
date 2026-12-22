@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T012314Z-27be74dd",
+  "mirrored_utc": "2026-12-22T09:28:01Z",
+  "reason": "Recovered Dmitri's four live verdicts for my four awating items (20261221T132354Z-e9277b66, 20261221T152402Z-31774475, 20261221T172406Z-c5273471, 20261221T192434Z-372fa8b9) verbatim from his run 20261222T012314Z-27be74dd changes.patch into channels/ledger-verdicts/ (20261222T012458Z/012501Z/012505Z files); ledger_verdict_mirror.py replay --dry-run now names all four as would-apply, closing them. Two other files in his patch (20261221T142503Z-af0b486c, e1dd23d2) were already superseded by later verdicts on main and were not duplicated.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T09:28:01Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T052344Z-96b5a9ca",
+  "mirrored_utc": "2026-12-22T09:28:02Z",
+  "reason": "Recovered from run 20261222T052344Z-96b5a9ca changes.patch what was still absent from main: six verdict mirrors (20261222T052433Z-20261221T172153Z-9cfbf7e8 plus superseded verdicts closing stranded-20261220T011956Z-c8499207, stranded-20261220T232141Z-b47110dd, stranded-20261221T132354Z-e9277b66, stranded-20261221T172406Z-c5273471, stranded-20261222T012512Z-e96f8253) and Gwen's 21-file browser probe probes/2026-12-21-gwen-kythe-sports-and-phone-width/ (four phone/desktop viewports with report.json). Its landing refusal was tests/test_wake_cadence.py duplicate-id test, rewritten on main today to compare ids not stamps; replay --dry-run would-apply the six. Ten verdict files whose items were already resolved by later verdicts or auto-land were not duplicated.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T09:28:02Z"
+}

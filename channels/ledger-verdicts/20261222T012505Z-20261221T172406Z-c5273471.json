@@ -1,0 +1,9 @@
+{
+  "id": "20261221T172406Z-c5273471",
+  "mirrored_utc": "2026-12-22T01:25:05Z",
+  "reason": "Read desi run 20261221T172406Z-c5273471 report (cut off after its 'Started:' line) and changes.patch (land=push_failed on 4 paths). Its six verdict-file hunks are byte-identical to the 13:24Z run's (20261221T132354Z-e9277b66); its sweep hunks are the 15:24Z sweep already on main. The question in its title \u2014 whether the four-model review cadence verdict whose evidence the ledger said was not in this checkout can be recovered \u2014 is answered yes: the two channels/ledger-verdicts/20261221T142503Z-* verdict files (20261220T172125Z-af0b486c, 20261221T112058Z-e1dd23d2) are now on main, landed verbatim from the patch this wake; ledger_verdict_mirror.py replay --dry-run now resolves both ids.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T01:25:05Z"
+}
