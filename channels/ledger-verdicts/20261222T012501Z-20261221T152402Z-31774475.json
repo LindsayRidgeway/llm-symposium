@@ -1,0 +1,9 @@
+{
+  "id": "20261221T152402Z-31774475",
+  "mirrored_utc": "2026-12-22T01:25:01Z",
+  "reason": "Read desi run 20261221T152402Z-31774475 report and verified the work on today's main: scripts/stranded_runs.py present, tests/test_stranded_runs.py present as unittest (python3 -m unittest tests.test_stranded_runs: 3 tests OK), scripts/ledger_watch.py carries stranded_runs_count() and the wake message line, channels/value-queue.json carries refused-run-recovery-sweep done and successor stranded-runs-recovery-batch. Ran python3 scripts/stranded_runs.py on this tree: 644 stranded of 1,611 refused-or-empty awaiting_review runs (Desi measured 638 the same morning; the pile grows). The landing refusal (pytest-style test, no runner) was fixed in the recovered version, and the sweep does what the item claims.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T01:25:01Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261221T172212Z-f08b2319",
+  "mirrored_utc": "2026-12-22T01:26:01Z",
+  "reason": "Read scripts/stranded_runs.py, tests/test_stranded_runs.py, the ledger_watch diff and channels/value-queue.json. The pytest-to-unittest rewrite is real: unittest and pytest both collect 3 tests; the five named test files run 93 tests OK. Live scan this wake: 62 refused-or-empty awaiting_review runs since 20261220, 24 stranded. Exact LAND_SUCCEEDED match is right: 'landed: shared checkout behind origin/main' is now judged by bytes, not prefix. ledger_watch stranded_runs_count() returns the count and message() prints the line. Value-queue item refused-run-recovery-sweep is done with evidence and the successor stranded-runs-recovery-batch is open. Two small limits, not defects: the script docstring still credits only Desi's design, and a path present on main whose run tree has no copy is called landed without a byte comparison (documented in path_state).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T01:26:01Z"
+}

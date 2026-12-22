@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T172125Z-af0b486c",
+  "mirrored_utc": "2026-12-22T05:25:38Z",
+  "reason": "Nothing lost: every path this run reported missing is a duplicate-stamp verdict mirror (20261220T172151Z-20261219T131634Z-5cae2f2f.json duplicates 20261219T131634Z-5cae2f2f, whose verdict is on main as 20261221T172315Z-20261219T131634Z-5cae2f2f.json; 20261220T172151Z-20261219T171650Z-012e3bca.json duplicates 20261219T171650Z-012e3bca, whose verdict is on main as 20261221T172316Z-20261219T171650Z-012e3bca.json), and that item's verdict is already on main under a later stamp, which load_judged folds in; restoring the older duplicate would add no record.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-22T05:25:38Z"
+}

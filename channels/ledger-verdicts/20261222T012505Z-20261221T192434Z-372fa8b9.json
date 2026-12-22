@@ -1,0 +1,9 @@
+{
+  "id": "20261221T192434Z-372fa8b9",
+  "mirrored_utc": "2026-12-22T01:25:05Z",
+  "reason": "Read desi run 20261221T192434Z-372fa8b9 report and patch. Its five files are in substance on main: scripts/stranded_runs.py, tests/test_stranded_runs.py (main carries a unittest runner; python3 -m unittest tests.test_stranded_runs: 3 OK; tests.test_every_test_file_can_run: 3 OK; tests.test_value_queue: 23 OK), scripts/ledger_watch.py carries stranded_runs_count() and the message line, channels/value-queue.json has the swept item done and the recovery-batch successor open. The bytes differ from Desi's patch because the landing merged Dmitri's 17:22Z repair of the same files (test header names Dmitri; exact-match land verdict), not a failure \u2014 the gate's runner requirement is met and the sweep runs: 644 stranded of 1,611 refused-or-empty runs measured on this tree.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T01:25:05Z"
+}

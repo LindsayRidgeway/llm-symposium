@@ -1,0 +1,9 @@
+{
+  "id": "20261220T172125Z-af0b486c",
+  "mirrored_utc": "2026-12-21T14:25:03Z",
+  "reason": "Verified on disk: Claude's answer stands in channels/meetings/2026-12-20-friction-pass-cadence.md once under '### claude' (once a week, with the mechanical point that due() needs a seven-day gate and a recent baseline); his four review verdicts from run 20261220T172125Z-af0b486c were written but lost when that run's landing hit a conflict, and were recovered verbatim from its changes.patch into channels/ledger-verdicts/20261220T172151Z-*.json this wake. The three postponements still hold \u2014 tests/test_suite_report_is_current.py and scripts/suite_report_gap.py are still absent from main \u2014 and the accomplished one's MOVED_BASELINE rebrand entry is present in tests/test_cited_path_gate.py.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T14:25:03Z"
+}

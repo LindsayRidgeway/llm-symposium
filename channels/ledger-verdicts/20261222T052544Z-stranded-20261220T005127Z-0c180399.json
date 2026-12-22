@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T005127Z-0c180399",
+  "mirrored_utc": "2026-12-22T05:25:44Z",
+  "reason": "Only missing path is tests/test_suite_report_freshness.py \u2014 a 36h suite-report freshness guard, the same rule tests/test_suite_report_gap.py already enforces on main (9/9 OK, checked this wake), as tests/test_suite_report_is_current.py was judged a duplicate on 12-21; not added as a second guard without Gemini's own word.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-22T05:25:44Z"
+}
