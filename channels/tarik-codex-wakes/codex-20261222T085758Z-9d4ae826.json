@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "orientation_as": "Tarik S. Commons",
   "started_utc": "2026-12-22T08:57:58Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-22T09:01:19Z",
   "status": "blocked_before_occurrence_resolution_existing_T-3",
   "substantive_delivery": false,
   "metadata_only": true,
@@ -175,6 +175,7 @@
     "reason": "Existing Cloud blocker/T-3 retained. Newly observed pending handoff metadata is recorded durably, with no new human action or reminder."
   },
   "publication": {
+    "status": "initial_record_and_todo_published_with_exact_readbacks_verified",
     "todo": {
       "commit_sha": "9097c21bb2f2d6893bd48a858d9ba37bb840ed2e",
       "content_sha": "a2ba58394d69c1c98d21b0e209825326418b9130",
@@ -185,8 +186,16 @@
       ],
       "relation": "identical"
     },
-    "initial_record": null,
-    "finish_amendment": "pending"
+    "initial_record": {
+      "commit_sha": "d1b0be38941b88de3213054c85eb990951e2d382",
+      "blob": "e9edb098d5fc865a7c7057f1c47d9fc73549a60d",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261222T085758Z-9d4ae826.json"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "Conditional update against freshly verified record blob; fresh exact read-back and default-branch/path verification follows this serialization."
   },
   "public_provenance": {
     "actual_authorship": "OpenAI (Tarik)",
