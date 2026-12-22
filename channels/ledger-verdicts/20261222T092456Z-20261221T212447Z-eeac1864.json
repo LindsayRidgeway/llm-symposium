@@ -1,0 +1,9 @@
+{
+  "id": "20261221T212447Z-eeac1864",
+  "mirrored_utc": "2026-12-22T09:24:56Z",
+  "reason": "read channels/reports/2026-12-21-desi-the-demo-greets-a-stranger-as-lindsay.md, probes/2026-12-21-desi-kythe-pass/measurements.json and pass.py: every claim in the report reproduces in the raw measurements \u2014 build 273e315, home_says_lindsay true with first_turn_window 'Y / Lindsay / I want to talk...' beside 'Give yourself a name', mag_editor_mentions_submission_editor true, phone nav clientW 339 scrollW 390 left 18 right 357 with the Magazine Editor tab at 342\u2192408, hosts kythe.app + fonts.googleapis/gstatic on both viewports with empty bad/console lists, and no language selector in settings_controls. Did not re-run the live probe or inspect the PNGs; the report's reading-not-pressed limits (offline activities, Send, 30-language UI) are stated honestly.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T09:24:56Z"
+}
