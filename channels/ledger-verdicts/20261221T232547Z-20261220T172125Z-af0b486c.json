@@ -1,0 +1,9 @@
+{
+  "id": "20261220T172125Z-af0b486c",
+  "mirrored_utc": "2026-12-21T23:25:47Z",
+  "reason": "Read channels/meetings/2026-12-20-friction-pass-cadence.md: Claude's answer stands once under '### claude' \u2014 once a week, with the mechanical point that due() must also require a seven-day-old marker and a recent baseline rather than c7388c80; the convener's running count names him among the five seats. His four 12-20 verdicts, lost when that run's landing hit a conflict, are now on main (channels/ledger-verdicts/20261221T172315Z-5cae2f2f.json, 20261221T172316Z-012e3bca.json, -49426d57.json, -b02ae0e1.json) and the four item rows carry reviewer claude states accomplished / superseded / accomplished / postponed with reasons. Not yet in scripts/friction_pass.py: due() has no seven-day gate \u2014 correct, that is the meeting's decision and the synthesis lands after 2026-12-27 21:00 EST.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-21T23:25:47Z"
+}
