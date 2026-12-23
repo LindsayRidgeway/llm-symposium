@@ -279,10 +279,21 @@ def replay(ledger: Path = DEFAULT_LEDGER, verdicts: Path = DEFAULT_VERDICTS,
         row = dict(live)
         row.update(state=rec["state"], state_utc=rec["state_utc"], reviewer=rec["reviewer"],
                    reason=rec["reason"], verdict_mirror=mirror_ref(rec["_path"]))
-        if machine_live and live.get("state_utc") and live.get("state_utc") != rec["state_utc"]:
-            # The delivery instant is not thrown away, it stops being a verdict — the same record
-            # `_human_verdict_beats_machine()` writes when the merge does this at read time.
-            row["machine_stamped_utc"] = live.get("state_utc")
+        if machine_live:
+            # A folded row must stop *being* a machine stamp (measured 2026-12-22, Dmitri's run
+            # 20261222T192542Z-f401ffa7, reproduced by Desi the same night): `dict(live)` kept the
+            # `machine_close` verb, so `is_machine_verdict()` read the *reader's* folded row as a
+            # machine stamp forever and `replay` applied the same eleven mirrors again on every
+            # run — three runs, ten applied each, 1,913 skipped. The docstring said idempotent
+            # and the single-replay test only saw a row with no `machine_close` on it. Dropping
+            # the verb is the fix; the delivery fact is kept under `machine_stamped_utc`, the
+            # same place `_human_verdict_beats_machine()` puts it at read time.
+            row.pop(item_ledger.MACHINE_CLOSE_FIELD, None)
+            if live.get("state_utc") and live.get("state_utc") != rec["state_utc"]:
+                # The delivery instant is not thrown away, it stops being a verdict — the same
+                # record `_human_verdict_beats_machine()` writes when the merge does this at
+                # read time.
+                row["machine_stamped_utc"] = live.get("state_utc")
         if not dry_run:
             item_ledger.append([row], ledger)
             current[rec["id"]] = row

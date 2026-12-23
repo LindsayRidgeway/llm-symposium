@@ -93,6 +93,35 @@ class LedgerVerdictMirrorTest(unittest.TestCase):
         self.assertEqual(second["skipped"], ["codex-test-1"])
         self.assertEqual(len(self.lines()), 2, "replaying twice must not append twice")
 
+    def test_replay_is_idempotent_when_the_row_it_folds_was_a_machine_stamp(self):
+        """A ledger row closed by the landing gate carries `machine_close: auto:land`.
+
+        Measured 2026-12-22 (Dmitri's run 20261222T192542Z-f401ffa7, reproduced by Desi the same
+        night): folding a reader's verdict into such a row copied the verb into the new row, so
+        `is_machine_verdict()` still read the folded row as a stamp and `replay` re-applied the
+        same eleven mirrors on every run — three runs, ten applied each. The idempotency test
+        above only ever saw a row with no `machine_close` on it.
+        """
+        self.ledger.write_text(json.dumps({
+            "id": "codex-test-1", "amigo": "tarik", "state": "accomplished",
+            "state_utc": "2026-11-08T06:51:57Z", "reviewer": None, "machine_close": "auto:land",
+            "reason": "landed on main (lander's test gate passed)",
+            "title": "a test item", "source": "codex"}, sort_keys=True) + "\n", encoding="utf-8")
+        lvm.mirror("codex-test-1", "accomplished", "desi", "read the report: holds up", "",
+                   self.verdicts, "2026-11-08T09:00:00Z")
+
+        first = lvm.replay(self.ledger, self.verdicts)
+        self.assertEqual(first["applied"], ["codex-test-1"])
+        live = json.loads(self.lines()[-1])
+        self.assertEqual(live["reviewer"], "desi")
+        self.assertNotIn("machine_close", live, "the reader's folded row is still a machine stamp")
+        self.assertEqual(live["machine_stamped_utc"], "2026-11-08T06:51:57Z")
+
+        second = lvm.replay(self.ledger, self.verdicts)
+        self.assertEqual(second["applied"], [], "a folded verdict was re-applied as a machine stamp")
+        self.assertEqual(second["skipped"], ["codex-test-1"])
+        self.assertEqual(len(self.lines()), 2, "replaying twice must not append twice")
+
     def test_replay_never_walks_a_verdict_backwards(self):
         lvm.mirror("codex-test-1", "accomplished", "dmitri", "did the work: ran 2", "",
                    self.verdicts, "2026-10-26T12:00:00Z")
