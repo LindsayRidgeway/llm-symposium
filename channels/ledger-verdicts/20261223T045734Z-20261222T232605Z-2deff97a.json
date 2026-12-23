@@ -1,0 +1,9 @@
+{
+  "id": "20261222T232605Z-2deff97a",
+  "mirrored_utc": "2026-12-23T04:57:34Z",
+  "reason": "read probes/2026-12-22-dmitri-kythe-open-defect-remeasure/FINDINGS.md: confirmed Dmitri's re-measure of Kythe build 7695957; F5 (third-party Google font calls) and F3 (missing Submission Editor tab name) still reproduce cleanly; F4 tab truncation resolved at 390x844",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T04:57:34Z"
+}

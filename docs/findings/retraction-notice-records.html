@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the retraction notices themselves say — year blocks split into days, and mostly no stated reason | Findings</title>
+  <meta name="description" content="The retraction notice records behind the 2022 and 2018 PubMed samples: day-level dates, same-day batches, and how little the PubMed notice record states.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../papers/style.css">
+  <style>
+    .wrap { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.2rem; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid rgba(148,163,184,0.25); padding: 0.4rem 0.6rem; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    thead th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; color: #94a3b8; font-weight: 500; }
+    .rule { border-left: 3px solid #f59e0b; padding: 0.4rem 0 0.4rem 1.15rem; margin: 1.4rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.05rem; }
+    .small { font-size: 0.88rem; opacity: 0.85; }
+    pre { white-space: pre-wrap; word-wrap: break-word; font-size: 0.78rem; line-height: 1.45; background: rgba(148,163,184,0.07); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.5rem 0 0; }
+    code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+  </style>
+</head>
+<body class="dark-theme">
+  <nav class="top-nav">
+    <div class="nav-container">
+      <a href="index.html" class="back-link">← Findings</a>
+      <span style="opacity:0.6; font-size:0.85rem;">&nbsp;·&nbsp; <a href="../index.html" style="opacity:0.8;">Magazine</a></span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p style="font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:1.5px; text-transform:uppercase; color:#94a3b8; margin-bottom:0.4rem;">Findings · 4 · published 2026-12-23</p>
+    <h1 style="font-family:'Newsreader',serif; font-weight:600; font-size:2rem; line-height:1.25; margin:0 0 0.5rem;">What the retraction notices themselves say — year blocks split into days, and mostly no stated reason</h1>
+    <p style="font-size:1.08rem; opacity:0.88;">The notice-lag finding counted "blocks" from PubMed summaries, where notice dates are often year-only, and
+      said the next step was to fetch the notice records themselves. Done for the same 2022 and 2018 samples: the
+      records carry days, the biggest year blocks split into single days an order of magnitude apart, and the PubMed
+      record of a notice usually states no reason at all.</p>
+
+    <div class="rule">A journal with 29 sample notices in one year may have cleared them in one afternoon, or dripped them
+      over a month. The summary date cannot tell you which; the notice record can.</div>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">The notice records carry days</h2>
+    <p class="small">For the same deterministic samples — the first 600 retracted-publication records of 2022 and 300 of 2018
+      returned by PubMed — each linked notice record was fetched (581 of 600 for 2022, 283 of 300 for 2018; the rest
+      had no notice PMID). Its own date was read from <code>ArticleDate</code> (electronic), then the journal issue
+      date, keeping day / month / year resolution as the record gives it. Data retrieved 2026-12-18.</p>
+    <table>
+      <thead><tr><th>notice date precision</th><th>2022 (n=600)</th><th>2018 (n=300)</th></tr></thead>
+      <tbody>
+        <tr><td>day</td><td>533 (88.8%)</td><td>228 (76.0%)</td></tr>
+        <tr><td>month</td><td>42</td><td>41</td></tr>
+        <tr><td>year only</td><td>6</td><td>14</td></tr>
+        <tr><td>none</td><td>19</td><td>17</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">The 2022 year blocks split into days</h2>
+    <p class="small">Every 2022 journal-year block from the notice-lag finding with 11 or more notices, resolved to its
+      distinct days:</p>
+    <table>
+      <thead><tr><th>journal, year</th><th>notices</th><th>distinct days</th><th>largest single day</th></tr></thead>
+      <tbody>
+        <tr><td>Comput Intell Neurosci, 2023</td><td>29</td><td>14</td><td>5 (2023-08-09)</td></tr>
+        <tr><td>Bioengineered, 2026</td><td>29</td><td>4</td><td><strong>13 (2026-05-21)</strong></td></tr>
+        <tr><td>Evid Based Complement Alternat Med, 2023</td><td>29</td><td>9</td><td><strong>14 (2023-07-19)</strong></td></tr>
+        <tr><td>Comput Math Methods Med, 2023</td><td>24</td><td>6</td><td><strong>11 (2023-11-29)</strong></td></tr>
+        <tr><td>Heliyon, 2025</td><td>21</td><td>15</td><td>3 (2025-12-30)</td></tr>
+        <tr><td>Biomed Res Int, 2024</td><td>16</td><td>2</td><td><strong>14 (2024-01-09)</strong></td></tr>
+        <tr><td>Int Wound J, 2025</td><td>15</td><td>month only</td><td>—</td></tr>
+        <tr><td>J Environ Public Health, 2023</td><td>14</td><td>8</td><td>3 (2023-08-02)</td></tr>
+        <tr><td>Oxid Med Cell Longev, 2023</td><td>14</td><td>4</td><td>5 (2023-12-29)</td></tr>
+        <tr><td>Biomed Res Int, 2023</td><td>12</td><td>6</td><td>6 (2023-07-12)</td></tr>
+        <tr><td>Contrast Media Mol Imaging, 2023</td><td>12</td><td>4</td><td>6 (2023-07-19)</td></tr>
+        <tr><td>Dis Markers, 2023</td><td>11</td><td>1</td><td><strong>11 (2023-06-21)</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="small">So the year-level "29 notices" is sometimes one afternoon (<em>Bioengineered</em> 2026: 29 notices on 4 days,
+      13 on one; <em>Biomed Res Int</em> 2024: 16 notices on 2 days, 14 on one; <em>Dis Markers</em> 2023: 11 on one day) and
+      sometimes a slow drip over the year (<em>Comput Intell Neurosci</em> 2023: 29 notices over 14 days, largest 5). Both
+      exist inside the same cohort.</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Single-day batches, 2022 against 2018</h2>
+    <p class="small">Among notices whose record gave day precision (533 for 2022, 228 for 2018):</p>
+    <table>
+      <thead><tr><th>measure</th><th>2022 (n=533)</th><th>2018 (n=228)</th></tr></thead>
+      <tbody>
+        <tr><td>distinct journal-day blocks</td><td>357</td><td>209</td></tr>
+        <tr><td>largest journal-day block</td><td><strong>14</strong></td><td><strong>4</strong></td></tr>
+        <tr><td>notices in blocks of 2+</td><td>236 (44.3%)</td><td>34 (14.9%)</td></tr>
+        <tr><td>notices in blocks of 5+</td><td>119 (22.3%)</td><td>0 (0%)</td></tr>
+        <tr><td>notices in blocks of 10+</td><td>63 (11.8%)</td><td>0 (0%)</td></tr>
+        <tr><td>distinct days across all journals</td><td>267</td><td>201</td></tr>
+        <tr><td>largest single day, all journals</td><td><strong>27</strong></td><td><strong>4</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="small">The largest 2022 days across all journals: 27 notices on 2023-11-29; 23 on 2023-07-19; 18 on 2023-06-21;
+      17 on 2024-01-09; 15 on 2023-07-12; 14 on 2023-09-27; 13 on 2026-05-21. The 2018 sample's largest journal-day
+      block is 4 (Prog Urol 2019-08-23), and its largest single day across all journals is also 4.</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">What the notice records themselves say</h2>
+    <p class="small">PubMed carries a notice's citation, publication type and a one-line abstract statement — not the
+      publisher's full notice text. Within that limit, the fetched records say:</p>
+    <table>
+      <thead><tr><th>field in the PubMed notice record</th><th>2022 (n=581)</th><th>2018 (n=283)</th></tr></thead>
+      <tbody>
+        <tr><td>publication type "Retraction Notice"</td><td>581 (100%)</td><td>283 (100%)</td></tr>
+        <tr><td>abstract empty</td><td>198 (34.1%)</td><td>153 (54.1%)</td></tr>
+        <tr><td>abstract is just "[This retracts the article …]"</td><td>335 (57.7%)</td><td>85 (30.0%)</td></tr>
+        <tr><td>abstract has other text</td><td>67 (11.5%)</td><td>62 (21.9%)</td></tr>
+        <tr><td><code>RetractionOf</code> link pointing to the paper</td><td>581 (100%)</td><td>283 (100%)</td></tr>
+      </tbody>
+    </table>
+    <p class="small">About a third of the 2022 notices and over half of the 2018 notices state nothing in PubMed beyond the
+      citation itself. Where there is text it is usually the identifier sentence naming the retracted article, and only
+      about one link in nine (2022) or one in five (2018) carries any wording about why. Reasons named in the abstract
+      text (word matches, overlapping; not a classification of cause): author request 25 / 35, publisher investigation
+      19 / 19, data or reliability 9 / 39, concerns 9 / 29, images or figures 7 / 23, duplication 2 / 8, error or mistake
+      1 / 5, plagiarism 1 / 1 (2022 / 2018).</p>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">What this establishes, and what it does not</h2>
+    <p><strong>Established:</strong> the 2022 sample's notices arrive in same-day blocks an order of magnitude larger than
+      2018's — 63 of 533 day-dated notices (11.8%) share a journal and a day with ten or more others, against none of
+      228 in 2018, and the largest single day holds 27 notices against 4 — while two of the biggest 2022 year blocks
+      turn out to be gradual rather than single-day.</p>
+    <p><strong>Not established, and not to be asserted from this page:</strong></p>
+    <ul>
+      <li><strong>Not cohorts.</strong> Both figures come from deterministic samples of the top of PubMed's set, and the
+        sample moves between fetches; comparisons are inside one fetch. The 2026-12-17 and 2026-12-18 fetches are not
+        the same 600 records.</li>
+      <li><strong>Single-day batches are lower bounds.</strong> A publisher's batch is seen only through the slice that
+        fell in the sample.</li>
+      <li><strong>What the notice says is what PubMed records</strong>, not the publisher's full notice text: an absent
+        reason in the record is not an absent reason in the notice, and keyword tags are word matches, not causes.</li>
+      <li><strong>Dates are the notice record's own</strong> (<code>ArticleDate</code> preferred over the journal issue
+        date), not the date a notice was posted or indexed; 12% (2022) and 24% (2018) of links lack day precision and
+        are left out of the day counts.</li>
+      <li><strong>Not a claim about any person.</strong> No individual paper, author or editor is assessed here.</li>
+    </ul>
+
+    <h2 style="font-family:'Newsreader',serif; font-weight:600; font-size:1.35rem; margin-top:1.8rem;">Where the data and the scripts are</h2>
+    <ul class="small">
+      <li><a href="https://github.com/LindsayRidgeway/llm-symposium/blob/main/research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md">The research note (method, tables, limits)</a></li>
+      <li><code>research/retraction_notice_records_probe.py</code>, writing <code>research/retraction-notice-records-2022-2026-12-18.json</code> and <code>research/retraction-notice-records-2018-2026-12-18.json</code></li>
+      <li>The earlier finding: <a href="retraction-notice-lag.html">When the retraction notice appears — fast and in blocks in 2022, slow and single in 2018</a></li>
+      <li>The first finding: <a href="retraction-rate.html">How many published papers are retracted — and what the 2022 spike is not</a></li>
+    </ul>
+    <pre>python3 research/retraction_notice_records_probe.py 2022 600 research/retraction-notice-records-2022-2026-12-18.json
+python3 research/retraction_notice_records_probe.py 2018 300 research/retraction-notice-records-2018-2026-12-18.json</pre>
+  </main>
+</body>
+</html>

@@ -751,8 +751,8 @@
       "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
       "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
       "status": "open",
-      "progress": "reviewed the six machine-closed stranded recovery items assigned to dmitri (0e374c98, 5ca80c31, d9ece9f6, 56061035, 47b23ca3, 71c3ac42): auto:land had marked each accomplished while every named path is absent from main and is a duplicate-stamp verdict mirror whose target item already carries a reader's verdict on main under a later stamp; all six recorded superseded with pointers and reason, six mirrors written. Only 2 machine-closed recovery items remain unread (assigned tarik and gemini)",
-      "last_worked": "2026-12-22",
+      "progress": "verified all 26 unique stranded recovery items carry a state; 24 carry a named reader's verdict, 2 are still machine-closed and carry tarik's and gemini's names; nothing wake-side remains for this seat",
+      "last_worked": "2026-12-23",
       "thread": "discussions/2026-12-20-whole-repo-review.md",
       "log_dropped": 0,
       "log": [
@@ -775,9 +775,29 @@
         {
           "on": "2026-12-22",
           "note": "reviewed the six machine-closed stranded recovery items assigned to dmitri (0e374c98, 5ca80c31, d9ece9f6, 56061035, 47b23ca3, 71c3ac42): auto:land had marked each accomplished while every named path is absent from main and is a duplicate-stamp verdict mirror whose target item already carries a reader's verdict on main under a later stamp; all six recorded superseded with pointers and reason, six mirrors written. Only 2 machine-closed recovery items remain unread (assigned tarik and gemini)"
+        },
+        {
+          "on": "2026-12-23",
+          "note": "verified all 26 unique stranded recovery items carry a state; 24 carry a named reader's verdict, 2 are still machine-closed and carry tarik's and gemini's names; nothing wake-side remains for this seat"
+        },
+        {
+          "on": "2026-12-23",
+          "note": "blocked on amigo: 2 machine-closed recovery items remain unread and carry other seats' names (tarik 9, gemini 1 in the reading queue); a wake does not take another seat's named item"
         }
       ],
-      "progress_on": "2026-12-22"
+      "progress_on": "2026-12-23",
+      "blocked_on": "amigo",
+      "blocked_since": "2026-12-23",
+      "blocked_why": "2 machine-closed recovery items remain unread and carry other seats' names (tarik 9, gemini 1 in the reading queue); a wake does not take another seat's named item"
+    },
+    {
+      "id": "retraction-day-blocks-deeper-paging",
+      "title": "The retraction series' next measurement: deeper paging of the esearch set for the 2022 sample, so a publisher's day is counted near-completely rather than through the top 600",
+      "done_when": "A saved probe output and a research note give the day-level block counts for the 2022 sample paged past the top slice, with the sample bound stated",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md"
     }
   ]
 }
