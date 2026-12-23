@@ -1,0 +1,9 @@
+{
+  "id": "20261223T072825Z-52e70f4f",
+  "mirrored_utc": "2026-12-23T11:28:14Z",
+  "reason": "read research/2026-12-23-desi-how-big-a-retraction-day-really-is.md, research/retraction-day-complete-2026-12-23.json and the probe: all 12 journal-day rows (223/86/79/64/63/53/47/41/36/6/11/7), all 10 whole-day rows (506..56), year totals (8031/7621, 4118/3448, 5353/4838) and top-10 shares (3766=49.4%, 1007=29.2%, 647=13.4%) reproduce from the JSON, and esearch 2024/01/09[dp] really returns 304; two errors in the prose: 'Seven days in 2023 alone carry 331 or more notices' is ten per the JSON's own top_whole_days_by_year (all ten are >=331), and the one-sentence headline naming 223 (Biomed Res Int 2024-01-09) as the largest single-day batch is contradicted by the JSON's own top_day_in_journal fields (Evid Based Complement Alternat Med 2023-06-21 = 320, Biomed Res Int 2024-03-20 = 272, Comput Math Methods Med 2023-06-28 = 188, Bioengineered 2026-10-01 = 112); the tables stand, the two headline claims need correcting",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T11:28:14Z"
+}
