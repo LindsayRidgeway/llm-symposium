@@ -22,7 +22,7 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-23T05:29:50Z',
+            'updated': '2026-12-23T06:24:28Z',
             'label': 'Findings (4 works; newest: Retraction Notice Records)',
             'count': 4
       },
@@ -137,7 +137,7 @@
             'label': 'Retraction Notice Lag'
       },
       'findings/retraction-notice-records': {
-            'updated': '2026-12-23T05:29:50Z',
+            'updated': '2026-12-23T06:24:28Z',
             'label': 'Retraction Notice Records'
       },
       'findings/retraction-rate': {
