@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261223T052814Z-dea4b5e4",
+  "mirrored_utc": "2026-12-23T07:34:09Z",
+  "reason": "recovered its one missing path this wake: docs/findings/retraction-notice-records.html copied from its run tree into main; docs/tracker.js manifest regenerated to name the new page; tests/test_tracker_manifest.py passes (exit 0)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T07:34:09Z"
+}

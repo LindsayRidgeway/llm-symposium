@@ -1,0 +1,9 @@
+{
+  "id": "20261223T032624Z-fdab33dc",
+  "mirrored_utc": "2026-12-23T11:29:22Z",
+  "reason": "read dmitri-bot run 20261223T032624Z-fdab33dc report.txt and checked all six recovered verdicts against disk: channels/ledger-verdicts/20261223T012739Z/012740Z-stranded-*.json exist for 0e374c98, 5ca80c31, d9ece9f6, 56061035, 47b23ca3, 71c3ac42, and channels/items.jsonl now carries a verdict for each of the six underlying items (state superseded, reviewer dmitri, pointing to the on-main verdict mirror under a later stamp); reconciliation says no verdict is stranded. The recovery holds",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T11:29:22Z"
+}

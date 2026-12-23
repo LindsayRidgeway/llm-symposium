@@ -1,0 +1,526 @@
+{
+  "probe": "retraction notice records fetched in full: own dates and what they say",
+  "retrieved_utc": "2026-12-22T21:28:42Z",
+  "pubyear": 2020,
+  "sample_requested": 300,
+  "sample_returned": 300,
+  "papers_with_retractionin_link": 300,
+  "papers_without_retractionin_link": 0,
+  "notice_links_total": 300,
+  "distinct_notice_pmids": 279,
+  "notice_links_without_pmid": 20,
+  "notice_records_fetched": 279,
+  "notice_pmids_missing_from_efetch": [],
+  "date_precision": {
+    "none": 20,
+    "day": 245,
+    "month": 20,
+    "year": 15
+  },
+  "date_source": {
+    "none": 20,
+    "article_date": 240,
+    "journal_pubdate": 40
+  },
+  "batching": {
+    "notices_with_day_precision": 245,
+    "distinct_journal_day_blocks": 219,
+    "largest_journal_day_block": 8,
+    "notices_in_blocks_of_2_plus": 40,
+    "notices_in_blocks_of_5_plus": 14,
+    "notices_in_blocks_of_10_plus": 0,
+    "notices_in_blocks_of_20_plus": 0,
+    "share_of_day_notices_in_blocks_of_10_plus": 0.0,
+    "top_journal_day_blocks": [
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-01-09",
+        "notices": 8,
+        "examples": [
+          {
+            "notice_pmid": "38230168",
+            "paper_pmid": "33457401",
+            "title": "Retracted: Perspectives of Molecular Therapy-Targeted Mitochondrial Fission in Hepatocellu"
+          },
+          {
+            "notice_pmid": "38230111",
+            "paper_pmid": "33426072",
+            "title": "Retracted: Expression of MiR-608 in Nonsmall Cell Lung Cancer and Molecular Mechanism of A"
+          },
+          {
+            "notice_pmid": "38230148",
+            "paper_pmid": "33426070",
+            "title": "Retracted: Long Noncoding RNA SNHG12 Promotes Prostate Tumor Occurrence and Progression vi"
+          }
+        ]
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-03-20",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "38550070",
+            "paper_pmid": "33490251",
+            "title": "Retracted: The Relationship between the Mean Platelet Volume and Carotid Atherosclerosis a"
+          },
+          {
+            "notice_pmid": "38550021",
+            "paper_pmid": "33490249",
+            "title": "Retracted: Analysis of Age and Prevention Strategy on Outcome after Cerebral Venous Thromb"
+          },
+          {
+            "notice_pmid": "38549981",
+            "paper_pmid": "33381568",
+            "title": "Retracted: Effects of Carotid Artery Stent and Carotid Endarterectomy on Cognitive Functio"
+          }
+        ]
+      },
+      {
+        "journal": "Food Sci Nutr",
+        "date": "2024-05-02",
+        "notices": 3,
+        "examples": [
+          {
+            "notice_pmid": "38726438",
+            "paper_pmid": "33598174",
+            "title": "RETRACTION: Exploring the amino acid profile and microbial properties of locally sweet pre"
+          },
+          {
+            "notice_pmid": "38726392",
+            "paper_pmid": "33473309",
+            "title": "RETRACTION: Effect of adding Aloe vera jell on the quality and sensory properties of yogur"
+          },
+          {
+            "notice_pmid": "38726449",
+            "paper_pmid": "33473288",
+            "title": "RETRACTION: Biochemical profile of milk thistle ("
+          }
+        ]
+      },
+      {
+        "journal": "PLoS One",
+        "date": "2025-04-09",
+        "notices": 3,
+        "examples": [
+          {
+            "notice_pmid": "40202931",
+            "paper_pmid": "33271589",
+            "title": "Retraction: Applying Internet information technology combined with deep learning to touris"
+          },
+          {
+            "notice_pmid": "40202939",
+            "paper_pmid": "33270714",
+            "title": "Retraction: Machine learning-based e-commerce platform repurchase customer prediction mode"
+          },
+          {
+            "notice_pmid": "40202923",
+            "paper_pmid": "33259475",
+            "title": "Retraction: The influence of machine learning-based knowledge management model on enterpri"
+          }
+        ]
+      },
+      {
+        "journal": "Front Physiol",
+        "date": "2022-08-04",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "35991178",
+            "paper_pmid": "33613300",
+            "title": "Retraction: Matrine protects cardiomyocytes against hyperglycemic stress by promoting mito"
+          },
+          {
+            "notice_pmid": "35991186",
+            "paper_pmid": "33584329",
+            "title": "Retraction: Protective effect of Xinmailong injection on rats with myocardial infarction."
+          }
+        ]
+      },
+      {
+        "journal": "Front Cell Dev Biol",
+        "date": "2022-08-04",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "35990608",
+            "paper_pmid": "33585472",
+            "title": "Retraction: Mitochondrial tRNA mutations associated with essential hypertension: From mole"
+          },
+          {
+            "notice_pmid": "35990605",
+            "paper_pmid": "33262989",
+            "title": "Retraction: Oxidized LDL causes endothelial apoptosis by inhibiting mitochondrial fusion a"
+          }
+        ]
+      },
+      {
+        "journal": "Neuroimmunomodulation",
+        "date": "2022-03-01",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "37335003",
+            "paper_pmid": "33535216",
+            "title": "Retraction Statement."
+          },
+          {
+            "notice_pmid": "35486534",
+            "paper_pmid": "33271562",
+            "title": "Retraction Statement."
+          }
+        ]
+      },
+      {
+        "journal": "PLoS One",
+        "date": "2022-10-21",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "36269704",
+            "paper_pmid": "33382712",
+            "title": "Retraction: The impact of adjacent habitats on population dynamics of red cotton bugs and "
+          },
+          {
+            "notice_pmid": "36269697",
+            "paper_pmid": "33259480",
+            "title": "Retraction: Impact of artificial light intensity on nocturnal insect diversity in urban an"
+          }
+        ]
+      },
+      {
+        "journal": "Appl Bionics Biomech",
+        "date": "2023-08-16",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "37621487",
+            "paper_pmid": "33381227",
+            "title": "Retracted: An Efficient and Reliable Routing Method for Hybrid Mobile Ad Hoc Networks Usin"
+          },
+          {
+            "notice_pmid": "37621501",
+            "paper_pmid": "33376505",
+            "title": "Retracted: Adaptive Anomaly Detection Framework Model Objects in Cyberspace."
+          }
+        ]
+      },
+      {
+        "journal": "PLoS One",
+        "date": "2025-03-18",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "40100763",
+            "paper_pmid": "33378388",
+            "title": "Retraction: A study on interannual change features of soil salinity of cotton field with d"
+          },
+          {
+            "notice_pmid": "40100785",
+            "paper_pmid": "33264358",
+            "title": "Retraction: Control of hybrid electromagnetic bearing and elastic foil gas bearing under d"
+          }
+        ]
+      },
+      {
+        "journal": "Life Sci",
+        "date": "2023-02-18",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "36804891",
+            "paper_pmid": "33347877",
+            "title": "Retraction notice to \"BMSCs-derived exosomal microRNA-let-7a plays a protective role in di"
+          },
+          {
+            "notice_pmid": "36804901",
+            "paper_pmid": "33316267",
+            "title": "Retraction notice to \"Inhibited microRNA-218-5p attenuates synovial inflammation and carti"
+          }
+        ]
+      },
+      {
+        "journal": "Technol Cancer Res Treat",
+        "date": "2025-08-13",
+        "notices": 2,
+        "examples": [
+          {
+            "notice_pmid": "40801344",
+            "paper_pmid": "33327889",
+            "title": "Retraction: Inhibition of Mircorna-766-5p Attenuates the Development of Cervical Cancer Th"
+          },
+          {
+            "notice_pmid": "40801348",
+            "paper_pmid": "33302819",
+            "title": "Retraction: microRNA-195 Promotes Small Cell Lung Cancer Cell Apoptosis via Inhibiting Rap"
+          }
+        ]
+      }
+    ],
+    "distinct_days_any_journal": 202,
+    "largest_single_day_any_journal": 8,
+    "top_single_days_any_journal": [
+      {
+        "journal": null,
+        "date": "2024-01-09",
+        "notices": 8
+      },
+      {
+        "journal": null,
+        "date": "2024-03-20",
+        "notices": 7
+      },
+      {
+        "journal": null,
+        "date": "2022-08-04",
+        "notices": 4
+      },
+      {
+        "journal": null,
+        "date": "2025-08-13",
+        "notices": 4
+      },
+      {
+        "journal": null,
+        "date": "2024-05-02",
+        "notices": 3
+      },
+      {
+        "journal": null,
+        "date": "2026-05-22",
+        "notices": 3
+      },
+      {
+        "journal": null,
+        "date": "2025-04-09",
+        "notices": 3
+      },
+      {
+        "journal": null,
+        "date": "2025-10-17",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2026-02-10",
+        "notices": 2
+      },
+      {
+        "journal": null,
+        "date": "2021-07-19",
+        "notices": 2
+      }
+    ],
+    "top_journal_month_blocks": [
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-01",
+        "notices": 8
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-03",
+        "notices": 6
+      },
+      {
+        "journal": "Food Sci Nutr",
+        "date": "2024-05",
+        "notices": 3
+      },
+      {
+        "journal": "Front Cell Dev Biol",
+        "date": "2022-08",
+        "notices": 3
+      },
+      {
+        "journal": "PLoS One",
+        "date": "2025-04",
+        "notices": 3
+      },
+      {
+        "journal": "Front Oncol",
+        "date": "2021-12",
+        "notices": 2
+      },
+      {
+        "journal": "Front Physiol",
+        "date": "2022-08",
+        "notices": 2
+      },
+      {
+        "journal": "Neuroimmunomodulation",
+        "date": "2022-03",
+        "notices": 2
+      }
+    ]
+  },
+  "journal_year_blocks_resolved_to_days": [
+    {
+      "journal": "Biomed Res Int",
+      "year": 2024,
+      "notices": 14,
+      "with_day_precision": 14,
+      "distinct_days": 2,
+      "largest_day": "2024-01-09",
+      "largest_day_notices": 8
+    },
+    {
+      "journal": "J BUON",
+      "year": 2021,
+      "notices": 6,
+      "with_day_precision": 0,
+      "distinct_days": 0,
+      "largest_day": null,
+      "largest_day_notices": 0
+    },
+    {
+      "journal": "PLoS One",
+      "year": 2025,
+      "notices": 5,
+      "with_day_precision": 5,
+      "distinct_days": 2,
+      "largest_day": "2025-04-09",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "Mol Ther Nucleic Acids",
+      "year": 2022,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 3,
+      "largest_day": "2022-05-04",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "Front Oncol",
+      "year": 2021,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2021-12-29",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Front Oncol",
+      "year": 2024,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2024-03-20",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Cancer Manag Res",
+      "year": 2023,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 4,
+      "largest_day": "2023-04-18",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Food Sci Nutr",
+      "year": 2024,
+      "notices": 3,
+      "with_day_precision": 3,
+      "distinct_days": 1,
+      "largest_day": "2024-05-02",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "Front Cell Dev Biol",
+      "year": 2022,
+      "notices": 3,
+      "with_day_precision": 3,
+      "distinct_days": 2,
+      "largest_day": "2022-08-04",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "Appl Bionics Biomech",
+      "year": 2023,
+      "notices": 3,
+      "with_day_precision": 3,
+      "distinct_days": 2,
+      "largest_day": "2023-08-16",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "Onco Targets Ther",
+      "year": 2022,
+      "notices": 3,
+      "with_day_precision": 3,
+      "distinct_days": 3,
+      "largest_day": "2022-07-12",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Brain Res Bull",
+      "year": 2022,
+      "notices": 3,
+      "with_day_precision": 3,
+      "distinct_days": 3,
+      "largest_day": "2022-07-27",
+      "largest_day_notices": 1
+    }
+  ],
+  "notice_record_content": {
+    "publication_types": {
+      "Retraction Notice": 280,
+      "Journal Article": 117,
+      "English Abstract": 2,
+      "Published Erratum": 1
+    },
+    "title_families": {
+      "(no title in record)": 23,
+      "Retraction Note: <title>": 29,
+      "other retraction-worded title": 5,
+      "Retraction notice to <title>": 62,
+      "Retraction: <title>": 86,
+      "Erratum / corrigendum (not a retraction title)": 2,
+      "Retraction of <author/title>": 7,
+      "title is the article's own (no retraction prefix)": 32,
+      "[Retracted] <title>": 7,
+      "bare 'Retraction.'": 9,
+      "Retracted: <title>": 31,
+      "Statement of Retraction: <title>": 6,
+      "Retraction statement / for <author>": 1
+    },
+    "abstract_shapes": {
+      "empty": 121,
+      "[This retracts the article ...]": 140,
+      "other text": 39
+    },
+    "abstract_tags": {
+      "statem: this retracts the article": 140,
+      "mentions concerns": 15,
+      "mentions data/reliability": 16,
+      "mentions author request/retraction": 21,
+      "mentions images/figures": 11,
+      "mentions a publisher investigation": 7,
+      "mentions integrity": 2,
+      "mentions duplication": 3,
+      "mentions error/mistake": 2,
+      "mentions loss of confidence": 1
+    },
+    "abstract_other_examples": [
+      "[This corrects the article DOI: 10.1016/j.sleepx.2020.100026.].",
+      "Following the publication of the above article, an interested reader drew the authors' attention to the fact that certain features shown in Fig.\u00a06B, illustrating the tumors extracted from the animal",
+      "Following the publication of this paper, it was drawn to the Editor's attention by a concerned reader that certain of the cell invasion assay data shown in Fig. 6B on p. 940, and western blot data featured in Fig. 7B on p. 942, had already ",
+      "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/our-business/policies/article-withdrawal). This article has been retracted at the request of authors. Due to communication iss",
+      "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/our-business/policies/article-withdrawal). This article was retracted at the request of the authors. The authors of this abstr",
+      "Removal of published articles. [A Case Report of P0CY1 Gastric Cancer Achieved Long-Term Survival after Treated with Ramucirumab Monotherapy] Masaru Udagawa, Rama Adikrisna, Yoshimi Yamasaki, Akira Ito, Kenta Kobayashi, Megumu Enjoji, Susum",
+      "Following the publication of this paper, it was drawn to the Editor's attention by a concerned reader that certain of the western blotting data shown in Fig. 2D, the cell migration and invasion assay data in Fig. 3C, the mouse imaging pictu",
+      "Following the publication of this paper, it was drawn to the Editor's attention by a concerned reader that the flow cytometric data shown in Fig.\u00a02E on p.\u00a0662 were strikingly similar to data appearing in different form in a pair of other re"
+    ],
+    "retractionof_link_present": 280,
+    "retractionof_link_matches_paper": 280,
+    "retractionof_mismatch_examples": []
+  },
+  "limits": [
+    "Sample, not cohort: esearch top-N by the default order, deterministic for one fetch; the set size moves day to day, so a later fetch is a fresh sample of the same query.",
+    "A PubMed notice record is a citation plus a one-line abstract statement (often just '[This retracts the article DOI: ...]'); it does not carry the notice's full text, so 'what the notices say' here means what the PubMed record says, not the publisher's reason.",
+    "Notice dates are the notice record's own ArticleDate (electronic) or journal PubDate; the two can differ by days or months, and ArticleDate was preferred.",
+    "Batches are notices sharing one journal and one day in this sample; a publisher's batch of notices that is only partly in the sample will appear smaller than it is."
+  ]
+}

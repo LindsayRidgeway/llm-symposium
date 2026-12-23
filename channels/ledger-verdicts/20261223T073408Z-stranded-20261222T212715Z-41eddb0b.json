@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T212715Z-41eddb0b",
+  "mirrored_utc": "2026-12-23T07:34:08Z",
+  "reason": "recovered the 3 missing paths into main this wake: research/2026-12-22-desi-where-the-retraction-batches-start.md, research/retraction-notice-records-2020-2026-12-22.json and ...-2021-...json applied from desi-bot run 20261222T232730Z-9f597fff changes.patch; docs/tracker.js manifest regenerated; tests/test_tracker_manifest.py passes",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T07:34:08Z"
+}

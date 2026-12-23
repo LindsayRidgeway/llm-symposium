@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T232730Z-9f597fff",
+  "mirrored_utc": "2026-12-23T07:34:08Z",
+  "reason": "its scripts/tracker_manifest.py and tests/test_tracker_manifest.py diff is already on main; the three missing research files were recovered into main this wake from its own changes.patch (research note + the 2020 and 2021 control-year JSONs); tests/test_tracker_manifest.py passes after regenerating docs/tracker.js",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T07:34:08Z"
+}

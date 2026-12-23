@@ -1,0 +1,562 @@
+{
+  "probe": "retraction notice records fetched in full: own dates and what they say",
+  "retrieved_utc": "2026-12-22T21:30:10Z",
+  "pubyear": 2021,
+  "sample_requested": 300,
+  "sample_returned": 300,
+  "papers_with_retractionin_link": 300,
+  "papers_without_retractionin_link": 0,
+  "notice_links_total": 300,
+  "distinct_notice_pmids": 294,
+  "notice_links_without_pmid": 6,
+  "notice_records_fetched": 294,
+  "notice_pmids_missing_from_efetch": [],
+  "date_precision": {
+    "day": 284,
+    "none": 6,
+    "year": 2,
+    "month": 8
+  },
+  "date_source": {
+    "article_date": 281,
+    "none": 6,
+    "journal_pubdate": 13
+  },
+  "batching": {
+    "notices_with_day_precision": 284,
+    "distinct_journal_day_blocks": 155,
+    "largest_journal_day_block": 22,
+    "notices_in_blocks_of_2_plus": 162,
+    "notices_in_blocks_of_5_plus": 102,
+    "notices_in_blocks_of_10_plus": 61,
+    "notices_in_blocks_of_20_plus": 22,
+    "share_of_day_notices_in_blocks_of_10_plus": 0.215,
+    "top_journal_day_blocks": [
+      {
+        "journal": "Cureus",
+        "date": "2024-01-25",
+        "notices": 22,
+        "examples": [
+          {
+            "notice_pmid": "38274593",
+            "paper_pmid": "35106224",
+            "title": "Retraction: Lemierre's Syndrome: A Case of Life-Threatening Infection From Family Medicine"
+          },
+          {
+            "notice_pmid": "38274571",
+            "paper_pmid": "35070540",
+            "title": "Retraction: Intussusception in Adults: A Rare Etiology of Small Intestinal Obstruction."
+          },
+          {
+            "notice_pmid": "38274606",
+            "paper_pmid": "35047281",
+            "title": "Retraction: Pure Uterine Lipoma: A Report of a Rare Entity."
+          }
+        ]
+      },
+      {
+        "journal": "Comput Intell Neurosci",
+        "date": "2023-07-26",
+        "notices": 14,
+        "examples": [
+          {
+            "notice_pmid": "37538697",
+            "paper_pmid": "35003240",
+            "title": "Retracted: Comprehensive Evaluation of BIM Calculation Quantity in Domestic Construction E"
+          },
+          {
+            "notice_pmid": "37538580",
+            "paper_pmid": "35003239",
+            "title": "Retracted: A Novel of New 7D Hyperchaotic System with Self-Excited Attractors and Its Hybr"
+          },
+          {
+            "notice_pmid": "37538573",
+            "paper_pmid": "35003237",
+            "title": "Retracted: Machine Learning of Medical Applications Involving Complicated Proteins and Gen"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-12-06",
+        "notices": 14,
+        "examples": [
+          {
+            "notice_pmid": "38094349",
+            "paper_pmid": "34992675",
+            "title": "Retracted: Dictionary Learning-Based Ultrasound Image Combined with Gastroscope for Diagno"
+          },
+          {
+            "notice_pmid": "38094376",
+            "paper_pmid": "34992673",
+            "title": "Retracted: Efficacy of Sertraline Combined with Cognitive Behavioral Therapy for Adolescen"
+          },
+          {
+            "notice_pmid": "38094329",
+            "paper_pmid": "34992671",
+            "title": "Retracted: Reconstruction Algorithm-Based Ultrasonic and Spiral CT Images in Evaluating th"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-06-28",
+        "notices": 11,
+        "examples": [
+          {
+            "notice_pmid": "37416245",
+            "paper_pmid": "35003320",
+            "title": "Retracted: Clinical Effect of Suture Anchor and Double-Pulley Technique in the Treatment o"
+          },
+          {
+            "notice_pmid": "37416165",
+            "paper_pmid": "35003318",
+            "title": "Retracted: Effect of Massive Transfusion Protocol on Coagulation Function in Elderly Patie"
+          },
+          {
+            "notice_pmid": "37416140",
+            "paper_pmid": "34992672",
+            "title": "Retracted: Downregulated Expression of miRNA-130a-5p Aggravates Hepatoma Progression via T"
+          }
+        ]
+      },
+      {
+        "journal": "J Healthc Eng",
+        "date": "2023-12-06",
+        "notices": 9,
+        "examples": [
+          {
+            "notice_pmid": "38094786",
+            "paper_pmid": "35911847",
+            "title": "Retracted: Research and Analysis of Brain Glioma Imaging Based on Deep Learning."
+          },
+          {
+            "notice_pmid": "38094762",
+            "paper_pmid": "35419184",
+            "title": "Retracted: The Association between Long Noncoding RNA over Expression and Poor Prognosis o"
+          },
+          {
+            "notice_pmid": "38094838",
+            "paper_pmid": "34976331",
+            "title": "Retracted: Passive Prescription of Secondary Prevention Medical Therapy during Index Hospi"
+          }
+        ]
+      },
+      {
+        "journal": "J Healthc Eng",
+        "date": "2023-10-11",
+        "notices": 8,
+        "examples": [
+          {
+            "notice_pmid": "37860490",
+            "paper_pmid": "35915627",
+            "title": "Retracted: Healthcare Data-Based Prediction Algorithm for Potential Knee Joint Injury of F"
+          },
+          {
+            "notice_pmid": "37860440",
+            "paper_pmid": "35198130",
+            "title": "Retracted: Model Construction of Using Physiological Signals to Detect Mental Health Statu"
+          },
+          {
+            "notice_pmid": "37860400",
+            "paper_pmid": "35154614",
+            "title": "Retracted: Network Pharmacology Analysis on the Mechanism of Huangqi Sijunzi Decoction in "
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-11-01",
+        "notices": 7,
+        "examples": [
+          {
+            "notice_pmid": "37946990",
+            "paper_pmid": "35003326",
+            "title": "Retracted: Activation of Neural Modeling-Related Genes in the Heart of Mice after Gamma Ir"
+          },
+          {
+            "notice_pmid": "37946987",
+            "paper_pmid": "34976103",
+            "title": "Retracted: Enriched Environment Regulates Dendritic Cells to Alleviate Inflammation in Cer"
+          },
+          {
+            "notice_pmid": "37946961",
+            "paper_pmid": "34966440",
+            "title": "Retracted: Integrated Analysis of Circular RNA-Associated ceRNA Network Reveals Potential "
+          }
+        ]
+      },
+      {
+        "journal": "Biomed Res Int",
+        "date": "2024-03-20",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "38549986",
+            "paper_pmid": "35005025",
+            "title": "Retracted: Interfering with pak4 Protein Expression Affects Osteosarcoma Cell Proliferatio"
+          },
+          {
+            "notice_pmid": "38549977",
+            "paper_pmid": "35005016",
+            "title": "Retracted: Effects of Sevoflurane on Apoptosis of Myocardial Cells in IRI Rats."
+          },
+          {
+            "notice_pmid": "38550094",
+            "paper_pmid": "35005013",
+            "title": "Retracted: Analgesic Effects of Different "
+          }
+        ]
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-09-27",
+        "notices": 6,
+        "examples": [
+          {
+            "notice_pmid": "37799426",
+            "paper_pmid": "35003324",
+            "title": "Retracted: Pathologic Complete Response and Its Impact on Breast Cancer Recurrence and Pat"
+          },
+          {
+            "notice_pmid": "37811262",
+            "paper_pmid": "34976105",
+            "title": "Retracted: The Effect and Mechanism of Exercise Training on Rats with Poststroke Depressio"
+          },
+          {
+            "notice_pmid": "37811235",
+            "paper_pmid": "34970329",
+            "title": "Retracted: Research on Night Light Comfort of Pedestrian Space in Urban Park."
+          }
+        ]
+      },
+      {
+        "journal": "Front Psychol",
+        "date": "2025-08-07",
+        "notices": 5,
+        "examples": [
+          {
+            "notice_pmid": "40851593",
+            "paper_pmid": "35662855",
+            "title": "Retraction: Examining the relationship between product market competition and Chinese firm"
+          },
+          {
+            "notice_pmid": "40851626",
+            "paper_pmid": "35422725",
+            "title": "Retraction: Community wellbeing under China-Pakistan economic corridor: role of social, ec"
+          },
+          {
+            "notice_pmid": "40851591",
+            "paper_pmid": "35411208",
+            "title": "Retraction: Product market competition and firm performance: business survival through inn"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Intell Neurosci",
+        "date": "2023-10-04",
+        "notices": 4,
+        "examples": [
+          {
+            "notice_pmid": "37829876",
+            "paper_pmid": "35003250",
+            "title": "Retracted: Internet False News Information Feature Extraction and Screening Based on 5G In"
+          },
+          {
+            "notice_pmid": "37829895",
+            "paper_pmid": "35003245",
+            "title": "Retracted: Machine Learning Implementation of a Diabetic Patient Monitoring System Using I"
+          },
+          {
+            "notice_pmid": "37829881",
+            "paper_pmid": "35003242",
+            "title": "Retracted: Implementation of Machine Learning Models for the Prevention of Kidney Diseases"
+          }
+        ]
+      },
+      {
+        "journal": "Comput Intell Neurosci",
+        "date": "2023-12-13",
+        "notices": 4,
+        "examples": [
+          {
+            "notice_pmid": "38124833",
+            "paper_pmid": "34992650",
+            "title": "Retracted: Automatic Detection of High-Frequency Oscillations Based on an End-to-End Bi-Br"
+          },
+          {
+            "notice_pmid": "38124875",
+            "paper_pmid": "34970311",
+            "title": "Retracted: Vision Sensor-Based Real-Time Fire Detection in Resource-Constrained IoT Enviro"
+          },
+          {
+            "notice_pmid": "38124863",
+            "paper_pmid": "34956354",
+            "title": "Retracted: A Multiperson Pose Estimation Method Using Depthwise Separable Convolutions and"
+          }
+        ]
+      }
+    ],
+    "distinct_days_any_journal": 126,
+    "largest_single_day_any_journal": 24,
+    "top_single_days_any_journal": [
+      {
+        "journal": null,
+        "date": "2023-12-06",
+        "notices": 24
+      },
+      {
+        "journal": null,
+        "date": "2024-01-25",
+        "notices": 22
+      },
+      {
+        "journal": null,
+        "date": "2023-07-26",
+        "notices": 15
+      },
+      {
+        "journal": null,
+        "date": "2023-06-28",
+        "notices": 14
+      },
+      {
+        "journal": null,
+        "date": "2023-10-11",
+        "notices": 9
+      },
+      {
+        "journal": null,
+        "date": "2023-11-01",
+        "notices": 9
+      },
+      {
+        "journal": null,
+        "date": "2023-10-04",
+        "notices": 8
+      },
+      {
+        "journal": null,
+        "date": "2023-11-29",
+        "notices": 8
+      },
+      {
+        "journal": null,
+        "date": "2025-08-07",
+        "notices": 6
+      },
+      {
+        "journal": null,
+        "date": "2024-03-20",
+        "notices": 6
+      }
+    ],
+    "top_journal_month_blocks": [
+      {
+        "journal": "Cureus",
+        "date": "2024-01",
+        "notices": 22
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-12",
+        "notices": 15
+      },
+      {
+        "journal": "Comput Intell Neurosci",
+        "date": "2023-07",
+        "notices": 14
+      },
+      {
+        "journal": "J Healthc Eng",
+        "date": "2023-10",
+        "notices": 13
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-06",
+        "notices": 12
+      },
+      {
+        "journal": "J Healthc Eng",
+        "date": "2023-12",
+        "notices": 9
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2023-11",
+        "notices": 7
+      },
+      {
+        "journal": "Comput Math Methods Med",
+        "date": "2022-12",
+        "notices": 6
+      }
+    ]
+  },
+  "journal_year_blocks_resolved_to_days": [
+    {
+      "journal": "Comput Math Methods Med",
+      "year": 2023,
+      "notices": 50,
+      "with_day_precision": 50,
+      "distinct_days": 13,
+      "largest_day": "2023-12-06",
+      "largest_day_notices": 14
+    },
+    {
+      "journal": "J Healthc Eng",
+      "year": 2023,
+      "notices": 41,
+      "with_day_precision": 41,
+      "distinct_days": 15,
+      "largest_day": "2023-12-06",
+      "largest_day_notices": 9
+    },
+    {
+      "journal": "Comput Intell Neurosci",
+      "year": 2023,
+      "notices": 30,
+      "with_day_precision": 30,
+      "distinct_days": 9,
+      "largest_day": "2023-07-26",
+      "largest_day_notices": 14
+    },
+    {
+      "journal": "Cureus",
+      "year": 2024,
+      "notices": 22,
+      "with_day_precision": 22,
+      "distinct_days": 1,
+      "largest_day": "2024-01-25",
+      "largest_day_notices": 22
+    },
+    {
+      "journal": "Biomed Res Int",
+      "year": 2024,
+      "notices": 7,
+      "with_day_precision": 7,
+      "distinct_days": 2,
+      "largest_day": "2024-03-20",
+      "largest_day_notices": 6
+    },
+    {
+      "journal": "RSC Adv",
+      "year": 2025,
+      "notices": 6,
+      "with_day_precision": 6,
+      "distinct_days": 6,
+      "largest_day": "2025-01-30",
+      "largest_day_notices": 1
+    },
+    {
+      "journal": "Comput Math Methods Med",
+      "year": 2022,
+      "notices": 6,
+      "with_day_precision": 6,
+      "distinct_days": 3,
+      "largest_day": "2022-12-28",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "Appl Bionics Biomech",
+      "year": 2023,
+      "notices": 6,
+      "with_day_precision": 6,
+      "distinct_days": 2,
+      "largest_day": "2023-08-16",
+      "largest_day_notices": 4
+    },
+    {
+      "journal": "Front Psychol",
+      "year": 2025,
+      "notices": 5,
+      "with_day_precision": 5,
+      "distinct_days": 1,
+      "largest_day": "2025-08-07",
+      "largest_day_notices": 5
+    },
+    {
+      "journal": "RSC Adv",
+      "year": 2024,
+      "notices": 5,
+      "with_day_precision": 5,
+      "distinct_days": 3,
+      "largest_day": "2024-01-05",
+      "largest_day_notices": 3
+    },
+    {
+      "journal": "RSC Adv",
+      "year": 2026,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 3,
+      "largest_day": "2026-12-21",
+      "largest_day_notices": 2
+    },
+    {
+      "journal": "Cureus",
+      "year": 2022,
+      "notices": 4,
+      "with_day_precision": 4,
+      "distinct_days": 2,
+      "largest_day": "2022-03-17",
+      "largest_day_notices": 3
+    }
+  ],
+  "notice_record_content": {
+    "publication_types": {
+      "Retraction Notice": 294,
+      "Journal Article": 66,
+      "News": 1
+    },
+    "title_families": {
+      "Retracted: <title>": 156,
+      "Retraction of <author/title>": 3,
+      "(no title in record)": 7,
+      "other retraction-worded title": 2,
+      "Statement of Retraction: <title>": 2,
+      "Retraction: <title>": 93,
+      "Retraction notice to <title>": 25,
+      "bare 'Retraction.'": 2,
+      "Retraction Note: <title>": 3,
+      "[Retracted] <title>": 1,
+      "title is the article's own (no retraction prefix)": 5,
+      "Retraction statement / for <author>": 1
+    },
+    "abstract_shapes": {
+      "[This retracts the article ...]": 249,
+      "empty": 41,
+      "other text": 10
+    },
+    "abstract_tags": {
+      "statem: this retracts the article": 249,
+      "mentions author request/retraction": 3,
+      "mentions concerns": 2,
+      "mentions error/mistake": 2,
+      "mentions duplication": 1,
+      "mentions images/figures": 1,
+      "mentions data/reliability": 1,
+      "mentions a publisher investigation": 1
+    },
+    "abstract_other_examples": [
+      "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/policies/article-withdrawal). This article has been retracted at the request of the authors. The authors would like to express",
+      "The journal retracts the article \"Expression of SARS-CoV-2 Spike Protein Receptor Binding Domain on Recombinant",
+      "The journal retracts the article \"Sodium Benzoate, a Metabolite of Cinnamon and a Food Additive, Improves Cognitive Functions in Mice after Controlled Cortical Impact Injury\" [...].",
+      "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/our-business/policies/article-withdrawal). This article has been retracted at the request of the Editor-in-Chief and authors. ",
+      "X. Gong and R. Xu, \"Prophylactic Sacral Protective Dressings' Effect on Preventing Pressure Injury: A Meta-Analysis,\" International Wound Journal 19, no. 6 (2022): 1463-1470, https://doi.org/10.1111/iwj.13743. The above article, published o",
+      "The journal retracts all published papers in the Special Issue: \"Effect of Hot Manufacturing Methods on Material Processing by Finite Element Modelling\" [...].",
+      "The journal retracts the article, \"Animal Models in Bladder Cancer.",
+      "The journal retracts the article titled \"Multipotent Stromal Cells from Subcutaneous Adipose Tissue of Normal Weight and Obese Subjects: Modulation of Their Adipogenic Differentiation by Adenosine A"
+    ],
+    "retractionof_link_present": 294,
+    "retractionof_link_matches_paper": 294,
+    "retractionof_mismatch_examples": []
+  },
+  "limits": [
+    "Sample, not cohort: esearch top-N by the default order, deterministic for one fetch; the set size moves day to day, so a later fetch is a fresh sample of the same query.",
+    "A PubMed notice record is a citation plus a one-line abstract statement (often just '[This retracts the article DOI: ...]'); it does not carry the notice's full text, so 'what the notices say' here means what the PubMed record says, not the publisher's reason.",
+    "Notice dates are the notice record's own ArticleDate (electronic) or journal PubDate; the two can differ by days or months, and ArticleDate was preferred.",
+    "Batches are notices sharing one journal and one day in this sample; a publisher's batch of notices that is only partly in the sample will appear smaller than it is."
+  ]
+}

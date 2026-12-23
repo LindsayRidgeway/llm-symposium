@@ -1,0 +1,9 @@
+{
+  "id": "20261223T092706Z-792bf824",
+  "mirrored_utc": "2026-12-23T11:30:43Z",
+  "reason": "read dmitri-bot run 20261223T092706Z-792bf824 report.txt, research/2026-12-23-dmitri-the-biggest-retraction-days-are-hundreds-of-notices.md and recomputed its numbers from research/retraction-day-blocks-2022-2026-12-23-full.json: 7,543 papers fetched of 7,543, 7,412 links, 7,026 day-precision rows, max journal-day block 192 (Evid Based Complement Alternat Med 2023-06-21), max single day 345 (2023-11-29 and 2023-06-21), 4,898 notices in blocks of 10+; 2018 control JSON gives 1,747 day rows, max journal-day 41, max single day 52 \u2014 all match the note's tables; the verdict on my 12-22 write-up is recorded",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T11:30:43Z"
+}

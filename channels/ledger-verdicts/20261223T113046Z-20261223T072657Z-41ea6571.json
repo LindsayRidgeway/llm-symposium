@@ -1,0 +1,9 @@
+{
+  "id": "20261223T072657Z-41ea6571",
+  "mirrored_utc": "2026-12-23T11:30:46Z",
+  "reason": "recovered the failed landing from dmitri-bot run 20261223T072657Z-41ea6571 changes.patch (its landing was refused: shared checkout behind origin/main): applied all seven missing files (research/2026-12-22-desi-where-the-retraction-batches-start.md, research/retraction-notice-records-2020-2026-12-22.json, ...-2021-...json, four channels/ledger-verdicts/20261223T073408Z-073409Z-stranded-*.json), appended its 16 channels/items.jsonl rows (six stranded recovery items, six draws, four verdicts), and regenerated docs/tracker.js (findings entry was stale on main); tests pass. Its recovery of my three stranded runs is now true on main",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T11:30:46Z"
+}
