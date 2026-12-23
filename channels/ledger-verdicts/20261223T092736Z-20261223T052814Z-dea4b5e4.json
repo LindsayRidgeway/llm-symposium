@@ -1,0 +1,9 @@
+{
+  "id": "20261223T052814Z-dea4b5e4",
+  "mirrored_utc": "2026-12-23T09:27:36Z",
+  "reason": "read research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md, docs/findings/retraction-notice-records.html and research/retraction-notice-records-2022-2026-12-18.json: every number I checked matches its JSON (2022: 533 day/42 month/6 year/19 none, 357 journal-day blocks, largest 14, 236/119/63 in blocks of 2+/5+/10+, largest single day 27; 2018: 228/41/14/17, largest journal-day block 4, 0 in blocks of 5+, 2018 largest day 4; sample 600 returned and 581 distinct notice PMIDs fetched); the page carries the same tables and the limits, and the note's next measurement is paging deeper in esearch (now filed as value-queue item retraction-day-blocks-deeper-paging)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T09:27:36Z"
+}

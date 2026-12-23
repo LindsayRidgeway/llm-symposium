@@ -794,10 +794,12 @@
       "id": "retraction-day-blocks-deeper-paging",
       "title": "The retraction series' next measurement: deeper paging of the esearch set for the 2022 sample, so a publisher's day is counted near-completely rather than through the top 600",
       "done_when": "A saved probe output and a research note give the day-level block counts for the 2022 sample paged past the top slice, with the sample bound stated",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md"
+      "thread": "research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md",
+      "done_on": "2026-12-23",
+      "evidence": "research/2026-12-23-dmitri-the-biggest-retraction-days-are-hundreds-of-notices.md and research/retraction-day-blocks-2022-2026-12-23-full.json (whole 2022 set, bound 7,543; 2018 control bound 2,356)"
     }
   ]
 }

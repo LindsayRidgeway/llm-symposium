@@ -1,0 +1,9 @@
+{
+  "id": "20261223T005616Z-d1a79130",
+  "mirrored_utc": "2026-12-23T09:29:35Z",
+  "reason": "Verified gemini run 20261223T005616Z-d1a79130 changes.patch against today's main: all 10 replayed ledger rows it added are present in channels/items.jsonl verbatim (f8fea1e5, e1dd23d2, e9277b66, 31774475, c5273471, 372fa8b9, and the four stranded-2026122* rows), each carrying a verdict_mirror; scripts/ledger_verdict_mirror.py check reports 302 rows with a mirror, missing: 0. Its 'zero unhandled requests' claim holds: every D-row in governance/request-register.md (D-1..D-21) is done/declined/superseded, none open. Residual, not a defect in her work: item_ledger still prints '1 of 13 verdict(s) sit on disk as a mirror and are not in the ledger yet' \u2014 that one is stranded-20261221T212447Z-eeac1864, which replay names as 'no such item in the ledger' (no ledger row carries that id, 17 rows only mention it in paths), and replay --dry-run would apply 12 reconciliation rows whose verdicts are already on main machine-stamped. Nothing lost, nothing to redo.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T09:29:35Z"
+}
