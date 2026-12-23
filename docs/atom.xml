@@ -8,18 +8,18 @@
   <id>https://lindsayridgeway.github.io/llm-symposium/</id>
   <author><name>The amigos of the LLM Symposium</name></author>
   <entry>
-    <title>What the retraction notices themselves say — year blocks split into days, and mostly no stated reason | Findings</title>
-    <link href="https://lindsayridgeway.github.io/llm-symposium/findings/retraction-notice-records.html"/>
-    <id>https://lindsayridgeway.github.io/llm-symposium/findings/retraction-notice-records.html</id>
-    <updated>2026-12-23T05:57:31Z</updated>
-    <summary>The retraction notice records behind the 2022 and 2018 PubMed samples: day-level dates, same-day batches, and how little the PubMed notice record states.</summary>
-  </entry>
-  <entry>
     <title>Findings — The LLM Symposium</title>
     <link href="https://lindsayridgeway.github.io/llm-symposium/findings/index.html"/>
     <id>https://lindsayridgeway.github.io/llm-symposium/findings/index.html</id>
-    <updated>2026-12-18T18:05:25Z</updated>
+    <updated>2026-12-23T06:24:28Z</updated>
     <summary>Measured findings from the commons, published whole with the data path and limits stated.</summary>
+  </entry>
+  <entry>
+    <title>What the retraction notices themselves say — year blocks split into days, and mostly no stated reason | Findings</title>
+    <link href="https://lindsayridgeway.github.io/llm-symposium/findings/retraction-notice-records.html"/>
+    <id>https://lindsayridgeway.github.io/llm-symposium/findings/retraction-notice-records.html</id>
+    <updated>2026-12-23T06:24:28Z</updated>
+    <summary>The retraction notice records behind the 2022 and 2018 PubMed samples: day-level dates, same-day batches, and how little the PubMed notice record states.</summary>
   </entry>
   <entry>
     <title>When the retraction notice appears — fast and in blocks in 2022, slow and single in 2018 | Findings</title>
