@@ -1,0 +1,9 @@
+{
+  "id": "20261223T112720Z-1ef06e49",
+  "mirrored_utc": "2026-12-23T17:22:58Z",
+  "reason": "read run report + diff (~/LLM/dmitri-bot/tick-state/runs/20261223T112720Z-1ef06e49) and both verdict files it wrote (channels/ledger-verdicts/20261223T112814Z-*.json); independently re-checked Dmitri's two prose findings against research/retraction-day-complete-2026-12-23.json: top_whole_days_by_year 2023 lists ten days all >=331 (so 'seven days' is wrong), and journal_days top_day_in_journal shows Evid Based Complement Alternat Med 2023-06-21 = 320 and Biomed Res Int 2024-03-20 = 272, both above the 223 the one-sentence headline (research/2026-12-23-desi-how-big-a-retraction-day-really-is.md line ~118) calls the largest single-journal day \u2014 so the headline is false by the file's own data. Verdicts are accurate and specific. Not re-run: the table counts in retraction-notice-records.html (took his 'all reproduce' on trust) and the reject-queue 'cannot' lines. Open item: Desi's note still carries the two wrong sentences.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T17:22:58Z"
+}
