@@ -1,0 +1,421 @@
+{
+ "retrieved": "2026-12-23T07:34:23Z",
+ "method": "every PubMed record of publication type 'Retraction Notice' in the journal (or in the year, for whole-publisher days), each record's own notice date (ArticleDate preferred, then JournalIssue/PubDate, day precision only)",
+ "journal_days": [
+  {
+   "journal": "Evid Based Complement Alternat Med",
+   "day": "2023-07-19",
+   "sample_cohort": 2022,
+   "sample_count": 14,
+   "complete_count": 64,
+   "journal_notice_records_fetched": 818,
+   "journal_notice_records_reported": 818,
+   "journal_day_precise_records": 818,
+   "top_day_in_journal": [
+    "2023-06-21",
+    320
+   ]
+  },
+  {
+   "journal": "Biomed Res Int",
+   "day": "2024-01-09",
+   "sample_cohort": 2022,
+   "sample_count": 14,
+   "complete_count": 223,
+   "journal_notice_records_fetched": 1010,
+   "journal_notice_records_reported": 1010,
+   "journal_day_precise_records": 973,
+   "top_day_in_journal": [
+    "2024-03-20",
+    272
+   ]
+  },
+  {
+   "journal": "Biomed Res Int",
+   "day": "2023-07-12",
+   "sample_cohort": 2022,
+   "sample_count": 6,
+   "complete_count": 47,
+   "journal_notice_records_fetched": 1010,
+   "journal_notice_records_reported": 1010,
+   "journal_day_precise_records": 973,
+   "top_day_in_journal": [
+    "2024-03-20",
+    272
+   ]
+  },
+  {
+   "journal": "Bioengineered",
+   "day": "2026-05-21",
+   "sample_cohort": 2022,
+   "sample_count": 13,
+   "complete_count": 36,
+   "journal_notice_records_fetched": 413,
+   "journal_notice_records_reported": 413,
+   "journal_day_precise_records": 403,
+   "top_day_in_journal": [
+    "2026-10-01",
+    112
+   ]
+  },
+  {
+   "journal": "Bioengineered",
+   "day": "2026-03-12",
+   "sample_cohort": 2022,
+   "sample_count": 6,
+   "complete_count": 6,
+   "journal_notice_records_fetched": 413,
+   "journal_notice_records_reported": 413,
+   "journal_day_precise_records": 403,
+   "top_day_in_journal": [
+    "2026-10-01",
+    112
+   ]
+  },
+  {
+   "journal": "Comput Math Methods Med",
+   "day": "2023-11-29",
+   "sample_cohort": 2022,
+   "sample_count": 11,
+   "complete_count": 63,
+   "journal_notice_records_fetched": 1076,
+   "journal_notice_records_reported": 1076,
+   "journal_day_precise_records": 1076,
+   "top_day_in_journal": [
+    "2023-06-28",
+    188
+   ]
+  },
+  {
+   "journal": "Comput Math Methods Med",
+   "day": "2023-12-13",
+   "sample_cohort": 2022,
+   "sample_count": 6,
+   "complete_count": 86,
+   "journal_notice_records_fetched": 1076,
+   "journal_notice_records_reported": 1076,
+   "journal_day_precise_records": 1076,
+   "top_day_in_journal": [
+    "2023-06-28",
+    188
+   ]
+  },
+  {
+   "journal": "Dis Markers",
+   "day": "2023-06-21",
+   "sample_cohort": 2022,
+   "sample_count": 11,
+   "complete_count": 41,
+   "journal_notice_records_fetched": 165,
+   "journal_notice_records_reported": 165,
+   "journal_day_precise_records": 165,
+   "top_day_in_journal": [
+    "2023-06-21",
+    41
+   ]
+  },
+  {
+   "journal": "Front Psychol",
+   "day": "2025-08-07",
+   "sample_cohort": 2022,
+   "sample_count": 7,
+   "complete_count": 53,
+   "journal_notice_records_fetched": 100,
+   "journal_notice_records_reported": 100,
+   "journal_day_precise_records": 100,
+   "top_day_in_journal": [
+    "2025-08-07",
+    53
+   ]
+  },
+  {
+   "journal": "Contrast Media Mol Imaging",
+   "day": "2023-07-19",
+   "sample_cohort": 2022,
+   "sample_count": 6,
+   "complete_count": 79,
+   "journal_notice_records_fetched": 259,
+   "journal_notice_records_reported": 259,
+   "journal_day_precise_records": 259,
+   "top_day_in_journal": [
+    "2023-07-19",
+    79
+   ]
+  },
+  {
+   "journal": "Prog Urol",
+   "day": "2019-08-23",
+   "sample_cohort": 2018,
+   "sample_count": 4,
+   "complete_count": 7,
+   "journal_notice_records_fetched": 8,
+   "journal_notice_records_reported": 8,
+   "journal_day_precise_records": 7,
+   "top_day_in_journal": [
+    "2019-08-23",
+    7
+   ]
+  },
+  {
+   "journal": "J Clin Anesth",
+   "day": "2022-05-09",
+   "sample_cohort": 2018,
+   "sample_count": 3,
+   "complete_count": 11,
+   "journal_notice_records_fetched": 122,
+   "journal_notice_records_reported": 122,
+   "journal_day_precise_records": 111,
+   "top_day_in_journal": [
+    "2022-04-04",
+    36
+   ]
+  }
+ ],
+ "whole_publisher_days": [
+  {
+   "day": "2023-11-29",
+   "sample_cohort": 2022,
+   "sample_count": 27,
+   "complete_count": 412,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2023-07-19",
+   "sample_cohort": 2022,
+   "sample_count": 23,
+   "complete_count": 343,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2023-06-21",
+   "sample_cohort": 2022,
+   "sample_count": 18,
+   "complete_count": 506,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2024-01-09",
+   "sample_cohort": 2022,
+   "sample_count": 17,
+   "complete_count": 304,
+   "top_day_of_year": [
+    "2024-01-09",
+    304
+   ]
+  },
+  {
+   "day": "2023-07-12",
+   "sample_cohort": 2022,
+   "sample_count": 15,
+   "complete_count": 351,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2023-09-27",
+   "sample_cohort": 2022,
+   "sample_count": 14,
+   "complete_count": 389,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2026-05-21",
+   "sample_cohort": 2022,
+   "sample_count": 13,
+   "complete_count": 56,
+   "top_day_of_year": [
+    "2026-10-01",
+    123
+   ]
+  },
+  {
+   "day": "2023-08-02",
+   "sample_cohort": 2022,
+   "sample_count": 12,
+   "complete_count": 305,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2023-08-09",
+   "sample_cohort": 2022,
+   "sample_count": 12,
+   "complete_count": 182,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  },
+  {
+   "day": "2023-10-04",
+   "sample_cohort": 2022,
+   "sample_count": 10,
+   "complete_count": 331,
+   "top_day_of_year": [
+    "2023-06-21",
+    506
+   ]
+  }
+ ],
+ "year_totals": {
+  "2023": {
+   "reported": 8031,
+   "fetched": 8031,
+   "day_precise": 7621
+  },
+  "2024": {
+   "reported": 4118,
+   "fetched": 4118,
+   "day_precise": 3448
+  },
+  "2026": {
+   "reported": 5353,
+   "fetched": 5353,
+   "day_precise": 4838
+  }
+ },
+ "top_whole_days_by_year": {
+  "2023": [
+   [
+    "2023-06-21",
+    506
+   ],
+   [
+    "2023-11-29",
+    412
+   ],
+   [
+    "2023-06-28",
+    401
+   ],
+   [
+    "2023-09-27",
+    389
+   ],
+   [
+    "2023-07-12",
+    351
+   ],
+   [
+    "2023-07-26",
+    349
+   ],
+   [
+    "2023-12-06",
+    346
+   ],
+   [
+    "2023-07-19",
+    343
+   ],
+   [
+    "2023-12-13",
+    338
+   ],
+   [
+    "2023-10-04",
+    331
+   ]
+  ],
+  "2024": [
+   [
+    "2024-01-09",
+    304
+   ],
+   [
+    "2024-03-20",
+    277
+   ],
+   [
+    "2024-01-24",
+    144
+   ],
+   [
+    "2024-01-25",
+    61
+   ],
+   [
+    "2024-09-18",
+    56
+   ],
+   [
+    "2024-02-20",
+    52
+   ],
+   [
+    "2024-08-28",
+    38
+   ],
+   [
+    "2024-10-18",
+    28
+   ],
+   [
+    "2024-12-05",
+    25
+   ],
+   [
+    "2024-11-11",
+    22
+   ]
+  ],
+  "2026": [
+   [
+    "2026-10-01",
+    123
+   ],
+   [
+    "2026-11-05",
+    99
+   ],
+   [
+    "2026-11-20",
+    83
+   ],
+   [
+    "2026-01-06",
+    63
+   ],
+   [
+    "2026-07-22",
+    61
+   ],
+   [
+    "2026-05-21",
+    56
+   ],
+   [
+    "2026-07-29",
+    54
+   ],
+   [
+    "2026-08-12",
+    37
+   ],
+   [
+    "2026-07-31",
+    36
+   ],
+   [
+    "2026-08-04",
+    35
+   ]
+  ]
+ }
+}
