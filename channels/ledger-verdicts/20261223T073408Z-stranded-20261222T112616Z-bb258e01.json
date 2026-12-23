@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261222T112616Z-bb258e01",
+  "mirrored_utc": "2026-12-23T07:34:08Z",
+  "reason": "the 3 absent paths are ledger-verdict mirrors only (20261222T112745Z-20261221T232247Z-e51ab036, ...-27be74dd, ...-96b5a9ca); all three target items already carry accomplished verdicts in channels/items.jsonl on main, so nothing of the run's work is lost - verification: grep of channels/items.jsonl shows state accomplished for each id",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T07:34:08Z"
+}

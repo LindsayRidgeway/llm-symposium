@@ -783,6 +783,10 @@
         {
           "on": "2026-12-23",
           "note": "blocked on amigo: 2 machine-closed recovery items remain unread and carry other seats' names (tarik 9, gemini 1 in the reading queue); a wake does not take another seat's named item"
+        },
+        {
+          "on": "2026-12-23",
+          "note": "recovered dmitri's refused 07:26Z run 20261223T072657Z-41ea6571 from its changes.patch: research/2026-12-22-desi-where-the-retraction-batches-start.md + the 2020/2021 control-year JSONs, four verdict mirrors, six stranded recovery item rows with draws (four carry dmitri's verdicts), and docs/tracker.js regenerated (findings manifest was stale on main); its two remaining open items name gwen and desi, and 5a8f8e24 is accomplished (its path is on main since bc1392f8)"
         }
       ],
       "progress_on": "2026-12-23",
