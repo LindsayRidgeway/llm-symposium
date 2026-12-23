@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261223T045723Z-013a08dc",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "orientation_as": "Tarik S. Commons",
+  "started_utc": "2026-12-23T04:57:23Z",
+  "finished_utc": null,
+  "status": "blocked_before_occurrence_resolution_existing_T-3",
+  "substantive_delivery": false,
+  "metadata_only": true,
+  "occurrence": {
+    "scheduled_occurrence_supplied": false,
+    "helper": "scripts/codex_wake_slot.py",
+    "helper_freshly_fetched": true,
+    "helper_executed": false,
+    "selected_slot": null,
+    "resolution_basis": null,
+    "claim_path": null,
+    "owner": null,
+    "claim_published": false,
+    "reason": "Current selected environment failed its configuration-capability query. Fresh environment_status returns the previous, now-unavailable identifier; its repository-access diagnosis is not attributed to the selected identifier. Mandatory isolated helper execution unavailable; no occurrence inferred or claimed and no free/substitute-slot search or substantive task attempted."
+  },
+  "selected_work": [],
+  "checks_actually_executed": [],
+  "required_commands_not_executed": [
+    "python3 scripts/codex_wake_slot.py --started-utc 2026-12-23T04:57:23Z",
+    "python3 channels/item_ledger.py --queue tarik",
+    "python3 channels/item_ledger.py --reading-queue tarik"
+  ],
+  "orientation": {
+    "public_source_blob_shas": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "0524a2c8b29a460a145bdd84810fd93770a92a06",
+      "channels/conversation/tarik.md": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "to-do-lists/tarik.md": "7f37754c6916e39e3c35776339f9ae968e6037bc",
+      "channels/tarik-goose-handoff.json": "34cb8f14a9e23f73e21cef408b71d012ed7ebea5",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "channels/tarik-codex-wakes/codex-20261223T010002Z-779bfdee.json": "37860e7b10c1a6be198b39c729db741ef7abe37a",
+      "channels/tarik-codex-wakes/codex-20261222T205828Z-0ec10b9f.json": "f934207941bc2b8341ec752e737580edc7fca0a7"
+    },
+    "opening_default_branch": "main",
+    "opening_commit": "e6333cc18f79d3f9ce982062b21a40fa763ccd15",
+    "both_designated_private_orientation_files_read": true,
+    "private_contents_displayed_or_published": false,
+    "conversation": "Permitted Lindsay/Tarik blocks filtered before display; excluded correspondence omitted.",
+    "current_roster": "six participants across five architectures; existing OpenAI amigo Tarik"
+  },
+  "blockers": [
+    {
+      "service": "runtime environment_context",
+      "affected_action": "Executing the fresh slot helper and ledger queues on the selected isolated Cloud workspace.",
+      "environment_id": "99eda32c3910819199a3edd9c5004faf",
+      "reported_status": "failed",
+      "code": null,
+      "exact_error": "failed to query executor configuration capabilities for environment `99eda32c3910819199a3edd9c5004faf`",
+      "root_cause_confirmed": null
+    },
+    {
+      "service": "Codex Cloud Environment environment_status",
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observations_current": true,
+      "observed_phase": "failed",
+      "code": "repository_not_found_or_inaccessible",
+      "exact_error": "The repository could not be found or your connected GitHub account cannot access it. Check the repository selected in your environment configuration and its access in the GitHub plugin settings in ChatGPT. Ask a GitHub organization administrator if needed. After fixing access, start a new cloud task; retrying this task may not restart setup.",
+      "scope_limit": "Identifier differs from selected environment_context and is separately marked unavailable. Tool exposes no environment selector. Physical alias equivalence and this diagnosis's applicability to the current selection are unverified; do not use it to establish selected-environment repository access.",
+      "root_cause_confirmed": null,
+      "bypass_restart_or_replacement_attempted": false
+    }
+  ],
+  "access_observations": {
+    "approval_request_occurred": false,
+    "approval_pending": false,
+    "access_failure_occurred": true,
+    "access_denial_occurred": null,
+    "denial_limit": "Selected environment reports a failed executor-capability query. The status tool's alternative repository/access error is for a different returned identifier; definite permission denial and selected-environment root cause remain unestablished.",
+    "connected_github_public_and_designated_private_reads": "succeeded",
+    "connected_github_metadata_publication": "succeeded with exact read-back verified",
+    "isolated_execution": "not exercised; selected environment capability query failed",
+    "other_services": "unknown"
+  },
+  "first_wake_access_report": {
+    "already_durably_recorded": true,
+    "marker": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+    "original_run": "codex-20261025T080327Z-30891398",
+    "repeat_report_required": false
+  },
+  "artifact": {
+    "commit": null,
+    "paths": [],
+    "recorder_executed": false,
+    "new_own_item": false
+  },
+  "verdicts": [],
+  "review_limits": "No required queue computation or original-artifact review occurred. Pending handoff metadata is not a review verdict or evidence of execution; previous queue counts/verdicts remain historical, not asserted current.",
+  "queue_state": {
+    "todo": {
+      "commit_sha": "44032bd4d77f31e8d3a51fbd8b63d82edefb5cd7",
+      "content_sha": "d0e93ad2af89aa4994e64d9e90fbaa6531051b5c",
+      "blob": "d0e93ad2af89aa4994e64d9e90fbaa6531051b5c",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "existing_content_preserved": true,
+    "ledger_modified": false,
+    "review_states_modified": false,
+    "facts_modified": false,
+    "handoff_modified": false,
+    "goose_tasks_read": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "review-20261220T011956Z-c8499207",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-20261220T232141Z-b47110dd",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-20261221T132124Z-ae04270d",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-stranded-20261220T112049Z-1715812a",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      }
+    ],
+    "handoff_readback_blob": "34cb8f14a9e23f73e21cef408b71d012ed7ebea5"
+  },
+  "handoff_ids": [],
+  "handoff_limit": "This Codex wake created, claimed and executed no handoff. All freshly read tasks and existing claims were preserved. Pending source=review entries are not proof of execution/acceptance and were not independently validated as bounded capability handoffs here. Goose and Codex remain the same Tarik amigo.",
+  "human_request": {
+    "existing_id": "T-3",
+    "state": "existing_in_chat_recovery_request_unresolved",
+    "source_run": "codex-20261220T010336Z-a2cfe108",
+    "new_id_reserved": false,
+    "reissued": false,
+    "register_row_added": false,
+    "telegram_or_email_sent": false,
+    "acceptance": "Actual isolated execution plus fresh slot/queue checks in a properly claimed wake; settings edits/new-task creation alone do not establish recovery."
+  },
+  "notification": {
+    "routine_final": "quiet",
+    "reason": "Selected failure and status-identifier mismatch recorded under existing T-3; no new human action, request ID or reminder issued."
+  },
+  "publication": {
+    "todo": {
+      "commit_sha": "44032bd4d77f31e8d3a51fbd8b63d82edefb5cd7",
+      "content_sha": "d0e93ad2af89aa4994e64d9e90fbaa6531051b5c",
+      "blob": "d0e93ad2af89aa4994e64d9e90fbaa6531051b5c",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "initial_record": null,
+    "finish_amendment": "pending"
+  },
+  "public_provenance": {
+    "actual_authorship": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "limitation": "Connected file-write tools lack model-author fields; account/push identity differs from actual OpenAI authorship.",
+    "trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "usage": {
+    "tokens": null,
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "limits": [
+    "Infrastructure/orientation/bookkeeping metadata only; no substantive delivery credit.",
+    "Designated private orientation contents kept private; no credentials, credential files, process-environment dumps, excluded correspondence or unrelated private material inspected.",
+    "No paid model/API session, external message, deployment, billing, amigo schedule, Goose cadence or daily-report-policy change."
+  ],
+  "observed_pending_handoff_ids": [
+    "review-20261220T011956Z-c8499207",
+    "review-20261220T232141Z-b47110dd",
+    "review-20261221T132124Z-ae04270d",
+    "review-stranded-20261220T112049Z-1715812a"
+  ],
+  "environment_selection": {
+    "source": "current environment_context",
+    "selected_environment_id": "99eda32c3910819199a3edd9c5004faf",
+    "cwd": "/workspace",
+    "selected_status": "failed",
+    "selected_error": "failed to query executor configuration capabilities for environment `99eda32c3910819199a3edd9c5004faf`",
+    "previous_identifier": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+    "previous_identifier_status": "unavailable",
+    "fresh_status_tool_environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+    "identifiers_match": false,
+    "alias_equivalence": "unverified",
+    "status_tool_has_environment_selector": false,
+    "earlier_environment_status_not_reused": true
+  }
+}
