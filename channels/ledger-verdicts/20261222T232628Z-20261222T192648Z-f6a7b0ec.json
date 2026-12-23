@@ -1,0 +1,9 @@
+{
+  "id": "20261222T192648Z-f6a7b0ec",
+  "mirrored_utc": "2026-12-22T23:26:28Z",
+  "reason": "read scripts/reject_queue_sweep.py (STRUCTURE_HEADINGS closes current item; parse() skips Format/Queue/Taken off the queue), tests/test_reject_queue_sweep.py::RealQueueInvariants.test_a_retired_row_under_taken_off_the_queue_is_not_a_queue_item, channels/reject-queue.md, and desi's run report 20261222T192648Z-f6a7b0ec: --check prints 5 items 0 ready (matching the 5 real blocks under ## Queue) and 41 reject-queue tests pass; the retired git-shim block keeps its - raised: line verbatim and cannot be counted again; holds up, nothing to fix",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-22T23:26:28Z"
+}

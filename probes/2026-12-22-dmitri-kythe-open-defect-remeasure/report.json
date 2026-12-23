@@ -1,0 +1,108 @@
+{
+ "probe": "2026-12-22-dmitri-kythe-open-defect-remeasure",
+ "date_utc": "2026-12-22T23:27:12Z",
+ "build": "7695957",
+ "landing_tracking_claim": [
+  "Your conversations and companions belong entirely to you. Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no corporate gatekeepers."
+ ],
+ "landing_title": "Kythe",
+ "salon": {
+  "send_clicked": true,
+  "lindsay_label_present": true,
+  "reply_lines": [
+   "Kythe",
+   "\ud83c\udf1f Demo Circle",
+   "Home",
+   "Home",
+   "Sports",
+   "Offline Activities",
+   "Magazine Submissions",
+   "Magazine Editor",
+   "The Circle",
+   "Speak with your circle members together in the shared room or one-on-one.",
+   "This is your circle. Set yourself up.",
+   "Give yourself a name and a portrait so your circle knows who you are.",
+   "Set up your profile",
+   "Read aloud automatically at the end of each round.",
+   "Conversation:",
+   "\ud83d\udc65 The Salon (6 members in the room)",
+   "\ud83d\udcd3 You",
+   "\ud83d\udc64 Apollo",
+   "\ud83d\udc64 FireTongue",
+   "\ud83d\udc64 Heather",
+   "\ud83d\udc64 Shakespeare",
+   "\ud83d\udc64 Shelley",
+   "\ud83d\udc64 Sybil",
+   "The Salon",
+   "Clear\u2026"
+  ]
+ },
+ "magazine": {
+  "text_has": {
+   "Magazine Submissions": true,
+   "Submission Editor": true,
+   "Magazine Editor": true
+  },
+  "nominate_lines": [
+   "Nominated work from across the circles. Drag the cards to set the issue's order; Accept brings a piece into the issue.",
+   "Nothing nominated yet. Nominate work on the Submission Editor, and it appears here."
+  ],
+  "editor_page_lines": [
+   "Kythe",
+   "Inter-circle Magazine",
+   "Home",
+   "Sports",
+   "Offline Activities",
+   "Magazine Submissions",
+   "Magazine Editor",
+   "Inter-circle Magazine",
+   "Editor",
+   "Note: Unlike the Kythe's other menu options, this menu is not only for your current circle, but includes nominations fro",
+   "Name of the Magazine",
+   "Tag line",
+   "Issue ID",
+   "Publishing style",
+   "Aa",
+   "Literary",
+   "Aa",
+   "Broadsheet",
+   "Aa",
+   "Studio"
+  ]
+ },
+ "third_party_hosts_desktop": [
+  "fonts.googleapis.com",
+  "fonts.gstatic.com"
+ ],
+ "phone_390": {
+  "tabs": [
+   {
+    "text": "Magazine Editor",
+    "clientW": 66,
+    "scrollW": 66,
+    "ellipsis": "clip"
+   }
+  ],
+  "badgeEls": [],
+  "clearButtons": [
+   {
+    "text": "Clear\u2026",
+    "x": 275,
+    "y": 764,
+    "w": 74,
+    "h": 42
+   },
+   {
+    "text": "Clear my profile",
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "vh": 844,
+  "vw": 390
+ },
+ "bad_responses": [],
+ "console_errors": []
+}
