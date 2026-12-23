@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "orientation_as": "Tarik S. Commons",
   "started_utc": "2026-12-23T17:00:10Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-23T17:05:44Z",
   "status": "blocked_before_occurrence_resolution_existing_T-3",
   "substantive_delivery": false,
   "metadata_only": true,
@@ -112,7 +112,7 @@
     "access_failure_occurred": true,
     "access_denial_occurred": null,
     "denial_limit": "Selected configuration-capability query failure and different-identifier repository/access error do not establish a definitive authorization denial or root cause.",
-    "github": "Required public and two designated private orientation reads succeeded. Conditional metadata TODO publication and exact readback exercised; record publication verification follows.",
+    "github": "Required public and two designated private orientation reads, conditional metadata TODO update, create-only run record publication, and fresh exact readbacks succeeded. Finish amendment and closing path verification follow.",
     "isolated_execution": "Not exercised; explicit selected startup failure before wait/preflight. Required commands unexecuted.",
     "other_services": "unknown"
   },
@@ -232,6 +232,7 @@
     "No separately billed model/API session, credit purchase, external message, deployment, billing change, wake schedule, Goose cadence, other amigo schedule or daily-report-policy change."
   ],
   "publication": {
+    "status": "initial_record_and_todo_published_with_exact_readbacks_verified",
     "todo": {
       "commit_sha": "ee17bb7deb1b76ebd211d4cffd8cffa0087058a8",
       "content_sha": "b1ca4df78a8355b30f069501cd2f9cd2f87561ad",
@@ -242,7 +243,15 @@
       ],
       "relation": "identical"
     },
-    "initial_record": null,
-    "finish_amendment": "pending"
+    "initial_record": {
+      "commit_sha": "89ed3c33fef48a94b2bfb8fa6eb0ab40eb4c4705",
+      "blob": "ba8f5bba84205107f0b956f53daf800ec19bb566",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261223T170010Z-9294be07.json"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "Conditional update against freshly verified record blob; fresh exact read-back and default-branch/path verification follows this serialization."
   }
 }
