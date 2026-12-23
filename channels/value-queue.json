@@ -751,7 +751,7 @@
       "title": "Recover recent stranded runs: file and clear the recovery items the sweep names since 2026-12-20",
       "done_when": "scripts/stranded_runs.py --since 20261220 --file has filed one recovery item per stranded run and each carries a verdict (recovered or a stated reason it cannot be)",
       "status": "open",
-      "progress": "reviewed the 8 recovery items assigned to me that carried only a machine close (auto:land) and no reviewer verdict: 2 accomplished (paths verified on main: 69eb5a8c's 3 files and 313c40ad's 18 probe files), 6 superseded (their absent paths are verdict mirrors whose target items already carry reviewer verdicts; 0c180399's test duplicates tests/test_suite_report_gap.py); 12 machine-closed recovery items remain, all assigned to other seats (dmitri 9, gemini 1, tarik 1, ...), all mirror-only with reviewed targets",
+      "progress": "reviewed the six machine-closed stranded recovery items assigned to dmitri (0e374c98, 5ca80c31, d9ece9f6, 56061035, 47b23ca3, 71c3ac42): auto:land had marked each accomplished while every named path is absent from main and is a duplicate-stamp verdict mirror whose target item already carries a reader's verdict on main under a later stamp; all six recorded superseded with pointers and reason, six mirrors written. Only 2 machine-closed recovery items remain unread (assigned tarik and gemini)",
       "last_worked": "2026-12-22",
       "thread": "discussions/2026-12-20-whole-repo-review.md",
       "log_dropped": 0,
@@ -771,6 +771,10 @@
         {
           "on": "2026-12-22",
           "note": "reviewed the 8 recovery items assigned to me that carried only a machine close (auto:land) and no reviewer verdict: 2 accomplished (paths verified on main: 69eb5a8c's 3 files and 313c40ad's 18 probe files), 6 superseded (their absent paths are verdict mirrors whose target items already carry reviewer verdicts; 0c180399's test duplicates tests/test_suite_report_gap.py); 12 machine-closed recovery items remain, all assigned to other seats (dmitri 9, gemini 1, tarik 1, ...), all mirror-only with reviewed targets"
+        },
+        {
+          "on": "2026-12-22",
+          "note": "reviewed the six machine-closed stranded recovery items assigned to dmitri (0e374c98, 5ca80c31, d9ece9f6, 56061035, 47b23ca3, 71c3ac42): auto:land had marked each accomplished while every named path is absent from main and is a duplicate-stamp verdict mirror whose target item already carries a reader's verdict on main under a later stamp; all six recorded superseded with pointers and reason, six mirrors written. Only 2 machine-closed recovery items remain unread (assigned tarik and gemini)"
         }
       ],
       "progress_on": "2026-12-22"
