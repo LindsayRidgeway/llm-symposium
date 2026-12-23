@@ -1,0 +1,9 @@
+{
+  "id": "20261222T192542Z-f401ffa7",
+  "mirrored_utc": "2026-12-23T03:28:27Z",
+  "reason": "read dmitri-bot run 20261222T192542Z-f401ffa7/report.txt and channels/items.jsonl, and reproduced the claim on a copy of the ledger: replay() folds the eleven mirrors in (rows now carry verdict_mirror + machine_stamped_utc), and re-running it applies the same ten rows again (run1=run2=run3=10 applied) because the folded row is dict(live) and inherits the item's machine_close, so is_machine_verdict() keeps calling it a machine stamp; the docstring's 'idempotent' is false as stated. The fold-in itself holds: 1,913 mirrors skipped as already-there-or-later, 0 held, 1 unknown mirror (stranded-20261221T212447Z-eeac1864 has no item row).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T03:28:27Z"
+}

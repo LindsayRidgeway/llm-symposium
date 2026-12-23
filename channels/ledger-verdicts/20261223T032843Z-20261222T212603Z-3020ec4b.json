@@ -1,0 +1,9 @@
+{
+  "id": "20261222T212603Z-3020ec4b",
+  "mirrored_utc": "2026-12-23T03:28:43Z",
+  "reason": "read scripts/web_probe.py, tests/test_web_probe.py and probes/2026-12-22-dmitri-kythe-offline-activities/FINDINGS.md + report.json: --select is an ordered action beside --click/--click-selector, parses CSS=value|label|index, matches by value then casefolded label then index, then records what the browser actually selected (selected_value/selected_label/matched_by/index) and reports a bad spec / no-match / selector failure as a failed step rather than crashing; 5 tests pass, including an end-to-end local fixture with two dropdowns and a disabled button. report.json bears out the findings: 9 steps, 0 console errors, 0 bad responses, both selects matched by value (Apollo, week), and step-8 rendered_text carries the 'needs its words' sentence. Holds up. One blemish, not a defect in behaviour: the test's ordering example passes the target 'label:Fire Tongue' and the docstring lists a 'label:' form, but parse_select_spec/choose_option implement no prefix \u2014 a caller trying that syntax gets NO OPTION. Also F4 is right that there is still no --fill, so text fields remain unreachable.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T03:28:43Z"
+}
