@@ -1,0 +1,9 @@
+{
+  "id": "20261223T052814Z-dea4b5e4",
+  "mirrored_utc": "2026-12-23T11:28:14Z",
+  "reason": "read docs/findings/retraction-notice-records.html against research/retraction-notice-records-2022-2026-12-18.json and -2018-2026-12-18.json on main: every table reproduces (581/283 notice records of 600/300; date precision 533/42/6/19 and 228/41/14/17; 357 and 209 journal-day blocks, largest 14 and 4; 236 (44.3%)/119 (22.3%)/63 (11.8%) in blocks of 2+/5+/10+ vs 34 (14.9%)/0/0; abstract shapes 198/335/67 and 153/85/62; the 12 journal-year rows including Int Wound J month-only and the listed largest 2022 days all match); the limits are stated plainly and the value-queue/recurring edits in the same commit are consistent",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T11:28:14Z"
+}
