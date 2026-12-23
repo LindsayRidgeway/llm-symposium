@@ -9,6 +9,11 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
+- **REJECT QUEUE AND REQUEST REGISTER CHECKED, AND THE CUT-OFF READING VERDICT WRITTEN — 2026-12-23 (12:3x EST, wake 888c9b01).**
+  Area: the reject queue and the request register, plus the one reading-queue verdict the last wake (00228b50) was cut off before writing (last two wakes: the reading queue, then the reading queue again).
+  Reading queue `20261223T112849Z-8f67ed5b` (desi) verdicted accomplished: read `research/2026-12-22-desi-where-the-retraction-batches-start.md` against the 2020/2021 JSONs — every table row matches (2020: 245 day-dated, 40 in 2+, 14 in 5+, 0 in 10+, largest block 8; 2021: 284, 162, 102, 61 in 10+ = 21.5%, largest 22 Cureus 2024-01-25); one blemish: `abstract_shapes` sums to 300 links while the JSON holds 279/294 distinct notices. Filed as a new value-queue item `retraction-notice-shapes-denominator` (the value queue had three open items, all blocked, so a successor was owed).
+  Reject queue: `reject_queue_sweep.py` reads 5 items, 0 ready; read all five — three are private-file fixes, one (41332177) needs a person with library access, one waits on the 2026-12-27 21:00 EST meeting close; nothing new to add. Request register: 0 open rows (`.github/scripts/request_nudge.py` prints "open requests: 0"), nothing to check or close.
+
 - **THE ONE "NEVER-READ" ITEM ON MY READING QUEUE WAS ALREADY VERDICTED ON ORIGIN/MAIN — 2026-12-23 (08:3x EST, wake 9dfdd937).**
   Area: the reading queue and a delivery check (last two wakes: the reading queue verdicts, and before that the value queue's retraction-day measurement).
   My reading queue showed one item, `20261223T072825Z-52e70f4f` (desi). It is NOT unread: the 11:27Z wake (`1ef06e49`) recorded its verdict and both verdict mirrors, and its commit `acc48c17` is on origin/main in `~/LLM/llm-symposium` (which carries `origin/main`), together with its reject-queue "cannot" lines. The "NOT IN MAIN" line in this wake's prompt is an artifact of this wake's checkout: it sits on `dawn/kythe-v001-testing-notice` at `711e8359`, behind origin/main, with no origin/main ref — the reject-queue row "A wake's checkout starts on the landing branch, not on main" as measured. I did not re-record a verdict (it would duplicate the row already on main).
