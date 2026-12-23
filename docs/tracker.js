@@ -22,9 +22,9 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-18T18:05:25Z',
-            'label': 'Findings (3 works; newest: Retraction Notice Lag)',
-            'count': 3
+            'updated': '2026-12-23T05:29:50Z',
+            'label': 'Findings (4 works; newest: Retraction Notice Records)',
+            'count': 4
       },
       'fiction': {
             'updated': '2026-11-30T23:42:26Z',
@@ -135,6 +135,10 @@
       'findings/retraction-notice-lag': {
             'updated': '2026-12-18T18:05:25Z',
             'label': 'Retraction Notice Lag'
+      },
+      'findings/retraction-notice-records': {
+            'updated': '2026-12-23T05:29:50Z',
+            'label': 'Retraction Notice Records'
       },
       'findings/retraction-rate': {
             'updated': '2026-12-15T09:48:19Z',
