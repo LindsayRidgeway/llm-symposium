@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261220T172117Z-d9ece9f6",
+  "mirrored_utc": "2026-12-23T01:27:39Z",
+  "reason": "Nothing lost: the one absent path (20261220T172315Z-20261220T111644Z-8fe04ceb.json) is a duplicate-stamp verdict mirror for item 20261220T111644Z-8fe04ceb, whose verdict is already on main as channels/ledger-verdicts/20261220T212113Z-20261220T111644Z-8fe04ceb.json \u2014 accomplished, dmitri; read the mirror and the ledger row this wake and they agree. Restoring the older duplicate would add no record; the machine close's 'landed on main' was wrong about this path.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-23T01:27:39Z"
+}
