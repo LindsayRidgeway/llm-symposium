@@ -91,8 +91,9 @@ def last_commit(path: Path) -> str | None:
                              cwd=str(ROOT), capture_output=True, text=True, timeout=20)
         rows = [ln.split(" ", 1) for ln in (out.stdout or "").splitlines() if ln.strip()]
         if out.returncode == 0 and rows:
-            if len(rows) == 1:
-                return as_utc(rows[0][1])
+            # The working-tree content is what counts, even when only one commit touches the
+            # path (changed 2026-12-22): an uncommitted edit matches no commit, so it returns no
+            # date from git and falls to the mtime below, which `undated_pages` then masks.
             cur = subprocess.run(["git", "hash-object", "--", rel], cwd=str(ROOT),
                                  capture_output=True, text=True, timeout=20).stdout.strip()
             dates = []
@@ -101,6 +102,8 @@ def last_commit(path: Path) -> str | None:
                                    capture_output=True, text=True, timeout=20).stdout.strip()
                 if b and b == cur:
                     dates.append(as_utc(stamp))
+                    if len(rows) == 1:
+                        break
             if dates:
                 return min(dates)
     except Exception:                                    # noqa: BLE001 — never fail on a date
@@ -216,12 +219,36 @@ def undated_pages(directory: Path) -> list[Path]:
 
 
 def _has_history(path: Path) -> bool:
+    """True only when a commit carries the page's *current* content.
+
+    Changed 2026-12-22 (Desi): this used to ask whether any commit touched the path. That was
+    true of a page a run had *edited* and not yet committed, so `undated_pages` exempted only new
+    pages, and an edit to an existing page fell through to the mtime fallback in `last_commit`
+    (the working content matches no commit) whose value differs between the author's checkout and
+    the gate's fresh worktree. Run 20261222T212715Z-41eddb0b was refused on
+    `test_tracker_manifest.py` for exactly that: it edited `docs/findings/retraction-notice-lag.html`
+    (3 commits on the path, none carrying the edited content), wrote the author's mtime
+    `2026-12-22T21:31:55Z`, and the gate measured its own apply time. An edited page is in the
+    same position as a new one: no commit carries its content until the landing commits it.
+    """
+    rel = str(path.relative_to(ROOT))
     try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path.relative_to(ROOT))],
-                             cwd=str(ROOT), capture_output=True, text=True, timeout=20)
+        rows = subprocess.run(["git", "log", "--full-history", "--format=%H", "--", rel],
+                              cwd=str(ROOT), capture_output=True, text=True, timeout=20)
+        if rows.returncode != 0 or not (rows.stdout or "").strip():
+            return False
+        cur = subprocess.run(["git", "hash-object", "--", rel], cwd=str(ROOT),
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+        if not cur:
+            return False
+        for h in rows.stdout.split():
+            b = subprocess.run(["git", "rev-parse", "%s:%s" % (h, rel)], cwd=str(ROOT),
+                               capture_output=True, text=True, timeout=20).stdout.strip()
+            if b and b == cur:
+                return True
     except Exception:                                    # noqa: BLE001 — never fail on a date
         return False
-    return out.returncode == 0 and bool((out.stdout or "").strip())
+    return False
 
 
 _ENTRY_LINE = re.compile(r"^'([^']+)': \{$")

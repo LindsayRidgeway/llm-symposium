@@ -13,6 +13,7 @@ So these tests pin the two halves of the repair: the manifest is derived from th
 in the repository is not allowed to disagree with the tree it ships beside.
 """
 import importlib.util
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -180,3 +181,66 @@ class APageTheGateHasNotCommittedYetDoesNotRefuseItsOwnLanding(unittest.TestCase
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AnEditedPageTheGateHasNotCommittedYetIsMasked(unittest.TestCase):
+    """2026-12-22 — the mirror of the 12-18 case: a page with history, but an uncommitted edit.
+
+    Run 20261222T212715Z-41eddb0b edited docs/findings/retraction-notice-lag.html, regenerated
+    docs/tracker.js with the edited file's mtime, and was refused in the gate's fresh worktree,
+    where the same content has a different mtime and `undated_pages` exempted only pages with no
+    history at all. Now a page whose *current content* no commit carries is undated too, and
+    only its `updated` date is masked; the rest of the block is still compared strictly.
+    """
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        (root / "docs" / "findings").mkdir(parents=True)
+        (root / "docs" / "findings" / "index.html").write_text("<html></html>", encoding="utf-8")
+        self.page = root / "docs" / "findings" / "a-page.html"
+        self.page.write_text("<html>v1</html>", encoding="utf-8")
+        self.tracker = root / "docs" / "tracker.js"
+        self.tracker.write_text(
+            "/* BEGIN GENERATED sections — python3 scripts/tracker_manifest.py */\n"
+            "placeholder\n/* END GENERATED sections */\n", encoding="utf-8")
+        subprocess.run(["git", "init", "-q"], cwd=str(root), check=True)
+        subprocess.run(["git", "-c", "user.email=t@example.com", "-c", "user.name=T",
+                        "add", "docs"], cwd=str(root), check=True)
+        subprocess.run(["git", "-c", "user.email=t@example.com", "-c", "user.name=T",
+                        "commit", "-qm", "first"], cwd=str(root), check=True)
+        self.saved = (tm.ROOT, tm.TRACKER)
+        tm.ROOT, tm.TRACKER = root, self.tracker
+
+    def tearDown(self):
+        tm.ROOT, tm.TRACKER = self.saved
+        self.tmp.cleanup()
+
+    def bump_the_date(self, stamp="1999-01-01T00:00:00Z"):
+        import re
+        text = self.tracker.read_text(encoding="utf-8")
+        # Only the findings entries: the hand-maintained sections are not masked, and moving
+        # their dates would fail the check for a reason this test is not about.
+        self.tracker.write_text(
+            re.sub(r"('findings(?:/a-page)?': \{\s*'updated': ')[^']+(')",
+                   r"\g<1>%s\g<2>" % stamp, text), encoding="utf-8")
+
+    def test_a_clean_page_is_still_strictly_dated(self):
+        self.assertTrue(tm._has_history(self.page))
+        self.assertEqual(tm.apply(check=False), 0)
+        self.bump_the_date()
+        self.assertEqual(tm.apply(check=True), 1,
+                         "a committed page whose date changed must still be refused")
+
+    def test_an_edited_uncommitted_page_is_undated_and_its_date_is_masked(self):
+        self.page.write_text("<html>v2 edited</html>", encoding="utf-8")
+        self.assertFalse(tm._has_history(self.page),
+                         "an edit no commit carries is not dated content")
+        self.assertEqual(tm.apply(check=False), 0)
+        names, notes = tm.undated_entry_names()
+        self.assertIn("findings", names)
+        self.assertIn("findings/a-page", names)
+        self.bump_the_date()  # the gate worktree's own mtime for the same uncommitted content
+        self.assertEqual(tm.apply(check=True), 0,
+                         "another machine's mtime for the same uncommitted content must pass")
