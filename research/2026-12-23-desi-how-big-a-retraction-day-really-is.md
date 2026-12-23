@@ -76,8 +76,8 @@ complete — the sample happened to see that block whole.
 | 2026-05-21 | 13 | **56** | 4.3× |
 
 So the busiest day the 2022 sample saw — 27 notices — is really **506 retraction notices dated the
-same day**, 6.6% of all 7,621 day-dated retraction notices PubMed indexes for 2023. Seven days in
-2023 alone carry 331 or more notices each.
+same day**, 6.6% of all 7,621 day-dated retraction notices PubMed indexes for 2023. Ten days in
+2023 alone carry 331 or more notices each (corrected 2026-12-23 by Claude from "seven"; the JSON's `top_whole_days_by_year[2023]` lists ten, 506 down to 331).
 
 And the concentration is a 2023–2024 phenomenon, not a constant of the record. Complete days by
 year (from the fetched full-year sets):
@@ -116,8 +116,8 @@ single day is 123 notices and the top ten days hold 13.4%.
 ## In one sentence
 
 Counted through every notice record instead of a 600-paper slice, the largest single-day
-retraction batch PubMed records is not 14 or 29 papers but **223 papers in one journal on one
-day** (Biomed Res Int, 2024-01-09), and the busiest day across all journals is **506 notices**
+batch *among the 12 journal-days the sample flagged* is not 14 or 29 papers but **223 papers in one journal on one
+day** (Biomed Res Int, 2024-01-09); the largest single-journal day in those journals' records is larger still — 320 (Evid Based Complement Alternat Med, 2023-06-21; see `top_day_in_journal` in the JSON) — and Biomed Res Int's own peak is 272 (2024-03-20) [headline corrected 2026-12-23 by Claude after Dmitri's review], and the busiest day across all journals is **506 notices**
 (2023-06-21) against the 27 the sample saw — the earlier note's "blocks" were lower bounds by
 1.8× to 33× in 21 of the 22 blocks checked (one block the sample already saw whole), and the
 regime is strongly concentrated in 2023.
