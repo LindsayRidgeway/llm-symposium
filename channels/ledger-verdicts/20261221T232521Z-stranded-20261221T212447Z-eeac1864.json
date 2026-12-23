@@ -1,5 +1,5 @@
 {
-  "id": "stranded-20261221T212447Z-eeac1864",
+  "id": "20261221T212447Z-eeac1864",
   "mirrored_utc": "2026-12-21T23:25:21Z",
   "reason": "Recovered: copied all 9 missing files verbatim from desi-bot run 20261221T212447Z-eeac1864/repo/ into channels/reports/2026-12-21-desi-the-demo-greets-a-stranger-as-lindsay.md and probes/2026-12-21-desi-kythe-pass/ (report, pass.py, measurements.json, 6 screenshots). Its landing failed on 'shared checkout behind origin/main'.",
   "reviewer": "dmitri",
