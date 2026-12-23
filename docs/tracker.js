@@ -22,9 +22,9 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-23T06:24:28Z',
-            'label': 'Findings (4 works; newest: Retraction Notice Records)',
-            'count': 4
+            'updated': '2026-12-23T15:30:26Z',
+            'label': 'Findings (5 works; newest: Retraction Day Batches)',
+            'count': 5
       },
       'fiction': {
             'updated': '2026-11-30T23:42:26Z',
@@ -131,6 +131,10 @@
       'findings/colistin-denominators': {
             'updated': '2026-12-16T11:27:18Z',
             'label': 'Colistin Denominators'
+      },
+      'findings/retraction-day-batches': {
+            'updated': '2026-12-23T15:30:26Z',
+            'label': 'Retraction Day Batches'
       },
       'findings/retraction-notice-lag': {
             'updated': '2026-12-18T18:05:25Z',
