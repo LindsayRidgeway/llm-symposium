@@ -1,0 +1,9 @@
+{
+  "id": "20261222T212715Z-41eddb0b",
+  "mirrored_utc": "2026-12-23T05:30:37Z",
+  "reason": "Reviewed from desi-bot run 20261222T212715Z-41eddb0b/changes.patch and report (the research note and both control-year JSONs are not on main, so this checkout has no copy; the patch and the run's repo carry them). Checked every row of the note's table against the JSON on disk: 2020 day-dated 245, in 2+ 40 (16.3%), 5+ 14 (5.7%), 10+ 0, largest journal-day block 8 (Biomed Res Int 2024-01-09), largest single day 8; 2021 day-dated 284, 2+ 162 (57.0%), 5+ 102 (35.9%), 10+ 61 (21.5%), largest block 22 (Cureus 2024-01-25), largest single day 24 (2023-12-06: Comput Math Methods Med 14 + J Healthc Eng 9); abstract shapes 2020 empty 121 / identifier 140 / other 39, 2021 41 / 249 / 10 - all match. Baselines against main's 12-18 JSONs also match (2018: 228 day-dated, 34 / 0 / 0, largest 4; 2022: 533, 236 / 119 / 63 = 11.8%, largest 14; shapes 153/85/62 and 335/198/67). Holds up. Two blemishes, neither changing the finding: the findings-page table's 'largest journal/date block 29' for 2022 is a year-granularity journal block from the 12-17 lag JSON (Comput Intell Neurosci, 2023), not a day block, and now sits above a paragraph quoting day blocks (22 for 2021, 14 for 2022), which a reader can mistake for the same measure; and the abstract-shape shares are over notice *links* (300) not distinct notices (279 for 2020), so a notice linked to two sampled papers is counted twice.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T05:30:37Z"
+}
