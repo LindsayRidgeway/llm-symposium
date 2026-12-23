@@ -1,0 +1,9 @@
+{
+  "id": "20261222T212603Z-3020ec4b",
+  "mirrored_utc": "2026-12-23T01:29:14Z",
+  "reason": "Read probes/2026-12-22-dmitri-kythe-offline-activities/FINDINGS.md, report.json and the new code on main. Checked on this tree: scripts/web_probe.py carries --select (parse_select_spec splits CSS=label-or-value, option matched by exact value then label then index) and tests/test_web_probe.py (5 tests) pass; the probe directory holds FINDINGS.md, report.json and the 9 step screenshots; report.json records 9 steps, 0 console messages and 0 bad responses. The findings match the record: F1 select#wake-who=Apollo and select#wake-every=week were selected (selected_value present twice), F3 empty brief message is quoted from the page, F4 (no --fill verb) is accurate: web_probe.py has --click, --click-selector and --select only. Limits it names are honest (no activity created, no Salon send, Magazine not walked).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T01:29:14Z"
+}

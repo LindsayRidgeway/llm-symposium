@@ -1,0 +1,9 @@
+{
+  "id": "20261222T192542Z-f401ffa7",
+  "mirrored_utc": "2026-12-23T01:29:02Z",
+  "reason": "Reviewed dmitri run 20261222T192542Z-f401ffa7/report.txt, changes.patch and result.json against this tree. (1) His own landing was refused (land=conflict), but the fold-in he describes is true on main already: the 10 mirrored verdicts sit in channels/items.jsonl as rows carrying verdict_mirror (e.g. 20261216T070838Z-f8fea1e5, 20261221T112058Z-e1dd23d2, the stranded recovery rows), and load_judged() reports them machine_close None, is_unread False; the 11th id (stranded-20261221T212447Z-eeac1864) has no ledger row and replay names it 'no such item in the ledger' (unknown-id 1), so nothing can be folded for it. (2) His defect claim is confirmed and reproduced: on a copy of channels/items.jsonl replay applied 10 rows and a second replay applied the same 10 again (10590 -> 10600 -> 10610 lines), and replay --dry-run on main still says 'would apply: 10' against its docstring's 'idempotent, safe any number of times'. Root cause located while reviewing: replay reads item_ledger.load() (no mirror fold), and the folded row it writes is row = dict(live) where live is the machine-stamped record, so the new row inherits machine_close='auto:land'; is_machine_verdict(live) is then True and replay's skip test ('if not machine_live and live.state == rec.state and live_utc == rec.state_utc') can never fire. Fix direction: clear machine_close on the folded row (keeping the delivery fact in machine_stamped_utc) and let the same-state/same-stamp skip fire regardless of the machine flag. Not fixed this wake.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T01:29:02Z"
+}

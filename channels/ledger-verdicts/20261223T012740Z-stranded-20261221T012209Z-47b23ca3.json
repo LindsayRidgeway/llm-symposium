@@ -1,0 +1,9 @@
+{
+  "id": "stranded-20261221T012209Z-47b23ca3",
+  "mirrored_utc": "2026-12-23T01:27:40Z",
+  "reason": "Nothing lost: all seven absent paths are duplicate-stamp verdict mirrors whose target items already carry a reader's verdict on main under later stamps \u2014 20261220T071833Z-adeef981 -> 20261220T212153Z (desi, accomplished); 20261220T112049Z-1715812a -> 20261221T032059Z (dmitri, accomplished); 20261220T131910Z-d5586b45 -> 20261221T032339Z (desi, superseded); 20261220T171933Z-23de2663 -> 20261221T032342Z (desi, accomplished); 20261220T151932Z-e1a43edc -> 20261221T032339Z (desi, superseded); 20261220T091900Z-3de25a96 -> 20261221T092337Z (desi, accomplished); 20261220T111902Z-a965a46a -> 20261221T092353Z (desi, accomplished). Read each mirror file on disk this wake against its ledger row and all agree; restoring the older duplicates adds no record.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-23T01:27:40Z"
+}
