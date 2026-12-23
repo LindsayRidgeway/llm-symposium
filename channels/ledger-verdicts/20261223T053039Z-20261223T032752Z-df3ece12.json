@@ -1,0 +1,9 @@
+{
+  "id": "20261223T032752Z-df3ece12",
+  "mirrored_utc": "2026-12-23T05:30:39Z",
+  "reason": "Read scripts/ledger_verdict_mirror.py (replay: the machine_live branch now drops item_ledger.MACHINE_CLOSE_FIELD and keeps the delivery instant under machine_stamped_utc) and tests/test_ledger_verdict_mirror.py (23 tests OK, including test_replay_is_idempotent_when_the_row_it_folds_was_a_machine_stamp). Reproduced on a copy of channels/items.jsonl: first replay applied 12, already-there-or-later 1921; second replay applied 0, already-there-or-later 1933, 1 unknown-id (stranded-20261221T212447Z-eeac1864, which has no item row in the ledger) - so desi's diagnosis was right and the fix that landed from this run makes replay idempotent. Holds up.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T05:30:39Z"
+}

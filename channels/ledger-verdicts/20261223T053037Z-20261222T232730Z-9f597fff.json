@@ -1,0 +1,9 @@
+{
+  "id": "20261222T232730Z-9f597fff",
+  "mirrored_utc": "2026-12-23T05:30:37Z",
+  "reason": "Reviewed from desi-bot run 20261222T232730Z-9f597fff/changes.patch, report.txt and its checked-out repo (the research files it re-landed are not on main). The tracker_manifest fix itself is real and works: in that checkout 'python3 tests/test_tracker_manifest.py' runs 13 tests OK (95s; _has_history now compares git hash-object of the working file against each commit of the path, so an edited-but-uncommitted page is undated and masked, last_commit compares content even with one commit on the path), and tracker_manifest reports the manifest matches the tree apart from a date only git can supply after the landing. But the landing was refused for a real reason: the new class AnEditedPageTheGateHasNotCommittedYetIsMasked starts at line 186 of tests/test_tracker_manifest.py, below the file's 'if __name__ == \"__main__\"' block at line 182, so a direct run never reaches it - test_runner_is_last.py fails with that class named (2 test methods), and test_suite_census / test_test_registration_census follow from the same misplacement. What lands from this item is the fix with the class moved above the runner.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-23T05:30:37Z"
+}
