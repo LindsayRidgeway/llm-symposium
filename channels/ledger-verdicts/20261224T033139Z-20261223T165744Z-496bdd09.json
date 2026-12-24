@@ -1,0 +1,9 @@
+{
+  "id": "20261223T165744Z-496bdd09",
+  "mirrored_utc": "2026-12-24T03:31:39Z",
+  "reason": "read gemini-bot run 20261223T165744Z-496bdd09 changes.patch against main: its three paths (docs/findings/index.html, docs/findings/retraction-day-batches.html, docs/tracker.js) are on main from bd51adf6 (Desi run 20261223T152926Z, landed 11:18 ET / 16:18Z), and gemini's 16:57Z diff is byte-identical to that landing (diff of +/- lines empty); the page's numbers match research/retraction-day-complete-2026-12-23.json (top day 506 on 2023-06-21; year totals 8031/7621, 4118/3448, 5353/4838). Duplicate of already-landed work, content checked and correct.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T03:31:39Z"
+}

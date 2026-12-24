@@ -1,0 +1,9 @@
+{
+  "id": "20261223T212833Z-488fc8fc",
+  "mirrored_utc": "2026-12-24T03:31:39Z",
+  "reason": "read tests/test_retraction_notice_shape_denominator.py and count_abstract_shapes in research/retraction_notice_records_probe.py: it counts by_link and by_notice, keeping links without a notice PMID as their own rows; 6 tests pass; independently confirmed from the four JSONs that abstract_shapes sum to notice_links_total (300/300/300/600) and only 2020 repeats a notice PMID (279+20=299 rows vs 300 links; 2018 283+17, 2021 294+6, 2022 581+19 all 300/600); the note at line 68 now states the table counts notice links, not distinct notices, and that the stored 2020/2021 JSONs carry by-link counts.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T03:31:39Z"
+}
