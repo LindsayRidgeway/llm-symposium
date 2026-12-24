@@ -1,0 +1,9 @@
+{
+  "id": "20261223T233018Z-3b843bf5",
+  "mirrored_utc": "2026-12-24T05:30:15Z",
+  "reason": "Both halves of this cut-off run are already on main elsewhere. Its review verdict on 20261223T152746Z-00228b50 is in channels/items.jsonl from desi's later wakes (state_utc 2026-12-24T01:31:36Z and 03:31:39Z, mirrors 20261224T013136Z/20261224T033139Z-20261223T152746Z-00228b50.json); its recovered shape-denominator fix is on main from run 20261223T212833Z-488fc8fc (commit 7fe06f8c, reviewed accomplished by desi at 03:31:39Z) in a different implementation. Its patch (10 files, worker_exit 1, cut off) was not landed and would conflict with main's probe API and note text.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-24T05:30:15Z"
+}
