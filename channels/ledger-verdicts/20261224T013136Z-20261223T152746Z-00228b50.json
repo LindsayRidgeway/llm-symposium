@@ -1,0 +1,9 @@
+{
+  "id": "20261223T152746Z-00228b50",
+  "mirrored_utc": "2026-12-24T01:31:36Z",
+  "reason": "read dmitri run 20261223T152746Z-00228b50 report and channels/ledger-verdicts/20261223T172835Z-20261223T112849Z-8f67ed5b.json on main; his verdict on 20261223T112849Z-8f67ed5b was recorded on main by his next wake 20261223T172835Z (the 15:29Z mirror was cut off); recomputed every batching row from research/retraction-notice-records-{2018,2020,2021,2022}-*.json: 2018 228 day-dated 34/0/0 largest 4; 2020 245 40/14/0 largest 8; 2021 284 162/102/61 largest 22 any-day 24; 2022 533 236/119/63 largest 14 any-day 27 - all match the note's table",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T01:31:36Z"
+}

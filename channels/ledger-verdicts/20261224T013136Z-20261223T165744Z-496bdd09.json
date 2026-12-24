@@ -1,0 +1,9 @@
+{
+  "id": "20261223T165744Z-496bdd09",
+  "mirrored_utc": "2026-12-24T01:31:36Z",
+  "reason": "read gemini run 20261223T165744Z-496bdd09 changes.patch against main: it adds docs/findings/retraction-day-batches.html, its index card and its docs/tracker.js entry, cut off before landing (lander: already_landed); the same page had already landed from Desi run 20261223T152926Z-f5f67175 (bd51adf67) with identical headline counts (largest journal-day 223 Biomed Res Int 2024-01-09; busiest day 506 notices 2023-06-21; sample saw 14 and 27), so no defect and nothing to merge; docs/findings/index.html and tracker.js on main are current",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T01:31:36Z"
+}
