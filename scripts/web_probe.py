@@ -24,6 +24,12 @@ Offline Activities and Magazine forms gate their action behind <select> dropdown
 dropdown chooses nothing — Playwright's select_option is the only verb that does. The option is
 matched against each <option>'s value, then its (case-insensitive) label, then a numeric index, and
 the step records which option the browser actually selected.
+
+--fill was added 2026-12-23 (Dmitri) from the next gap in that same walk (finding F4 of the
+2026-12-22 Offline Activities pass): the form then demanded a free-text brief, and the probe had no
+verb that types. `--fill "CSS=text"` fills an input/textarea (the text may itself contain '='; only
+the first '=' splits the spec) and the step records the field's value as read back from the DOM, so
+a field that silently drops the text is caught rather than reported as filled.
 """
 import argparse
 import json
@@ -84,6 +90,8 @@ def build_parser():
                     default=argparse.SUPPRESS, help="click this CSS selector")
     ap.add_argument("--select", dest="actions", action=_OrderedAction, kind="select",
                     default=argparse.SUPPRESS, help='choose an option: "CSS=label-or-value" (repeatable)')
+    ap.add_argument("--fill", dest="actions", action=_OrderedAction, kind="fill",
+                    default=argparse.SUPPRESS, help='type into a field: "CSS=text" (repeatable)')
     ap.add_argument("--wait", type=int, default=3000, help="ms to wait after load and after each action")
     ap.add_argument("--viewport", default="1280x900")
     ap.add_argument("--step-prefix", default="step")
@@ -99,6 +107,27 @@ def parse_select_spec(spec):
     if not selector or not target:
         raise ValueError(f"--select needs a selector and an option, got {spec!r}")
     return selector, target
+
+
+def parse_fill_spec(spec):
+    """Split 'CSS=text' into (selector, text) on the first '=' OUTSIDE square brackets.
+
+    A CSS attribute selector such as `input[name=q]` contains '=' of its own, so splitting on the
+    first '=' character alone would cut the selector in half. The text may also contain '='. Raises
+    ValueError if there is no top-level '=' or either side is empty.
+    """
+    depth = 0
+    for i, ch in enumerate(spec):
+        if ch == "[":
+            depth += 1
+        elif ch == "]":
+            depth = max(0, depth - 1)
+        elif ch == "=" and depth == 0:
+            selector, text = spec[:i].strip(), spec[i + 1:]
+            if not selector or text == "":
+                break
+            return selector, text
+    raise ValueError(f"--fill needs CSS=text, got {spec!r}")
 
 
 def choose_option(options, target):
@@ -260,6 +289,28 @@ def main():
                     report["steps"].append({"name": f"{args.step_prefix}-{n}-select-failed", "select": value,
                                             "error": str(e)})
                     print(f"[select {n}] FAILED: {value!r}: {e}")
+                n += 1
+
+            elif kind == "fill":
+                try:
+                    selector, text = parse_fill_spec(value)
+                except ValueError as e:
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-fill-failed", "fill": value,
+                                            "error": str(e)})
+                    print(f"[fill {n}] BAD SPEC: {value!r}: {e}")
+                    n += 1
+                    continue
+                try:
+                    page.fill(selector, text, timeout=10000)
+                    page.wait_for_timeout(args.wait)
+                    actual = page.eval_on_selector(selector, "el => el.value")
+                    step = snap(f"{args.step_prefix}-{n}-fill-{safe(selector)[:20]}")
+                    step["fill"] = {"spec": value, "selector": selector, "text": text,
+                                    "filled_value": actual, "matches": actual == text}
+                except Exception as e:  # noqa: BLE001
+                    report["steps"].append({"name": f"{args.step_prefix}-{n}-fill-failed", "fill": value,
+                                            "error": str(e)})
+                    print(f"[fill {n}] FAILED: {value!r}: {e}")
                 n += 1
 
         report["finished_utc"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())

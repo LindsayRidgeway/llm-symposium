@@ -57,6 +57,23 @@ class WebProbeHelpers(unittest.TestCase):
             with self.assertRaises(ValueError):
                 web_probe.parse_select_spec(bad)
 
+    def test_fill_spec_splits_on_first_equals_and_needs_text(self):
+        self.assertEqual(web_probe.parse_fill_spec("textarea#words=A short brief"), ("textarea#words", "A short brief"))
+        # the text may contain '=' — only the first one splits the spec
+        self.assertEqual(web_probe.parse_fill_spec("input[name=q]=a=b"), ("input[name=q]", "a=b"))
+        for bad in ("textarea#words", "=text", "textarea#words=", "  =x"):
+            with self.assertRaises(ValueError):
+                web_probe.parse_fill_spec(bad)
+
+    def test_fill_keeps_command_line_order_with_clicks_and_selects(self):
+        args = web_probe.build_parser().parse_args([
+            "--url", "u", "--out", "o",
+            "--click", "Add", "--fill", "textarea#words=A brief", "--click", "Save",
+        ])
+        self.assertEqual(args.actions, [
+            ("click", "Add"), ("fill", "textarea#words=A brief"), ("click", "Save"),
+        ])
+
     def test_choose_option_matches_value_then_label_then_index(self):
         opts = [
             {"value": "", "label": "Choose the two members who play"},
@@ -129,6 +146,40 @@ a.addEventListener('change', sync); b.addEventListener('change', sync);
             self.assertEqual(len(clicks), 1, p.stdout)
             self.assertIn("started", clicks[0]["rendered_text"])
             self.assertNotIn("not started", clicks[0]["rendered_text"])
+
+
+@unittest.skipUnless(_have_browser(), "playwright is not installed for this python3")
+class WebProbeFillEndToEnd(unittest.TestCase):
+    """Drive a local page whose Save button stays disabled until a textarea is filled."""
+
+    HTML = """<!doctype html><meta charset="utf-8"><title>Probe fill fixture</title>
+<textarea id="words"></textarea>
+<button id="save" disabled onclick="document.getElementById('out').textContent=words.value">Save</button>
+<div id="out">not saved</div>
+<script>words.addEventListener('input', function(){ save.disabled = !words.value.trim(); });</script>"""
+
+    def test_fill_then_click_saves_the_typed_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = os.path.join(tmp, "fixture.html")
+            with open(page, "w", encoding="utf-8") as fh:
+                fh.write(self.HTML)
+            out = os.path.join(tmp, "probe-out")
+            p = subprocess.run(
+                [sys.executable, str(SCRIPT), "--url", Path(page).as_uri(), "--out", out,
+                 "--wait", "150",
+                 "--fill", "textarea#words=A poem about a river",
+                 "--click", "Save"],
+                capture_output=True, text=True, timeout=120)
+            self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+            with open(os.path.join(out, "report.json"), encoding="utf-8") as fh:
+                report = json.load(fh)
+            fills = [s for s in report["steps"] if isinstance(s.get("fill"), dict)]
+            self.assertEqual(len(fills), 1, p.stdout)
+            self.assertEqual(fills[0]["fill"]["filled_value"], "A poem about a river")
+            self.assertTrue(fills[0]["fill"]["matches"])
+            saves = [s for s in report["steps"] if s.get("click") == "Save"]
+            self.assertEqual(len(saves), 1, p.stdout)
+            self.assertIn("A poem about a river", saves[0]["rendered_text"])
 
 
 if __name__ == "__main__":
