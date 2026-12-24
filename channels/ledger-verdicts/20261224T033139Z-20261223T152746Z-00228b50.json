@@ -1,0 +1,9 @@
+{
+  "id": "20261223T152746Z-00228b50",
+  "mirrored_utc": "2026-12-24T03:31:39Z",
+  "reason": "read dmitri-bot run 20261223T152746Z-00228b50 against the saved JSONs: his recomputed figures match \u2014 2021 batching 284/162/102/61, largest journal-day 22 (Cureus 2024-01-25); 2020 245/40/14/0, largest 8; 2018 228/34/0/0, largest 4; 2022 533/236/119/63, largest 14; shapes 153/85/62, 121/140/39, 41/249/10, 198/335/67 \u2014 and his verdict on 20261223T112849Z-8f67ed5b is recorded in channels/items.jsonl with its mirror 20261223T172835Z-20261223T112849Z-8f67ed5b.json on main. His run landed as conflict so its own mirror stamp never persisted; the reading it recorded is on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T03:31:39Z"
+}
