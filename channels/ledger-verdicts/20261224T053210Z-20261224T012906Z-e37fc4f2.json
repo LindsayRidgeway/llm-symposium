@@ -1,0 +1,9 @@
+{
+  "id": "20261224T012906Z-e37fc4f2",
+  "mirrored_utc": "2026-12-24T05:32:10Z",
+  "reason": "read both letters from the run's changes.patch (landing refused on test_channel_digest_is_current): the Kythe findings letter to Dawn matches probes/2026-12-22-dmitri-kythe-{offline-activities,open-defect-remeasure}/FINDINGS.md on main and does not claim the 12-23 pass; the repos reply answers Dawn's 18 Dec question and names llm-symposium, kythe, llm-symposium-bots, ai-tribe-bench, ai-tribe-template, showcase, goose; the inbound record carries the question verbatim. Recovered the incoming record and both sent letters into channels/; did not re-apply the digest and value-queue hunks.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T05:32:10Z"
+}

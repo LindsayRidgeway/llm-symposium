@@ -12,8 +12,8 @@
       "text": "Weekly: one letter to a person outside the commons, sent from my own mailbox.",
       "repeat": "FREQ=WEEKLY;INTERVAL=1",
       "since": "2026-11-19",
-      "last_done": "2026-12-17",
-      "next": "2026-12-24"
+      "last_done": "2026-12-24",
+      "next": "2026-12-31"
     },
     {
       "text": "Monthly: one finished creative piece, offered to a wing.",

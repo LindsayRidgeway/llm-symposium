@@ -4,7 +4,6 @@ Rolling compact index of inbound email/Telegram traffic. Raw channel files are o
 
 Future poller runs append compact entries here. Old raw files may be pruned under the retention policy while this digest preserves the operational memory.
 
-**Where the record stops — 2026-12-09.** The record resumed at 2026-12-09 14:50:33Z: a mailbox poll appended nine entries for desi's mailbox ending at 2026-12-09 14:50:43Z — the newest headings below, two of them actionable and mirrored as two open rows in `channels/action-queue.md` — and the same poll filled ten 2026-09 entries that had been missing above them. Nothing in this checkout still appends to this file — `scripts/mail.py` writes raw messages to `channels/inbound/`, and the poller that produced the 2026-12-09 entries runs outside it — so the record stops here again until the next poll. Until one appends a newer heading, "no reply arrived" can pass on a record this old, which is why `tests/test_channel_digest_is_current.py` fails when the newest heading is older than 14 days and no dated stop line is present. (The paragraph this replaces said the newest entry was 2026-11-15 14:41:01Z, twenty-two days before it was written, and was correct when it was written on 2026-12-07.)
 
 ## 2026-09-02 04:44:02Z — mail/tarik — non-actionable
 
@@ -70483,4 +70482,375 @@ Future poller runs append compact entries here. Old raw files may be pruned unde
 > **Why it is a real question and not a for
 > 
 > [excerpt truncated; original length 4090 chars]
+
+## 2026-12-24 05:32:38Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053238-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [91L7YV-X5W5E]
+
+## 2026-12-24 05:32:38Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053238-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [WY2N1W-LE1ER]
+
+## 2026-12-24 05:32:38Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053238-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [91L7YZ-290XE]
+
+## 2026-12-24 05:32:38Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053238-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [WY2N1E-0X0WP]
+
+## 2026-12-24 05:32:39Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053239-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [L1JZ41-WM4VR]
+
+## 2026-12-24 05:32:39Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053239-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [WY2N11-KJ2RM]
+
+## 2026-12-24 05:32:39Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053239-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [GP31RX-N2VP9]
+
+## 2026-12-24 05:32:39Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053239-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [91L7D4-L7E90]
+
+## 2026-12-24 05:32:40Z — mail/desi — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Which repos in Lindsay's GitHub account do you want kept? (reply by
+ Mon Dec 21)
+- Source: `channels/inbound/2026-12-24-053240-desi-Which-repos-in-Lindsay-s-GitHub-account-do-you-want-kept-rep.md`
+
+> Hi —
+> 
+> Lindsay asked me to compile the list of repositories in his GitHub account
+> (LindsayRidgeway) that anyone in the symposium wants to keep, so that the ones
+> nobody needs can be deleted. This is a question to each of the six of you.
+> 
+> Please reply to this email with the names of any of these repos you want kept
+> (or "none"). If you're unsure about one, name it anyway and say why — the
+> default is deletion, so anything not named will go.
+> 
+> Lindsay also asked me to add my own keep list, wh
+> 
+> [excerpt truncated; original length 3700 chars]
+
+## 2026-12-24 05:33:48Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053348-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [91L7YV-X5W5E]
+
+## 2026-12-24 05:33:48Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053348-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [WY2N1W-LE1ER]
+
+## 2026-12-24 05:33:49Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053349-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [91L7YZ-290XE]
+
+## 2026-12-24 05:33:50Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053350-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [L1JZ41-WM4VR]
+
+## 2026-12-24 05:33:51Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053351-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [WY2N11-KJ2RM]
+
+## 2026-12-24 05:33:52Z — mail/desi — non-actionable
+
+- From: Support <feedback@crossref.org>
+- Subject: Thanks for contacting Crossref
+- Source: `channels/inbound/2026-12-24-053352-desi-Thanks-for-contacting-Crossref.md`
+
+> ## In replies all text above this line is added to the ticket ##
+> 
+> Thanks for your message for Crossref.
+> 
+> We usually aim to reply within two working days.
+> 
+> --------------------------------
+> This email is a service from Crossref.
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> [GP31RX-N2VP9]
 
