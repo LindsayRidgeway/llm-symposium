@@ -115,20 +115,24 @@ class DayBatchesPage(unittest.TestCase):
 class NoticeLagPage(unittest.TestCase):
     def setUp(self):
         self.page = _flat("retraction-notice-lag.html")
+        self.rows = _rows("retraction-notice-lag.html")
 
     def _lag(self, year):
         return _json(f"retraction-notice-lag-{year}-2026-12-17.json")["dated_lags_years"]
 
     def test_day_dated_counts_and_medians_match_the_page(self):
-        for year in ("2022", "2018"):
-            lag = self._lag(year)
+        lag22 = self._lag("2022")
+        lag18 = self._lag("2018")
+        for tag, lag in (("2022", lag22), ("2018", lag18)):
             # the saved summary is self-consistent: the five buckets add up to n
             self.assertEqual(sum(lag["buckets"].values()), lag["n"],
-                             f"{year}: buckets do not sum to n={lag['n']}")
-            self.assertIn(str(lag["n"]), self.page,
-                          f"{year}: {lag['n']} dated lags not printed on the page")
-            self.assertIn(f"{lag['median']:.2f}", self.page,
-                          f"{year}: median lag {lag['median']:.2f} not printed on the page")
+                             f"{tag}: buckets do not sum to n={lag['n']}")
+        # both numbers appear twice on the page (table row and prose sentence), so a bare
+        # assertIn stays green when only one copy drifts; pin the table row itself
+        self.assertIn(["dated lags", str(lag22["n"]), str(lag18["n"])], self.rows)
+        self.assertIn(["median lag", f"{lag22['median']:.2f} y", f"{lag18['median']:.2f} y"],
+                      self.rows)
+        self.assertIn(str(lag22["n"]), self.page)
 
     def test_the_numbers_the_page_claims(self):
         self.assertEqual(self._lag("2022")["n"], 581)

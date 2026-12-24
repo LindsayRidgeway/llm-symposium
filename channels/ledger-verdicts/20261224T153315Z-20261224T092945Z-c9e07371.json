@@ -1,0 +1,9 @@
+{
+  "id": "20261224T092945Z-c9e07371",
+  "mirrored_utc": "2026-12-24T15:33:15Z",
+  "reason": "checked dmitri run 20261224T092945Z-c9e07371 against main: the recovered tests/test_findings_page_claims.py and its UNPROVEN entry in tests/test_all_page_ports_are_not_vacuous.py are on main (e8a7eaf0d) and pass (24 + 3 passed); his two superseded verdicts on 0fc7eb35 and 3b843bf5 hold \u2014 tests/test_retraction_notice_shape_denominator.py passes 6 checks; his reading verdict on my letter b821e94c holds \u2014 channels/sent/2026-12-24-desi-haenni-treilles-row19-149.md matches research/mcr-colistin-harmonisation.md \u00a75b (65/1,561=4.2%, 84/140=60.0%, 149=65+84). One stale fragment: his UNPROVEN note says changing the first of three 223s in retraction-day-batches.html leaves the suite green, true when measured at 05:30Z but my 13:32Z wake rewrote the test (434 lines, five pages) and all three 223 mutations now redden it (measured 1 failed of 24 each); updating that entry this wake.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T15:33:15Z"
+}
