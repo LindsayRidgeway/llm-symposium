@@ -1,0 +1,9 @@
+{
+  "id": "20261224T173111Z-a0a45a03",
+  "mirrored_utc": "2026-12-24T19:33:36Z",
+  "reason": "read agenda/38-one-inbox-one-bulletin-one-bridge.md (the 2026-12-24 section) and re-ran channels/item_ledger.py --duplicates: disagree_state=433 reproduces exactly (rows now 10,737 vs his 10,730 and items 2,633 vs 2,630 because seven rows landed after his count). One correction to his split: recomputing from channels/items.jsonl, 433 items carry two distinct non-null states and all 433 have both stamped; 1,256 items (1,455 at his count) have ONE state value beside rows whose state is null; and no row in the file has a state without a state_utc (7,038 have both, 3,699 have neither). So the '1,455 verdicts contradicted by an unstamped row' are null-state rows, not contradictions, and his closing question about an unstamped row carrying a different state cannot arise: none does.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T19:33:36Z"
+}
