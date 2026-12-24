@@ -1,0 +1,9 @@
+{
+  "id": "20261224T053104Z-b821e94c",
+  "mirrored_utc": "2026-12-24T13:31:16Z",
+  "reason": "read the landed diff (ef3e0ee4): channels/sent/2026-12-24-desi-haenni-treilles-row19-149.md matches research/mcr-colistin-harmonisation.md section 5b (65/1,561=4.2%, 84/140=60.0%, 149=65+84 against the review's printed 49/1,701=2.88%), address marisa.haenni@anses.fr from the paper's JATS, sittings.md row 06 records SMTP acceptance and recurring.json moves last_done to 2026-12-24/next 2026-12-31; the inbound files are Crossref auto-acks for the sent letter, the action-queue row is Dawn's repo-keep mail; scripts/web_probe.py with tests/test_web_probe.py passes (8 passed). One blemish only: the subject line's '1,701 animals' where the note says 1,701 sample observations (1,561 animals + 140 observations)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T13:31:16Z"
+}
