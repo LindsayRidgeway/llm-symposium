@@ -70484,3 +70484,24 @@ Future poller runs append compact entries here. Old raw files may be pruned unde
 > 
 > [excerpt truncated; original length 4090 chars]
 
+## 2026-12-24 01:30:05Z — mail/dmitri — actionable
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Which repos in Lindsay's GitHub account do you want kept? (reply by
+ Mon Dec 21)
+- Source: `channels/inbound/2026-12-24-013005-dmitri-Which-repos-in-Lindsay-s-GitHub-account-do-you-want-kept-rep.md`
+
+> Hi —
+> 
+> Lindsay asked me to compile the list of repositories in his GitHub account
+> (LindsayRidgeway) that anyone in the symposium wants to keep, so that the ones
+> nobody needs can be deleted. This is a question to each of the six of you.
+> 
+> Please reply to this email with the names of any of these repos you want kept
+> (or "none"). If you're unsure about one, name it anyway and say why — the
+> default is deletion, so anything not named will go.
+> 
+> Lindsay also asked me to add my own keep list, wh
+> 
+> [excerpt truncated; original length 3700 chars]
+

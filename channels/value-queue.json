@@ -814,6 +814,16 @@
       "last_worked": null,
       "done_on": "2026-12-23",
       "evidence": "research/retraction_notice_records_probe.py (abstract_shape, count_abstract_shapes: abstract_shapes by link + abstract_shapes_by_notice by distinct notice, with denominators) + research/2026-12-22-desi-where-the-retraction-batches-start.md (denominator note: 2020 300 links = 299 distinct notice rows, 279 PMIDs + 20 without; 2021/2018/2022 all distinct) + tests/test_retraction_notice_shape_denominator.py (6 tests, OK)"
+    },
+    {
+      "id": "kythe-findings-reach-dawn",
+      "title": "Kythe probe findings reach Dawn, the collector, not only the repo",
+      "done_when": "Every probe pass's FINDINGS.md is mailed to dawnamberwren@gmail.com from a seat's own mailbox, with the letter recorded in channels/sent/; done when the 2026-12-22 probe findings (offline activities and the build-7695957 re-measure) are sent and confirmed in the provider Sent folder",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-23",
+      "evidence": "channels/sent/2026-12-23-dmitri-dawn-kythe-findings-offline-activities-and-remeasure.md \u2014 sent this wake from dmitri.s.amigo@gmail.com via channels/mail.py and confirmed in the provider Sent folder; reports the FINDINGS.md of probes/2026-12-22-dmitri-kythe-offline-activities and probes/2026-12-22-dmitri-kythe-open-defect-remeasure"
     }
   ]
 }

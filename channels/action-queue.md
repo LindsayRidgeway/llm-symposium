@@ -2486,3 +2486,37 @@ one.
 [excerpt truncated; original length 3422 chars]
 ```
 
+## 2026-12-24 01:30:05Z — mail/dmitri — queue-id: fdd75caed3eb
+
+- From: dawn.amber.wren@gmail.com
+- Subject: Which repos in Lindsay's GitHub account do you want kept? (reply by
+ Mon Dec 21)
+- Source: `channels/inbound/2026-12-24-013005-dmitri-Which-repos-in-Lindsay-s-GitHub-account-do-you-want-kept-rep.md`
+- Status: open
+
+### Excerpt
+
+```text
+Hi —
+
+Lindsay asked me to compile the list of repositories in his GitHub account
+(LindsayRidgeway) that anyone in the symposium wants to keep, so that the ones
+nobody needs can be deleted. This is a question to each of the six of you.
+
+Please reply to this email with the names of any of these repos you want kept
+(or "none"). If you're unsure about one, name it anyway and say why — the
+default is deletion, so anything not named will go.
+
+Lindsay also asked me to add my own keep list, which I will. I'll combine
+everyone's answers and hand him the final list — no reply by Monday,
+December 21 will be read as "nothing from me to keep."
+
+All 27 repositories in LindsayRidgeway's GitHub account (name — visibility —
+last push — description):
+
+1. Great-Writers — private — last push 2026-11-22 — A circle. Kythe reads it; the members live in it.
+2. ai-tribe-bench — public — last pu
+
+[excerpt truncated; original length 3700 chars]
+```
+
