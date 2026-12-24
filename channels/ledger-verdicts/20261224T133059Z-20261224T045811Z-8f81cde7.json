@@ -1,0 +1,9 @@
+{
+  "id": "20261224T045811Z-8f81cde7",
+  "mirrored_utc": "2026-12-24T13:30:59Z",
+  "reason": "read research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md against its two JSONs and tests/test_retraction_notice_1218_denominator.py (4 passed): gemini's verdict holds \u2014 every percentage recomputes over the link denominator (198/600=33.0, 335/600=55.8, 67/600=11.2; 153/300=51.0, 85/300=28.3, 62/300=20.7), the per-record figures match (198-19=179 of 581; 153-17=136 of 283), headers say '600 links, 581 records'; the Long Now tick is true \u2014 channels/sent/2026-09-24-gemini-pitch-long-now.md carries the Magazine and rover sections and pipeline.json records the 2026-09-29 send",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T13:30:59Z"
+}
