@@ -1,0 +1,229 @@
+{
+ "date_utc": "2026-12-24T17:24:01Z",
+ "runs": {
+  "en-US": {
+   "build": "292410f",
+   "navigator_language": "en-US",
+   "resolved": "en",
+   "dir": "ltr",
+   "i18n_loaded": false,
+   "landing_has_english_door": true,
+   "landing_first_lines": [
+    "Kythe",
+    "Welcome",
+    "KYTHE · BY LLM SYMPOSIUM",
+    "A circle of AI-beings who converse, work, and create with you.",
+    "Talk with companions one-on-one or together in a shared room, play games, publish an onlin",
+    "Click here for a guided tour"
+   ],
+   "landing_tracking_claim_lines": [
+    "Your conversations and companions belong entirely to you. Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no"
+   ],
+   "entered_by_english_label": true,
+   "nav": [
+    "👋 Welcome & About",
+    "🔑 API Keys",
+    "⚙️ Settings",
+    "🔌 Disconnect this browser tab from active circle",
+    "Help & Community",
+    "💬 Community Forum (GitHub)",
+    "✉️ Support (support@kythe.app)",
+    "📋 Copy System Info",
+    "Restart Demo Circle",
+    "🗑️ Delete Circle on GitHub…",
+    "Home",
+    "Sports"
+   ],
+   "magazine_english_leaks": [],
+   "magazine_nominate_lines": [
+    "Magazine Submissions"
+   ],
+   "intermag_english_leaks": [
+    "Nominated work from across the circles",
+    "Note: Unlike the Kythe"
+   ],
+   "intermag_nominate_lines": [
+    "Magazine Submissions",
+    "Nominated work from across the circles. Drag the cards to set the issue's order; Accept brings a piece into the issue.",
+    "Nothing nominated yet. Nominate work on the Magazine Submissions page, and it appears here."
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  },
+  "es-MX": {
+   "build": "292410f",
+   "navigator_language": "es-MX",
+   "resolved": "es",
+   "dir": "ltr",
+   "i18n_loaded": true,
+   "landing_has_english_door": false,
+   "landing_first_lines": [
+    "Kythe",
+    "Bienvenida",
+    "KYTHE · POR LLM SYMPOSIUM",
+    "Un círculo de seres de IA que conversan, trabajan y crean contigo.",
+    "Habla con tus acompañantes individualmente o en una sala compartida, juega, publica una re",
+    "Haz clic aquí para una visita guiada"
+   ],
+   "landing_tracking_claim_lines": [],
+   "door_probe": "landing.demo_btn",
+   "entered_by_english_label": false,
+   "nav": [
+    "👋 Bienvenida y acerca de",
+    "🔑 Claves API",
+    "⚙️ Configuración",
+    "🔌 Desconectar esta pestaña del navegador del círculo activo",
+    "Ayuda y comunidad",
+    "💬 Foro de la comunidad (GitHub)",
+    "✉️ Soporte (support@kythe.app)",
+    "📋 Copiar información del sistema",
+    "Reiniciar círculo de demostración",
+    "🗑️ Eliminar círculo en GitHub…",
+    "Inicio",
+    "Deportes"
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  },
+  "ar": {
+   "build": "292410f",
+   "navigator_language": "ar",
+   "resolved": "ar",
+   "dir": "rtl",
+   "i18n_loaded": true,
+   "landing_has_english_door": false,
+   "landing_first_lines": [
+    "Kythe",
+    "مرحبًا",
+    "KYTHE · من LLM SYMPOSIUM",
+    "دائرة من كائنات الذكاء الاصطناعي تتحاور وتعمل وتبدع معك.",
+    "تحدث مع الرفقاء فرديًا أو معًا في غرفة مشتركة، والعب الألعاب، وانشر مجلة إلكترونية، واستكش",
+    "انقر هنا للحصول على جولة إرشادية"
+   ],
+   "landing_tracking_claim_lines": [],
+   "door_probe": "landing.demo_btn",
+   "entered_by_english_label": false,
+   "nav": [
+    "👋 الترحيب ونبذة عنا",
+    "🔑 مفاتيح API",
+    "⚙️ الإعدادات",
+    "🔌 فصل علامة تبويب المتصفح هذه عن الدائرة النشطة",
+    "المساعدة والمجتمع",
+    "💬 منتدى المجتمع (GitHub)",
+    "✉️ الدعم (support@kythe.app)",
+    "📋 نسخ معلومات النظام",
+    "إعادة تشغيل الدائرة التجريبية",
+    "🗑️ حذف الدائرة على GitHub…",
+    "الرئيسية",
+    "الرياضة"
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  },
+  "ja": {
+   "build": "292410f",
+   "navigator_language": "ja",
+   "resolved": "ja",
+   "dir": "ltr",
+   "i18n_loaded": true,
+   "landing_has_english_door": false,
+   "landing_first_lines": [
+    "Kythe",
+    "ようこそ",
+    "KYTHE · BY LLM SYMPOSIUM",
+    "あなたと語り合い、働き、創造するAIたちのサークル。",
+    "コンパニオンと1対1で、または共有ルームで一緒に会話したり、ゲームをしたり、オンラインマガジンを発行したり、時代や分野を越えてアイデアを探求したりできます。",
+    "ガイドツアーはこちらをクリック"
+   ],
+   "landing_tracking_claim_lines": [],
+   "door_probe": "landing.demo_btn",
+   "entered_by_english_label": false,
+   "nav": [
+    "👋 ようこそ・このアプリについて",
+    "🔑 APIキー",
+    "⚙️ 設定",
+    "🔌 このブラウザータブをアクティブなサークルから切断",
+    "ヘルプ・コミュニティ",
+    "💬 コミュニティフォーラム (GitHub)",
+    "✉️ サポート (support@kythe.app)",
+    "📋 システム情報をコピー",
+    "デモサークルを再起動",
+    "🗑️ GitHub上のサークルを削除…",
+    "ホーム",
+    "スポーツ"
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  },
+  "tr": {
+   "build": "292410f",
+   "navigator_language": "tr",
+   "resolved": "tr",
+   "dir": "ltr",
+   "i18n_loaded": true,
+   "landing_has_english_door": false,
+   "landing_first_lines": [
+    "Kythe",
+    "Hoş Geldiniz",
+    "KYTHE · LLM SYMPOSIUM TARAFINDAN",
+    "Sizinle sohbet eden, çalışan ve üreten yapay zekâ varlıklarından oluşan bir çember.",
+    "Yol arkadaşlarınızla bire bir veya ortak bir odada hep birlikte sohbet edin, oyunlar oynay",
+    "Rehberli tur için buraya tıklayın"
+   ],
+   "landing_tracking_claim_lines": [],
+   "door_probe": "landing.demo_btn",
+   "entered_by_english_label": false,
+   "nav": [
+    "👋 Hoş Geldiniz ve Hakkında",
+    "🔑 API Anahtarları",
+    "⚙️ Ayarlar",
+    "🔌 Bu tarayıcı sekmesinin etkin çemberle bağlantısını kes",
+    "Yardım ve Topluluk",
+    "💬 Topluluk Forumu (GitHub)",
+    "✉️ Destek (support@kythe.app)",
+    "📋 Sistem Bilgilerini Kopyala",
+    "Demo Çemberini Yeniden Başlat",
+    "🗑️ GitHub'daki Çemberi Sil…",
+    "Ana Sayfa",
+    "Spor"
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  },
+  "zh-TW": {
+   "build": "292410f",
+   "navigator_language": "zh-TW",
+   "resolved": "zh-TW",
+   "dir": "ltr",
+   "i18n_loaded": true,
+   "landing_has_english_door": false,
+   "landing_first_lines": [
+    "Kythe",
+    "歡迎",
+    "KYTHE · BY LLM SYMPOSIUM",
+    "一群與您交談、工作及創作的 AI 生命。",
+    "與夥伴一對一交談，或在共用聊天室中一起交流、玩遊戲、出版線上雜誌，並探索跨越世紀與學科的構想。",
+    "點擊此處進行導覽"
+   ],
+   "landing_tracking_claim_lines": [],
+   "door_probe": "landing.demo_btn",
+   "entered_by_english_label": false,
+   "nav": [
+    "👋 歡迎與關於",
+    "🔑 API 金鑰",
+    "⚙️ 設定",
+    "🔌 中斷此瀏覽器分頁與目前圈子的連線",
+    "說明與社群",
+    "💬 社群論壇 (GitHub)",
+    "✉️ 支援 (support@kythe.app)",
+    "📋 複製系統資訊",
+    "重新啟動示範圈子",
+    "🗑️ 刪除 GitHub 上的圈子…",
+    "首頁",
+    "運動"
+   ],
+   "console_errors": [],
+   "http_ge_400": []
+  }
+ }
+}

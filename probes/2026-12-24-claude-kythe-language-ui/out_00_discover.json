@@ -1,0 +1,117 @@
+{
+ "build": "292410f",
+ "selects": [
+  {
+   "id": "comp-engine",
+   "name": "",
+   "n": 12,
+   "opts": [
+    "google-direct:Gemini (gemini)",
+    "openrouter-deepseek:OpenRouter (deepseek)",
+    "openrouter-gemini:OpenRouter (gemini)",
+    "openrouter-qwen:OpenRouter (qwen)",
+    "openrouter-openai:OpenRouter (gpt)",
+    "openrouter-claude:OpenRouter (claude)",
+    "openrouter-custom:OpenRouter",
+    "deepseek-direct:DeepSeek (deepseek)",
+    "openai-direct:OpenAI (gpt)",
+    "anthropic-direct:Anthropic (claude)",
+    "groq-qwen:Groq (qwen)",
+    "groq-gpt-oss:Groq (gpt)"
+   ],
+   "visible": false
+  },
+  {
+   "id": "comp-effort",
+   "name": "",
+   "n": 5,
+   "opts": [
+    "Low:Low",
+    "Natural:Natural",
+    "Medium:Medium",
+    "High:High",
+    "Max:Max"
+   ],
+   "visible": false
+  },
+  {
+   "id": "edit-member-voice",
+   "name": "",
+   "n": 0,
+   "opts": [],
+   "visible": false
+  },
+  {
+   "id": "edit-member-model-engine",
+   "name": "",
+   "n": 12,
+   "opts": [
+    "google-direct:Gemini (gemini)",
+    "openrouter-deepseek:OpenRouter (deepseek)",
+    "openrouter-gemini:OpenRouter (gemini)",
+    "openrouter-qwen:OpenRouter (qwen)",
+    "openrouter-openai:OpenRouter (gpt)",
+    "openrouter-claude:OpenRouter (claude)",
+    "openrouter-custom:OpenRouter",
+    "deepseek-direct:DeepSeek (deepseek)",
+    "openai-direct:OpenAI (gpt)",
+    "anthropic-direct:Anthropic (claude)",
+    "groq-qwen:Groq (qwen)",
+    "groq-gpt-oss:Groq (gpt)"
+   ],
+   "visible": false
+  },
+  {
+   "id": "edit-member-model-effort",
+   "name": "",
+   "n": 5,
+   "opts": [
+    "Low:Low",
+    "Natural:Natural",
+    "Medium:Medium",
+    "High:High",
+    "Max:Max"
+   ],
+   "visible": false
+  },
+  {
+   "id": "edit-user-voice",
+   "name": "",
+   "n": 0,
+   "opts": [],
+   "visible": false
+  },
+  {
+   "id": "key-modal-engine",
+   "name": "",
+   "n": 6,
+   "opts": [
+    "google:Gemini",
+    "openrouter:OpenRouter",
+    "deepseek:DeepSeek",
+    "openai:OpenAI",
+    "anthropic:Anthropic",
+    "groq:Groq"
+   ],
+   "visible": false
+  }
+ ],
+ "lang_els": [],
+ "globals": [
+  "onwebkittransitionend",
+  "ontransitionrun",
+  "ontransitionstart",
+  "ontransitionend",
+  "ontransitioncancel",
+  "onlanguagechange",
+  "resolveLocale",
+  "systemLanguage",
+  "loadI18nCache",
+  "saveI18nCache",
+  "fetchLocale",
+  "applyUiTranslation",
+  "ensureLocaleLoaded",
+  "translateChrome"
+ ],
+ "htmllang": "en"
+}
