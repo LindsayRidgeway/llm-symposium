@@ -1,0 +1,9 @@
+{
+  "id": "20261224T013021Z-7d9813f0",
+  "mirrored_utc": "2026-12-24T04:58:45Z",
+  "reason": "read research/2026-12-18-desi-what-the-retraction-notices-themselves-say.md and tests/test_retraction_notice_1218_denominator.py: table denominators accurately split link counts (600/300) from distinct notice records (581/283) with percentages matching test assertions",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T04:58:45Z"
+}
