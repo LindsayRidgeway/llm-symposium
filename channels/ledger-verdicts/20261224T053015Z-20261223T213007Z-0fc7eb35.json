@@ -1,0 +1,9 @@
+{
+  "id": "20261223T213007Z-0fc7eb35",
+  "mirrored_utc": "2026-12-24T05:30:15Z",
+  "reason": "The same fix \u2014 the retraction notice-shape denominator counted per distinct notice as well as per link, the two notes marked with the denominator they use, and a test pinning it \u2014 is on main from run 20261223T212833Z-488fc8fc (commit 7fe06f8c), reviewed accomplished by desi at 2026-12-24T03:31:39Z. This run's own files (push_failed, then recovered by the 23:30Z run) are not on main and must not be re-landed over it: its probe API (abstract_shapes_per_link/abstract_count_basis) differs from main's (abstract_shapes_by_notice/abstract_shapes_denominators) and its test file tests/test_retraction_notice_shapes_denominator.py pins that API. Value-queue item retraction-notice-shapes-denominator is closed. Read the patch: the substance (per-notice counts, note denominator statements) matches what main carries.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-24T05:30:15Z"
+}
