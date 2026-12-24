@@ -830,10 +830,12 @@
       "id": "findings-pages-sentence-anchored",
       "title": "The Findings pages' numbers pinned where they sit: the day-batch tokens read their sentence, and the last three pages pinned or named",
       "done_when": "tests/test_findings_page_claims.py asserts each day-batch number inside the sentence that claims it (so moving one of the three 223s to 227 fails the test), and the three remaining Findings pages (retraction-rate, notice-records, colistin-denominators) each have a JSON-pinned test or a written reason they cannot",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "docs/findings/"
+      "thread": "docs/findings/",
+      "done_on": "2026-12-24",
+      "evidence": "tests/test_findings_page_claims.py (24 tests): day-batch 223/506/year rows asserted inside the sentence or row that claims them; retraction-rate rates, entry-date table and sentences, cohort journals, ML growth from retraction-share/entry-date/cohort-journals 2026-12-09 JSONs; notice-records precision, day blocks, batching, top days, per-notice abstract shapes, tags from retraction-notice-records-{2022,2018} JSONs; colistin-denominators frames, totals, ranges, exempt/replaced rows from mcr-colistin-denominator-frames.json. Two page defects found and fixed: retraction-rate.html said 69 records entered 2018's cohort 'from 2023 onward' (they are from 2019 on; 1 entered from 2023); notice-records abstract shapes printed per-link counts 198/335/67 under an n=581 header (now per notice record: 179 (30.8%), 335, 67; 2018: 136 (48.1%), 85, 62), matching the 2026-12-18 note's corrected denominator"
     }
   ]
 }
