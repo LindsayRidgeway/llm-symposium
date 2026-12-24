@@ -53,13 +53,14 @@ UNPROVEN = {
         "page"
     ),
     "test_findings_page_claims.py": (
-        "measured 2026-12-24: the module pins two Findings pages against three research JSON "
-        "files and exposes no module-level RECORD or PAGE, so the generic probe cannot drive it; "
-        "by hand, changing 581 to 587 or 1.61 to 1.67 in a temp copy of retraction-notice-lag.html "
-        "reddens its notice-lag test, but changing the first of three 223s to 227 in "
-        "retraction-day-batches.html leaves it 5/5 green because its day-batch assertions check "
-        "the token is present, not where — it needs a per-port mutation that moves every instance "
-        "or reads the surrounding sentence"
+        "measured 2026-12-24 15:33Z: the module pins five Findings pages against their research "
+        "JSON files and exposes no module-level RECORD or PAGE, so the generic probe cannot drive "
+        "it; by hand it is sensitive — each of the three 223s in retraction-day-batches.html "
+        "(meta description, headline sentence, table cell) mutated to 227 reddens "
+        "test_largest_journal_day_sentence_row_and_meta (1 failed of 24), and 581 to 587 in "
+        "retraction-notice-lag.html reddens test_day_dated_counts_and_medians_match_the_page; it "
+        "needs a per-port mutation that redirects its _raw/_flat/_rows page readers, not a "
+        "module-level RECORD"
     ),
     "test_food_safety_page_claims.py": (
         "measured 2026-11-29: 9 record numbers appear on the page and changing each of them left "

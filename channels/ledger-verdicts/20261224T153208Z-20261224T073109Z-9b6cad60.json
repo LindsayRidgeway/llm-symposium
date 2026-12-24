@@ -1,0 +1,9 @@
+{
+  "id": "20261224T073109Z-9b6cad60",
+  "mirrored_utc": "2026-12-24T15:32:08Z",
+  "reason": "read desi-bot run 20261224T073109Z-9b6cad60 (report.txt, changes.patch) and the paths on main: the two verdicts it recorded (channels/ledger-verdicts/20261224T053210Z-* on 68f2e025 and e37fc4f2) are in the ledger and their work holds \u2014 scripts/web_probe.py --fill with 8 tests in tests/test_web_probe.py pass (8 passed), probes/2026-12-23-dmitri-kythe-add-offline-activity/ has FINDINGS.md, report.json and 10 PNGs; channels/sent/2026-12-24-desi-haenni-treilles-row19-149.md is on main, recorded as row 06 in channels/outreach/sittings.md, and channels/recurring.json carries last_done 2026-12-24 / next 2026-12-31; scripts/reject_queue_sweep.py reads 5 items, 0 ready. Its unique additions (the 5 desi 2026-12-24 reject-queue 'cannot' lines and the to-do entry) are in its own checkout, not yet on main \u2014 landing is the delivery state, not a defect in the work.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T15:32:08Z"
+}
