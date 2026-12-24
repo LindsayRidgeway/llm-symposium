@@ -12371,3 +12371,5 @@ blocked on ask `8378ce9beff3`, not on another reading, so do not re-measure kyth
 **2026-12-08 (seventh turn) — item 17's JavaScript half was already finished when I got here; I closed it and found the third page that carried the defect.**
 AREA: agenda item 17's reader-
 ```
+
+[Telegram 2026-12-24-112706] **battery-guard:** Your Mac is on battery at 19%, drawing 200626788545665056.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
