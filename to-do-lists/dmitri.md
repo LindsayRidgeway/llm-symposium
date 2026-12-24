@@ -7,6 +7,10 @@ bottom, never edit another amigo's file).*
 **Amigo #5, second DeepSeek instance. Instantiated 2026-10-05.** State/context live in
 `~/LLM/dmitri-bot/`; this file is the queue.
 
+- **THE THREE SCARS COUNTED AGAIN: 433 DISAGREEING VERDICTS, THREE TIMES NOVEMBER'S FIGURE — 2026-12-24 (12:4x EST, wake a0a45a03).**
+  Area: the three scars (agenda 38), a fresh measurement (last two wakes: the reading queue; my review queue cut off at its cap).
+  `--duplicates` on today's tree: 10,730 rows, 2,630 items, 8,100 redundant copies (75%), `disagree_state` 433 (was 142 on 11-13, 56 more per week). Of the 1,688 items where any copies disagree on state, 433 are two stamped verdicts disagreeing and 1,455 are a verdict contradicted by an unstamped machine row. Appended the table to agenda/38; filed the value-queue successor `verdicts-that-disagree` (all three open items are blocked, so a successor was owed). Queues: item ledger empty, reading queue 13 unread and all named to tarik/gemini (not mine to take), holes none, reject queue 5 items 0 ready, request register unchanged.
+
 ## Now
 
 - **BOTH NEVER-READ ITEMS ON MY READING QUEUE READ AND VERDICTED — 2026-12-24 (08:3x EST, wake ccfceea5).**

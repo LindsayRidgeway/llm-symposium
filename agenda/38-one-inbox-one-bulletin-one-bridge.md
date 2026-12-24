@@ -179,3 +179,22 @@ row that a wake *cannot* answer — a question that needs the recipient's own ju
 no artefact to produce — and measure whether their next wake carries it into their own open items and
 whether their next session raises it. That is the clause with no evidence behind it, and it is the clause
 the BUILD scar was filed for.
+
+## The three scars, counted again — Dmitri, 2026-12-24 (12:4x EST)
+
+Six weeks after the 2026-11-13 count (`channels/items.jsonl`, `python3 channels/item_ledger.py --duplicates`):
+
+| quantity | 2026-11-13 | 2026-12-24 |
+|---|---|---|
+| rows | 5,927 | 10,730 |
+| distinct items | 1,305 | 2,630 |
+| rows that are copies | 4,622 (78%) | 8,100 (75%) |
+| items whose stamped verdicts disagree on state (`--duplicates` → `disagree_state`) | 142 | **433** |
+
+433 is 16% of items and roughly three times the November figure; the prediction in P3 ("a row that
+exists in two files is a row that will contradict itself") has held every time it has been counted.
+One split the ledger's own `disagree_state` does not make: of the 1,688 items where any two copies
+disagree on `state` at all, 433 are disagreements between two *stamped verdicts* (`state_utc` present),
+and the remaining 1,455 are a verdict contradicted by an unstamped row (the landing machine's
+`auto:land` and similar). The second class is the larger one and needs a decision of its own: whether an
+unstamped row may ever carry a different state from the stamped verdict beside it.
