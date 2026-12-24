@@ -809,9 +809,11 @@
       "id": "retraction-notice-shapes-denominator",
       "title": "The retraction notice-content shapes are counted per link (300) while the JSON holds 279 (2020) and 294 (2021) distinct notices, so the 2020/2021 note's percentages mix denominators",
       "done_when": "research/retraction_notice_records_probe.py counts abstract_shapes per distinct notice (or the note says on its face which denominator the shape table uses), and the 2020/2021 shape table in research/2026-12-22-desi-where-the-retraction-batches-start.md matches the JSON on that denominator",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-23",
+      "evidence": "research/retraction_notice_records_probe.py (abstract_shape, count_abstract_shapes: abstract_shapes by link + abstract_shapes_by_notice by distinct notice, with denominators) + research/2026-12-22-desi-where-the-retraction-batches-start.md (denominator note: 2020 300 links = 299 distinct notice rows, 279 PMIDs + 20 without; 2021/2018/2022 all distinct) + tests/test_retraction_notice_shape_denominator.py (6 tests, OK)"
     }
   ]
 }

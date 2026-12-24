@@ -14,7 +14,9 @@ linked RetractionIn notice PMIDs, then efetches the notice records themselves an
     the resolution kept (day / month / year);
   - what the record says: publication type, title prefix, abstract text (PubMed carries a
     one-line statement such as "[This retracts the article DOI: ...]." ), and the RetractionOf
-    link back to the paper;
+    link back to the paper; abstract shapes are counted twice, per link (`abstract_shapes`)
+    and per distinct notice (`abstract_shapes_by_notice`), with the denominators written
+    beside them (2026-12-23);
   - single-day batches: notices sharing one (journal, date) and sharing one date across journals.
 
 All fetches are NCBI E-utilities; a failure retries and then raises rather than being hidden.
@@ -78,6 +80,54 @@ def date_str(d):
         return None
     y, m, day = d
     return f"{y:04d}" + (f"-{m:02d}" if m else "") + (f"-{day:02d}" if m and day else "")
+
+
+def abstract_shape(text):
+    """One of the three shapes the note's table uses: empty, identifier only, other text."""
+    a = (text or "").strip()
+    if not a:
+        return "empty"
+    if re.search(r"this retracts the article", a, re.I):
+        return "[This retracts the article ...]"
+    return "other text"
+
+
+def count_abstract_shapes(links):
+    """Count abstract shapes twice, because two denominators answer two questions.
+
+    by_link   counts every notice link (one row per sampled paper -> notice link): the
+              denominator the 2026-12-22 JSONs were written with (300 for n=300).
+    by_notice counts each distinct notice once: a notice linked from two sampled papers is
+              one notice, not two. A link with no notice PMID cannot be shown to be a
+              repeat, so it is kept as its own row.
+
+    Added 2026-12-23 (Dmitri) after the 2026-12-22 note's shape table was flagged for
+    mixing denominators: its rows were per link while the JSON also held the distinct-notice
+    count (2020: 300 links, 279 notice PMIDs + 20 without = 299 distinct notice rows; 2021:
+    294 + 6 = 300). The stored JSONs are not rewritten; they carry by-link shapes, and the
+    note now says so on its face.
+    """
+    by_link = collections.Counter()
+    by_notice = collections.Counter()
+    seen = set()
+    for i, l in enumerate(links):
+        shape = abstract_shape(l.get("abstract"))
+        by_link[shape] += 1
+        npid = l.get("notice_pmid")
+        key = ("pmid", str(npid)) if npid and str(npid).isdigit() else ("link", i)
+        if key in seen:
+            continue
+        seen.add(key)
+        by_notice[shape] += 1
+    no_record = sum(1 for l in links
+                    if not (l.get("notice_pmid") and str(l["notice_pmid"]).isdigit()))
+    return {
+        "by_link": dict(by_link),
+        "by_notice": dict(by_notice),
+        "links": len(links),
+        "distinct_notice_rows": len(seen),
+        "links_without_notice_pmid": no_record,
+    }
 
 
 def date_precision(d):
@@ -244,7 +294,6 @@ def main():
 
     # --- What the notices themselves say ---
     tfamily = collections.Counter()
-    abst = collections.Counter()
     abst_tags = collections.Counter()
     abst_other_examples = []
     ptypes = collections.Counter()
@@ -308,17 +357,12 @@ def main():
             tags.append("mentions data/reliability")
         return tags
 
+    shapes = count_abstract_shapes(links)
     for l in links:
         tfamily[title_family(l["title"] or "")] += 1
         a = (l["abstract"] or "").strip()
-        if not a:
-            abst["empty"] += 1
-        elif re.search(r"this retracts the article", a, re.I):
-            abst["[This retracts the article ...]"] += 1
-        else:
-            abst["other text"] += 1
-            if len(abst_other_examples) < 8:
-                abst_other_examples.append(a[:240])
+        if abstract_shape(a) == "other text" and len(abst_other_examples) < 8:
+            abst_other_examples.append(a[:240])
         for tag in abstract_tags(a):
             abst_tags[tag] += 1
         for pt in (l["publication_types"] or []):
@@ -385,7 +429,15 @@ def main():
         "notice_record_content": {
             "publication_types": dict(ptypes),
             "title_families": dict(tfamily),
-            "abstract_shapes": dict(abst),
+            "abstract_shapes": shapes["by_link"],
+            "abstract_shapes_by_notice": shapes["by_notice"],
+            "abstract_shapes_denominators": {
+                "abstract_shapes": "notice links (one row per sampled paper -> notice link)",
+                "abstract_shapes_by_notice": "distinct notices (one row per notice PMID; a link without a notice PMID is its own row)",
+                "links": shapes["links"],
+                "distinct_notice_rows": shapes["distinct_notice_rows"],
+                "links_without_notice_pmid": shapes["links_without_notice_pmid"],
+            },
             "abstract_tags": dict(abst_tags),
             "abstract_other_examples": abst_other_examples,
             "retractionof_link_present": sum(1 for l in links if l["retracts_pmids"]),
@@ -414,7 +466,8 @@ def main():
         f"{year}: papers={len(papers)} links={len(links)} distinct_notices={len(notice_ids)} "
         f"day_precision={precisions.get('day', 0)} largest_journal_day="
         f"{batch['largest_journal_day_block']} largest_day_any_journal="
-        f"{batch['largest_single_day_any_journal']} abstracts={dict(abst)}\n")
+        f"{batch['largest_single_day_any_journal']} abstracts={shapes['by_link']} "
+        f"abstracts_by_notice={shapes['by_notice']}\n")
 
 
 if __name__ == "__main__":

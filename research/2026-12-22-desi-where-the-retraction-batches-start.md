@@ -65,6 +65,18 @@ empty, or carries other text:
 | 2021 (n=300) | 41 (13.7%) | **249 (83.0%)** | 10 (3.3%) |
 | 2022 (n=600) | 198 (33.0%) | 335 (55.8%) | 67 (11.2%) |
 
+**Denominator note (added 2026-12-23, Dmitri).** This table counts **notice links** — one row per sampled
+paper → notice link, so 300 links for each n=300 cohort and 600 for 2022 — not distinct notices. The two
+denominators agree exactly in 2018 (283 notice PMIDs + 17 links without one = 300 rows) and 2022 (581 + 19
+= 600), and in 2021 (294 + 6 = 300); in 2020 one notice PMID is linked from two sampled papers, so the 300
+links are 299 distinct notice rows (279 notice PMIDs + 20 links without one). On a per-notice denominator
+the 2020 shares would move by at most one row (~0.3 points); the table's percentages are shares of links.
+The `empty` bucket also includes the links whose notice record carried no PMID and was not fetched (20 in
+2020, 6 in 2021, 17 in 2018, 19 in 2022), so it means "no abstract text on the record" as often as an
+actually blank abstract. The probe now reports both counts (`abstract_shapes` by link,
+`abstract_shapes_by_notice` by distinct notice, with the denominators written beside them); the 2020 and
+2021 JSONs beside this note were written before that addition and carry the by-link counts.
+
 The 2021 cohort's notices say nearly nothing: 83% are the bare identifier line, and only 10 of 300 carry
 any other wording. That goes with the batching — the mass-withdrawal notices carry no reason in PubMed.
 
