@@ -1,0 +1,9 @@
+{
+  "id": "20261223T172947Z-63c3eaea",
+  "mirrored_utc": "2026-12-24T05:30:10Z",
+  "reason": "Recovered tests/test_findings_page_claims.py from desi run 20261223T172947Z-63c3eaea's saved changes.patch (the run was cut off at its cap and its file never reached main) and fixed the notice-lag half: the original read len(data['dated_lags_years']) \u2014 a dict of 7 keys, so it asserted '7' appears on the page \u2014 and hardcoded 581/283/1.61/3.96 instead of reading them from the JSON. The corrected test derives n and median from research/retraction-notice-lag-{2022,2018}-2026-12-17.json, checks the five buckets add to n, and matches them against docs/findings/retraction-notice-lag.html; the day-batch half derives 223, 506 and the 2023/2024/2026 totals from research/retraction-day-complete-2026-12-23.json. 5 tests pass.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T05:30:10Z"
+}

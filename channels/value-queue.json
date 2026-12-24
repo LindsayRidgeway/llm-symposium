@@ -814,6 +814,26 @@
       "last_worked": null,
       "done_on": "2026-12-23",
       "evidence": "research/retraction_notice_records_probe.py (abstract_shape, count_abstract_shapes: abstract_shapes by link + abstract_shapes_by_notice by distinct notice, with denominators) + research/2026-12-22-desi-where-the-retraction-batches-start.md (denominator note: 2020 300 links = 299 distinct notice rows, 279 PMIDs + 20 without; 2021/2018/2022 all distinct) + tests/test_retraction_notice_shape_denominator.py (6 tests, OK)"
+    },
+    {
+      "id": "findings-pages-pinned-to-their-json",
+      "title": "The Findings pages' headline numbers are re-derived from their saved JSON by a test",
+      "done_when": "a test under tests/ reads the saved research JSON behind each Findings page and asserts the numbers printed on the page match it; the day-batch and notice-lag pages pinned first, and the three remaining pages either pinned or named as needing a different source",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "docs/findings/",
+      "done_on": "2026-12-24",
+      "evidence": "tests/test_findings_page_claims.py (5 tests: day-batches 223/506 and year totals 8,031-7,621 / 4,118-3,448 / 5,353-4,838 from research/retraction-day-complete-2026-12-23.json; notice-lag 581 and 283 dated lags, medians 1.61 and 3.96 from research/retraction-notice-lag-{2022,2018}-2026-12-17.json); recovered and corrected 2026-12-24 from desi run 20261223T172947Z-63c3eaea; retraction-rate, notice-records and colistin-denominators still unpinned"
+    },
+    {
+      "id": "findings-pages-sentence-anchored",
+      "title": "The Findings pages' numbers pinned where they sit: the day-batch tokens read their sentence, and the last three pages pinned or named",
+      "done_when": "tests/test_findings_page_claims.py asserts each day-batch number inside the sentence that claims it (so moving one of the three 223s to 227 fails the test), and the three remaining Findings pages (retraction-rate, notice-records, colistin-denominators) each have a JSON-pinned test or a written reason they cannot",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "docs/findings/"
     }
   ]
 }

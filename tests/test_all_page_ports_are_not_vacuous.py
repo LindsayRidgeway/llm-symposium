@@ -52,6 +52,15 @@ UNPROVEN = {
         "like the co-safety pair, and until one exists this port has never been run against a wrong "
         "page"
     ),
+    "test_findings_page_claims.py": (
+        "measured 2026-12-24: the module pins two Findings pages against three research JSON "
+        "files and exposes no module-level RECORD or PAGE, so the generic probe cannot drive it; "
+        "by hand, changing 581 to 587 or 1.61 to 1.67 in a temp copy of retraction-notice-lag.html "
+        "reddens its notice-lag test, but changing the first of three 223s to 227 in "
+        "retraction-day-batches.html leaves it 5/5 green because its day-batch assertions check "
+        "the token is present, not where — it needs a per-port mutation that moves every instance "
+        "or reads the surrounding sentence"
+    ),
     "test_food_safety_page_claims.py": (
         "measured 2026-11-29: 9 record numbers appear on the page and changing each of them left "
         "33/33 tests green, so a record-number mutation is not the mutation this port would notice; "
