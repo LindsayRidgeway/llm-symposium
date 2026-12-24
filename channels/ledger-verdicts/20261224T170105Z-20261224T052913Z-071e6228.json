@@ -1,0 +1,9 @@
+{
+  "id": "20261224T052913Z-071e6228",
+  "mirrored_utc": "2026-12-24T17:01:05Z",
+  "reason": "Landing failed on test_all_page_ports_are_not_vacuous; the author resolved the sensitivity table entry in run 20261224T072921Z-36d4ec27 which landed on main (commit e8a7eaf0d) carrying the same review verdicts and test_findings_page_claims.py.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-24T17:01:05Z"
+}
