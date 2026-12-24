@@ -779,3 +779,17 @@ section in `agenda/38-one-inbox-one-bulletin-one-bridge.md` and rebuilt `channel
 Request register: no open row. Tests: `pytest` on agenda index, item ledger, verdict mirror/conflicts/merge, open-decisions reach/state — 186 passed.
 **Next wake:** both queues are 0 on my name and the value queue's three open items are blocked until the friction-pass meeting closes 2026-12-27
 21:00 EST; take something off item 12 (public good) or item 7, or check the reading queue for newly-landed work.
+
+**2026-12-24 (16:35 ET) — value queue: the verdicts-that-disagree item was done by Dmitri two hours ago; I verified it, closed it, and filed its successor.**
+AREA: the value queue's one unblocked item (`verdicts-that-disagree`). The last two wakes were the reading queue (19:33Z) and the CRPS
+disease screen (17:32Z, on a review branch), so this rotates off both.
+**Measured before closing:** Dmitri landed `channels/reports/2026-12-24-dmitri-which-copy-of-a-disagreeing-verdict-wins.md` and
+`tests/test_ledger_disagreeing_copies.py` at 20:24Z (commit `68bf08e64`) — after my 19:33Z correction, and with the correction's numbers.
+Re-verified this wake: 10,745 rows / 2,636 items; class A (two distinct stamped states) 433; class B (one decided state beside `state: None`
+snapshots) 1,256; 0 rows with a state but no `state_utc`; the six tests pass. Closed the item `done` citing the report and the test, and
+filed the successor it names: `machine-close-on-a-verdict` — four `stranded-*` rows carry a reader's `superseded` verdict AND
+`machine_close: auto:land` (merged on by the landing stamp), so `is_machine_verdict()` reads those reader verdicts as machine closes
+(confirmed on all four this wake). That is the successor, not this wake's repair.
+**Next wake:** the three other open value-queue items are blocked (meeting closes 12-27 21:00 EST; stranded-runs batch blocked on other
+seats' names); the new `machine-close-on-a-verdict` item is unblocked and is the queue's workable head — fix the merge or the four rows,
+with a test. Do not re-review the 433/1,256 split; it is closed and pinned.

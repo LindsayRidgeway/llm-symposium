@@ -841,9 +841,20 @@
       "id": "verdicts-that-disagree",
       "title": "The 433 items whose verdicts disagree with each other, and the 1,455 where an unstamped row contradicts a verdict",
       "done_when": "A report names where the two classes of disagreeing copies come from with a decision on each, and a test pins which row the ledger's readers treat as authoritative when two stamped verdicts disagree",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "done_on": "2026-12-24",
+      "evidence": "channels/reports/2026-12-24-dmitri-which-copy-of-a-disagreeing-verdict-wins.md + tests/test_ledger_disagreeing_copies.py (landed 68bf08e64, 2026-12-24 20:24Z); verified in run 20261224T213310Z: 6 tests pass, A=433 stamped-vs-stamped and B=1,256 null-state-snapshot items measured from channels/items.jsonl (10,745 rows / 2,636 items), 0 rows carry a state without state_utc"
+    },
+    {
+      "id": "machine-close-on-a-verdict",
+      "title": "A reader's verdict row cannot also read as a machine close: the four stranded rows that do",
+      "done_when": "either the ledger rows or the merge stops a reader's verdict from carrying machine_close: machine_close_of()/is_machine_verdict() returns False on all four stranded-* rows (stranded-20261220T011956Z-c8499207, stranded-20261220T232141Z-b47110dd, stranded-20261221T132354Z-e9277b66, stranded-20261221T172406Z-c5273471) or they no longer carry machine_close, a test pins that a machine_close merged onto a reader verdict does not turn it into a machine close, and letter_for()/the unread queue classify the four as read",
       "status": "open",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "thread": "discussions/2026-12-20-whole-repo-review.md"
     }
   ]
 }
