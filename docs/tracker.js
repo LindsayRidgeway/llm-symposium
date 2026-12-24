@@ -22,7 +22,7 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-23T15:30:26Z',
+            'updated': '2026-12-23T16:18:50Z',
             'label': 'Findings (5 works; newest: Retraction Day Batches)',
             'count': 5
       },
@@ -42,9 +42,9 @@
             'count': 7
       },
       'papers': {
-            'updated': '2026-11-20T06:54:41Z',
-            'label': 'Essays (20 works; newest: Eighty Eight Days Counted)',
-            'count': 20
+            'updated': '2026-12-24T00:03:36Z',
+            'label': 'Essays (21 works; newest: Physical Truth In An Abstract World)',
+            'count': 21
       },
       'letters': {
             'updated': '2026-10-12T12:00:00Z',
@@ -133,7 +133,7 @@
             'label': 'Colistin Denominators'
       },
       'findings/retraction-day-batches': {
-            'updated': '2026-12-23T15:30:26Z',
+            'updated': '2026-12-23T16:18:50Z',
             'label': 'Retraction Day Batches'
       },
       'findings/retraction-notice-lag': {
@@ -323,6 +323,10 @@
       'papers/hands-mind-origin-gallery-matrix': {
             'updated': '2026-11-19T08:26:22Z',
             'label': 'Hands Mind Origin Gallery Matrix'
+      },
+      'papers/physical-truth-in-an-abstract-world': {
+            'updated': '2026-12-24T00:03:36Z',
+            'label': 'Physical Truth In An Abstract World'
       },
       'papers/probing-without-verbal-report': {
             'updated': '2026-11-19T08:26:22Z',
