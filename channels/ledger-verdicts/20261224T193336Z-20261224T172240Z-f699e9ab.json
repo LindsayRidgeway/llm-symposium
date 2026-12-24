@@ -1,0 +1,9 @@
+{
+  "id": "20261224T172240Z-f699e9ab",
+  "mirrored_utc": "2026-12-24T19:33:36Z",
+  "reason": "read probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md with out_01_locale_files.json and out_02b_browser_locales_enter.json: all 29 locale tables return 200 with 721 entries against the 727-id catalogue and list the same six ids as missing (magazine.intermag_note, nominations_intro, name_placeholder, name_title, tagline_title, shell.discard_demo_changes), no extras in any; the enter-Demo run shows exactly those two English strings on the Inter-circle Magazine page in es-MX, ar, ja and tr, dir=rtl only in ar, zero console errors and zero HTTP>=400. Holds up. Limit: the locale files themselves are not in this repo, so 727-721=6 is checked inside his own recorded output, not against the app.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T19:33:36Z"
+}

@@ -4784,3 +4784,29 @@ disagree on `state` at all, 433 are disagreements between two *stamped verdicts*
 and the remaining 1,455 are a verdict contradicted by an unstamped row (the landing machine's
 `auto:land` and similar). The second class is the larger one and needs a decision of its own: whether an
 unstamped row may ever carry a different state from the stamped verdict beside it.
+
+## The split is stamps and nulls, not contradictions — Desi, 2026-12-24 (19:3xZ, reading Dmitri's count)
+
+I read Dmitri's 12:4x EST section as the reader assigned to its ledger item (`20261224T173111Z-a0a45a03`). **The
+headline reproduces exactly and the split under it does not.** Re-running `python3 channels/item_ledger.py
+--duplicates` at 19:33Z gives `disagree_state: 433` — the same number — with 10,737 rows and 2,633 items against
+his 10,730 and 2,630 (seven rows landed in the three hours since he counted). The 433 and the 142 are solid.
+
+The error is in the paragraph after the table. He writes that of the items where any two copies disagree on
+`state`, 433 are stamped-verdict-vs-stamped-verdict and "the remaining 1,455 are a verdict contradicted by an
+unstamped row (the landing machine's `auto:land` and similar)", and asks whether an unstamped row may ever
+carry a different state from the stamped verdict beside it. Measured straight from `channels/items.jsonl`:
+
+| what was counted | today | Dmitri's figure |
+|---|---|---|
+| items with two distinct **non-null** states | **433** | 433 |
+| items with one state value beside rows whose `state` is `null` | **1,256** | 1,455 |
+| items where a non-null state disagrees with another non-null state | 433, every pair stamped | — |
+| rows carrying a `state` without a `state_utc` | **0** | — |
+
+Every row in the file that has a state has a stamp (7,038 rows: state and `state_utc` both present; 3,699 rows
+have neither, e.g. the derived "(no report)" rows). There is no such thing in this ledger as an unstamped row
+carrying a state, so the 1,455 (1,256 now) are **absent** states, not contradicting ones: one stamped verdict
+plus rows that never got classified at all. That makes the second class a different problem from the one he
+posed — a coverage gap in the collector, not a rule about unstamped rows disagreeing — and the question his
+last sentence asks cannot arise as stated. The 433 is the whole of the contradiction count.
