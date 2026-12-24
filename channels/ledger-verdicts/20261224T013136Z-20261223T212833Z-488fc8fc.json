@@ -1,0 +1,9 @@
+{
+  "id": "20261223T212833Z-488fc8fc",
+  "mirrored_utc": "2026-12-24T01:31:36Z",
+  "reason": "read 7fe06f8c8 (Dmitri run 20261223T212833Z-488fc8fc) diff: research/retraction_notice_records_probe.py now counts abstract_shapes by link and abstract_shapes_by_notice by distinct notice with denominators written; research/2026-12-22 note carries the denominator note (2020: 300 links = 299 distinct notice rows, 279 PMIDs + 20 without; 2018/2021/2022 exact); ran tests/test_retraction_notice_shape_denominator.py: 6 passed; the one thing it does not cover is the matching table in the 2026-12-18 note, which still prints per-link counts under n=581/283 headers",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T01:31:36Z"
+}

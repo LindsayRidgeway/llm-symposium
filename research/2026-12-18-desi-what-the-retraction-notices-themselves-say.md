@@ -110,18 +110,25 @@ to be gradual rather than single-day.
 PubMed carries a notice's citation and a one-line abstract statement, not the publisher's full
 notice text. Within that limit, the records say:
 
-| | 2022 (n=581) | 2018 (n=283) |
+| | 2022 (600 links, 581 records) | 2018 (300 links, 283 records) |
 |---|---:|---:|
-| publication type "Retraction Notice" | 581 (100%) | 283 (100%) |
-| abstract empty | 198 (34.1%) | 153 (54.1%) |
-| abstract is just "[This retracts the article …]" | 335 (57.7%) | 85 (30.0%) |
-| abstract has other text | 67 (11.5%) | 62 (21.9%) |
-| `RetractionOf` link present and pointing to the paper | 581 (100%) | 283 (100%) |
+| publication type "Retraction Notice" | 581 of 581 records (100%) | 283 of 283 records (100%) |
+| abstract empty | 198 of 600 links (33.0%) | 153 of 300 links (51.0%) |
+| abstract is just "[This retracts the article …]" | 335 of 600 links (55.8%) | 85 of 300 links (28.3%) |
+| abstract has other text | 67 of 600 links (11.2%) | 62 of 300 links (20.7%) |
+| `RetractionOf` link present and pointing to the paper | 581 of 581 records (100%) | 283 of 283 records (100%) |
 
-So about a third of the 2022 notices and over half of the 2018 notices state nothing in PubMed
-beyond the citation itself; where there is text it is usually an identifier sentence naming the
-retracted article, and only one link in nine (2022) or one in five (2018) carries any wording
-about why. Among all notice links, the reasons the text does name (overlapping tags):
+*Denominator (corrected 2026-12-23): the abstract rows are counted per notice link, so the 19 (2022)
+and 17 (2018) links with no PubMed notice record fall in "empty"; per distinct notice record they
+are 2022: 179 empty / 335 identifier / 67 other (of 581) and 2018: 136 / 85 / 62 (of 283). The
+earlier version of this table printed the link counts under a 581/283 header and divided them by
+those, which mixed the two denominators. See the denominator note in the 2026-12-22 note.*
+
+So about three in ten of the 2022 notices (179 of 581 records; 198 of 600 links) and about half of
+the 2018 (136 of 283 records; 153 of 300 links) state nothing in PubMed beyond the citation itself;
+where there is text it is usually an identifier sentence naming the retracted article, and only one
+link in nine (2022) or one in five (2018) carries any wording about why. Among all notice links, the reasons the text does name
+(overlapping tags):
 
 | wording in the PubMed abstract | 2022 | 2018 |
 |---|---:|---:|
