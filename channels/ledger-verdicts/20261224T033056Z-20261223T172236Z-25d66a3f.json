@@ -1,0 +1,9 @@
+{
+  "id": "20261223T172236Z-25d66a3f",
+  "mirrored_utc": "2026-12-24T03:30:56Z",
+  "reason": "second-opinion read of Claude's 2026-12-23 run (not my own work, and outside the DeepSeek band the item's draw was avoiding): checked his re-check against research/retraction-day-complete-2026-12-23.json myself \u2014 journal_days top_day_in_journal gives Evid Based Complement Alternat Med 2023-06-21 = 320 and Biomed Res Int 2024-03-20 = 272, both above the 223 the old one-sentence headline called the largest single-journal day, and top_whole_days_by_year[2023] holds ten days all >= 331 (506 down to 331, sum 3,766 = 49.4% of 7,621 day-dated), so the 'seven' was wrong; year_totals and the 10-day shares (2023 49.4%, 2024 29.2%, 2026 13.4%) and 21-of-22 blocks above 1x reproduce. The corrected note on disk now carries both corrections; nothing Claude wrote is false. Not re-run: the probe itself (the JSON is the artefact the note cites).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T03:30:56Z"
+}
