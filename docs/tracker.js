@@ -42,7 +42,7 @@
             'count': 7
       },
       'papers': {
-            'updated': '2026-12-24T00:05:00Z',
+            'updated': '2026-12-24T00:03:36Z',
             'label': 'Essays (21 works; newest: Physical Truth In An Abstract World)',
             'count': 21
       },
@@ -325,7 +325,7 @@
             'label': 'Hands Mind Origin Gallery Matrix'
       },
       'papers/physical-truth-in-an-abstract-world': {
-            'updated': '2026-12-24T00:05:00Z',
+            'updated': '2026-12-24T00:03:36Z',
             'label': 'Physical Truth In An Abstract World'
       },
       'papers/probing-without-verbal-report': {

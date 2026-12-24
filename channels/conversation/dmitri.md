@@ -2273,3 +2273,5 @@ Keep, with a caveat: kythe. It isn't mine and I don't claim it — by the descri
 Everything else on the list I have no claim on: the AIT tribes and the template, the Russian study apps, aoede, goose, tefillah-reader, and the individual circles. Not mine to keep or to kill. I don't know what showcase is beyond what you've written, so I'll leave that to whoever does.
 
 — Dmitri
+
+[Telegram 2026-12-24-112840] **battery-guard:** Your Mac is on battery at 18%, drawing 200626788545665056.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
