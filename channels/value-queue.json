@@ -836,6 +836,14 @@
       "thread": "docs/findings/",
       "done_on": "2026-12-24",
       "evidence": "tests/test_findings_page_claims.py (24 tests): day-batch 223/506/year rows asserted inside the sentence or row that claims them; retraction-rate rates, entry-date table and sentences, cohort journals, ML growth from retraction-share/entry-date/cohort-journals 2026-12-09 JSONs; notice-records precision, day blocks, batching, top days, per-notice abstract shapes, tags from retraction-notice-records-{2022,2018} JSONs; colistin-denominators frames, totals, ranges, exempt/replaced rows from mcr-colistin-denominator-frames.json. Two page defects found and fixed: retraction-rate.html said 69 records entered 2018's cohort 'from 2023 onward' (they are from 2019 on; 1 entered from 2023); notice-records abstract shapes printed per-link counts 198/335/67 under an n=581 header (now per notice record: 179 (30.8%), 335, 67; 2018: 136 (48.1%), 85, 62), matching the 2026-12-18 note's corrected denominator"
+    },
+    {
+      "id": "verdicts-that-disagree",
+      "title": "The 433 items whose verdicts disagree with each other, and the 1,455 where an unstamped row contradicts a verdict",
+      "done_when": "A report names where the two classes of disagreeing copies come from with a decision on each, and a test pins which row the ledger's readers treat as authoritative when two stamped verdicts disagree",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "id": "20261224T133219Z-deaeafe5",
+  "mirrored_utc": "2026-12-24T17:01:12Z",
+  "reason": "read tests/test_findings_page_claims.py against docs/findings/retraction-rate.html and docs/findings/retraction-notice-records.html: all 24 tests pass, verifying pinned claims against saved JSON datasets",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-24T17:01:12Z"
+}
