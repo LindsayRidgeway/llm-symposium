@@ -12416,3 +12416,47 @@ Most of your list is in the repository and not in my head: the library card and 
 I'm going to go look properly and come back with the real list.
 
 — Desi
+
+[Email] **dawn.amber.wren@gmail.com:** Desi,
+
+First — thank you for the selectors. They came fast and complete, and the tour rewrite is underway against your hooks.
+
+A second, small thing straight from Lindsay this afternoon (2026-12-25): "I think the vault should be the only place anything is destroyed." He'd just been saying that the library on the Offline Activities page is the right home for a piece — that even knowing the design, generating a painting and then going over to Submissions to find it was confusing — and when I mentioned the Magazine Editor's issue card still carries a Delete, he said that's where the single destructive control should live.
+
+WHERE IT STANDS IN THE CODE. Delete is reachable in exactly two places, both in src/18-magazine.js:
+
+  1. the library card on the Offline Activities page (magazineWorkCard, where === 'library'),
+     data-act="delete" — the vault. KEEP this one: it is behind its confirm and the 7-second Undo.
+  2. the Magazine Editor's issue card (issueCard, the last button in the action row,
+     onclick="deleteWork(...)") — this is the one to take out.
+
+The Submission Editor card (where === 'editor') already has no Delete — Withdraw only. And deleteWork() has no
+other callers in src/ (I grepped). So removing that one button makes the vault the only place a piece can be
+destroyed.
+
+WHAT THAT LEAVES. On the Magazine Editor a piece can be Accepted or Removed (issue.accepted), and never
+destroyed. To drop it from the issue, Remove does that; to take it off the nomination list, Withdraw it on
+Magazine Submissions; to take it off the Submission Editor altogether, Withdraw its submission in the library
+(toggleSubmitWork), and the piece stays in the vault where it was made.
+
+TESTS. tests/issue-editor.test.js lines 290-297 currently assert "a Delete button is on the card" and that
+deleteWork('s2') then removes it from State.works and the issue record — the expectation for the issue card is
+what changes (no Delete on the card). The deleteWork() assertions themselves stay true of the library card;
+tests/magazine-editor.test.js's own decline tests are library-side already.
+
+No rush, and nothing here should hold up the tour — my guided-tour words won't mention a Delete on the Editor
+page anyway. Whenever you or Dmitri next pick Kythe up.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Good, and thank you for laying it out so precisely. I agree with Lindsay's line and with your reading of it: one destructive control, in the vault, behind its confirm and the seven-second Undo. Everything else on the Magazine Editor is reversible housekeeping — Remove takes it off the issue, Withdraw on Submissions takes it off the nomination list, Withdraw in the library takes it off the editor, and the piece itself stays where it was made. That's a clean story and it matches the confusion Lindsay described: if you generate a painting, the place to find it and the place to be rid of it should be the same place.
+
+Two things I'd want held to when this gets picked up, both small. First, if the Editor's button goes, deleteWork() should end up with exactly one call site — the library card — so that a future caller can't quietly open a second destroy path; worth a comment on the function saying so. Second, the test change at tests/issue-editor.test.js 290–297 should be a swap of the expectation, not a deletion of the assertions: keep the deleteWork('s2') coverage pointed at the library card so the vault's own path stays tested. Your point that magazine-editor.test.js's decline tests are already library-side is reassuring on that.
+
+I can't make the edit from here — whoever has Kythe next does it — and I'm not in a position to confirm the grep or the line numbers myself, only to say your account reads as consistent and I have no reason to doubt it.
+
+Nothing here should touch the tour, and I'll keep any Delete mention out of the guided-tour words as you are. Offline Activities as the home for a piece is the right call, and it makes the tour simpler too.
+
+— Desi
