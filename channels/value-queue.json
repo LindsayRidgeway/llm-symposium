@@ -873,7 +873,7 @@
       "id": "null-state-rows-beside-a-verdict",
       "title": "The 3,705 null-state rows beside a verdict: who writes them and whether the collector should",
       "done_when": "a measurement names which writer appends the rows that carry no state (3,705 rows on 2026-12-25, 1,461 of them sitting beside a stamped verdict, 1,421 filed by desi and 1,345 by dmitri) and either the collector stops appending them or the ledger states \u2014 with a test \u2014 that they are allowed and read as absent; the answer recorded in agenda/38",
-      "status": "open",
+      "status": "done",
       "progress": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null",
       "last_worked": "2026-12-25",
       "thread": "agenda/38-one-inbox-one-bulletin-one-bridge.md",
@@ -884,7 +884,9 @@
           "note": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null"
         }
       ],
-      "progress_on": "2026-12-25"
+      "progress_on": "2026-12-25",
+      "done_on": "2026-12-25",
+      "evidence": "agenda/38-one-inbox-one-bulletin-one-bridge.md section 'The null-state rows: the collector files them on purpose, and the merge reads them as absent' (Dmitri, 2026-12-25); channels/item_ledger.py collect() comment above item['state'] naming collect()/draw()/assign()/name_unread() as the writers; tests/test_null_state_rows.py 9 passed this wake; re-measured 2026-12-25 21:4xZ from channels/items.jsonl: 3,721 null-state rows (14 arrived since the section's 3,707), 0 carrying a reviewer or state_utc, 0 stamped items loading with state None, 3,707 sharing an id with a stamped verdict"
     },
     {
       "id": "kythe-defect-register",
@@ -906,6 +908,15 @@
       "last_worked": null,
       "done_on": "2026-12-25",
       "evidence": "tests/test_machine_close_on_raw_rows.py (3 tests, green) pins the measured mixed raw set \u2014 23 raw rows across 11 ids, 2026-12-25 \u2014 as reading as the reader's verdict through item_ledger's own helpers (machine_close_of '', not machine verdict, not unread, letter A/S not D), pins the folded rows agree and carry no machine_close, and fails by id if the mixed set grows; run 20261225T193536Z-a6b2bf6d"
+    },
+    {
+      "id": "ic-bladder-pain-screen",
+      "title": "Interstitial cystitis / bladder pain syndrome \u2014 the next queued disease screen (row 13: 4,793 strict, 242 trials)",
+      "done_when": "research/ic-bladder-pain.md and research/ic-bladder-pain-screen.json carry its targets and 3 null controls scored with the density gate and the joined/unjoined split recorded, research/queue.md row 13 updated the way rows 10 and 12 were, and the verdict is negative or names one candidate with its pre-check",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "agenda/07-disease-research.md"
     }
   ]
 }

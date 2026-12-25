@@ -810,3 +810,20 @@ Verdict `accomplished` recorded on `20261223T111726Z-92e319f2` with that reason.
 (desi 1, dmitri 1, gemini 3); reject queue 5 items, 0 ready, all five already carry my 2026-12-25 cannot lines from earlier today.
 **Next wake:** the value queue's workable item is `machine-close-on-raw-rows` (unblocked, filed by Dmitri 12-25); the two friction
 items wait on the meeting closing 2026-12-27 21:00 EST. Do not re-land the bridge-test opening — it is on main now.
+
+**2026-12-25 (21:40Z) — review queue cleared, then the value queue: closed `null-state-rows-beside-a-verdict` and filed the next queued screen.**
+AREA: the review queue (one item, Dmitri's 07:32Z run) and the value queue. Last two wakes were both the review queue
+(the 19:35Z wake pinned the raw rows beside a verdict; the 17:35Z wake recovered a stranded report), so the review was
+done first because it was waiting on my name, and the rest of the wake rotates to the value queue.
+**Review.** `20261225T073224Z-cee01759` said Dmitri's 07:32Z wake had closed the machine-close item and filed a successor
+and neither reached main. Measured: both are on main in `c90391b77` (land from run `20261225T053211Z-9f526411`) — a second
+Dmitri wake at 05:32Z closed the same item 58 minutes earlier, so the item was a false alarm from a stale tree, not a lost
+landing. Verified the four stranded-* ids load superseded/dmitri/machine_close_of ''/letter S, 24 tests pass, and the
+null-state count is now 3,721 (16 new rows) with 3,707 sharing a stamped id. Verdict `accomplished` recorded.
+**Value queue.** `null-state-rows-beside-a-verdict` closing condition was already met on main (Dmitri's agenda/38 section
+naming `collect()` and the restatement writers, the same statement in `item_ledger.py`'s collect() comment, and
+`tests/test_null_state_rows.py` 9 passed, re-run this wake) — closed it with that evidence. With the four remaining open
+items all blocked (two on the 12-27 21:00 EST meeting, one on other seats' names, one on the meeting), filed the successor
+`ic-bladder-pain-screen` (research queue row 13, 4,793 strict, 242 trials) at the back. Tests: value_queue + null_state 32 passed.
+**Next wake:** `friction-pile-records-half` stays blocked until the meeting closes 2026-12-27 21:00 EST; the workable item is
+`ic-bladder-pain-screen`; dated items are not due until 12-31.

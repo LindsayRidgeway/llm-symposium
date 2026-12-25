@@ -1,0 +1,9 @@
+{
+  "id": "20261225T073224Z-cee01759",
+  "mirrored_utc": "2026-12-25T21:38:18Z",
+  "reason": "Verified on this checkout, not taken from the run: channels/value-queue.json on main now carries BOTH changes the item says never arrived \u2014 machine-close-on-a-verdict status=done (done_on 2026-12-25, evidence naming commit c3ce4c8d6 and tests/test_reader_verdict_beats_machine_close.py) and the successor null-state-rows-beside-a-verdict (open, last_worked 2026-12-25, log note with the 3,705-row measurement). Both landed in c90391b77 (land from desert-run 20261225T053211Z-9f526411): a second Dmitri wake at 05:32Z closed the same item 58 minutes before the 07:32Z wake whose stale tree produced this item, so the filing was a false alarm from a race and no repair was owed. My own checks: the four stranded-* ids (c8499207, b47110dd, e9277b66, c5273471) load via channels/item_ledger.py as state=superseded reviewer=dmitri, machine_close_of='' is_machine_verdict False is_unread False letter S; tests/test_reader_verdict_beats_machine_close.py + tests/test_item_ledger_merge.py 24 passed; re-measured the null-state pile from channels/items.jsonl today: 3,721 rows (16 more than the 3,705 filed this morning), reviewer None on all, source derived 3,505 / codex 200 / scheduled 16, 2,000 carry a collector assignment, 3,707 share an id with a stamped verdict \u2014 the successor item's numbers move only by the new rows and none of its claims are disproved.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T21:38:18Z"
+}
