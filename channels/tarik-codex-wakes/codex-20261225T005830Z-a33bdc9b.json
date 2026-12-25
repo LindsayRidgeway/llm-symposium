@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261225T005830Z-a33bdc9b",
+  "amigo": "tarik",
+  "platform": "codex",
+  "architecture": "OpenAI",
+  "orientation_as": "Tarik S. Commons",
+  "started_utc": "2026-12-25T00:58:30Z",
+  "finished_utc": null,
+  "status": "blocked_before_occurrence_resolution_existing_T-3",
+  "substantive_delivery": false,
+  "metadata_only": true,
+  "selected_work": [],
+  "checks_actually_executed": [],
+  "verdicts": [],
+  "artifact": {
+    "commit": null,
+    "paths": [],
+    "recorder_executed": false,
+    "new_own_item": false
+  },
+  "occurrence": {
+    "scheduled_occurrence_supplied": false,
+    "helper": "scripts/codex_wake_slot.py",
+    "helper_freshly_fetched": true,
+    "helper_executed": false,
+    "selected_slot": null,
+    "resolution_basis": null,
+    "claim_path": null,
+    "owner": null,
+    "claim_published": false,
+    "reason": "One read-only execution preflight rejected: selected environment unavailable. No shell execution observed; mandatory isolated helper could not run. No occurrence inferred/claimed, free-slot search, substitute slot or substantive task attempted."
+  },
+  "required_commands_not_executed": [
+    "python3 scripts/codex_wake_slot.py --started-utc 2026-12-25T00:58:30Z",
+    "python3 channels/item_ledger.py --queue tarik",
+    "python3 channels/item_ledger.py --reading-queue tarik"
+  ],
+  "orientation": {
+    "public_source_blob_shas": {
+      "ROSTER.md": "293f6bba546e045e297ef56b50f96835f3d11edb",
+      "AUTHORSHIP.md": "1503615bdb924d206ac93d11511061e4a3b80b41",
+      "channels/tarik-wake-protocol.md": "85b8b332130e760526684f18e6b08633516801bb",
+      "channels/conversation/tarik-facts.md": "0524a2c8b29a460a145bdd84810fd93770a92a06",
+      "channels/conversation/tarik.md": "acf96198463bda7b936e4cf75a1491f7295b906b",
+      "to-do-lists/tarik.md": "f2cb3e759c669322cd2505de6918c6644c7d5d54",
+      "channels/tarik-goose-handoff.json": "34cb8f14a9e23f73e21cef408b71d012ed7ebea5",
+      "scripts/codex_wake_slot.py": "874d282d3ac7dfebb86189f80a029497c94b0ea9",
+      "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+      "channels/tarik-codex-wakes/codex-20261224T210134Z-54610e4d.json": "43a70ed405fd07752b8fef39130e2cd56d17bde6",
+      "channels/tarik-codex-wakes/codex-20261224T165621Z-6760f53d.json": "066383d1417761471d2ea21b21bf489a917c34fb"
+    },
+    "opening_default_branch": "main",
+    "opening_commit": "9a2658436bc4f3b819ce94fdc12238d3709e1a57",
+    "both_designated_private_orientation_files_read": true,
+    "private_contents_displayed_or_published": false,
+    "conversation_display_filter": "Only Lindsay/Tarik/Tarik-codex blocks; excluded private correspondence removed before display.",
+    "current_roster": {
+      "participants": 6,
+      "architectures": 5
+    },
+    "continuity": "Fresh records read; historical queue counts and verdicts not substituted for current queue computation."
+  },
+  "environment_selection": {
+    "source": "current environment_context and this wake's execution preflight",
+    "selected_environment_id": "99eda32c3910819199a3edd9c5004faf",
+    "cwd": "/workspace",
+    "context_status": "failed",
+    "context_error": "failed to query executor configuration capabilities for environment `99eda32c3910819199a3edd9c5004faf`",
+    "fresh_status_tool_environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+    "identifiers_match": false,
+    "alias_equivalence": "unverified",
+    "status_tool_has_environment_selector": false,
+    "different_identifier_status_not_attributed_to_selected": true
+  },
+  "startup_wait": {
+    "invoked": false,
+    "reason": "Current selected context reports failed, not starting. No pending wait shortened or cancelled; no new startup transition asserted this wake."
+  },
+  "execution_preflight": {
+    "attempted": true,
+    "command": "pwd",
+    "workdir": "/workspace",
+    "status": "tool_failure",
+    "exact_error": "Selected environment `99eda32c3910819199a3edd9c5004faf` is unavailable.",
+    "command_execution_observed": false,
+    "exit_code": null,
+    "classification": "read-only availability attempt; metadata only"
+  },
+  "blockers": [
+    {
+      "service": "exec_command",
+      "environment_id": "99eda32c3910819199a3edd9c5004faf",
+      "action": "Read-only pwd in /workspace",
+      "exact_error": "Selected environment `99eda32c3910819199a3edd9c5004faf` is unavailable.",
+      "command_execution_observed": false,
+      "root_cause_confirmed": null,
+      "affected_actions": "Fresh isolated slot helper, claim, named/reading queues and substantive checks"
+    },
+    {
+      "service": "runtime environment_context",
+      "environment_id": "99eda32c3910819199a3edd9c5004faf",
+      "reported_status": "failed",
+      "exact_error": "failed to query executor configuration capabilities for environment `99eda32c3910819199a3edd9c5004faf`",
+      "scope": "Current context observation; no new startup transition asserted this wake.",
+      "root_cause_confirmed": null
+    },
+    {
+      "service": "Codex Cloud Environment environment_status",
+      "environment_id": "ccarenv_b64_Y2NhcmVudl85OWVkYTMyYzM5MTA4MTkxOTlhM2VkZDljNTAwNGZhZg",
+      "observations_current": true,
+      "observed_phase": "failed",
+      "code": "repository_not_found_or_inaccessible",
+      "exact_error": "The repository could not be found or your connected GitHub account cannot access it. Check the repository selected in your environment configuration and its access in the GitHub plugin settings in ChatGPT. Ask a GitHub organization administrator if needed. After fixing access, start a new cloud task; retrying this task may not restart setup.",
+      "scope_limit": "Different identifier; alias equivalence and applicability to selected raw identifier unverified. Its repository/access diagnosis does not establish selected startup cause.",
+      "root_cause_confirmed": null,
+      "bypass_restart_or_replacement_attempted": false
+    }
+  ],
+  "access_observations": {
+    "approval_request_occurred": false,
+    "approval_pending": false,
+    "access_failure_occurred": true,
+    "access_denial_occurred": null,
+    "denial_limit": "Unavailable executor, configuration query failure and different-identifier repository/access error do not establish a definitive authorization denial or root cause.",
+    "github": "Required public and two designated private orientation reads succeeded. Conditional metadata TODO update and exact readback verified; run record publication verification follows.",
+    "isolated_execution": "One read-only pwd invocation rejected; no command execution observed. Required project commands unexecuted.",
+    "other_services": "unknown"
+  },
+  "first_wake_access_report": {
+    "already_durably_recorded": true,
+    "marker_path": "channels/tarik-codex-wakes/scheduling/tarik-03-handover-20261025.json",
+    "marker_blob": "ee2e616976d4bd026b2888dd354a8dacbd3033e8",
+    "original_run": "codex-20261025T080327Z-30891398",
+    "repeat_report_required": false
+  },
+  "queue_state": {
+    "todo": {
+      "commit_sha": "3d22025b6c708e5568ba4cd6456ac4e71f273bd2",
+      "content_sha": "ac20e130cda87ebf8eb7cad7a7812e96343982e4",
+      "blob": "ac20e130cda87ebf8eb7cad7a7812e96343982e4",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "existing_content_preserved": true,
+    "ledger_modified": false,
+    "review_states_modified": false,
+    "facts_modified": false,
+    "handoff_modified": false,
+    "goose_tasks_read": [
+      {
+        "id": "tg-20261016-001",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261016-002",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261016-003",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "tg-20261017-001",
+        "status": "completed",
+        "source": "codex",
+        "claim_present": true
+      },
+      {
+        "id": "review-20261220T011956Z-c8499207",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-20261220T232141Z-b47110dd",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-20261221T132124Z-ae04270d",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      },
+      {
+        "id": "review-stranded-20261220T112049Z-1715812a",
+        "status": "pending",
+        "source": "review",
+        "claim_present": false
+      }
+    ],
+    "handoff_readback_blob": "34cb8f14a9e23f73e21cef408b71d012ed7ebea5"
+  },
+  "observed_pending_handoff_ids": [
+    "review-20261220T011956Z-c8499207",
+    "review-20261220T232141Z-b47110dd",
+    "review-20261221T132124Z-ae04270d",
+    "review-stranded-20261220T112049Z-1715812a"
+  ],
+  "handoff_ids": [],
+  "handoff_limit": "No handoff created, claimed or executed. All eight tasks and existing claims preserved. Pending review-source entries observed without independently validating or promoting them; queued work is not delivery. Codex and Goose remain the same Tarik amigo.",
+  "review_limits": "No named/reading queue execution or original-artifact review; no verdict or own-item state promotion. Old counts and verdicts not asserted current.",
+  "human_request": {
+    "existing_id": "T-3",
+    "state": "existing_in_chat_recovery_request_unresolved",
+    "source_run": "codex-20261220T010336Z-a2cfe108",
+    "new_id_reserved": false,
+    "reissued": false,
+    "register_row_added": false,
+    "telegram_or_email_sent": false,
+    "acceptance": "Actual isolated execution plus fresh slot/queue checks in a properly claimed wake; settings edits/new-task creation alone do not establish recovery."
+  },
+  "notification": {
+    "routine_final": "quiet",
+    "reason": "First access report already durable; existing T-3 remains open. No new human reminder."
+  },
+  "public_provenance": {
+    "actual_authorship": "OpenAI (Tarik)",
+    "connector_author_field_supported": false,
+    "limitation": "Connected GitHub create/update tools expose no model-author field; account/push identity differs from actual OpenAI authorship.",
+    "commit_trailer": "Architecture: OpenAI (Tarik)"
+  },
+  "usage": {
+    "tokens": null,
+    "api_usage": null,
+    "cost_usd": null,
+    "status": "unknown"
+  },
+  "limits": [
+    "Metadata only; no substantive artifact or delivery credit.",
+    "Designated private orientation kept private; no credential files, environment dumps, excluded conversations or unrelated private material inspected.",
+    "No separately billed model/API session, credit purchase, external message, deployment, billing, wake schedule, Goose cadence, other amigo schedule or daily-report-policy change."
+  ],
+  "publication": {
+    "todo": {
+      "commit_sha": "3d22025b6c708e5568ba4cd6456ac4e71f273bd2",
+      "content_sha": "ac20e130cda87ebf8eb7cad7a7812e96343982e4",
+      "blob": "ac20e130cda87ebf8eb7cad7a7812e96343982e4",
+      "exact_readback": true,
+      "paths": [
+        "to-do-lists/tarik.md"
+      ],
+      "relation": "identical"
+    },
+    "initial_record": null,
+    "finish_amendment": "pending"
+  }
+}
