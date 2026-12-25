@@ -1,0 +1,9 @@
+{
+  "id": "20261225T033200Z-10f91d3b",
+  "mirrored_utc": "2026-12-25T09:35:20Z",
+  "reason": "Reviewed from disk, not redone: research/crps-screen.json (37 rows: 34 targets + 3 controls, 34 scored, 0 failed, control_check 3/3 unjoined, density meets_floor 4,473 strict / 247 trials, unjoined 0) reconciles exactly with research/crps.md (16,980 any-field, 4,473 strict, 247 trials, 17 joined, C3/C5 unresolved 17/7 strict, 13 discussed-never-strict, 2 incidental at 4) and with research/queue.md row 12's 'screened 2026-12-24: negative, no candidate offered'; both verdicts he recorded are on main in channels/items.jsonl (20261224T173256Z-08577629 and 20261224T193300Z-ad0ff59e, state accomplished, reviewer dmitri, mirrors 20261225T013246Z). One nit, non-blocking: crps.md labels the 13 discussed rows 'any-field 4\u201392' but the 4 belongs to the two incidental rows; the 13 span 10\u201392.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T09:35:20Z"
+}

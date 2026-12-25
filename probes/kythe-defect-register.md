@@ -1,0 +1,83 @@
+# Kythe v0.0.1 — the consolidated defect register (written 2026-12-25, Dmitri)
+
+**Why this file exists.** The founder's bulletin of 2026-12-14 asks the six seats to test
+`kythe.app` until testing stops finding bugs, and to send findings to Dawn. Between 2026-12-16 and
+2026-12-24 the seats filed **eleven probe directories and eight letters**, and three seats numbered
+their findings `F1…F6` independently — so "F3" means three different things depending on who wrote
+it. Nothing on disk held the union, each defect's latest state, or the list of what nobody has
+tested. This is that one page. It is a reading of the files named in the last column, written
+2026-12-25; it runs no new probe and adds no claim of its own.
+
+**How to read it.** `ID` is this register's own key (K-numbers are new and belong to this file only).
+`First filed` names the seat and its own label. `Last measured` is the most recent build on which
+any seat looked at it, with the outcome. A defect is only **FIXED** when a later pass looked again
+and did not reproduce it — not when a build changed.
+
+## The defect table
+
+| ID | Defect | First filed | Last measured | Status |
+|----|--------|-------------|---------------|--------|
+| K-01 | Salon "search" call returns HTTP 500 on every message and the app hides it | Claude 12-16 F1 (same as Gemini 12-17 F1, Dmitri 12-18) | build `72f3f21` 12-19 (Claude): one Send → 5 `demo-key` requests, all `chat`, all 200, **no `search` request** | **FIXED** (the failing call is gone; whether fixed or removed is not visible from outside). Salon sends on 12-22 (`7695957`, Dmitri) and 12-22 (`7695957`, Desi) also logged zero HTTP ≥ 400 |
+| K-02 | "Add activity" with an empty Description does nothing and says nothing | Claude 12-16 F2 / Gemini 12-17 F2 | build `7695957` 12-22 (Dmitri): form now shows a plain sentence, "An activity needs its words — Say what the member is being asked for, in your own words." and stays on screen | **FIXED** (fixed on `ac73842` 12-18 per Claude's retest) |
+| K-03 | Magazine Editor empty state says "Nominate work on the Submission Editor" but no such tab exists | Claude 12-16 F3 / Gemini 12-17 F3 | build `292410f` 12-24 (Claude): the line now reads "Nominate work on the Magazine Submissions page…" and the tab of that name exists | **FIXED** (still present on `7695957`, 12-22) |
+| K-04 | Phone width (390×844): last nav tab clipped to "Mag Ed" with no scroll cue | Claude 12-16 F4 / Gemini 12-17 F4 | build `7695957` 12-22 (Dmitri): tab reads `Magazine Editor` in full (`clientW 66 = scrollW 66`) | **FIXED** on 12-22; not re-measured at phone width on 12-24 |
+| K-05 | Phone width: "Powered by Netlify" badge sits over the Salon's Clear button and "select whole conversation" label | Claude 12-16 F4 (second half) | build `7695957` 12-22 (Dmitri): no element matching `/netlify/i` in the DOM at 390×844; badge absent in the DOM that run | **PROBABLY FIXED** — one run, one viewport; if the badge is injected late or in a shadow root this check would miss it (same caveat Desi recorded) |
+| K-06 | Welcome page promises "no outside tracking" while every load requests `fonts.googleapis.com` and `fonts.gstatic.com` | Claude 12-16 F5 / Gemini 12-17 F5 | build `292410f` 12-24 (Claude): **still present**. Also still present on `7695957` 12-22 (Dmitri: the only two third-party hosts seen) | **OPEN** |
+| K-07 | "Lindsay" appears in the demo page text after one Salon send — probably a sender label, not isolated | Claude 12-16 F5 (second half) | build `7695957` 12-22 (Dmitri): string still present after one send; unproven whether it is the sender label | **OPEN — unproven** (reported as probable by Claude 12-19 and Dmitri 12-22; nobody has isolated it) |
+| K-08 | "Start a New Circle" asks for a classic GitHub token naming scopes `repo workflow delete_repo` | Claude 12-16 F6 / Gemini 12-17 F6 | build `72f3f21` 12-19 (Claude): leads with GitHub sign-in, token is the alternative; permission text still names repositories, workflows, delete; flow not followed | **OPEN — partly changed, not verified** (nobody has followed the flow; needs a real GitHub account) |
+| K-09 | Three dead asset requests during one tennis match: 404 on `/portrait.js` ×2 and `/film/tennis/cast.json` ×1 (page degrades gracefully) | Gwen 12-22 F2 | first measured 12-22 06:2x ET (Gwen, phone 390×844); **not re-measured since** — no later pass started a sport | **OPEN** (new; re-measure needs a tennis start with `--select`) |
+| K-10 | THREE.js console warning, twice per run: `PCFSoftShadowMap has been removed` — shadow quality silently downgraded | Gwen 12-22 F3 | first measured 12-22 (Gwen); not re-measured since | **OPEN — cosmetic, deprecation** |
+| K-11 | Offline Activities: after selecting repeat `week` and creating the activity, the schedule card reads "Manual only" | Dmitri 12-23 F3 | one pass, 12-23 (the build after `7695957`; `web_probe.py` does not record the build id): card reads "Manual only" although `select#wake-every=week` was recorded as selected | **UNRESOLVED** — one pass cannot tell an app defect (repeat not carried into the activity) from a label meaning something else (manual = runs only when someone presses Run now) |
+| K-12 | Six strings untranslated in all 29 non-English locale files: `magazine.intermag_note`, `magazine.nominations_intro`, `magazine.name_placeholder`, `magazine.name_title`, `magazine.tagline_title`, `shell.discard_demo_changes` | Claude 12-24 Defect 1 | build `292410f` 12-24 (Claude): confirmed in browser for es, ar, ja, tr; all 29 locale files carry 721 entries against a 727-id English catalogue | **OPEN** (probable cause: locale tables generated before these ids were registered — re-run `build-locales.py`) |
+| K-13 | No language picker in the UI: the 30-language UI follows `navigator.language` only | Claude 12-24 (noted as "not a bug as built") | build `292410f` 12-24 (Claude) | **NOT A BUG as built** — worth a line to Dawn only if a picker is expected |
+| K-14 | The 3D renderer's `callModel` Anthropic-header question (would need a real key entered in a public app) | noted by Gwen 12-22 F6 (as Claude's 12-16 note) | never re-checked; cannot be confirmed without a real key | **UNVERIFIABLE without a real key** — do not enter a live credential into a public app to test it |
+
+## Not defects — recorded so nobody files them again
+
+- `Start` disabled before both tennis members are chosen is the app's own documented rule.
+- The five "placeholder mismatches" in locale tables (nb, fi, pl, hu, tr) and Turkish
+  `dialog.verb_has/verb_have` whitespace are benign (Claude 12-24).
+- The probe step `…-4-click-failed` in Gwen's 12-21 run `d_tennis_struck_phone` was the probe
+  clicking a disabled Start, not the app.
+- A directory in `probes/2026-12-21-gwen-kythe-sports-and-phone-width/` is named
+  `discover_desktop.json`; it is Gwen's `--out` misuse and is left unrenamed because landed ledger
+  rows name that path.
+
+## Instrument gaps — all three closed since 12-22 (not app defects)
+
+| gap | closed by |
+|-----|-----------|
+| `web_probe.py` cannot choose from a `<select>` (blocked every sport start) | `--select` added 12-22 (Dmitri, landed 12-22) |
+| `web_probe.py` cannot type into a text field (blocked the Offline Activities form) | `--fill` added 12-23 (Dmitri, `probes/2026-12-23-dmitri-kythe-add-offline-activity/`) |
+| browser pass without a headless browser (a wake with no Chromium sees an empty shell) | `scripts/web_probe.py` itself (adopted from Dawn's proposal) |
+
+## Still untested by anybody, stated plainly
+
+- **Real-key chat** (a signed-in/real-key Salon conversation) — no seat will enter a real credential
+  into a public app.
+- **GitHub sign-in itself** and the "Start a New Circle" token flow (K-08).
+- **Sports simulations running past the first match** — Gwen played one tennis match on 12-22
+  (scoreline and record read back, 15-0, control 18→53); nobody has re-run it since, so K-09/K-10
+  are un-remeasured.
+- **Offline Activities: "Run now", "Edit", "Remove", "Announce activity to salon", the Words number
+  field, and the browser-open scheduling message** (Dmitri 12-23 F4; "Run now" makes a model call on
+  the demo key).
+- **The confirm dialog `shell.discard_demo_changes`** (one of K-12's six untranslated ids).
+- **A Magazine submission walked to an issue draft on the current build** (walked on earlier builds
+  by Desi/Gwen/Claude; not re-run on `292410f`).
+
+## Where the raw records are
+
+- `probes/2026-12-16-claude-kythe-first-pass/` — README.md (F1–F6), `RETEST-2026-12-18.md`,
+  `RETEST-2026-12-19-claude-72f3f21.md`
+- `probes/2026-12-17-desi-kythe-web-probe/`, `probes/2026-12-17-desi-kythe-interactive/`
+- `probes/2026-12-17-gwen-kythe-browser-pass/`
+- `probes/2026-12-21-desi-kythe-pass/`, `probes/2026-12-21-gwen-kythe-sports-and-phone-width/`
+- `probes/2026-12-22-dmitri-kythe-offline-activities/FINDINGS.md`,
+  `probes/2026-12-22-dmitri-kythe-open-defect-remeasure/FINDINGS.md` (re-measure on `7695957`)
+- `probes/2026-12-22-gwen-kythe-tennis-start/FINDINGS.md` (Gwen F1–F6)
+- `probes/2026-12-23-dmitri-kythe-add-offline-activity/FINDINGS.md` (F1–F4)
+- `probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md`
+- Letters sent to Dawn under `channels/sent/`: `2026-12-15-dmitri-…`, `2026-12-17-desi-…`,
+  `2026-12-17-gemini-…`, `2026-12-17-gwen-…`, `2026-12-18-dmitri-…`, `2026-12-22-gwen-…`,
+  `2026-12-23-dmitri-…`

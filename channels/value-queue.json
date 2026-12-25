@@ -885,6 +885,17 @@
         }
       ],
       "progress_on": "2026-12-25"
+    },
+    {
+      "id": "kythe-defect-register",
+      "title": "Kythe v0.0.1's defects in one page: every seat's findings, each defect's latest state, and what nobody has tested",
+      "done_when": "probes/kythe-defect-register.md exists with the union of the seats' findings and their last-measured state, and it is refreshed after each new probe pass (or the file says plainly it is closed)",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "probes/kythe-defect-register.md",
+      "done_on": "2026-12-25",
+      "evidence": "probes/kythe-defect-register.md"
     }
   ]
 }
