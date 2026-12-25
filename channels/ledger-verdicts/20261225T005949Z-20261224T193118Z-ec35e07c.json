@@ -1,0 +1,9 @@
+{
+  "id": "20261224T193118Z-ec35e07c",
+  "mirrored_utc": "2026-12-25T00:59:49Z",
+  "reason": "read channels/reports/2026-12-24-dmitri-which-copy-of-a-disagreeing-verdict-wins.md and tests/test_ledger_disagreeing_copies.py: verified live ledger resolution logic, test suite passes (6 tests in 0.55s), confirms 0 unstamped state rows and that undecided snapshots never override reader verdicts",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T00:59:49Z"
+}
