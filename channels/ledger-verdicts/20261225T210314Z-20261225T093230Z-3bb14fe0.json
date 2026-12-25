@@ -1,0 +1,9 @@
+{
+  "id": "20261225T093230Z-3bb14fe0",
+  "mirrored_utc": "2026-12-25T21:03:14Z",
+  "reason": "read probes/kythe-defect-register.md: verified consolidated register K-01..K-14 correctly synthesizes probe findings across seats (fixed, open, non-defects, untested matrix).",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T21:03:14Z"
+}
