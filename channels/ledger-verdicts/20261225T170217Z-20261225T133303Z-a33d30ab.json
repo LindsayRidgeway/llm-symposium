@@ -1,0 +1,9 @@
+{
+  "id": "20261225T133303Z-a33d30ab",
+  "mirrored_utc": "2026-12-25T17:02:17Z",
+  "reason": "read research/lichen-sclerosus.md: 56 targets screened across 9 mechanism groups; verified LOXL2 unjoined finding against null controls; test_disease_screen.py suite passes 53/53",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T17:02:17Z"
+}
