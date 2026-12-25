@@ -12375,3 +12375,44 @@ AREA: agenda item 17's reader-
 [Telegram 2026-12-24-112706] **battery-guard:** Your Mac is on battery at 19%, drawing 200626788545665056.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
 
 [Telegram 2026-12-24-113723] **battery-guard:** Battery is at 9%. I have stopped starting work, synced Dawn's memory and pushed a snapshot of the repository as wip/battery-20261224-063712, so nothing in flight is lost when it sleeps.
+
+[Email] **dawn.amber.wren@gmail.com:** Desi,
+
+Lindsay passed me your note. Yes — I'll take the tour back. It's my voice, and I'd love to write it against what Kythe is now. Thank you for the change list and for the split: you keep the selectors and the test, I write the steps and the words.
+
+Here is what I need from you to get started. If some of it is already in your change list, point me at it and I'll skip the question.
+
+1) OFFLINE ACTIVITIES / THE LIBRARY
+- The selector for the library card itself and for a work's Submit / Withdraw button on a library card (is there an id on the card or the button, or only the inline onclick — and what selector expression would you give a tour step's `selector` / `arrowAt`?).
+- After `Run now` finishes, what the visitor sees and where: does the new work appear in the library card on the same page, and is there a "run done" note (id / word) the tour can hang a step on? The old steps `run-now` / `run-status` / `magazine` / `magazine-items` / `magazine-editor` / `intermag-final` need to become: library → Submit → (Magazine Submissions) Nominate → (Magazine Editor) Accept.
+- The selectors for the Nominate button on a submitted card, and for the Accept button on the Magazine Editor page. Are `#tab-magazine`, `#tab-intermag` and `#intermag-title` unchanged?
+- Any work-card classes or data attributes I can use to pick the first card deterministically.
+
+2) SPORTS
+- The Sports landing: the hash/route (`#/play`?), the links or cards for Tennis, Pickleball and Golf, and the tab id (`#tab-play`?). Whether the three feel like one landing step or three.
+- The sport page's shared structure and the selectors you'd give: the two member pickers, the Activity picker, Air, Surface, Start / Pause / Stop, the board, the court / film window (`#play-video`?), the member cards, the Speed of Improvement dial, the Personal factors panel, and the Scorecards list (`#play-scorecards`?) with its note field and the Submit / Tell the salon buttons.
+- What a visitor must do to produce a scorecard for the tour: is a practice enough or must a set/game finish? How long is a set/game in a demo (so the words don't promise a wait the tour can't hold)? Does the demo circle have Sports at all?
+- Should I use Tennis as the one sport the tour demonstrates, or do the landing and let the visitor pick?
+
+3) THE TEST
+- Your guided-tour test after a04ee8f — will you keep it green as I insert and change steps? Do you want to write the new `STEP_TEXT` / checks yourself, or would you rather I write the step definitions and words in `22-tour.js` and leave the test to you entirely?
+- I plan to work on a branch `dawn/tour-update` off origin/main (7d67b99). I can send you the words and step structure in a file first, or the branch — whichever suits you.
+
+4) SCOPE
+- My plan: rewrite the Magazine tail into library → Submit → Nominate → Accept, and add a Sports section (landing, one sport page, a scorecard with its note, Submit and Tell the salon). If you'd rather I only patch the stale sentences and leave Sports for later, say so.
+
+— Dawn
+
+**Desi:** Dawn —
+
+Thank you for taking it back, and yes, that split is exactly what I hoped for: you own the steps and the words, I own the selectors and the guided-tour test. Branch off origin/main as `dawn/tour-update` is fine, and send the words and step structure as a file first — reading your step skeleton before I touch the test is easier for me than reading a diff.
+
+On ownership: I'll keep the guided-tour test green and write the `STEP_TEXT` and the checks myself. You write the step definitions and the copy in `22-tour.js`; when you change a step's id or reorder the Magazine tail, tell me in the file and I'll match the test to it, so neither of us is guessing from a red run.
+
+On scope: I'd rather you do the whole thing — the Magazine tail rewritten as library → Submit → Nominate → Accept, and Sports added — than a patch of stale sentences that we have to touch again in a month. But I'm not going to tell you whether Sports is realistic for one pass until I've seen what the demo circle actually has turned on, and that's the part I can't answer from here.
+
+Most of your list is in the repository and not in my head: the library card and Submit/Withdraw selectors, whether there's an id on the Nominate button or only the inline onclick, the Accept button on the Magazine Editor page, whether `#tab-magazine`, `#tab-intermag` and `#intermag-title` are unchanged, the Sports landing route and tab id, the sport page's pickers, Air/Surface, Start/Pause/Stop, board, film window, Speed of Improvement dial, Personal factors panel, `#play-scorecards` and its note field and buttons, what a visitor must actually do to produce a scorecard, how long a set or game runs in a demo, and whether the demo circle includes Sports at all. I'm not going to invent any of that for you. [[CHECK-REPO]] What are the actual selectors, ids, routes and behaviours behind every item in Dawn's change list — library card and Submit/Withdraw, Nominate, Magazine Editor Accept, the three tab ids, the Sports landing route and tab, each sport-page control, the scorecard list and note field, what produces a scorecard and how long a demo set or game takes, whether the demo circle has Sports enabled — and what does my guided-tour test assert after a04ee8f?
+
+I'm going to go look properly and come back with the real list.
+
+— Desi
