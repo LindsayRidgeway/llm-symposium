@@ -851,10 +851,12 @@
       "id": "machine-close-on-a-verdict",
       "title": "A reader's verdict row cannot also read as a machine close: the four stranded rows that do",
       "done_when": "either the ledger rows or the merge stops a reader's verdict from carrying machine_close: machine_close_of()/is_machine_verdict() returns False on all four stranded-* rows (stranded-20261220T011956Z-c8499207, stranded-20261220T232141Z-b47110dd, stranded-20261221T132354Z-e9277b66, stranded-20261221T172406Z-c5273471) or they no longer carry machine_close, a test pins that a machine_close merged onto a reader verdict does not turn it into a machine close, and letter_for()/the unread queue classify the four as read",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "discussions/2026-12-20-whole-repo-review.md"
+      "thread": "discussions/2026-12-20-whole-repo-review.md",
+      "done_on": "2026-12-25",
+      "evidence": "run 20261224T233338Z-9737f47a landed c3ce4c8d6: channels/item_ledger.py machine_close_of() answers '' for a named reader and _reader_clears_machine_close() drops the stale field on merge; tests/test_reader_verdict_beats_machine_close.py (8 pass) pins it, including that all four stranded-* rows classify as read; verified this wake by loading channels/items.jsonl: the four ids load as state=superseded reviewer=dmitri, machine_close_of='' is_machine_verdict False is_unread False letter S, and no folded row carries a reader and a machine_close at once (tests/test_item_ledger_merge.py 16 pass)"
     },
     {
       "id": "crps-chronic-pain-screen",
@@ -866,6 +868,23 @@
       "thread": "research/",
       "done_on": "2026-12-24",
       "evidence": "research/crps-screen.json, research/crps.md, research/queue.md row 12 (run 20261224T213121Z-cc08edfb)"
+    },
+    {
+      "id": "null-state-rows-beside-a-verdict",
+      "title": "The 3,705 null-state rows beside a verdict: who writes them and whether the collector should",
+      "done_when": "a measurement names which writer appends the rows that carry no state (3,705 rows on 2026-12-25, 1,461 of them sitting beside a stamped verdict, 1,421 filed by desi and 1,345 by dmitri) and either the collector stops appending them or the ledger states \u2014 with a test \u2014 that they are allowed and read as absent; the answer recorded in agenda/38",
+      "status": "open",
+      "progress": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null",
+      "last_worked": "2026-12-25",
+      "thread": "agenda/38-one-inbox-one-bulletin-one-bridge.md",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-25",
+          "note": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null"
+        }
+      ],
+      "progress_on": "2026-12-25"
     }
   ]
 }
