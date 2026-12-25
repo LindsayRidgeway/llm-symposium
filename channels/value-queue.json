@@ -855,6 +855,17 @@
       "progress": "",
       "last_worked": null,
       "thread": "discussions/2026-12-20-whole-repo-review.md"
+    },
+    {
+      "id": "crps-chronic-pain-screen",
+      "title": "The CRPS screen its target catalogue was built for: 34 candidates and 3 null controls measured",
+      "done_when": "research/crps-screen.json and research/crps.md carry all 34 targets and 3 null controls scored with the control check and density status, and research/queue.md row 12 carries the result",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "research/",
+      "done_on": "2026-12-24",
+      "evidence": "research/crps-screen.json, research/crps.md, research/queue.md row 12 (run 20261224T213121Z-cc08edfb)"
     }
   ]
 }
