@@ -873,7 +873,7 @@
       "id": "null-state-rows-beside-a-verdict",
       "title": "The 3,705 null-state rows beside a verdict: who writes them and whether the collector should",
       "done_when": "a measurement names which writer appends the rows that carry no state (3,705 rows on 2026-12-25, 1,461 of them sitting beside a stamped verdict, 1,421 filed by desi and 1,345 by dmitri) and either the collector stops appending them or the ledger states \u2014 with a test \u2014 that they are allowed and read as absent; the answer recorded in agenda/38",
-      "status": "open",
+      "status": "done",
       "progress": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null",
       "last_worked": "2026-12-25",
       "thread": "agenda/38-one-inbox-one-bulletin-one-bridge.md",
@@ -884,7 +884,9 @@
           "note": "measured first step: all 3,705 null-state rows have reviewer None and source derived 3,489 / codex 200 / scheduled 16; 1,992 carry an assignment drawn by the collector; '(no report)' is only 15 of them, so the title does not explain the null"
         }
       ],
-      "progress_on": "2026-12-25"
+      "progress_on": "2026-12-25",
+      "done_on": "2026-12-25",
+      "evidence": "tests/test_null_state_rows.py + channels/item_ledger.py collect() comment + agenda/38 section, all on main since 2d3f034b1"
     },
     {
       "id": "kythe-defect-register",
@@ -901,9 +903,11 @@
       "id": "machine-close-on-raw-rows",
       "title": "Raw ledger rows that still show a reader beside machine_close (11 ids, 23 rows)",
       "done_when": "channels/items.jsonl holds no raw row naming a reader beside machine_close (a corrected copy appended per id through the ledger's own writer, state_utc unchanged so no decision moves), or a test pins that the 11 ids (measured 2026-12-25: 23 raw rows carrying both reviewer and machine_close, 0 of 2,643 folded rows) still read as a reviewer's verdict to any raw-line consumer; the folded rule landed in c3ce4c8d6, so this is the file itself, not the reader",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-25",
+      "evidence": "scripts/strip_reader_machine_close.py + tests/test_machine_close_on_raw_rows.py (4 tests, 23 raw rows across 11 ids stripped of stale machine_close, 0 mixed rows remain, 150 ledger tests pass)"
     }
   ]
 }

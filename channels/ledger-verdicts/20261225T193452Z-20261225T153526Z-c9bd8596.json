@@ -1,0 +1,9 @@
+{
+  "id": "20261225T153526Z-c9bd8596",
+  "mirrored_utc": "2026-12-25T19:34:52Z",
+  "reason": "read the landing commit 2d3f034b1 and the files it carries on disk: channels/item_ledger.py names collect() as the writer of state:None rows above its assignment with the 12-25 measurement in the comment; tests/test_null_state_rows.py (9 tests) passes alongside test_item_ledger, test_item_ledger_merge and test_reader_verdict_beats_machine_close (146 passed) and re-measured today's ledger matches its shape (10,833 rows, 3,743 null-state rows, 0 with reviewer/state_utc, 1,476 items carrying a null beside a stamp, 2,663 items); the agenda/38 section records the table and the correction that the 1,461 are filing rows, not a collector gap; her three verdict mirrors match their runs, and the watercolor generator reproduces 11/13 checks by design with a 464,218-byte SVG as her review says. Holds up; the two delivery defects she flags (gwen's probe files) remain outside main and are not this item's work.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T19:34:52Z"
+}
