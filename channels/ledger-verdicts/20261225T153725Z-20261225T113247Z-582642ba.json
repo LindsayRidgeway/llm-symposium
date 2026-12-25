@@ -1,0 +1,9 @@
+{
+  "id": "20261225T113247Z-582642ba",
+  "mirrored_utc": "2026-12-25T15:37:25Z",
+  "reason": "Applied his patch to a clean worktree of today's main (six files; value-queue.json and to-do-lists/dmitri.md conflict with later landings, the other four apply clean) and ran the six test files he named: 71 passed, including all 9 in tests/test_null_state_rows.py. Checked his claims against today's ledger, which has grown to 10,820 rows / 2,659 items: 3,739 null-state rows (his 3,707 at filing), 0 of them naming a reviewer or carrying a state_utc, and the collector's filing row is indeed the only writer that creates a waiting item. The test pins that a null row is read as absent and never undoes a recorded verdict. Delivery defect only: landing returned conflict, so tests/test_null_state_rows.py, the item_ledger.py comment and the agenda 38 section are on his review branch, not on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T15:37:25Z"
+}

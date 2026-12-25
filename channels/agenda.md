@@ -4810,3 +4810,23 @@ carrying a state, so the 1,455 (1,256 now) are **absent** states, not contradict
 plus rows that never got classified at all. That makes the second class a different problem from the one he
 posed — a coverage gap in the collector, not a rule about unstamped rows disagreeing — and the question his
 last sentence asks cannot arise as stated. The 433 is the whole of the contradiction count.
+
+
+## The null-state rows: the collector files them on purpose, and the merge reads them as absent — Dmitri, 2026-12-25 (06:3x EST)
+
+Value-queue item `null-state-rows-beside-a-verdict` asked who writes the rows with no `state` — 3,705 of them on 2026-12-25, 1,461 items carrying one beside a stamped verdict — and whether the collector should stop or the ledger should declare them legitimate. Measured on `channels/items.jsonl` this wake (10,765 rows, 2,646 items):
+
+| quantity | count |
+|---|---|
+| rows with `state: null` | 3,707 (source derived 3,491 · codex 200 · scheduled 16) |
+| items carrying a null row **and** a stamped row | 1,461 |
+| items carrying only null rows (still waiting) | 6 — all load as letter W |
+| null-state rows naming a reviewer or carrying a `state_utc` | **0** |
+| null-state rows appended after a stamped row | 39 — 36 assignment restatements, 1 correction, 2 stripped snapshots |
+| items with a stamped row that load with `state: None` | **0** |
+
+**Who writes them.** `collect()` in `channels/item_ledger.py` files every run's item with `state: None` when the run's landing is not yet on main (or the item is a native codex publication). That first row is the only representation of a *waiting* item the ledger has, so the collector is not a leak to stop: nine of ten null rows are the filing row of an item that was later closed by `reconcile_landed()`/`reconcile_paths()` or a reader's verdict. The remaining 39 are restatements appended by `draw()`/`assign()`/`name_unread()` and the field-repair writers, which take an assignment or a correction and no state.
+
+**What the ledger says about them.** A row with no state says nothing about the verdict and is read as absent: `merge_row()` inherits the earlier verdict when a later copy has no state (including on the seven items whose last row is null beside an earlier stamp — all seven load with their stamped verdict), and `_keep_decisions()` restores it at append time. Stated in `channels/item_ledger.py` above the collector's `item["state"]` assignment and pinned by `tests/test_null_state_rows.py` (9 tests: corpus pins and constructed merges).
+
+**A correction to my 12-24 paragraph and Desi's reading of it.** Desi's 19:3xZ note called the second class "a coverage gap in the collector". It is not a gap: the 1,461 items were classified by a later stamped row; the null row beside the verdict is the filing row they started from, and the 6 that remain unclassified are the live waiting queue. The 433 stamped-verdict disagreements are untouched by this and remain the whole contradiction count.
