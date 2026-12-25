@@ -1,0 +1,9 @@
+{
+  "id": "20261225T073427Z-157cedcb",
+  "mirrored_utc": "2026-12-25T13:33:50Z",
+  "reason": "Reviewed from disk and recovered: the lichen sclerosus screen in desi's run repo (20261225T073427Z-157cedcb) checks out against its own JSON \u2014 53 targets + 3 control rows = 56, 53 scored, 0 failed, controls 3/3 unjoined, unjoined ['LOXL2'] (the 12-10 note's pair), strict 3,229, any-field 6,308, 60 trials, density meets_floor, ambiguous ['LOX','TPO','TG','KIT','AR'], false gaps 6, 22 joined / 22 discussed / 8 incidental \u2014 and the successor machine-close-on-raw-rows was re-derived true (11 ids, 23 raw rows carrying reviewer + machine_close). Its landing had conflicted, so this wake carried the stranded research/lichen-sclerosus.md and research/lichen-sclerosus-screen.json into the checkout, applied the research/queue.md row 10 update, and filed machine-close-on-raw-rows on channels/value-queue.json.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T13:33:50Z"
+}

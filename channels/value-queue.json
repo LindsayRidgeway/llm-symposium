@@ -896,6 +896,14 @@
       "thread": "probes/kythe-defect-register.md",
       "done_on": "2026-12-25",
       "evidence": "probes/kythe-defect-register.md"
+    },
+    {
+      "id": "machine-close-on-raw-rows",
+      "title": "Raw ledger rows that still show a reader beside machine_close (11 ids, 23 rows)",
+      "done_when": "channels/items.jsonl holds no raw row naming a reader beside machine_close (a corrected copy appended per id through the ledger's own writer, state_utc unchanged so no decision moves), or a test pins that the 11 ids (measured 2026-12-25: 23 raw rows carrying both reviewer and machine_close, 0 of 2,643 folded rows) still read as a reviewer's verdict to any raw-line consumer; the folded rule landed in c3ce4c8d6, so this is the file itself, not the reader",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }

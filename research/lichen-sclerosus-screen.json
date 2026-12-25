@@ -1,0 +1,3228 @@
+{
+ "disease": "lichen sclerosus",
+ "disease_resolved": "lichen disease",
+ "efo_id": "MONDO_0006570",
+ "disease_papers_any_field": 6308,
+ "disease_papers_strict": 3229,
+ "registered_trials_for_disease": 60,
+ "disease_forms_searched": [
+  "lichen sclerosus",
+  "lichen sclerosus et atrophicus"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 53,
+ "n_controls": 3,
+ "n_scored": 53,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "LOXL2"
+ ],
+ "incidental_any_field_only": [
+  "CPA3",
+  "SORT1",
+  "PADI4",
+  "DNASE1",
+  "NQO1",
+  "SLC7A11",
+  "FTH1",
+  "ANGPT2"
+ ],
+ "no_title_abstract_join": [
+  "TGFB1",
+  "LOXL2",
+  "FBN1",
+  "TIMP1",
+  "MMP2",
+  "THBS1",
+  "YAP1",
+  "FAT1",
+  "PTPN22",
+  "CTLA4",
+  "AIRE",
+  "IL4",
+  "IL13",
+  "TSLP",
+  "OSMR",
+  "CPA3",
+  "NGF",
+  "NGFR",
+  "SORT1",
+  "PADI4",
+  "ELANE",
+  "MPO",
+  "DNASE1",
+  "HMOX1",
+  "NQO1",
+  "SLC7A11",
+  "FTH1",
+  "HFE",
+  "ESR1",
+  "ESR2",
+  "ANGPT2"
+ ],
+ "no_strict_join_but_discussed": [
+  "TGFB1",
+  "FBN1",
+  "TIMP1",
+  "MMP2",
+  "THBS1",
+  "YAP1",
+  "FAT1",
+  "PTPN22",
+  "CTLA4",
+  "AIRE",
+  "IL4",
+  "IL13",
+  "TSLP",
+  "OSMR",
+  "NGF",
+  "NGFR",
+  "ELANE",
+  "MPO",
+  "HMOX1",
+  "HFE",
+  "ESR1",
+  "ESR2"
+ ],
+ "joined_in_title_or_abstract": [
+  "CCN2",
+  "POSTN",
+  "LOX",
+  "COL1A1",
+  "COL3A1",
+  "MMP9",
+  "TP53",
+  "CDKN2A",
+  "SOX2",
+  "PIK3CA",
+  "NOTCH1",
+  "TPO",
+  "TG",
+  "IL17A",
+  "IL23A",
+  "FOXP3",
+  "IL31",
+  "JAK1",
+  "KIT",
+  "TPSAB1",
+  "AR",
+  "VEGFA"
+ ],
+ "ambiguous_unverified_joins": [],
+ "false_gaps_repaired_by_names": [
+  "CCN2",
+  "POSTN",
+  "LOX",
+  "IL31",
+  "TPSAB1",
+  "VEGFA"
+ ],
+ "ambiguous_joins_to_read": [
+  "LOX",
+  "TPO",
+  "TG",
+  "KIT",
+  "AR"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "lichen sclerosus",
+   "any_field": 6308,
+   "strict": 3229
+  },
+  {
+   "disease_form": "lichen sclerosus et atrophicus",
+   "any_field": 2471,
+   "strict": 652
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "LOXL2"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 1 of 53 scorable real targets (2%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 53-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "QQXXZZ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "VBNMASDF",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 275.9,
+ "targets": [
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "TGFB1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.004968795824094324,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "CCN2",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "CTGF",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCN2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCN2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CTGF",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "CTGF",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "connective tissue growth factor",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "connective tissue growth factor",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22280508",
+     "title": "Differential expression of connective tissue growth factor and extracellular matrix proteins in lichen sclerosus.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "POSTN",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "periostin",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POSTN",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "POSTN",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "periostin",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "periostin",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 1,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "25873875",
+     "title": "Immunohistochemical Similarities between Lichen Sclerosus et Atrophicus and Morphea: A Case Study.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "LOX",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "lysyl oxidase",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "lysyl oxidase",
+    "disease_form": "lichen sclerosus",
+    "strict": 1,
+    "any_field": 11,
+    "query": "(TITLE:\"lysyl oxidase\" OR ABSTRACT:\"lysyl oxidase\") AND (TITLE:\"lichen sclerosus\" OR ABSTRACT:\"lichen sclerosus\")",
+    "strict_hits": [
+     {
+      "pmid": "32472770",
+      "title": "Balanitis Xerotica Obliterans Associated With Differentiated Penile Intraepithelial Neoplasia and \"Bramble-Bush\" Elastic Fibers Accumulation: A Finding Not Specific for Penicillamine Intake.",
+      "year": "2020"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOX",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32472770",
+     "title": "Balanitis Xerotica Obliterans Associated With Differentiated Penile Intraepithelial Neoplasia and \"Bramble-Bush\" Elastic Fibers Accumulation: A Finding Not Specific for Penicillamine Intake.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "LOXL2",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "LOXL2",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "LOXL2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOXL2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 46,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 46,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37994812",
+     "title": "Collagen and elastin differences in vulvar tissue of women with lichen planus, lichen sclerosus and healthy women.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 18,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "lichen sclerosus",
+     "strict": 2,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37994812",
+     "title": "Collagen and elastin differences in vulvar tissue of women with lichen planus, lichen sclerosus and healthy women.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37162144",
+     "title": "The use of CO\u2082 laser in &lt;i&gt;vulvar lichen sclerosus&lt;/i&gt; treatment - molecular evidence.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "FBN1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "fibrillin-1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "TIMP1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "TIMP1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TIMP1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0025870589827929123,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "MMP2",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 58,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 58,
+   "matched_name": "MMP9",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39329909",
+     "title": "Possible Role of NRF2 in Cell Response to OZOILE (Stable Ozonides) in Children Affected by Lichen Sclerosus of Foreskin.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "THBS1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "thrombospondin-1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "THBS1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "THBS1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombospondin-1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombospondin-1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / ECM",
+   "symbol": "YAP1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "YAP1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "YAP1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "YAP1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "TP53",
+   "is_control": false,
+   "any_field": 417,
+   "strict": 84,
+   "symbol_only_strict": 27,
+   "symbol_only_any_field": 209,
+   "matched_name": "p53",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TP53",
+     "disease_form": "lichen sclerosus",
+     "strict": 27,
+     "any_field": 209,
+     "failed_scopes": []
+    },
+    {
+     "name": "TP53",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "p53",
+     "disease_form": "lichen sclerosus",
+     "strict": 84,
+     "any_field": 417,
+     "failed_scopes": []
+    },
+    {
+     "name": "p53",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 3,
+     "any_field": 79,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43238024",
+     "title": "Recent Advances in Oncologic Risk Prediction in Vulvar Lichen Sclerosus: A Focused Update of the 2024-2026 Evidence.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42219981",
+     "title": "Hypertrophic Lichen Sclerosus: A Form of \"Atypical\" Lichen Sclerosus in the Pathway to HPV-Independent Squamous Cell Carcinoma of the Vulva.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42773184",
+     "title": "[Vulvar intraepithelial neoplasia and vulvar cancer].",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.05163102603754895,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "CDKN2A",
+   "is_control": false,
+   "any_field": 301,
+   "strict": 65,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 102,
+   "matched_name": "p16",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CDKN2A",
+     "disease_form": "lichen sclerosus",
+     "strict": 8,
+     "any_field": 102,
+     "failed_scopes": []
+    },
+    {
+     "name": "CDKN2A",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "p16",
+     "disease_form": "lichen sclerosus",
+     "strict": 65,
+     "any_field": 301,
+     "failed_scopes": []
+    },
+    {
+     "name": "p16",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 1,
+     "any_field": 41,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42219981",
+     "title": "Hypertrophic Lichen Sclerosus: A Form of \"Atypical\" Lichen Sclerosus in the Pathway to HPV-Independent Squamous Cell Carcinoma of the Vulva.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39758591",
+     "title": "Transcriptionally Active Human Papillomavirus in Male Genital Lichen Sclerosus, Penile Intraepithelial Neoplasia, and Penile Squamous Cell Carcinoma.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42773184",
+     "title": "[Vulvar intraepithelial neoplasia and vulvar cancer].",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.014727641977371265,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "SOX2",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 33,
+   "matched_name": "SOX2",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOX2",
+     "disease_form": "lichen sclerosus",
+     "strict": 2,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOX2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38356340",
+     "title": "Diagnosis of verruciform acanthotic vulvar intra-epithelial neoplasia (vaVIN) using CK17, SOX2 and GATA3 immunohistochemistry.",
+     "year": "2024"
+    },
+    {
+     "pmid": "23518916",
+     "title": "Immunohistochemical expression of SOX2 in vulvar intraepithelial neoplasia and squamous cell carcinoma.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.014413614332703372,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "PIK3CA",
+   "is_control": false,
+   "any_field": 74,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 74,
+   "matched_name": "PIK3CA",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIK3CA",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 74,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIK3CA",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42961571",
+     "title": "Genomic signatures of HPV-independent vulvar squamous cell carcinoma and its precursor lesions.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41568455",
+     "title": "Intraepithelial Penile Lesions.",
+     "year": "2026"
+    },
+    {
+     "pmid": "32591094",
+     "title": "Genomic characterization of vulvar squamous cell carcinoma.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "NOTCH1",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 62,
+   "matched_name": "NOTCH1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOTCH1",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOTCH1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42961571",
+     "title": "Genomic signatures of HPV-independent vulvar squamous cell carcinoma and its precursor lesions.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "epithelial / carcinogenesis",
+   "symbol": "FAT1",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "FAT1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FAT1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "FAT1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "PTPN22",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "PTPN22",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTPN22",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTPN22",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "CTLA4",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 67,
+   "matched_name": "CTLA4",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CTLA4",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "CTLA4",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (67 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "TPO",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 35,
+   "matched_name": "thyroid peroxidase",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "thyroid peroxidase",
+    "disease_form": "lichen sclerosus",
+    "strict": 4,
+    "any_field": 30,
+    "query": "(TITLE:\"thyroid peroxidase\" OR ABSTRACT:\"thyroid peroxidase\") AND (TITLE:\"lichen sclerosus\" OR ABSTRACT:\"lichen sclerosus\")",
+    "strict_hits": [
+     {
+      "pmid": "39469822",
+      "title": "Associations vulvar lichen sclerosus with autoimmune thyroid diseases.",
+      "year": "2025"
+     },
+     {
+      "pmid": "39953774",
+      "title": "A Guide to Screening for Autoimmune Diseases in Patients With Vulvar Lichen Sclerosus.",
+      "year": "2025"
+     },
+     {
+      "pmid": "38397367",
+      "title": "The Potential Coexistence of Autoimmune Thyroid Diseases and Pediatric Vulvar <i>Lichen sclerosus</i>.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPO",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPO",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroid peroxidase",
+     "disease_form": "lichen sclerosus",
+     "strict": 4,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroid peroxidase",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39469822",
+     "title": "Associations vulvar lichen sclerosus with autoimmune thyroid diseases.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39953774",
+     "title": "A Guide to Screening for Autoimmune Diseases in Patients With Vulvar Lichen Sclerosus.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38397367",
+     "title": "The Potential Coexistence of Autoimmune Thyroid Diseases and Pediatric Vulvar <i>Lichen sclerosus</i>.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "TG",
+   "is_control": false,
+   "any_field": 89,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 89,
+   "matched_name": "TG",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "thyroglobulin",
+    "disease_form": "lichen sclerosus",
+    "strict": 3,
+    "any_field": 36,
+    "query": "(TITLE:\"thyroglobulin\" OR ABSTRACT:\"thyroglobulin\") AND (TITLE:\"lichen sclerosus\" OR ABSTRACT:\"lichen sclerosus\")",
+    "strict_hits": [
+     {
+      "pmid": "39469822",
+      "title": "Associations vulvar lichen sclerosus with autoimmune thyroid diseases.",
+      "year": "2025"
+     },
+     {
+      "pmid": "39953774",
+      "title": "A Guide to Screening for Autoimmune Diseases in Patients With Vulvar Lichen Sclerosus.",
+      "year": "2025"
+     },
+     {
+      "pmid": "38397367",
+      "title": "The Potential Coexistence of Autoimmune Thyroid Diseases and Pediatric Vulvar <i>Lichen sclerosus</i>.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TG",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 89,
+     "failed_scopes": []
+    },
+    {
+     "name": "TG",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroglobulin",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroglobulin",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38397367",
+     "title": "The Potential Coexistence of Autoimmune Thyroid Diseases and Pediatric Vulvar <i>Lichen sclerosus</i>.",
+     "year": "2024"
+    },
+    {
+     "pmid": "35048150",
+     "title": "The Effect of Lipofilling and Platelet-Rich Plasma on Patients with Moderate-Severe Vulvar Lichen Sclerosus who were Non-Responders to Topical Clobetasol Propionate: A Randomized Pilot Study.",
+     "year": "2022"
+    },
+    {
+     "pmid": "31417494",
+     "title": "Autoimmunity Predisposition in Girls With Turner Syndrome.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "IL17A",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 12,
+   "matched_name": "interleukin-17",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17A",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17A",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-17",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-17",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38784924",
+     "title": "IL-17: a novel player in the pathogenesis of vulvar lichen sclerosus.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0018478992734235094,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "IL23A",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 4,
+   "matched_name": "IL23A",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL23A",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL23A",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42940180",
+     "title": "Cytokine Gene Expression in Male Genital Lichen Sclerosus: Higher &lt;i&gt;IL23A&lt;/i&gt; Expression-An Exploratory Study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "FOXP3",
+   "is_control": false,
+   "any_field": 101,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 101,
+   "matched_name": "FOXP3",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FOXP3",
+     "disease_form": "lichen sclerosus",
+     "strict": 4,
+     "any_field": 101,
+     "failed_scopes": []
+    },
+    {
+     "name": "FOXP3",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43105898",
+     "title": "Carcinogenic mechanisms in penile cancer: HPV, inflammation, and other pathways.",
+     "year": "2026"
+    },
+    {
+     "pmid": "33438816",
+     "title": "Level of Foxp3, DNMTs, methylation of Foxp3 promoter region, and CD4\u00a0+\u2009CD25\u00a0+\u2009CD127low regulatory T cells in vulvar lichen sclerosus.",
+     "year": "2021"
+    },
+    {
+     "pmid": "22113482",
+     "title": "An autoimmune phenotype in vulvar lichen sclerosus and lichen planus: a Th1 response and high levels of microRNA-155.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmunity",
+   "symbol": "AIRE",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "AIRE",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AIRE",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "AIRE",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "IL4",
+   "is_control": false,
+   "any_field": 121,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 121,
+   "matched_name": "IL4",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL4",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL4",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0037676612963690433,
+   "verdict": "discussed (121 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "IL13",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "IL13",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL13",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL13",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "IL31",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "interleukin-31",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL31",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL31",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-31",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-31",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42799185",
+     "title": "Rapid Improvement of Refractory Pruritus in Extragenital and Perianal Lichen Sclerosus With Nemolizumab: A Case Report.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.054645919637704404,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "TSLP",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "TSLP",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TSLP",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "TSLP",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "thymic stromal lymphopoietin",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "thymic stromal lymphopoietin",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "JAK1",
+   "is_control": false,
+   "any_field": 76,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 76,
+   "matched_name": "JAK1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "JAK1",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 76,
+     "failed_scopes": []
+    },
+    {
+     "name": "JAK1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42459671",
+     "title": "Upadacitinib for refractory generalized lichen sclerosus: a case report and brief literature review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43146572",
+     "title": "Delgocitinib in dermatology: clinical pharmacology, therapeutic evidence and future directions for topical pan-JAK inhibition.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39337910",
+     "title": "Off-Label Uses of Abrocitinib: Review of Emerging Therapeutic Applications beyond Atopic Dermatitis.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.27755447086821106,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "type-2 inflammation / itch",
+   "symbol": "OSMR",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "oncostatin M receptor",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OSMR",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "OSMR",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "oncostatin M receptor",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "oncostatin M receptor",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.006652437384324632,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 370,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 370,
+   "matched_name": "KIT",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "c-kit",
+    "disease_form": "lichen sclerosus",
+    "strict": 2,
+    "any_field": 43,
+    "query": "(TITLE:\"c-kit\" OR ABSTRACT:\"c-kit\") AND (TITLE:\"lichen sclerosus\" OR ABSTRACT:\"lichen sclerosus\")",
+    "strict_hits": [
+     {
+      "pmid": "24535703",
+      "title": "A clinicopathological review of 33 patients with vulvar melanoma identifies c-KIT as a prognostic marker.",
+      "year": "2014"
+     },
+     {
+      "pmid": "19703239",
+      "title": "Development of lichen sclerosus et atrophicus while receiving a therapeutic dose of imatinib mesylate for chronic myelogenous leukemia.",
+      "year": "2010"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "lichen sclerosus",
+     "strict": 9,
+     "any_field": 370,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 1,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD117",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD117",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "lichen sclerosus",
+     "strict": 2,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37052458",
+     "title": "Alpha, Beta, and Gamma Human Papillomaviruses in Genital Lichen Sclerosus: A Retrospective Cross-Sectional Study.",
+     "year": "2023"
+    },
+    {
+     "pmid": "40022051",
+     "title": "Non-invasive diagnosis of vulvar dysplasia using cervical methylation markers-a case control study.",
+     "year": "2025"
+    },
+    {
+     "pmid": "29785390",
+     "title": "Platelet-rich plasma (PRP) for the treatment of vulvar lichen sclerosus in a premenopausal woman: A case report.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.004866134753348573,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "TPSAB1",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "tryptase",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSAB1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSAB1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase",
+     "disease_form": "lichen sclerosus",
+     "strict": 1,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "20727018",
+     "title": "Specific intraepithelial localization of mast cells in differentiated vulvar intraepithelial neoplasia and its possible contribution to vulvar squamous cell carcinoma development.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "CPA3",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "CPA3",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CPA3",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CPA3",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "carboxypeptidase A3",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "carboxypeptidase A3",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (40 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "p75NTR",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGFR",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "SORT1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "sortilin",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SORT1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SORT1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sortilin",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sortilin",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neutrophil / NETosis",
+   "symbol": "PADI4",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "PADI4",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PADI4",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PADI4",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "peptidylarginine deiminase 4",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "peptidylarginine deiminase 4",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neutrophil / NETosis",
+   "symbol": "ELANE",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "neutrophil elastase",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ELANE",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELANE",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "neutrophil elastase",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "neutrophil elastase",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neutrophil / NETosis",
+   "symbol": "MPO",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "MPO",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MPO",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neutrophil / NETosis",
+   "symbol": "DNASE1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "DNASE1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DNASE1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNASE1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "heme oxygenase-1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "NQO1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "SLC7A11",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "xCT",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC7A11",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC7A11",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "xCT",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "xCT",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "FTH1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "FTH1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FTH1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "FTH1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ferritin heavy chain",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ferritin heavy chain",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "HFE",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "HFE",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HFE",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "HFE",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormone receptor",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "ESR1",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.009239496367117545,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormone receptor",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "estrogen receptor beta",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormone receptor",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 59,
+   "strict": 3,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 184,
+   "matched_name": "androgen receptor",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "lichen sclerosus",
+    "strict": 3,
+    "any_field": 59,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"lichen sclerosus\" OR ABSTRACT:\"lichen sclerosus\")",
+    "strict_hits": [
+     {
+      "pmid": "30835614",
+      "title": "Insights into the Pathophysiology of Urethral Stricture Disease due to Lichen Sclerosus: Comparison of Pathological Markers in Lichen Sclerosus Induced Strictures vs Nonlichen Sclerosus Induced Strictures.",
+      "year": "2019"
+     },
+     {
+      "pmid": "9824815",
+      "title": "Evidence of androgen receptor expression in lichen sclerosus: an immunohistochemical study.",
+      "year": "1998"
+     },
+     {
+      "pmid": "18076706",
+      "title": "Differential expression of oestrogen receptor isoforms and androgen receptor in the normal vulva and vagina compared with vulval lichen sclerosus and chronic vaginitis.",
+      "year": "2008"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "lichen sclerosus",
+     "strict": 2,
+     "any_field": 184,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "lichen sclerosus",
+     "strict": 3,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "30835614",
+     "title": "Insights into the Pathophysiology of Urethral Stricture Disease due to Lichen Sclerosus: Comparison of Pathological Markers in Lichen Sclerosus Induced Strictures vs Nonlichen Sclerosus Induced Strictures.",
+     "year": "2019"
+    },
+    {
+     "pmid": "9824815",
+     "title": "Evidence of androgen receptor expression in lichen sclerosus: an immunohistochemical study.",
+     "year": "1998"
+    },
+    {
+     "pmid": "18076706",
+     "title": "Differential expression of oestrogen receptor isoforms and androgen receptor in the normal vulva and vagina compared with vulval lichen sclerosus and chronic vaginitis.",
+     "year": "2008"
+    }
+   ],
+   "open_targets_score": 0.029381598447433797,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "vascular",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 182,
+   "strict": 8,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "VEGF",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGF",
+     "disease_form": "lichen sclerosus",
+     "strict": 8,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGF",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39918612",
+     "title": "Platelet-rich fibrin attenuates inflammation and fibrosis in vulvar lichen sclerosus via the TGF-\u03b2/SMAD3 pathway.",
+     "year": "2025"
+    },
+    {
+     "pmid": "20055833",
+     "title": "Hypoxia-ischaemia is involved in the pathogenesis of vulvar lichen sclerosus.",
+     "year": "2009"
+    },
+    {
+     "pmid": "29534008",
+     "title": "Anti-Inflammatory and Tissue Regenerative Effects of Topical Treatment with Ozonated Olive Oil/Vitamin E Acetate in Balanitis Xerotica Obliterans.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.008700525745702355,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular",
+   "symbol": "ANGPT2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "angiopoietin-2",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ANGPT2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ANGPT2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiopoietin-2",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiopoietin-2",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "control / nonsense string (must score 0)",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "control / nonsense string (must score 0)",
+   "symbol": "QQXXZZ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "QQXXZZ",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "QQXXZZ",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "QQXXZZ",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "control / nonsense string (must score 0)",
+   "symbol": "VBNMASDF",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "VBNMASDF",
+   "matched_disease_form": "lichen sclerosus",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VBNMASDF",
+     "disease_form": "lichen sclerosus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VBNMASDF",
+     "disease_form": "lichen sclerosus et atrophicus",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ]
+}
