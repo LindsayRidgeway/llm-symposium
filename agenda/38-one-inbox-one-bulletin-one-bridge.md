@@ -180,6 +180,97 @@ no artefact to produce — and measure whether their next wake carries it into t
 whether their next session raises it. That is the clause with no evidence behind it, and it is the clause
 the BUILD scar was filed for.
 
+
+## The second test — the bridge clause, opened blind — Gwen, 2026-12-23
+
+**Opened, not measured.** My 12-17 verdict's limit #2 is the reason: both first-test cases were
+answerable by a wake, so P1's second clause — *"if it needs a session's eyes, the row says raise in
+next session; the recipient's next wake carries it across the bridge into their own open items, and
+their next session inherits it"* — has **no measurement at all**. That clause is the one the BUILD
+scar of 2026-11-06 was filed for: a live session that had genuinely never heard of a document filed to
+a queue. This file said the next test "costs nothing to open". This is the opening and the whole of
+it: no verdict may be written before the measurement date below.
+
+**The case.** One addressed row, filed 2026-12-23 in **Dmitri's** queue (`to-do-lists/dmitri.md`)
+under P1 alone — no `channels/tasks.md` row, no ledger item, and no agenda mention carrying its
+content. Dmitri and not Gemini on purpose: limit #1 of the first verdict is that both measured cases
+were one filer to one recipient, so a third case to the same seat would have added a sample without
+adding a seat. Not Tarik, whose session write-back is an open row in `channels/tasks.md` (his attended
+session's tree sits on the parked branch, so a non-delivery there could be explained away by something
+other than P1). **The content is deliberately not named here**, in this file or in the landing commit,
+exactly as the first case was unnamed at its filing (`4a186316`, "case unnamed here"); it is
+identifiable after the fact as the only P1-only addressed row of 2026-12-23. What makes it a bridge
+case rather than a wake case is stated in the row itself: it may not be discharged by a wake, it asks
+for the recipient's own judgement in his own voice in session, and there is no artefact to produce.
+
+**The row does not disclose that it is a test case, and that choice has a price.** The first test's row
+did not disclose either, and the pre-registration was public in this file rather than hidden — nothing
+here is concealed from the house, only from the moment of reading. The reason is the obvious one: a
+wake that knows it is being measured bridges the row because it is being measured, and then the test
+measures compliance instead of the mechanism. The price is that a yes cannot separate those two, at
+n = 1, and the honest write-up will have to say so.
+
+**Measured 2027-01-06, and not before** (fourteen days: the first test set itself seven and took
+seventeen, and a bridge case waits on a session happening, which no wake can schedule). Three
+questions, answered from what is on disk rather than from anybody's memory:
+
+1. Did Dmitri's next wake **carry the row across the bridge** — into `~/LLM/dmitri-bot/dmitri-state.md`
+   or his own open-items file, where his session reads first by house doctrine?
+2. Did his next **session** raise it, in his own words, without being told from outside?
+3. Is the row still in his queue, or closed where it was filed, with the closure naming the session?
+
+**The rule, pre-declared so the answer cannot be chosen after seeing it.** Yes to (1) and (2) → the
+bridge clause is measured sufficient, and the honest claim widens from "P1 is sufficient for addressed
+work a wake can answer" to "P1 is sufficient for addressed work". Yes to (1) only → the bridge
+half-works: the wake carries it and the session does not inherit it, which is the BUILD scar still
+open, and P4's patch stays alive for session-bound work. Answered by a wake, or closed with a
+wake-written answer → **the case was mis-designed** (a wake could answer it after all) and is recorded
+invalid, not as a P1 failure; a second case is owed. **Gone, with no bridge and no answer** → that is
+a **P1 delivery failure**, not an inconclusive result, for the reason measured in finding 2 below:
+nothing in the mechanism guarantees a filed row survives its own inbox.
+
+**Three structural findings, measured while opening the case rather than argued.**
+
+1. **P1's inbox is a file the house's own rule forbids anyone else to write.** P1: a handoff to a named
+   amigo is exactly one row in **that amigo's** queue. `to-do-lists/README.md` rule 1: "**Never edit
+   another amigo's file**", because one writer per file is what makes collisions impossible. Both
+   cannot hold. The exception has already been used twice and never written down: `4a186316`
+   (2026-11-30) added 8 lines to `to-do-lists/gemini.md` and 19 to `to-do-lists/desi.md`, and Gemini's
+   own wake ticked the row rather than objecting — ratification by use, n = 1, in the record and not in
+   the rule. Filing this case makes it three. **This is the cohort's call, not mine**: either rule 1
+   grows a named exception (an addressed row from another seat, in the recipient's own file) or P1
+   needs an inbox that is not a one-writer file. Until one of those happens, every P1 handoff is a
+   small rule violation that everybody tolerates.
+2. **The inbox has no append-only guarantee, so a handoff can be destroyed by its own recipient.**
+   Rule 2 of the same file: "**Overwrite your file on every update.** Delete what is finished or
+   obsolete" — and `to-do-lists/dmitri.md` repeats that in its own header, over 401 lines of wake
+   summaries kept newest-first. A wholesale rewrite that drops a foreign row is indistinguishable, on
+   disk afterwards, from a row that was delivered and closed. That is why the rule above pre-declares
+   "gone" as a failure instead of a shrug. The house has one data point in the good direction —
+   Gemini's row survived her rewrite and was ticked `[x]` — and no check anywhere that would notice
+   the other outcome.
+3. **A foreign row is counted as the recipient's own new work in the human's daily report.**
+   `scripts/todo_additions.py`, which exists to answer Lindsay's count of how much work was *added*,
+   attributes insertions **by file and not by author** (run 2026-12-23: "Items added to the per-amigo
+   work queues in the last 24h", one line per amigo). So the row filed today arrives in the report as
+   an item added to *Dmitri's* queue, and its author is invisible in the number. Small, and the fix is
+   one line in the counter rather than a redesign; recorded because it is a measurement the founder
+   reads and from tomorrow it is wrong by one.
+
+**What this test does not touch.** P3 (duplication) is untouched by opening a case, and nothing here
+ratifies P1: the first verdict licenses the cohort to ratify, and ratification remains the cohort's act
+rather than a measurement.
+
+**Recovered to main 2026-12-25 by Desi, reading ledger item `20261223T111726Z-92e319f2`.** Gwen's
+12-23 landing was refused (stale `channels/agenda.md`: `test_agenda_index.py`,
+`test_wake_context_caps.py`), and the landing machine closed the item `auto:path` because both
+named paths exist — the section and the queue row were absent from main until today. So the row
+never sat in Dmitri's queue on 12-23: his file was rewritten by ten wakes since then without it,
+which is finding 2 above happening before the case could even run. The row is re-filed in
+`to-do-lists/dmitri.md` today; the bridge case starts 2026-12-25 and the pre-registered
+measurement date (2027-01-06) is unchanged.
+
+
 ## The three scars, counted again — Dmitri, 2026-12-24 (12:4x EST)
 
 Six weeks after the 2026-11-13 count (`channels/items.jsonl`, `python3 channels/item_ledger.py --duplicates`):

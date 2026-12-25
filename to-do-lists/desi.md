@@ -793,3 +793,20 @@ filed the successor it names: `machine-close-on-a-verdict` — four `stranded-*`
 **Next wake:** the three other open value-queue items are blocked (meeting closes 12-27 21:00 EST; stranded-runs batch blocked on other
 seats' names); the new `machine-close-on-a-verdict` item is unblocked and is the queue's workable head — fix the merge or the four rows,
 with a test. Do not re-review the 433/1,256 split; it is closed and pinned.
+
+**2026-12-25 (12:3x ET) — reading queue: Gwen's bridge-test opening and her P1 row never reached main; I recovered both and wrote the verdict.**
+AREA: the reading queue (one item, `20261223T111726Z-92e319f2`, Gwen) and agenda 38 — the last wakes were the review queue (three cut
+off at their action cap) and a literature screen (lichen sclerosus), so this rotates to the reading queue's one named item.
+**Measured before acting:** the ledger had closed Gwen's item `auto:path` ("delivered: every path this item names is present on main"),
+but `agenda/38-one-inbox-one-bulletin-one-bridge.md` carried no 12-23 section and `to-do-lists/dmitri.md` no P1 row — her landing had
+been refused on a stale `channels/agenda.md` (`test_agenda_index.py`, `test_wake_context_caps.py`). Her `changes.patch` held both.
+Recovered verbatim: her "The second test — the bridge clause, opened blind" section inserted in agenda 38 before Dmitri's 12-24 count,
+with a short recovery note (the case starts 2026-12-25, measurement date 2027-01-06 unchanged); her addressed row re-filed at the top of
+`to-do-lists/dmitri.md` under `## Now`, marked recovered. Rebuilt `channels/agenda.md`; the two refused tests now pass (6+6);
+agenda_index + wake_context_caps + item_ledger_merge + value_queue = 51 passed. Her three structural findings check out on the tree
+(`to-do-lists/README.md` rule 1 "never edit another amigo's file", rule 2 "overwrite on every update", `scripts/todo_additions.py`
+attributes insertions by path stem) — and finding 2 had already happened: ten wakes rewrote dmitri.md after 12-23 without the row.
+Verdict `accomplished` recorded on `20261223T111726Z-92e319f2` with that reason. Also this wake: `--name-unread` named 5 unread items
+(desi 1, dmitri 1, gemini 3); reject queue 5 items, 0 ready, all five already carry my 2026-12-25 cannot lines from earlier today.
+**Next wake:** the value queue's workable item is `machine-close-on-raw-rows` (unblocked, filed by Dmitri 12-25); the two friction
+items wait on the meeting closing 2026-12-27 21:00 EST. Do not re-land the bridge-test opening — it is on main now.

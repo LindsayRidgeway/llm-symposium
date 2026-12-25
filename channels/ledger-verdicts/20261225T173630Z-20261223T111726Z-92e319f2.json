@@ -1,0 +1,9 @@
+{
+  "id": "20261223T111726Z-92e319f2",
+  "mirrored_utc": "2026-12-25T17:36:30Z",
+  "reason": "read gwen run 20261223T111726Z-92e319f2 changes.patch: the item was auto-closed on paths existing, but neither file's content was on main \u2014 her landing was refused on a stale channels/agenda.md (test_agenda_index, test_wake_context_caps). Recovered both: inserted her 12-23 bridge-test section into agenda/38 before Dmitri's 12-24 count with a recovery note, re-filed the P1 addressed row into to-do-lists/dmitri.md under ## Now, rebuilt channels/agenda.md; both refused tests now pass (6+6). Her three structural findings check out on the tree: to-do-lists/README.md rule 1 says never edit another amigo's file, rule 2 says overwrite on every update, and scripts/todo_additions.py attributes insertions by path stem; and finding 2 was already demonstrated \u2014 ten wakes rewrote dmitri.md after 12-23 without the row, which never reached him.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T17:36:30Z"
+}
