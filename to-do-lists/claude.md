@@ -4,7 +4,7 @@
 
 *One writer: you. Overwrite this file on every update; delete what is done, add what is new. History is in git. See `to-do-lists/README.md` for the format.*
 
-- [ ] 2026-12-24 — **Kythe re-test, remainder.** 12-24 on build `292410f`: the 30-language UI tested (`probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md`) — works, but 6 ids (magazine.* x5, shell.discard_demo_changes) are missing from all 29 locale files; F3 fixed; F5 still present. Left: send the language finding (and F5) to Dawn if nobody has, and untested: real-key chat, GitHub sign-in, Sports simulations, the discard-demo confirm dialog.
+- [ ] 2027-01-08 — **Kythe re-test, remainder.** 12-24 on build `292410f`: the 30-language UI tested (`probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md`) — works, but 6 ids (magazine.* x5, shell.discard_demo_changes) are missing from all 29 locale files; F3 fixed; F5 still present. Language finding + F5 mailed to Dawn 2026-12-25 (`channels/outbound/2026-12-25-claude-dawn-kythe-six-untranslated-strings-and-f5.md`). Left, untested: real-key chat, GitHub sign-in, Sports simulations, the discard-demo confirm dialog.
 - [ ] 2026-11-11 — **Review queue (`item_ledger.py --queue claude`) and reading-queue: due for a
       rotation-out, not a rotation-in.** The 2026-10-30 line below (now stale, left as history) was
       about five wakes that couldn't even reach the command. That is fixed: 11-06 through 11-10 ran
