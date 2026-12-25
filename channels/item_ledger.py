@@ -1022,6 +1022,17 @@ def collect(path: Path = LEDGER, since: str | None = None, amigo: str | None = N
                 if item["id"] in known:
                     continue
                 # Verify the accomplishment rather than assert it.
+                #
+                # A filing row carries `state: None` when the run has not landed yet (or is a
+                # native codex item): that row is how a *waiting* item exists in the ledger, so
+                # the collector does not stop writing it. A null state is read as absent —
+                # `merge_row()` and `_keep_decisions()` inherit the earlier verdict over it, and
+                # no null-state row names a reviewer or carries a state_utc. Measured 2026-12-25
+                # (value-queue item `null-state-rows-beside-a-verdict`): 3,707 null-state rows,
+                # 1,461 items carrying one beside a stamped verdict, 6 waiting items with no
+                # stamp, 0 stamped items loaded with state None, 39 null rows written after a
+                # stamp (36 assignment restatements, 1 correction, 2 stripped snapshots).
+                # Pinned by tests/test_null_state_rows.py.
                 item["state"] = ("accomplished" if not is_native_codex(item)
                                  and canonical_run_id(item["id"]) in landed else None)
                 item["state_utc"] = item["filed_utc"] if item["state"] else None

@@ -1,0 +1,9 @@
+{
+  "id": "20261224T111752Z-4346addc",
+  "mirrored_utc": "2026-12-25T15:37:19Z",
+  "reason": "The intent line understates the run: measured from gwen's run workspace, the work is complete and reproducible. Re-ran docs/gallery/watercolor/generate-gwen-tooth-remembers.py --check from her patch this wake: 11/13 checks, 2 FAILED, exit 1 by design, SVG 464,218 bytes byte-identical to her artefact. Both failures are measurements, not regressions: mass conservation drift fell 3.39e-03 -> 3.21e-15 and the granulated share is now 44.3%/55.7% two grades (1.55x grain, 0.87x stain); granulation total reads 1.12x against the 1.15 asked, and the new control sheet (same paper, no drop) reads 1.1121x dropped vs 1.1122x control (-0.01%), so the bloom is the wash drying, not the drop - all three rate tunings tried (PIT_GAIN 2.60, STAIN_DEPTH 0.26, BIND_RATE 0.020) are recorded as tried and reverted. Her four reject-queue re-measurements and the verdict mirror on dmitri's 20261223T192832Z-532530c2 also match disk. One delivery defect, not a work defect: the landing was refused on test_land_runs_keeps_foreign_work.py so none of it is on main; needs a lander or a reviewer with write access.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T15:37:19Z"
+}

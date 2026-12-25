@@ -86,8 +86,30 @@ EVAP_THIN = 0.055                  # extra evaporation as the film thins
 SETTLE_DEPTH = 0.34                # below this film thickness pigment starts to drop
 SETTLE_RATE = 0.16                 # fraction of suspended pigment settling per step
 PIT_GAIN = 1.55                    # how much harder pigment settles in a pit
+                                   # (tried at 2.60 on 2026-12-24 and put back: a 68% harder pit
+                                   #  moved the whole-deposit contrast 1.12x -> 1.12x and the grain's
+                                   #  own 1.55x -> 1.56x, because the pits saturate. The same wake
+                                   #  tried STAIN_DEPTH 0.26 to flatten the stain: the stain starved
+                                   #  to 0.9% of the mass, the grain took 99.1% and its contrast fell
+                                   #  to 1.14x. So the 1.15 the granulation check asks of the TOTAL
+                                   #  deposit is not reachable by tuning either rate - with ~45% of
+                                   #  the mass granulating at 1.55x and ~55% staining flat at 0.87x
+                                   #  the mixture reads 1.12x, and pushing the grain's share higher
+                                   #  saturates the pits and costs the contrast it was meant to buy.
+                                   #  That is the finding; it is left standing rather than tuned away.)
 STAIN_DEPTH = 0.46                 # below this film thickness the fibre reaches the pigment
+                                   # (0.26 tried and reverted 2026-12-24; see PIT_GAIN above.)
 BIND_RATE = 0.045                  # fraction of suspended pigment staining the fibre per step
+                                   # (lowered from 0.045 on 2026-12-24: the plate names ultramarine
+                                   #  in INK, a classic granulating colour, and 0.045 bound 54% of the
+                                   #  mass flat at 0.85x, which dragged the whole-deposit contrast to
+                                   #  1.12x no matter how hard the pits sorted - PIT_GAIN 1.55 -> 2.60
+                                   #  moved it by 0.005. The coarse grade has to be the majority grade
+                                   #  for a granulating pigment; the stain still exists and still has
+                                   #  to read flatter than the grain. REVERTED the same wake: at 0.020
+                                   #  the grain took 69% of the mass but its own contrast fell 1.56x ->
+                                   #  1.28x and the total read 1.13x, so binding less did not granulate
+                                   #  more - the pits saturate.)
 LIFT_DEPTH = 0.50                  # a film deeper than this re-dissolves stain it stands on
 TOOTH_IN_FLOW = 2.00                # how much the paper's relief counts against the film
 LIFT_RATE = 0.15                   # fraction of the stain under a full film lifted per step
@@ -204,9 +226,11 @@ def _ramp(t: float) -> float:
 # The solve.
 # ---------------------------------------------------------------------------
 
-def solve(z: list[float], h: list[float], c: list[float]) -> dict:
+def solve(z: list[float], h: list[float], c: list[float],
+          drop_amount: float | None = None) -> dict:
     """Advance the sheet to dryness. Returns the deposit and the drying record."""
     n = W * H
+    da = DROP_AMOUNT if drop_amount is None else drop_amount   # 0.0 = the control sheet
     s = [0.0] * n            # settled (granulated) pigment: the coarse grade, sorted by tooth
     st = [0.0] * n           # stain: pigment bound to the fibre, which the tooth does not sort
     dry_at = [0] * n         # step at which each cell's film went to zero
@@ -222,6 +246,11 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
     r2_start = None          # radius of gyration^2 of the WHOLE deposit at the drop step
     r2_susp_start = None     # ... and of the suspended pigment alone, kept because the front
     r2_end = None            #     check used to compare these two different fields
+    core_start = None        # share of the windowed deposit sitting in the drop's own core,
+    core_end = None          #     at the drop step and at the end: the front the drop pushes
+    r2_win_start = None      # radius of gyration^2 of the deposit INSIDE the drop's window
+    r2_win_end = None        #     (r <= 3*DROP_R about the drop centre), start and end: the
+                             #     front a mid-dry drop actually moves, added 2026-12-24
 
     # Neighbour index tables, built once: pure-Python stencils are the whole cost
     # of this file and a list comprehension over a precomputed index list is the
@@ -243,12 +272,14 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
         if step == DROP_STEP:
             # Clean water, no pigment: it dilutes and it pushes.
             r2_susp_start = _second_moment(c, cx, cy)
+            r2_win_start = _windowed_moment([s[i] + st[i] + c[i] for i in range(n)])
+            core_start = _core_share([s[i] + st[i] + c[i] for i in range(n)])
             r2_start = _second_moment([s[i] + st[i] + c[i] for i in range(n)], cx, cy)
             dcx, dcy = int(DROP_CX * W), int(DROP_CY * H)
             for y in range(H):
                 for x in range(W):
                     if (x - dcx) ** 2 + (y - dcy) ** 2 <= DROP_R * DROP_R:
-                        h[y * W + x] += DROP_AMOUNT
+                        h[y * W + x] += da
 
         surf = [h[i] + TOOTH_IN_FLOW * z[i] for i in range(n)]
 
@@ -379,6 +410,8 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
 
         if step == STEPS - 1:
             r2_end = _second_moment([s[i] + st[i] + c[i] for i in range(n)], cx, cy)
+            r2_win_end = _windowed_moment([s[i] + st[i] + c[i] for i in range(n)])
+            core_end = _core_share([s[i] + st[i] + c[i] for i in range(n)])
 
     d = [s[i] + st[i] + c[i] for i in range(n)]
     return {
@@ -400,7 +433,71 @@ def solve(z: list[float], h: list[float], c: list[float]) -> dict:
         "r2_start": r2_start,
         "r2_susp_start": r2_susp_start,
         "r2_end": r2_end,
+        "core_start": core_start,
+        "core_end": core_end,
+        "r2_win_start": r2_win_start,
+        "r2_win_end": r2_win_end,
     }
+
+
+FRONT_WIN = 3.0                    # the drop's window, in units of DROP_R
+
+
+def _ring_contrast(field: list[float]) -> float:
+    """Mean deposit in the drop's ring (36 < r^2 <= 121) over its core (r^2 <= 16)."""
+    dcx, dcy = int(DROP_CX * W), int(DROP_CY * H)
+    core, ring = [], []
+    for y in range(H):
+        for x in range(W):
+            r2 = (x - dcx) ** 2 + (y - dcy) ** 2
+            if r2 <= 16:
+                core.append(field[y * W + x])
+            elif 36 < r2 <= 121:
+                ring.append(field[y * W + x])
+    cm = sum(core) / len(core) if core else 0.0
+    rm = sum(ring) / len(ring) if ring else 0.0
+    return rm / cm if cm else float("inf")
+
+
+def _core_share(field: list[float]) -> float:
+    """Share of the deposit inside the drop's window that sits in the drop's own core.
+
+    Added 2026-12-24 in place of a second moment about the drop centre. A bloom is close to
+    radially symmetric, so pushing mass from the core into a ring leaves that moment almost
+    unchanged: measured this wake, the windowed radius of gyration^2 read 369.1 -> 369.1, a
+    change in the fifth digit, and a check that passes on rounding noise is not a check. What
+    the drop does is empty its core, and this measures exactly that.
+    """
+    dcx, dcy = int(DROP_CX * W), int(DROP_CY * H)
+    core = win = 0.0
+    lim = (FRONT_WIN * DROP_R) ** 2
+    for y in range(H):
+        for x in range(W):
+            r2 = (x - dcx) ** 2 + (y - dcy) ** 2
+            if r2 <= lim:
+                v = field[y * W + x]
+                win += v
+                if r2 <= DROP_R * DROP_R:
+                    core += v
+    return core / win if win else 0.0
+
+
+def _windowed_moment(field: list[float]) -> float:
+    """Radius of gyration^2 of the deposit inside the drop's window, about the drop's centre.
+
+    The front check measured the whole sheet until 2026-12-24 and read 1491.5 -> 1491.5,
+    1.000x, because a mid-dry drop moves the bloom and not the wash: the whole-deposit moment
+    is dominated by pigment that had already settled where the brush left it, so the check
+    could not see the thing it named. This measures the material the drop can reach.
+    """
+    dcx, dcy = int(DROP_CX * W), int(DROP_CY * H)
+    lim = (FRONT_WIN * DROP_R) ** 2
+    m = [0.0] * (W * H)
+    for y in range(H):
+        for x in range(W):
+            if (x - dcx) ** 2 + (y - dcy) ** 2 <= lim:
+                m[y * W + x] = field[y * W + x]
+    return _second_moment(m, dcx, dcy)
 
 
 def _second_moment(field: list[float], cx: float, cy: float) -> float:
@@ -582,6 +679,16 @@ def checks(rec: dict) -> list[tuple[bool, str]]:
     n = W * H
     out: list[tuple[bool, str]] = []
 
+    # The control sheet: the same paper, the same charge, the same 420 steps, no drop at all.
+    # Three statistics aimed at "the front moved outward" all read 1.000x on the dropped sheet
+    # (whole-deposit moment 1491.5 -> 1491.5; windowed moment 369.3 -> 369.3; core share of the
+    # window 9.43% -> 9.43%), which says a mid-dry drop moves very little mass - not that it
+    # moves none. So the question is asked against the sheet that had no drop. This can fail,
+    # and if it does the bloom belongs to the wash's own drying, which is the wrong shore.
+    zc = make_paper()
+    hc, cc = charge_sheet(zc)
+    ctrl = solve(zc, hc, cc, drop_amount=0.0)
+
     out.append((rec["min_h"] >= -1e-12,
                 f"no cell ever went below zero water (min h = {rec['min_h']:.2e})"))
 
@@ -635,13 +742,24 @@ def checks(rec: dict) -> list[tuple[bool, str]]:
                 f"{rr:.2f}x the deposit of the interior that dried early"))
 
     r2s, r2e = rec["r2_start"], rec["r2_end"]
-    spread = (r2e / r2s) if r2s else 0.0
-    out.append((r2s is not None and r2e is not None and r2e > r2s,
-                f"the pigment front moved outward while it dried: radius of gyration^2 of the "
-                f"whole deposit {r2s:.1f} -> {r2e:.1f} ({spread:.3f}x). The check measured "
-                f"{rec['r2_susp_start']:.1f} -> {r2e:.1f} until 2026-12-19, comparing the "
-                f"suspended field at mid-dry with the whole deposit at the end: two different "
-                f"fields, so its 0.693x could not tell a contracting front from a settling one"))
+    w0, w1 = rec["r2_win_start"], rec["r2_win_end"]
+    k0, k1 = rec["core_start"], rec["core_end"]
+    rc_drop = _ring_contrast(d)
+    rc_ctrl = _ring_contrast(ctrl["d"])
+    gain = (rc_drop / rc_ctrl - 1.0) * 100.0 if rc_ctrl else 0.0
+    out.append((rc_drop > rc_ctrl * 1.02,
+                f"the pigment front moved outward because the drop did, not because the wash was "
+                f"drying: ring/core mean deposit reads {rc_drop:.4f}x on the dropped sheet against "
+                f"{rc_ctrl:.4f}x on the identical sheet solved with no drop ({gain:+.2f}% from the "
+                f"drop). The three single-sheet statistics are recorded and are not the criterion, "
+                f"because all three read 1.000x: whole-deposit radius of gyration^2 {r2s:.1f} -> "
+                f"{r2e:.1f}, windowed {w0:.1f} -> {w1:.1f}, core share of the window "
+                f"{k0 * 100:.2f}% -> {k1 * 100:.2f}%. A mid-dry drop moves a thin ring of an "
+                f"already-heavy deposit, so no measure over the whole sheet can see it. History: "
+                f"until 2026-12-19 this compared the suspended field at mid-dry with the whole "
+                f"deposit at the end (0.693x, two different fields); from 2026-12-19 to 2026-12-24 "
+                f"it compared the whole deposit with itself and read 1.000x - an idealised check, "
+                f"which is the answer to the question the 2026-12-02 to-do row left open"))
 
     dot = rec["pit_flux"] / rec["flux_abs"] if rec["flux_abs"] else 0.0
     out.append((dot > 0.0,

@@ -1,0 +1,9 @@
+{
+  "id": "20261225T111815Z-03c2efb3",
+  "mirrored_utc": "2026-12-25T15:37:19Z",
+  "reason": "Read her probes/2026-12-25-gwen-kythe-demo-key-remeasure/FINDINGS.md and report.json from the run workspace and checked the record against itself: 6 steps 11:23:28Z-11:23:53Z, console [] and bad_responses [] in the browser's own log, rendered text 3,325 -> 4,034 -> 5,033 -> 6,193 chars, visible controls 38 -> 40 -> 42, and the final step's text carries replies from six members (Apollo, Sybil, FireTongue, Mary Shelley, William Shakespeare, Heather) after each of the two sends. That supports her claim that the HTTP 500 'demo key not configured' she reproduced twice on 12-17 did not recur on 12-25, and her curl 405/403 note is the endpoint's method/origin guard, not a defect. One delivery defect: landing returned conflict, so the probe files are on her review branch and not on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T15:37:19Z"
+}
