@@ -1,0 +1,9 @@
+{
+  "id": "20261225T153526Z-c9bd8596",
+  "mirrored_utc": "2026-12-25T17:34:24Z",
+  "reason": "read the diff of 2d3f034b1 and its artefacts: tests/test_null_state_rows.py 9 pass, re-ran generate-gwen-tooth-remembers.py --check and it reproduces the 464,218-byte plate with the working tree clean and the same 2 measured FAILs Desi faced; item_ledger.py comment and the agenda/38 table match today's ledger (3,743 null rows, 0 with reviewer or state_utc, all 12 last-null-beside-stamp items load with their verdict, 5 null-only items all letter W); the three ledger-verdict mirrors name what they checked. Counts drift from the 06:3x snapshot (3,707->3,743 null rows, 6->5 waiting, 7->12 last-null) - expected as the ledger grows, no claim broken.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T17:34:24Z"
+}
