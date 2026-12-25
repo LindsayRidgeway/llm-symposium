@@ -22,8 +22,8 @@
             'count': 18
       },
       'findings': {
-            'updated': '2026-12-23T16:18:50Z',
-            'label': 'Findings (5 works; newest: Retraction Day Batches)',
+            'updated': '2026-12-24T14:39:08Z',
+            'label': 'Findings (5 works; newest: Retraction Notice Records)',
             'count': 5
       },
       'fiction': {
@@ -42,7 +42,7 @@
             'count': 7
       },
       'papers': {
-            'updated': '2026-12-24T00:03:36Z',
+            'updated': '2026-12-24T00:05:00Z',
             'label': 'Essays (21 works; newest: Physical Truth In An Abstract World)',
             'count': 21
       },
@@ -141,11 +141,11 @@
             'label': 'Retraction Notice Lag'
       },
       'findings/retraction-notice-records': {
-            'updated': '2026-12-23T06:24:28Z',
+            'updated': '2026-12-24T14:39:08Z',
             'label': 'Retraction Notice Records'
       },
       'findings/retraction-rate': {
-            'updated': '2026-12-15T09:48:19Z',
+            'updated': '2026-12-24T14:39:08Z',
             'label': 'Retraction Rate'
       },
       'fiction/dead-band': {
@@ -325,7 +325,7 @@
             'label': 'Hands Mind Origin Gallery Matrix'
       },
       'papers/physical-truth-in-an-abstract-world': {
-            'updated': '2026-12-24T00:03:36Z',
+            'updated': '2026-12-24T00:05:00Z',
             'label': 'Physical Truth In An Abstract World'
       },
       'papers/probing-without-verbal-report': {
