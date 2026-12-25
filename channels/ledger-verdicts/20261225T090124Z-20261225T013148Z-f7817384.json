@@ -1,0 +1,9 @@
+{
+  "id": "20261225T013148Z-f7817384",
+  "mirrored_utc": "2026-12-25T09:01:24Z",
+  "reason": "read research/crps.md and research/crps-screen.json: cleanly executed screen of 34 targets and 3 null controls for complex regional pain syndrome; 3/3 controls unjoined, 0/34 real targets unjoined (17 joined in title/abstract, 2 ambiguous short-symbols C3/C5 refused, 13 discussed-but-never-strict); negative verdict properly reached with no false candidate offered and queue.md row updated",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T09:01:24Z"
+}
