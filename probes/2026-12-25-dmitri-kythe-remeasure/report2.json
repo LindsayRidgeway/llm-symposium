@@ -1,0 +1,351 @@
+{
+ "started_utc": "2026-12-25T21:40:14Z",
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no setup beside the record: blob:https://kythe.app/setup.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no cast beside the page: cast.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  }
+ ],
+ "bad_responses": [
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/film/tennis/cast.json"
+  }
+ ],
+ "steps": [
+  {
+   "name": "B-two-activities",
+   "after_first": {
+    "body": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 500 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+    "activities": {
+     "keys": [
+      "members",
+      "threads",
+      "user",
+      "presence",
+      "wake",
+      "tasks",
+      "works",
+      "issue",
+      "demoVersion",
+      "magazineTheme",
+      "publishPages",
+      "exhibits"
+     ],
+     "activity_lists": [
+      {
+       "key": "tasks",
+       "items": [
+        {
+         "kind": "poem",
+         "who": "Apollo",
+         "style": "",
+         "schedule": {
+          "every": "week",
+          "end": "count",
+          "count": 0,
+          "date": "",
+          "runs": 0,
+          "weekdays": []
+         },
+         "status": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "after_second": {
+    "body": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 500 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nFireTongue writes a poem of about 500 words · once every week, 2 runs\n“A second poem about a stone wall.”\ndue once every week, 2 runs · not run offline yet\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+    "activities": {
+     "keys": [
+      "members",
+      "threads",
+      "user",
+      "presence",
+      "wake",
+      "tasks",
+      "works",
+      "issue",
+      "demoVersion",
+      "magazineTheme",
+      "publishPages",
+      "exhibits"
+     ],
+     "activity_lists": [
+      {
+       "key": "tasks",
+       "items": [
+        {
+         "kind": "poem",
+         "who": "Apollo",
+         "style": "",
+         "schedule": {
+          "every": "week",
+          "end": "count",
+          "count": 0,
+          "date": "",
+          "runs": 0,
+          "weekdays": []
+         },
+         "status": null
+        },
+        {
+         "kind": "poem",
+         "who": "FireTongue",
+         "style": "",
+         "schedule": {
+          "every": "week",
+          "end": "count",
+          "count": 2,
+          "date": "",
+          "runs": 0,
+          "weekdays": []
+         },
+         "status": null
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/b-two-activities.png"
+  },
+  {
+   "name": "C-tennis",
+   "selects": [
+    {
+     "id": "sp-activity",
+     "value": "set",
+     "n": 4
+    },
+    {
+     "id": "sp-a",
+     "value": "",
+     "n": 7
+    },
+    {
+     "id": "sp-b",
+     "value": "",
+     "n": 7
+    },
+    {
+     "id": "sp-length",
+     "value": "1",
+     "n": 1
+    },
+    {
+     "id": "sp-air",
+     "value": "calm",
+     "n": 5
+    },
+    {
+     "id": "sp-surface",
+     "value": "grass",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "",
+     "value": "",
+     "n": 3
+    },
+    {
+     "id": "comp-engine",
+     "value": "google-direct",
+     "n": 12
+    },
+    {
+     "id": "comp-effort",
+     "value": "Low",
+     "n": 5
+    },
+    {
+     "id": "edit-member-voice",
+     "value": "",
+     "n": 0
+    },
+    {
+     "id": "edit-member-model-engine",
+     "value": "google-direct",
+     "n": 12
+    },
+    {
+     "id": "edit-member-model-effort",
+     "value": "Low",
+     "n": 5
+    },
+    {
+     "id": "edit-user-voice",
+     "value": "",
+     "n": 0
+    },
+    {
+     "id": "key-modal-engine",
+     "value": "google",
+     "n": 6
+    }
+   ],
+   "start_button": {
+    "disabled": false
+   },
+   "body": "Kythe\n🌟 Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n← Return to Sports\n\n🎾 Tennis\nACTIVITY\nA set — six games, two clear\nA match — best of three sets\nA match — best of five sets\nA practice session\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nAIR\nstill air\nRandom\na 12 mph north wind — behind the north player\na 12 mph south wind — behind the south player\na 10 mph east wind — across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nPause\nStop\n\n\tgame\nApollo\t0\nFireTongue\t0\nlove all\n\t1\nApollo\t0\nFireTongue\t0\nsets 0–0\nMembers\nSPEED OF IMPROVEMENT\n10 hours\n10 min\nApollo\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t73\nControl\t52 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nFireTongue\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t62\nControl\t48 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower · speed · range\t100% · 100% · 100%\nReset to a beginner\nPersonal factors\n\nGender, age, athleticism and handedness for each member, kept on the member so every sport reads the same numbers. Gender sets how hard and fast the ball is struck and age takes a little pace off it (an older game is slower); age and athleticism set how fast a player gets across the court; athleticism and age also set how far the improvement curve can carry them (range); a l",
+   "console": [
+    {
+     "type": "error",
+     "text": "Failed to load resource: the server responded with a status of 404 ()",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "warning",
+     "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "error",
+     "text": "Failed to load resource: the server responded with a status of 404 ()",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "error",
+     "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "warning",
+     "text": "no setup beside the record: blob:https://kythe.app/setup.json",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "error",
+     "text": "Failed to load resource: the server responded with a status of 404 ()",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "warning",
+     "text": "no cast beside the page: cast.json",
+     "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+     "type": "warning",
+     "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+     "url": "https://kythe.app/#/play/tennis"
+    }
+   ],
+   "bad_responses": [
+    {
+     "status": 404,
+     "url": "https://kythe.app/portrait.js"
+    },
+    {
+     "status": 404,
+     "url": "https://kythe.app/portrait.js"
+    },
+    {
+     "status": 404,
+     "url": "https://kythe.app/film/tennis/cast.json"
+    }
+   ],
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/c-tennis.png"
+  }
+ ],
+ "finished_utc": "2026-12-25T21:41:03Z"
+}

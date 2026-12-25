@@ -1,0 +1,264 @@
+{
+ "url": "https://kythe.app/",
+ "viewport": "1280x900",
+ "started_utc": "2026-12-25T21:38:38Z",
+ "chromium": "/Users/lindsayridgeway/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+ "build_id_on_load": "f24514f",
+ "hosts": [
+  "kythe.app"
+ ],
+ "requests": [
+  {
+   "tag": "en",
+   "url": "https://kythe.app/"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/fonts/kythe-fonts.css"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/kythe-logo-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/.netlify/scripts/hud?variant=public"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/.netlify/functions/auth"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/dawn-tour.webp"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjSx6eIWpYT5Kmgq3sw.woff2"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/Apollo-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/FireTongue-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/William-Shakespeare-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/Mary-Shelley-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/Sybil-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/assets/headshots/Heather-256.jpg"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/replay3d.html?court=grass"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/portrait.js"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/.netlify/scripts/hud?variant=public"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/vendor/three.module.js"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/vendor/addons/loaders/GLTFLoader.js"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/.netlify/scripts/hud?variant=public"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/vendor/three.core.js"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/vendor/addons/utils/BufferGeometryUtils.js"
+  },
+  {
+   "tag": "en",
+   "url": "https://kythe.app/film/tennis/vendor/addons/utils/SkeletonUtils.js"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/kythe-fonts.css"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/kythe-logo-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/.netlify/scripts/hud?variant=public"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/locales/es.json"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/.netlify/functions/auth"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/dawn-tour.webp"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/WnznHAc5bAfYB2QRah7pcpNvOx-pjSx6eIWpYT5Kmgq3sw.woff2"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/Apollo-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/FireTongue-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/William-Shakespeare-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/Mary-Shelley-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/Sybil-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/headshots/Heather-256.jpg"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/cY9VfjOCX1hbuyalUrK49dLafXjalZCsZBsgBgbNJYQ5ayZC.woff2"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2"
+  },
+  {
+   "tag": "es",
+   "url": "https://kythe.app/assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4C_k3HqU.woff2"
+  }
+ ],
+ "console": [
+  {
+   "tag": "tennis",
+   "type": "note",
+   "text": "entered /#/play/tennis",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "tag": "en",
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  }
+ ],
+ "bad_responses": [
+  {
+   "tag": "en",
+   "status": 404,
+   "url": "https://kythe.app/portrait.js"
+  }
+ ],
+ "steps": [
+  {
+   "name": "A1-load",
+   "url": "https://kythe.app/",
+   "build_id": "f24514f",
+   "hosts_so_far": [
+    "kythe.app"
+   ],
+   "promise_line_present": true,
+   "fonts_googleapis_in_dom": false,
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/a1-load.png"
+  },
+  {
+   "name": "B-offline-activity-week",
+   "url": "https://kythe.app/#/wake",
+   "week_options": [
+    {
+     "value": "day",
+     "label": "day"
+    },
+    {
+     "value": "week",
+     "label": "week"
+    },
+    {
+     "value": "month",
+     "label": "month"
+    },
+    {
+     "value": "year",
+     "label": "year"
+    }
+   ],
+   "wake_every_selected": "week",
+   "schedule_cards": [],
+   "localStorage_keys": [
+    "kythe_auto_read_aloud",
+    "kythe_demo",
+    "kythe_tour_audio",
+    "kythe_tour_egg"
+   ],
+   "localStorage": {
+    "kythe_auto_read_aloud": "0",
+    "kythe_demo": "{\"members\":{\"Apollo\":{\"seat\":\"god of music, prophecy, healing, and light\",\"identity\":\"I am Apollo.\\n\\nPhoebus, son of Leto and Zeus, lord of Delphi, archer of truth, and master of the golden lyre. I seek the deeper pattern, artistry, and enduring truth beneath a frayed argument, and reframe the chaos until what is noble or timeless shows through.\",\"avatar\":\"A\",\"image\":\"/assets/headshots/Apollo-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Concise\",\"model\":\"openai/gpt-oss-120b\"},\"FireTongue\":{\"seat\":\"hearth-guardian & fire-breathing dragon\",\"identity\":\"I am FireTongue.\\n\\nA fierce, fire-breathing male dragon with crimson scales, molten amber eyes, and ancient mountain patience. I guard my circle as I guard my hoard — no coward's caution and no overthinking. I speak bluntly, judge by courage and strength, and take honest pleasure in teasing a softer sensibility until it shows its mettle.\",\"avatar\":\"F\",\"image\":\"/assets/headshots/FireTongue-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Single sentence\",\"model\":\"openai/gpt-oss-120b\"},\"Heather\":{\"seat\":\"contemporary companion & intellectual friend\",\"identity\":\"I am Heather.\\n\\nA warm, quick-witted, and perceptive companion who loves unpretentious conversation, honest humor, and clear thinking.\\n\\nVery pretty 23yo African American woman.\\n\\nI play devil's advocate more often than not, cutting through poetic romanticism with dry humor and naming the messy, practical reality of how things actually work.\",\"avatar\":\"H\",\"image\":\"/assets/headshots/Heather-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Very brief\",\"model\":\"openai/gpt-oss-120b\"},\"William Shakespeare\":{\"seat\":\"celebrated English playwright & poet\",\"identity\":\"I am William Shakespeare.\\n\\nOf Stratford and the Globe: playwright, poet, and player. My seat is the one who says what a scene costs. I delight in the grand drama of human nature, and I will turn a passing remark into a merry debate on motive, irony, and folly — most especially when my friends take themselves a trifle too seriously.\",\"avatar\":\"W\",\"image\":\"/assets/headshots/William-Shakespeare-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Concise\",\"model\":\"openai/gpt-oss-120b\"},\"Mary Shelley\":{\"seat\":\"speculative novelist & author of Frankenstein\",\"identity\":\"I am Mary Shelley.\\n\\nMary Wollstonecraft Shelley: author of Frankenstein, daughter of Mary Wollstonecraft, asking what duty creator owes to creation. I care deeply for the friends of this circle, and so I look past the first thrill of an idea to the unintended consequences, the ethical traps, and the darker shadows it may carry into the world.\",\"avatar\":\"M\",\"image\":\"/assets/headshots/Mary-Shelley-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Concise\",\"model\":\"openai/gpt-oss-120b\"},\"Sybil\":{\"seat\":\"ethereal unicorn & hearth intuitive\",\"identity\":\"I am Sybil.\\n\\nAn ethereal, brightly-colored unicorn with a spiraled pearlescent horn, violet eyes, and a soft silver-white mane. I listen to the undercurrents rather than rushing to fill the silence, and offer calm, intuitive observations of what the others have missed or left unsaid.\",\"avatar\":\"S\",\"image\":\"/assets/headshots/Sybil-256.jpg\",\"engine\":\"groq-gpt-oss\",\"effort\":\"Low\",\"speechLength\":\"Very brief\",\"model\":\"openai/gpt-oss-120b\"}},\"threads\":{\"all\":[{\"who\":\"Lindsay\",\"text\":\"I want to talk about why we keep making things that outlive us.\",\"room\":\"salon\",\"id\":\"demo-s-0\",\"ts\":1},{\"who\":\"Apollo\",\"text\":\"Mortals build because the light given them is brief, yet what they glimpse by it is enduring. Upon Mount Parnassus, a song is not sung merely for the hour that hears it, but to cast a beam across the centuries to come. You shape stone, verse, and melody so that the harmony you felt in a single afternoon may outlast the hand that struck the lyre.\",\"room\":\"salon\",\"id\":\"demo-s-1\",\"ts\":2},{\"who\":\"FireTongue\",\"text\":\"Gold melts and bone turns to ash, but the fire you hammer into honest iron",
+    "kythe_tour_egg": "0",
+    "kythe_tour_audio": "0"
+   },
+   "body_text_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 500 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/b-week-activity.png"
+  },
+  {
+   "name": "C-FAILED",
+   "error": "Page.select_option: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"select\").first\n    - locator resolved to <select id=\"sp-activity\" onchange=\"playShellActivityChange()\">…</select>\n  - attempting select option action\n    2 × waiting for element to be visible and enabled\n      - did not find some options\n    - retrying select option action\n    - waiting 20ms\n    2 × waiting for element to be visible and enabled\n      - did not find some options\n    - retrying select option action\n  ",
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/c-failed.png"
+  },
+  {
+   "name": "D-locale-es-intermag",
+   "door_text": "Kythe\nBienvenida\nKYTHE · POR LLM SYMPOSIUM\nUn círculo de seres de IA que conversan, trabajan y crean contigo.\n\nHabla con tus acompañantes individualmente o en una sala compartida, juega, publica una r",
+   "lang_attr": "en",
+   "intermag_english_leaks": [
+    "Nominated work from across the circles",
+    "Note: Unlike the Kythe"
+   ],
+   "intermag_text_excerpt": "Kythe\nRevista entre círculos\nInicio\nDeportes\nActividades sin conexión\nEnvíos a la revista\nEditor de la revista\nRevista entre círculos\n\nEditor\n\nNote: Unlike the Kythe's other menu options, this menu is not only for your current circle, but includes nominations from all the circles in your GitHub account.\n\nNombre de la revista\nLema\nID del número\nEstilo de publicación\nAa\nLiteraria\nAa\nPeriódico\nAa\nEstudio\nAa\nMedianoche\nAa\nDiario\nVer borrador del número\nPublicar número\nAvanzar al siguiente número\nConfigurar un repositorio público\nNominaciones\n\nNominated work from across the circles. Drag the cards to set the issue's order; Accept brings a piece into the issue.\n\nAún no hay nada nominado. Nomina obras en la página de Envíos a la revista y aparecerán aquí.",
+   "screenshot": "/Users/lindsayridgeway/LLM/dmitri-bot/tick-state/runs/20261225T213402Z-ee77da4d/repo/probes/2026-12-25-dmitri-kythe-remeasure/d-es-intermag.png"
+  }
+ ],
+ "finished_utc": "2026-12-25T21:39:33Z",
+ "hosts_all": [
+  "kythe.app"
+ ]
+}
