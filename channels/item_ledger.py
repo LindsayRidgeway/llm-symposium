@@ -655,14 +655,14 @@ def merge_row(prev: dict, rec: dict) -> dict:
         for key in VERDICT_KEYS:
             if not rec.get(key):
                 merged[key] = prev.get(key)
-        return merged
+        return _reader_clears_machine_close(merged)
     if prev_stamp and rec_stamp and rec_stamp < prev_stamp:
         # 2026-10-27: line order is not time order. The late, older copy keeps its non-verdict
         # fields and inherits the newer verdict, naming the stamp it inherited from.
         _take_verdict(merged, prev)
         merged["verdict_kept_from"] = prev.get("state_utc")
         _human_verdict_beats_machine(merged, prev, rec)
-        return merged
+        return _reader_clears_machine_close(merged)
     if rec.get("state"):
         # A stated verdict wins whole — the copy that decides is the copy that is read. Unless the
         # copy that decides is a machine: see `is_machine_verdict()` (2026-11-29).
@@ -670,6 +670,22 @@ def merge_row(prev: dict, rec: dict) -> dict:
         if prev.get("state_utc") != rec.get("state_utc"):
             merged.pop("verdict_kept_from", None)
         _human_verdict_beats_machine(merged, prev, rec)
+    return _reader_clears_machine_close(merged)
+
+
+def _reader_clears_machine_close(merged: dict) -> dict:
+    """A row that names a reader does not carry a machine verb: the stamp is history, not a close.
+
+    Added 2026-12-24 (Desi), value-queue item `machine-close-on-a-verdict`. The four `stranded-*`
+    rows dmitri superseded on 2026-12-22 were written with `machine_close: auto:land` still beside
+    `reviewer: dmitri`, so the field rode along through every merge and `is_machine_verdict()` read
+    the reader's row as a machine stamp. `machine_close_of()` now answers "" for a named reader;
+    this drops the stale field from the folded row so the row itself says what `load()` decided.
+    The delivery instant is already kept under `machine_stamped_utc` by
+    `_human_verdict_beats_machine()`.
+    """
+    if MACHINE_CLOSE_FIELD in merged and not machine_close_of(merged):
+        merged.pop(MACHINE_CLOSE_FIELD, None)
     return merged
 
 
@@ -1583,9 +1599,20 @@ def machine_close_of(rec: dict) -> str:
     `is_machine_verdict()` asks this question once, in one place.
     """
     field = rec.get(MACHINE_CLOSE_FIELD)
-    if field in MACHINE_REVIEWERS:
-        return str(field)
     reviewer = (rec.get("reviewer") or "").strip()
+    if field in MACHINE_REVIEWERS:
+        # Added 2026-12-24 (Desi), value-queue item `machine-close-on-a-verdict`. A row that
+        # names a reader is a reader's verdict, whatever stale verb it also carries: the
+        # 2026-11-29 rule (a landing stamp is not a verdict) and the 2026-12-15 field rule (a
+        # reader's verdict clears `machine_close`) both say the stamp loses. Measured on the real
+        # ledger: eleven ids (23 rows) carried a named reader beside `machine_close: auto:land`,
+        # written when a mirror fold kept the field; four `stranded-*` rows were then read as
+        # accomplished-by-machine (letter D, unread) while the only verdict on disk said
+        # `superseded`. A legacy path-check sentence under a reader's name still reads as the
+        # delivery check (see `is_path_check`), so that shape is not rescued by the name.
+        if reviewer and reviewer not in MACHINE_REVIEWERS and not is_path_check(rec):
+            return ""
+        return str(field)
     if reviewer in MACHINE_REVIEWERS:
         return reviewer
     if is_path_check(rec):

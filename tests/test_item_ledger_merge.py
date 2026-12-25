@@ -171,6 +171,18 @@ class RealLedgerTest(unittest.TestCase):
         # defect: the shape to distrust is a merged answer that is a machine stamp while a reader
         # verdict exists, and that is what `_joiner_shape()` below now prints when it happens.
         "20261209T123603Z-67a217e8",
+        # Nine ids joined 2026-12-24 (Desi), value-queue item `machine-close-on-a-verdict`, after
+        # `machine_close_of()` stopped reading a row that names a reader as a machine close. Each
+        # was measured on its own copies by this test's own `_joiner_shape` before being named:
+        # the pre-merge reader handed back the landing stamp (`accomplished by None`), while the
+        # merged reader hands back the verdict of the only reader on the id. Five are reader
+        # `accomplished` verdicts (claude once, dmitri four times) whose row carried a stale
+        # `machine_close: auto:land`; the four `stranded-*` rows are dmitri's `superseded` (§
+        # "Nothing lost: … duplicate-stamp verdict mirror") and now read S, not D.
+        "20261216T070838Z-f8fea1e5", "20261221T132354Z-e9277b66", "20261221T152402Z-31774475",
+        "20261221T172406Z-c5273471", "20261221T192434Z-372fa8b9",
+        "stranded-20261220T011956Z-c8499207", "stranded-20261220T232141Z-b47110dd",
+        "stranded-20261221T132354Z-e9277b66", "stranded-20261221T172406Z-c5273471",
     )
 
     def test_every_item_decides_the_same_as_the_pre_merge_reader(self):
@@ -250,6 +262,12 @@ class RealLedgerTest(unittest.TestCase):
                     continue
                 if key == "verdict_kept_from" and il.carries(rec.get("state")):
                     continue    # cleared on purpose: this row decided for itself
+                if key == "machine_close" and not il.is_machine_verdict(rec):
+                    # 2026-12-24 (Desi): a reader's verdict clears a stale machine verb — the
+                    # 2026-12-15 field rule, enforced on the folded row. The last line can carry
+                    # the verb beside a reader's name; the merged row drops it and names the
+                    # reader.
+                    continue
                 if key in il.VERDICT_KEYS and il.is_machine_verdict(before) and any(
                         il.verdict_stamp(r) and not il.is_machine_verdict(r)
                         for r in self._copies(item_id)):
