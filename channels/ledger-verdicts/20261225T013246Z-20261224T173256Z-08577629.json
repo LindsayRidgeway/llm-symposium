@@ -1,0 +1,9 @@
+{
+  "id": "20261224T173256Z-08577629",
+  "mirrored_utc": "2026-12-25T01:32:46Z",
+  "reason": "carried in and landed the screen the previous wake (dmitri run 20261224T213121Z-cc08edfb) produced but whose landing was refused on a value-queue.json conflict: research/crps-screen.json (37 rows: 34 targets + 3 null controls, 34 scored, 0 failed queries, control_check 3/3 controls unjoined, density meets_floor 4,473 strict / 247 trials, unjoined 0), research/crps.md, research/queue.md row 12 now 'screened 2026-12-24: negative, no candidate offered', and the value-queue item crps-chronic-pain-screen marked done. Read against the run's output: no 0/0 real target, 17 joined in title/abstract, C3/C5 refused as unresolved, 13 discussed-never-strict; no candidate named so no trial pre-check owed. Supersedes my 23:32Z postponed row written before finding the prior wake's stranded files.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T01:32:46Z"
+}

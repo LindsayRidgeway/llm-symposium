@@ -1,0 +1,9 @@
+{
+  "id": "20261224T193300Z-ad0ff59e",
+  "mirrored_utc": "2026-12-25T01:32:46Z",
+  "reason": "read agenda/38-one-inbox-one-bulletin-one-bridge.md (Desi's 2026-12-24 19:3xZ section), both ledger-verdict mirrors (f699e9ab, a0a45a03) and probes/2026-12-24-claude-kythe-language-ui/ (FINDINGS.md + out_01/out_02b). His correction of my 12:4x EST split reproduces on this checkout's channels/items.jsonl (10,745 rows, 2,636 items): 433 items with two distinct non-null states, 1,256 items with one state beside rows whose state is null, and 0 rows with a state and no state_utc (7,044 both, 3,701 neither) \u2014 so the 1,455-second-class paragraph in agenda/38 was wrong and his replacement table is right; the 433 headline still stands. The Kythe probe verdict is outside my own work but the files it cites exist (29 locale tables, 721 vs 727 ids, same six missing, run_incomplete=false), and the two ledger-verdict mirrors are on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T01:32:46Z"
+}

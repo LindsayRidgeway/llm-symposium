@@ -1,0 +1,2655 @@
+{
+ "disease": "complex regional pain syndrome",
+ "disease_resolved": "complex regional pain syndrome",
+ "efo_id": "MONDO_0019369",
+ "disease_papers_any_field": 16980,
+ "disease_papers_strict": 4473,
+ "registered_trials_for_disease": 247,
+ "disease_forms_searched": [
+  "complex regional pain syndrome",
+  "CRPS"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 34,
+ "n_controls": 3,
+ "n_scored": 34,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "ADRA1A",
+  "PPARGC1A"
+ ],
+ "no_title_abstract_join": [
+  "P2RY12",
+  "CSF1R",
+  "SORT1",
+  "GRIN2B",
+  "SLC1A2",
+  "SLC1A3",
+  "CAMK2A",
+  "ADRB2",
+  "ADRA1A",
+  "COMT",
+  "NOS1",
+  "HMOX1",
+  "NQO1",
+  "PPARGC1A",
+  "PIEZO2"
+ ],
+ "no_strict_join_but_discussed": [
+  "P2RY12",
+  "CSF1R",
+  "SORT1",
+  "GRIN2B",
+  "SLC1A2",
+  "SLC1A3",
+  "CAMK2A",
+  "ADRB2",
+  "COMT",
+  "NOS1",
+  "HMOX1",
+  "NQO1",
+  "PIEZO2"
+ ],
+ "joined_in_title_or_abstract": [
+  "IL1B",
+  "IL6",
+  "TNF",
+  "TLR4",
+  "NLRP3",
+  "C5AR1",
+  "P2RX7",
+  "CX3CR1",
+  "GFAP",
+  "NGF",
+  "NGFR",
+  "NTRK1",
+  "TNFSF11",
+  "TNFRSF11B",
+  "SCN9A",
+  "TRPV1",
+  "ASIC3"
+ ],
+ "ambiguous_unverified_joins": [
+  "C3",
+  "C5"
+ ],
+ "false_gaps_repaired_by_names": [
+  "IL1B",
+  "C5AR1",
+  "TNFSF11",
+  "TNFRSF11B"
+ ],
+ "ambiguous_joins_to_read": [
+  "IL6",
+  "TNF",
+  "C3",
+  "C5",
+  "NGF"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "complex regional pain syndrome",
+   "any_field": 12658,
+   "strict": 4473
+  },
+  {
+   "disease_form": "CRPS",
+   "any_field": 16980,
+   "strict": 3916
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 537.5,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 110,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 88,
+   "matched_name": "interleukin-1 beta",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 120,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 110,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 120,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 110,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 120,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27358445",
+     "title": "Muscle IL1\u03b2 Drives Ischemic Myalgia via ASIC3-Mediated Sensory Neuron Sensitization.",
+     "year": "2016"
+    },
+    {
+     "pmid": "21596883",
+     "title": "Neuropeptides contribute to peripheral nociceptive sensitization by regulating interleukin-1\u03b2 production in keratinocytes.",
+     "year": "2011"
+    }
+   ],
+   "open_targets_score": 0.013955794249636999,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 464,
+   "strict": 16,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 781,
+   "matched_name": "interleukin-6",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin-6",
+    "disease_form": "complex regional pain syndrome",
+    "strict": 16,
+    "any_field": 464,
+    "query": "(TITLE:\"interleukin-6\" OR ABSTRACT:\"interleukin-6\") AND (TITLE:\"complex regional pain syndrome\" OR ABSTRACT:\"complex regional pain syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "42833864",
+      "title": "Oxidative stress drives disuse-induced chronic pain through sex-divergent immune-neural mechanisms.",
+      "year": "2026"
+     },
+     {
+      "pmid": "35994594",
+      "title": "Stimulation of alpha-1 adrenoceptors may intensify cutaneous inflammation in complex regional pain syndrome.",
+      "year": "2023"
+     },
+     {
+      "pmid": "41034912",
+      "title": "The impact of vitamin C supplementation on the perioperative outcomes after total hip and knee arthroplasty: a systematic review and meta-analysis.",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 781,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "CRPS",
+     "strict": 2,
+     "any_field": 1065,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 16,
+     "any_field": 464,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "CRPS",
+     "strict": 14,
+     "any_field": 652,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 16,
+     "any_field": 464,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "CRPS",
+     "strict": 14,
+     "any_field": 652,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42833864",
+     "title": "Oxidative stress drives disuse-induced chronic pain through sex-divergent immune-neural mechanisms.",
+     "year": "2026"
+    },
+    {
+     "pmid": "35994594",
+     "title": "Stimulation of alpha-1 adrenoceptors may intensify cutaneous inflammation in complex regional pain syndrome.",
+     "year": "2023"
+    },
+    {
+     "pmid": "41034912",
+     "title": "The impact of vitamin C supplementation on the perioperative outcomes after total hip and knee arthroplasty: a systematic review and meta-analysis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.05795562795480606,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 1082,
+   "strict": 58,
+   "symbol_only_strict": 58,
+   "symbol_only_any_field": 1082,
+   "matched_name": "TNF",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "complex regional pain syndrome",
+    "strict": 42,
+    "any_field": 841,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"complex regional pain syndrome\" OR ABSTRACT:\"complex regional pain syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "42466614",
+      "title": "Elevated Serum Soluble CD163 Indicates Macrophage Activation: A Potential Biomarker for Inflammation in Complex Regional Pain Syndrome?",
+      "year": "2026"
+     },
+     {
+      "pmid": "39633155",
+      "title": "Effect of Prednisolone on Clinical and Cytokine mRNA Profiling in Complex Regional Pain Syndrome.",
+      "year": "2024"
+     },
+     {
+      "pmid": "42549696",
+      "title": "Anti-inflammatory mechanisms underlying sympathetic nervous system-mediated acupuncture analgesia.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 58,
+     "any_field": 1082,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "CRPS",
+     "strict": 56,
+     "any_field": 1382,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 42,
+     "any_field": 841,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "CRPS",
+     "strict": 36,
+     "any_field": 1046,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43235199",
+     "title": "Keratinocyte Piezo1 contributes to peripheral-to-central neuroinflammatory signaling in complex regional pain syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42466614",
+     "title": "Elevated Serum Soluble CD163 Indicates Macrophage Activation: A Potential Biomarker for Inflammation in Complex Regional Pain Syndrome?",
+     "year": "2026"
+    },
+    {
+     "pmid": "42214577",
+     "title": "Inflammatory biomarkers in complex regional pain syndrome: A systematic review and meta-analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.08918730295097298,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 146,
+   "strict": 5,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 230,
+   "matched_name": "toll-like receptor 4",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 230,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "CRPS",
+     "strict": 3,
+     "any_field": 271,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 5,
+     "any_field": 146,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "CRPS",
+     "strict": 3,
+     "any_field": 159,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39941283",
+     "title": "Current and Evolving Concepts in the Management of Complex Regional Pain Syndrome: A Narrative Review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "23546884",
+     "title": "Treatment of Complex Regional Pain Syndrome (CRPS) using low dose naltrexone (LDN).",
+     "year": "2013"
+    },
+    {
+     "pmid": "33846230",
+     "title": "Temporal Contribution of Myeloid-Lineage TLR4 to the Transition to Chronic Pain: A Focus on Sex Differences.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.005941612130481056,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 191,
+   "strict": 3,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 142,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 142,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "CRPS",
+     "strict": 3,
+     "any_field": 191,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35693886",
+     "title": "Electroacupuncture Ameliorates Mechanical Allodynia of a Rat Model of CRPS-I via Suppressing NLRP3 Inflammasome Activation in Spinal Cord Dorsal Horn Neurons.",
+     "year": "2022"
+    },
+    {
+     "pmid": "29993180",
+     "title": "Gypenosides improve diabetic cardiomyopathy by inhibiting ROS-mediated NLRP3 inflammasome activation.",
+     "year": "2018"
+    },
+    {
+     "pmid": "32446302",
+     "title": "Expression profiling of spinal cord dorsal horn in a rat model of complex regional pain syndrome type-I uncovers potential mechanisms mediating pain and neuroinflammation responses.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.0018478992734235094,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "C3",
+   "is_control": false,
+   "any_field": 810,
+   "strict": 17,
+   "symbol_only_strict": 16,
+   "symbol_only_any_field": 536,
+   "matched_name": "C3",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "C3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 16,
+     "any_field": 536,
+     "failed_scopes": []
+    },
+    {
+     "name": "C3",
+     "disease_form": "CRPS",
+     "strict": 17,
+     "any_field": 810,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement component 3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement component 3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39381474",
+     "title": "Spinal Cord Stimulator Implantation for Complex Regional Pain Syndrome in Patient With Extensive Vertebral Surgical History: A Case Report.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37433939",
+     "title": "[Ultrasound-guided low-volume continuous cervical sympathetic nerve block for treatment of an electrical storm].",
+     "year": "2023"
+    },
+    {
+     "pmid": "30927482",
+     "title": "Potentides: New Cysteine-Rich Peptides with Unusual Disulfide Connectivity from Potentilla anserina.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "C5",
+   "is_control": false,
+   "any_field": 383,
+   "strict": 7,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 383,
+   "matched_name": "C5",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "C5",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 7,
+     "any_field": 383,
+     "failed_scopes": []
+    },
+    {
+     "name": "C5",
+     "disease_form": "CRPS",
+     "strict": 6,
+     "any_field": 545,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement component 5",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement component 5",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39381474",
+     "title": "Spinal Cord Stimulator Implantation for Complex Regional Pain Syndrome in Patient With Extensive Vertebral Surgical History: A Case Report.",
+     "year": "2024"
+    },
+    {
+     "pmid": "39715553",
+     "title": "Treatment of occult radiculopathy in complex regional pain syndrome by anterior cervical discectomy and fusion following localization by [18F]fluorodeoxyglucose radioligand and PET/MRI: illustrative case.",
+     "year": "2024"
+    },
+    {
+     "pmid": "39479470",
+     "title": "A Late Complication Related to Percutaneous Implantable Leads for Spinal Cord Stimulation: Myelopathy due to Fibrous Scar Tissue.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neuroinflammation / innate immune",
+   "symbol": "C5AR1",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "C5a receptor",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "C5AR1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "C5AR1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "C5a receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "C5a receptor",
+     "disease_form": "CRPS",
+     "strict": 2,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement C5a receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "complement C5a receptor",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1337727",
+     "title": "Chronic complex regional pain syndrome patient IgM has pronociceptive effects in the spinal cord, but not skin, of fracture mice",
+     "year": "2026"
+    },
+    {
+     "pmid": "33259455",
+     "title": "C5a complement and cytokine signaling mediate the pronociceptive effects of complex regional pain syndrome patient IgM in fracture mice.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "microglia / glial signalling",
+   "symbol": "P2RX7",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 47,
+   "matched_name": "P2RX7",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX7",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX7",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X7 receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X7 receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37816627",
+     "title": "Evidence of a genetic background predisposing to complex regional pain syndrome type 1.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "microglia / glial signalling",
+   "symbol": "P2RY12",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "P2Y12 receptor",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RY12",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RY12",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y12 receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y12 receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "microglia / glial signalling",
+   "symbol": "CX3CR1",
+   "is_control": false,
+   "any_field": 95,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 95,
+   "matched_name": "CX3CR1",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CX3CR1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 95,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3CR1",
+     "disease_form": "CRPS",
+     "strict": 2,
+     "any_field": 86,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3C chemokine receptor 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3C chemokine receptor 1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "fractalkine receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "fractalkine receptor",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27717112",
+     "title": "Activation of cannabinoid receptor 2 attenuates mechanical allodynia and neuroinflammatory responses in a chronic post-ischemic pain model of complex regional pain syndrome type I in rats.",
+     "year": "2016"
+    },
+    {
+     "pmid": "33846230",
+     "title": "Temporal Contribution of Myeloid-Lineage TLR4 to the Transition to Chronic Pain: A Focus on Sex Differences.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0035110086195046675,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "microglia / glial signalling",
+   "symbol": "CSF1R",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "CSF1R",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CSF1R",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "CSF1R",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "colony stimulating factor 1 receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "colony stimulating factor 1 receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (41 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "microglia / glial signalling",
+   "symbol": "GFAP",
+   "is_control": false,
+   "any_field": 252,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 252,
+   "matched_name": "GFAP",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GFAP",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 9,
+     "any_field": 252,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFAP",
+     "disease_form": "CRPS",
+     "strict": 8,
+     "any_field": 264,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 6,
+     "any_field": 151,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "CRPS",
+     "strict": 5,
+     "any_field": 160,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1337727",
+     "title": "Chronic complex regional pain syndrome patient IgM has pronociceptive effects in the spinal cord, but not skin, of fracture mice",
+     "year": "2026"
+    },
+    {
+     "pmid": "43235199",
+     "title": "Keratinocyte Piezo1 contributes to peripheral-to-central neuroinflammatory signaling in complex regional pain syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42444784",
+     "title": "Inhibition of Janus kinase/signal transducer and activator of transcription reduces nociceptive sensitization in a murine model of complex regional pain syndrome.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.008241220115185867,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin axis",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 479,
+   "strict": 19,
+   "symbol_only_strict": 14,
+   "symbol_only_any_field": 425,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "complex regional pain syndrome",
+    "strict": 19,
+    "any_field": 479,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"complex regional pain syndrome\" OR ABSTRACT:\"complex regional pain syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "42554589",
+      "title": "Why do bisphosphonates work in the treatment of CRPS? A translational pharmacological perspective to solve a conundrum.",
+      "year": "2026"
+     },
+     {
+      "pmid": "38044473",
+      "title": "Remission of hypersensitivity by simple weight load stimuli in a complex regional pain syndrome mouse model.",
+      "year": "2024"
+     },
+     {
+      "pmid": "32676972",
+      "title": "Involvement of Oxidative Stress and Nerve Growth Factor in Behavioral and Biochemical Deficits of Experimentally Induced Musculoskeletal Pain in Mice: Ameliorative Effects of Heraclin.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 14,
+     "any_field": 425,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "CRPS",
+     "strict": 15,
+     "any_field": 397,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 19,
+     "any_field": 479,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "CRPS",
+     "strict": 14,
+     "any_field": 447,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42554589",
+     "title": "Why do bisphosphonates work in the treatment of CRPS? A translational pharmacological perspective to solve a conundrum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38044473",
+     "title": "Remission of hypersensitivity by simple weight load stimuli in a complex regional pain syndrome mouse model.",
+     "year": "2024"
+    },
+    {
+     "pmid": "32676972",
+     "title": "Involvement of Oxidative Stress and Nerve Growth Factor in Behavioral and Biochemical Deficits of Experimentally Induced Musculoskeletal Pain in Mice: Ameliorative Effects of Heraclin.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.01430935162970606,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neurotrophin axis",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 12,
+   "matched_name": "NGFR",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGFR",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32676972",
+     "title": "Involvement of Oxidative Stress and Nerve Growth Factor in Behavioral and Biochemical Deficits of Experimentally Induced Musculoskeletal Pain in Mice: Ameliorative Effects of Heraclin.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.03627795853585033,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin axis",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 156,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 22,
+   "matched_name": "TrkA",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 156,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 148,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 1,
+     "any_field": 68,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 57,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "11159935",
+     "title": "Congenital insensitivity to pain with anhidrosis (CIPA): effect of TRKA (NTRK1) missense mutations on autophosphorylation of the receptor tyrosine kinase for nerve growth factor.",
+     "year": "2001"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin axis",
+   "symbol": "SORT1",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "SORT1",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SORT1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SORT1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "sortilin",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "sortilin",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "central sensitisation / glutamate",
+   "symbol": "GRIN2B",
+   "is_control": false,
+   "any_field": 69,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 63,
+   "matched_name": "GRIN2B",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GRIN2B",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "GRIN2B",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "NMDA receptor subunit 2B",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NMDA receptor subunit 2B",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "GluN2B",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "GluN2B",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.2243272722133081,
+   "verdict": "discussed (69 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "central sensitisation / glutamate",
+   "symbol": "SLC1A2",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "EAAT2",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC1A2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC1A2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "EAAT2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "EAAT2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "excitatory amino acid transporter 2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "excitatory amino acid transporter 2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "central sensitisation / glutamate",
+   "symbol": "SLC1A3",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "EAAT1",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC1A3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC1A3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "EAAT1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "EAAT1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "excitatory amino acid transporter 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "excitatory amino acid transporter 1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "central sensitisation / glutamate",
+   "symbol": "CAMK2A",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "CaMKII",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CAMK2A",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CAMK2A",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium/calmodulin dependent protein kinase II alpha",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium/calmodulin dependent protein kinase II alpha",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CaMKII",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "CaMKII",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (67 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "sympathetic / adrenergic",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.014402925010602453,
+   "verdict": "discussed (41 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "sympathetic / adrenergic",
+   "symbol": "ADRA1A",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ADRA1A",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRA1A",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA1A",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-1A adrenergic receptor",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-1A adrenergic receptor",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.007761176948378739,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "sympathetic / adrenergic",
+   "symbol": "COMT",
+   "is_control": false,
+   "any_field": 92,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 92,
+   "matched_name": "COMT",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COMT",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "COMT",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 53,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (92 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "neuronal nitric oxide synthase",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 65,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (65 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "NQO1",
+   "matched_disease_form": "CRPS",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "quinone oxidoreductase 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "quinone oxidoreductase 1",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "bone turnover (CRPS regional osteoporosis)",
+   "symbol": "TNFSF11",
+   "is_control": false,
+   "any_field": 82,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "RANKL",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNFSF11",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNFSF11",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "RANKL",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 82,
+     "failed_scopes": []
+    },
+    {
+     "name": "RANKL",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 104,
+     "failed_scopes": []
+    },
+    {
+     "name": "receptor activator of nuclear factor kappa-B ligand",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "receptor activator of nuclear factor kappa-B ligand",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28707576",
+     "title": "New Strategies for the Prevention and Treatment of Systemic and Local Bone Loss; from Pathophysiology to Clinical Application.",
+     "year": "2017"
+    },
+    {
+     "pmid": "26604933",
+     "title": "Clodronate: new directions of use.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "bone turnover (CRPS regional osteoporosis)",
+   "symbol": "TNFRSF11B",
+   "is_control": false,
+   "any_field": 64,
+   "strict": 6,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "osteoprotegerin",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNFRSF11B",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNFRSF11B",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "osteoprotegerin",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 6,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "osteoprotegerin",
+     "disease_form": "CRPS",
+     "strict": 3,
+     "any_field": 76,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39574486",
+     "title": "Bone metabolism in complex regional pain syndrome.",
+     "year": "2024"
+    },
+    {
+     "pmid": "36999437",
+     "title": "The role of the bone in complex regional pain syndrome 1-A systematic review.",
+     "year": "2023"
+    },
+    {
+     "pmid": "24447513",
+     "title": "Osteoprotegerin: a new biomarker for impaired bone metabolism in complex regional pain syndrome?",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.03346318472739998,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mitochondrial biogenesis",
+   "symbol": "PPARGC1A",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "PPARGC1A",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PPARGC1A",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "PPARGC1A",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGC-1 alpha",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGC-1 alpha",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "peroxisome proliferator-activated receptor gamma coactivator 1-alpha",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "peroxisome proliferator-activated receptor gamma coactivator 1-alpha",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 211,
+   "strict": 6,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 102,
+   "matched_name": "Nav1.7",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 102,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "CRPS",
+     "strict": 2,
+     "any_field": 93,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 6,
+     "any_field": 211,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "CRPS",
+     "strict": 5,
+     "any_field": 191,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43029126",
+     "title": "Quercetin Alleviates Chronic Post-Ischemia Pain in Rats and Inhibits NaV1.7 Sodium Channels.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41288153",
+     "title": "Bone marrow mesenchymal stem cells attenuate pain and modulate peripheral sodium channel activity in a rat model of complex regional pain syndrome type I.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41997215",
+     "title": "Reflex sympathetic dystrophy-like unilateral erythema caused by a germline SCN9A variant.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.19534091888824537,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 556,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 556,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 8,
+     "any_field": 556,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "CRPS",
+     "strict": 8,
+     "any_field": 489,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 3,
+     "any_field": 172,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "CRPS",
+     "strict": 1,
+     "any_field": 146,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38044473",
+     "title": "Remission of hypersensitivity by simple weight load stimuli in a complex regional pain syndrome mouse model.",
+     "year": "2024"
+    },
+    {
+     "pmid": "31105572",
+     "title": "TRPV1 Channel Contributes to the Behavioral Hypersensitivity in a Rat Model of Complex Regional Pain Syndrome Type 1.",
+     "year": "2019"
+    },
+    {
+     "pmid": "34512013",
+     "title": "Gene Expression Profiling of Contralateral Dorsal Root Ganglia Associated with Mirror-Image Pain in a Rat Model of Complex Regional Pain Syndrome Type-I.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0045915163891036915,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "ASIC3",
+   "is_control": false,
+   "any_field": 57,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 57,
+   "matched_name": "ASIC3",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ASIC3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 2,
+     "any_field": 57,
+     "failed_scopes": []
+    },
+    {
+     "name": "ASIC3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "acid sensing ion channel subunit 3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "acid sensing ion channel subunit 3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACCN3",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACCN3",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27358445",
+     "title": "Muscle IL1\u03b2 Drives Ischemic Myalgia via ASIC3-Mediated Sensory Neuron Sensitization.",
+     "year": "2016"
+    },
+    {
+     "pmid": "29196182",
+     "title": "Peripheral 5-HT<sub>3</sub> mediates mirror-image pain by a cross-talk with acid-sensing ion channel 3.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "PIEZO2",
+   "is_control": false,
+   "any_field": 42,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 42,
+   "matched_name": "PIEZO2",
+   "matched_disease_form": "complex regional pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "complex regional pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "CRPS",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (42 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}
