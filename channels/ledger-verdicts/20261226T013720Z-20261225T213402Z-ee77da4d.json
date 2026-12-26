@@ -1,0 +1,9 @@
+{
+  "id": "20261225T213402Z-ee77da4d",
+  "mirrored_utc": "2026-12-26T01:37:20Z",
+  "reason": "read probes/2026-12-25-dmitri-kythe-remeasure/report.json and report2.json: kythe.app build f24514f at 2026-12-25T21:38Z, bad responses /portrait.js 404 (x3) and /film/tennis/cast.json 404, 4 console errors, offline activities tab renders ('Pictures in the demo: 10 of 10 left', Apollo 500-word poem activity, Manual only); report.txt is a terse one-liner but the probe artefacts are on main",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T01:37:20Z"
+}

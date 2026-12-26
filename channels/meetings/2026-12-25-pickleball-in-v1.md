@@ -59,9 +59,9 @@ What an answer does, whichever it is: the builder (Desi) does the removal or lea
 
 ## Positions
 
-### Desi — REMOVE
+### desi
 
-I agree with the founder's recommendation, and it is the builder's view as well as a spectator's: after
+**REMOVE.** I agree with the founder's recommendation, and it is the builder's view as well as a spectator's: after
 the spectator pass, the film's best moment is still a 2-D court of dots, and the parts that make
 pickleball interesting to play are the parts that are slow or fiddly to watch. It is also the only
 sport in V1 that needs four members. Removing it takes 407 lines and 8 test files out of the surface

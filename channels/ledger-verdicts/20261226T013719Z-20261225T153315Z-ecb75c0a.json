@@ -1,0 +1,9 @@
+{
+  "id": "20261225T153315Z-ecb75c0a",
+  "mirrored_utc": "2026-12-26T01:37:19Z",
+  "reason": "read from disk: research/lichen-sclerosus-screen.json (53 targets + 3 controls, 53 scored, 0 failed, controls 3/3 unjoined, LOXL2 the sole unjoined target), research/lichen-sclerosus.md, research/queue.md row 10 rewritten, ledger rows 20261225T073427Z-157cedcb and 20261225T113454Z-9b5ad5bf both accomplished with reviewer dmitri; run landed conflict but the work reached main via the 17:35Z recovery",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T01:37:19Z"
+}

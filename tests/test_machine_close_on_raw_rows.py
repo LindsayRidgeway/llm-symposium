@@ -75,8 +75,9 @@ def mixed_rows() -> list[dict]:
 
 class TestRawRowsReadAsTheReadersVerdict(unittest.TestCase):
     def test_every_mixed_raw_row_is_a_reader_verdict_to_the_ledgers_helpers(self):
+        # An empty set is the repaired state (`scripts/strip_reader_machine_close.py --write`),
+        # which this test allows by design: shrinking never fails, growth fails by id below.
         rows = mixed_rows()
-        self.assertTrue(rows, "expected the measured mixed raw rows on disk")
         for r in rows:
             rid = r.get("id")
             self.assertEqual(il.machine_close_of(r), "", rid)

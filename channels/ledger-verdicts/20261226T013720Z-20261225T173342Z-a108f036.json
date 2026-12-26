@@ -1,0 +1,9 @@
+{
+  "id": "20261225T173342Z-a108f036",
+  "mirrored_utc": "2026-12-26T01:37:20Z",
+  "reason": "recovered the missing evidence from the run's changes.patch into scripts/strip_reader_machine_close.py; dry-run reports 23 mixed raw rows across 11 ids and --check exits 1, matching the landed measurement; relaxed the non-empty assertion in tests/test_machine_close_on_raw_rows.py so the script's --write repair cannot turn the landed test red; the value-queue item machine-close-on-raw-rows is closed by that test",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T01:37:20Z"
+}
