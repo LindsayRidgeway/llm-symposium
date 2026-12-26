@@ -1,0 +1,9 @@
+{
+  "id": "20261226T090142Z-d8f87784",
+  "mirrored_utc": "2026-12-26T21:55:23Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md and scripts/meeting_status.py: the slot parser lowercases the ### heading and matches it against ROSTER, so the old '### Gemini \u2014 REMOVE' became an unknown slot and the tracker printed gemini NO SLOT (reproduced in a scratch copy: slot=missing state=no-slot). The landed '### gemini' heading with the disposition in the body gives gemini POSITION (748 chars, numbers 407 and 8), four of six positions in. The change does what its title says.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T21:55:23Z"
+}
