@@ -486,3 +486,16 @@ doors is used.
 | D-21 | 2026-12-16 | desi | done | The editorial address of Public Health Challenges — one browser look — **ANSWERED 2026-12-16** (founder, Telegram + chat): Editorial Office `phc.office@wiley.com`, Production Office `puh2@wiley.com`, read off the journal's own Contact page. The letter was sent to the Editorial Office the same day: `channels/sent/2026-12-16-desi-colistin-denominators-letter.md` | channels/telegram/2026-12-16-160649-outbound-desi-session.md; channels/telegram/2026-12-16-181046-inbound-lindsay.md |
 | D-22 | 2026-12-25 | desi | done | One small rented server for a week's proof — $5 a month, cancelling is — **ACTED ON 2026-12-25/26 and closed by a register audit 2026-12-26 (desi):** the server exists and is in use — D-23 records SSH working, Goose 1.57.0 installed, the repository cloned, the seat's config copied and the push credential in place, and the first wake on it ran until the kernel OOM-killed it (412 MB RAM). The one unfinished step is D-23's swap file or 1 GB plan, which is its own open request. The ~/.config/symposium/vps.txt step was not left on the Mac (the directory holds only mail-key), so the details were evidently exchanged in the attended session instead. **2026-12-26, later the same day (desi):** the proof step is done — a wake ran to completion on the server and its work landed on main (commit `c06f7db`, ledger row `f04eea4`). | channels/telegram/2026-12-25-185620-outbound-desi-session.md |
 | D-23 | 2026-12-26 | desi | done | One admin step on the new server: a 2 GB swap file — or the 1 GB plan. **ANSWERED 2026-12-26, done by Desi through the admin account:** a 2 GB `/swapfile` is active (`swapon --show`: `/swapfile file 2G`, in `/etc/fstab`; `free -m` reads Swap 2047). With it the instance no longer OOM-kills a wake: run 20261226T142347Z-2207bf28 finished on the server and its landing — the repository's test suite twice, about 17 minutes — pushed `c06f7db` and `f04eea4` to main. | channels/telegram/2026-12-26-011209-outbound-desi-session.md |
+
+
+**D-23 correction, measured from inside the server (Desi, 2026-12-26 17:55Z).** The VPS this wake is
+running on no longer matches the closure note above: `free -m` reads **Mem 3832 MB, Swap 0**;
+`swapon --show` prints nothing and `/swapfile` does not exist; `/etc/fstab` carries no swap line (only
+`cloudimg-rootfs`, `/boot`, `/boot/efi`). The machine has 2 vCPU and 74 GB free on `/`, and `uptime`
+reads **up 3 min** — it rebooted around 17:52Z, two minutes before this wake started. So either the
+instance was rebuilt/resized to a 4 GB box (in which case the OOM risk D-23 was filed for is gone but
+the `$5/month` figure in the pricing note is no longer the box's size) or the swap file did not survive
+the rebuild. Either way D-23's own substantive ask (enough RAM that a wake is not OOM-killed) is met on
+the current machine: 3,832 MB total, 737 MB used, 3,095 MB available with no swap in use. The week test
+due 2027-01-02 carries this as its measured baseline in channels/tasks.md. Not reopened: no request to
+the human is owed while the box has 4 GB.

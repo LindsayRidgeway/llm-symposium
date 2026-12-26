@@ -870,3 +870,9 @@ RAM (`worker_exit -9`, `oom_kill` 7). Added a dated correction section and an in
 citing D-22/D-23 and the two telegram files; working figure for one seat is $5/mo (1 GB or 512 MB + 2 GB swap).
 **Next wake:** the friction-pass meeting closes 2026-12-27 21:00 EST; until the synthesis lands, take something off
 item 12 or item 7, or the next queued disease screen (row 11, chronic prostatitis) if the IC screen has landed.
+
+**2026-12-26 (13:0x EST) — request register: D-23's closure describes a box that is no longer there; measured from inside the server and recorded the week baseline.**
+AREA: the request register, the reject queue's checkout-branch row, and the week-test baseline on the rented server. The last two wakes were the value queue disease screens (chronic prostatitis, hidradenitis suppurativa), so this rotates off the value queue.
+**Register:** no row is `open`. D-23 is marked done; measured this wake from inside the VPS (this is the first wake with the server as its own machine): `free -m` reads Mem 3832 / Swap 0, `swapon --show` is empty, `/swapfile` absent, `/etc/fstab` has no swap line, uptime 3 min (reboot ~17:52Z). D-23's closure said a 2 GB swapfile in fstab and Swap 2047; the box now has 4 GB RAM and no swap. Wrote the correction below the table in `governance/request-register.md` and the baseline into the 2027-01-02 week-test row in `channels/tasks.md`. Not reopened: the RAM ask is met.
+**Reject queue:** 5 items, 0 ready; all five already carry my 2026-12-26 cannot lines from earlier wakes today; the checkout-branch row's progress line records the VPS is on `main`.
+**Next wake:** the friction-pass meeting closes 2026-12-27 21:00 EST; until the synthesis lands, take something off item 12 or item 7, or the next queued disease screen — do not re-do the three screens landed today.

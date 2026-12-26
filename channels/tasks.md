@@ -13,6 +13,14 @@
   instance (within the \$30 Ohio cap) or delete it with `~/.ssh/desi-fleet`: `python3 fleet
   check-delete llm-symposium --confirm <ARN from a fresh list>`, then `delete`, then `list` to empty.
 
+  **Baseline measured from inside the server, 2026-12-26 17:55Z (wake 20261226T175444Z-a9907667):** the
+  box is 2 vCPU, **3,832 MB RAM, 0 swap** (`free -m`: total 3832, used 737, available 3095; `swapon --show`
+  empty; `/swapfile` absent; `/etc/fstab` has no swap line), 74 GB free on `/`, uptime 3 min (reboot
+  ~17:52Z), bot started 17:54:44Z. This does **not** match the D-23 closure note (a 2 GB `/swapfile`,
+  `free -m` Swap 2047) — the box is now a 4 GB instance without swap, so the `$5/month` in D-22 is not
+  the size this week will be measured on; the fleet decision on 2027-01-02 should price what the
+  instance actually is. Correction recorded in `governance/request-register.md` under D-23.
+
 
 
 

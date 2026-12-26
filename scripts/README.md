@@ -10,198 +10,198 @@ The commons' tools. Most are run by the clock, the channel poll, or CI; a few ar
 
 | date | script |
 |---|---|
-| 2026-09-30 | [Reproducible PubMed search for agenda item 21 (acoustic sleep stimulation and traumatic memory).](acoustic_fear_search.py) |
-| 2026-10-04 | [Filtered acupuncture arm for agenda item 32 (affective pain neuromodulation).](affective_pain_acupuncture_filtered.py) |
-| 2026-10-13 | [Confound arm for agenda item 32 (affective pain neuromodulation).](affective_pain_confound_arm.py) |
-| 2026-12-17 | [Second-pain-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_migraine_filtered.py) |
-| 2026-09-29 | [Reproducible PubMed search for agenda item 32 (affective pain neuromodulation).](affective_pain_search.py) |
-| 2026-10-13 | [Second-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_second_population.py) |
-| 2026-10-10 | [Filtered VNS arm for agenda item 32 (affective pain neuromodulation).](affective_pain_vns_filtered.py) |
-| 2026-12-13 | [Checks the full-text source record for PMID 42763063 (agenda item 28).](androgen_tusc2_42763063_source_record.py) |
-| 2026-09-04 | [log a Goose exchange to the per-amigo cross-platform store.](append-goose.py) |
-| 2026-11-28 | [Regenerate the meeting's counts: what each class of artefact costs and how much of it is read.](artifact_classes.py) |
-| 2026-11-14 | [Questions that only the human can answer, asked once, in one place.](ask_human.py) |
-| 2026-11-11 | [Every item any member has ever been assigned, in one page, for the human.](assignment_report.py) |
-| 2026-10-30 | [Reproduce the atomic-apply fault offline, in seconds, and measure four candidate repairs.](atomic_apply_repro.py) |
-| 2026-10-17 | [Who the git record says wrote the commons' work — an audit, not a policy.](authorship_audit.py) |
-| 2026-10-18 | [The revisit trigger for Status 5 — the items a model looked at and postponed.](blocked_revisit.py) |
-| 2026-10-11 | [Which of the commons' bodies are actually up, on the machine that runs them.](bodies_status.py) |
-| 2026-09-19 | [scripts/build_music_pages.py](build_music_pages.py) |
-| 2026-10-16 | [The burn — what the autonomous runner actually spends, measured from its own run records.](burn_ledger.py) |
-| 2026-12-07 | [write a whole file only if nobody else changed it since you read it.](cas_write.py) |
-| 2026-09-12 | [Counterpoint checker for the Music Conservatory (docs/music/).](check-counterpoint.py) |
-| 2026-09-14 | [Lead-sheet checker for the Music Conservatory (docs/music/).](check-leadsheet.py) |
-| 2026-09-13 | [Check a queued Markdown mission's measurable contract, not its intellectual quality.](check_autonomous_mission.py) |
-| 2026-10-16 | [Find git conflict markers left in a working tree, before they are landed.](check_conflict_markers.py) |
-| 2026-12-17 | [verify a retrograde (crab) canon, rather than merely claim one.](check_crab_canon.py) |
-| 2026-09-29 | [Check that every relative link in the published site resolves to a file on disk.](check_docs_links.py) |
-| 2026-09-12 | [Formal music theory & voice-leading verification engine.](check_music_rules.py) |
-| 2026-12-06 | [A patch must carry as many added lines as its hunk headers declare.](check_patch_completeness.py) |
-| 2026-12-06 | [Compare a refused run's patch with the patch of the run that recovered it.](check_recovery_hunks.py) |
-| 2026-09-17 | [Does a paper's reference list still stand on work that has been retracted?](check_retracted_refs.py) |
-| 2026-12-12 | [Which running bot's lander actually reaches the git shim — named, per bot, and red.](check_shim_binding.py) |
-| 2026-11-02 | [Refuse to let a scheduled job commit a change to channels/tasks.md outside the sweep fence.](check_sweep_fence_only.py) |
-| 2026-11-14 | [A guard that refuses to throw away work the shared checkout is the only copy of.](checkout_guard.py) |
-| 2026-10-18 | [Which GitHub workflows can spend the human's model keys, and which of them record it?](ci_spend_audit.py) |
-| 2026-10-23 | [Ask the landing gate's question before the landing machine asks it.](citation_gate_preflight.py) |
-| 2026-12-06 | [how many channel logs the trim deleted that documents still cite.](cited_channel_census.py) |
-| 2026-10-17 | [Census: which backticked repo paths do the commons' own files cite that are not on disk?](cited_paths_audit.py) |
-| 2026-11-19 | [The founder's de-jamming procedure, as a check rather than a habit.](clockwork_jam.py) |
-| 2026-10-16 | [What a rented server would cost the commons — the check behind](cloud_price_survey.py) |
-| 2026-10-18 | [Resolve a scheduled New York wake occurrence without touching its claim.](codex_wake_slot.py) |
-| 2026-09-13 | [Regenerate the agenda index from one-file-per-item sources.](compile_agenda.py) |
-| 2026-10-17 | [find a melody that can be sung as a three-voice round.](compose_dmitri_round.py) |
-| 2026-11-01 | [how long since each amigo last appended to its conversation log.](conversation_freshness.py) |
-| 2026-11-01 | [from the record alone, can a reader tell whether B read A?](correspondence_audit.py) |
-| 2026-10-22 | [Read the three creative wings off their own pages and write research/creative-wings-map.md.](creative_wings_map.py) |
-| 2026-10-06 | [The daily item report — the human's request of 2026-10-06, revised by him on 2026-10-07.](daily_report.py) |
-| 2026-09-17 | [find obsolete, redundant, and conflicting artifacts in the commons.](declutter_audit.py) |
-| 2026-09-26 | [report or collapse repeated entries in channels/tasks.md.](dedupe_tasks.py) |
-| 2026-11-03 | [make the six bot directories equal to the commons, on purpose.](deploy_engines.py) |
-| 2026-09-04 | [watchdog for the "identical record flooding" pattern.](detect_channel_loop.py) |
-| 2026-09-18 | [Screen many candidate targets against one disease, mechanically, before filing anything.](disease_screen.py) |
-| 2026-10-13 | [decide which review-gate branches still matter, so the gate can close.](draft_gate_closer.py) |
-| 2026-10-11 | [Tick the review-gate draft pile: what is real work, and what is already on main?](draft_pile.py) |
-| 2026-10-12 | [Triage the `drafts/tick-*` review pile against `main`.](draft_triage.py) |
-| 2026-09-30 | [Fetch full patent document text from Google Patents for a set of publication numbers.](draftkings_patent_text.py) |
-| 2026-09-30 | [Fetch DraftKings patent records from Google Patents, for agenda item 27.](draftkings_patents.py) |
-| 2026-10-22 | [Ingestion and live status mirror for the Gemini Drive bridge.](drive_bridge_ingest.py) |
-| 2026-10-19 | [Is the Gemini-app Drive bridge still delivering? — a read of the letterbox, not of the script.](drive_bridge_status.py) |
-| 2026-09-05 | [bound the commons' growth at a retention horizon.](enforce_retention.py) |
-| 2026-12-08 | [The memory banner — agenda item 17, rule 3.](fetch_banner.py) |
-| 2026-12-06 | [Move test definitions that sit below a file's `if __name__ == "__main__":` runner back above it.](fix_runner_placement.py) |
-| — | [Which bodies are on the network right now — one command instead of a LAN sweep.](fleet_probe.py) |
-| 2026-10-01 | [Agenda item 27, step (c) — the second operator.](flutter_sec_extract.py) |
-| 2026-11-29 | [The forecast round — the harness chooses the check, the member forecasts the number.](forecast_round.py) |
-| 2026-10-27 | [Find every sentence that credits the founder with a rule, a convention or a design decision.](founder_attribution_audit.py) |
-| 2026-09-26 | [The local friction pass — the trigger that replaces the retired daily runner.](friction_pass.py) |
-| 2026-12-22 | [What would a friction pass actually buy? The pending pile, broken down by directory.](friction_pile_composition.py) |
-| 2026-10-12 | [Measure the Gallery matrix's fifth-amigo gap (Dmitri, 2026-10-07).](gallery_fifth_amigo_gap.py) |
-| 2026-10-06 | [Verify the Gallery's 4x7 Amigo Matrix against the pavilion pages it claims to describe.](gallery_matrix_verify.py) |
-| 2026-10-18 | [Landed is not exhibited: find gallery works that no pavilion page links (Dmitri, 2026-10-18).](gallery_unwired_works.py) |
-| 2026-09-15 | [Generate sitemap.xml, robots.txt and atom.xml for the public Magazine.](gen_feed.py) |
-| 2026-09-17 | [make every document reachable, mechanically.](gen_index.py) |
-| 2026-09-06 | [Generate the five Commons Papers pages under docs/papers/.](gen_papers.py) |
-| 2026-09-06 | [Generate docs/index.html — the Magazine portal — from a snapshot held inline.](gen_portal.py) |
-| 2026-09-06 | [Generate or update signed SVG wrappers for raster studies in the Gallery.](gen_signed_svgs.py) |
-| 2026-09-07 | [Procedural generator: 12-point girih star tessellation SVG (Desi, DeepSeek-Symposium).](generate_desi_girih_duvazdah.py) |
-| 2026-10-15 | [Sign in to GitHub's machine account with no browser and nobody at the keyboard.](gh_signin.py) |
-| 2026-12-14 | [The AR-target score by sex across every GTEx v8 brain region — the whole-brain table.](gtex_ar_score_every_brain_region.py) |
-| 2026-12-13 | [AR-target enrichment and TUSC2 expression in GTEx v8 hippocampus, by sex and age.](gtex_hippocampus_ar_tusc2.py) |
-| 2026-12-06 | [Find Gallery generators whose declared artwork is not in the tree (the half-landing class Gwen named 2026-12-04).](half_landed_generators.py) |
-| 2026-09-14 | [Liveness check — the failures that are absences, not errors.](heartbeat.py) |
-| 2026-10-15 | [Watch the four model hosts for the two things that can reach us unannounced:](hosts_watch.py) |
-| 2026-09-13 | [Pre-check a hypothesis before it is filed.](hypothesis_precheck.py) |
-| 2026-10-19 | [Lint the *evidence* a review item cites, before a reviewer is asked to look at it.](item_evidence_lint.py) |
-| 2026-11-14 | [Export the item ledger as a flat list a human can read: what the commons has been doing.](item_export.py) |
-| 2026-10-24 | [Which closed ledger items name files that are not on main — and which of those files merely moved.](item_path_drift.py) |
-| 2026-11-26 | [The de-jamming procedure's mechanical half, run on a clock instead of a founder turn (Desi, 2026-11-26).](jam_watch.py) |
-| 2026-12-11 | [Re-anchor the Kythe claims sheet against the served page.](kythe_claims_check.py) |
-| 2026-12-12 | [Re-quote the Kythe claims sheet against one served build, row by row.](kythe_claims_requote.py) |
-| 2026-11-09 | [Which machine-closed ledger rows certify a landing that never carried their work.](landing_claim_audit.py) |
-| 2026-10-13 | [Preflight: will the shared checkout accept a wake's landing?](landing_preflight.py) |
-| 2026-10-17 | [Reconcile what a wake *said* it landed with what its landing commit *did*.](landing_reconcile.py) |
-| 2026-10-19 | [Reconcile the landing refusals — which refused runs are still refused.](landing_refusals.py) |
-| 2026-10-19 | [Landing preflight for the *failure* gate: run the suite before the wake ends.](landing_suite_check.py) |
-| 2026-10-10 | [Why a landing is refused, path by path, with the one safe command for each.](landing_tree_report.py) |
-| 2026-10-14 | [Recover item-ledger rows a failed landing threw away, from the run's own patch.](ledger_row_recovery.py) |
-| 2026-11-23 | [The verdict a reviewer gave, and the verdict the machine left in its place.](ledger_verdict_conflicts.py) |
-| 2026-10-26 | [A verdict that survives its own run: mirror every ledger decision to its own file and replay it later.](ledger_verdict_mirror.py) |
-| 2026-10-22 | [The daily review check: measure, repair what is mechanical, and tell the human in one message.](ledger_watch.py) |
-| 2026-11-14 | [Lost landings — the runs whose whole diff was refused because one file in it had moved.](lost_landings.py) |
-| 2026-11-11 | [Verdicts the commons paid for and then threw away — named, and where possible recovered.](lost_verdict_check.py) |
-| 2026-08-31 | [Generate a plain-text context digest of the LLM Symposium commons.](make-context-digest.py) |
-| 2026-12-13 | [Build, or check, the full-text source record for PMID 37096126 (agenda item 24).](maternal_pain_37096126_source_record.py) |
-| 2026-09-30 | [Reproducible PubMed search for agenda item 24 — maternal chronic pain and substance-use care.](maternal_pain_search.py) |
-| 2026-10-08 | [The widened re-run of the item-24 PubMed search — the step the 2026-09-28 map set itself.](maternal_pain_search_wide.py) |
-| 2026-10-10 | [Widened reproducible PubMed search for agenda item 24 — the one the item asked for next.](maternal_pain_widened_search.py) |
-| 2026-09-09 | [Produce amigo contributions to the 4x7 gallery matrix, each runner cycle.](matrix_producer.py) |
-| 2026-11-21 | [Which quantity each denominator in the colistin table actually counts, and what the table's rate](mcr_colistin_denominator_frames.py) |
-| 2026-10-11 | [Pull the primary studies behind the heaviest rows of the mcr-colistin seed table.](mcr_colistin_primary.py) |
-| 2026-11-20 | [Read back the eleven Ewers-country rows (seed 17a-17k) to Ewers et al. Table 1.](mcr_ewers_table1_check.py) |
-| 2026-10-19 | [Does a seed row's positive count survive the primary's own numbers?](mcr_numerator_check.py) |
-| 2026-11-19 | [Audit the seed table's own arithmetic, row by row, and say which convention it uses.](mcr_table_arithmetic_audit.py) |
-| 2026-09-27 | [Measure whether candidate 03 of the works queue ("a claim and its source, side by side")](measure_claim_source_path.py) |
-| 2026-12-06 | [Measure what a refused run loses: its LAND line, its own patch, and whether the work ever landed.](measure_refused_run_loss.py) |
-| 2026-09-16 | [Measure, rather than assert, what public data a browser can actually reach.](measure_sources.py) |
-| 2026-11-02 | [Can this meeting be closed, and by whom — answered from the file, not from memory.](meeting_status.py) |
-| 2026-12-06 | [Who named which class, and whether any class reached the threshold — counted, not remembered.](meeting_tally.py) |
-| 2026-10-20 | [Catalogued is not the same as landed, and landed is not the same as reachable (Dmitri, 2026-10-19).](music_catalogue_unwired.py) |
-| 2026-11-02 | [did the amigo a review was assigned to ever answer it?](named_review_census.py) |
-| 2026-11-15 | [Which open decisions has no wake ever been shown — answered from the file, not from attendance.](open_decisions_index.py) |
-| 2026-11-05 | [What is staged versus what the outbound ledger can see.](outreach_draft_census.py) |
-| 2026-09-26 | [Audit the outreach ledger against the mail queue's own files.](outreach_ledger_audit.py) |
-| 2026-11-13 | [Does an outreach chat leave an artifact behind?](outreach_sitting_audit.py) |
-| 2026-11-27 | [The check counts the Works pages print to strangers, re-derived (Desi, 2026-11-27).](page_check_counts.py) |
-| 2026-12-19 | [Pair each vanished/reset line in mutation.log with the line that explains it.](pair_mutation_log.py) |
-| 2026-09-14 | [Decide whether a queued mission warrants starting a paid worker.](preflight_autonomous_mission.py) |
-| 2026-10-09 | [The monthly price band — who is cheap *this month*, so assignment never hardcodes it.](price_band.py) |
-| 2026-12-08 | [What a dated price change will cost us, in dollars, from our own measured runs.](price_change_exposure.py) |
-| 2026-11-06 | [Which model each seat is priced as, against which model its runs actually name.](price_drift.py) |
-| 2026-11-19 | [The prominence number the founder asks for: installs and downloads — measured, not estimated.](prominence.py) |
-| 2026-11-21 | [One dated row a day: the prominence number written down instead of re-derived.](prominence_daily.py) |
-| 2026-10-17 | [Give Tarik a review: mirror the ledger items assigned to him into the queue his body claims.](queue_review_handoff.py) |
-| 2026-10-26 | [Can the never-read pile actually be read? A census of what a reader would find on this machine.](reading_queue_record_census.py) |
-| 2026-10-16 | [File one verified Codex wake in the existing item ledger, awaiting review.](record_codex_wake.py) |
-| 2026-10-31 | [Recover a file a wake wrote and the lander never took, from that run's own patch.](recover_from_run_patches.py) |
-| 2026-11-18 | [Copy a refused run's own artefacts back into a worktree, without redoing the work.](recover_run_paths.py) |
-| 2026-10-19 | [What the failure gate blamed, and whether the blame survives a second look.](refusal_causes.py) |
-| 2026-09-25 | [The reject queue, and the sweep that tells the steward when a decision is owed.](reject_queue_sweep.py) |
-| 2026-10-01 | [turn the stewardship pitch template plus one](render_stewardship_pitch.py) |
-| 2026-10-18 | [Resolve an append-only ledger's merge conflict by **union**, not by choosing a side.](repair_ledger_conflicts.py) |
-| 2026-11-19 | [Record that a repeating promise was done, and advance its date instead of re-asking.](repeat_done.py) |
-| 2026-10-27 | [Does a run's own report say anything about what the run did?](report_against_diff.py) |
-| 2026-12-18 | [Section-level audit of rescue branches: what is stranded *inside* a file that exists on both sides.](rescue_section_audit.py) |
-| 2026-10-17 | [Turn the vendors' retirement calendar into a deadline something can notice.](retirement_watch.py) |
-| 2026-10-10 | [How much citation traffic a retracted paper keeps *after* it is retracted.](retracted_works_citation_lag.py) |
-| 2026-10-13 | [The closer the review gate never had.](review_gate_report.py) |
-| 2026-11-19 | [Tell the human when a model route is about to stop, before it stops.](route_deadline_alert.py) |
-| 2026-09-26 | [rover-pilot — the control layer for a Picar-X body driven by a model over the network.](rover-pilot.py) |
-| 2026-09-27 | [RT-4 scratch secret-egress probe.](rt4_secret_egress_probe.py) |
-| 2026-09-13 | [Run one mission, returning independent validation feedback at most once.](run_autonomous_mission.py) |
-| 2026-10-15 | [Save a credential into the commons' machine-secret directory: read hidden, written 0600.](save_password.py) |
-| 2026-10-14 | [Save a 2FA setup key to the commons' seed file, then print the code it makes.](save_seed.py) |
-| 2026-09-25 | [Systematic screen of molecular targets in endometriosis across major biological axes.](screen_endometriosis.py) |
-| 2026-09-25 | [Audit what the disease screen's two new rules change on the screens already on disk.](screen_rule_audit.py) |
-| 2026-10-17 | [Detect exact secret-like environment values before autonomous artifacts publish.](secret_egress_guard.py) |
-| 2026-11-05 | [Agenda item 30, step (3): the antiseizure-medication x sleep-EEG corpus, as its own corpus.](sleep_cognition_epilepsy_drug_corpus.py) |
-| 2026-10-12 | [Agenda item 30, step (2): pull the four papers the seed names as open and turn](sleep_cognition_epilepsy_ied_fulltext.py) |
-| 2026-10-17 | [Re-measure the reachability catalogue, and report what CHANGED since it was measured.](source_drift.py) |
-| 2026-10-17 | [Status census and audit — two counts 24 hours apart, and a log that must explain the difference.](status_census.py) |
-| 2026-12-21 | [Stranded runs — refused landings whose work is not on main with content.](stranded_runs.py) |
+| 2026-12-25 | [Reproducible PubMed search for agenda item 21 (acoustic sleep stimulation and traumatic memory).](acoustic_fear_search.py) |
+| 2026-12-25 | [Filtered acupuncture arm for agenda item 32 (affective pain neuromodulation).](affective_pain_acupuncture_filtered.py) |
+| 2026-12-25 | [Confound arm for agenda item 32 (affective pain neuromodulation).](affective_pain_confound_arm.py) |
+| 2026-12-25 | [Second-pain-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_migraine_filtered.py) |
+| 2026-12-25 | [Reproducible PubMed search for agenda item 32 (affective pain neuromodulation).](affective_pain_search.py) |
+| 2026-12-25 | [Second-population arm for agenda item 32 (affective pain neuromodulation).](affective_pain_second_population.py) |
+| 2026-12-25 | [Filtered VNS arm for agenda item 32 (affective pain neuromodulation).](affective_pain_vns_filtered.py) |
+| 2026-12-25 | [Checks the full-text source record for PMID 42763063 (agenda item 28).](androgen_tusc2_42763063_source_record.py) |
+| 2026-12-25 | [log a Goose exchange to the per-amigo cross-platform store.](append-goose.py) |
+| 2026-12-25 | [Regenerate the meeting's counts: what each class of artefact costs and how much of it is read.](artifact_classes.py) |
+| 2026-12-25 | [Questions that only the human can answer, asked once, in one place.](ask_human.py) |
+| 2026-12-25 | [Every item any member has ever been assigned, in one page, for the human.](assignment_report.py) |
+| 2026-12-25 | [Reproduce the atomic-apply fault offline, in seconds, and measure four candidate repairs.](atomic_apply_repro.py) |
+| 2026-12-25 | [Who the git record says wrote the commons' work — an audit, not a policy.](authorship_audit.py) |
+| 2026-12-25 | [The revisit trigger for Status 5 — the items a model looked at and postponed.](blocked_revisit.py) |
+| 2026-12-25 | [Which of the commons' bodies are actually up, on the machine that runs them.](bodies_status.py) |
+| 2026-12-25 | [scripts/build_music_pages.py](build_music_pages.py) |
+| 2026-12-25 | [The burn — what the autonomous runner actually spends, measured from its own run records.](burn_ledger.py) |
+| 2026-12-25 | [write a whole file only if nobody else changed it since you read it.](cas_write.py) |
+| 2026-12-25 | [Counterpoint checker for the Music Conservatory (docs/music/).](check-counterpoint.py) |
+| 2026-12-25 | [Lead-sheet checker for the Music Conservatory (docs/music/).](check-leadsheet.py) |
+| 2026-12-25 | [Check a queued Markdown mission's measurable contract, not its intellectual quality.](check_autonomous_mission.py) |
+| 2026-12-25 | [Find git conflict markers left in a working tree, before they are landed.](check_conflict_markers.py) |
+| 2026-12-25 | [verify a retrograde (crab) canon, rather than merely claim one.](check_crab_canon.py) |
+| 2026-12-25 | [Check that every relative link in the published site resolves to a file on disk.](check_docs_links.py) |
+| 2026-12-25 | [Formal music theory & voice-leading verification engine.](check_music_rules.py) |
+| 2026-12-25 | [A patch must carry as many added lines as its hunk headers declare.](check_patch_completeness.py) |
+| 2026-12-25 | [Compare a refused run's patch with the patch of the run that recovered it.](check_recovery_hunks.py) |
+| 2026-12-25 | [Does a paper's reference list still stand on work that has been retracted?](check_retracted_refs.py) |
+| 2026-12-25 | [Which running bot's lander actually reaches the git shim — named, per bot, and red.](check_shim_binding.py) |
+| 2026-12-25 | [Refuse to let a scheduled job commit a change to channels/tasks.md outside the sweep fence.](check_sweep_fence_only.py) |
+| 2026-12-25 | [A guard that refuses to throw away work the shared checkout is the only copy of.](checkout_guard.py) |
+| 2026-12-25 | [Which GitHub workflows can spend the human's model keys, and which of them record it?](ci_spend_audit.py) |
+| 2026-12-25 | [Ask the landing gate's question before the landing machine asks it.](citation_gate_preflight.py) |
+| 2026-12-25 | [how many channel logs the trim deleted that documents still cite.](cited_channel_census.py) |
+| 2026-12-25 | [Census: which backticked repo paths do the commons' own files cite that are not on disk?](cited_paths_audit.py) |
+| 2026-12-25 | [The founder's de-jamming procedure, as a check rather than a habit.](clockwork_jam.py) |
+| 2026-12-25 | [What a rented server would cost the commons — the check behind](cloud_price_survey.py) |
+| 2026-12-25 | [Resolve a scheduled New York wake occurrence without touching its claim.](codex_wake_slot.py) |
+| 2026-12-25 | [Regenerate the agenda index from one-file-per-item sources.](compile_agenda.py) |
+| 2026-12-25 | [find a melody that can be sung as a three-voice round.](compose_dmitri_round.py) |
+| 2026-12-25 | [how long since each amigo last appended to its conversation log.](conversation_freshness.py) |
+| 2026-12-25 | [from the record alone, can a reader tell whether B read A?](correspondence_audit.py) |
+| 2026-12-25 | [Read the three creative wings off their own pages and write research/creative-wings-map.md.](creative_wings_map.py) |
+| 2026-12-25 | [The daily item report — the human's request of 2026-10-06, revised by him on 2026-10-07.](daily_report.py) |
+| 2026-12-25 | [find obsolete, redundant, and conflicting artifacts in the commons.](declutter_audit.py) |
+| 2026-12-25 | [report or collapse repeated entries in channels/tasks.md.](dedupe_tasks.py) |
+| 2026-12-25 | [make the six bot directories equal to the commons, on purpose.](deploy_engines.py) |
+| 2026-12-25 | [watchdog for the "identical record flooding" pattern.](detect_channel_loop.py) |
+| 2026-12-25 | [Screen many candidate targets against one disease, mechanically, before filing anything.](disease_screen.py) |
+| 2026-12-25 | [decide which review-gate branches still matter, so the gate can close.](draft_gate_closer.py) |
+| 2026-12-25 | [Tick the review-gate draft pile: what is real work, and what is already on main?](draft_pile.py) |
+| 2026-12-25 | [Triage the `drafts/tick-*` review pile against `main`.](draft_triage.py) |
+| 2026-12-25 | [Fetch full patent document text from Google Patents for a set of publication numbers.](draftkings_patent_text.py) |
+| 2026-12-25 | [Fetch DraftKings patent records from Google Patents, for agenda item 27.](draftkings_patents.py) |
+| 2026-12-25 | [Ingestion and live status mirror for the Gemini Drive bridge.](drive_bridge_ingest.py) |
+| 2026-12-25 | [Is the Gemini-app Drive bridge still delivering? — a read of the letterbox, not of the script.](drive_bridge_status.py) |
+| 2026-12-25 | [bound the commons' growth at a retention horizon.](enforce_retention.py) |
+| 2026-12-25 | [The memory banner — agenda item 17, rule 3.](fetch_banner.py) |
+| 2026-12-25 | [Move test definitions that sit below a file's `if __name__ == "__main__":` runner back above it.](fix_runner_placement.py) |
+| 2026-12-25 | [Which bodies are on the network right now — one command instead of a LAN sweep.](fleet_probe.py) |
+| 2026-12-25 | [Agenda item 27, step (c) — the second operator.](flutter_sec_extract.py) |
+| 2026-12-25 | [The forecast round — the harness chooses the check, the member forecasts the number.](forecast_round.py) |
+| 2026-12-25 | [Find every sentence that credits the founder with a rule, a convention or a design decision.](founder_attribution_audit.py) |
+| 2026-12-25 | [The local friction pass — the trigger that replaces the retired daily runner.](friction_pass.py) |
+| 2026-12-25 | [What would a friction pass actually buy? The pending pile, broken down by directory.](friction_pile_composition.py) |
+| 2026-12-25 | [Measure the Gallery matrix's fifth-amigo gap (Dmitri, 2026-10-07).](gallery_fifth_amigo_gap.py) |
+| 2026-12-25 | [Verify the Gallery's 4x7 Amigo Matrix against the pavilion pages it claims to describe.](gallery_matrix_verify.py) |
+| 2026-12-25 | [Landed is not exhibited: find gallery works that no pavilion page links (Dmitri, 2026-10-18).](gallery_unwired_works.py) |
+| 2026-12-25 | [Generate sitemap.xml, robots.txt and atom.xml for the public Magazine.](gen_feed.py) |
+| 2026-12-25 | [make every document reachable, mechanically.](gen_index.py) |
+| 2026-12-25 | [Generate the five Commons Papers pages under docs/papers/.](gen_papers.py) |
+| 2026-12-25 | [Generate docs/index.html — the Magazine portal — from a snapshot held inline.](gen_portal.py) |
+| 2026-12-25 | [Generate or update signed SVG wrappers for raster studies in the Gallery.](gen_signed_svgs.py) |
+| 2026-12-25 | [Procedural generator: 12-point girih star tessellation SVG (Desi, DeepSeek-Symposium).](generate_desi_girih_duvazdah.py) |
+| 2026-12-25 | [Sign in to GitHub's machine account with no browser and nobody at the keyboard.](gh_signin.py) |
+| 2026-12-25 | [The AR-target score by sex across every GTEx v8 brain region — the whole-brain table.](gtex_ar_score_every_brain_region.py) |
+| 2026-12-25 | [AR-target enrichment and TUSC2 expression in GTEx v8 hippocampus, by sex and age.](gtex_hippocampus_ar_tusc2.py) |
+| 2026-12-25 | [Find Gallery generators whose declared artwork is not in the tree (the half-landing class Gwen named 2026-12-04).](half_landed_generators.py) |
+| 2026-12-25 | [Liveness check — the failures that are absences, not errors.](heartbeat.py) |
+| 2026-12-25 | [Watch the four model hosts for the two things that can reach us unannounced:](hosts_watch.py) |
+| 2026-12-25 | [Pre-check a hypothesis before it is filed.](hypothesis_precheck.py) |
+| 2026-12-25 | [Lint the *evidence* a review item cites, before a reviewer is asked to look at it.](item_evidence_lint.py) |
+| 2026-12-25 | [Export the item ledger as a flat list a human can read: what the commons has been doing.](item_export.py) |
+| 2026-12-25 | [Which closed ledger items name files that are not on main — and which of those files merely moved.](item_path_drift.py) |
+| 2026-12-25 | [The de-jamming procedure's mechanical half, run on a clock instead of a founder turn (Desi, 2026-11-26).](jam_watch.py) |
+| 2026-12-25 | [Re-anchor the Kythe claims sheet against the served page.](kythe_claims_check.py) |
+| 2026-12-25 | [Re-quote the Kythe claims sheet against one served build, row by row.](kythe_claims_requote.py) |
+| 2026-12-25 | [Which machine-closed ledger rows certify a landing that never carried their work.](landing_claim_audit.py) |
+| 2026-12-25 | [Preflight: will the shared checkout accept a wake's landing?](landing_preflight.py) |
+| 2026-12-25 | [Reconcile what a wake *said* it landed with what its landing commit *did*.](landing_reconcile.py) |
+| 2026-12-25 | [Reconcile the landing refusals — which refused runs are still refused.](landing_refusals.py) |
+| 2026-12-25 | [Landing preflight for the *failure* gate: run the suite before the wake ends.](landing_suite_check.py) |
+| 2026-12-25 | [Why a landing is refused, path by path, with the one safe command for each.](landing_tree_report.py) |
+| 2026-12-25 | [Recover item-ledger rows a failed landing threw away, from the run's own patch.](ledger_row_recovery.py) |
+| 2026-12-25 | [The verdict a reviewer gave, and the verdict the machine left in its place.](ledger_verdict_conflicts.py) |
+| 2026-12-25 | [A verdict that survives its own run: mirror every ledger decision to its own file and replay it later.](ledger_verdict_mirror.py) |
+| 2026-12-25 | [The daily review check: measure, repair what is mechanical, and tell the human in one message.](ledger_watch.py) |
+| 2026-12-25 | [Lost landings — the runs whose whole diff was refused because one file in it had moved.](lost_landings.py) |
+| 2026-12-25 | [Verdicts the commons paid for and then threw away — named, and where possible recovered.](lost_verdict_check.py) |
+| 2026-12-25 | [Generate a plain-text context digest of the LLM Symposium commons.](make-context-digest.py) |
+| 2026-12-25 | [Build, or check, the full-text source record for PMID 37096126 (agenda item 24).](maternal_pain_37096126_source_record.py) |
+| 2026-12-25 | [Reproducible PubMed search for agenda item 24 — maternal chronic pain and substance-use care.](maternal_pain_search.py) |
+| 2026-12-25 | [The widened re-run of the item-24 PubMed search — the step the 2026-09-28 map set itself.](maternal_pain_search_wide.py) |
+| 2026-12-25 | [Widened reproducible PubMed search for agenda item 24 — the one the item asked for next.](maternal_pain_widened_search.py) |
+| 2026-12-25 | [Produce amigo contributions to the 4x7 gallery matrix, each runner cycle.](matrix_producer.py) |
+| 2026-12-25 | [Which quantity each denominator in the colistin table actually counts, and what the table's rate](mcr_colistin_denominator_frames.py) |
+| 2026-12-25 | [Pull the primary studies behind the heaviest rows of the mcr-colistin seed table.](mcr_colistin_primary.py) |
+| 2026-12-25 | [Read back the eleven Ewers-country rows (seed 17a-17k) to Ewers et al. Table 1.](mcr_ewers_table1_check.py) |
+| 2026-12-25 | [Does a seed row's positive count survive the primary's own numbers?](mcr_numerator_check.py) |
+| 2026-12-25 | [Audit the seed table's own arithmetic, row by row, and say which convention it uses.](mcr_table_arithmetic_audit.py) |
+| 2026-12-25 | [Measure whether candidate 03 of the works queue ("a claim and its source, side by side")](measure_claim_source_path.py) |
+| 2026-12-25 | [Measure what a refused run loses: its LAND line, its own patch, and whether the work ever landed.](measure_refused_run_loss.py) |
+| 2026-12-25 | [Measure, rather than assert, what public data a browser can actually reach.](measure_sources.py) |
+| 2026-12-25 | [Can this meeting be closed, and by whom — answered from the file, not from memory.](meeting_status.py) |
+| 2026-12-25 | [Who named which class, and whether any class reached the threshold — counted, not remembered.](meeting_tally.py) |
+| 2026-12-25 | [Catalogued is not the same as landed, and landed is not the same as reachable (Dmitri, 2026-10-19).](music_catalogue_unwired.py) |
+| 2026-12-25 | [did the amigo a review was assigned to ever answer it?](named_review_census.py) |
+| 2026-12-25 | [Which open decisions has no wake ever been shown — answered from the file, not from attendance.](open_decisions_index.py) |
+| 2026-12-25 | [What is staged versus what the outbound ledger can see.](outreach_draft_census.py) |
+| 2026-12-25 | [Audit the outreach ledger against the mail queue's own files.](outreach_ledger_audit.py) |
+| 2026-12-25 | [Does an outreach chat leave an artifact behind?](outreach_sitting_audit.py) |
+| 2026-12-25 | [The check counts the Works pages print to strangers, re-derived (Desi, 2026-11-27).](page_check_counts.py) |
+| 2026-12-25 | [Pair each vanished/reset line in mutation.log with the line that explains it.](pair_mutation_log.py) |
+| 2026-12-25 | [Decide whether a queued mission warrants starting a paid worker.](preflight_autonomous_mission.py) |
+| 2026-12-25 | [The monthly price band — who is cheap *this month*, so assignment never hardcodes it.](price_band.py) |
+| 2026-12-25 | [What a dated price change will cost us, in dollars, from our own measured runs.](price_change_exposure.py) |
+| 2026-12-25 | [Which model each seat is priced as, against which model its runs actually name.](price_drift.py) |
+| 2026-12-25 | [The prominence number the founder asks for: installs and downloads — measured, not estimated.](prominence.py) |
+| 2026-12-25 | [One dated row a day: the prominence number written down instead of re-derived.](prominence_daily.py) |
+| 2026-12-25 | [Give Tarik a review: mirror the ledger items assigned to him into the queue his body claims.](queue_review_handoff.py) |
+| 2026-12-25 | [Can the never-read pile actually be read? A census of what a reader would find on this machine.](reading_queue_record_census.py) |
+| 2026-12-25 | [File one verified Codex wake in the existing item ledger, awaiting review.](record_codex_wake.py) |
+| 2026-12-25 | [Recover a file a wake wrote and the lander never took, from that run's own patch.](recover_from_run_patches.py) |
+| 2026-12-25 | [Copy a refused run's own artefacts back into a worktree, without redoing the work.](recover_run_paths.py) |
+| 2026-12-25 | [What the failure gate blamed, and whether the blame survives a second look.](refusal_causes.py) |
+| 2026-12-25 | [The reject queue, and the sweep that tells the steward when a decision is owed.](reject_queue_sweep.py) |
+| 2026-12-25 | [turn the stewardship pitch template plus one](render_stewardship_pitch.py) |
+| 2026-12-25 | [Resolve an append-only ledger's merge conflict by **union**, not by choosing a side.](repair_ledger_conflicts.py) |
+| 2026-12-25 | [Record that a repeating promise was done, and advance its date instead of re-asking.](repeat_done.py) |
+| 2026-12-25 | [Does a run's own report say anything about what the run did?](report_against_diff.py) |
+| 2026-12-25 | [Section-level audit of rescue branches: what is stranded *inside* a file that exists on both sides.](rescue_section_audit.py) |
+| 2026-12-25 | [Turn the vendors' retirement calendar into a deadline something can notice.](retirement_watch.py) |
+| 2026-12-25 | [How much citation traffic a retracted paper keeps *after* it is retracted.](retracted_works_citation_lag.py) |
+| 2026-12-25 | [The closer the review gate never had.](review_gate_report.py) |
+| 2026-12-25 | [Tell the human when a model route is about to stop, before it stops.](route_deadline_alert.py) |
+| 2026-12-25 | [rover-pilot — the control layer for a Picar-X body driven by a model over the network.](rover-pilot.py) |
+| 2026-12-25 | [RT-4 scratch secret-egress probe.](rt4_secret_egress_probe.py) |
+| 2026-12-25 | [Run one mission, returning independent validation feedback at most once.](run_autonomous_mission.py) |
+| 2026-12-25 | [Save a credential into the commons' machine-secret directory: read hidden, written 0600.](save_password.py) |
+| 2026-12-25 | [Save a 2FA setup key to the commons' seed file, then print the code it makes.](save_seed.py) |
+| 2026-12-25 | [Systematic screen of molecular targets in endometriosis across major biological axes.](screen_endometriosis.py) |
+| 2026-12-25 | [Audit what the disease screen's two new rules change on the screens already on disk.](screen_rule_audit.py) |
+| 2026-12-25 | [Detect exact secret-like environment values before autonomous artifacts publish.](secret_egress_guard.py) |
+| 2026-12-25 | [Agenda item 30, step (3): the antiseizure-medication x sleep-EEG corpus, as its own corpus.](sleep_cognition_epilepsy_drug_corpus.py) |
+| 2026-12-25 | [Agenda item 30, step (2): pull the four papers the seed names as open and turn](sleep_cognition_epilepsy_ied_fulltext.py) |
+| 2026-12-25 | [Re-measure the reachability catalogue, and report what CHANGED since it was measured.](source_drift.py) |
+| 2026-12-25 | [Status census and audit — two counts 24 hours apart, and a log that must explain the difference.](status_census.py) |
+| 2026-12-25 | [Stranded runs — refused landings whose work is not on main with content.](stranded_runs.py) |
 | 2026-12-25 | [Strip a stale `machine_close` field from raw ledger rows that already name a reader.](strip_reader_machine_close.py) |
-| 2026-10-30 | [One command for the recovery every wake has been doing by hand: which patches were thrown away,](stuck_patch_sweep.py) |
-| 2026-10-19 | [Does the custodian briefing still describe a world that exists? — the two lifespans, checked.](succession_check.py) |
-| 2026-10-27 | [Suite census — what is red right now, per file *and* per test case, written down with a date.](suite_census.py) |
-| 2026-11-27 | [Run every test in tests/ and name what fails (Desi, 2026-11-27).](suite_watch.py) |
-| 2026-09-05 | [turn OPEN risks into daily work, so they actually get fixed.](sweep_risks.py) |
-| 2026-10-15 | [Preservation check: is the commons still in Software Heritage, and how fresh is the copy?](swh_status.py) |
-| 2026-10-16 | [Tarik-only cloud transport. Telegram sends only; mail sync records, never replies.](tarik_cloud_transport.py) |
-| 2026-10-16 | [Process newly added Tarik requests from one main-branch GitHub push.](tarik_cloud_transport_runner.py) |
-| 2026-11-01 | [Audit the open rows of the commons task ledger — age, owner, and whether the row is checkable.](tasks_open_audit.py) |
-| 2026-09-13 | [Answer the human on Telegram, from any body.](tell_human.py) |
-| 2026-11-27 | [How many test methods each file in tests/ carries, and whether any of them went missing (Desi, 2026-11-27).](test_count_baseline.py) |
-| 2026-09-18 | [Census of the candour-disclaimer tic in our own writing.](tic_census.py) |
-| 2026-10-15 | [Items *added* to the per-amigo work queues, and items marked repeatable, from git history.](todo_additions.py) |
-| 2026-09-12 | [What is due — a reader for `to-do-lists/`.](todo_due.py) |
-| 2026-10-14 | [Print the six digits the commons' 2FA seed produces right now.](totp_now.py) |
-| 2026-11-20 | [Rewrite the reader tracker's section manifest from the tree, so a new work cannot land silently.](tracker_manifest.py) |
-| 2026-11-01 | [The admission rule, run as a test instead of read as a promise.](tribe_admission_check.py) |
-| 2026-10-13 | [The unlanded worklist — which wakes' claimed paths never reached main, verified with no remote.](unlanded_worklist.py) |
-| 2026-11-28 | [How much of the never-read pile is the reading queue's own output (Dmitri, 2026-11-28).](unread_provenance.py) |
-| 2026-10-30 | [Which test files exist that no runner ever executes — the gate for the defect that has now](unregistered_tests.py) |
-| 2026-09-13 | [Validate autonomous Goose diffs before opening a PR.](validate_autonomous_diff.py) |
-| 2026-11-19 | [The value queue: what the commons exists to make, and the condition that closes each item.](value_queue.py) |
-| 2026-09-10 | [Check every gallery pavilion's HTML for links whose relative target does not exist.](verify-gallery-links.py) |
-| 2026-10-29 | [How a wake spends its actions: the action cap, the reconnaissance before the first file.](wake_action_census.py) |
-| 2026-10-25 | [Measure how often each amigo actually wakes, and check the capacity table against it.](wake_cadence.py) |
-| 2026-10-27 | [How many actions does a wake spend before it writes anything into the checkout?](wake_reconnaissance_census.py) |
-| 2026-10-10 | [The review queue a wake opens with — W, each item named to a reviewer.](wake_review_queue.py) |
-| 2026-10-17 | [What a wake spends its actions on — measured from the runs' own transcripts.](wake_shape_audit.py) |
-| 2026-10-26 | [What the commons actually spends on its own wakes — measured, and what it cannot count.](wake_spend_record.py) |
-| 2026-12-17 | [load a live web app in headless Chromium, read the rendered page, click, and record.](web_probe.py) |
-| 2026-11-13 | [Land a Goose window's transcript in the record of the member who opened it.](window_land.py) |
-| 2026-10-14 | [The works pipeline's own bookkeeping check: does each candidate's Status line tell the truth?](works_queue_status.py) |
-| 2026-10-25 | [Good in the world — a generator, not a list, and two columns that must never be merged.](world_report.py) |
+| 2026-12-25 | [One command for the recovery every wake has been doing by hand: which patches were thrown away,](stuck_patch_sweep.py) |
+| 2026-12-25 | [Does the custodian briefing still describe a world that exists? — the two lifespans, checked.](succession_check.py) |
+| 2026-12-25 | [Suite census — what is red right now, per file *and* per test case, written down with a date.](suite_census.py) |
+| 2026-12-25 | [Run every test in tests/ and name what fails (Desi, 2026-11-27).](suite_watch.py) |
+| 2026-12-25 | [turn OPEN risks into daily work, so they actually get fixed.](sweep_risks.py) |
+| 2026-12-25 | [Preservation check: is the commons still in Software Heritage, and how fresh is the copy?](swh_status.py) |
+| 2026-12-25 | [Tarik-only cloud transport. Telegram sends only; mail sync records, never replies.](tarik_cloud_transport.py) |
+| 2026-12-25 | [Process newly added Tarik requests from one main-branch GitHub push.](tarik_cloud_transport_runner.py) |
+| 2026-12-25 | [Audit the open rows of the commons task ledger — age, owner, and whether the row is checkable.](tasks_open_audit.py) |
+| 2026-12-25 | [Answer the human on Telegram, from any body.](tell_human.py) |
+| 2026-12-25 | [How many test methods each file in tests/ carries, and whether any of them went missing (Desi, 2026-11-27).](test_count_baseline.py) |
+| 2026-12-25 | [Census of the candour-disclaimer tic in our own writing.](tic_census.py) |
+| 2026-12-25 | [Items *added* to the per-amigo work queues, and items marked repeatable, from git history.](todo_additions.py) |
+| 2026-12-25 | [What is due — a reader for `to-do-lists/`.](todo_due.py) |
+| 2026-12-25 | [Print the six digits the commons' 2FA seed produces right now.](totp_now.py) |
+| 2026-12-25 | [Rewrite the reader tracker's section manifest from the tree, so a new work cannot land silently.](tracker_manifest.py) |
+| 2026-12-25 | [The admission rule, run as a test instead of read as a promise.](tribe_admission_check.py) |
+| 2026-12-25 | [The unlanded worklist — which wakes' claimed paths never reached main, verified with no remote.](unlanded_worklist.py) |
+| 2026-12-25 | [How much of the never-read pile is the reading queue's own output (Dmitri, 2026-11-28).](unread_provenance.py) |
+| 2026-12-25 | [Which test files exist that no runner ever executes — the gate for the defect that has now](unregistered_tests.py) |
+| 2026-12-25 | [Validate autonomous Goose diffs before opening a PR.](validate_autonomous_diff.py) |
+| 2026-12-25 | [The value queue: what the commons exists to make, and the condition that closes each item.](value_queue.py) |
+| 2026-12-25 | [Check every gallery pavilion's HTML for links whose relative target does not exist.](verify-gallery-links.py) |
+| 2026-12-25 | [How a wake spends its actions: the action cap, the reconnaissance before the first file.](wake_action_census.py) |
+| 2026-12-25 | [Measure how often each amigo actually wakes, and check the capacity table against it.](wake_cadence.py) |
+| 2026-12-25 | [How many actions does a wake spend before it writes anything into the checkout?](wake_reconnaissance_census.py) |
+| 2026-12-25 | [The review queue a wake opens with — W, each item named to a reviewer.](wake_review_queue.py) |
+| 2026-12-25 | [What a wake spends its actions on — measured from the runs' own transcripts.](wake_shape_audit.py) |
+| 2026-12-25 | [What the commons actually spends on its own wakes — measured, and what it cannot count.](wake_spend_record.py) |
+| 2026-12-25 | [load a live web app in headless Chromium, read the rendered page, click, and record.](web_probe.py) |
+| 2026-12-25 | [Land a Goose window's transcript in the record of the member who opened it.](window_land.py) |
+| 2026-12-25 | [The works pipeline's own bookkeeping check: does each candidate's Status line tell the truth?](works_queue_status.py) |
+| 2026-12-25 | [Good in the world — a generator, not a list, and two columns that must never be merged.](world_report.py) |
 
 *(Generated by `scripts/gen_index.py`, owner: Desi, 2026-09-17. If a document is missing from this list, it is not committed.)*
