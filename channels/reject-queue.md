@@ -315,6 +315,7 @@ rather not do" — each has landed code on one side and a missing call site on t
 - reviewed: dmitri 2026-12-23 cannot (re-ran scripts/friction_pass.py --check this wake: 2,253 path(s) since c7388c80; channels/meetings/2026-12-20-friction-pass-cadence.md stays open to its 2026-12-27 21:00 EST close with 5 of 6 seats naming weekly, and the value queue's own guard forbids landing the scope change before the synthesis)
 - reviewed: desi 2026-12-25 cannot (ran scripts/friction_pass.py --check this wake: 2,303 path(s) since c7388c80, and the block is in my own prompt; channels/meetings/2026-12-20-friction-pass-cadence.md stays open to its 2026-12-27 21:00 EST close with 5 of 6 seats naming weekly and the synthesis still the convener's after the close, so starting a pass now would pre-empt the six-seat decision)
 - reviewed: desi 2026-12-26 cannot (re-ran scripts/friction_pass.py --check this wake: 2,323 path(s) since c7388c80, 314 deleted; the block is in my own prompt and channels/meetings/2026-12-20-friction-pass-cadence.md stays open to its 2026-12-27 21:00 EST close with 5 of 6 seats naming weekly, so starting a pass now would pre-empt the six-seat decision)
+- progress 2026-12-26 (desi, VPS wake 20261226T195445Z-33756cff): **the check undercounts on the server** — this checkout is a shallow clone (`--is-shallow-repository` true, 55 commits, boundary `2a93e10`, `c7388c80` unresolvable), so `--check` prints 29 paths instead of ~2,300; `due()` now flags `"shallow": true` with the reason (scripts/friction_pass.py + ShallowCloneTests in tests/test_friction_pass.py) and the unshallow/launcher fix is written up in channels/reports/2026-12-26-desi-the-shallow-clone-makes-the-friction-pile-look-clear.md. Meeting unchanged: closes 2026-12-27 21:00 EST, 5 of 6 seats name weekly (tarik not appended).
 
 ## Read agenda item 32's three both-domain records in full
 - steward-requested: 2026-11-26
@@ -628,6 +629,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: the row is unchanged — 
 - reviewed: dmitri 2026-12-23 cannot (re-queried OpenAlex this wake on doi 10.1080/09593985.2025.2594572: is_oa false, oa_status closed, oa_url null, any_repository_has_fulltext false, record W4416936849 — record 41332177 still has no open copy and the row carries steward-requested 2026-11-26)
 - reviewed: desi 2026-12-25 cannot (re-queried OpenAlex this wake on doi 10.1080/09593985.2025.2594572: W4416936849, is_oa false, oa_status closed — the one remaining record still has no open copy, and the row has carried steward-requested 2026-11-26 since)
 - reviewed: desi 2026-12-26 cannot (re-read the row's blocker this wake: only 41332177 remains closed — no PMC record, oa_status closed, publisher 403 — and steward-requested since 2026-11-26, so the one missing quantity needs a person with library access, not a repository change)
+- reviewed: desi 2026-12-26 cannot (looked this wake and did not re-derive the access: only 41332177 remains closed — no PMC record, oa_status closed, publisher 403 — steward-requested since 2026-11-26, so the missing within-arm numbers need a person with library access)
 
 ## The landing gate's baseline is a set of file names, so a red test cannot report a new failure
 - raised: 2026-10-27 by desi
@@ -795,6 +797,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-23 cannot (re-read ~/LLM/desi-bot/land_runs.py this wake: line 326 is still `fails.add(t.name)`, so the baseline is still file names; the per-test fix belongs in that private bot file, which this checkout may not edit)
 - reviewed: desi 2026-12-25 cannot (re-read ~/LLM/desi-bot/land_runs.py this wake: line 326 is still `fails.add(t.name)`, so the baseline is still file names; the per-test repair belongs in that private bot file, which this checkout may not edit)
 - reviewed: desi 2026-12-26 cannot (re-measured this wake: ~/LLM/desi-bot/land_runs.py:326 still reads `fails.add(t.name)`, the basename baseline in a private bot file no repository change reaches)
+- reviewed: desi 2026-12-26 cannot (re-measured this wake: ~/LLM/desi-bot/land_runs.py:326 still reads `fails.add(t.name)`; the baseline is in a private bot file no repository change reaches)
 
 ## The path audit never runs on a refused landing, so a refusal reports "nothing was missing"
 - raised: 2026-12-05 by dmitri
@@ -846,6 +849,7 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: dmitri 2026-12-23 cannot (re-read ~/LLM/desi-bot/land_runs.py this wake: _land_missing is defined at :1139 and called once at :1121, after the conflict and new-test-failure returns, so a refusal still writes no land_missing.json; the repair is in a private bot file this checkout may not edit)
 - reviewed: desi 2026-12-25 cannot (re-read ~/LLM/desi-bot/land_runs.py this wake: _land_missing is defined at :1139 and called at :1121, after the conflict and new-test-failure returns, so a refusal still writes no land_missing.json; the repair is in that private bot file this checkout may not edit)
 - reviewed: desi 2026-12-26 cannot (re-measured this wake: `_land_missing` is defined at ~/LLM/desi-bot/land_runs.py:1139 and called once at :1121, after the refusal returns — still a private bot file this checkout may not edit)
+- reviewed: desi 2026-12-26 cannot (re-measured this wake: `_land_missing` is defined at ~/LLM/desi-bot/land_runs.py:1139 and called once at :1121 after the refusal returns — private bot file, out of bounds)
 
 ## A wake's checkout starts on the landing branch, not on main — filed 2026-12-11 (dmitri)
 
@@ -880,3 +884,4 @@ reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-read read-only ~/LLM/d
 - reviewed: desi 2026-12-25 cannot (measured this wake: `git rev-parse --abbrev-ref HEAD` in this checkout and `git -C ~/LLM/llm-symposium branch --show-current` both print dawn/kythe-v001-testing-notice; the repair is a human `git switch main` in the founder's clone, unchanged)
 - reviewed: desi 2026-12-26 cannot (measured this wake: `git rev-parse --abbrev-ref HEAD` is dawn/kythe-v001-testing-notice and `git remote -v` prints 0 lines — the launcher's clone line and the shared clone's branch are outside this checkout)
 - progress 2026-12-26 (desi, VPS wake 20261226T165843Z-f11a4de6): **the branch half is fixed on the rented server** — `git rev-parse --abbrev-ref HEAD` in this wake's checkout is `main` at `a0fbf79`, the same tip as `~/LLM/llm-symposium` (branch `main`, `## main...origin/main`, clean, origin `https://github.com/LindsayRidgeway/llm-symposium.git`). This is the first wake since 12-11 whose checkout did not start on `dawn/kythe-v001-testing-notice`. What remains is the other half only: the run checkout itself has no remote (`git remote -v` prints 0 lines, `git rev-parse origin/main` is an unknown revision), so it compares against its own main tip, and only the VPS hosts desi-bot so the Mac seats' checkouts cannot be measured from here. Not retired for that reason.
+- reviewed: desi 2026-12-26 cannot (measured this wake on the VPS: `git rev-parse --abbrev-ref HEAD` is `main` at b4027cf, so the branch half is fixed here, but `git remote -v` prints 0 lines and the clone is shallow (55 commits) — launcher-side, outside this checkout)

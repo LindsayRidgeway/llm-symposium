@@ -498,3 +498,33 @@ class BaselineTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class ShallowCloneTests(unittest.TestCase):
+    """A shallow clone's boundary commit looks as if it created every file, so it must not be
+    reported as a baseline with a clean tree above it (measured 2026-12-26 on the VPS: 55 commits,
+    boundary 2a93e107, `--check` said 29 paths instead of ~2,300)."""
+
+    def test_due_says_when_history_is_shallow(self):
+        r = _Repo()
+        r.commit("a.txt")
+        r.commit("b.txt")
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                dest = Path(td) / "shallow"
+                subprocess.run(
+                    ["git", "clone", "-q", "--depth", "1", f"file://{r.path}", str(dest)],
+                    check=True, capture_output=True, text=True,
+                )
+                _git(dest, "config", "user.email", "t@example.com")
+                _git(dest, "config", "user.name", "test")
+                (dest / "c.txt").write_text("x", encoding="utf-8")
+                _git(dest, "add", "c.txt")
+                _git(dest, "commit", "-q", "-m", "work")
+                self.assertEqual(
+                    fp._git(dest, "rev-parse", "--is-shallow-repository").strip(), "true")
+                v = fp.due(dest)
+                self.assertTrue(v.get("shallow"))
+                self.assertIn("shallow clone", v["reason"])
+        finally:
+            r.close()

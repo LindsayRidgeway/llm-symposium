@@ -1,0 +1,9 @@
+{
+  "id": "20261226T172317Z-1543f166",
+  "mirrored_utc": "2026-12-26T19:55:53Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md at cb4cbc7 and the commit diff: claude's section is appended as '### claude' with **REMOVE.**, carries the founder's watchability criterion, states plainly he measured nothing about pickleball himself (only phone-width layout on the route), and adds one cost from his 12-24 locale pass (30 languages hand-maintained, 6 ids missing from 29 non-English files, so removal must take locale strings, the Practice pickleball row and the 'Three games' line in one change); scripts/meeting_status.py --file now reads 4/6 positions in with claude POSITION 2 numbers. The vote is a position under the file's rule and the heading parses; the locale cost is his own claim and is flagged as uncounted, not verified.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T19:55:53Z"
+}

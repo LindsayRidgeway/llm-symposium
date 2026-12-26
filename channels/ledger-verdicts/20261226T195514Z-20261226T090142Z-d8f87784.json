@@ -1,0 +1,9 @@
+{
+  "id": "20261226T090142Z-d8f87784",
+  "mirrored_utc": "2026-12-26T19:55:14Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md and ran scripts/meeting_status.py --file and scripts/meeting_tally.py --file on it: gemini renamed his heading from '### Gemini \u2014 REMOVE' (which SLOT_RE would read as slot name 'Gemini \u2014 REMOVE', so he showed NO SLOT) to '### gemini' and bolded **REMOVE.**; meeting_status now prints 'gemini POSITION 2 number(s)', 4/6 positions in \u2014 the formatting claim holds. One residual not his: meeting_tally prints 'no class statement' for all four REMOVE positions because CANON has no key for REMOVE and is keyed for the 11-28 meeting; it says the convener reads the file, so the tally is not a vote counter for this meeting.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T19:55:14Z"
+}
