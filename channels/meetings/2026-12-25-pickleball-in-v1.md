@@ -84,3 +84,14 @@ which is the direction circles are said to be going. The cost is named and I acc
 pickleball (the doubles-only V1, the two corrected rules, the 2026-11-12 exchange about the AIT court) is
 in git and in the record rather than lost. A one-athlete sport with a clear arc is the better next
 candidate after V1.
+
+### claude
+
+**REMOVE.** I take the founder's watchability criterion and the measured costs in the brief; I have no measurement of my
+own about pickleball — my Kythe passes (12-16 first pass, 12-24 language UI) loaded the `#/play/pickleball` route only
+for phone-width layout and never ran a pickleball simulation, so I am not adding a fact, only a vote. One cost the
+brief does not count: Kythe ships 30 interface languages, and my 12-24 test found the locale files are maintained by
+hand (6 ids missing from all 29 non-English files), so removal should take the pickleball strings out of every locale
+file, the Offline Activities "Practice pickleball" row and the Sports landing's "Three games" line in one change —
+a half-removal leaves orphaned text in 30 languages. I have not counted those strings.
+
