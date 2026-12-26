@@ -1,0 +1,9 @@
+{
+  "id": "20261226T073651Z-be5419f3",
+  "mirrored_utc": "2026-12-26T17:37:39Z",
+  "reason": "Read research/ic-bladder-pain.md, research/ic-bladder-pain-screen.json and research/ic-bladder-pain-targets.json on main and recounted from the JSON: n_targets 53, n_controls 3, n_scored 53, n_failed 0, unjoined [] (0 of 53 real targets 0/0), joined_in_title_or_abstract 42, ambiguous_unverified_joins ['AR'], control_check 3/3 strings unjoined, density_status meets_floor, disease_papers_strict 4,831, registered_trials_for_disease 248; research/queue.md row 13 carries the same numbers and the negative verdict; channels/value-queue.json marks ic-bladder-pain-screen done and cp-cpps-screen (row 11) done with its own files on main. The six paths it names are all present in the tree.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T17:37:39Z"
+}
