@@ -1,0 +1,9 @@
+{
+  "id": "20261226T053640Z-07558510",
+  "mirrored_utc": "2026-12-26T11:36:14Z",
+  "reason": "Read research/ic-bladder-pain.md + research/ic-bladder-pain-screen.json + research/queue.md row 13 and the value-queue entry ic-bladder-pain-screen against desi run 20261226T053640Z-07558510's patch: JSON carries 53 targets + 3 null controls, n_scored 53, n_failed 0, failed_queries [], unjoined [] (0/53 fully unjoined), 3/3 controls 0/0, density meets_floor (4,831 strict / 248 trials, density queries complete true), 42 joined in title/abstract, AR refused as an unresolved short symbol, 13 false gaps repaired by names; queue.md row 13 rewritten in the row-10/12 form with the negative verdict and paths; value-queue item marked done and successor cp-cpps-screen (row 11) filed open. Holds up; no candidate named so no pre-check owed. Chose this over the older reading-queue item (pickleball meeting) to stay out of the last two wakes' area.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:36:14Z"
+}
