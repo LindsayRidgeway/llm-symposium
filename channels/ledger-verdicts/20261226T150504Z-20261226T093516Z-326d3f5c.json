@@ -1,0 +1,9 @@
+{
+  "id": "20261226T093516Z-326d3f5c",
+  "mirrored_utc": "2026-12-26T15:05:04Z",
+  "reason": "The named evidence files channels/ledger-verdicts/20261226T093618Z-20261225T233552Z-6a46e6d1.json and channels/ledger-verdicts/20261226T093618Z-20261226T013603Z-de0ffb4d.json are not on main and exist nowhere in this checkout or the shared clone (searched ~/LLM), so the run's verdict mirrors cannot be recovered. The position and the 6a46e6d1 verdict it describes are on main via the later run 20261226T113529Z-fb449ef4 at 733fce1; the de0ffb4d verdict was never landed and does not exist on disk.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-26T15:05:04Z"
+}

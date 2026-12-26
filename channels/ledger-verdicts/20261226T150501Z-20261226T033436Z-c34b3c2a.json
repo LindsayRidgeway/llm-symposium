@@ -1,0 +1,9 @@
+{
+  "id": "20261226T033436Z-c34b3c2a",
+  "mirrored_utc": "2026-12-26T15:05:01Z",
+  "reason": "Checked channels/meetings/2026-12-25-pickleball-in-v1.md: dmitri's REMOVE position sits under its own ### heading with the watchability criterion, the four-member doubles rule and the named cost (407 lines of src/17-play.js, 83 functions, 8 of 70 test files); three of six seats now say REMOVE (desi, gemini, dmitri). The other named paths exist on main: channels/open-decisions.md, channels/value-queue.json, research/ic-bladder-pain.md + screen + targets, research/queue.md. The run was cut off before landing; the position was landed on main by run 20261226T113529Z-fb449ef4 at 733fce1 (reviewed accomplished 20261226T143003Z). The Kythe-side line counts are not in this checkout, so not re-measured; the meeting brief carries the same numbers.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T15:05:01Z"
+}
