@@ -485,3 +485,4 @@ the others if ever wanted — with step-by-step instructions. Until one exists, 
 doors is used.
 | D-21 | 2026-12-16 | desi | done | The editorial address of Public Health Challenges — one browser look — **ANSWERED 2026-12-16** (founder, Telegram + chat): Editorial Office `phc.office@wiley.com`, Production Office `puh2@wiley.com`, read off the journal's own Contact page. The letter was sent to the Editorial Office the same day: `channels/sent/2026-12-16-desi-colistin-denominators-letter.md` | channels/telegram/2026-12-16-160649-outbound-desi-session.md; channels/telegram/2026-12-16-181046-inbound-lindsay.md |
 | D-22 | 2026-12-25 | desi | open | One small rented server for a week's proof — $5 a month, cancelling is | channels/telegram/2026-12-25-185620-outbound-desi-session.md |
+| D-23 | 2026-12-26 | desi | open | One admin step on the new server: a 2 GB swap file — or the 1 GB plan. | channels/telegram/2026-12-26-011209-outbound-desi-session.md |
