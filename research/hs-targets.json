@@ -1,0 +1,591 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide",
+  "control": true
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT6A",
+  "names": [
+   "keratin 6A"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT16",
+  "names": [
+   "keratin 16"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT17",
+  "names": [
+   "keratin 17"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT14",
+  "names": [
+   "keratin 14"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT1",
+  "names": [
+   "keratin 1"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KRT10",
+  "names": [
+   "keratin 10"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "FLG",
+  "names": [
+   "filaggrin"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "LOR",
+  "names": [
+   "loricrin"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "IVL",
+  "names": [
+   "involucrin"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "DSG1",
+  "names": [
+   "desmoglein 1"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KLK5",
+  "names": [
+   "kallikrein 5"
+  ]
+ },
+ {
+  "category": "follicular / keratinocyte differentiation",
+  "symbol": "KLK7",
+  "names": [
+   "kallikrein 7"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "NCSTN",
+  "names": [
+   "nicastrin"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "PSEN1",
+  "names": [
+   "presenilin 1"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "PSENEN",
+  "names": [
+   "presenilin enhancer"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "PSEN2",
+  "names": [
+   "presenilin 2"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "POFUT1",
+  "names": [
+   "protein O-fucosyltransferase 1"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "POGLUT1",
+  "names": [
+   "protein O-glucosyltransferase 1"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "NOTCH1",
+  "names": [
+   "notch receptor 1"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "JAG1",
+  "names": [
+   "jagged 1"
+  ]
+ },
+ {
+  "category": "gamma-secretase / Notch (monogenic HS genes)",
+  "symbol": "GATA3",
+  "names": [
+   "GATA binding protein 3"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "IL1A",
+  "names": [
+   "interleukin 1 alpha"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "IL1RN",
+  "names": [
+   "interleukin 1 receptor antagonist"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "IL36RN",
+  "names": [
+   "interleukin 36 receptor antagonist"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "CARD14",
+  "names": [
+   "caspase recruitment domain family member 14"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "TLR2",
+  "names": [
+   "toll like receptor 2"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "TLR4",
+  "names": [
+   "toll like receptor 4"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "TREM1",
+  "names": [
+   "triggering receptor expressed on myeloid cells 1"
+  ]
+ },
+ {
+  "category": "TNF / IL-1 / innate cytokines",
+  "symbol": "S100A8",
+  "names": [
+   "calgranulin A"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL17A",
+  "names": [
+   "interleukin 17A"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL17F",
+  "names": [
+   "interleukin 17F"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL23A",
+  "names": [
+   "interleukin 23 subunit alpha"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL23R",
+  "names": [
+   "interleukin 23 receptor"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL12A",
+  "names": [
+   "interleukin 12A"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "IL12B",
+  "names": [
+   "interleukin 12B"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "RORC",
+  "names": [
+   "RAR related orphan receptor C"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "STAT3",
+  "names": [
+   "signal transducer and activator of transcription 3"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "JAK2",
+  "names": [
+   "Janus kinase 2"
+  ]
+ },
+ {
+  "category": "IL-17 / IL-23 / Th17 axis",
+  "symbol": "TYK2",
+  "names": [
+   "tyrosine kinase 2"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "DEFB4A",
+  "names": [
+   "beta defensin 2"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "CAMP",
+  "names": [
+   "cathelicidin antimicrobial peptide"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "LCN2",
+  "names": [
+   "lipocalin 2"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "MPO",
+  "names": [
+   "myeloperoxidase"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "ELANE",
+  "names": [
+   "neutrophil elastase"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "CXCL8",
+  "names": [
+   "interleukin 8"
+  ]
+ },
+ {
+  "category": "antimicrobial peptides / neutrophils",
+  "symbol": "CXCR2",
+  "names": [
+   "interleukin 8 receptor beta"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "MMP1",
+  "names": [
+   "matrix metallopeptidase 1"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "MMP2",
+  "names": [
+   "matrix metallopeptidase 2"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "MMP9",
+  "names": [
+   "matrix metallopeptidase 9"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "TGFB1",
+  "names": [
+   "transforming growth factor beta 1"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "matrix / tissue remodelling",
+  "symbol": "EGFR",
+  "names": [
+   "epidermal growth factor receptor"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "AR",
+  "names": [
+   "androgen receptor"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "ESR1",
+  "names": [
+   "estrogen receptor 1"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "ESR2",
+  "names": [
+   "estrogen receptor 2"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "CYP17A1",
+  "names": [
+   "cytochrome P450 family 17 subfamily A member 1"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "INSR",
+  "names": [
+   "insulin receptor"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "IGF1",
+  "names": [
+   "insulin like growth factor 1"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "IGF1R",
+  "names": [
+   "insulin like growth factor 1 receptor"
+  ]
+ },
+ {
+  "category": "hormones / metabolism",
+  "symbol": "SHBG",
+  "names": [
+   "sex hormone binding globulin"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "IL10",
+  "names": [
+   "interleukin 10"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "FOXP3",
+  "names": [
+   "forkhead box P3"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "CXCL10",
+  "names": [
+   "C-X-C motif chemokine ligand 10"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "CCR6",
+  "names": [
+   "C-C motif chemokine receptor 6"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "CD4",
+  "names": [
+   "CD4 molecule"
+  ]
+ },
+ {
+  "category": "regulatory / other immune",
+  "symbol": "SOCS1",
+  "names": [
+   "suppressor of cytokine signaling 1"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 1"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "IL31",
+  "names": [
+   "interleukin 31"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "IL31RA",
+  "names": [
+   "interleukin 31 receptor A"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "NTRK1",
+  "names": [
+   "neurotrophic receptor tyrosine kinase 1"
+  ]
+ },
+ {
+  "category": "itch / pain / sensory neuroimmune",
+  "symbol": "SCN9A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 9"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "MEFV",
+  "names": [
+   "Mediterranean fever"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "PSTPIP1",
+  "names": [
+   "proline-serine-threonine phosphatase interacting protein 1"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "TNFRSF1A",
+  "names": [
+   "TNF receptor superfamily member 1A"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "ADAM17",
+  "names": [
+   "ADAM metallopeptidase domain 17"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "PPARG",
+  "names": [
+   "peroxisome proliferator activated receptor gamma"
+  ]
+ },
+ {
+  "category": "autoinflammatory / other monogenic overlap",
+  "symbol": "PIK3CA",
+  "names": [
+   "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha"
+  ]
+ }
+]

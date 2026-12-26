@@ -1,0 +1,5743 @@
+{
+ "disease": "hidradenitis suppurativa",
+ "disease_resolved": "hidradenitis suppurativa",
+ "efo_id": "MONDO_0006559",
+ "disease_papers_any_field": 11404,
+ "disease_papers_strict": 6744,
+ "registered_trials_for_disease": 298,
+ "disease_forms_searched": [
+  "hidradenitis suppurativa",
+  "acne inversa"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 82,
+ "n_controls": 3,
+ "n_scored": 82,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [],
+ "no_title_abstract_join": [
+  "KRT10",
+  "GATA3",
+  "TREM1",
+  "IL12A",
+  "IL12B",
+  "ESR1",
+  "CYP17A1",
+  "INSR",
+  "CCR6",
+  "TRPV1",
+  "IL31",
+  "IL31RA",
+  "NTRK1",
+  "SCN9A",
+  "TNFRSF1A",
+  "ADAM17",
+  "PIK3CA"
+ ],
+ "no_strict_join_but_discussed": [
+  "KRT10",
+  "GATA3",
+  "TREM1",
+  "IL12A",
+  "IL12B",
+  "ESR1",
+  "CYP17A1",
+  "INSR",
+  "CCR6",
+  "TRPV1",
+  "IL31",
+  "IL31RA",
+  "NTRK1",
+  "SCN9A",
+  "TNFRSF1A",
+  "ADAM17",
+  "PIK3CA"
+ ],
+ "joined_in_title_or_abstract": [
+  "KRT6A",
+  "KRT16",
+  "KRT17",
+  "KRT14",
+  "KRT1",
+  "FLG",
+  "LOR",
+  "DSG1",
+  "KLK5",
+  "KLK7",
+  "NCSTN",
+  "PSEN1",
+  "PSENEN",
+  "PSEN2",
+  "POFUT1",
+  "POGLUT1",
+  "NOTCH1",
+  "JAG1",
+  "TNF",
+  "IL1A",
+  "IL1B",
+  "IL1RN",
+  "IL6",
+  "IL36RN",
+  "NLRP3",
+  "CARD14",
+  "TLR2",
+  "TLR4",
+  "S100A8",
+  "IL17A",
+  "IL17F",
+  "IL23A",
+  "IL23R",
+  "RORC",
+  "STAT3",
+  "JAK2",
+  "TYK2",
+  "DEFB4A",
+  "CAMP",
+  "LCN2",
+  "MPO",
+  "ELANE",
+  "CXCL8",
+  "CXCR2",
+  "MMP1",
+  "MMP2",
+  "MMP9",
+  "TGFB1",
+  "VEGFA",
+  "EGFR",
+  "AR",
+  "ESR2",
+  "IGF1",
+  "IGF1R",
+  "SHBG",
+  "IL10",
+  "FOXP3",
+  "CXCL10",
+  "SOCS1",
+  "NGF",
+  "MEFV",
+  "PSTPIP1",
+  "PPARG"
+ ],
+ "ambiguous_unverified_joins": [
+  "IVL",
+  "CD4"
+ ],
+ "false_gaps_repaired_by_names": [
+  "IL1RN",
+  "ELANE",
+  "PPARG"
+ ],
+ "ambiguous_joins_to_read": [
+  "FLG",
+  "LOR",
+  "IVL",
+  "TNF",
+  "IL6",
+  "MPO",
+  "AR",
+  "CD4",
+  "NGF"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "hidradenitis suppurativa",
+   "any_field": 11404,
+   "strict": 6744
+  },
+  {
+   "disease_form": "acne inversa",
+   "any_field": 1322,
+   "strict": 382
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 334.7,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT6A",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 39,
+   "matched_name": "KRT6A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT6A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT6A",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 6A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 6A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31838778",
+     "title": "Alterations in innate immunity and epithelial cell differentiation are the molecular pillars of hidradenitis suppurativa.",
+     "year": "2020"
+    },
+    {
+     "pmid": "37766547",
+     "title": "Pachyonychia Congenita: Clinical Features and Future Treatments.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT16",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 54,
+   "matched_name": "KRT16",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT16",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT16",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 16",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 16",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41950305",
+     "title": "Keratin 16 inhibits type I interferon responses in differentiating keratinocytes of stressed and diseased skin.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39046322",
+     "title": "Comparative transcriptome analysis of acne vulgaris, rosacea, and hidradenitis suppurativa supports high-dose dietary zinc as a therapeutic agent.",
+     "year": "2024"
+    },
+    {
+     "pmid": "36291580",
+     "title": "Transcriptome Meta-Analysis Confirms the Hidradenitis Suppurativa Pathogenic Triad: Upregulated Inflammation, Altered Epithelial Organization, and Dysregulated Metabolic Signaling.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.008410610881916355,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT17",
+   "is_control": false,
+   "any_field": 42,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 42,
+   "matched_name": "KRT17",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT17",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 5,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT17",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 17",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 17",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42518883",
+     "title": "Epidemiological Features and Pathogenic Mechanisms of Steatocystoma Multiplex: A Systematic Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "35606927",
+     "title": "Coexistence of pachyonychia congenita and hidradenitis suppurativa: more than a coincidence.",
+     "year": "2022"
+    },
+    {
+     "pmid": "37766547",
+     "title": "Pachyonychia Congenita: Clinical Features and Future Treatments.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.022331452075040125,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT14",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 36,
+   "matched_name": "KRT14",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT14",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT14",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 14",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 14",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40709850",
+     "title": "Hidradenitis Suppurativa with Dowling-Degos Disease Associated with KRT14 Mutation in an Indian Family.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.008561933300195591,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT1",
+   "is_control": false,
+   "any_field": 52,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 52,
+   "matched_name": "KRT1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT1",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36672635",
+     "title": "New Data on the Features of Skin Barrier in Hidradenitis Suppurativa.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KRT10",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 36,
+   "matched_name": "KRT10",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KRT10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "KRT10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratin 10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0042501683288740716,
+   "verdict": "discussed (36 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "FLG",
+   "is_control": false,
+   "any_field": 219,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 82,
+   "matched_name": "filaggrin",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "filaggrin",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 2,
+    "any_field": 219,
+    "query": "(TITLE:\"filaggrin\" OR ABSTRACT:\"filaggrin\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "40552424",
+      "title": "Comparison of the microenvironments between pilonidal sinus disease and hidradenitis suppurativa.",
+      "year": "2025"
+     },
+     {
+      "pmid": "33548397",
+      "title": "Epithelialized tunnels are a source of inflammation in hidradenitis suppurativa.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FLG",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 82,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLG",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "filaggrin",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 219,
+     "failed_scopes": []
+    },
+    {
+     "name": "filaggrin",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40552424",
+     "title": "Comparison of the microenvironments between pilonidal sinus disease and hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33548397",
+     "title": "Epithelialized tunnels are a source of inflammation in hidradenitis suppurativa.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "LOR",
+   "is_control": false,
+   "any_field": 77,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 77,
+   "matched_name": "LOR",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "loricrin",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 1,
+    "any_field": 80,
+    "query": "(TITLE:\"loricrin\" OR ABSTRACT:\"loricrin\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "33548397",
+      "title": "Epithelialized tunnels are a source of inflammation in hidradenitis suppurativa.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOR",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOR",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "loricrin",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "loricrin",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39611771",
+     "title": "Long-term efficacy and safety of secukinumab in patients with moderate-to-severe hidradenitis suppurativa: week 104 results from the SUNSHINE and SUNRISE extension trial.",
+     "year": "2025"
+    },
+    {
+     "pmid": "36294953",
+     "title": "Switching from Adalimumab Originator to Biosimilar in Patients with Hidradenitis Suppurativa Results in Losses of Response-Data from the German HS Registry HSBest.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.04688490036530127,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "IVL",
+   "is_control": false,
+   "any_field": 43,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 43,
+   "matched_name": "IVL",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IVL",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "IVL",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "involucrin",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "involucrin",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33200913",
+     "title": "The deregulation of NOTCH pathway, inflammatory cytokines, and keratinization genes in two Dowling-Degos disease patients with hidradenitis suppurativa.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "DSG1",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 39,
+   "matched_name": "DSG1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DSG1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "DSG1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "desmoglein 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "desmoglein 1",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43179549",
+     "title": "Trio-Based Whole-Exome Sequencing Identifies Convergent Epithelial Junction-Related Pathways in Syndromic Hidradenitis Suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42709635",
+     "title": "Trio-Based Whole-Exome Sequencing Identifies Convergent Epithelial Junction-Related Pathways in Syndromic Hidradenitis Suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36672635",
+     "title": "New Data on the Features of Skin Barrier in Hidradenitis Suppurativa.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KLK5",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 23,
+   "matched_name": "KLK5",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLK5",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLK5",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "kallikrein 5",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "kallikrein 5",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36672635",
+     "title": "New Data on the Features of Skin Barrier in Hidradenitis Suppurativa.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "follicular / keratinocyte differentiation",
+   "symbol": "KLK7",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 14,
+   "matched_name": "KLK7",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLK7",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLK7",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "kallikrein 7",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "kallikrein 7",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40552424",
+     "title": "Comparison of the microenvironments between pilonidal sinus disease and hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "36672635",
+     "title": "New Data on the Features of Skin Barrier in Hidradenitis Suppurativa.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "NCSTN",
+   "is_control": false,
+   "any_field": 279,
+   "strict": 56,
+   "symbol_only_strict": 56,
+   "symbol_only_any_field": 279,
+   "matched_name": "NCSTN",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NCSTN",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 56,
+     "any_field": 279,
+     "failed_scopes": []
+    },
+    {
+     "name": "NCSTN",
+     "disease_form": "acne inversa",
+     "strict": 35,
+     "any_field": 167,
+     "failed_scopes": []
+    },
+    {
+     "name": "nicastrin",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 24,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "nicastrin",
+     "disease_form": "acne inversa",
+     "strict": 19,
+     "any_field": 132,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42970123",
+     "title": "Xianfang Huoming Decoction ameliorates hidradenitis suppurativa-like pathology by restoring NCSTN/Notch signaling homeostasis in Ncstn&lt;sup&gt;\u0394KC&lt;/sup&gt; mice and NCSTN-knockdown HaCaT cells.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42731694",
+     "title": "Lesional hair lipidomic signatures reveal ARA-LTB4 pathway activation and NETs formation in hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39878956",
+     "title": "Serum Immunoglobulin G Levels and Nicastrin Variation in Hidradenitis Suppurativa.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.3891247893170867,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "PSEN1",
+   "is_control": false,
+   "any_field": 120,
+   "strict": 16,
+   "symbol_only_strict": 14,
+   "symbol_only_any_field": 159,
+   "matched_name": "PSEN1",
+   "matched_disease_form": "acne inversa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PSEN1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 14,
+     "any_field": 159,
+     "failed_scopes": []
+    },
+    {
+     "name": "PSEN1",
+     "disease_form": "acne inversa",
+     "strict": 16,
+     "any_field": 120,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin 1",
+     "disease_form": "acne inversa",
+     "strict": 7,
+     "any_field": 85,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42540167",
+     "title": "&lt;i&gt;In-silico&lt;/i&gt; characterization of &lt;i&gt;PSEN1&lt;/i&gt; missense variants associated with acne inversa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43122274",
+     "title": "Divergent consequences of &lt;i&gt;PSEN1&lt;/i&gt; knockout and &lt;i&gt;PSEN2&lt;/i&gt; knockout in stem cell-derived models of the brain.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1215344",
+     "title": "Divergent consequences of PSEN1 knockout and PSEN2 knockout in stem cell derived models of the brain",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.5192668186446152,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "PSENEN",
+   "is_control": false,
+   "any_field": 195,
+   "strict": 28,
+   "symbol_only_strict": 28,
+   "symbol_only_any_field": 195,
+   "matched_name": "PSENEN",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PSENEN",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 28,
+     "any_field": 195,
+     "failed_scopes": []
+    },
+    {
+     "name": "PSENEN",
+     "disease_form": "acne inversa",
+     "strict": 18,
+     "any_field": 106,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin enhancer",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin enhancer",
+     "disease_form": "acne inversa",
+     "strict": 4,
+     "any_field": 64,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40486197",
+     "title": "&lt;i&gt;PSENEN&lt;/i&gt; mutation in a Chinese family manifesting as concurrent hidradenitis suppurativa and Dowling-Degos disease: a case report of four generations.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42908093",
+     "title": "Severe familial hidradenitis suppurativa with PSENEN gene mutation.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39732613",
+     "title": "Upregulation of TLR2 in keratinocytes activates the MAPK pathway and plays a role in the pathogenesis of hidradenitis suppurativa.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.5770227720037984,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "PSEN2",
+   "is_control": false,
+   "any_field": 51,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 51,
+   "matched_name": "PSEN2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PSEN2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "PSEN2",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "presenilin 2",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32508815",
+     "title": "Hidradenitis Suppurativa as a Potential Subtype of Autoinflammatory Keratinization Disease.",
+     "year": "2020"
+    },
+    {
+     "pmid": "33171462",
+     "title": "Hidradenitis Suppurativa: Proposal of Classification in Two Endotypes with Two-Step Cluster Analysis.",
+     "year": "2021"
+    },
+    {
+     "pmid": "33559291",
+     "title": "Investigation of gamma secretase gene complex mutations in German population with Hidradenitis suppurativa designate a complex polygenic heritage.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0031697632203457927,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "POFUT1",
+   "is_control": false,
+   "any_field": 50,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 50,
+   "matched_name": "POFUT1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POFUT1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "POFUT1",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein O-fucosyltransferase 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein O-fucosyltransferase 1",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40674458",
+     "title": "Beneath the surface: delineating the subtypes of Dowling-Degos disease.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33488918",
+     "title": "Hidradenitis Suppurativa Associated with Galli-Galli Disease: Extending the Link with Dowling-Degos Disease.",
+     "year": "2020"
+    },
+    {
+     "pmid": "33368260",
+     "title": "Dowling-Degos disease: a review.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.005430770642450201,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "POGLUT1",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 40,
+   "matched_name": "POGLUT1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POGLUT1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "POGLUT1",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein O-glucosyltransferase 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein O-glucosyltransferase 1",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40674458",
+     "title": "Beneath the surface: delineating the subtypes of Dowling-Degos disease.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33488918",
+     "title": "Hidradenitis Suppurativa Associated with Galli-Galli Disease: Extending the Link with Dowling-Degos Disease.",
+     "year": "2020"
+    },
+    {
+     "pmid": "30544224",
+     "title": "Analysis of hidradenitis suppurativa-linked mutations in four genes and the effects of PSEN1-P242LfsX11 on cytokine and chemokine expression in macrophages.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.005572032275796352,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "NOTCH1",
+   "is_control": false,
+   "any_field": 263,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 263,
+   "matched_name": "NOTCH1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOTCH1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 263,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOTCH1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 118,
+     "failed_scopes": []
+    },
+    {
+     "name": "notch receptor 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "notch receptor 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39719647",
+     "title": "Expression of nicastrin, NICD1, and Hes1 in NCSTN knockout mice: implications for hidradenitis suppurativa, Alzheimer's, and liver cancer.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38060347",
+     "title": "Detection of native, activated Notch receptors in normal human apocrine-bearing skin and in hidradenitis suppurativa.",
+     "year": "2024"
+    },
+    {
+     "pmid": "41132030",
+     "title": "Genetic landscape of non-UV-induced cutaneous squamous cell carcinomas.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.008456808363751943,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "JAG1",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 22,
+   "matched_name": "JAG1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "JAG1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "JAG1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "jagged 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "jagged 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39265876",
+     "title": "Neutrophil extracellular traps activate Notch-\u03b3-secretase\u00a0signaling\u00a0in\u00a0hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39304389",
+     "title": "Dysbiosis-activated IL-17-producing T cells promote skin immunopathological progression in mice deficient of the Notch ligand Jag1 in keratinocytes.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gamma-secretase / Notch (monogenic HS genes)",
+   "symbol": "GATA3",
+   "is_control": false,
+   "any_field": 69,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 69,
+   "matched_name": "GATA3",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GATA3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "GATA3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "GATA binding protein 3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "GATA binding protein 3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (69 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 2914,
+   "strict": 364,
+   "symbol_only_strict": 364,
+   "symbol_only_any_field": 2914,
+   "matched_name": "TNF",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 216,
+    "any_field": 2119,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "42734171",
+      "title": "When anti-tumor necrosis factor-\u03b1 backfires: paradoxical psoriasis and psoriatic arthritis in a patient with hidradenitis suppurativa.",
+      "year": "2026"
+     },
+     {
+      "pmid": "43084001",
+      "title": "Cardiometabolic Disease in Hidradenitis Suppurativa.",
+      "year": "2026"
+     },
+     {
+      "pmid": "43209034",
+      "title": "Effectiveness of Upadacitinib for Paradoxical Psoriasis in Hidradenitis Suppurativa: A Multicenter Ambispective Study.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 364,
+     "any_field": 2914,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "acne inversa",
+     "strict": 26,
+     "any_field": 420,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 216,
+     "any_field": 2119,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "acne inversa",
+     "strict": 9,
+     "any_field": 273,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43084001",
+     "title": "Cardiometabolic Disease in Hidradenitis Suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42828451",
+     "title": "Upcoming novel treatments for hidradenitis suppurativa: An overview of the pipeline.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43209034",
+     "title": "Effectiveness of Upadacitinib for Paradoxical Psoriasis in Hidradenitis Suppurativa: A Multicenter Ambispective Study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.6123473055164786,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "IL1A",
+   "is_control": false,
+   "any_field": 234,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 234,
+   "matched_name": "IL1A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 234,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 alpha",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 alpha",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41766817",
+     "title": "Transcriptomic profiling reveals distinct molecular signatures among lesion types in hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42338433",
+     "title": "Activation of MyD88/IRAK1 axis and downstream proinflammatory signaling in healthy adult and neonatal African American skin.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37271319",
+     "title": "Single-cell transcriptomics suggest distinct upstream drivers of IL-17A/F in hidradenitis versus psoriasis.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.30670381652057793,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 182,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 182,
+   "matched_name": "IL1B",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 8,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 75,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41766817",
+     "title": "Transcriptomic profiling reveals distinct molecular signatures among lesion types in hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42666328",
+     "title": "Type 17 T-cell subset divergence in hidradenitis suppurativa versus psoriasis: a comparative single-cell transcriptomic analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR908028",
+     "title": "Cellular indexing of transcriptomes and epitopes (CITE-Seq) in hidradenitis suppurativa identifies dysregulated cell types in peripheral blood and facilitates diagnosis via machine learning",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.294945899803572,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "IL1RN",
+   "is_control": false,
+   "any_field": 127,
+   "strict": 6,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 696,
+   "matched_name": "interleukin 1 receptor antagonist",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1RN",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 696,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1RN",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 119,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 receptor antagonist",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 127,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 receptor antagonist",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27272089",
+     "title": "Failure of Anakinra in a Case of Severe Hidradenitis Suppurativa.",
+     "year": "2016"
+    },
+    {
+     "pmid": "29892670",
+     "title": "Drug-induced sarcoidosis in a patient treated with an interleukin-1 receptor antagonist for hidradenitis suppurativa.",
+     "year": "2018"
+    },
+    {
+     "pmid": "32279586",
+     "title": "Off-Label studies on anakinra in dermatology: a review.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.04432966631443954,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 363,
+   "strict": 12,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 1459,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 12,
+    "any_field": 363,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "42458737",
+      "title": "Treatment Outcomes in Older Adults With Hidradenitis Suppurativa: A Multimodal Approach.",
+      "year": "2026"
+     },
+     {
+      "pmid": "37404192",
+      "title": "Serum levels of serum amyloid A, interleukin-6 and C-reactive protein correlate with severity of hidradenitis suppurativa.",
+      "year": "2023"
+     },
+     {
+      "pmid": "38353987",
+      "title": "Efficacy and Durability of Intravenous Ertapenem Therapy for Recalcitrant Hidradenitis Suppurativa.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 1459,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 225,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 12,
+     "any_field": 363,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42458737",
+     "title": "Treatment Outcomes in Older Adults With Hidradenitis Suppurativa: A Multimodal Approach.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37404192",
+     "title": "Serum levels of serum amyloid A, interleukin-6 and C-reactive protein correlate with severity of hidradenitis suppurativa.",
+     "year": "2023"
+    },
+    {
+     "pmid": "38353987",
+     "title": "Efficacy and Durability of Intravenous Ertapenem Therapy for Recalcitrant Hidradenitis Suppurativa.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.041384045763355276,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "IL36RN",
+   "is_control": false,
+   "any_field": 92,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 92,
+   "matched_name": "IL36RN",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL36RN",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL36RN",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 36 receptor antagonist",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 274,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 36 receptor antagonist",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34118208",
+     "title": "Autoinflammatory keratinitzation diseases (AIKDs.",
+     "year": "2021"
+    },
+    {
+     "pmid": "34409641",
+     "title": "Clinical background of patients with psoriasiform skin lesions due to tumor necrosis factor antagonist administration at a single center.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.04427168533205003,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 413,
+   "strict": 19,
+   "symbol_only_strict": 19,
+   "symbol_only_any_field": 413,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 19,
+     "any_field": 413,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "acne inversa",
+     "strict": 3,
+     "any_field": 75,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42491044",
+     "title": "Effect of adalimumab treatment on lesions and inflammatory factors in patients with moderate-severe hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1300682",
+     "title": "Targeting Metainflammation in Hidradenitis Suppurativa: The Emerging Role of GLP-1 Receptor Agonists and Metabolic Pharmacotherapies",
+     "year": "2026"
+    },
+    {
+     "pmid": "42941858",
+     "title": "Topographic Expression of IL-1\u03b2 and Inflammasome-Associated Proteins in Lesional, Perilesional, and Distant Hidradenitis Suppurativa Skin.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.04245513158534538,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "CARD14",
+   "is_control": false,
+   "any_field": 93,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 93,
+   "matched_name": "CARD14",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CARD14",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 93,
+     "failed_scopes": []
+    },
+    {
+     "name": "CARD14",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "caspase recruitment domain family member 14",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "caspase recruitment domain family member 14",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43035821",
+     "title": "Autoinflammatory Keratinization Diseases (AiKDs): An\u00a0Updated List of Diseases and Evolving Treatments.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34118208",
+     "title": "Autoinflammatory keratinitzation diseases (AIKDs.",
+     "year": "2021"
+    },
+    {
+     "pmid": "34409641",
+     "title": "Clinical background of patients with psoriasiform skin lesions due to tumor necrosis factor antagonist administration at a single center.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.07702023639415036,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "TLR2",
+   "is_control": false,
+   "any_field": 294,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 294,
+   "matched_name": "TLR2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 5,
+     "any_field": 294,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR2",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 61,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 27,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39732613",
+     "title": "Upregulation of TLR2 in keratinocytes activates the MAPK pathway and plays a role in the pathogenesis of hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39595064",
+     "title": "Exome Profiling Suggests Combined Effect of Myeloperoxidase, Toll-Like Receptors, and Metallopeptidase in Hidradenitis Suppurativa.",
+     "year": "2024"
+    },
+    {
+     "pmid": "35048417",
+     "title": "Mechanism of anti-inflammatory effects of rifampicin in an ex vivo culture system of hidradenitis suppurativa.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.030835187057410538,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 257,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 257,
+   "matched_name": "TLR4",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 257,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 108,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39595064",
+     "title": "Exome Profiling Suggests Combined Effect of Myeloperoxidase, Toll-Like Receptors, and Metallopeptidase in Hidradenitis Suppurativa.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38685821",
+     "title": "Gram-negative anaerobes elicit a robust keratinocytes immune response with potential insights into HS pathogenesis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "23106544",
+     "title": "Impact of Toll-like receptor-4 and tumour necrosis factor gene polymorphisms in patients with hidradenitis suppurativa.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.02240064563672276,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "TREM1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "TREM1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TREM1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "TREM1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "triggering receptor expressed on myeloid cells 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "triggering receptor expressed on myeloid cells 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TNF / IL-1 / innate cytokines",
+   "symbol": "S100A8",
+   "is_control": false,
+   "any_field": 171,
+   "strict": 10,
+   "symbol_only_strict": 10,
+   "symbol_only_any_field": 171,
+   "matched_name": "S100A8",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100A8",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 10,
+     "any_field": 171,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100A8",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "calgranulin A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "calgranulin A",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43112710",
+     "title": "Cross-dataset transcriptomic integration characterizes a recurrent inflammatory program in hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39046322",
+     "title": "Comparative transcriptome analysis of acne vulgaris, rosacea, and hidradenitis suppurativa supports high-dose dietary zinc as a therapeutic agent.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38011564",
+     "title": "Epigenetic switch reshapes epithelial progenitor cell signatures and drives inflammatory pathogenesis in hidradenitis suppurativa.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.025300614665650742,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL17A",
+   "is_control": false,
+   "any_field": 135,
+   "strict": 19,
+   "symbol_only_strict": 10,
+   "symbol_only_any_field": 186,
+   "matched_name": "interleukin 17A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 10,
+     "any_field": 186,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17A",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 19,
+     "any_field": 135,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42822776",
+     "title": "Sonelokimab, a novel interleukin 17A-inhibiting and interleukin 17F-inhibiting nanobody for the treatment of moderate-to-severe hidradenitis suppurativa: A global, randomized, double-blind, placebo-controlled phase 2 clinical trial (MIRA).",
+     "year": "2026"
+    },
+    {
+     "pmid": "42663860",
+     "title": "Real-World Effectiveness and Safety of Bimekizumab for Moderate-to-Severe Hidradenitis Suppurativa: A Multicenter Retrospective Study from the Italian Landscape HS (IL-HS).",
+     "year": "2026"
+    },
+    {
+     "pmid": "42741725",
+     "title": "Efficacy of Secukinumab in Chinese Patients with Moderate-to-Severe Hidradenitis Suppurativa: A 16-Week, Single-Center, Prospective, Real-World Study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.4301827552019443,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL17F",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 5,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 265,
+   "matched_name": "interleukin 17F",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17F",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 265,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17F",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17F",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 5,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17F",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42663860",
+     "title": "Real-World Effectiveness and Safety of Bimekizumab for Moderate-to-Severe Hidradenitis Suppurativa: A Multicenter Retrospective Study from the Italian Landscape HS (IL-HS).",
+     "year": "2026"
+    },
+    {
+     "pmid": "43077550",
+     "title": "Bimekizumab",
+     "year": "2012"
+    },
+    {
+     "pmid": "42822776",
+     "title": "Sonelokimab, a novel interleukin 17A-inhibiting and interleukin 17F-inhibiting nanobody for the treatment of moderate-to-severe hidradenitis suppurativa: A global, randomized, double-blind, placebo-controlled phase 2 clinical trial (MIRA).",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.40544493457157893,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL23A",
+   "is_control": false,
+   "any_field": 89,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 89,
+   "matched_name": "IL23A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL23A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 89,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL23A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 23 subunit alpha",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 23 subunit alpha",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39978584",
+     "title": "The Differential Roles of HSP90 Isoforms in Skin Inflammation: Anti-Inflammatory Potential of TRAP1 Inhibition.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33200913",
+     "title": "The deregulation of NOTCH pathway, inflammatory cytokines, and keratinization genes in two Dowling-Degos disease patients with hidradenitis suppurativa.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.12006313633742964,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL23R",
+   "is_control": false,
+   "any_field": 214,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 214,
+   "matched_name": "IL23R",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL23R",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 214,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL23R",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 23 receptor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 23 receptor",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37271319",
+     "title": "Single-cell transcriptomics suggest distinct upstream drivers of IL-17A/F in hidradenitis versus psoriasis.",
+     "year": "2023"
+    },
+    {
+     "pmid": "34166798",
+     "title": "Contribution of mycobiota to the pathogenesis of spondyloarthritis.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL12A",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "IL12A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL12A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL12A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 12A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 12A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.07391597093694036,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "IL12B",
+   "is_control": false,
+   "any_field": 74,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 74,
+   "matched_name": "IL12B",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL12B",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 74,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL12B",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 12B",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 12B",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.10689070686047542,
+   "verdict": "discussed (74 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "RORC",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 39,
+   "matched_name": "RORC",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RORC",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "RORC",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAR related orphan receptor C",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAR related orphan receptor C",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34724272",
+     "title": "Primary alterations during the development of hidradenitis suppurativa.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "STAT3",
+   "is_control": false,
+   "any_field": 513,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 513,
+   "matched_name": "STAT3",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "STAT3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 513,
+     "failed_scopes": []
+    },
+    {
+     "name": "STAT3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "signal transducer and activator of transcription 3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 89,
+     "failed_scopes": []
+    },
+    {
+     "name": "signal transducer and activator of transcription 3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35921387",
+     "title": "Methylated miRNAs may serve as potential biomarkers and therapeutic targets for hidradenitis suppurativa.",
+     "year": "2022"
+    },
+    {
+     "pmid": "41161491",
+     "title": "Decoding Regnase-1's role in skin inflammation: potential therapeutic implication for dermatological disorders.",
+     "year": "2026"
+    },
+    {
+     "pmid": "32661800",
+     "title": "Transcriptomic analysis of hidradenitis suppurativa skin suggests roles for multiple inflammatory pathways in disease pathogenesis.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.008818585977059966,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "JAK2",
+   "is_control": false,
+   "any_field": 290,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 290,
+   "matched_name": "JAK2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "JAK2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 290,
+     "failed_scopes": []
+    },
+    {
+     "name": "JAK2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "Janus kinase 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "Janus kinase 2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37558928",
+     "title": "Quantitative analysis of JAK/STAT signaling pathway in patients of inflammatory skin disorders.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.3647865516756756,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "IL-17 / IL-23 / Th17 axis",
+   "symbol": "TYK2",
+   "is_control": false,
+   "any_field": 264,
+   "strict": 10,
+   "symbol_only_strict": 10,
+   "symbol_only_any_field": 264,
+   "matched_name": "TYK2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TYK2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 10,
+     "any_field": 264,
+     "failed_scopes": []
+    },
+    {
+     "name": "TYK2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "tyrosine kinase 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 8,
+     "any_field": 124,
+     "failed_scopes": []
+    },
+    {
+     "name": "tyrosine kinase 2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42828451",
+     "title": "Upcoming novel treatments for hidradenitis suppurativa: An overview of the pipeline.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43133076",
+     "title": "New Targets and Systemic Drugs in Hidradenitis Suppurativa: IHS4 Versus HiSCR and Translational Perspectives from Clinical Trials.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42342652",
+     "title": "Emerging synthetic drugs for the management of hidradenitis suppurativa: a comprehensive update.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.3678637503696833,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "DEFB4A",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 27,
+   "matched_name": "beta defensin 2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DEFB4A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "DEFB4A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta defensin 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta defensin 2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23096596",
+     "title": "Tumour necrosis factor-alpha and matrix metalloproteinase-2 are expressed strongly in hidradenitis suppurativa.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.004784005896751974,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "CAMP",
+   "is_control": false,
+   "any_field": 238,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 238,
+   "matched_name": "CAMP",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CAMP",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 238,
+     "failed_scopes": []
+    },
+    {
+     "name": "CAMP",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "cathelicidin antimicrobial peptide",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "cathelicidin antimicrobial peptide",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42198298",
+     "title": "GLP-1 Receptor Agonists in Chronic Inflammatory Skin Diseases: Immunometabolic Mechanisms and Translational Perspectives.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34724272",
+     "title": "Primary alterations during the development of hidradenitis suppurativa.",
+     "year": "2022"
+    },
+    {
+     "pmid": "29222824",
+     "title": "Elevated levels of the antimicrobial peptide LL-37 in hidradenitis suppurativa are associated with a Th1/Th17 immune response.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.02366482814018478,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "LCN2",
+   "is_control": false,
+   "any_field": 69,
+   "strict": 10,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 69,
+   "matched_name": "lipocalin 2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LCN2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "LCN2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "lipocalin 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 10,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "lipocalin 2",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40360033",
+     "title": "The role of lipocalin-2 in the pathophysiology of hidradenitis suppurativa.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33766512",
+     "title": "In-Depth Analysis of the Hidradenitis Suppurativa Serum Proteome Identifies Distinct Inflammatory Subtypes.",
+     "year": "2021"
+    },
+    {
+     "pmid": "34081946",
+     "title": "High inflammation in hidradenitis suppurativa extends to perilesional skin and can be subdivided by lipocalin-2 expression.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.018861875960932452,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "MPO",
+   "is_control": false,
+   "any_field": 133,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 133,
+   "matched_name": "MPO",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "myeloperoxidase",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 5,
+    "any_field": 167,
+    "query": "(TITLE:\"myeloperoxidase\" OR ABSTRACT:\"myeloperoxidase\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "39595064",
+      "title": "Exome Profiling Suggests Combined Effect of Myeloperoxidase, Toll-Like Receptors, and Metallopeptidase in Hidradenitis Suppurativa.",
+      "year": "2024"
+     },
+     {
+      "pmid": "33560194",
+      "title": "A case of myeloperoxidase-antineutrophil cytoplasmic antibody and anticardiolipin antibody-positive pyogenic arthritis, pyoderma gangrenosum, acne and hidradenitis suppurativa (PAPASH) syndrome with colitis.",
+      "year": "2021"
+     },
+     {
+      "pmid": "36691791",
+      "title": "CSL324, a granulocyte colony-stimulating factor receptor antagonist, blocks neutrophil migration markers that are upregulated in hidradenitis suppurativa.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MPO",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 6,
+     "any_field": 133,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 5,
+     "any_field": 167,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41548865",
+     "title": "Multiomics analyses prioritize disease genes and pathways in hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39595064",
+     "title": "Exome Profiling Suggests Combined Effect of Myeloperoxidase, Toll-Like Receptors, and Metallopeptidase in Hidradenitis Suppurativa.",
+     "year": "2024"
+    },
+    {
+     "pmid": "42996497",
+     "title": "Circulating NET-associated parameters across chronic inflammatory skin diseases: a comparative study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.012141108870675437,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "ELANE",
+   "is_control": false,
+   "any_field": 93,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 74,
+   "matched_name": "neutrophil elastase",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ELANE",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 74,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELANE",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "neutrophil elastase",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 93,
+     "failed_scopes": []
+    },
+    {
+     "name": "neutrophil elastase",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36691791",
+     "title": "CSL324, a granulocyte colony-stimulating factor receptor antagonist, blocks neutrophil migration markers that are upregulated in hidradenitis suppurativa.",
+     "year": "2023"
+    },
+    {
+     "pmid": "34081946",
+     "title": "High inflammation in hidradenitis suppurativa extends to perilesional skin and can be subdivided by lipocalin-2 expression.",
+     "year": "2022"
+    },
+    {
+     "pmid": "32602132",
+     "title": "Doppler ultrasound-based noninvasive biomarkers in hidradenitis suppurativa: evaluation of analytical and clinical validity.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 230,
+   "strict": 11,
+   "symbol_only_strict": 11,
+   "symbol_only_any_field": 230,
+   "matched_name": "CXCL8",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 11,
+     "any_field": 230,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42363729",
+     "title": "Proteomic analysis in hidradenitis suppurativa reveals systemic inflammation in all disease stages.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42338586",
+     "title": "Differentiation defects reposition sebaceous glands as inflammatory instigators in the early pathogenesis of hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36172698",
+     "title": "Hidradenitis Suppurativa: Absence of Hyperhidrosis but Presence of a Proinflammatory Signature in Patients' Sweat.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.013087845133211677,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "antimicrobial peptides / neutrophils",
+   "symbol": "CXCR2",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 65,
+   "matched_name": "CXCR2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCR2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCR2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8 receptor beta",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8 receptor beta",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33713763",
+     "title": "High-fat diet induces a predisposition to follicular hyperkeratosis and neutrophilic folliculitis in mice.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "MMP1",
+   "is_control": false,
+   "any_field": 93,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 93,
+   "matched_name": "MMP1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 93,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP1",
+     "disease_form": "acne inversa",
+     "strict": 2,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41931853",
+     "title": "IL-17F mirrors IL-17A in dermal fibroblasts and synergizes with TNF to drive inflammation in Th17 inflammatory skin diseases.",
+     "year": "2026"
+    },
+    {
+     "pmid": "31838778",
+     "title": "Alterations in innate immunity and epithelial cell differentiation are the molecular pillars of hidradenitis suppurativa.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.00302850158699964,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 57,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 57,
+   "matched_name": "MMP2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 57,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39595064",
+     "title": "Exome Profiling Suggests Combined Effect of Myeloperoxidase, Toll-Like Receptors, and Metallopeptidase in Hidradenitis Suppurativa.",
+     "year": "2024"
+    },
+    {
+     "pmid": "39940809",
+     "title": "Impaired Molecular Mechanisms Contributing to Chronic Pain in Patients with Hidradenitis Suppurativa: Exploring Potential Biomarkers and Therapeutic Targets.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.011059266507156718,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 168,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 168,
+   "matched_name": "MMP9",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 168,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36810514",
+     "title": "Characterization of Active MMP9 in Chronic Inflammatory Diseases Using a Novel Anti-MMP9 Antibody.",
+     "year": "2023"
+    },
+    {
+     "pmid": "41246813",
+     "title": "Large-Scale Blood Proteomic Analysis Across Different Inflammatory Skin Conditions Reveals Extensive Immune Dysregulation With Distinct Biomarker Profiles.",
+     "year": "2026"
+    },
+    {
+     "pmid": "31838778",
+     "title": "Alterations in innate immunity and epithelial cell differentiation are the molecular pillars of hidradenitis suppurativa.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.005428306776752304,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 49,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 49,
+   "matched_name": "TGFB1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39940809",
+     "title": "Impaired Molecular Mechanisms Contributing to Chronic Pain in Patients with Hidradenitis Suppurativa: Exploring Potential Biomarkers and Therapeutic Targets.",
+     "year": "2025"
+    },
+    {
+     "pmid": "34724272",
+     "title": "Primary alterations during the development of hidradenitis suppurativa.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.017835603233128113,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 305,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 42,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 305,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34769465",
+     "title": "Angiogenesis in Chronic Inflammatory Skin Disorders.",
+     "year": "2021"
+    },
+    {
+     "pmid": "32181974",
+     "title": "Could vascular endothelial growth factor inhibitors induce hidradenitis suppurativa? Report of three patients with renal cancer treated with sunitinib.",
+     "year": "2020"
+    },
+    {
+     "pmid": "29770194",
+     "title": "Clinical utility of hyperbaric oxygen therapy in genitourinary medicine.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.01481029671006495,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "matrix / tissue remodelling",
+   "symbol": "EGFR",
+   "is_control": false,
+   "any_field": 347,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 347,
+   "matched_name": "EGFR",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EGFR",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 347,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGFR",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 197,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42970123",
+     "title": "Xianfang Huoming Decoction ameliorates hidradenitis suppurativa-like pathology by restoring NCSTN/Notch signaling homeostasis in Ncstn&lt;sup&gt;\u0394KC&lt;/sup&gt; mice and NCSTN-knockdown HaCaT cells.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40140058",
+     "title": "The impact of intravenous immunoglobulin on kidney functions and thromboembolic events in dermatology patients.",
+     "year": "2025"
+    },
+    {
+     "pmid": "34293747",
+     "title": "Metabolic Disorders/Obesity Is a Primary Risk Factor in Hidradenitis Suppurativa: An Immunohistochemical Real-World Approach.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.005358907892928176,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 158,
+   "strict": 4,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 483,
+   "matched_name": "androgen receptor",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 4,
+    "any_field": 158,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "42653799",
+      "title": "Clascoterone in the Treatment of Acne Vulgaris: A Narrative Review.",
+      "year": "2026"
+     },
+     {
+      "pmid": "39867973",
+      "title": "Real-World Experience of Clascoterone Cream 1% in Acne Management: Case Series and Canadian Experience.",
+      "year": "2025"
+     },
+     {
+      "pmid": "34047363",
+      "title": "Novel evidence of androgen receptor immunoreactivity in skin tunnels of hidradenitis suppurativa: assessment of sex and individual variability.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 483,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 158,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "acne inversa",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42653799",
+     "title": "Clascoterone in the Treatment of Acne Vulgaris: A Narrative Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39867973",
+     "title": "Real-World Experience of Clascoterone Cream 1% in Acne Management: Case Series and Canadian Experience.",
+     "year": "2025"
+    },
+    {
+     "pmid": "34047363",
+     "title": "Novel evidence of androgen receptor immunoreactivity in skin tunnels of hidradenitis suppurativa: assessment of sex and individual variability.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.02000864268834677,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 34,
+   "matched_name": "ESR1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.07805793135456257,
+   "verdict": "discussed (34 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 7,
+   "matched_name": "ESR2",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39940809",
+     "title": "Impaired Molecular Mechanisms Contributing to Chronic Pain in Patients with Hidradenitis Suppurativa: Exploring Potential Biomarkers and Therapeutic Targets.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "CYP17A1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "CYP17A1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP17A1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP17A1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 17 subfamily A member 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 17 subfamily A member 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "INSR",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 35,
+   "matched_name": "insulin receptor",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INSR",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "INSR",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (62 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "IGF1",
+   "is_control": false,
+   "any_field": 161,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 50,
+   "matched_name": "insulin like growth factor 1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGF1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "IGF1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin like growth factor 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 161,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin like growth factor 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42779274",
+     "title": "Molecular insights into GLP-1 receptor agonists and emerging metabolic-inflammatory targets in hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42590998",
+     "title": "The Metabolic Revolution in Dermatology: Obesity, Insulin Resistance, and Ultra-Processed Diets as Drivers of Skin Inflammation.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38651848",
+     "title": "The Association Between Hidradenitis Suppurativa and Diet: An Update.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.005882479353731503,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "IGF1R",
+   "is_control": false,
+   "any_field": 64,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 64,
+   "matched_name": "IGF1R",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGF1R",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "IGF1R",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin like growth factor 1 receptor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin like growth factor 1 receptor",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37338327",
+     "title": "Hidradenitis suppurativa presents a methylome dysregulation capable to explain the pro-inflammatory microenvironment: Are\u00a0these DNA methylations potential therapeutic targets?",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormones / metabolism",
+   "symbol": "SHBG",
+   "is_control": false,
+   "any_field": 63,
+   "strict": 4,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 63,
+   "matched_name": "sex hormone binding globulin",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SHBG",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "SHBG",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "sex hormone binding globulin",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "sex hormone binding globulin",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31700973",
+     "title": "Skin disease related to metabolic syndrome in women.",
+     "year": "2019"
+    },
+    {
+     "pmid": "2936421",
+     "title": "Mediation of hidradenitis suppurativa by androgens.",
+     "year": "1986"
+    },
+    {
+     "pmid": "8763424",
+     "title": "Endocrine factors in pre- and postmenopausal women with hidradenitis suppurativa.",
+     "year": "1996"
+    }
+   ],
+   "open_targets_score": 0.008869916512432843,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 540,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 540,
+   "matched_name": "IL10",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 540,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 81,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 112,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42666328",
+     "title": "Type 17 T-cell subset divergence in hidradenitis suppurativa versus psoriasis: a comparative single-cell transcriptomic analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38011564",
+     "title": "Epigenetic switch reshapes epithelial progenitor cell signatures and drives inflammatory pathogenesis in hidradenitis suppurativa.",
+     "year": "2023"
+    },
+    {
+     "pmid": "34724272",
+     "title": "Primary alterations during the development of hidradenitis suppurativa.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.021561810074272054,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "FOXP3",
+   "is_control": false,
+   "any_field": 208,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 208,
+   "matched_name": "FOXP3",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FOXP3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 208,
+     "failed_scopes": []
+    },
+    {
+     "name": "FOXP3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "forkhead box P3",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "forkhead box P3",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42666328",
+     "title": "Type 17 T-cell subset divergence in hidradenitis suppurativa versus psoriasis: a comparative single-cell transcriptomic analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "30657613",
+     "title": "Bacterial biofilm is associated with higher levels of regulatory T cells in unaffected hidradenitis suppurativa skin.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.00997865607648695,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "CXCL10",
+   "is_control": false,
+   "any_field": 221,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 221,
+   "matched_name": "CXCL10",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 3,
+     "any_field": 221,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 10",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 10",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37879397",
+     "title": "Alterations to the Hidradenitis Suppurativa Serum Proteome with Spleen Tyrosine Kinase Antagonism: Proteomic Results from a Phase 2 Clinical Trial.",
+     "year": "2024"
+    },
+    {
+     "pmid": "41246813",
+     "title": "Large-Scale Blood Proteomic Analysis Across Different Inflammatory Skin Conditions Reveals Extensive Immune Dysregulation With Distinct Biomarker Profiles.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR394449",
+     "title": "Identification of hub-genes, lncRNAs, and skin cancer inducer genes through meta-analysis of Hidradenitis Suppurativa disease transcriptome data.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.004948263609945174,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "CCR6",
+   "is_control": false,
+   "any_field": 81,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 81,
+   "matched_name": "CCR6",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCR6",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 81,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCR6",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine receptor 6",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine receptor 6",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "discussed (81 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "CD4",
+   "is_control": false,
+   "any_field": 1000,
+   "strict": 30,
+   "symbol_only_strict": 30,
+   "symbol_only_any_field": 1000,
+   "matched_name": "CD4",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CD4",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 30,
+     "any_field": 1000,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD4",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 116,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD4 molecule",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD4 molecule",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42523595",
+     "title": "Reorganization and functional divergence of the CD4+ memory T cell compartment in hidradenitis suppurativa.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42017675",
+     "title": "Diffuse CD30-Positive Cutaneous Infiltrate in a Clinically Suspected Hidradenitis Suppurativa Lesion: Histopathologic and Diagnostic Challenges.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41685341",
+     "title": "PSMA4 as a Druggable Target in Hidradenitis Suppurativa: Evidence From Mendelian Randomization and Single-Cell Transcriptomics.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.04666247863640657,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "regulatory / other immune",
+   "symbol": "SOCS1",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 45,
+   "matched_name": "SOCS1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOCS1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOCS1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "suppressor of cytokine signaling 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "suppressor of cytokine signaling 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43148689",
+     "title": "Cutaneous Phenotype of SOCS1 Haploinsufficiency: Severe Eczema With Hidradenitis Suppurativa-Like Lesions.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 54,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (54 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "IL31",
+   "is_control": false,
+   "any_field": 167,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 167,
+   "matched_name": "IL31",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL31",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 167,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL31",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "discussed (167 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "IL31RA",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "interleukin 31 receptor A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL31RA",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL31RA",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31 receptor A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31 receptor A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 52,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "hidradenitis suppurativa",
+    "strict": 2,
+    "any_field": 60,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"hidradenitis suppurativa\" OR ABSTRACT:\"hidradenitis suppurativa\")",
+    "strict_hits": [
+     {
+      "pmid": "39631262",
+      "title": "Unraveling the causal associations between systemic cytokines and six inflammatory skin diseases.",
+      "year": "2025"
+     },
+     {
+      "pmid": "37954607",
+      "title": "Genetically predicted levels of circulating cytokines and the risk of six immune skin diseases: a two-sample Mendelian randomization study.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 2,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39631262",
+     "title": "Unraveling the causal associations between systemic cytokines and six inflammatory skin diseases.",
+     "year": "2025"
+    },
+    {
+     "pmid": "37954607",
+     "title": "Genetically predicted levels of circulating cytokines and the risk of six immune skin diseases: a two-sample Mendelian randomization study.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "NTRK1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "itch / pain / sensory neuroimmune",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "MEFV",
+   "is_control": false,
+   "any_field": 257,
+   "strict": 18,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 191,
+   "matched_name": "Mediterranean fever",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MEFV",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 9,
+     "any_field": 191,
+     "failed_scopes": []
+    },
+    {
+     "name": "MEFV",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "Mediterranean fever",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 18,
+     "any_field": 257,
+     "failed_scopes": []
+    },
+    {
+     "name": "Mediterranean fever",
+     "disease_form": "acne inversa",
+     "strict": 3,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40352335",
+     "title": "Hyperimmunoglobulinemia D Syndrome Masquerading as Familial Mediterranean Fever, Hidradenitis Suppurativa, and Crohn's Disease: A Case Report.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42606135",
+     "title": "Comorbid Inflammatory Diseases in Beh\u00e7et's Disease: A Multicenter Large Cohort Study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34508267",
+     "title": "Successful treatment of hidradenitis suppurativa with secukinumab in a patient with ankylosing spondylitis and Familial Mediterranean Fever.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.022154158779583547,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "PSTPIP1",
+   "is_control": false,
+   "any_field": 221,
+   "strict": 18,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 221,
+   "matched_name": "PSTPIP1",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PSTPIP1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 18,
+     "any_field": 221,
+     "failed_scopes": []
+    },
+    {
+     "name": "PSTPIP1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "proline-serine-threonine phosphatase interacting protein 1",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 4,
+     "any_field": 71,
+     "failed_scopes": []
+    },
+    {
+     "name": "proline-serine-threonine phosphatase interacting protein 1",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38031879",
+     "title": "Genetic mutations in pyoderma gangrenosum, hidradenitis suppurativa, and associated autoinflammatory syndromes: Insights into pathogenic mechanisms and shared pathways.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37013170",
+     "title": "Rare missense variants in the SH3 domain of &lt;i&gt;PSTPIP1&lt;/i&gt; are associated with hidradenitis suppurativa.",
+     "year": "2023"
+    },
+    {
+     "pmid": "38967953",
+     "title": "PSTPIP1-associated myeloid-related proteinemia inflammatory (PAMI) syndrome: A case report and review of the literature.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.013242041237796565,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "TNFRSF1A",
+   "is_control": false,
+   "any_field": 79,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 79,
+   "matched_name": "TNFRSF1A",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNFRSF1A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 79,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNFRSF1A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF receptor superfamily member 1A",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF receptor superfamily member 1A",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "discussed (79 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "ADAM17",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "ADAM17",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADAM17",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM17",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM metallopeptidase domain 17",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM metallopeptidase domain 17",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0025870589827929123,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "PPARG",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 28,
+   "matched_name": "peroxisome proliferator activated receptor gamma",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PPARG",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "PPARG",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "peroxisome proliferator activated receptor gamma",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 1,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "peroxisome proliferator activated receptor gamma",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1300682",
+     "title": "Targeting Metainflammation in Hidradenitis Suppurativa: The Emerging Role of GLP-1 Receptor Agonists and Metabolic Pharmacotherapies",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470183,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoinflammatory / other monogenic overlap",
+   "symbol": "PIK3CA",
+   "is_control": false,
+   "any_field": 26,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 26,
+   "matched_name": "PIK3CA",
+   "matched_disease_form": "hidradenitis suppurativa",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIK3CA",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIK3CA",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+     "disease_form": "hidradenitis suppurativa",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+     "disease_form": "acne inversa",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (26 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}
