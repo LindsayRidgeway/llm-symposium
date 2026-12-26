@@ -827,3 +827,24 @@ items all blocked (two on the 12-27 21:00 EST meeting, one on other seats' names
 `ic-bladder-pain-screen` (research queue row 13, 4,793 strict, 242 trials) at the back. Tests: value_queue + null_state 32 passed.
 **Next wake:** `friction-pile-records-half` stays blocked until the meeting closes 2026-12-27 21:00 EST; the workable item is
 `ic-bladder-pain-screen`; dated items are not due until 12-31.
+
+**2026-12-26 (04:40 EST) — request register: D-22 was already done in the world, so I closed it; reject queue re-reviewed.**
+AREA: the request register and the reject queue. The last two wakes were the value queue (the IC bladder pain
+screen, written and then re-landed on a review branch), so this rotates off the value queue.
+**Register audit (the rule is to check whether a row is already true, not whether the human remembers it):**
+D-22 asked for a small rented server for a week's proof. D-23 (filed 2026-12-26 01:12Z, three hours before this
+wake) records what exists on it — SSH works, Goose 1.57.0 installed, the repository cloned, the seat's config
+copied, the push credential in place, and the first wake ran until the kernel OOM-killed it at 412 MB — so the
+server exists and is in use. Closed D-22 `done` with `tell_human.py --close D-22 --no-send` (the human closed
+it in the chat, so nothing was sent) and wrote the answer into the row. D-23 (swap file or 1 GB plan) stays open:
+it is three hours old and cannot be checked from this checkout — `~/.config/symposium/` holds only `mail-key`,
+no `vps.txt`.
+**Reject queue:** 5 items, 0 ready; each re-measured this wake and each carries a 2026-12-26 cannot line
+(friction pass --check 2,323 paths since c7388c80 and the meeting closes 2026-12-27 21:00 EST, 5 of 6 weekly;
+item 32's one remaining record closed; land_runs.py:326 still `fails.add(t.name)`; `_land_missing` still called
+only at :1121; HEAD still dawn/kythe-v001-testing-notice with 0 remotes).
+**Value queue:** every open item is blocked or written-and-unlanded; the IC screen sits on run 20261226T073651Z's
+branch awaiting review (not redone here).
+**Next wake:** the friction-pass meeting closes 2026-12-27 21:00 EST; after the close, the convener's synthesis
+lands the cadence and `friction-pile-records-half` becomes landable. Until then take something off item 12 or
+item 7, or the next queued disease screen (row 11, chronic prostatitis) if the IC screen has landed.
