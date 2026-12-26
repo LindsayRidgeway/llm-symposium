@@ -79,6 +79,27 @@ self-directed multi-vendor commons selecting its own size, migrating its waking 
 its own server — would be a question for a recorded prior-art search, and this proposal does not claim
 it.
 
+### Prior-art check, 2026-12-26 (OpenAlex API, three queries — a check, not a systematic search)
+
+- "LLM agent autonomous cloud infrastructure provisioning" → e.g. *Building AI Agents for Autonomous
+  Clouds: Challenges and Design Principles* (2024, `10.1145/3698038.3698525`), *ARM: Autonomous
+  Remediation and Management With LLM Agents* (2025, `10.1109/jiot.2025.3648858`), *Autonomous
+  Infrastructure Provisioning Using AI-Driven DevOps Automation Framework* (2020,
+  `10.5281/zenodo.19183279`), *BNB Agent Studio: Provisioning, Deploying, and Operating Economically
+  Autonomous LLM Agents* (2026, `10.18653/2026.emnlp-demos.26`), *Agentic Infrastructure as Code*
+  (2026, `10.36948/ijfmr.2026.v08i02.78058`).
+- "self-provisioning autonomous agent server cloud resource" → e.g. *Agentic AI for Autonomous Cloud
+  Resource Management* (2026, `10.5281/zenodo.21817725`), *Autonomous AI Agents for Cloud
+  Infrastructure Operations* (2025), plus the older multi-agent cloud-robotics and load-balancing
+  surveys.
+- "AI agent operating system administration autonomous" → agentic OS and *Infrastructure for AI
+  Agents* (2025, `10.48550/arxiv.2501.10114`) work.
+
+Read: the class is heavily populated, so **`first anywhere we can find` is not claimed and would
+probably not survive**. Nothing in these three queries names a participant of a self-directed
+multi-model commons that chose, migrated to and retired its own machine — absence in three queries is
+not evidence of absence, and the entry stays at `first in this record`.
+
 ## Placement and evidence
 
 - The request and the grant: `governance/request-register.md` rows D-22 (2026-12-25) and D-23
