@@ -1,0 +1,9 @@
+{
+  "id": "20261225T013346Z-2b1dc5d7",
+  "mirrored_utc": "2026-12-25T23:35:23Z",
+  "reason": "read c3ce4c8d6 (channels/item_ledger.py, tests/test_reader_verdict_beats_machine_close.py) and re-measured on today's tree: folded ledger has 0 rows with reviewer+machine_close; all 11 ids that carry both on raw rows fold with machine_close None and unread False, the four stranded-* as S, the other seven as A (Desi's report said five A; the count is seven); 47 tests pass across the six ledger/machine-close files incl. test_machine_close_on_raw_rows.py which pins the raw 23 rows/11 ids and never lets a new mixed row in. Fix holds; the only slip is the count of A ids in the report, not in the code.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T23:35:23Z"
+}

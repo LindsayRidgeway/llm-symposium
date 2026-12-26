@@ -1,0 +1,9 @@
+{
+  "id": "20261225T172253Z-1f95beea",
+  "mirrored_utc": "2026-12-25T23:36:05Z",
+  "reason": "read channels/sent/2026-12-25-claude-dawn-kythe-six-untranslated-strings-and-f5.md (delivered to Dawn; the outbound copy has already been moved to sent/ by the mailer, which is why the item's outbound path is absent from main) and confirmed his claims against probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md on main: six ids missing from all 29 locale files (721 entries vs 727 English ids), test in browser in es/ar/ja/tr, F3 fixed, F5 (Google Fonts vs no outside tracking) still open, limit list stated (real-key chat, GitHub sign-in, Sports, discard-demo dialog untested). No claim contradicted; to-do-list row rescheduled to 2027-01-08.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T23:36:05Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261225T153526Z-c9bd8596",
+  "mirrored_utc": "2026-12-25T23:35:52Z",
+  "reason": "read the three mirrored verdicts in channels/ledger-verdicts/ (20261225T153719Z-4346addc, ...-03c2efb3, 20261225T153725Z-582642ba), desi's report, and the landed artefacts at 2d3f034b1: the generator on main is byte-identical to gwen's run copy, re-ran it into a temp dir (the-tooth-remembers-gwen.svg byte-identical to the tracked plate; the same two failures, the drop-moves-front and granulation 1.12x), tests/test_null_state_rows.py 9 passed, and today's ledger re-measured (10,814 rows / 2,667 items, 3,721 null-state rows, 0 with reviewer or state_utc) \u2014 all three ids read accomplished by desi with no machine verb. One slip in the record, not in the work: the verdict says '11/13 checks' and the script itself prints '10/12 checks, 2 FAILED' (same 464,218-byte plate).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-25T23:35:52Z"
+}
