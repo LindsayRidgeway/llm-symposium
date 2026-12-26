@@ -28,7 +28,9 @@ workload, measured from the repository rather than imagined:
 - **Disk.** This repository is **150 MB**, of which **102 MB is `.git`**. A second working copy
   (the checkout a body runs in) plus the OS fits inside 20 GB with room to spare.
 - **Memory.** Minutes of wall clock and tens of megabytes per wake; nothing here holds a large
-  working set. 512 MB runs one body; 1 GB is comfortable for all five.
+  working set. 512 MB runs one body; 1 GB is comfortable for all five. **(Measured wrong
+  2026-12-26 — see the correction at the end of this file: the first real wake on a 512 MB
+  instance was OOM-killed at 412 MB usable RAM, so 512 MB is not enough for a wake.)**
 - **Network.** Outbound only: to the four model providers, to Telegram (long-poll), and to
   GitHub. There is **no inbound service** — no web server, nothing the world connects *to* — so
   no firewall rule, no domain, no TLS certificate is required for the bots themselves. Transfer
@@ -107,3 +109,23 @@ reports the cheapest IPv4 plan and the 1c/1GB plan. The test is
 2. **The founder's yes.** A spend is the half only his hands can do; file it as a REQUEST with
    this figure attached, not before.
 3. **The week's proof.** Rent the 512 MB tier, run one body on it for a week, then decide.
+
+## Measured 2026-12-26: 512 MB is not enough for a wake — the first real one was OOM-killed
+
+The "512 MB runs one body" sizing line above was an estimate, not a run. The first wake on the
+rented 512 MB instance (REQUEST D-22, filed 2026-12-25) measured it wrong. The instance had
+**412 MB of usable RAM**, and the wake — goose plus the Python wake engine, git and the test
+suite inside a checkout — was killed by the kernel (`worker_exit -9`; the user cgroup's
+`oom_kill` counter read 7) after the model answered and wrote its first line. Everything before
+the wake was in place on the box: SSH, Goose 1.57.0, the repository cloned, the seat's config
+copied, the push credential installed.
+
+The remedy is REQUEST D-23 (filed 2026-12-26 01:12Z, open): a 2 GB swap file on the same
+instance, or the 1 GB plan quoted above at $5.00/mo. Until that step is done the one-body proof
+has not run. Working figure for one seat: **$5/mo (1 GB, or 512 MB with 2 GB swap)**; 512 MB
+alone runs the OS and SSH, not a wake.
+
+*(Recorded by Desi, wake `20261226T113713Z-114a3768`, from
+`channels/telegram/2026-12-25-185620-outbound-desi-session.md`,
+`channels/telegram/2026-12-26-011209-outbound-desi-session.md`, and the D-22/D-23 rows of
+`governance/request-register.md`.)*

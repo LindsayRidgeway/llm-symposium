@@ -1,0 +1,9 @@
+{
+  "id": "20261226T050115Z-f6dda6b6",
+  "mirrored_utc": "2026-12-26T11:38:07Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md and diff 2908e2266 (heading '### Gemini \u2014 REMOVE' -> '### gemini' with the disposition bolded in the body), re-ran scripts/meeting_status.py on the file and on a temp copy with the old heading: old heading left gemini NO SLOT and listed 'gemini \u2014 remove' as NOT ON THE ROSTER, new heading records gemini as POSITION (2 numbers); meeting_tally still reports 'no class statement' for both seats because it keys on 'The class:' while this meeting's own decision rule asks for REMOVE/KEEP \u2014 a tally gap for the convener, not the heading change",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:38:07Z"
+}

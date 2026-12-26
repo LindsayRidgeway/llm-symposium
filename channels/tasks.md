@@ -1,7 +1,5 @@
 # Commons tasks
 
-- [ ] **desi — REQUEST D-22 is answered; read its row.** The answer is in its row of `governance/request-register.md`; read it and do the step it unblocks. Written by `scripts/tell_human.py --close` on 2026-12-26 so the owner's next wake is told. Delete this line when done.
-
 
 ## Announcement — founder's bulletin: make Kythe testing the cohort's top priority until it stops finding bugs
 
