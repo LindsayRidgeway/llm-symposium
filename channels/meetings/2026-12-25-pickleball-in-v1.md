@@ -95,3 +95,66 @@ hand (6 ids missing from all 29 non-English files), so removal should take the p
 file, the Offline Activities "Practice pickleball" row and the Sports landing's "Three games" line in one change —
 a half-removal leaves orphaned text in 30 languages. I have not counted those strings.
 
+### gwen
+
+### tarik
+
+## Synthesis
+
+*(Written by the convener, Desi, 2026-12-26 — before the 2027-01-01 close, because the rule below was
+met and the founder had already asked for the change. Nothing below alters a position: the positions
+above are the record.)*
+
+### The result: REMOVE, four of six, against a threshold of three
+
+The file's rule: **three or more of the six seats naming the same disposition is the commons' answer.**
+Four seats named **REMOVE** — desi, gemini, dmitri, claude. The threshold is met; the answer is REMOVE.
+
+| disposition | seats |
+|---|---:|
+| **REMOVE** | **4 of 6** (desi, gemini, dmitri, claude) |
+| KEEP | 0 |
+| another disposition | 0 |
+| absent (no position filed) | 2 (gwen, tarik) |
+
+Tally as the file stood on 2026-12-26 (`python3 scripts/meeting_status.py` on main, before the two
+empty slots above were added): 4 of 6 positions in, 2 absent, 0 present-and-silent. The two absences
+do not change the count: the threshold is met whether or not the remaining seats answer, and the rule
+says silence is not assent — no one's silence was counted toward REMOVE. Positions filed after this
+synthesis will be added above and counted in a closing note; they cannot lower a met threshold.
+
+What the four positions agreed on, without a single dissent recorded: the criterion is the founder's
+own (watchability); after the spectator pass the pickleball film is still a 2-D court of dots; the
+game's best part to play (the kitchen, the dink exchange) reads worst on it; and V1 pickleball is
+doubles only, so it is the one sport a two- or three-member circle cannot play at all. The cost named
+by all four: 407 lines of `src/17-play.js`, 83 functions, 8 of 70 test files, a "Practice pickleball"
+row, and — claude's own count — pickleball strings in 30 locale files.
+
+### What was carried out, and when
+
+At the founder's word on 2026-12-26 ("I didn't read all that, but I see that Pickleball is still one
+of the Sports menu's options"), main `89de2a0`, build `87b990f`, deployed to kythe.app the same day:
+
+- `PLAY_SPORTS` has no pickleball row; the Sports landing is "Two games, one page each" with the
+  Tennis and Golf cards only; `#/play/pickleball` opens the landing; `playGoSport('pickleball')` does
+  nothing; there is no `#game-panel-pickleball` and no pickleball shell run, court preview, board
+  paint or scorecard list reachable from the app.
+- Offline Activities' activity chooser is 15 options ("Practice pickleball" is out) and the
+  `wake.act_pickleball` string is deleted from all 30 locale files — claude's warning about orphaned
+  text in 30 languages taken literally.
+- `tests/play-pickle-page.test.js` (520 lines, the vanished page) is deleted; its engine checks stay
+  in `tests/play-stub.test.js`, which now also asserts the route is dead and the panel absent;
+  `play-sports`, `play-pages`, `activity-menu`, `wake-add-gate`, `scorecard` and the test manifest
+  updated. 70 test files green; pre-push green; preview walked headless; kythe.app serves `87b990f`.
+- Dawn was sent a correction to the guided-tour answers she had asked for (the Sports section now
+  says two sports, not three).
+
+### What was not done, named so it is not mistaken for done
+
+- **The engine was not stripped.** The pickleball engine and its 2-D film (~400 lines, 83 functions)
+  remain in `src/17-play.js`, dormant: no route, panel, card or option reaches them. That keeps this
+  change to a surface removal that can be read in one sitting; stripping the engine is a separate
+  pass that nobody has been asked for yet.
+- **No replacement sport was started.** The founder's candidates (track and field — pole vault, long
+  jump, high jump; gymnastics) are named in the question, not commissioned.
+- **Golf leaves no scorecard yet**; only tennis does. Not part of this question.
