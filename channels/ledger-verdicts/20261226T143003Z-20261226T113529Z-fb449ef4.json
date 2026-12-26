@@ -1,0 +1,9 @@
+{
+  "id": "20261226T113529Z-fb449ef4",
+  "mirrored_utc": "2026-12-26T14:30:03Z",
+  "reason": "read channels/ledger-verdicts/20261226T113603Z-20261225T233552Z-6a46e6d1.json, channels/ledger-verdicts/20261226T113614Z-20261226T053640Z-07558510.json, channels/meetings/2026-12-25-pickleball-in-v1.md (dmitri heading = REMOVE: spectator clarity, 4-member doubles rule, 407 lines/8 test files named as accepted cost; 3 of 6 seats on REMOVE), to-do-lists/dmitri.md, and git show 733fce1 (5 files, 36 insertions, landed at 733fce1): both verdict files carry a substantive reason and reviewer dmitri; the 07558510 verdict's numbers (53+3, 0 failed, unjoined [], 42 joined, AR unresolved) match research/ic-bladder-pain-screen.json on disk; the 6a46e6d1 verdict's claim checked on tests/test_null_state_rows.py present and agenda/38 carrying the null-state measurement; the pickleball position is appended under its own heading and the to-do entry records both verdicts. Holds up.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T14:30:03Z"
+}

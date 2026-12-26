@@ -1,0 +1,4661 @@
+{
+ "disease": "chronic prostatitis",
+ "disease_resolved": "chronic prostatitis",
+ "efo_id": "MONDO_0022103",
+ "disease_papers_any_field": 7335,
+ "disease_papers_strict": 3537,
+ "registered_trials_for_disease": 88,
+ "disease_forms_searched": [
+  "chronic prostatitis",
+  "chronic pelvic pain syndrome"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 64,
+ "n_controls": 3,
+ "n_scored": 64,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "UPK1A",
+  "MS4A2",
+  "FCER1A",
+  "P2RY12",
+  "CHRM3",
+  "PDE5A",
+  "HBEGF"
+ ],
+ "no_title_abstract_join": [
+  "UPK3A",
+  "UPK1A",
+  "TJP1",
+  "MS4A2",
+  "FCER1A",
+  "NGFR",
+  "ARTN",
+  "CALCRL",
+  "PIEZO2",
+  "SCN9A",
+  "SCN11A",
+  "P2RX3",
+  "P2RX7",
+  "P2RY12",
+  "ENTPD1",
+  "CX3CL1",
+  "CX3CR1",
+  "SRD5A2",
+  "ADRB2",
+  "CHRM3",
+  "PDE5A",
+  "HBEGF",
+  "COMT"
+ ],
+ "no_strict_join_but_discussed": [
+  "UPK3A",
+  "TJP1",
+  "NGFR",
+  "ARTN",
+  "CALCRL",
+  "PIEZO2",
+  "SCN9A",
+  "SCN11A",
+  "P2RX3",
+  "P2RX7",
+  "ENTPD1",
+  "CX3CL1",
+  "CX3CR1",
+  "SRD5A2",
+  "ADRB2",
+  "COMT"
+ ],
+ "joined_in_title_or_abstract": [
+  "OCLN",
+  "TPSAB1",
+  "CMA1",
+  "KIT",
+  "NGF",
+  "NTRK1",
+  "BDNF",
+  "GDNF",
+  "TAC1",
+  "TACR1",
+  "CALCA",
+  "NPY",
+  "TRPV1",
+  "TRPV4",
+  "TRPA1",
+  "TRPM8",
+  "TLR4",
+  "TLR2",
+  "NLRP3",
+  "IL1B",
+  "IL6",
+  "TNF",
+  "IL10",
+  "IL17A",
+  "CXCL8",
+  "CCL2",
+  "NOS1",
+  "NOS2",
+  "NOS3",
+  "HMOX1",
+  "NQO1",
+  "AR",
+  "ESR1",
+  "ESR2",
+  "ADRA1A",
+  "EGFR",
+  "MMP2",
+  "MMP9",
+  "GFAP",
+  "SLC6A4"
+ ],
+ "ambiguous_unverified_joins": [
+  "VIP"
+ ],
+ "false_gaps_repaired_by_names": [
+  "OCLN",
+  "TPSAB1",
+  "CMA1",
+  "NTRK1",
+  "TAC1",
+  "TACR1",
+  "TRPV4",
+  "NOS3",
+  "HMOX1",
+  "ADRA1A",
+  "MMP2"
+ ],
+ "ambiguous_joins_to_read": [
+  "KIT",
+  "NGF",
+  "VIP",
+  "NPY",
+  "IL6",
+  "TNF",
+  "AR"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "chronic prostatitis",
+   "any_field": 7335,
+   "strict": 3537
+  },
+  {
+   "disease_form": "chronic pelvic pain syndrome",
+   "any_field": 3389,
+   "strict": 1777
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 287.2,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "urothelial / prostatic epithelial barrier",
+   "symbol": "UPK3A",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "uroplakin III",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UPK3A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "UPK3A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 3A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 3A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin III",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin III",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "urothelial / prostatic epithelial barrier",
+   "symbol": "UPK1A",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "UPK1A",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UPK1A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "UPK1A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 1A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 1A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "urothelial / prostatic epithelial barrier",
+   "symbol": "OCLN",
+   "is_control": false,
+   "any_field": 55,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "occludin",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OCLN",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "OCLN",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "occludin",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 55,
+     "failed_scopes": []
+    },
+    {
+     "name": "occludin",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26817305",
+     "title": "[Effects of the combination of musk and olibanum on the expressions of tight junction proteins in the prostate epithelial cells of rats].",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial / prostatic epithelial barrier",
+   "symbol": "TJP1",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "zonula occludens-1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TJP1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "TJP1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "zonula occludens-1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "zonula occludens-1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "tight junction protein 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "tight junction protein 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / histamine",
+   "symbol": "TPSAB1",
+   "is_control": false,
+   "any_field": 81,
+   "strict": 9,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "tryptase",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSAB1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSAB1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase",
+     "disease_form": "chronic prostatitis",
+     "strict": 9,
+     "any_field": 81,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 7,
+     "any_field": 72,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37442295",
+     "title": "Efficacy of Targeted Mast Cell Inhibition Therapy in Chronic Prostatitis/Chronic Pelvic Pain Syndrome.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35295515",
+     "title": "mMCP7, a Mouse Ortholog of \u03b4 Tryptase, Mediates Pelvic Tactile Allodynia in a Model of Chronic Pelvic Pain.",
+     "year": "2021"
+    },
+    {
+     "pmid": "25915147",
+     "title": "Nociceptive and inflammatory mediator upregulation in a mouse model of chronic prostatitis.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell / histamine",
+   "symbol": "CMA1",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "chymase",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CMA1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CMA1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29115491",
+     "title": "Resveratrol improves prostate fibrosis during progression of urinary dysfunction in chronic prostatitis by mast cell suppression.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell / histamine",
+   "symbol": "MS4A2",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "MS4A2",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MS4A2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MS4A2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI beta",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI beta",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor beta",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor beta",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / histamine",
+   "symbol": "FCER1A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "FCER1A",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FCER1A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "FCER1A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI alpha",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI alpha",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / histamine",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 733,
+   "strict": 19,
+   "symbol_only_strict": 19,
+   "symbol_only_any_field": 733,
+   "matched_name": "KIT",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "c-kit",
+    "disease_form": "chronic prostatitis",
+    "strict": 8,
+    "any_field": 58,
+    "query": "(TITLE:\"c-kit\" OR ABSTRACT:\"c-kit\") AND (TITLE:\"chronic prostatitis\" OR ABSTRACT:\"chronic prostatitis\")",
+    "strict_hits": [
+     {
+      "pmid": "28648062",
+      "title": "Resveratrol Improved the Progression of Chronic Prostatitis via the Downregulation of c-kit/SCF by Activating Sirt1.",
+      "year": "2017"
+     },
+     {
+      "pmid": "28604067",
+      "title": "Resveratrol Improves Cell Cycle Arrest in Chronic Prostatitis Rats, by C-kit/SCF Suppression.",
+      "year": "2017"
+     },
+     {
+      "pmid": "28841456",
+      "title": "Resveratrol improves smooth muscle carcinogenesis in the progression of chronic prostatitis via the downregulation of c-kit/SCF by activating Sirt1.",
+      "year": "2017"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "chronic prostatitis",
+     "strict": 19,
+     "any_field": 733,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 7,
+     "any_field": 366,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "chronic prostatitis",
+     "strict": 8,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD117",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD117",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41368245",
+     "title": "7,8-dihydroxyflavone attenuates NIH IIIA subtype chronic prostatitis/chronic pelvic pain syndrome (CP/CPPS) via TrkB/AKT/SIRT3 signaling activation.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39169141",
+     "title": "Chronic prostatitis/chronic pelvic pain syndrome impairs erectile function by inducing apoptosis in a rat model of experimental autoimmune prostatitis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "28648062",
+     "title": "Resveratrol Improved the Progression of Chronic Prostatitis via the Downregulation of c-kit/SCF by Activating Sirt1.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.013513674815802765,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 192,
+   "strict": 18,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 182,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "chronic pelvic pain syndrome",
+    "strict": 18,
+    "any_field": 192,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"chronic pelvic pain syndrome\" OR ABSTRACT:\"chronic pelvic pain syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "38565309",
+      "title": "Therapeutic Approaches for Urologic Chronic Pelvic Pain Syndrome; Management: Research Advances, Experimental Targets, and Future Directions.",
+      "year": "2024"
+     },
+     {
+      "pmid": "26780168",
+      "title": "Liposome Based Intravesical Therapy Targeting Nerve Growth Factor Ameliorates Bladder Hypersensitivity in Rats with Experimental Colitis.",
+      "year": "2016"
+     },
+     {
+      "pmid": "33377725",
+      "title": "[Advances in the studies of special biomarkers for the experimental diagnosis of CP/CPPS].",
+      "year": "2020"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "chronic prostatitis",
+     "strict": 18,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 16,
+     "any_field": 177,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "chronic prostatitis",
+     "strict": 17,
+     "any_field": 212,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 18,
+     "any_field": 192,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38565309",
+     "title": "Therapeutic Approaches for Urologic Chronic Pelvic Pain Syndrome; Management: Research Advances, Experimental Targets, and Future Directions.",
+     "year": "2024"
+    },
+    {
+     "pmid": "26780168",
+     "title": "Liposome Based Intravesical Therapy Targeting Nerve Growth Factor Ameliorates Bladder Hypersensitivity in Rats with Experimental Colitis.",
+     "year": "2016"
+    },
+    {
+     "pmid": "33377725",
+     "title": "[Advances in the studies of special biomarkers for the experimental diagnosis of CP/CPPS].",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.05264943265803356,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "p75NTR",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGFR",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 48,
+   "strict": 13,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "TrkA",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "chronic prostatitis",
+     "strict": 13,
+     "any_field": 48,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39718951",
+     "title": "CXCL10 Promotes Spinal Macrophage Recruitment via the JAK/STAT3 Pathway to Induce Pain in Experimental Autoimmune Prostatitis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "31074030",
+     "title": "Upregulation of TRPV1 in spinal dorsal root ganglion by activating NGF-TrkA pathway contributes to pelvic organ cross-sensitisation in rats with experimental autoimmune prostatitis.",
+     "year": "2019"
+    },
+    {
+     "pmid": "WO2009054468",
+     "title": "AZOLECARBOXAMIDE COMPOUND OR SALT THEREOF",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.019587732298289195,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 122,
+   "strict": 5,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 125,
+   "matched_name": "BDNF",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 125,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 122,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "chronic prostatitis",
+     "strict": 2,
+     "any_field": 104,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 107,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31204623",
+     "title": "Partners in Crime: NGF and BDNF in Visceral Dysfunction.",
+     "year": "2019"
+    },
+    {
+     "pmid": "35563108",
+     "title": "Molecular Effects of Low-Intensity Shock Wave Therapy on L6 Dorsal Root Ganglion/Spinal Cord and Blood Oxygenation Level-Dependent (BOLD) Functional Magnetic Resonance Imaging (fMRI) Changes in Capsaicin-Induced Prostatitis Rat Models.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25519921",
+     "title": "Brain-derived neurotrophic factor as a driving force behind neuroplasticity in neuropathic and central sensitization pain: a new therapeutic target?",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.00302850158699964,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "GDNF",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 22,
+   "matched_name": "GDNF",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GDNF",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "GDNF",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial cell line-derived neurotrophic factor",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial cell line-derived neurotrophic factor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33494907",
+     "title": "Overexpression of GDNF and FGF-1 in Canine Benign Prostatic Hyperplasia: Evidence for a Pathogenetic Role of Neural Growth Factor.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "ARTN",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "artemin",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ARTN",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ARTN",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "artemin",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "artemin",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 173,
+   "strict": 12,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "substance P",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "chronic prostatitis",
+     "strict": 12,
+     "any_field": 173,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 7,
+     "any_field": 186,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41555741",
+     "title": "Current research hotspots and difficulties of chronic prostatitis/chronic pelvic pain syndrome: neuroendocrine mechanism.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37692965",
+     "title": "Transcutaneous electrical nerve stimulation combined with levofloxacin and tamsulosin for patients with chronic prostatitis: clinical efficacy and changes in serum factors.",
+     "year": "2023"
+    },
+    {
+     "pmid": "40070569",
+     "title": "Targeting TRPV1 channels in desensitized neural afferent pathways may help mitigate pain and lower urinary tract symptoms caused by prostatitis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.015188705416833786,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurotrophin / neurogenic inflammation",
+   "symbol": "TACR1",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "neurokinin 1 receptor",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TACR1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 2,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "NK1R",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NK1R",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32223081",
+     "title": "[Correlation of behavioral performance with expressions of substance P and neurokinin-1 receptor in the L5\uff0dS2 spinal cord of chronic prostatitis rats].",
+     "year": "2019"
+    },
+    {
+     "pmid": "20218316",
+     "title": "[Correlation between activation of L5-S2 spinal cord astrocytes and effect of substance P in chronic prostatitis pain].",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.011826555349910457,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "CGRP / autonomic neuropeptides",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 99,
+   "strict": 5,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 9,
+   "matched_name": "CGRP",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 113,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 132,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "chronic prostatitis",
+     "strict": 5,
+     "any_field": 99,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 4,
+     "any_field": 118,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40914239",
+     "title": "S100A12 correlates with inflammatory and pain symptoms in patients with chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2025"
+    },
+    {
+     "pmid": "36835316",
+     "title": "Low-Energy Shock Wave Suppresses Prostatic Pain and Inflammation by Modulating Mitochondrial Dynamics Regulators on a Carrageenan-Induced Prostatitis Model in Rats.",
+     "year": "2023"
+    },
+    {
+     "pmid": "25707135",
+     "title": "[Expressions of transient receptor potential A1 and related inflammatory factors in the rat model of prostatic inflammation].",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "CGRP / autonomic neuropeptides",
+   "symbol": "CALCRL",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "calcitonin receptor-like receptor",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCRL",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCRL",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor-like receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor-like receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CGRP / autonomic neuropeptides",
+   "symbol": "VIP",
+   "is_control": false,
+   "any_field": 121,
+   "strict": 27,
+   "symbol_only_strict": 27,
+   "symbol_only_any_field": 121,
+   "matched_name": "VIP",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VIP",
+     "disease_form": "chronic prostatitis",
+     "strict": 27,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "VIP",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 16,
+     "any_field": 95,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41858811",
+     "title": "Comparative Effectiveness of Chinese Patent Medicines for Chronic Prostatitis/Chronic Pelvic Pain Syndrome: A Bayesian Network Meta-Analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39287319",
+     "title": "Bixie Fenqing decoction in the treatment of chronic prostatitis: A systematic review and meta-analysis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "42275556",
+     "title": "Extracorporeal shock wave therapy in patients with chronic prostatitis/chronic pelvic pain syndrome and erectile dysfunction: a systematic review and meta-analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "CGRP / autonomic neuropeptides",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 12,
+   "matched_name": "neuropeptide Y",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "neuropeptide Y",
+    "disease_form": "chronic prostatitis",
+    "strict": 1,
+    "any_field": 22,
+    "query": "(TITLE:\"neuropeptide Y\" OR ABSTRACT:\"neuropeptide Y\") AND (TITLE:\"chronic prostatitis\" OR ABSTRACT:\"chronic prostatitis\")",
+    "strict_hits": [
+     {
+      "pmid": "US2008268463",
+      "title": "Methods for Prognosis and Diagnosis of Chronic Prostatitis/Pelvic Pain Syndrome and Interstitial Cystitis",
+      "year": "2008"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "US2008268463",
+     "title": "Methods for Prognosis and Diagnosis of Chronic Prostatitis/Pelvic Pain Syndrome and Interstitial Cystitis",
+     "year": "2008"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 155,
+   "strict": 12,
+   "symbol_only_strict": 11,
+   "symbol_only_any_field": 140,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "chronic prostatitis",
+     "strict": 11,
+     "any_field": 140,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 12,
+     "any_field": 155,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38449457",
+     "title": "Cannabidiol Alleviates Chronic Prostatitis and Chronic Pelvic Pain Syndrome &lt;i&gt;via&lt;/i&gt; CB2 Receptor Activation and TRPV1 Desensitization.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40070569",
+     "title": "Targeting TRPV1 channels in desensitized neural afferent pathways may help mitigate pain and lower urinary tract symptoms caused by prostatitis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39544909",
+     "title": "Enhancement sensitivity of TRPV1 in dorsal root ganglia via the SP-NK-1 pathway contributes to increased bladder organ sensitivity caused by prostatitis.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.01717087280004938,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPV4",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 27,
+   "matched_name": "TRPV4",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV4",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV4",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 4",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 4",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36210154",
+     "title": "Transient receptor potential vanilloid type 4 (TRPV4) in urinary bladder structure and function.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPA1",
+   "is_control": false,
+   "any_field": 55,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 49,
+   "matched_name": "TRPA1",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPA1",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 55,
+     "failed_scopes": []
+    },
+    {
+     "name": "ankyrin receptor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ankyrin receptor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36210154",
+     "title": "Transient receptor potential vanilloid type 4 (TRPV4) in urinary bladder structure and function.",
+     "year": "2022"
+    },
+    {
+     "pmid": "35077502",
+     "title": "Pharmacogenetic inhibition of lumbosacral sensory neurons alleviates visceral hypersensitivity in a mouse model of chronic pelvic pain.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25707135",
+     "title": "[Expressions of transient receptor potential A1 and related inflammatory factors in the rat model of prostatic inflammation].",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPM8",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 28,
+   "matched_name": "TRPM8",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPM8",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPM8",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "cold and menthol receptor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cold and menthol receptor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28499240",
+     "title": "Establishment of a rat model of chronic Prostatitis/Chronic Pelvic Pain Syndrome (CP/CPPS) induced by immunization with a novel peptide T2.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "PIEZO2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PIEZO2",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "Nav1.7",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN11A",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "Nav1.9",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN11A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN11A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RX3",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "P2RX3",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X purinoceptor 3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X purinoceptor 3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RX7",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "P2RX7",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX7",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX7",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X purinoceptor 7",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X purinoceptor 7",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.017739833024865686,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RY12",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "P2RY12",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RY12",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RY12",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y purinoceptor 12",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y purinoceptor 12",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "ENTPD1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CD39",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ENTPD1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ENTPD1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD39",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD39",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "ectonucleoside triphosphate diphosphohydrolase 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "ectonucleoside triphosphate diphosphohydrolase 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 248,
+   "strict": 15,
+   "symbol_only_strict": 15,
+   "symbol_only_any_field": 248,
+   "matched_name": "TLR4",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "chronic prostatitis",
+     "strict": 15,
+     "any_field": 248,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 12,
+     "any_field": 155,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "chronic prostatitis",
+     "strict": 6,
+     "any_field": 126,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 74,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41175583",
+     "title": "Total tanshinones extract alleviates chronic prostatitis/chronic pelvic pain syndrome by modifying intestinal flora and suppressing the LPS-TLR4 axis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40015209",
+     "title": "Prdx5 regulates macrophage polarization by modulating the TLR4/NF-\u03baB pathway to promote apoptosis in chronic prostatitis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39291282",
+     "title": "Dioscin protects against chronic prostatitis through the TLR4/NF-\u03baB pathway.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.010880020277634636,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "TLR2",
+   "is_control": false,
+   "any_field": 126,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 126,
+   "matched_name": "TLR2",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR2",
+     "disease_form": "chronic prostatitis",
+     "strict": 2,
+     "any_field": 126,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36321189",
+     "title": "Post-prostatic-massage urine exosomes of men with chronic prostatitis/chronic pelvic pain syndrome carry prostate-cancer-typical microRNAs and activate proto-oncogenes.",
+     "year": "2023"
+    },
+    {
+     "pmid": "27543848",
+     "title": "Signalling pathways associated with IL-6 production and epithelial-mesenchymal transition induction in prostate epithelial cells stimulated with Trichomonas vaginalis.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 166,
+   "strict": 26,
+   "symbol_only_strict": 26,
+   "symbol_only_any_field": 166,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "chronic prostatitis",
+     "strict": 26,
+     "any_field": 166,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 19,
+     "any_field": 116,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "inflammasome",
+     "disease_form": "chronic prostatitis",
+     "strict": 23,
+     "any_field": 174,
+     "failed_scopes": []
+    },
+    {
+     "name": "inflammasome",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 19,
+     "any_field": 118,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43025230",
+     "title": "Oridonin alleviates chronic prostatitis via inhibition of oxidative stress and the NF-\u03baB/NLRP3 pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42890513",
+     "title": "Immune-cell imbalance and immunometabolic reprogramming in chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42774157",
+     "title": "Immune remodeling in chronic prostatitis: from microenvironment imbalance to targeted therapy.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.07738386190673181,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 5,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 89,
+   "matched_name": "interleukin-1 beta",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "chronic prostatitis",
+     "strict": 3,
+     "any_field": 89,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "chronic prostatitis",
+     "strict": 5,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 4,
+     "any_field": 41,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39629849",
+     "title": "NLRP3 inflammasome in expressed prostatic secretions as a potential biomarker of chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2025"
+    },
+    {
+     "pmid": "32486412",
+     "title": "Beneficial Effects of Inflammatory Cytokine-Targeting Aptamers in an Animal Model of Chronic Prostatitis.",
+     "year": "2020"
+    },
+    {
+     "pmid": "30756082",
+     "title": "The Effects of Korea Red Ginseng on Inflammatory Cytokines and Apoptosis in Rat Model with Chronic Nonbacterial Prostatitis.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.023305095884320143,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 318,
+   "strict": 16,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 702,
+   "matched_name": "interleukin-6",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin-6",
+    "disease_form": "chronic prostatitis",
+    "strict": 16,
+    "any_field": 318,
+    "query": "(TITLE:\"interleukin-6\" OR ABSTRACT:\"interleukin-6\") AND (TITLE:\"chronic prostatitis\" OR ABSTRACT:\"chronic prostatitis\")",
+    "strict_hits": [
+     {
+      "pmid": "42732592",
+      "title": "Histological Prostatic Inflammation Is Associated With Storage Lower Urinary Tract Symptoms and Inflammatory/Fibrotic Marker Expression in Benign Prostate Biopsies.",
+      "year": "2026"
+     },
+     {
+      "pmid": "40761383",
+      "title": "Astragaloside IV Attenuates Chronic Prostatitis by Activating Keap1/Nrf2/HO-1 Pathway: Suppressing Ferroptosis and Enhancing Antioxidant Defense.",
+      "year": "2025"
+     },
+     {
+      "pmid": "41915990",
+      "title": "Vitamin E alleviates experimental autoimmune prostatitis by inhibiting the EGFR/MAPK pathway to reduce M1 macrophage polarization.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 702,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 438,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "chronic prostatitis",
+     "strict": 16,
+     "any_field": 318,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 12,
+     "any_field": 191,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42732592",
+     "title": "Histological Prostatic Inflammation Is Associated With Storage Lower Urinary Tract Symptoms and Inflammatory/Fibrotic Marker Expression in Benign Prostate Biopsies.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40761383",
+     "title": "Astragaloside IV Attenuates Chronic Prostatitis by Activating Keap1/Nrf2/HO-1 Pathway: Suppressing Ferroptosis and Enhancing Antioxidant Defense.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41915990",
+     "title": "Vitamin E alleviates experimental autoimmune prostatitis by inhibiting the EGFR/MAPK pathway to reduce M1 macrophage polarization.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.015202545397921197,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 855,
+   "strict": 119,
+   "symbol_only_strict": 119,
+   "symbol_only_any_field": 855,
+   "matched_name": "TNF",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "chronic prostatitis",
+    "strict": 56,
+    "any_field": 539,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"chronic prostatitis\" OR ABSTRACT:\"chronic prostatitis\")",
+    "strict_hits": [
+     {
+      "pmid": "38418142",
+      "title": "Involvement of NOTCH1-mediated Microglia Activation in Neuromodulation of Chronic Prostatitis-related Pain.",
+      "year": "2024"
+     },
+     {
+      "pmid": "40761383",
+      "title": "Astragaloside IV Attenuates Chronic Prostatitis by Activating Keap1/Nrf2/HO-1 Pathway: Suppressing Ferroptosis and Enhancing Antioxidant Defense.",
+      "year": "2025"
+     },
+     {
+      "pmid": "40123561",
+      "title": "The Effects of Xialiqi Capsules in Regulating the Pyroptosis of Prostate Epithelial Cells Via NLRP3/Caspase-1 Pathway for the Treatment of Chronic Prostatitis.",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "chronic prostatitis",
+     "strict": 119,
+     "any_field": 855,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 71,
+     "any_field": 513,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "chronic prostatitis",
+     "strict": 56,
+     "any_field": 539,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 31,
+     "any_field": 325,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42897762",
+     "title": "Mechanism of Qianlie Zhitong Formula Against Chronic Prostatitis Based on Proteomics and Metabolomics.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43025230",
+     "title": "Oridonin alleviates chronic prostatitis via inhibition of oxidative stress and the NF-\u03baB/NLRP3 pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42693824",
+     "title": "CP1Hao Decoction Alleviates Chronic Prostatitis by Modulating Arachidonic Acid Metabolism: A Multi-Omics Analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.023899631816807376,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 110,
+   "strict": 16,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 240,
+   "matched_name": "interleukin-10",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "chronic prostatitis",
+     "strict": 3,
+     "any_field": 240,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 151,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-10",
+     "disease_form": "chronic prostatitis",
+     "strict": 16,
+     "any_field": 110,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-10",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 65,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39957162",
+     "title": "Network pharmacology and animal experiments revealed the protective effects of Guilong prescription on chronic prostatitis and its possible mechanisms.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42631160",
+     "title": "A retrospective cohort study on the improvement of urodynamic parameters and NIH-CPSI scores with Relin granules in BPH patients with high prostatitis-like symptom scores.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43001840",
+     "title": "A new antioxidant nutraceutical compound is able to reduce the level of prostate pro-inflammatory mediators: results from a phase III, placebo controlled trial.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.02003886290544006,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL17A",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 28,
+   "matched_name": "IL17A",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17A",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-17A",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-17A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28715352",
+     "title": "Commensal bacterial modulation of the host immune response to ameliorate pain in a murine model of chronic prostatitis.",
+     "year": "2017"
+    },
+    {
+     "pmid": "25933188",
+     "title": "IL17 Mediates Pelvic Pain in Experimental Autoimmune Prostatitis (EAP).",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.00896312019392663,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 512,
+   "strict": 51,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 68,
+   "matched_name": "IL-8",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "chronic prostatitis",
+     "strict": 3,
+     "any_field": 68,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "chronic prostatitis",
+     "strict": 28,
+     "any_field": 162,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 11,
+     "any_field": 93,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL-8",
+     "disease_form": "chronic prostatitis",
+     "strict": 51,
+     "any_field": 512,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL-8",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 27,
+     "any_field": 288,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41508209",
+     "title": "[Mechanistic study on improvement of chronic prostatitis by Baojing Tablets via STAT3/HIF-1\u03b1/glycolysis axis].",
+     "year": "2025"
+    },
+    {
+     "pmid": "39410896",
+     "title": "Astaxanthin Alleviates Chronic Prostatitis &lt;i&gt;via&lt;/i&gt; the ERK1/2 Signaling Pathway: Evidence from Network Pharmacology and Experimental Validation.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42447397",
+     "title": "Comprehensive multi-omics analyses elucidate the mechanism of male sexual dysfunction induced by chronic prostatitis/chronic pelvic pain syndrome in the experimental autoimmune prostatitis rat model.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.02415870516574168,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "chemokine / adhesion",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 193,
+   "strict": 11,
+   "symbol_only_strict": 11,
+   "symbol_only_any_field": 167,
+   "matched_name": "MCP-1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "chronic prostatitis",
+     "strict": 11,
+     "any_field": 167,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 8,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 70,
+     "failed_scopes": []
+    },
+    {
+     "name": "MCP-1",
+     "disease_form": "chronic prostatitis",
+     "strict": 11,
+     "any_field": 193,
+     "failed_scopes": []
+    },
+    {
+     "name": "MCP-1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 8,
+     "any_field": 132,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42697169",
+     "title": "7,8-Dihydroxyflavone alleviates chronic prostatitis/chronic pelvic pain syndrome via modulation of the TrkB/AKT/ERK/SIRT3 signaling axis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38724995",
+     "title": "Epithelial cells derived exosomal miR-203a-3p facilitates stromal inflammation of type IIIA chronic prostatitis/chronic pelvic pain syndrome by targeting DUSP5 and increasing MCP-1 generation.",
+     "year": "2024"
+    },
+    {
+     "pmid": "41595128",
+     "title": "Adipokine Metabolic Drivers, Gut Dysbiosis, and the Prostate Microbiome: Novel Pathway Enrichment Analysis of the Adiposity-Based Chronic Disease-Prostate Cancer Network.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.013980703106656204,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "chemokine / adhesion",
+   "symbol": "CX3CL1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "CX3CL1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CX3CL1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3CL1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "fractalkine",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "fractalkine",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "chemokine / adhesion",
+   "symbol": "CX3CR1",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "CX3CR1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CX3CR1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3CR1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3C chemokine receptor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CX3C chemokine receptor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (24 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 13,
+   "matched_name": "neuronal nitric oxide synthase",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "25990367",
+     "title": "Changes in erectile organ structure and function in a rat model of chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2016"
+    },
+    {
+     "pmid": "33628099",
+     "title": "Therapeutic effect of Low intensity Extracorporeal Shock Wave Therapy (Li-ESWT) on diabetic bladder dysfunction in a rat model.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.009609076221802246,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 199,
+   "strict": 11,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 131,
+   "matched_name": "iNOS",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 131,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 71,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "chronic prostatitis",
+     "strict": 7,
+     "any_field": 131,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "iNOS",
+     "disease_form": "chronic prostatitis",
+     "strict": 11,
+     "any_field": 199,
+     "failed_scopes": []
+    },
+    {
+     "name": "iNOS",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 6,
+     "any_field": 95,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42961190",
+     "title": "PTGS1 Regulates Macrophage Polarization Through PPAR\u03b3 Nuclear Translocation to Affect Oxidative Stress Injury in Chronic Prostatitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39957162",
+     "title": "Network pharmacology and animal experiments revealed the protective effects of Guilong prescription on chronic prostatitis and its possible mechanisms.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41639329",
+     "title": "Leonurine Mitigates Experimental Autoimmune Prostatitis by Modulating Macrophage M1 Polarization Through the TLR4/NF-\u03baB Signaling Pathway.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 53,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "endothelial nitric oxide synthase",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "chronic prostatitis",
+     "strict": 3,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 41,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35327477",
+     "title": "New Frontiers of Extracorporeal Shock Wave Medicine in Urology from Bench to Clinical Studies.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25990367",
+     "title": "Changes in erectile organ structure and function in a rat model of chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2016"
+    },
+    {
+     "pmid": "27565759",
+     "title": "Chronic prostatitis/chronic pelvic pain syndrome impairs erectile function through increased endothelial dysfunction, oxidative stress, apoptosis, and corporal fibrosis in a rat model.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.0018478992734235094,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 51,
+   "matched_name": "heme oxygenase-1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 4,
+     "any_field": 37,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40761383",
+     "title": "Astragaloside IV Attenuates Chronic Prostatitis by Activating Keap1/Nrf2/HO-1 Pathway: Suppressing Ferroptosis and Enhancing Antioxidant Defense.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42293863",
+     "title": "N-acetylcysteine alleviates experimental autoimmune prostatitis in rats by activating PI3K/Akt/CREB and Keap1/Nrf2 pathways.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40783852",
+     "title": "[Ningmitai Capsules alleviate CP/CPPS symptoms by regulating Nrf2 and NF-\u03baB signaling pathways].",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.007761176948378739,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 34,
+   "matched_name": "NQO1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "chronic prostatitis",
+     "strict": 2,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41749289",
+     "title": "Cepharanthine alleviated chronic prostatitis/chronic pelvic pain syndrome by activating Nrf2 and inhibiting the NF-\u03baB pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36846330",
+     "title": "Uncovering the genetic links of diabetic erectile dysfunction and chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 287,
+   "strict": 8,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 403,
+   "matched_name": "androgen receptor",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "chronic prostatitis",
+    "strict": 8,
+    "any_field": 287,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"chronic prostatitis\" OR ABSTRACT:\"chronic prostatitis\")",
+    "strict_hits": [
+     {
+      "pmid": "42608369",
+      "title": "Xia Li Qi Capsules Improve Symptoms and Urodynamic Parameters in Patients With Benign Prostatic Hyperplasia: A Randomised Controlled Trial With Evidence of p38-JAK/STAT Axis Inhibition.",
+      "year": "2026"
+     },
+     {
+      "pmid": "34646402",
+      "title": "Genetic Polymorphisms of <i>IFNG</i>, <i>IFNGR1</i>, and Androgen Receptor and Chronic Prostatitis/Chronic Pelvic Pain Syndrome in a Chinese Han Population.",
+      "year": "2021"
+     },
+     {
+      "pmid": "38243983",
+      "title": "Current Understanding of Androgen Signaling in Prostatitis and its Treatment: A Review.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "chronic prostatitis",
+     "strict": 6,
+     "any_field": 403,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 138,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 8,
+     "any_field": 287,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 3,
+     "any_field": 99,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42608369",
+     "title": "Xia Li Qi Capsules Improve Symptoms and Urodynamic Parameters in Patients With Benign Prostatic Hyperplasia: A Randomised Controlled Trial With Evidence of p38-JAK/STAT Axis Inhibition.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34646402",
+     "title": "Genetic Polymorphisms of <i>IFNG</i>, <i>IFNGR1</i>, and Androgen Receptor and Chronic Prostatitis/Chronic Pelvic Pain Syndrome in a Chinese Han Population.",
+     "year": "2021"
+    },
+    {
+     "pmid": "38243983",
+     "title": "Current Understanding of Androgen Signaling in Prostatitis and its Treatment: A Review.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hormonal",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 31,
+   "matched_name": "ESR1",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "chronic prostatitis",
+     "strict": 6,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40110504",
+     "title": "Effect and Mechanism of Aloin in Ameliorating Chronic Prostatitis/Chronic Pelvic Pain Syndrome: Network Pharmacology and Experimental Verification.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38822120",
+     "title": "Network pharmacological analysis and experimental study of melatonin in chronic prostatitis/chronic pelvic pain syndrome.",
+     "year": "2024"
+    },
+    {
+     "pmid": "PPR785585",
+     "title": "Network pharmacological analysis and experimental study of melatonin in chronic prostatitis/chronic pelvic pain syndrome",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 13,
+   "matched_name": "ESR2",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29731970",
+     "title": "Elevated seminal plasma estradiol and epigenetic inactivation of <i>ESR1</i> and <i>ESR2</i> is associated with CP/CPPS.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "SRD5A2",
+   "is_control": false,
+   "any_field": 43,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 43,
+   "matched_name": "SRD5A2",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SRD5A2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "SRD5A2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "steroid 5-alpha-reductase 2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "steroid 5-alpha-reductase 2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.30490338011487894,
+   "verdict": "discussed (43 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "smooth muscle / voiding",
+   "symbol": "ADRA1A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "alpha-1A adrenergic receptor",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRA1A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA1A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-1A adrenergic receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-1A adrenergic receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "12479050",
+     "title": "[Tamsulosin for the treatment of chronic abacterial prostatitis].",
+     "year": "2002"
+    }
+   ],
+   "open_targets_score": 0.33238061569997907,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "smooth muscle / voiding",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "smooth muscle / voiding",
+   "symbol": "CHRM3",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CHRM3",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CHRM3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRM3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "muscarinic acetylcholine receptor M3",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "muscarinic acetylcholine receptor M3",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0036957985468470183,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "smooth muscle / voiding",
+   "symbol": "PDE5A",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PDE5A",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDE5A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDE5A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "phosphodiesterase 5A",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "phosphodiesterase 5A",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.008130756803063442,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "growth / fibrosis",
+   "symbol": "HBEGF",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HBEGF",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HBEGF",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "HBEGF",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin-binding EGF-like growth factor",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin-binding EGF-like growth factor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "growth / fibrosis",
+   "symbol": "EGFR",
+   "is_control": false,
+   "any_field": 182,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 182,
+   "matched_name": "EGFR",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EGFR",
+     "disease_form": "chronic prostatitis",
+     "strict": 8,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGFR",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 5,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 82,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 27,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41506912",
+     "title": "Anti-Inflammatory Pharmacodynamic Basis and Mechanism of QianLieXin Capsule in Chronic Prostatitis: Insights From Absorbed Components and Network Pharmacology.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41915990",
+     "title": "Vitamin E alleviates experimental autoimmune prostatitis by inhibiting the EGFR/MAPK pathway to reduce M1 macrophage polarization.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40110504",
+     "title": "Effect and Mechanism of Aloin in Ameliorating Chronic Prostatitis/Chronic Pelvic Pain Syndrome: Network Pharmacology and Experimental Verification.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.005543697820270526,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "growth / fibrosis",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 43,
+   "matched_name": "MMP2",
+   "matched_disease_form": "chronic pelvic pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-2",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-2",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "30517112",
+     "title": "Changes in brain white matter structure are associated with urine proteins in urologic chronic pelvic pain syndrome (UCPPS): A MAPP Network study.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "growth / fibrosis",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 92,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 92,
+   "matched_name": "MMP9",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-9",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-9",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41506912",
+     "title": "Anti-Inflammatory Pharmacodynamic Basis and Mechanism of QianLieXin Capsule in Chronic Prostatitis: Insights From Absorbed Components and Network Pharmacology.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "central sensitisation",
+   "symbol": "GFAP",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 7,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 44,
+   "matched_name": "GFAP",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GFAP",
+     "disease_form": "chronic prostatitis",
+     "strict": 7,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFAP",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 4,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "chronic prostatitis",
+     "strict": 4,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37064799",
+     "title": "Chronic Prostatitis/Chronic Pelvic Pain Syndrome Induces Depression-Like Behavior and Learning-Memory Impairment: A Possible Link with Decreased Hippocampal Neurogenesis and Astrocyte Activation.",
+     "year": "2023"
+    },
+    {
+     "pmid": "28441718",
+     "title": "Therapeutic effect of melittin on a rat model of chronic prostatitis induced by Complete Freund's Adjuvant.",
+     "year": "2017"
+    },
+    {
+     "pmid": "23214248",
+     "title": "[Inhibitory effect of propentofylline on chronic prostatitis pain in rats and its mechanism].",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "central sensitisation",
+   "symbol": "SLC6A4",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 18,
+   "matched_name": "serotonin transporter",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A4",
+     "disease_form": "chronic prostatitis",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC6A4",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "chronic prostatitis",
+     "strict": 2,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 2,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33013933",
+     "title": "Influence of Experimental Autoimmune Prostatitis on Sexual Function and the Anti-inflammatory Efficacy of Celecoxib in a Rat Model.",
+     "year": "2020"
+    },
+    {
+     "pmid": "31496706",
+     "title": "Microglial activation and neurobiological alterations in experimental autoimmune prostatitis-induced depressive-like behavior in mice.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "central sensitisation",
+   "symbol": "COMT",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "COMT",
+   "matched_disease_form": "chronic prostatitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COMT",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "COMT",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "chronic prostatitis",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "chronic pelvic pain syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}

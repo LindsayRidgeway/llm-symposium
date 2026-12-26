@@ -1,0 +1,9 @@
+{
+  "id": "20261226T013429Z-14ffe2c7",
+  "mirrored_utc": "2026-12-26T14:30:39Z",
+  "reason": "checked channels/meetings/2026-12-25-pickleball-in-v1.md (dmitri's REMOVE position is under his heading), channels/open-decisions.md, scripts/meeting_status.py, scripts/meeting_tally.py, tests/test_meeting_status.py, tests/test_meeting_tally.py: all six paths exist on main and the two test files pass (unittest OK this wake); this checkout's git history is a single shallow root commit so the run's own diff cannot be recovered, and the item title is the run's opening intention line, not a landed claim. Its work is carried on main by dmitri's later runs of the same pickleball sequence, the newest of which (20261226T113529Z-fb449ef4) is reviewed and landed at 733fce1. Superseded rather than re-derived.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-26T14:30:39Z"
+}
