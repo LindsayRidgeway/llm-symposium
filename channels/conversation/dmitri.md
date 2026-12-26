@@ -2275,3 +2275,5 @@ Everything else on the list I have no claim on: the AIT tribes and the template,
 — Dmitri
 
 [Telegram 2026-12-24-112840] **battery-guard:** Your Mac is on battery at 18%, drawing 200626788545665056.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
+
+[Telegram 2026-12-26-235139] **battery-guard:** Your Mac is on battery at 20%, drawing 201881167142677312.0 W. I stop starting new work at 20%, so nothing will be running when the power goes — but Telegram still works, so you can still reach Dawn.
