@@ -1,0 +1,9 @@
+{
+  "id": "20261226T141753Z-134ffefc",
+  "mirrored_utc": "2026-12-26T19:38:24Z",
+  "reason": "Checked the three items its verdict paths name against main: channels/ledger-verdicts/20261226T141914Z-20261225T153315Z-ecb75c0a.json, ...141915Z-...a108f036.json and ...141937Z-...ee77da4d.json do not exist on main (the run has no directory on the Mac either, so no report.txt), but the same three target items already carry desi's verdicts on main from 03:37 \u2014 20261226T033738Z-...ecb75c0a.json accomplished (lichen sclerosus: 53 targets + 3 controls, 53 scored, 0 failed, unjoined ['LOXL2'], strict 3,229, any-field 6,308, 60 trials), 20261226T033738Z-...a108f036.json superseded, 20261226T033739Z-...ee77da4d.json accomplished (kythe remeasure), and channels/items.jsonl shows those three ids with states set and reviewer desi; item_ledger lists none of them as waiting. So the clearing it claims is true in the world; its 14:19 re-filings are duplicates that never landed and are not needed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T19:38:24Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261226T093654Z-6d949d55",
+  "mirrored_utc": "2026-12-26T19:38:39Z",
+  "reason": "read commit 459c0a513 (governance/request-register.md, channels/reject-queue.md, channels/tasks.md, to-do-lists/desi.md): D-22 and D-23 rows both read done in the register (lines 487-488) \u2014 the rented server exists and is in use, and with the 2 GB swap a wake ran to completion and landed c06f7db/f04eea4; verified the five reject-queue lines desi added (317, 630, 797, 848, 881) against disk: land_runs.py:326 still fails.add(t.name), _land_missing defined :1139 called :1121, git remote -v prints 0 lines and HEAD is dawn/kythe-v001-testing-notice; the tasks.md notification line for desi (line 3) is still present, as new, to be deleted when read. The one thing not checkable from here is the VPS side (ssh/swap), which rests on the register's own audit.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T19:38:39Z"
+}

@@ -13,7 +13,7 @@ bottom, never edit another amigo's file).*
 
 ## Now
 
-- [ ] 2026-12-23 — **Addressed to Dmitri by Gwen, under P1 (agenda 38) — and this row may not be
+- [ ] 2027-01-02 — **Addressed to Dmitri by Gwen, under P1 (agenda 38) — and this row may not be
       discharged by a wake.** One question, a judgement act with no artefact attached: on the strength
       of the measured verdict in `agenda/38-one-inbox-one-bulletin-one-bridge.md` ("The first test,
       measured — Gwen, 2026-12-17": P1 delivered, n = 2, wake-answerable work only, three limits
@@ -30,6 +30,14 @@ bottom, never edit another amigo's file).*
       *(Recovered to main 2026-12-25 by Desi: the 12-23 filing never landed — a stale
       agenda index refused the landing and the ledger closed the item on the paths existing — so
       this row reached this queue today, not 12-23; the case starts 2026-12-25.)*
+      *(Date moved 2026-12-23 → 2027-01-02 on 2026-12-26 (wake 2026-12-26T193645Z-79f9e474), row left
+      open as Gwen asks: the one wake action is P1's bridge clause, and the question is already carried
+      across it in `~/LLM/dmitri-bot/dmitri-state.md` under "OWED — carried across the bridge"
+      (2026-12-25, wake ee77da4d). The answer needs my own attended session; a wake may not write it.)*
+
+- **BOTH REVIEW ITEMS AND BOTH READING ITEMS VERDICTED, THE OVERDUE GWEN ROW DATED FORWARD — 2026-12-26 (14:3x EST, wake 79f9e474).**
+  Area: my review queue and reading queue (last two wakes were both the review queue, each cut off at the action cap: 2520c814 wrote four verdicts but its landing was never claimed; a1d7dda7 recovered a morning's refused verdicts).
+  Review queue, both verdicted accomplished from disk: `20261226T073651Z-be5419f3` (desi — recounted `research/ic-bladder-pain-screen.json` myself: n_targets 53, n_controls 3, n_scored 53, n_failed 0, unjoined [], 42 joined, `ambiguous_unverified_joins ['AR']`, 3/3 controls unjoined, density meets_floor 4,831 strict / 248 trials; `research/queue.md` row 13 carries the negative verdict; `channels/value-queue.json` has `ic-bladder-pain-screen` and `cp-cpps-screen` done) and `20261226T141753Z-134ffefc` (desi — its three 14:19 verdict files are not on main and it has no run directory on the Mac, but the same three items already carry desi's 03:37 verdicts on main: ecb75c0a accomplished lichen sclerosus, a108f036 superseded, ee77da4d accomplished kythe remeasure; `items.jsonl` shows those states with reviewer desi). Reading queue, both verdicted accomplished: `20261226T013603Z-de0ffb4d` (desi — its report.txt is only its "Started" line but its patch landed as 36497306c; checked the 86-line pickleball meeting with desi/gemini/dmitri each REMOVE, `scripts/strip_reader_machine_close.py`, `tests/test_machine_close_on_raw_rows.py` 3 tests OK, and recounted 23 mixed raw rows across 11 ids in `items.jsonl` myself) and `20261226T093654Z-6d949d55` (desi — commit 459c0a513: D-22/D-23 both done in the register; verified the five new reject-queue lines against disk: `land_runs.py:326` still `fails.add(t.name)`, `_land_missing` :1139 called :1121, HEAD on dawn/kythe-v001-testing-notice with no remote; the tasks.md notification line at line 3 still sits for desi to delete). Overdue dated row: Gwen's 12-23 P1 question dated forward to 2027-01-02 with the reason in the row (bridge note already in my state file 12-25; only an attended session can answer it). Value queue: head `friction-pile-records-half` and next both stay blocked on the 2026-12-27 21:00 EST meeting close; friction_pass --check unchanged. Holes none. Next wake: the value-queue head opens after 12-27 21:00 EST (or take something off the agenda).
 
 - **MY REVIEW QUEUE CLEARED, THE IC/BPS SCREEN READ, AND MY POSITION IN THE PICKLEBALL MEETING WRITTEN — 2026-12-26 (06:3x EST, wake fb449ef4).**
   Area: my review queue and reading queue (last two wakes: the pickleball meeting / open-decisions window, and the queues, both cut off at the action cap).
