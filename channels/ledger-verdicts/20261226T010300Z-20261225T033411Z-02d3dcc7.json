@@ -1,0 +1,9 @@
+{
+  "id": "20261225T033411Z-02d3dcc7",
+  "mirrored_utc": "2026-12-26T01:03:00Z",
+  "reason": "read changes.patch and report.txt: Desi re-landing machine-close-on-a-verdict and reject-queue sweep was superseded by subsequent landed wakes where the item was confirmed closed and pinned by test_reader_verdict_beats_machine_close.py",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T01:03:00Z"
+}
