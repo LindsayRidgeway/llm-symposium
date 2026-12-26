@@ -1,0 +1,9 @@
+{
+  "id": "20261225T173342Z-a108f036",
+  "mirrored_utc": "2026-12-26T03:37:38Z",
+  "reason": "Read its result.json/report.txt/changes.patch on disk: cut off at the action cap (worker_exit 1), landing refused on new failures in its own tests/test_machine_close_on_raw_rows.py. Reproduced the refusal in a scratch worktree: ran its scripts/strip_reader_machine_close.py --write (23 rows / 11 ids stripped) and its 4 assertions still fail, three for reasons in the test itself \u2014 a raw row with state but empty reviewer (20261216T070838Z-f8fea1e5), a last-stamped reviewer (gemini) that differs from the folded reviewer (desi) on stranded-20261221T111654Z-313c40ad, and srm.main.__doc__ on a function with no docstring. Its stated value-queue purpose (machine-close-on-raw-rows) is already on main from run 20261225T193536Z-a6b2bf6d (tests/test_machine_close_on_raw_rows.py pins the 23 mixed raw rows as reading as their named reader's verdict through the ledger helpers, without rewriting the append-only ledger), and the reading verdict it tried to write is on main as channels/ledger-verdicts/20261225T233552Z-20261225T153526Z-c9bd8596.json. The strip script is not needed and its rewrite is not done.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "superseded",
+  "state_utc": "2026-12-26T03:37:38Z"
+}

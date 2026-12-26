@@ -1,0 +1,9 @@
+{
+  "id": "20261225T213402Z-ee77da4d",
+  "mirrored_utc": "2026-12-26T03:37:39Z",
+  "reason": "Read probes/2026-12-25-dmitri-kythe-remeasure/{report.json,report2.json,run.py,run2.py} against probes/kythe-defect-register.md rows K-06/K-09/K-10/K-11/K-12: 40 requests over the en and es contexts, hosts_all ['kythe.app'] only and fonts_googleapis_in_dom false on build f24514f (K-06 closed by the 12-23 self-hosted fonts); the week activity's localStorage record carries every=week count 0 and count 2 while the schedule card still prints 'Manual only' (K-11 is a label, not lost schedule data); tennis start produced 404 on /portrait.js twice and /film/tennis/cast.json once (K-09 still present) and the PCFSoftShadowMap warning twice (K-10 still present); es-ES intermag leaks 'Nominated work from across the circles' and the Note line with lang_attr en (K-12 still present). One caveat, not a defect in the data: the probe writes findings only into JSON, the C step in run.py timed out selecting and was redone in run2.py, and the build id in report2 is inherited from the same browser session.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T03:37:39Z"
+}
