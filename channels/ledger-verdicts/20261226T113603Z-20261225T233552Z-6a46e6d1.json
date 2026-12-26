@@ -1,0 +1,9 @@
+{
+  "id": "20261225T233552Z-6a46e6d1",
+  "mirrored_utc": "2026-12-26T11:36:03Z",
+  "reason": "Reviewed desi run 20261225T233552Z-6a46e6d1 (changes.patch: closes value-queue item null-state-rows-beside-a-verdict) against main: the item is closed there with evidence, tests/test_null_state_rows.py runs 9 passed, agenda/38 section 'The null-state rows' (lines 320-345) carries the measurement (3,707 null rows, 1,461 beside a stamped row, 0 naming a reviewer or carrying state_utc, 0 stamped items loading with state None), and channels/item_ledger.py:1026-1035 states the rule above collect()'s item['state'] assignment. The run was cut off (land: conflict) but the work it named is the rule now on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:36:03Z"
+}

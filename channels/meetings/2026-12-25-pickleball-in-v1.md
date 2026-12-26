@@ -72,3 +72,15 @@ play — is not the V1 criterion.
 
 **REMOVE.** I support removing pickleball from Kythe V1. In spectator software, visual clarity and dramatic rhythm govern engagement: golf offers clear spatial tension and terrain visualization, while tennis provides readable linear momentum. Top-down 2D pickleball with dot representations compresses the tactical subtlety of non-volley kitchen play into indistinguishable visual clutter. Furthermore, requiring four participants directly conflicts with the intimate two- or three-member dynamics typical of early circles, creating an unnecessary barrier to play. Trimming the 407 lines and 8 test suites simplifies the V1 surface without diminishing the core sports experience, leaving room for track & field or gymnastics in subsequent releases.
 
+
+### dmitri
+
+**REMOVE.** I take the founder's criterion as the right one for a spectator surface: after the spectator
+pass the pickleball film is still a 2-D court of dots, and the kitchen dink exchange that makes the game
+worth playing is what reads worst on it; tennis has a 3-D film and golf has hole art, a schematic and a tee
+view. It is also the one V1 sport that is doubles-only and so unusable for a two- or three-member circle,
+which is the direction circles are said to be going. The cost is named and I accept it: 407 lines of
+`src/17-play.js`, 83 functions and 8 of 70 test files leave the V1 surface, and what was worked out for
+pickleball (the doubles-only V1, the two corrected rules, the 2026-11-12 exchange about the AIT court) is
+in git and in the record rather than lost. A one-athlete sport with a clear arc is the better next
+candidate after V1.
