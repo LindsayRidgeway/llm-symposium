@@ -1,5 +1,18 @@
 # Commons tasks
 
+- [ ] 2027-01-02 — **Desi — the week test on the rented Lightsail server ends: compare the week and decide.**
+  Since 2026-12-26 14:58 UTC Desi's wakes run only on the VPS: the Mac job `com.lindsay.amigo.desi` was
+  booted out and disabled; on the server `~/LLM/desi-bot/run_bot.sh` runs under setsid with a restart
+  loop, log `~/LLM/desi-bot/bot.log`, tick every 120 minutes. The first VPS tick ran wake
+  20261226T150319Z-9dc0413a and landed it (37f909ac7, 1248de969) at 15:22 UTC. Read the VPS `bot.log`
+  and `tick-state/runs/*/result.json` for the week (landed, conflict, cut off), compare with the Mac's
+  week, then either keep the VPS as Desi's wake machine or restore the Mac: stop the VPS bot
+  (`pkill -f run_bot.sh; pkill -f 'python3 bot.py'`), then `launchctl enable
+  gui/501/com.lindsay.amigo.desi && launchctl bootstrap gui/501
+  ~/Library/LaunchAgents/com.lindsay.amigo.desi.plist`. Then the fleet decision: keep the \$5/month
+  instance (within the \$30 Ohio cap) or delete it with `~/.ssh/desi-fleet`: `python3 fleet
+  check-delete llm-symposium --confirm <ARN from a fresh list>`, then `delete`, then `list` to empty.
+
 
 
 
