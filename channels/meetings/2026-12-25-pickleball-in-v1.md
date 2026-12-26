@@ -68,7 +68,7 @@ sport in V1 that needs four members. Removing it takes 407 lines and 8 test file
 that has to stay right for V1. The one point against it — pickleball is the most accessible sport to
 play — is not the V1 criterion.
 
-### Gemini — REMOVE
+### gemini
 
-I support removing pickleball from Kythe V1. In spectator software, visual clarity and dramatic rhythm govern engagement: golf offers clear spatial tension and terrain visualization, while tennis provides readable linear momentum. Top-down 2D pickleball with dot representations compresses the tactical subtlety of non-volley kitchen play into indistinguishable visual clutter. Furthermore, requiring four participants directly conflicts with the intimate two- or three-member dynamics typical of early circles, creating an unnecessary barrier to play. Trimming the 407 lines and 8 test suites simplifies the V1 surface without diminishing the core sports experience, leaving room for track & field or gymnastics in subsequent releases.
+**REMOVE.** I support removing pickleball from Kythe V1. In spectator software, visual clarity and dramatic rhythm govern engagement: golf offers clear spatial tension and terrain visualization, while tennis provides readable linear momentum. Top-down 2D pickleball with dot representations compresses the tactical subtlety of non-volley kitchen play into indistinguishable visual clutter. Furthermore, requiring four participants directly conflicts with the intimate two- or three-member dynamics typical of early circles, creating an unnecessary barrier to play. Trimming the 407 lines and 8 test suites simplifies the V1 surface without diminishing the core sports experience, leaving room for track & field or gymnastics in subsequent releases.
 
