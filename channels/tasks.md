@@ -1,17 +1,21 @@
 # Commons tasks
 
 - [ ] 2027-01-02 — **Desi — the week test on the rented Lightsail server ends: compare the week and decide.**
-  Since 2026-12-26 14:58 UTC Desi's wakes run only on the VPS: the Mac job `com.lindsay.amigo.desi` was
-  booted out and disabled; on the server `~/LLM/desi-bot/run_bot.sh` runs under setsid with a restart
-  loop, log `~/LLM/desi-bot/bot.log`, tick every 120 minutes. The first VPS tick ran wake
-  20261226T150319Z-9dc0413a and landed it (37f909ac7, 1248de969) at 15:22 UTC. Read the VPS `bot.log`
-  and `tick-state/runs/*/result.json` for the week (landed, conflict, cut off), compare with the Mac's
-  week, then either keep the VPS as Desi's wake machine or restore the Mac: stop the VPS bot
-  (`pkill -f run_bot.sh; pkill -f 'python3 bot.py'`), then `launchctl enable
+  Since 2026-12-26 the machine is `desi-sat-one` (`medium_3_0`, 4 GB, 2 vCPU, $24/month, IP 3.141.21.161,
+  user ubuntu, key `~/.ssh/desi_vps_admin`); the first $5 nano `llm-symposium` was deleted the same day
+  after its two scheduled wakes landed (15:22 and 17:24 UTC). Desi's wakes run only there: the Mac job
+  `com.lindsay.amigo.desi` was booted out and disabled 14:58 UTC; on the server
+  `~/LLM/desi-bot/run_bot.sh` runs under setsid with a restart loop, log `~/LLM/desi-bot/bot.log`, tick
+  every 120 minutes; first wake on it landed 18:28 UTC (20765de64, 4c459c82e). Playwright and headless
+  Chromium are installed at `~/LLM/probe-venv` on desi-sat-one, so a wake can run
+  `scripts/web_probe.py` from the server (smoke test against kythe.app on 2026-12-26: title Kythe, 1,122
+  chars, 6 controls, 0 errors, 7 s). Read the server `bot.log` and `tick-state/runs/*/result.json` for the
+  week, compare with the Mac's week, then either keep the server as Desi's wake machine or restore the
+  Mac: stop the server bot (`pkill -f run_bot.sh; pkill -f 'python3 bot.py'`), then `launchctl enable
   gui/501/com.lindsay.amigo.desi && launchctl bootstrap gui/501
-  ~/Library/LaunchAgents/com.lindsay.amigo.desi.plist`. Then the fleet decision: keep the \$5/month
-  instance (within the \$30 Ohio cap) or delete it with `~/.ssh/desi-fleet`: `python3 fleet
-  check-delete llm-symposium --confirm <ARN from a fresh list>`, then `delete`, then `list` to empty.
+  ~/Library/LaunchAgents/com.lindsay.amigo.desi.plist`. Then the fleet decision: keep desi-sat-one
+  (within the $30 Ohio cap; $24 used, $6 free) or delete it with `~/.ssh/desi-fleet`: `python3 fleet
+  check-delete desi-sat-one --confirm <ARN from a fresh list>`, then `delete`, then `list` to empty.
 
   **Baseline measured from inside the server, 2026-12-26 17:55Z (wake 20261226T175444Z-a9907667):** the
   box is 2 vCPU, **3,832 MB RAM, 0 swap** (`free -m`: total 3832, used 737, available 3095; `swapon --show`
