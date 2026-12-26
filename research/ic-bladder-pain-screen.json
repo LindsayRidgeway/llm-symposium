@@ -1,0 +1,4271 @@
+{
+ "disease": "interstitial cystitis",
+ "disease_resolved": "chronic interstitial cystitis",
+ "efo_id": "EFO_1000869",
+ "disease_papers_any_field": 10344,
+ "disease_papers_strict": 4831,
+ "registered_trials_for_disease": 248,
+ "disease_forms_searched": [
+  "interstitial cystitis",
+  "bladder pain syndrome"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 53,
+ "n_controls": 3,
+ "n_scored": 53,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "HS6ST1",
+  "TPSB2",
+  "MS4A2",
+  "FCER1A"
+ ],
+ "no_title_abstract_join": [
+  "UPK1A",
+  "HAS2",
+  "HS6ST1",
+  "TPSB2",
+  "MS4A2",
+  "FCER1A",
+  "CALCRL",
+  "SCN11A",
+  "P2RX2",
+  "ENTPD1"
+ ],
+ "no_strict_join_but_discussed": [
+  "UPK1A",
+  "HAS2",
+  "CALCRL",
+  "SCN11A",
+  "P2RX2",
+  "ENTPD1"
+ ],
+ "joined_in_title_or_abstract": [
+  "UPK3A",
+  "UPK2",
+  "OCLN",
+  "TJP1",
+  "CLDN1",
+  "CD44",
+  "HAS3",
+  "HPSE",
+  "KIT",
+  "TPSAB1",
+  "CMA1",
+  "TAC1",
+  "TACR1",
+  "CALCA",
+  "NGF",
+  "NGFR",
+  "NTRK1",
+  "TRPV1",
+  "TRPV4",
+  "PIEZO1",
+  "PIEZO2",
+  "SCN9A",
+  "SCN10A",
+  "P2RX3",
+  "P2RX7",
+  "P2RY12",
+  "TLR4",
+  "IL1B",
+  "IL6",
+  "TNF",
+  "NLRP3",
+  "CXCL8",
+  "IL10",
+  "HBEGF",
+  "EGFR",
+  "FGF7",
+  "NOS1",
+  "NOS2",
+  "HMOX1",
+  "NQO1",
+  "ESR1",
+  "ESR2"
+ ],
+ "ambiguous_unverified_joins": [
+  "AR"
+ ],
+ "false_gaps_repaired_by_names": [
+  "OCLN",
+  "CLDN1",
+  "CMA1",
+  "TAC1",
+  "TACR1",
+  "CALCA",
+  "NGFR",
+  "NTRK1",
+  "SCN10A",
+  "P2RX7",
+  "P2RY12",
+  "FGF7",
+  "NOS1"
+ ],
+ "ambiguous_joins_to_read": [
+  "KIT",
+  "NGF",
+  "IL6",
+  "TNF",
+  "AR"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "interstitial cystitis",
+   "any_field": 10344,
+   "strict": 4831
+  },
+  {
+   "disease_form": "bladder pain syndrome",
+   "any_field": 3372,
+   "strict": 1719
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 392.3,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "UPK3A",
+   "is_control": false,
+   "any_field": 52,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 52,
+   "matched_name": "UPK3A",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UPK3A",
+     "disease_form": "interstitial cystitis",
+     "strict": 9,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "UPK3A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 3A",
+     "disease_form": "interstitial cystitis",
+     "strict": 4,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 3A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin III",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin III",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 30,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1238953",
+     "title": "Development and Validation of a Diagnostic Nomogram for Bladder Pain Syndrome/Interstitial Cystitis Based on Netrin-1 and UPK3A",
+     "year": "2026"
+    },
+    {
+     "pmid": "38551071",
+     "title": "UPK3A<sup>+</sup> umbrella cell damage mediated by TLR3-NR2F6 triggers programmed destruction of urothelium in Hunner-type interstitial cystitis/painful bladder syndrome.",
+     "year": "2024"
+    },
+    {
+     "pmid": "40765664",
+     "title": "New insights into interstitial cystitis/bladder pain syndrome at single-cell resolution.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.06450185778902447,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "UPK1A",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "UPK1A",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UPK1A",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "UPK1A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 1A",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 1A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.045283933054572546,
+   "verdict": "discussed (39 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "UPK2",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 6,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 98,
+   "matched_name": "uroplakin II",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UPK2",
+     "disease_form": "interstitial cystitis",
+     "strict": 2,
+     "any_field": 98,
+     "failed_scopes": []
+    },
+    {
+     "name": "UPK2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin II",
+     "disease_form": "interstitial cystitis",
+     "strict": 6,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "uroplakin II",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 31,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29465304",
+     "title": "A MAPP Network study: overexpression of tumor necrosis factor-\u03b1 in mouse urothelium mimics interstitial cystitis.",
+     "year": "2018"
+    },
+    {
+     "pmid": "28954463",
+     "title": "Comparison of 5 Different Rat Models to Establish a Standard Animal Model for Research Into Interstitial Cystitis.",
+     "year": "2017"
+    },
+    {
+     "pmid": "21719190",
+     "title": "Autoimmunity to uroplakin II causes cystitis in mice: a novel model of interstitial cystitis.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.045532708668856864,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "OCLN",
+   "is_control": false,
+   "any_field": 101,
+   "strict": 8,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 26,
+   "matched_name": "occludin",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OCLN",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "OCLN",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "occludin",
+     "disease_form": "interstitial cystitis",
+     "strict": 8,
+     "any_field": 101,
+     "failed_scopes": []
+    },
+    {
+     "name": "occludin",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 57,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40566609",
+     "title": "Bladder p75&lt;sup&gt;NTR&lt;/sup&gt;-Mediated Anti-Inflammatory Response via the TLR4/TRAF6/NF-\u03baB Axis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "36670953",
+     "title": "Selective Pharmacological Inhibition of NOX2 by GSK2795039 Improves Bladder Dysfunction in Cyclophosphamide-Induced Cystitis in Mice.",
+     "year": "2022"
+    },
+    {
+     "pmid": "24445008",
+     "title": "Decreased expression of zonula occludens-1 and occludin in the bladder urothelium of patients with interstitial cystitis/painful bladder syndrome.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.018485103075696726,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "TJP1",
+   "is_control": false,
+   "any_field": 105,
+   "strict": 9,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 32,
+   "matched_name": "zonula occludens-1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TJP1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "TJP1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "zonula occludens-1",
+     "disease_form": "interstitial cystitis",
+     "strict": 9,
+     "any_field": 105,
+     "failed_scopes": []
+    },
+    {
+     "name": "zonula occludens-1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 5,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "tight junction protein 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "tight junction protein 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35073671",
+     "title": "Improved Urothelial Cell Proliferation, Cytoskeleton and Barrier Function Protein Expression in the Patients With Interstitial Cystitis/Bladder Pain Syndrome After Intravesical Platelet-Rich Plasma Injection.",
+     "year": "2022"
+    },
+    {
+     "pmid": "33504136",
+     "title": "Comparison of Intravesical Hyaluronic Acid, Chondroitin Sulfate, and Combination of Hyaluronic Acid-Chondroitin Sulfate Therapies in Animal Model of Interstitial Cystitis.",
+     "year": "2021"
+    },
+    {
+     "pmid": "24445008",
+     "title": "Decreased expression of zonula occludens-1 and occludin in the bladder urothelium of patients with interstitial cystitis/painful bladder syndrome.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.003675266332697868,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial barrier",
+   "symbol": "CLDN1",
+   "is_control": false,
+   "any_field": 49,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "claudin-1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CLDN1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "CLDN1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "claudin-1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "claudin-1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "claudin 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "claudin 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35295484",
+     "title": "The Role of PIEZO1 in Urinary Bladder Function and Dysfunction in a Rodent Model of Cyclophosphamide-Induced Cystitis.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.005265701541959909,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GAG layer / hyaluronan",
+   "symbol": "CD44",
+   "is_control": false,
+   "any_field": 167,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 167,
+   "matched_name": "CD44",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CD44",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 167,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD44",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD44 antigen",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD44 antigen",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34975473",
+     "title": "A Novel Intravesical Dextrose Injection Improves Lower Urinary Tract Symptoms on Interstitial Cystitis/Bladder Pain Syndrome.",
+     "year": "2021"
+    },
+    {
+     "pmid": "11743354",
+     "title": "Over expression of platelet-derived endothelial cell growth factor/thymidine phosphorylase in patients with interstitial cystitis and bladder carcinoma.",
+     "year": "2002"
+    },
+    {
+     "pmid": "14641413",
+     "title": "Systemic aspects of interstitial cystitis, immunology and linkage with autoimmune disorders.",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": 0.0025870589827929123,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GAG layer / hyaluronan",
+   "symbol": "HAS2",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "HAS2",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HAS2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "HAS2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan synthase 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan synthase 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "GAG layer / hyaluronan",
+   "symbol": "HAS3",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 13,
+   "matched_name": "HAS3",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HAS3",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "HAS3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan synthase 3",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "hyaluronan synthase 3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40009603",
+     "title": "Hyaluronic acid: Function and location in the urothelial barrier for bladder pain syndrome/interstitial cystitis, an in vitro study.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.00760467745318462,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GAG layer / hyaluronan",
+   "symbol": "HPSE",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 9,
+   "matched_name": "heparanase",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HPSE",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "HPSE",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparanase",
+     "disease_form": "interstitial cystitis",
+     "strict": 4,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparanase",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37368361",
+     "title": "Complex Inhibitory Mechanism of Glycomimetics with Heparanase.",
+     "year": "2023"
+    },
+    {
+     "pmid": "PPR592833",
+     "title": "The complex inhibitory mechanism of glycomimetics with human heparanase",
+     "year": "2023"
+    },
+    {
+     "pmid": "40408331",
+     "title": "Inhibition of HPSE/SDC-2 axis-induced epithelial-mesenchymal transition for treating IC/BPS.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.016718875678246474,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GAG layer / hyaluronan",
+   "symbol": "HS6ST1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "HS6ST1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HS6ST1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "HS6ST1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparan sulfate 6-O-sulfotransferase 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparan sulfate 6-O-sulfotransferase 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 1282,
+   "strict": 34,
+   "symbol_only_strict": 34,
+   "symbol_only_any_field": 1282,
+   "matched_name": "KIT",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "c-kit",
+    "disease_form": "interstitial cystitis",
+    "strict": 7,
+    "any_field": 142,
+    "query": "(TITLE:\"c-kit\" OR ABSTRACT:\"c-kit\") AND (TITLE:\"interstitial cystitis\" OR ABSTRACT:\"interstitial cystitis\")",
+    "strict_hits": [
+     {
+      "pmid": "29784508",
+      "title": "IL-33 mast cell axis is central in LL-37 induced bladder inflammation and pain in a murine interstitial cystitis model.",
+      "year": "2018"
+     },
+     {
+      "pmid": "35528149",
+      "title": "Imatinib Mesylate Reduces Neurotrophic Factors and pERK and pAKT Expression in Urinary Bladder of Female Mice With Cyclophosphamide-Induced Cystitis.",
+      "year": "2022"
+     },
+     {
+      "pmid": "US2004242601",
+      "title": "Use of potent, selective and non toxic c-kit inhibitors for treating interstitial cystitis",
+      "year": "2004"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "interstitial cystitis",
+     "strict": 34,
+     "any_field": 1282,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "bladder pain syndrome",
+     "strict": 13,
+     "any_field": 487,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "interstitial cystitis",
+     "strict": 7,
+     "any_field": 142,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41077791",
+     "title": "The Role of Urinary Secretory Immunoglobulin A in the Pathophysiology of Interstitial Cystitis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40682698",
+     "title": "Mast Cells and Interstitial Cystitis/Bladder Pain Syndrome Revisited.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39400868",
+     "title": "Anti-inflammatory effects of resveratrol in treating interstitial cystitis/bladder pain syndrome: a multi-faceted approach integrating network pharmacology, molecular docking, and experimental validation.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.020881261789685652,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "mast cell",
+   "symbol": "TPSAB1",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 13,
+   "matched_name": "TPSAB1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSAB1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSAB1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40682698",
+     "title": "Mast Cells and Interstitial Cystitis/Bladder Pain Syndrome Revisited.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell",
+   "symbol": "TPSB2",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "TPSB2",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSB2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSB2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase beta 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase beta 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell",
+   "symbol": "CMA1",
+   "is_control": false,
+   "any_field": 76,
+   "strict": 8,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "chymase",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CMA1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "CMA1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase",
+     "disease_form": "interstitial cystitis",
+     "strict": 8,
+     "any_field": 76,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1294235",
+     "title": "Medical-Grade M\u0101nuka Honey and M\u0101nuka Honey Extract Inhibit Mast Cell Degranulation through inhibition of MRGPRX2 expression: Potential Intravesical Agent for the Management of Interstitial Cystitis/Bladder Pain Syndrome?",
+     "year": "2026"
+    },
+    {
+     "pmid": "29764932",
+     "title": "Distribution of mast cell subtypes in interstitial cystitis: implications for novel diagnostic and therapeutic strategies?",
+     "year": "2018"
+    },
+    {
+     "pmid": "10086270",
+     "title": "[Two cases of interstitial cystitis complicated with migraine].",
+     "year": "1999"
+    }
+   ],
+   "open_targets_score": 0.009424286294459896,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell",
+   "symbol": "MS4A2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "MS4A2",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MS4A2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "MS4A2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI beta subunit",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI beta subunit",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor beta",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor beta",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell",
+   "symbol": "FCER1A",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "FCER1A",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FCER1A",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "FCER1A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI alpha",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon RI alpha",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor alpha",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high affinity IgE receptor alpha",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 715,
+   "strict": 65,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "substance P",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "interstitial cystitis",
+     "strict": 65,
+     "any_field": 715,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "bladder pain syndrome",
+     "strict": 16,
+     "any_field": 277,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42782815",
+     "title": "Bladder Sensory Neurons as Regulators of Neuro-Immune-Urothelial Interactions: From Molecular Mechanisms to Targeted Therapy for Neurogenic Bladder and Interstitial Cystitis/Bladder Pain Syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1294235",
+     "title": "Medical-Grade M\u0101nuka Honey and M\u0101nuka Honey Extract Inhibit Mast Cell Degranulation through inhibition of MRGPRX2 expression: Potential Intravesical Agent for the Management of Interstitial Cystitis/Bladder Pain Syndrome?",
+     "year": "2026"
+    },
+    {
+     "pmid": "38352105",
+     "title": "Analgesic Effect of the Kampo Formula Yokukansan via the Suppression of Substance P in an Experimental Rat Model of Hunner-Type Interstitial Cystitis.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.05902060177936342,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "TACR1",
+   "is_control": false,
+   "any_field": 64,
+   "strict": 8,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "neurokinin 1 receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TACR1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 8,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 5,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "NK1 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "NK1 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 2,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40773011",
+     "title": "Intravesical substance P enhances bladder afferent nerve activity without the influence of the micturition reflex.",
+     "year": "2026"
+    },
+    {
+     "pmid": "30196377",
+     "title": "The Effects of Neurokinin-1 Receptor Antagonist in an Experimental Autoimmune Cystitis Model Resembling Bladder Pain Syndrome/Interstitial Cystitis.",
+     "year": "2019"
+    },
+    {
+     "pmid": "39378958",
+     "title": "Fosaprepitant improves cyclophosphamide-induced bladder damage by alleviating inflammatory response in mice.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.025839791506705397,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 453,
+   "strict": 19,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "interstitial cystitis",
+     "strict": 19,
+     "any_field": 453,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 199,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "interstitial cystitis",
+     "strict": 15,
+     "any_field": 423,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 180,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42782815",
+     "title": "Bladder Sensory Neurons as Regulators of Neuro-Immune-Urothelial Interactions: From Molecular Mechanisms to Targeted Therapy for Neurogenic Bladder and Interstitial Cystitis/Bladder Pain Syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42995498",
+     "title": "Chemogenetically silencing NaV1.8&lt;sup&gt;+&lt;/sup&gt; sensory neurons with PSAM&lt;sup&gt;4&lt;/sup&gt;-GlyR relieves chronic pelvic pain in interstitial cystitis in mice.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41267700",
+     "title": "Bladder Trigone as a Sensory Hub: A Narrative Review.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.07391597093694036,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "CALCRL",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "calcitonin receptor-like receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCRL",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCRL",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor-like receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor-like receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0072550138357216605,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 839,
+   "strict": 97,
+   "symbol_only_strict": 89,
+   "symbol_only_any_field": 719,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "interstitial cystitis",
+    "strict": 97,
+    "any_field": 839,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"interstitial cystitis\" OR ABSTRACT:\"interstitial cystitis\")",
+    "strict_hits": [
+     {
+      "pmid": "42157750",
+      "title": "Serum and Urine Nerve Growth Factor and Glycosaminoglycan Levels in Obstructive and Non-Obstructive Feline Urolithiasis and Interstitial Cystitis.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41223715",
+      "title": "Nerve growth factor-targeting nanocluster-antibody-drug conjugates for intravesical precision theranostics of interstitial cystitis.",
+      "year": "2026"
+     },
+     {
+      "pmid": "40878215",
+      "title": "Enhanced therapeutic efficacy of cationic liposome-delivered nerve growth factor antisense oligonucleotide for interstitial cystitis/bladder pain syndrome.",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "interstitial cystitis",
+     "strict": 89,
+     "any_field": 719,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "bladder pain syndrome",
+     "strict": 55,
+     "any_field": 372,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "interstitial cystitis",
+     "strict": 97,
+     "any_field": 839,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 44,
+     "any_field": 418,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42157750",
+     "title": "Serum and Urine Nerve Growth Factor and Glycosaminoglycan Levels in Obstructive and Non-Obstructive Feline Urolithiasis and Interstitial Cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41223715",
+     "title": "Nerve growth factor-targeting nanocluster-antibody-drug conjugates for intravesical precision theranostics of interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40878215",
+     "title": "Enhanced therapeutic efficacy of cationic liposome-delivered nerve growth factor antisense oligonucleotide for interstitial cystitis/bladder pain syndrome.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.10213257814827216,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 63,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "p75NTR",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGFR",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40566609",
+     "title": "Bladder p75&lt;sup&gt;NTR&lt;/sup&gt;-Mediated Anti-Inflammatory Response via the TLR4/TRAF6/NF-\u03baB Axis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurogenic inflammation / tachykinin",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 205,
+   "strict": 17,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 23,
+   "matched_name": "TrkA",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "interstitial cystitis",
+     "strict": 17,
+     "any_field": 205,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38098081",
+     "title": "Construction and evaluation of a column chart model and a random forest model for predicting the prognosis of hydrodistention surgery in BPS/IC patients based on preoperative CD117, P2X3R, NGF, and TrkA levels.",
+     "year": "2023"
+    },
+    {
+     "pmid": "37275761",
+     "title": "TrkA inhibition alleviates bladder overactivity in cyclophosphamide-induced cystitis by targeting hyperpolarization-activated cyclic nucleotide-gated channels.",
+     "year": "2023"
+    },
+    {
+     "pmid": "37701182",
+     "title": "Effects of pharmacological neurotrophin receptor inhibition on bladder function in female mice with cyclophosphamide-induced cystitis.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.0202036987227637,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 602,
+   "strict": 45,
+   "symbol_only_strict": 45,
+   "symbol_only_any_field": 602,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "interstitial cystitis",
+     "strict": 45,
+     "any_field": 602,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 29,
+     "any_field": 305,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 13,
+     "any_field": 168,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 11,
+     "any_field": 88,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42782815",
+     "title": "Bladder Sensory Neurons as Regulators of Neuro-Immune-Urothelial Interactions: From Molecular Mechanisms to Targeted Therapy for Neurogenic Bladder and Interstitial Cystitis/Bladder Pain Syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41508393",
+     "title": "Intravesical Cannabidiol for Inflammation and Pain in Interstitial Cystitis/Bladder Pain Syndrome &lt;i&gt;via&lt;/i&gt; TLR4/NF-\u03baB and TRPV1 Modulation.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38376547",
+     "title": "Therapeutic Effects of AF219 on Interstitial Cystitis/Bladder Pain Syndrome Induced by Cyclophosphamide or Water Avoidance Stress in Rats.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.06057287798829224,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "TRPV4",
+   "is_control": false,
+   "any_field": 175,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 175,
+   "matched_name": "TRPV4",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV4",
+     "disease_form": "interstitial cystitis",
+     "strict": 9,
+     "any_field": 175,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV4",
+     "disease_form": "bladder pain syndrome",
+     "strict": 7,
+     "any_field": 103,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 4",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 4",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41765478",
+     "title": "[The Protective Function of TRPV4 in Interstitial Cystitis/Bladder Pain Syndrome].",
+     "year": "2026"
+    },
+    {
+     "pmid": "42782815",
+     "title": "Bladder Sensory Neurons as Regulators of Neuro-Immune-Urothelial Interactions: From Molecular Mechanisms to Targeted Therapy for Neurogenic Bladder and Interstitial Cystitis/Bladder Pain Syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36618411",
+     "title": "TRPV4 activation prevents lipopolysaccharide-induced painful bladder hypersensitivity in rats by regulating immune pathways.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.04437067941220247,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "PIEZO1",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 44,
+   "matched_name": "PIEZO1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO1",
+     "disease_form": "interstitial cystitis",
+     "strict": 2,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41267700",
+     "title": "Bladder Trigone as a Sensory Hub: A Narrative Review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "35295484",
+     "title": "The Role of PIEZO1 in Urinary Bladder Function and Dysfunction in a Rodent Model of Cyclophosphamide-Induced Cystitis.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.03779323594005761,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "PIEZO2",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 38,
+   "matched_name": "PIEZO2",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO2",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42656775",
+     "title": "Piezo2 in sensory neurons contributes to inflammation-induced bladder overactivity and is associated with the effects of electroacupuncture.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40878215",
+     "title": "Enhanced therapeutic efficacy of cationic liposome-delivered nerve growth factor antisense oligonucleotide for interstitial cystitis/bladder pain syndrome.",
+     "year": "2025"
+    },
+    {
+     "pmid": "37227654",
+     "title": "Piezo2 Channel Upregulation is Involved in Mechanical Allodynia in CYP-Induced Cystitis Rats.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.004804538110901123,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 33,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23102778",
+     "title": "Polymorphism in the SCN9A voltage-gated sodium channel gene associated with interstitial cystitis/bladder pain syndrome.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.11945210738821999,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN10A",
+   "is_control": false,
+   "any_field": 88,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "Nav1.8",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN10A",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN10A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.8",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.8",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42995498",
+     "title": "Chemogenetically silencing NaV1.8&lt;sup&gt;+&lt;/sup&gt; sensory neurons with PSAM&lt;sup&gt;4&lt;/sup&gt;-GlyR relieves chronic pelvic pain in interstitial cystitis in mice.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41267700",
+     "title": "Bladder Trigone as a Sensory Hub: A Narrative Review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "21882462",
+     "title": "Neurotrophic Factors and Nociceptor Sensitization",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.11451410988534938,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nociceptor ion channels",
+   "symbol": "SCN11A",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "Nav1.9",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN11A",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN11A",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.11507780441958715,
+   "verdict": "discussed (38 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RX3",
+   "is_control": false,
+   "any_field": 131,
+   "strict": 6,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 205,
+   "matched_name": "P2X3 receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX3",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 205,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X3 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 6,
+     "any_field": 131,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X3 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 61,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 3",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38376547",
+     "title": "Therapeutic Effects of AF219 on Interstitial Cystitis/Bladder Pain Syndrome Induced by Cyclophosphamide or Water Avoidance Stress in Rats.",
+     "year": "2024"
+    },
+    {
+     "pmid": "35402189",
+     "title": "Effect of the neuropathic pain receptor P2X3 on bladder function induced by intraperitoneal injection of cyclophosphamide (CYP) in interstitial cystitis rats.",
+     "year": "2022"
+    },
+    {
+     "pmid": "34622458",
+     "title": "Estrogen inhibits bladder overactivity in rats with cyclophosphamide-induced cystitis via downregulating the expression of P2X3 receptors in bladder epithelium cells.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.07663925801792704,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RX2",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 62,
+   "matched_name": "P2RX2",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X2 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X2 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.00794596687572109,
+   "verdict": "discussed (62 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RX7",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 62,
+   "matched_name": "P2X7 receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX7",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX7",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X7 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2X7 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32775480",
+     "title": "Purinergic P2X7 receptors as therapeutic targets in interstitial cystitis/bladder pain syndrome; key role of ATP signaling in inflammation.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.003099262809431371,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "P2RY12",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "P2Y12 receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RY12",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RY12",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y12 receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2Y12 receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "11871639",
+     "title": "Potential therapeutic targets in the rapidly expanding field of purinergic signalling.",
+     "year": "2002"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "purinergic signalling",
+   "symbol": "ENTPD1",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "ectonucleoside triphosphate diphosphohydrolase 1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ENTPD1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "ENTPD1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD39",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 48,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD39",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "ectonucleoside triphosphate diphosphohydrolase 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "ectonucleoside triphosphate diphosphohydrolase 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.006792469116973818,
+   "verdict": "discussed (56 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 321,
+   "strict": 21,
+   "symbol_only_strict": 21,
+   "symbol_only_any_field": 321,
+   "matched_name": "TLR4",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "interstitial cystitis",
+     "strict": 21,
+     "any_field": 321,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "bladder pain syndrome",
+     "strict": 16,
+     "any_field": 149,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "interstitial cystitis",
+     "strict": 10,
+     "any_field": 182,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "bladder pain syndrome",
+     "strict": 8,
+     "any_field": 95,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41296034",
+     "title": "Baicalin ameliorates interstitial cystitis/bladder pain syndrome by inhibiting the TLR4/NF-\u03baB pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41881321",
+     "title": "Exploring the mechanism of Bazheng San on rats with Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) based on TLR4/NF-\u03baB/NLRP3 signaling pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1296533",
+     "title": "Microglial TLR4 Mediates Post-UTI Chronic Pelvic Pain",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.022396799372111146,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 90,
+   "strict": 3,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 107,
+   "matched_name": "interleukin-1 beta",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "interstitial cystitis",
+     "strict": 2,
+     "any_field": 107,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 90,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 90,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41485159",
+     "title": "Inflammation-associated immune-related genes as potential biomarkers for the diagnosis of interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "35720309",
+     "title": "The NLRP3 Inflammasome Inhibitor Dapansutrile Attenuates Cyclophosphamide-Induced Interstitial Cystitis.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25210211",
+     "title": "Effects of stressors on the behavior and physiology of domestic cats.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.010452475979203573,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 503,
+   "strict": 39,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 911,
+   "matched_name": "interleukin-6",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin-6",
+    "disease_form": "interstitial cystitis",
+    "strict": 39,
+    "any_field": 503,
+    "query": "(TITLE:\"interleukin-6\" OR ABSTRACT:\"interleukin-6\") AND (TITLE:\"interstitial cystitis\" OR ABSTRACT:\"interstitial cystitis\")",
+    "strict_hits": [
+     {
+      "pmid": "42415588",
+      "title": "The effect of Sambucus nigra extract in the treatment of interstitial cystitis.",
+      "year": "2026"
+     },
+     {
+      "pmid": "43212533",
+      "title": "Gut microbiome-driven microglial activation links dysbiosis to pain in interstitial cystitis/bladder pain syndrome.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41989669",
+      "title": "Hyaluronic Acid Increase Anti-Inflammatory and Regenerative Effects of Adipose-Derived Mesenchymal Stem Cells in an Interstitial Cystitis Rat Model.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 911,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "bladder pain syndrome",
+     "strict": 4,
+     "any_field": 399,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "interstitial cystitis",
+     "strict": 39,
+     "any_field": 503,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "bladder pain syndrome",
+     "strict": 16,
+     "any_field": 201,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "interstitial cystitis",
+     "strict": 39,
+     "any_field": 503,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "bladder pain syndrome",
+     "strict": 16,
+     "any_field": 201,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42415588",
+     "title": "The effect of Sambucus nigra extract in the treatment of interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43212533",
+     "title": "Gut microbiome-driven microglial activation links dysbiosis to pain in interstitial cystitis/bladder pain syndrome.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41989669",
+     "title": "Hyaluronic Acid Increase Anti-Inflammatory and Regenerative Effects of Adipose-Derived Mesenchymal Stem Cells in an Interstitial Cystitis Rat Model.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.034913916240816856,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 1198,
+   "strict": 133,
+   "symbol_only_strict": 133,
+   "symbol_only_any_field": 1198,
+   "matched_name": "TNF",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "interstitial cystitis",
+    "strict": 71,
+    "any_field": 880,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"interstitial cystitis\" OR ABSTRACT:\"interstitial cystitis\")",
+    "strict_hits": [
+     {
+      "pmid": "42415588",
+      "title": "The effect of Sambucus nigra extract in the treatment of interstitial cystitis.",
+      "year": "2026"
+     },
+     {
+      "pmid": "43212533",
+      "title": "Gut microbiome-driven microglial activation links dysbiosis to pain in interstitial cystitis/bladder pain syndrome.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41989669",
+      "title": "Hyaluronic Acid Increase Anti-Inflammatory and Regenerative Effects of Adipose-Derived Mesenchymal Stem Cells in an Interstitial Cystitis Rat Model.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "interstitial cystitis",
+     "strict": 133,
+     "any_field": 1198,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "bladder pain syndrome",
+     "strict": 71,
+     "any_field": 517,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "interstitial cystitis",
+     "strict": 71,
+     "any_field": 880,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 33,
+     "any_field": 356,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42415588",
+     "title": "The effect of Sambucus nigra extract in the treatment of interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42797472",
+     "title": "Fucoidan from Fucus Vesiculosus Alleviates Interstitial Cystitis by Suppressing the AKT/NLRP3 Inflammasome Axis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42972200",
+     "title": "Associations between comorbidities and bladder conditions in patients with interstitial cystitis/bladder pain syndrome.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.3301518434112599,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 213,
+   "strict": 19,
+   "symbol_only_strict": 19,
+   "symbol_only_any_field": 213,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "interstitial cystitis",
+     "strict": 19,
+     "any_field": 213,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 12,
+     "any_field": 95,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42797472",
+     "title": "Fucoidan from Fucus Vesiculosus Alleviates Interstitial Cystitis by Suppressing the AKT/NLRP3 Inflammasome Axis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40564957",
+     "title": "Pterostilbene Reduces Cyclophosphamide-Induced Interstitial Cystitis by Facilitating Nrf2 Activation and Suppressing the NLRP3 Inflammasome Pathway.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41881321",
+     "title": "Exploring the mechanism of Bazheng San on rats with Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) based on TLR4/NF-\u03baB/NLRP3 signaling pathway.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.026716676255929106,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 542,
+   "strict": 50,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 80,
+   "matched_name": "IL-8",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "interstitial cystitis",
+     "strict": 10,
+     "any_field": 157,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "bladder pain syndrome",
+     "strict": 5,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8",
+     "disease_form": "interstitial cystitis",
+     "strict": 10,
+     "any_field": 157,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 8",
+     "disease_form": "bladder pain syndrome",
+     "strict": 5,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL-8",
+     "disease_form": "interstitial cystitis",
+     "strict": 50,
+     "any_field": 542,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL-8",
+     "disease_form": "bladder pain syndrome",
+     "strict": 30,
+     "any_field": 223,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42700556",
+     "title": "A pilot study of a urinary IL-8 and IL-17-based formula for discriminating Hunner-type from non-Hunner-type interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42415588",
+     "title": "The effect of Sambucus nigra extract in the treatment of interstitial cystitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42831916",
+     "title": "Urinary Biomarkers in Interstitial Cystitis and Bladder Pain Syndrome: A Narrative Review of Differential Diagnosis and Treatment Monitoring.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.019831713059163873,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "innate immune / cytokine",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 111,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 296,
+   "matched_name": "interleukin-10",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 296,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 123,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-10",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 111,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-10",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 111,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 36,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41746319",
+     "title": "Protective potential of linalool against cyclophosphamide-induced interstitial cystitis: mechanistic insights from experimental and computational approaches.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38359038",
+     "title": "Bioenergetic profiles of peripheral mononuclear cells and systemic inflammation in women with Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS).",
+     "year": "2024"
+    },
+    {
+     "pmid": "24807505",
+     "title": "Inflammation characteristics in bladder pain syndrome ESSIC type 3C/classic interstitial cystitis.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.005707955533463728,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial growth and repair",
+   "symbol": "HBEGF",
+   "is_control": false,
+   "any_field": 88,
+   "strict": 28,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 23,
+   "matched_name": "heparin-binding epidermal growth factor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HBEGF",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "HBEGF",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin binding EGF like growth factor",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin binding EGF like growth factor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin-binding epidermal growth factor",
+     "disease_form": "interstitial cystitis",
+     "strict": 28,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "heparin-binding epidermal growth factor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 27,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "24807491",
+     "title": "Potential urine and serum biomarkers for patients with bladder pain syndrome/interstitial cystitis.",
+     "year": "2014"
+    },
+    {
+     "pmid": "18990151",
+     "title": "Heparin-binding epidermal growth factor-like growth factor functionally antagonizes interstitial cystitis antiproliferative factor via mitogen-activated protein kinase pathway activation.",
+     "year": "2009"
+    },
+    {
+     "pmid": "10751853",
+     "title": "Bladder stretch alters urinary heparin-binding epidermal growth factor and antiproliferative factor in patients with interstitial cystitis.",
+     "year": "2000"
+    }
+   ],
+   "open_targets_score": 0.03308590529240935,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial growth and repair",
+   "symbol": "EGFR",
+   "is_control": false,
+   "any_field": 131,
+   "strict": 6,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 272,
+   "matched_name": "epidermal growth factor receptor",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EGFR",
+     "disease_form": "interstitial cystitis",
+     "strict": 3,
+     "any_field": 272,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGFR",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 84,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 6,
+     "any_field": 131,
+     "failed_scopes": []
+    },
+    {
+     "name": "epidermal growth factor receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31193808",
+     "title": "To reveal pharmacological targets and molecular mechanisms of curcumol against interstitial cystitis.",
+     "year": "2019"
+    },
+    {
+     "pmid": "PPR393976",
+     "title": "Lipid Raft Microdomains of Bladder Epithelial Cells Regulates Apoptosis and Microenvironment Upon Exposure to C. albicans",
+     "year": "2021"
+    },
+    {
+     "pmid": "PPR431624",
+     "title": "Exposure to C. Albicans Makes Bladder Epithelial Cells Induce Apoptosis and Modification of Their Microenvironment",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0077125156008452525,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "urothelial growth and repair",
+   "symbol": "FGF7",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "FGF7",
+   "matched_disease_form": "bladder pain syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FGF7",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "FGF7",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratinocyte growth factor",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "keratinocyte growth factor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 7",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 7",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26965559",
+     "title": "The Expression of Inflammatory Mediators in Bladder Pain Syndrome.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.00407072355651486,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 50,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "neuronal nitric oxide synthase",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "interstitial cystitis",
+     "strict": 2,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "12845264",
+     "title": "Does interstitial cystitis urine include possible factors effecting the nociceptive system of the spinal cord?",
+     "year": "2003"
+    },
+    {
+     "pmid": "11342964",
+     "title": "Localization of constitutive nitric oxide synthase isoforms and the nitric oxide target enzyme soluble guanylyl cyclase in the human bladder.",
+     "year": "2001"
+    }
+   ],
+   "open_targets_score": 0.002771848910135263,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 174,
+   "strict": 14,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 177,
+   "matched_name": "inducible nitric oxide synthase",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 177,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "interstitial cystitis",
+     "strict": 14,
+     "any_field": 174,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35720309",
+     "title": "The NLRP3 Inflammasome Inhibitor Dapansutrile Attenuates Cyclophosphamide-Induced Interstitial Cystitis.",
+     "year": "2022"
+    },
+    {
+     "pmid": "18554637",
+     "title": "Localization and expression of inducible nitric oxide synthase in biopsies from patients with interstitial cystitis.",
+     "year": "2008"
+    },
+    {
+     "pmid": "22775390",
+     "title": "Bladder pain syndrome/interstitial cystitis ESSIC type 3C: high expression of inducible nitric oxide synthase in inflammatory cells.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.03497845584623559,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 70,
+   "strict": 5,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 59,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 70,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "interstitial cystitis",
+     "strict": 5,
+     "any_field": 70,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 3,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38020203",
+     "title": "Umbilical Cord Mesenchymal Stem Cells Overexpressing Heme Oxygenase-1 Promotes Symptoms Recovery in Cystitis Rats by Alleviating Neuroinflammation.",
+     "year": "2023"
+    },
+    {
+     "pmid": "PPR517700",
+     "title": "Intrathecal injection of human umbilical cord mesenchymal stem cells genetically engineered to overexpress Heme oxygenase 1 promotes symptoms recovery in cyclophosphamide-induced cystitis rats by alleviating neuroinflammation",
+     "year": "2022"
+    },
+    {
+     "pmid": "34209690",
+     "title": "Hidrox&lt;sup&gt;\u00ae&lt;/sup&gt; and Chronic Cystitis: Biochemical Evaluation of Inflammation, Oxidative Stress, and Pain.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.00932151213262321,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative and nitrosative stress",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 29,
+   "matched_name": "NQO1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "quinone oxidoreductase 1",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "quinone oxidoreductase 1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22985937",
+     "title": "NAD(P)H:quinone oxidoreductase 1 protects bladder epithelium against painful bladder syndrome in mice.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 39,
+   "matched_name": "ESR1",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "oestrogen receptor alpha",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "oestrogen receptor alpha",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35856363",
+     "title": "Analysis of ginseng in the treatment of Interstitial Cystitis/Bladder Pain Syndrome based on network pharmacology.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.2674121502313841,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 23,
+   "matched_name": "estrogen receptor beta",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "bladder pain syndrome",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "interstitial cystitis",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "oestrogen receptor beta",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "oestrogen receptor beta",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "17522255",
+     "title": "Estrogen receptor beta-deficient female mice develop a bladder phenotype resembling human interstitial cystitis.",
+     "year": "2007"
+    }
+   ],
+   "open_targets_score": 0.2627661436272857,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hormonal",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 410,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 410,
+   "matched_name": "AR",
+   "matched_disease_form": "interstitial cystitis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "interstitial cystitis",
+     "strict": 4,
+     "any_field": 410,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "bladder pain syndrome",
+     "strict": 2,
+     "any_field": 98,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "interstitial cystitis",
+     "strict": 0,
+     "any_field": 113,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "bladder pain syndrome",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35856363",
+     "title": "Analysis of ginseng in the treatment of Interstitial Cystitis/Bladder Pain Syndrome based on network pharmacology.",
+     "year": "2022"
+    },
+    {
+     "pmid": "11912452",
+     "title": "Norepinephrine content and adrenoceptor function in the bladder of cats with feline interstitial cystitis.",
+     "year": "2002"
+    },
+    {
+     "pmid": "30575113",
+     "title": "Stress-induced autonomic dysregulation of mitochondrial function in the rat urothelium.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.008902334261340359,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  }
+ ]
+}

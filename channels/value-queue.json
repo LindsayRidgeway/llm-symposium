@@ -913,10 +913,20 @@
       "id": "ic-bladder-pain-screen",
       "title": "Interstitial cystitis / bladder pain syndrome \u2014 the next queued disease screen (row 13: 4,793 strict, 242 trials)",
       "done_when": "research/ic-bladder-pain.md and research/ic-bladder-pain-screen.json carry its targets and 3 null controls scored with the density gate and the joined/unjoined split recorded, research/queue.md row 13 updated the way rows 10 and 12 were, and the verdict is negative or names one candidate with its pre-check",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "agenda/07-disease-research.md"
+      "thread": "agenda/07-disease-research.md",
+      "done_on": "2026-12-26",
+      "evidence": "research/ic-bladder-pain.md + research/ic-bladder-pain-screen.json (53 targets + 3 controls, 0 failed, 0/53 unjoined, negative; queue.md row 13 updated)"
+    },
+    {
+      "id": "cp-cpps-screen",
+      "title": "Chronic prostatitis / chronic pelvic pain syndrome \u2014 the next queued disease screen (row 11: 3,512 strict)",
+      "done_when": "research/cp-cpps.md and research/cp-cpps-screen.json carry its targets and 3 null controls scored with the density gate and the joined/unjoined split recorded, research/queue.md row 11 updated the way rows 10, 12 and 13 were, and the verdict is negative or names one candidate with its pre-check",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
