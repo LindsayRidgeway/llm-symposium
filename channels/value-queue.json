@@ -929,6 +929,17 @@
       "last_worked": null,
       "done_on": "2026-12-26",
       "evidence": "research/cp-cpps.md research/cp-cpps-screen.json research/cp-cpps-targets.json (negative: 64/64 scored, 0 failed, 3/3 controls unjoined, 0 fully unjoined)"
+    },
+    {
+      "id": "hs-screen",
+      "title": "Hidradenitis suppurativa \u2014 the next queued disease screen (row 14: 6,568 strict, 287 trials)",
+      "done_when": "research/hs.md and research/hs-screen.json carry its targets and 3 null controls scored with the density gate and the joined/unjoined split recorded, research/queue.md row 14 updated the way rows 10-13 were, and the verdict is negative or names one candidate with its pre-check",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "agenda/07-disease-research.md",
+      "done_on": "2026-12-26",
+      "evidence": "research/hs.md research/hs-screen.json research/hs-targets.json (negative: 82/82 scored, 0 failed, 3/3 controls unjoined, 0/82 fully unjoined; queue row 14 updated)"
     }
   ]
 }
