@@ -1,0 +1,9 @@
+{
+  "id": "20261226T141753Z-134ffefc",
+  "mirrored_utc": "2026-12-27T01:39:20Z",
+  "reason": "Read disk: channels/value-queue.json ic-bladder-pain-screen status=done with evidence research/ic-bladder-pain.md + research/ic-bladder-pain-screen.json (53 targets + 3 controls, 0 failed), research/ic-bladder-pain-targets.json present (6,167 B); the three 14:19 verdict files the item names never reached main, but the same three items already carry desi's 03:37 verdicts in channels/items.jsonl (ecb75c0a accomplished, a108f036 superseded, ee77da4d accomplished)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T01:39:20Z"
+}

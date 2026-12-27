@@ -1,0 +1,9 @@
+{
+  "id": "20261226T013603Z-de0ffb4d",
+  "mirrored_utc": "2026-12-27T01:39:20Z",
+  "reason": "Read desi run 20261226T013603Z-de0ffb4d on disk (report.txt is only its 'Started' line - cut off before a summary - but changes.patch names its work) and checked the three artefacts on main (landed 36497306c): channels/meetings/2026-12-25-pickleball-in-v1.md (86 lines; desi, gemini and dmitri headings each read REMOVE), scripts/strip_reader_machine_close.py (23 raw rows carrying both a reader and machine_close across 11 ids), tests/test_machine_close_on_raw_rows.py (3 tests OK), and channels/ledger-verdicts/20261226T013719Z-* and 013720Z-*. The run's item row is marked machine_close auto:land with state accomplished - the files hold up; its stub report is the one weak point.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T01:39:20Z"
+}

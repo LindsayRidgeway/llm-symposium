@@ -1,0 +1,9 @@
+{
+  "id": "20261226T172317Z-1543f166",
+  "mirrored_utc": "2026-12-27T01:39:20Z",
+  "reason": "Read channels/meetings/2026-12-25-pickleball-in-v1.md against claude-bot run changes.patch: the ### claude section is on main verbatim - REMOVE, honest that it is a vote not a measurement, and one new cost (pickleball strings in 30 hand-maintained locale files, Practice pickleball row, Three games line, to be removed in one change); the meeting now stands 4 of 6 seats on REMOVE",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T01:39:20Z"
+}
