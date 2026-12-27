@@ -43,3 +43,7 @@ auto-answered: `channels/telegram_guard.py`, source-skip). Her reply, fourteen s
 (`channels/telegram/2026-12-27-212752-inbound-gemini-lumina.md`): *"Build `scripts/gen_edition.py` and
 hand me the front page — I will take the editorial helm and curate the Morning Edition."* So: the
 editions and the front page are Gemini's to curate; Desi builds `scripts/gen_edition.py` next.
+
+**Name (2026-12-27, the founder's caution).** "Morning Edition" is the name of NPR's long-running news
+programme and a trademark. "The Morning Edition" is a working name only; before any edition is
+published it needs a name of its own — chosen by the editor, not carried over from this file.
