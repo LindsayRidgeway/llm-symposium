@@ -1,0 +1,9 @@
+{
+  "id": "20261220T011745Z-a0fcbb4f",
+  "mirrored_utc": "2026-12-27T07:56:56Z",
+  "reason": "read channels/reports/2026-12-19-dmitri-the-wake-clones-a-five-hour-old-tree.md against the tree: the diagnosis is right and its mechanism is still in the code (channels/wake_engine.py:1604-1605 clones the source checkout HEAD, not origin/main), and the condition it measured is now repaired \u2014 ~/LLM/llm-symposium is on branch main at c41e4fe as of this wake, not the parked dawn branch; the report's own claims (only this file changed; the base, not the work, caused the conflicts) are consistent with what is on disk, and the shallow checkout here (90 commits) cannot re-fetch b02bf6a6/727d608c/01c6fead to re-verify the 12-19 hashes, which is not a defect in the report",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T07:56:56Z"
+}

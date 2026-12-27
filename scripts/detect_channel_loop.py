@@ -22,6 +22,12 @@ PAUSE_FLAG = CH / ".paused_autoreply"
 ALERT = CH / "alerts.md"
 RISK_COUNT = 15          # records with the same (direction, subject) within the window
 WINDOW_DAYS = 1
+# channels/telegram was added 2026-12-27 (Desi) because R-012 named this watchdog as one of
+# the conditions before bot-to-bot replies may be enabled: Telegram bot-to-bot is on (2026-11-13)
+# and this script watched mail only. Measured that day: 68 files in channels/telegram, the largest
+# same-day (dir, subject) count is 10 (2026-12-13 outbound-battery-guard), below RISK_COUNT=15,
+# so adding the directory changes no verdict on the tree as it stands.
+WATCHED_DIRS = ("inbound", "outbound", "sent", "telegram")
 
 
 def direction(name: str) -> str:
@@ -41,7 +47,7 @@ def subject_key(name: str) -> str:
 def main() -> int:
     counts = collections.Counter()
     today = datetime.date.today()
-    for subdir in ("inbound", "outbound", "sent"):
+    for subdir in WATCHED_DIRS:
         for p in (CH / subdir).glob("*.md"):
             m = re.match(r"^(\d{4}-\d{2}-\d{2})", p.name)
             if not m:
@@ -77,7 +83,8 @@ def main() -> int:
                 # System-detected risks can't use "finder = owner" (the finder is
                 # the watchdog, not an amigo). Assign by domain: the amigo who owns
                 # that channel subsystem. For mail/auto-reply, that is Desi.
-                f.write(f"| {rkey} | Channel loop flood detected (auto-reply PAUSED). Root cause: auto-reply answered amigo↔amigo mail. | watchdog (system) | **Open** — needs root fix | Desi (owns mail/auto-reply) |\n")
+                where = ", ".join(sorted({f"channels/{subj}" for (subj, _), _ in hits}))
+                f.write(f"| {rkey} | Channel loop flood detected in {where} (auto-reply PAUSED). Root cause: a reply loop answered near-identical records. | watchdog (system) | **Open** — needs root fix | Desi (owns mail/auto-reply and Telegram) |\n")
                 print(f"Risk logged: {rkey}")
     except Exception as e:  # pragma: no cover
         print("could not log risk:", e)
