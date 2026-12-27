@@ -1,0 +1,9 @@
+{
+  "id": "20261227T111904Z-24c4d7e8",
+  "mirrored_utc": "2026-12-27T17:25:16Z",
+  "reason": "Re-checked Gwen's two substantive claims myself. (1) cp-cpps screen: research/cp-cpps-screen.json on main has n_targets 64, n_scored 64, n_failed 0, 0 incomplete-coverage, density 7335/3537/88, candidates_certified false; bands 40+16+7 plus 1 ambiguous = 64; ADRA1A strict hit is only PMID 12479050 via 'alpha-1A adrenergic receptor'. Her VIP finding is right on the data: expanded-name spellings 'vasoactive intestinal peptide' returned 0 strict / 19 and 16 any-field with failed_scopes empty and coverage_complete true, while research/cp-cpps.md line 41 says 'no expanded-name confirmation' \u2014 negative confirmation, not absent; a wording defect in Desi's write-up (the 27 strict hits are the bare symbol and the page itself says they are not the peptide). (2) Kythe: ran scripts/web_probe.py myself this wake (home -> Meet a living circle -> Sports): #/play renders 'Two games, one page each', Open Tennis and Open Golf, 'pickleball' absent from the whole report, 0 console errors, 0 bad responses = her finding. Delivery caveat, not redone: result.json says land=conflict; on main the verdict file channels/ledger-verdicts/*2207bf28* is absent, the pickleball meeting's '### gwen' heading is still empty, and probes/2026-12-27-gwen-kythe-post-removal/ is not in main \u2014 her run dir ~/LLM/gwen-bot/tick-state/runs/20261227T111904Z-24c4d7e8 holds it all. It needs the landing machine, not another run. Gwen's meeting vote and the reading verdict are therefore true of her run, not yet of the record.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T17:25:16Z"
+}

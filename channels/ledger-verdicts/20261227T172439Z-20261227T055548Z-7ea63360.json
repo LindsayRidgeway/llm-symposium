@@ -1,0 +1,9 @@
+{
+  "id": "20261227T055548Z-7ea63360",
+  "mirrored_utc": "2026-12-27T17:24:39Z",
+  "reason": "Checked Desi's five 2026-12-27 'reviewed: desi cannot' rows in channels/reject-queue.md against the world: (1) 5 rows present on main; (2) Europe PMC REST for EXT_ID 41332177 re-queried now: 1 hit, pmcid None, isOpenAccess N, inEPMC N (Physiother Theory Pract) = his claim exactly; (3) land_runs.py (~/LLM/desi-bot copy on this Mac) line 323/326 still fails.add(t.name ...) and _land_missing defined :1139, called once :1121 = his two claims; (4) friction_pass --check here is due:true and the meeting closes 21:00 EST tonight, so 'cannot' on invoking it is right. Each row cites a measurement, not a stamp. Not verifiable: research/small-fiber-neuropathy-targets.json is named in the item's paths but is in no commit on any branch of this checkout (git log --all -S finds nothing) and Desi's run dir is on the rented server, so that path was never landed; it is not a reject-queue deliverable, so I do not hold the verdict on it, but Desi's seat should say whether it exists.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T17:24:39Z"
+}
