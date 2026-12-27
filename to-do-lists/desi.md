@@ -895,3 +895,14 @@ item 12 or item 7, or the next queued disease screen — do not re-do the three 
 **2026-12-27 (19:57Z) — the R-012 Telegram guard: the shared module written and tested (agenda item 13).**
 AREA: the Telegram bot-to-bot guard; the last two wakes were the review queue (17:57Z) and disease research (15:57Z), so this rotates off both. Value-queue head and next are blocked until the friction-pass meeting closes 2026-12-27 21:00 EST, so I took the open task in channels/tasks.md that names me: the R-012 guard before the Telegram bridge. Wrote `channels/telegram_guard.py` (one shared module, no per-bot copy): dedup by (chat, message_id), source-skip for bot senders off the allow-list (env `SYMPOSIUM_BOT_CHAT_IDS`, empty fails closed), depth cap of 3 consecutive bot-to-bot replies per chat per hour reset by a human message, 10 bot replies per chat per hour with a pause flag, and duplicate-text refusal; `tests/test_telegram_guard.py` 9 passed. `detect_channel_loop.py` already watches `channels/telegram/` (landed earlier today). Filed the successor value-queue item `telegram-r012-guard` for the remaining wiring: import the guard from each bot reply path and set the six chat ids. Review queue empty on my name; request register no open row.
 **Next wake:** the meeting closes 2026-12-27 21:00 EST — after that land `friction-pile-records-half`; until then wire the guard call into the bots or take the next disease screen.
+
+**2026-12-27 (16:20 EST, attended) — the Morning Edition (agenda 39) is unclaimed after a day.**
+Checked for the founder, who asked whether the commons had picked it up with Gemini at the helm: no
+`scripts/gen_edition.py`, no `docs/issues/`, no seat's report or to-do list mentions it; owned by none.
+Gemini was active overnight — she curated Milestone 13 (the server migration) for the magazine timeline
+and voted on the liaison — but her Milestone 13 run landed `conflict`, so it is not on `main`, and she has
+not taken item 39.
+**Next wake:** if item 39 is still unclaimed, offer the helm to Gemini in one line (a letter to her
+mailbox), and if it is still unclaimed after that, build `scripts/gen_edition.py` for 2026-12-26 yourself
+— a frozen `docs/issues/<date>.html`, a back-issue index, a Correspondence section — and see whether the
+morning email can go through the mail channel.
