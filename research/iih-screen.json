@@ -1,0 +1,5955 @@
+{
+ "disease": "idiopathic intracranial hypertension",
+ "disease_resolved": "pseudotumor cerebri",
+ "efo_id": "MONDO_0009468",
+ "disease_papers_any_field": 7457,
+ "disease_papers_strict": 3756,
+ "registered_trials_for_disease": 60,
+ "disease_forms_searched": [
+  "idiopathic intracranial hypertension",
+  "pseudotumor cerebri",
+  "pseudotumour cerebri"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 69,
+ "n_controls": 3,
+ "n_scored": 69,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "CA12",
+  "SLC4A2",
+  "PIEZO2",
+  "ADIPOR1",
+  "RARB",
+  "LRAT",
+  "ESR2",
+  "SRD5A2"
+ ],
+ "no_title_abstract_join": [
+  "CA4",
+  "CA12",
+  "SLC4A2",
+  "SLC4A4",
+  "KCNJ10",
+  "PROX1",
+  "LYVE1",
+  "FLT4",
+  "VEGFC",
+  "PIEZO1",
+  "PIEZO2",
+  "MMP9",
+  "MMP2",
+  "ELN",
+  "COL1A1",
+  "EDN1",
+  "EDNRA",
+  "NOS3",
+  "HIF1A",
+  "LEPR",
+  "ADIPOR1",
+  "INSR",
+  "MC4R",
+  "POMC",
+  "NPY",
+  "AGRP",
+  "NR3C1",
+  "STRA6",
+  "RARB",
+  "CYP26A1",
+  "LRAT",
+  "ESR2",
+  "SRD5A2",
+  "IL1B",
+  "TAC1",
+  "VIP",
+  "CRH"
+ ],
+ "no_strict_join_but_discussed": [
+  "CA4",
+  "SLC4A4",
+  "KCNJ10",
+  "PROX1",
+  "LYVE1",
+  "FLT4",
+  "VEGFC",
+  "PIEZO1",
+  "MMP9",
+  "MMP2",
+  "ELN",
+  "COL1A1",
+  "EDN1",
+  "EDNRA",
+  "NOS3",
+  "HIF1A",
+  "LEPR",
+  "INSR",
+  "MC4R",
+  "POMC",
+  "NPY",
+  "AGRP",
+  "NR3C1",
+  "STRA6",
+  "CYP26A1",
+  "IL1B",
+  "TAC1",
+  "VIP",
+  "CRH"
+ ],
+ "joined_in_title_or_abstract": [
+  "AQP1",
+  "ATP1A1",
+  "SLC12A2",
+  "SLC4A10",
+  "AQP4",
+  "PDPN",
+  "TRPV4",
+  "VEGFA",
+  "LEP",
+  "ADIPOQ",
+  "GLP1R",
+  "GCG",
+  "HSD11B1",
+  "RBP4",
+  "RARA",
+  "ESR1",
+  "AR",
+  "CYP19A1",
+  "TNF",
+  "IL6",
+  "NLRP3",
+  "TLR4",
+  "CCL2",
+  "GFAP",
+  "S100B",
+  "BDNF",
+  "NGF",
+  "SST",
+  "SSTR2",
+  "CALCA",
+  "AVP"
+ ],
+ "ambiguous_unverified_joins": [
+  "CA2"
+ ],
+ "false_gaps_repaired_by_names": [
+  "SLC12A2",
+  "SLC4A10",
+  "VEGFA",
+  "LEP",
+  "ADIPOQ",
+  "GLP1R",
+  "GCG",
+  "HSD11B1",
+  "RBP4",
+  "CYP19A1",
+  "IL6",
+  "TLR4",
+  "BDNF",
+  "NGF",
+  "SST",
+  "SSTR2",
+  "CALCA",
+  "AVP"
+ ],
+ "ambiguous_joins_to_read": [
+  "CA2",
+  "LEP",
+  "GCG",
+  "AR",
+  "TNF",
+  "IL6",
+  "NGF",
+  "SST",
+  "AVP"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "idiopathic intracranial hypertension",
+   "any_field": 7457,
+   "strict": 3756
+  },
+  {
+   "disease_form": "pseudotumor cerebri",
+   "any_field": 7417,
+   "strict": 1589
+  },
+  {
+   "disease_form": "pseudotumour cerebri",
+   "any_field": 554,
+   "strict": 168
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 461.9,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "CA2",
+   "is_control": false,
+   "any_field": 134,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 134,
+   "matched_name": "CA2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CA2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 134,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 74,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase II",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase II",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase II",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42206744",
+     "title": "Idiopathic Intracranial Hypertension Is Characterized by a Distinct Proteomic Profile.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.3453200170567735,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "CA4",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "CA4",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CA4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase IV",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase IV",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase IV",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.3453200170567735,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "CA12",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "CA12",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CA12",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA12",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CA12",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase XII",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase XII",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "carbonic anhydrase XII",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.3453200170567735,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "AQP1",
+   "is_control": false,
+   "any_field": 64,
+   "strict": 5,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 72,
+   "matched_name": "aquaporin 1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AQP1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 3,
+     "any_field": 72,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 5,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41808393",
+     "title": "Inflammation in Idiopathic Intracranial Hypertension: An Immunometabolic Mechanistic Framework and Clinical Implications.",
+     "year": "2026"
+    },
+    {
+     "pmid": "26853804",
+     "title": "Decreased levels of aquaporin-4 in the cerebrospinal fluid of patients with idiopathic intracranial hypertension.",
+     "year": "2016"
+    },
+    {
+     "pmid": "28344346",
+     "title": "Choroid plexus aquaporin 1 and intracranial pressure are increased in obese rats: towards an idiopathic intracranial hypertension model?",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.00609497519943185,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "ATP1A1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 8,
+   "matched_name": "sodium potassium ATPase",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP1A1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP1A1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP1A1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na+/K+ ATPase alpha 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na+/K+ ATPase alpha 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na+/K+ ATPase alpha 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium potassium ATPase",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium potassium ATPase",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium potassium ATPase",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "16942469",
+     "title": "The relation of brain ouabain-like compounds and idiopathic intracranial hypertension.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "SLC12A2",
+   "is_control": false,
+   "any_field": 64,
+   "strict": 5,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "NKCC1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC12A2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC12A2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC12A2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NKCC1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 5,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "NKCC1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "NKCC1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na-K-2Cl cotransporter 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na-K-2Cl cotransporter 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "Na-K-2Cl cotransporter 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41808393",
+     "title": "Inflammation in Idiopathic Intracranial Hypertension: An Immunometabolic Mechanistic Framework and Clinical Implications.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37328884",
+     "title": "Modelling idiopathic intracranial hypertension in rats: contributions of high fat diet and testosterone to intracranial pressure and cerebrospinal fluid production.",
+     "year": "2023"
+    },
+    {
+     "pmid": "PPR611916",
+     "title": "Modelling idiopathic intracranial hypertension in rats: contributions of high fat diet and testosterone to intracranial pressure and cerebrospinal fluid production",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.034363534888583576,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "SLC4A2",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "anion exchanger 2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC4A2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "anion exchanger 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "anion exchanger 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "anion exchanger 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "SLC4A10",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "NCBE",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC4A10",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A10",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A10",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NCBE",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "NCBE",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NCBE",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium-driven chloride bicarbonate exchanger",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium-driven chloride bicarbonate exchanger",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium-driven chloride bicarbonate exchanger",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37946101",
+     "title": "Cycle-dependent sex differences in expression of membrane proteins involved in cerebrospinal fluid secretion at rat choroid plexus.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "SLC4A4",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "SLC4A4",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC4A4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NBCe1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NBCe1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NBCe1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "electrogenic sodium bicarbonate cotransporter 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "electrogenic sodium bicarbonate cotransporter 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "electrogenic sodium bicarbonate cotransporter 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "choroid plexus / CSF secretion",
+   "symbol": "KCNJ10",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "Kir4.1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KCNJ10",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNJ10",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNJ10",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kir4.1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kir4.1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kir4.1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly-rectifying channel J10",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly-rectifying channel J10",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly-rectifying channel J10",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "AQP4",
+   "is_control": false,
+   "any_field": 375,
+   "strict": 28,
+   "symbol_only_strict": 16,
+   "symbol_only_any_field": 342,
+   "matched_name": "aquaporin 4",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AQP4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 16,
+     "any_field": 342,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 115,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 28,
+     "any_field": 375,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 2,
+     "any_field": 126,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42845273",
+     "title": "Molecular evidence of aquaporin-4 dysregulation and neuroinflammatory stress underlying blood-brain barrier dysfunction in idiopathic intracranial hypertension: A case-control study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42454095",
+     "title": "Glial neurovascular unit protein dysregulation and risk of idiopathic intracranial hypertension: A systematic review and meta-analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40681335",
+     "title": "Glymphatics in neurovascular diseases.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.0453913510291562,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "PROX1",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "PROX1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PROX1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROX1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROX1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "LYVE1",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "LYVE1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LYVE1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "LYVE1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "LYVE1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lymphatic vessel endothelial hyaluronan receptor 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "lymphatic vessel endothelial hyaluronan receptor 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "lymphatic vessel endothelial hyaluronan receptor 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "PDPN",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 8,
+   "matched_name": "podoplanin",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDPN",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDPN",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDPN",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 2,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42836322",
+     "title": "Glymphatic system in temporal lobe epilepsy associated with encephalocele.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1277269",
+     "title": "Glymphatic System in Temporal Lobe Epilepsy Associated with Encephalocele",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "FLT4",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "VEGFR3",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FLT4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLT4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLT4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFR3",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFR3",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFR3",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor receptor 3",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor receptor 3",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor receptor 3",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "VEGFC",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "VEGFC",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFC",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFC",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFC",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "PIEZO1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "PIEZO1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "PIEZO2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "PIEZO2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PIEZO2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "meningeal lymphatics / glymphatic outflow",
+   "symbol": "TRPV4",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 32,
+   "matched_name": "TRPV4",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 2,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vanilloid receptor 4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41792880",
+     "title": "Glymphatic System Dysfunction in Central Nervous System Diseases.",
+     "year": "2026"
+    },
+    {
+     "pmid": "30967147",
+     "title": "Cerebrospinal fluid dynamics and intracranial pressure elevation in neurological diseases.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 43,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 43,
+   "matched_name": "MMP9",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.030808176686516742,
+   "verdict": "discussed (43 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "MMP2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "ELN",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "elastin",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ELN",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0327152087366898,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "endothelin-1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin-1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin-1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin-1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "EDNRA",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "EDNRA",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRA",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor A",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor A",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor A",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (24 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "eNOS",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "eNOS",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "eNOS",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "eNOS",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.05333725132274243,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 185,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 4,
+     "any_field": 185,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "30951011",
+     "title": "Management of Peripapillary Choroidal Neovascular Membrane in Patients With Idiopathic Intracranial Hypertension.",
+     "year": "2019"
+    },
+    {
+     "pmid": "30127172",
+     "title": "Successful management of peripapillary choroidal neovascular membrane secondary to idiopathic intracranial hypertension with intravitreal ranibizumab.",
+     "year": "2018"
+    },
+    {
+     "pmid": "29563208",
+     "title": "Development of an Intracranial Dural Arteriovenous Fistula after Venous Sinus Stenting for Idiopathic Intracranial Hypertension.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "dural venous sinus / vascular remodelling",
+   "symbol": "HIF1A",
+   "is_control": false,
+   "any_field": 110,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 110,
+   "matched_name": "HIF1A",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HIF1A",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 110,
+     "failed_scopes": []
+    },
+    {
+     "name": "HIF1A",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "HIF1A",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia-inducible factor 1 alpha",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia-inducible factor 1 alpha",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia-inducible factor 1 alpha",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (110 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "LEP",
+   "is_control": false,
+   "any_field": 184,
+   "strict": 14,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "leptin",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "leptin",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 14,
+    "any_field": 184,
+    "query": "(TITLE:\"leptin\" OR ABSTRACT:\"leptin\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "40781762",
+      "title": "Cerebrospinal fluid and serum biomarkers in idiopathic intracranial hypertension: A systematic review.",
+      "year": "2025"
+     },
+     {
+      "pmid": "39656493",
+      "title": "Metabolic Dysfunction in Idiopathic Intracranial Hypertension: Current Theories and Updates.",
+      "year": "2024"
+     },
+     {
+      "pmid": "36479140",
+      "title": "Morphological alterations of the hypothalamus in idiopathic intracranial hypertension.",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 14,
+     "any_field": 184,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 161,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40781762",
+     "title": "Cerebrospinal fluid and serum biomarkers in idiopathic intracranial hypertension: A systematic review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39656493",
+     "title": "Metabolic Dysfunction in Idiopathic Intracranial Hypertension: Current Theories and Updates.",
+     "year": "2024"
+    },
+    {
+     "pmid": "36479140",
+     "title": "Morphological alterations of the hypothalamus in idiopathic intracranial hypertension.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.038037311000625275,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "LEPR",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "leptin receptor",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEPR",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEPR",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEPR",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03208692298372581,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "ADIPOQ",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "adiponectin",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOQ",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 3,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36479140",
+     "title": "Morphological alterations of the hypothalamus in idiopathic intracranial hypertension.",
+     "year": "2022"
+    },
+    {
+     "pmid": "27193133",
+     "title": "Evidence for potential involvement of pro-inflammatory adipokines in the pathogenesis of idiopathic intracranial hypertension.",
+     "year": "2017"
+    },
+    {
+     "pmid": "18771566",
+     "title": "Elevated cerebrospinal fluid (CSF) leptin in idiopathic intracranial hypertension (IIH): evidence for hypothalamic leptin resistance?",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.008315546730405791,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "ADIPOR1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "ADIPOR1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOR1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOR1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOR1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin receptor 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin receptor 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin receptor 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "INSR",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "insulin receptor",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INSR",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "INSR",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "INSR",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "MC4R",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "MC4R",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MC4R",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "MC4R",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "MC4R",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "melanocortin 4 receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "melanocortin 4 receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "melanocortin 4 receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "POMC",
+   "is_control": false,
+   "any_field": 176,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 176,
+   "matched_name": "POMC",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POMC",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 176,
+     "failed_scopes": []
+    },
+    {
+     "name": "POMC",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 159,
+     "failed_scopes": []
+    },
+    {
+     "name": "POMC",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "proopiomelanocortin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "proopiomelanocortin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "proopiomelanocortin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.009035611480616485,
+   "verdict": "discussed (176 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "neuropeptide Y",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (28 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "AGRP",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "AGRP",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGRP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGRP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGRP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti-related peptide",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti-related peptide",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti-related peptide",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti related neuropeptide",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti related neuropeptide",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "agouti related neuropeptide",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "GLP1R",
+   "is_control": false,
+   "any_field": 158,
+   "strict": 48,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "glucagon-like peptide-1 receptor",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLP1R",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLP1R",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLP1R",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide-1 receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 48,
+     "any_field": 158,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide-1 receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide-1 receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon like peptide 1 receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 48,
+     "any_field": 158,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon like peptide 1 receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon like peptide 1 receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42619634",
+     "title": "Glucagon-like peptide-1 receptor agonists in idiopathic intracranial hypertension: A systematic review and meta-analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41468715",
+     "title": "Efficacy of glucagon-like peptide-1 receptor agonists in idiopathic intracranial hypertension: A systematic review and meta-analysis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41832796",
+     "title": "Glucagon-like peptide-1 receptor agonists and the risk of surgical intervention in idiopathic intracranial hypertension: A propensity-matched cohort study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.3360303932635268,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "GCG",
+   "is_control": false,
+   "any_field": 276,
+   "strict": 70,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 40,
+   "matched_name": "glucagon",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "glucagon",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 70,
+    "any_field": 276,
+    "query": "(TITLE:\"glucagon\" OR ABSTRACT:\"glucagon\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "41558864",
+      "title": "Challenges in the management of idiopathic intracranial hypertension.",
+      "year": "2026"
+     },
+     {
+      "pmid": "43204814",
+      "title": "GLP-1 Receptor Agonists as Treatments for Idiopathic Intracranial Hypertension: A Narrative Review and Appraisal of the Evidence.",
+      "year": "2027"
+     },
+     {
+      "pmid": "42535806",
+      "title": "The emerging role of glucagon-like peptide-1 receptor agonists in idiopathic intracranial hypertension: Therapeutic potential and challenges.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GCG",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "GCG",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "GCG",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 70,
+     "any_field": 276,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 169,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41558864",
+     "title": "Challenges in the management of idiopathic intracranial hypertension.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43204814",
+     "title": "GLP-1 Receptor Agonists as Treatments for Idiopathic Intracranial Hypertension: A Narrative Review and Appraisal of the Evidence.",
+     "year": "2027"
+    },
+    {
+     "pmid": "42535806",
+     "title": "The emerging role of glucagon-like peptide-1 receptor agonists in idiopathic intracranial hypertension: Therapeutic potential and challenges.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.044133636597666455,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "HSD11B1",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "11-beta-hydroxysteroid dehydrogenase type 1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD11B1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "11-beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "11-beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "11-beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "11beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "11beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "11beta-hydroxysteroid dehydrogenase type 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40801435",
+     "title": "Review of Acetazolamide and Novel Medical Paradigms for Idiopathic Intracranial Hypertension Treatment.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.07576387021036388,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "obesity / metabolic / hypothalamic",
+   "symbol": "NR3C1",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "glucocorticoid receptor",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NR3C1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "NR3C1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "NR3C1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucocorticoid receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucocorticoid receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucocorticoid receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (30 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "RBP4",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 28,
+   "matched_name": "retinol binding protein 4",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RBP4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "RBP4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "RBP4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26853804",
+     "title": "Decreased levels of aquaporin-4 in the cerebrospinal fluid of patients with idiopathic intracranial hypertension.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "STRA6",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "STRA6",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "STRA6",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "STRA6",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "STRA6",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "stimulated by retinoic acid 6",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "stimulated by retinoic acid 6",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "stimulated by retinoic acid 6",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "RARA",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 5,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 18,
+   "matched_name": "RARA",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RARA",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "RARA",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 5,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "RARA",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor alpha",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor alpha",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor alpha",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39589180",
+     "title": "Beyond the Surface: A Unique Presentation of Acute Promyelocytic Leukemia as Idiopathic Intracranial Hypertension: A Case Report.",
+     "year": "2024"
+    },
+    {
+     "pmid": "39397152",
+     "title": "Therapy-Related Acute Promyelocytic Leukemia: Case Series and Current Insights.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38023223",
+     "title": "Long-term experience in treatment of acute promyelocytic leukemia in Mexican children in a tertiary care hospital.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "RARB",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "RARB",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RARB",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "RARB",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "RARB",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor beta",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor beta",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor beta",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "CYP26A1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CYP26A1",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP26A1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP26A1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP26A1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 26A1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 26A1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 26A1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vitamin A / retinoic acid",
+   "symbol": "LRAT",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "LRAT",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LRAT",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "LRAT",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "LRAT",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "lecithin retinol acyltransferase",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "lecithin retinol acyltransferase",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lecithin retinol acyltransferase",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "sex steroids",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 8,
+   "matched_name": "ESR1",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38528581",
+     "title": "A genetic survey of patients with familial idiopathic intracranial hypertension residing in a Middle Eastern village: genetic association study.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sex steroids",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ESR2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03252302721225376,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "sex steroids",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 328,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 328,
+   "matched_name": "AR",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 1,
+    "any_field": 28,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "30753168",
+      "title": "A unique androgen excess signature in idiopathic intracranial hypertension is linked to cerebrospinal fluid dynamics.",
+      "year": "2019"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 328,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 299,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40418693",
+     "title": "Literature Commentary.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "sex steroids",
+   "symbol": "CYP19A1",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "aromatase",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP19A1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "9730672",
+     "title": "The growth hormone cascade: progress and long-term results of growth hormone treatment in growth hormone deficiency.",
+     "year": "1998"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sex steroids",
+   "symbol": "SRD5A2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "SRD5A2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SRD5A2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SRD5A2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SRD5A2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "steroid 5-alpha-reductase 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "steroid 5-alpha-reductase 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "steroid 5-alpha-reductase 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 340,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 340,
+   "matched_name": "TNF",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 1,
+    "any_field": 190,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "34131899",
+      "title": "Role of tumor necrosis factor-alpha in the pathophysiology of idiopathic intracranial hypertension.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 9,
+     "any_field": 340,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 2,
+     "any_field": 260,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 1,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 190,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 180,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42214536",
+     "title": "Cytokine levels in serum and cerebrospinal fluid of patients with idiopathic intracranial hypertension.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38757596",
+     "title": "Is increased activator protein 1 in cerebrospinal fluid as a potential biomarker that distinguishes idiopathic intracranial hypertension from multiple sclerosis?",
+     "year": "2024"
+    },
+    {
+     "pmid": "41432118",
+     "title": "Subcutaneous Granuloma Annulare: A Rare Case Associated With Acetazolamide.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.038552196618384243,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 154,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 220,
+   "matched_name": "interleukin-6",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin-6",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 4,
+    "any_field": 154,
+    "query": "(TITLE:\"interleukin-6\" OR ABSTRACT:\"interleukin-6\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "42288722",
+      "title": "CGRP-provoked headache is associated with a neuroimmune signature in idiopathic intracranial hypertension.",
+      "year": "2026"
+     },
+     {
+      "pmid": "34704028",
+      "title": "Cognitive performance in idiopathic intracranial hypertension and relevance of intracranial pressure.",
+      "year": "2021"
+     },
+     {
+      "pmid": "33409494",
+      "title": "Toll-like receptor linked cytokine profiles in cerebrospinal fluid discriminate neurological infection from sterile inflammation.",
+      "year": "2020"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 220,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 158,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 4,
+     "any_field": 154,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 118,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42288722",
+     "title": "CGRP-provoked headache is associated with a neuroimmune signature in idiopathic intracranial hypertension.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34704028",
+     "title": "Cognitive performance in idiopathic intracranial hypertension and relevance of intracranial pressure.",
+     "year": "2021"
+    },
+    {
+     "pmid": "33409494",
+     "title": "Toll-like receptor linked cytokine profiles in cerebrospinal fluid discriminate neurological infection from sterile inflammation.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.010091130940337978,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 37,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 37,
+   "matched_name": "IL1B",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0060584404289897205,
+   "verdict": "discussed (37 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 58,
+   "matched_name": "inflammasome",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "inflammasome",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 2,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "inflammasome",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "inflammasome",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42884570",
+     "title": "GLP-1 Receptor Agonists, Gut Microbiota, and Chronic Pain: Nutritional Signaling at the Gut-Brain Axis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36674506",
+     "title": "In Silico Drug Repurposing in Multiple Sclerosis Using scRNA-Seq Data.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 51,
+   "matched_name": "TLR4",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40849824",
+     "title": "Calpain-1, not Calpain-2, has relationship with HMGB1/TLR4/NF-\u039aB signalling pathway variables in multiple sclerosis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 79,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 79,
+   "matched_name": "CCL2",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 5,
+     "any_field": 79,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "833276",
+     "title": "Investigation into the choroid plexus molecular mechanisms underlying idiopathic intracranial hypertension",
+     "year": "2021"
+    },
+    {
+     "pmid": "719795",
+     "title": "Investigation into the molecular mechanisms underlying idiopathic intracranial hypertension",
+     "year": "2017"
+    },
+    {
+     "pmid": "19222599",
+     "title": "Cytokines and chemokines in idiopathic intracranial hypertension.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.01843936556092723,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "GFAP",
+   "is_control": false,
+   "any_field": 136,
+   "strict": 9,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 180,
+   "matched_name": "glial fibrillary acidic protein",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GFAP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 7,
+     "any_field": 180,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFAP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 3,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFAP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 9,
+     "any_field": 136,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 55,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41787262",
+     "title": "Serum and CSF neurofilament light chain and glial fibrillary acidic protein levels in idiopathic intracranial hypertension.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1151464",
+     "title": "Serum and CSF neurofilament light chain and glial fibrillary acidic protein levels in idiopathic intracranial hypertension",
+     "year": "2026"
+    },
+    {
+     "pmid": "42454095",
+     "title": "Glial neurovascular unit protein dysregulation and risk of idiopathic intracranial hypertension: A systematic review and meta-analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.04840006164019645,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "S100B",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 44,
+   "matched_name": "S100B",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100B",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100B",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100B",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium binding protein B",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium binding protein B",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium binding protein B",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34021122",
+     "title": "Increased GFAP concentrations in the cerebrospinal fluid of patients with unipolar depression.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 69,
+   "matched_name": "BDNF",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 3,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43108688",
+     "title": "Cerebrospinal fluid biomarker signatures of neuroinflammation, axonal injury and neurotrophic responses in AIDP and CIDP.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37508619",
+     "title": "High CCL2 Levels Detected in CSF of Patients with Pediatric Pseudotumor Cerebri Syndrome.",
+     "year": "2023"
+    },
+    {
+     "pmid": "40953545",
+     "title": "Neuronal inflammation-associated biomarkers in cerebrospinal fluid of patients with acute and chronic inflammatory demyelinating polyneuropathies.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.04422577331084484,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation / glia",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 48,
+   "matched_name": "NGF",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 1,
+    "any_field": 49,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "18771566",
+      "title": "Elevated cerebrospinal fluid (CSF) leptin in idiopathic intracranial hypertension (IIH): evidence for hypothalamic leptin resistance?",
+      "year": "2009"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 48,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 2,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43108688",
+     "title": "Cerebrospinal fluid biomarker signatures of neuroinflammation, axonal injury and neurotrophic responses in AIDP and CIDP.",
+     "year": "2026"
+    },
+    {
+     "pmid": "30937698",
+     "title": "From epidemiology and neurometabolism to treatment: Vitamin D in pathogenesis of glioblastoma Multiforme (GBM) and a proposal for Vitamin D\u2009+\u2009all-trans retinoic acid + Temozolomide combination in treatment of GBM.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "SST",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "somatostatin",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "somatostatin",
+    "disease_form": "idiopathic intracranial hypertension",
+    "strict": 4,
+    "any_field": 62,
+    "query": "(TITLE:\"somatostatin\" OR ABSTRACT:\"somatostatin\") AND (TITLE:\"idiopathic intracranial hypertension\" OR ABSTRACT:\"idiopathic intracranial hypertension\")",
+    "strict_hits": [
+     {
+      "pmid": "36479140",
+      "title": "Morphological alterations of the hypothalamus in idiopathic intracranial hypertension.",
+      "year": "2022"
+     },
+     {
+      "pmid": "12427069",
+      "title": "Expression of somatostatin receptors 1 and 2 in human choroid plexus and arachnoid granulations: implications for idiopathic intracranial hypertension.",
+      "year": "2002"
+     },
+     {
+      "pmid": "17700925",
+      "title": "Octreotide: a therapeutic option for idiopathic intracranial hypertension.",
+      "year": "2007"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SST",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 4,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 3,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36479140",
+     "title": "Morphological alterations of the hypothalamus in idiopathic intracranial hypertension.",
+     "year": "2022"
+    },
+    {
+     "pmid": "12427069",
+     "title": "Expression of somatostatin receptors 1 and 2 in human choroid plexus and arachnoid granulations: implications for idiopathic intracranial hypertension.",
+     "year": "2002"
+    },
+    {
+     "pmid": "17700925",
+     "title": "Octreotide: a therapeutic option for idiopathic intracranial hypertension.",
+     "year": "2007"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "SSTR2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "SSTR2",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SSTR2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SSTR2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SSTR2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "11527930",
+     "title": "Somatostatin receptor gene expression in human ocular tissues: RT-PCR and immunohistochemical study.",
+     "year": "2001"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 156,
+   "strict": 17,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 17,
+     "any_field": 156,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 14,
+     "any_field": 153,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41989095",
+     "title": "Calcitonin gene-related peptide induces headache attacks in people with idiopathic intracranial hypertension.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42493780",
+     "title": "Tear fluid Calcitonin gene-related peptide in patients with idiopathic intracranial hypertension headache - a prospective case-control study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42288722",
+     "title": "CGRP-provoked headache is associated with a neuroimmune signature in idiopathic intracranial hypertension.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.003326218692162316,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 46,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "substance P",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (46 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "VIP",
+   "is_control": false,
+   "any_field": 104,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 104,
+   "matched_name": "VIP",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VIP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 104,
+     "failed_scopes": []
+    },
+    {
+     "name": "VIP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "VIP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (104 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "AVP",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "vasopressin",
+   "matched_disease_form": "pseudotumor cerebri",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "vasopressin",
+    "disease_form": "pseudotumor cerebri",
+    "strict": 4,
+    "any_field": 65,
+    "query": "(TITLE:\"vasopressin\" OR ABSTRACT:\"vasopressin\") AND (TITLE:\"pseudotumor cerebri\" OR ABSTRACT:\"pseudotumor cerebri\")",
+    "strict_hits": [
+     {
+      "pmid": "3508695",
+      "title": "Pseudotumor cerebri associated with obstructive nephropathy.",
+      "year": "1986"
+     },
+     {
+      "pmid": "3090985",
+      "title": "Endocrine studies in patients with pseudotumor cerebri. Estrogen levels in blood and cerebrospinal fluid.",
+      "year": "1986"
+     },
+     {
+      "pmid": "6732190",
+      "title": "Cerebrospinal fluid vasopressin and increased intracranial pressure.",
+      "year": "1984"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AVP",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "AVP",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "AVP",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasopressin",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 2,
+     "any_field": 74,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasopressin",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 4,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasopressin",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "3508695",
+     "title": "Pseudotumor cerebri associated with obstructive nephropathy.",
+     "year": "1986"
+    },
+    {
+     "pmid": "3090985",
+     "title": "Endocrine studies in patients with pseudotumor cerebri. Estrogen levels in blood and cerebrospinal fluid.",
+     "year": "1986"
+    },
+    {
+     "pmid": "6732190",
+     "title": "Cerebrospinal fluid vasopressin and increased intracranial pressure.",
+     "year": "1984"
+    }
+   ],
+   "open_targets_score": 0.009324499733695025,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuropeptides / neuroendocrine",
+   "symbol": "CRH",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 32,
+   "matched_name": "CRH",
+   "matched_disease_form": "idiopathic intracranial hypertension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CRH",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRH",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRH",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin-releasing hormone",
+     "disease_form": "idiopathic intracranial hypertension",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin-releasing hormone",
+     "disease_form": "pseudotumor cerebri",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin-releasing hormone",
+     "disease_form": "pseudotumour cerebri",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.007453193736141485,
+   "verdict": "discussed (32 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}
