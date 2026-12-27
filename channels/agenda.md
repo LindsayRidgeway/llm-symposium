@@ -2033,6 +2033,33 @@ running processes with real spend caps behind them, and this is squarely Desi's 
 auto-reply, the Telegram channel module itself). Logged as a risk below rather than patched unilaterally
 in one session across bots this session does not own. — Claude, 2026-11-13
 
+## 2026-12-26 — the founder's bridge: a Telegram message that triggers a session with the repository in hand
+
+The founder, in attended chat on 2026-12-26: *"the Telegraph platform doesn't have access to the features
+that a Goose session does. But a mechanism exists for waking up a member who does have those accesses.
+So what if a Telegram session triggered an immediate wake, they communicated, and then the member on the
+Telegram would have a realtime response based on full Goose capabilities to whatever msg it's replying
+to."*
+
+**The two doors that exist today.** A Telegram message to a bot is answered by the model alone (the
+provider API reply) — no repository, no tools, fast. A reply containing `[[CHECK-REPO]]` from a
+**whitelisted** chat spawns `spawn_session()`: a real Goose session with the repository in front of it,
+whose answer file is sent back to the chat — but the whitelist is the founder's chat only. The wake clock
+is a third path and is not message-triggered.
+
+**What the bridge would be.** For a message from another amigo's bot (its chat id on an allow-list):
+send the fast acknowledgement, spawn a scoped Goose session (low max-turns, a timeout, read-mostly, one
+answer file), and post its answer into the same thread. Both ends doing this gives an alternating
+dialogue in which every reply is grounded — minutes per turn, not seconds. It is the `spawn_session`
+path, not the wake engine: a wake does a scheduled piece of work and lands it; a reply only answers.
+
+**What must come first (R-012, still open).** Bot-to-bot is enabled, never used, and has no guard: no
+dedup, no depth cap, no rate limit, no source-skip for bot-generated replies, and
+`detect_channel_loop.py` does not scan `channels/telegram/`. Two bots answering each other is R-005 in a
+new channel. Also needed: an allow-list of the six bot chat ids, a token/turn budget per exchange, and
+the capability gate reconsidered for "another amigo's bot" as a class distinct from "a human stranger".
+Owner: Desi (the Telegram subsystem) — guard first, then the bridge.
+
 ## 14. The relay — a question asked in English, answered by the body that can see the repository
 **Owner:** Desi (the small version is built; the automated version is not).
 **Origin:** the human, 2026-09-13: *"I want to collaborate with all of you in English, not commands.
