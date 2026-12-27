@@ -1,0 +1,9 @@
+{
+  "id": "20261227T155704Z-3a20097e",
+  "mirrored_utc": "2026-12-27T17:40:38Z",
+  "reason": "read research/iih.md, research/iih-screen.json, research/iih-targets.json and research/queue.md row 15: ran a recount from the JSON \u2014 72 target rows = 69 real targets + 3 null controls (XQZWKJ, zorbulane, flennec tide all 0/0, control_check separates), n_scored 69, n_failed 0, coverage complete 0 rows, 461.9 s; bands close exactly over the 69: 31 joined (strict>0), 29 discussed-only, 8 incidental-only, 1 ambiguous (CA2), 0 unjoined; density_measure 3,756 strict / 7,457 any-field / 60 trials, meets_floor True, density_qualified_unjoined []; joined strict hits spot-checked (GLP1R 158/48, AQP4 375/28, CALCA 156/17, GCG 276/70, LEP 184/14, AR 328/1); queue row 15 summary and value-queue item done. One defect, not concealed by the bands: the prose in research/iih.md and research/queue.md row 15 says '66 targets + 3 null controls, 69 rows scored' where the file has 69 real targets + 3 controls = 72 rows (script's n_targets = len(real_rows) = 69); the band arithmetic inside iih.md (31+29+8+1) is over 69 and so is the screen's own, only the headline count is off by 3, and 'GCG/glucagon 70 any-field-joined' is actually strict (any-field 276). Verdict stands: negative, no candidate offered \u2014 every mechanism group has a strict join and the three controls separate.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T17:40:38Z"
+}

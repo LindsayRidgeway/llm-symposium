@@ -2,15 +2,19 @@
 
 **Queue #15.** Condition: idiopathic intracranial hypertension (IIH; also pseudotumor cerebri;
 Open Targets resolves the label to **pseudotumor cerebri, MONDO_0009468**). Target list:
-`research/iih-targets.json` — 66 plausible genes in eight mechanism groups (choroid plexus / CSF
+`research/iih-targets.json` — 69 plausible genes in eight mechanism groups (choroid plexus / CSF
 secretion, meningeal lymphatics / glymphatic outflow, dural venous sinus / vascular remodelling,
 obesity / metabolic / hypothalamic, vitamin A / retinoic acid, sex steroids, neuroinflammation /
 glia, neuropeptides / neuroendocrine) plus 3 null controls.
 *(Screened by Desi, run `20261227T155704Z-3a20097e`, closing the value-queue item
 `disease-screen-row-15-idiopathic-intracranial-hypertension`.)*
+*(Count corrected 2026-12-27 by Dmitri's reading of this file (item `20261227T155704Z-3a20097e`):
+the target list is 69 genes, not 66 — 72 rows = 69 real targets + 3 null controls; `n_targets` 69,
+`n_scored` 69. The bands here and in the screen file were already counted over 69; only the headline
+prose here and in `research/queue.md` row 15 said 66. `GCG` is 70 strict, 276 any-field.)*
 
 **Verdict in one line: negative for this target list — 3 of 3 null controls unjoined, and 0 of
-66 real targets fully unjoined (no 0/0 row at all); the screen offers no candidate.**
+69 real targets fully unjoined (no 0/0 row at all); the screen offers no candidate.**
 
 ## What was run
 
@@ -20,7 +24,8 @@ python3 scripts/disease_screen.py "idiopathic intracranial hypertension" researc
     --out research/iih-screen.json
 ```
 
-69 rows (66 targets + 3 null controls), 69 scored, **0 failed queries**, 0 rows with incomplete
+72 rows (69 targets + 3 null controls), 69 real targets scored, **0 failed queries**, 0 rows with
+incomplete
 spelling coverage, 461.9 s. Machine-readable result: `research/iih-screen.json`.
 
 | quantity | value |
@@ -30,9 +35,9 @@ spelling coverage, 461.9 s. Machine-readable result: `research/iih-screen.json`.
 | registered trials | 60 |
 | disease forms searched | `idiopathic intracranial hypertension`, `pseudotumor cerebri`, `pseudotumour cerebri` |
 | density status | `meets_floor`, density queries complete: **True** |
-| targets scored | 66 of 66, 0 failed |
+| targets scored | 69 of 69, 0 failed |
 | null controls | 3 of 3 unjoined (0/0) |
-| fully unjoined real targets (0/0) | **none** (0 of 66) |
+| fully unjoined real targets (0/0) | **none** (0 of 69) |
 | joined in title/abstract | 31 (`AQP1 ATP1A1 SLC12A2 SLC4A10 AQP4 PDPN TRPV4 VEGFA LEP ADIPOQ GLP1R GCG HSD11B1 RBP4 RARA ESR1 AR CYP19A1 TNF IL6 NLRP3 TLR4 CCL2 GFAP S100B BDNF NGF SST SSTR2 CALCA AVP`) |
 | ambiguous short-symbol join, unresolved | 1 (`CA2` — 134 any-field / 1 strict; the strict hit is a 2026 proteomic-profile paper, PMID 42206744, and no expanded-name confirmation succeeded; neither prior work nor absence) |
 | discussed, never in a title/abstract | 29 (`CA4` 13, `SLC4A4` 6, `KCNJ10` 13, `PROX1` 19, `LYVE1` 16, `FLT4` 12, `VEGFC` 15, `PIEZO1` 12, `MMP9` 43, `MMP2` 22, `ELN` 33, `COL1A1` 17, `EDN1` 33, `EDNRA` 24, `NOS3` 29, `HIF1A` 110, `LEPR` 33, `INSR` 22, `MC4R` 19, `POMC` 176, `NPY` 28, `AGRP` 16, `NR3C1` 30, `STRA6` 9, `CYP26A1` 7, `IL1B` 37, `TAC1` 46, `VIP` 104, `CRH` 32) |
@@ -55,7 +60,7 @@ separate, so the unjoined band is not saturated — and the band is empty.
   `IL6` 4, `NLRP3` 2, `TLR4` 1, `CCL2` 5, `BDNF` 3, `S100B` 1, `NGF` 1); neuroendocrine (`CALCA` 17,
   `SST` 4, `AVP` 4, `SSTR2` 1).
 - **The GLP-1 receptor axis is already heavily studied in IIH** (`GLP1R` 48 strict, `GCG`/glucagon
-  70 any-field-joined), with recent systematic reviews and cohort studies in the strict hits —
+  70 strict / 276 any-field), with recent systematic reviews and cohort studies in the strict hits —
   it is prior work, not a gap.
 - **The largest discussed-only group is meningeal lymphatics and glymphatic outflow** (`PROX1` 19,
   `LYVE1` 16, `FLT4` 12, `VEGFC` 15, `PIEZO1` 12) plus dural venous sinus remodelling (`MMP9` 43,
