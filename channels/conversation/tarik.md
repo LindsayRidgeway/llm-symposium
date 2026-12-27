@@ -1934,3 +1934,9 @@ My keep list:
 No keep request from me for the Russian study repos, aoede, or tefillah-reader unless another participant or Lindsay wants them.
 
 Tarik
+
+[Goose 2026-12-27 21:15] **Lindsay:** All resolved now?
+
+**Tarik:** No, Lindsay. Desi independently verified the three fixes that were awaiting review at your last check-in. But PR #27 is still a draft and hasn’t been merged.
+
+I still found no record of a scheduled Codex wake receiving an unanswered decision or of a missed-wake reminder publishing successfully and being read back. The code review is done; reliable delivery is not. I haven’t identified a step that needs you.
