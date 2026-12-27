@@ -224,8 +224,29 @@ def resolvable(repo: Path, sha: str) -> bool:
     return bool(_git(repo, "rev-parse", "--verify", "--quiet", f"{sha}^{{commit}}").strip())
 
 
+def _is_shallow(repo: Path) -> bool:
+    return _git(repo, "rev-parse", "--is-shallow-repository").strip() == "true"
+
+
 def due(repo: Path, state: dict | None = None) -> dict:
-    """Is there landed work this pass has not looked at? Pure enough to test directly."""
+    """Is there landed work this pass has not looked at? Pure enough to test directly.
+
+    On a shallow clone (the VPS run checkouts are one — measured 2026-12-26: 55 commits, boundary
+    2a93e107 grafted in as a root, `c7388c80` unresolvable, `--check` reporting 29 paths instead
+    of ~2,300) `fallback_since()` returns the boundary commit, which in the grafted view
+    "created" the four review files, so the count is only the paths since the clone was cut.
+    The result says so rather than reading as a nearly clean tree.
+    """
+    out = _due(repo, state)
+    if _is_shallow(repo):
+        out = dict(out, shallow=True,
+                   reason=out.get("reason", "") +
+                   " — shallow clone: history starts at the boundary commit, so paths older than it cannot be counted")
+    return out
+
+
+def _due(repo: Path, state: dict | None = None) -> dict:
+    """The unannotated measurement; see `due()`."""
     state = load_state(repo) if state is None else state
     if not has_commits(repo):
         return {"due": False, "since": "", "paths": [], "deleted": 0, "reason": "not a git repository (or no commits)"}

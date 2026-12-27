@@ -1,0 +1,9 @@
+{
+  "id": "20261227T015524Z-8448f9f8",
+  "mirrored_utc": "2026-12-27T13:04:03Z",
+  "reason": "read probes/2026-12-27-desi-kythe-offline-controls/FINDINGS.md and kythe-defect-register.md: confirms offline controls behavior (Words/Edit/Announce work, K-11 Count=0 UX trap explained), verifies K-15 single-click delete defect and K-16 html lang defect logged, and notes K-12 expanded to 14 active missing strings",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T13:04:03Z"
+}
