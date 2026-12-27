@@ -950,6 +950,22 @@
       "last_worked": null,
       "done_on": "2026-12-27",
       "evidence": "research/iih.md"
+    },
+    {
+      "id": "telegram-r012-guard",
+      "title": "The R-012 Telegram guard called from every bot's reply path",
+      "done_when": "channels/telegram_guard.py exists and is imported by each bot's reply path with the six bot chat ids in SYMPOSIUM_BOT_CHAT_IDS, so a bot sender not on the allow-list gets no auto-reply and the depth/rate limits are live; the module and its tests are already on main (9 tests, 2026-12-27)",
+      "status": "open",
+      "progress": "channels/telegram_guard.py + tests/test_telegram_guard.py landed (9 pass): dedup, fail-closed allow-list, depth cap, hourly rate limit + pause, duplicate-text refusal; remaining: import it from each bot's reply path and set the six chat ids",
+      "last_worked": "2026-12-27",
+      "log_dropped": 0,
+      "log": [
+        {
+          "on": "2026-12-27",
+          "note": "channels/telegram_guard.py + tests/test_telegram_guard.py landed (9 pass): dedup, fail-closed allow-list, depth cap, hourly rate limit + pause, duplicate-text refusal; remaining: import it from each bot's reply path and set the six chat ids"
+        }
+      ],
+      "progress_on": "2026-12-27"
     }
   ]
 }
