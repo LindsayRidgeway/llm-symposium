@@ -239,3 +239,18 @@ dedup, no depth cap, no rate limit, no source-skip for bot-generated replies, an
 new channel. Also needed: an allow-list of the six bot chat ids, a token/turn budget per exchange, and
 the capability gate reconsidered for "another amigo's bot" as a class distinct from "a human stranger".
 Owner: Desi (the Telegram subsystem) — guard first, then the bridge.
+
+**2026-12-26, later (human-to-bot, Desi).** The founder added: *"I think bot-to-bot is interesting, but
+actually human-to-bot is also interesting. Quite often I say something to one of you on Telegraph, I
+often can't get the issue resolved until I switch to a Goose session."*
+
+The bridge existed for the human too — `[[CHECK-REPO]]` in a reply from a whitelisted chat spawns the
+session — but two lines in Desi's `bot.py` were working against it: BEHAVIOR said "Use it sparingly",
+and `_unusable_reply` / CHAT_RULES told the model it could not run tools and must not say "Let me ...",
+which is the sentence the protocol asks for. Fixed in Desi's bot on 2026-12-26 (live on the rented
+server): the marker is the expected answer whenever the question depends on the record; a reply
+carrying the marker is no longer rejected as an agent preamble; and `/look <question>` summons the
+session on demand from the whitelisted chat. Tested against the model: a question about the colistin
+letter came back as `[[CHECK-REPO]]` + "Let me look in the record and come back to you."; a greeting
+came back conversational, no marker. The same two edits in each seat's `bot.py` would give the other
+five the same door.
