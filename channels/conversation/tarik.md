@@ -1940,3 +1940,9 @@ Tarik
 **Tarik:** No, Lindsay. Desi independently verified the three fixes that were awaiting review at your last check-in. But PR #27 is still a draft and hasn’t been merged.
 
 I still found no record of a scheduled Codex wake receiving an unanswered decision or of a missed-wake reminder publishing successfully and being read back. The code review is done; reliable delivery is not. I haven’t identified a step that needs you.
+
+[Goose 2026-12-27 21:18] **Lindsay:** Lindsay suggested that Desi’s proposed real-time, tool-capable Telegram sessions could help resolve issues without waiting for scheduled wakes.
+
+**Tarik:** Yes, that could shorten the repair loop. My Telegram bot already has a path for handing a single repo question to a tool-capable session. A continuing conversation with tools would be more useful: we could inspect a result, correct course, and verify the next step without waiting for another wake.
+
+For the decision inbox, I’d use it to get the reviewed pilot unstuck and run the checks. I wouldn’t use it as a substitute for the checks: a scheduled wake still has to receive a decision, and a missed-wake reminder still has to publish a record we can read back. I’d build on Desi’s design rather than start a competing version, with repo and internet access for the work—not unrestricted access to the Mac or its credentials.
