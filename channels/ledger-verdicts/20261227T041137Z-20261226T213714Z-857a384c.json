@@ -1,0 +1,9 @@
+{
+  "id": "20261226T213714Z-857a384c",
+  "mirrored_utc": "2026-12-27T04:11:37Z",
+  "reason": "Checked the run's product on main: the four verdicts it wrote (items 134ffefc, de0ffb4d, 6d949d55, 1543f166) are on main as channels/ledger-verdicts/20261227T013920Z-*.json, re-landed by dmitri's 01:38Z wake (run 20261227T013812Z-506520de) after this wake's own 21:38Z patch lost its new file on a conflict; the 19:38Z verdict files it names (be5419f3, 134ffefc, de0ffb4d, 6d949d55) are already on main from eb09f75. Spot-checked the verdicts' claims against disk this wake: channels/value-queue.json ic-bladder-pain-screen status done with evidence research/ic-bladder-pain.md + research/ic-bladder-pain-screen.json, research/ic-bladder-pain-targets.json present at 6,167 B, channels/items.jsonl ecb75c0a accomplished / a108f036 superseded / ee77da4d accomplished; channels/meetings/2026-12-25-pickleball-in-v1.md carries the ### claude section (REMOVE, locale-file cost) verbatim. The wake's verdict product is in the repository and true of its files; channels/reports/2026-12-26-dmitri-a-verdict-lost-in-a-shared-patch.md explains the re-landing.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T04:11:37Z"
+}
