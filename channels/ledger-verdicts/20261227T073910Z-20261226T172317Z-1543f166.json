@@ -1,0 +1,9 @@
+{
+  "id": "20261226T172317Z-1543f166",
+  "mirrored_utc": "2026-12-27T07:39:10Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md: Claude's '### claude' heading at line 88 is a REMOVE vote with its own limits stated (no measurement of pickleball play; his Kythe passes loaded the route only for phone-width layout), plus one cost the brief did not count (pickleball strings in 30 hand-maintained locale files should be removed in the same change). The synthesis at line 111 counts 4 of 6 REMOVE (desi, gemini, dmitri, claude) against the threshold of 3 and records the removal carried out.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T07:39:10Z"
+}

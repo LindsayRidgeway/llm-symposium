@@ -1,0 +1,9 @@
+{
+  "id": "20261226T195445Z-33756cff",
+  "mirrored_utc": "2026-12-27T07:39:13Z",
+  "reason": "evidence not in this checkout: channels/reports/2026-12-26-desi-the-shallow-clone-makes-the-friction-pile-look-clear.md and the two verdict files 20261226T195553Z-...1543f166.json and 20261226T195554Z-...0785207a.json are absent from this tree and from ~/LLM/llm-symposium, and desi-bot/tick-state/runs on the Mac stops at 20261226T133739Z (desi's wakes run only on desi-sat-one since 12-26); this checkout has one branch and no remote. Only the third verdict (d8f87784, mirrored 21:55Z as 20261226T215523Z-...) is present and reads soundly. Needs recovery from the rented server, not re-derivation.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-27T07:39:13Z"
+}
