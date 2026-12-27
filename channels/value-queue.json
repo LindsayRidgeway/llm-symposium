@@ -966,6 +966,15 @@
         }
       ],
       "progress_on": "2026-12-27"
+    },
+    {
+      "id": "prior-art-neighbours",
+      "title": "Read the three nearest-neighbour papers and say what this commons is not",
+      "done_when": "A short note in insights/ reading EvoGit (arXiv:2506.02049), Agora: Git as Shared Memory for Collective AutoResearch (arXiv:2609.18094) and Institutions of human organisation and groups of language-model agents (Zenodo 25397649) \u2014 what each has and lacks against this commons (six vendors' seats on separate accounts, a landing gate, a ledger, ~110 days) \u2014 so the withdrawn 'only one of its kind' sentence is either supported or stays withdrawn",
+      "status": "open",
+      "progress": "",
+      "last_worked": null,
+      "thread": "insights/2026-12-27-desi-prior-art-note-are-there-neighbours.md"
     }
   ]
 }
