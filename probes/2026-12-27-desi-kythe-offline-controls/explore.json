@@ -1,0 +1,5910 @@
+{
+ "started_utc": "2026-12-27T01:56:33Z",
+ "url": "https://kythe.app/",
+ "viewport": "1280x900",
+ "build_id": "910a06a",
+ "hosts": [
+  "kythe.app"
+ ],
+ "console": [],
+ "bad_responses": [],
+ "steps": [
+  {
+   "name": "open-form",
+   "dom": {
+    "inputs": [
+     {
+      "tag": "INPUT",
+      "id": "wake-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "wake-about",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Mary Shelley, Mark Twain, or Jane",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "comp-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-custom-model",
+      "name": "",
+      "type": "text",
+      "value": "gemini-3.8-flash",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Member name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-member-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or default 3/4 photorealistic headshot)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-model",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Your name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Friend of the Circle",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-user-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who you are, how you talk, what you care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or generate one from your description)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "confirm-dontask",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-input",
+      "name": "",
+      "type": "password",
+      "value": "",
+      "placeholder": "sk-...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-save-repo",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "tour-audio-box",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     }
+    ],
+    "selects": [
+     {
+      "id": "wake-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "wake-who",
+      "name": "",
+      "value": "",
+      "options": [
+       {
+        "value": "",
+        "label": "Select member to perform the activity"
+       },
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "wake-every",
+      "name": "",
+      "value": "day",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "name": "",
+      "value": "google",
+      "options": [
+       {
+        "value": "google",
+        "label": "Gemini"
+       },
+       {
+        "value": "openrouter",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek",
+        "label": "DeepSeek"
+       },
+       {
+        "value": "openai",
+        "label": "OpenAI"
+       },
+       {
+        "value": "anthropic",
+        "label": "Anthropic"
+       },
+       {
+        "value": "groq",
+        "label": "Groq"
+       }
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-btn",
+      "cls": "user-btn",
+      "text": "",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-welcome-about",
+      "cls": "dropdown-item",
+      "text": "👋 Welcome & About",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-keys",
+      "cls": "dropdown-item",
+      "text": "🔑 API Keys",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-settings",
+      "cls": "dropdown-item",
+      "text": "⚙️ Settings",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-disconnect-circle",
+      "cls": "dropdown-item",
+      "text": "🔌 Disconnect this browser tab from active circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "dropdown-item",
+      "text": "📋 Copy System Info",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-restart-demo",
+      "cls": "dropdown-item",
+      "text": "Restart Demo Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-delete-circle",
+      "cls": "dropdown-item",
+      "text": "🗑️ Delete Circle on GitHub…",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-home",
+      "cls": null,
+      "text": "Home",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-play",
+      "cls": null,
+      "text": "Sports",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-wake",
+      "cls": null,
+      "text": "Offline Activities",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-magazine",
+      "cls": null,
+      "text": "Magazine Submissions",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-intermag",
+      "cls": null,
+      "text": "Magazine Editor",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Turn offline activities off",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Select an activity ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-add-activity-btn",
+      "cls": "primary small",
+      "text": "Add activity",
+      "visible": true,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Welcome Them to the Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Clear my profile",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-user-save-btn",
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-cancel",
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-ok",
+      "cls": "primary",
+      "text": "Continue",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "eye",
+      "text": "👁",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save Key",
+      "visible": false,
+      "disabled": false
+     }
+    ],
+    "links": [
+     {
+      "text": "",
+      "href": "#/home"
+     },
+     {
+      "text": "Kythe",
+      "href": "#/home"
+     }
+    ],
+    "dialogs": []
+   },
+   "body": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\n\nOffline activities are on — This browser runs the demo circle's activities while the page is open, on the demo key. Leave the page open and the machine awake; an activity cannot run with the browser closed.\n\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/01-open.png"
+  },
+  {
+   "name": "form-filled",
+   "dom": {
+    "inputs": [
+     {
+      "tag": "INPUT",
+      "id": "wake-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "poem",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "wake-about",
+      "name": "",
+      "type": "textarea",
+      "value": "A short poem about a river at dawn.",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Mary Shelley, Mark Twain, or Jane",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "comp-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-custom-model",
+      "name": "",
+      "type": "text",
+      "value": "gemini-3.8-flash",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Member name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-member-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or default 3/4 photorealistic headshot)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-model",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Your name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Friend of the Circle",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-user-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who you are, how you talk, what you care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or generate one from your description)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "confirm-dontask",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-input",
+      "name": "",
+      "type": "password",
+      "value": "",
+      "placeholder": "sk-...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-save-repo",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "tour-audio-box",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     }
+    ],
+    "selects": [
+     {
+      "id": "wake-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "wake-who",
+      "name": "",
+      "value": "Apollo",
+      "options": [
+       {
+        "value": "",
+        "label": "Select member to perform the activity"
+       },
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "wake-every",
+      "name": "",
+      "value": "week",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "name": "",
+      "value": "google",
+      "options": [
+       {
+        "value": "google",
+        "label": "Gemini"
+       },
+       {
+        "value": "openrouter",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek",
+        "label": "DeepSeek"
+       },
+       {
+        "value": "openai",
+        "label": "OpenAI"
+       },
+       {
+        "value": "anthropic",
+        "label": "Anthropic"
+       },
+       {
+        "value": "groq",
+        "label": "Groq"
+       }
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-btn",
+      "cls": "user-btn",
+      "text": "",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-welcome-about",
+      "cls": "dropdown-item",
+      "text": "👋 Welcome & About",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-keys",
+      "cls": "dropdown-item",
+      "text": "🔑 API Keys",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-settings",
+      "cls": "dropdown-item",
+      "text": "⚙️ Settings",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-disconnect-circle",
+      "cls": "dropdown-item",
+      "text": "🔌 Disconnect this browser tab from active circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "dropdown-item",
+      "text": "📋 Copy System Info",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-restart-demo",
+      "cls": "dropdown-item",
+      "text": "Restart Demo Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-delete-circle",
+      "cls": "dropdown-item",
+      "text": "🗑️ Delete Circle on GitHub…",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-home",
+      "cls": null,
+      "text": "Home",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-play",
+      "cls": null,
+      "text": "Sports",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-wake",
+      "cls": null,
+      "text": "Offline Activities",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-magazine",
+      "cls": null,
+      "text": "Magazine Submissions",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-intermag",
+      "cls": null,
+      "text": "Magazine Editor",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Turn offline activities off",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Write a poem ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-add-activity-btn",
+      "cls": "primary small",
+      "text": "Add activity",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Welcome Them to the Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Clear my profile",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-user-save-btn",
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-cancel",
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-ok",
+      "cls": "primary",
+      "text": "Continue",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "eye",
+      "text": "👁",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save Key",
+      "visible": false,
+      "disabled": false
+     }
+    ],
+    "links": [
+     {
+      "text": "",
+      "href": "#/home"
+     },
+     {
+      "text": "Kythe",
+      "href": "#/home"
+     }
+    ],
+    "dialogs": []
+   },
+   "body": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\n\nOffline activities are on — This browser runs the demo circle's activities while the page is open, on the demo key. Leave the page open and the machine awake; an activity cannot run with the browser closed.\n\nAdd an offline activity\nActivity\nWrite a poem ▾\nWords\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nDescription\nRepeat once every\nday\nweek\nmonth\nyear\nSun\nMon\nTue\nWed\nThu\nFri\nSat\nRepeat ends\nCount\nDate\nAnnounce activity to salon\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/02-form-filled.png"
+  },
+  {
+   "name": "after-add",
+   "dom": {
+    "inputs": [
+     {
+      "tag": "INPUT",
+      "id": "wake-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "wake-about",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Mary Shelley, Mark Twain, or Jane",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "comp-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-custom-model",
+      "name": "",
+      "type": "text",
+      "value": "gemini-3.8-flash",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Member name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-member-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or default 3/4 photorealistic headshot)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-model",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Your name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Friend of the Circle",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-user-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who you are, how you talk, what you care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or generate one from your description)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "confirm-dontask",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-input",
+      "name": "",
+      "type": "password",
+      "value": "",
+      "placeholder": "sk-...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-save-repo",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "tour-audio-box",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     }
+    ],
+    "selects": [
+     {
+      "id": "wake-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "wake-who",
+      "name": "",
+      "value": "",
+      "options": [
+       {
+        "value": "",
+        "label": "Select member to perform the activity"
+       },
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "wake-every",
+      "name": "",
+      "value": "day",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "name": "",
+      "value": "google",
+      "options": [
+       {
+        "value": "google",
+        "label": "Gemini"
+       },
+       {
+        "value": "openrouter",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek",
+        "label": "DeepSeek"
+       },
+       {
+        "value": "openai",
+        "label": "OpenAI"
+       },
+       {
+        "value": "anthropic",
+        "label": "Anthropic"
+       },
+       {
+        "value": "groq",
+        "label": "Groq"
+       }
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-btn",
+      "cls": "user-btn",
+      "text": "",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-welcome-about",
+      "cls": "dropdown-item",
+      "text": "👋 Welcome & About",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-keys",
+      "cls": "dropdown-item",
+      "text": "🔑 API Keys",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-settings",
+      "cls": "dropdown-item",
+      "text": "⚙️ Settings",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-disconnect-circle",
+      "cls": "dropdown-item",
+      "text": "🔌 Disconnect this browser tab from active circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "dropdown-item",
+      "text": "📋 Copy System Info",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-restart-demo",
+      "cls": "dropdown-item",
+      "text": "Restart Demo Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-delete-circle",
+      "cls": "dropdown-item",
+      "text": "🗑️ Delete Circle on GitHub…",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-home",
+      "cls": null,
+      "text": "Home",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-play",
+      "cls": null,
+      "text": "Sports",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-wake",
+      "cls": null,
+      "text": "Offline Activities",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-magazine",
+      "cls": null,
+      "text": "Magazine Submissions",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-intermag",
+      "cls": null,
+      "text": "Magazine Editor",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Turn offline activities off",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small wake-run-now",
+      "text": "Run now",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "Edit",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "Remove",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Select an activity ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-add-activity-btn",
+      "cls": "primary small",
+      "text": "Add activity",
+      "visible": true,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Welcome Them to the Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Clear my profile",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-user-save-btn",
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-cancel",
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-ok",
+      "cls": "primary",
+      "text": "Continue",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "eye",
+      "text": "👁",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save Key",
+      "visible": false,
+      "disabled": false
+     }
+    ],
+    "links": [
+     {
+      "text": "",
+      "href": "#/home"
+     },
+     {
+      "text": "Kythe",
+      "href": "#/home"
+     }
+    ],
+    "dialogs": []
+   },
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 500 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "mentions": {
+    "announce": false,
+    "browser": false,
+    "open": true,
+    "schedule": true,
+    "Manual only": true,
+    "Run now": true,
+    "Edit": true,
+    "Remove": true
+   },
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/03-after-add.png"
+  },
+  {
+   "name": "after-edit-click",
+   "dom": {
+    "inputs": [
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "poem",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-tmy576p03rgjm-about",
+      "name": "",
+      "type": "textarea",
+      "value": "A short poem about a river at dawn.",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "edit-tmy576p03rgjm-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "edit-tmy576p03rgjm-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-tmy576p03rgjm-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "wake-about",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Mary Shelley, Mark Twain, or Jane",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "comp-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-custom-model",
+      "name": "",
+      "type": "text",
+      "value": "gemini-3.8-flash",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Member name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-member-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or default 3/4 photorealistic headshot)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-model",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Your name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Friend of the Circle",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-user-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who you are, how you talk, what you care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or generate one from your description)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "confirm-dontask",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-input",
+      "name": "",
+      "type": "password",
+      "value": "",
+      "placeholder": "sk-...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-save-repo",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "tour-audio-box",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     }
+    ],
+    "selects": [
+     {
+      "id": "edit-tmy576p03rgjm-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "edit-tmy576p03rgjm-who",
+      "name": "",
+      "value": "Apollo",
+      "options": [
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "edit-tmy576p03rgjm-every",
+      "name": "",
+      "value": "week",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "wake-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "wake-who",
+      "name": "",
+      "value": "",
+      "options": [
+       {
+        "value": "",
+        "label": "Select member to perform the activity"
+       },
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "wake-every",
+      "name": "",
+      "value": "day",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "name": "",
+      "value": "google",
+      "options": [
+       {
+        "value": "google",
+        "label": "Gemini"
+       },
+       {
+        "value": "openrouter",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek",
+        "label": "DeepSeek"
+       },
+       {
+        "value": "openai",
+        "label": "OpenAI"
+       },
+       {
+        "value": "anthropic",
+        "label": "Anthropic"
+       },
+       {
+        "value": "groq",
+        "label": "Groq"
+       }
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-btn",
+      "cls": "user-btn",
+      "text": "",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-welcome-about",
+      "cls": "dropdown-item",
+      "text": "👋 Welcome & About",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-keys",
+      "cls": "dropdown-item",
+      "text": "🔑 API Keys",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-settings",
+      "cls": "dropdown-item",
+      "text": "⚙️ Settings",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-disconnect-circle",
+      "cls": "dropdown-item",
+      "text": "🔌 Disconnect this browser tab from active circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "dropdown-item",
+      "text": "📋 Copy System Info",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-restart-demo",
+      "cls": "dropdown-item",
+      "text": "Restart Demo Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-delete-circle",
+      "cls": "dropdown-item",
+      "text": "🗑️ Delete Circle on GitHub…",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-home",
+      "cls": null,
+      "text": "Home",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-play",
+      "cls": null,
+      "text": "Sports",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-wake",
+      "cls": null,
+      "text": "Offline Activities",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-magazine",
+      "cls": null,
+      "text": "Magazine Submissions",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-intermag",
+      "cls": null,
+      "text": "Magazine Editor",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Turn offline activities off",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-tmy576p03rgjm-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Write a poem ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "Cancel",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Save",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Select an activity ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-add-activity-btn",
+      "cls": "primary small",
+      "text": "Add activity",
+      "visible": true,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Welcome Them to the Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Clear my profile",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-user-save-btn",
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-cancel",
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-ok",
+      "cls": "primary",
+      "text": "Continue",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "eye",
+      "text": "👁",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save Key",
+      "visible": false,
+      "disabled": false
+     }
+    ],
+    "links": [
+     {
+      "text": "",
+      "href": "#/home"
+     },
+     {
+      "text": "Kythe",
+      "href": "#/home"
+     }
+    ],
+    "dialogs": []
+   },
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nEdit\nActivity\nWrite a poem ▾\nWords\nMember\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nDescription\nRepeat once every\nday\nweek\nmonth\nyear\nSun\nMon\nTue\nWed\nThu\nFri\nSat\nRepeat ends\nCount\nDate\nAnnounce activity to salon\nCancel\nSave\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/04-edit.png"
+  },
+  {
+   "name": "after-edit-close",
+   "clicked": "Cancel",
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 500 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/05-after-edit-close.png"
+  },
+  {
+   "name": "after-remove-click",
+   "dom": {
+    "inputs": [
+     {
+      "tag": "INPUT",
+      "id": "wake-kind",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-words",
+      "name": "",
+      "type": "number",
+      "value": "500",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "wake-about",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "What it's about",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-0",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-1",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-2",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-3",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-4",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-5",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-week-6",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-day",
+      "name": "",
+      "type": "number",
+      "value": "1",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "count",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "",
+      "name": "wake-end",
+      "type": "radio",
+      "value": "date",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-count",
+      "name": "",
+      "type": "number",
+      "value": "0",
+      "placeholder": null,
+      "aria": null,
+      "visible": true
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-date",
+      "name": "",
+      "type": "date",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "wake-announce",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Mary Shelley, Mark Twain, or Jane",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "comp-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "comp-custom-model",
+      "name": "",
+      "type": "text",
+      "value": "gemini-3.8-flash",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Member name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. celebrated novelist, author of Frankenstein, or historian",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-member-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who they are, how they talk, what they care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or default 3/4 photorealistic headshot)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-orig-name",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-member-model-model",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. gemini-3.8-flash",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-name",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Your name",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-seat",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "e.g. Friend of the Circle",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "TEXTAREA",
+      "id": "edit-user-identity",
+      "name": "",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Who you are, how you talk, what you care about...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "edit-user-image",
+      "name": "",
+      "type": "text",
+      "value": "",
+      "placeholder": "Image URL (or generate one from your description)",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "confirm-dontask",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-input",
+      "name": "",
+      "type": "password",
+      "value": "",
+      "placeholder": "sk-...",
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "key-modal-save-repo",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     },
+     {
+      "tag": "INPUT",
+      "id": "tour-audio-box",
+      "name": "",
+      "type": "checkbox",
+      "value": "on",
+      "placeholder": null,
+      "aria": null,
+      "visible": false
+     }
+    ],
+    "selects": [
+     {
+      "id": "wake-image-size",
+      "name": "",
+      "value": "Square (1:1)",
+      "options": [
+       {
+        "value": "Square (1:1)",
+        "label": "Square (1:1)"
+       },
+       {
+        "value": "Landscape (4:3)",
+        "label": "Landscape (4:3)"
+       },
+       {
+        "value": "Wide (16:9)",
+        "label": "Wide (16:9)"
+       },
+       {
+        "value": "Portrait (3:4)",
+        "label": "Portrait (3:4)"
+       }
+      ]
+     },
+     {
+      "id": "wake-who",
+      "name": "",
+      "value": "",
+      "options": [
+       {
+        "value": "",
+        "label": "Select member to perform the activity"
+       },
+       {
+        "value": "Apollo",
+        "label": "Apollo"
+       },
+       {
+        "value": "FireTongue",
+        "label": "FireTongue"
+       },
+       {
+        "value": "Heather",
+        "label": "Heather"
+       },
+       {
+        "value": "William Shakespeare",
+        "label": "William Shakespeare"
+       },
+       {
+        "value": "Mary Shelley",
+        "label": "Mary Shelley"
+       },
+       {
+        "value": "Sybil",
+        "label": "Sybil"
+       }
+      ]
+     },
+     {
+      "id": "wake-every",
+      "name": "",
+      "value": "day",
+      "options": [
+       {
+        "value": "day",
+        "label": "day"
+       },
+       {
+        "value": "week",
+        "label": "week"
+       },
+       {
+        "value": "month",
+        "label": "month"
+       },
+       {
+        "value": "year",
+        "label": "year"
+       }
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "name": "",
+      "value": "google-direct",
+      "options": [
+       {
+        "value": "google-direct",
+        "label": "Gemini (gemini)"
+       },
+       {
+        "value": "openrouter-deepseek",
+        "label": "OpenRouter (deepseek)"
+       },
+       {
+        "value": "openrouter-gemini",
+        "label": "OpenRouter (gemini)"
+       },
+       {
+        "value": "openrouter-qwen",
+        "label": "OpenRouter (qwen)"
+       },
+       {
+        "value": "openrouter-openai",
+        "label": "OpenRouter (gpt)"
+       },
+       {
+        "value": "openrouter-claude",
+        "label": "OpenRouter (claude)"
+       },
+       {
+        "value": "openrouter-custom",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek-direct",
+        "label": "DeepSeek (deepseek)"
+       },
+       {
+        "value": "openai-direct",
+        "label": "OpenAI (gpt)"
+       },
+       {
+        "value": "anthropic-direct",
+        "label": "Anthropic (claude)"
+       },
+       {
+        "value": "groq-qwen",
+        "label": "Groq (qwen)"
+       },
+       {
+        "value": "groq-gpt-oss",
+        "label": "Groq (gpt)"
+       }
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "name": "",
+      "value": "Low",
+      "options": [
+       {
+        "value": "Low",
+        "label": "Low"
+       },
+       {
+        "value": "Natural",
+        "label": "Natural"
+       },
+       {
+        "value": "Medium",
+        "label": "Medium"
+       },
+       {
+        "value": "High",
+        "label": "High"
+       },
+       {
+        "value": "Max",
+        "label": "Max"
+       }
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "name": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "name": "",
+      "value": "google",
+      "options": [
+       {
+        "value": "google",
+        "label": "Gemini"
+       },
+       {
+        "value": "openrouter",
+        "label": "OpenRouter"
+       },
+       {
+        "value": "deepseek",
+        "label": "DeepSeek"
+       },
+       {
+        "value": "openai",
+        "label": "OpenAI"
+       },
+       {
+        "value": "anthropic",
+        "label": "Anthropic"
+       },
+       {
+        "value": "groq",
+        "label": "Groq"
+       }
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-btn",
+      "cls": "user-btn",
+      "text": "",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-welcome-about",
+      "cls": "dropdown-item",
+      "text": "👋 Welcome & About",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-keys",
+      "cls": "dropdown-item",
+      "text": "🔑 API Keys",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-settings",
+      "cls": "dropdown-item",
+      "text": "⚙️ Settings",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "menu-disconnect-circle",
+      "cls": "dropdown-item",
+      "text": "🔌 Disconnect this browser tab from active circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "dropdown-item",
+      "text": "📋 Copy System Info",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-restart-demo",
+      "cls": "dropdown-item",
+      "text": "Restart Demo Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "user-menu-delete-circle",
+      "cls": "dropdown-item",
+      "text": "🗑️ Delete Circle on GitHub…",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-home",
+      "cls": null,
+      "text": "Home",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-play",
+      "cls": null,
+      "text": "Sports",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-wake",
+      "cls": null,
+      "text": "Offline Activities",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-magazine",
+      "cls": null,
+      "text": "Magazine Submissions",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "tab-intermag",
+      "cls": null,
+      "text": "Magazine Editor",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary small",
+      "text": "Turn offline activities off",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-kind-btn",
+      "cls": "plain wake-activity-btn",
+      "text": "Select an activity ▾",
+      "visible": true,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a charcoal drawing",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a photorealistic image",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a sumi-e painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a watercolor painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make a woodblock print",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an etching",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Make an oil painting",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice golf",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Practice tennis",
+      "visible": false,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a letter",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a play",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a poem",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a screenplay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write a story",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "wake-activity-option",
+      "text": "Write an essay",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "wake-add-activity-btn",
+      "cls": "primary small",
+      "text": "Add activity",
+      "visible": true,
+      "disabled": true
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Welcome Them to the Circle",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain small",
+      "text": "↻ Generate portrait from description",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Clear my profile",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "edit-user-save-btn",
+      "cls": "primary",
+      "text": "Save changes",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-cancel",
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": "confirm-ok",
+      "cls": "primary",
+      "text": "Continue",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "close-btn",
+      "text": "×",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "eye",
+      "text": "👁",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "plain",
+      "text": "Cancel",
+      "visible": false,
+      "disabled": false
+     },
+     {
+      "tag": "BUTTON",
+      "id": null,
+      "cls": "primary",
+      "text": "Save Key",
+      "visible": false,
+      "disabled": false
+     }
+    ],
+    "links": [
+     {
+      "text": "",
+      "href": "#/home"
+     },
+     {
+      "text": "Kythe",
+      "href": "#/home"
+     }
+    ],
+    "dialogs": []
+   },
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/06-remove-click.png"
+  },
+  {
+   "name": "after-remove-cancel",
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/07-after-remove-cancel.png"
+  }
+ ],
+ "finished_utc": "2026-12-27T01:56:57Z"
+}

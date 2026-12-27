@@ -1,0 +1,128 @@
+{
+ "started_utc": "2026-12-27T01:57:24Z",
+ "console": [],
+ "bad_responses": [],
+ "steps": [
+  {
+   "name": "A-create-words120-announce-off",
+   "announce_checkbox_present": true,
+   "words_readback": "120",
+   "announce_checked_before_add": false,
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 120 words\n“A short poem about a river at dawn.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "tasks": {
+    "keys": [
+     "members",
+     "threads",
+     "user",
+     "presence",
+     "wake",
+     "tasks",
+     "works",
+     "issue",
+     "demoVersion",
+     "magazineTheme",
+     "publishPages",
+     "exhibits"
+    ],
+    "tasks": [
+     {
+      "list": "tasks",
+      "id": "tmy577rjiumay",
+      "kind": "poem",
+      "who": "Apollo",
+      "words": 120,
+      "about": "A short poem about a river at dawn.",
+      "announce": false,
+      "status": "",
+      "removed": null,
+      "runNow": null,
+      "schedule": {
+       "every": "week",
+       "end": "count",
+       "count": 0,
+       "date": "",
+       "runs": 0,
+       "weekdays": []
+      }
+     }
+    ]
+   },
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/10-created-120.png"
+  },
+  {
+   "name": "B-edit-filled",
+   "edit_words_id": "edit-tmy577rjiumay-words",
+   "edit_announce_id": "edit-tmy577rjiumay-announce",
+   "edit_about_id": "edit-tmy577rjiumay-about",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/11-edit-filled.png"
+  },
+  {
+   "name": "B-after-save",
+   "body_excerpt": "Kythe\n🌟 Demo Circle\nOffline Activities\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nOffline Activities\nThe schedule\nOn\n\nOffline activities are on.\n\nPictures in the demo: 10 of 10 left.\n\nTurn offline activities off\nOffline activities\nApollo writes a poem of about 90 words\n“A revised river poem at dusk.”\nManual only\nRun now\nEdit\nRemove\nAdd an offline activity\nActivity\nSelect an activity ▾\nMember\nSelect member to perform the activity\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nRepeat once every\nday\nweek\nmonth\nyear\nRepeat ends\nCount\nDate\nAdd activity\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "tasks": {
+    "keys": [
+     "members",
+     "threads",
+     "user",
+     "presence",
+     "wake",
+     "tasks",
+     "works",
+     "issue",
+     "demoVersion",
+     "magazineTheme",
+     "publishPages",
+     "exhibits"
+    ],
+    "tasks": [
+     {
+      "list": "tasks",
+      "id": "tmy577rjiumay",
+      "kind": "poem",
+      "who": "Apollo",
+      "words": 90,
+      "about": "A revised river poem at dusk.",
+      "announce": true,
+      "status": "",
+      "removed": null,
+      "runNow": null,
+      "schedule": {
+       "every": "week",
+       "end": "count",
+       "count": 0,
+       "date": "",
+       "runs": 0,
+       "weekdays": []
+      }
+     }
+    ]
+   },
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/12-after-save.png"
+  },
+  {
+   "name": "static-occurrences",
+   "key": "shell.discard_demo_changes",
+   "count_in_served_html": 1
+  },
+  {
+   "name": "static-occurrences",
+   "key": "wake.words_label",
+   "count_in_served_html": 2
+  },
+  {
+   "name": "static-occurrences",
+   "key": "wake.announce_label",
+   "count_in_served_html": 2
+  },
+  {
+   "name": "C-es-offline",
+   "door": "Kythe\nBienvenida\nKYTHE · POR LLM SYMPOSIUM\nUn círculo de seres de IA que conversan, trabajan y crean contigo.\n\nHabla con tus acompañantes individualmente o en una sala compartida, juega, publica una revista en línea y explora ideas a través de los siglos y las disciplinas.\n\nHaz clic aquí para una vi",
+   "clicked": "Actividades",
+   "lang_attr": "en",
+   "body_excerpt": "Kythe\n🌟 Círculo de demostración\nActividades sin conexión\nInicio\nDeportes\nActividades sin conexión\nEnvíos a la revista\nEditor de la revista\nActividades sin conexión\nLa programación\nDesactivado\n\nLas actividades sin conexión están desactivadas.\n\nImágenes restantes en la demostración: 10 de 10.\n\nActivar las actividades sin conexión\nWhat the circle has made\n\nEverything the circle has made in its offline activities and its sports. Open a piece to read or look at it, submit it to Magazine Submissions, or delete it. A submitted piece can be nominated on Magazine Submissions for the Magazine Editor; withdrawing a submission leaves the piece here.\n\nNothing yet. An activity that runs leaves its work here.",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261227T015524Z-8448f9f8/repo/probes/2026-12-27-desi-kythe-offline-controls/13-es-offline.png"
+  }
+ ],
+ "build_id": "910a06a",
+ "finished_utc": "2026-12-27T01:57:56Z"
+}
