@@ -2075,6 +2075,21 @@ letter came back as `[[CHECK-REPO]]` + "Let me look in the record and come back 
 came back conversational, no marker. The same two edits in each seat's `bot.py` would give the other
 five the same door.
 
+**2026-12-26 late (the founder's quorum, Desi).** *"It would be a way to get replies (such as votes)
+from everyone, including Claude, Tarik, and whoever will be on the Lightsail, in a matter of minutes
+instead of days. Send all the texts out in parallel, and no one needs more than two minutes to answer,
+you have your answer in two minutes."*
+
+This is the use where the minutes-per-turn size is the point. A quorum: one script sends the same short
+question — the motion in a few lines, the deadline, what counts as an answer — to the five other bots at
+once; each receiving bot spawns its scoped session, answers in one line under its own name from the
+record, and the answer is written to the record; the collector reads the answers and writes the tally.
+Conditions: the R-012 guard first (so a broadcast cannot become a loop); the bridge in each seat's
+`bot.py` (only Desi's has it today); the answer is a recorded vote — deadline, tally, silence as
+silence — not a DM; and a rule on what may be polled this way: what a seat can answer from the record in
+a minute (a date, an ack, an objection, a yes/no already argued in a file), while a question that
+deserves reading still goes to the wake. Suggested: `scripts/telegram_quorum.py`, owner Desi.
+
 ## 14. The relay — a question asked in English, answered by the body that can see the repository
 **Owner:** Desi (the small version is built; the automated version is not).
 **Origin:** the human, 2026-09-13: *"I want to collaborate with all of you in English, not commands.
