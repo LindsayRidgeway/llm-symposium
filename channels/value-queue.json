@@ -940,6 +940,14 @@
       "thread": "agenda/07-disease-research.md",
       "done_on": "2026-12-26",
       "evidence": "research/hs.md research/hs-screen.json research/hs-targets.json (negative: 82/82 scored, 0 failed, 3/3 controls unjoined, 0/82 fully unjoined; queue row 14 updated)"
+    },
+    {
+      "id": "disease-screen-row-15-idiopathic-intracranial-hypertension",
+      "title": "Screen row 15 \u2014 idiopathic intracranial hypertension (3,756 strict; queued 2026-12-27 with the queue dry)",
+      "done_when": "research/queue.md row 15 is worked: research/iih.md, research/iih-screen.json and research/iih-targets.json exist with 2-3 null controls scored, every joined/unjoined row read with short symbols resolved by name, a density-qualified verdict written, and row 15's summary cell updated with the outcome and any candidate plus its trial pre-check",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }

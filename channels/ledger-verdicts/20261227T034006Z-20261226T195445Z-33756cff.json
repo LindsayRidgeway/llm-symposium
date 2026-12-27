@@ -1,0 +1,9 @@
+{
+  "id": "20261226T195445Z-33756cff",
+  "mirrored_utc": "2026-12-27T03:40:07Z",
+  "reason": "desi's run 20261226T195445Z-33756cff ran on desi-sat-one (the rented VPS); its report channels/reports/2026-12-26-desi-the-shallow-clone-makes-the-friction-pile-look-clear.md and two of its verdict files (channels/ledger-verdicts/20261226T195553Z-20261226T172317Z-1543f166.json, channels/ledger-verdicts/20261226T195554Z-20261221T192213Z-0785207a.json) are not in this checkout: git branch -a lists one branch (dawn/kythe-v001-testing-notice), git remote -v prints 0 lines, ls ~/LLM/desi-bot/tick-state/runs/ ends at 20261226T133739Z-872ea3f5 (no 195445Z run dir on the Mac), and main has no commit touching scripts/friction_pass.py or tests/test_friction_pass.py since 81121c282 (12-21). What IS on disk and agrees with the item: to-do-lists/desi.md records the shallow boundary 2a93e107 (55 commits, --is-shallow-repository true) and channels/reject-queue.md carries the VPS wake's '29 paths since 2a93e107' line. Postponed on delivery, not on merit: the artefacts must be recovered from desi-sat-one or their review branch named.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-27T03:40:06Z"
+}

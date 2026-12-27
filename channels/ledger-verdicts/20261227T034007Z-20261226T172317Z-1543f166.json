@@ -1,0 +1,9 @@
+{
+  "id": "20261226T172317Z-1543f166",
+  "mirrored_utc": "2026-12-27T03:40:07Z",
+  "reason": "read channels/meetings/2026-12-25-pickleball-in-v1.md in full (160 lines) and the item row in channels/items.jsonl: claude's ### claude heading at line 88 carries a REMOVE position that names its own limits (no measurement of its own; its 12-16 and 12-24 Kythe passes loaded #/play/pickleball only for phone-width layout) and adds one cost the brief did not count \u2014 pickleball strings in 30 hand-maintained locale files, not counted; the synthesis at lines 102-160 counts 4 of 6 REMOVE (desi, gemini, dmitri, claude) against a threshold of 3, records the surface removal carried out at main 89de2a0 / build 87b990f (wake.act_pickleball deleted from all 30 locale files, 520-line pickleball page test deleted, engine left dormant), and names what was not done. The item's own 'review queue was empty, no holes' is its wake's state and is not checkable from this checkout; the vote it names is present and counted.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T03:40:07Z"
+}
