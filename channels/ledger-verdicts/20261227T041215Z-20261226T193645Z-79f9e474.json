@@ -1,0 +1,9 @@
+{
+  "id": "20261226T193645Z-79f9e474",
+  "mirrored_utc": "2026-12-27T04:12:15Z",
+  "reason": "Read the four verdict files this 19:36Z wake landed (eb09f75) on main and checked each against disk: 20261226T193813Z-20261226T073651Z-be5419f3.json (ic-bladder-pain screen) \u2014 recounted from research/ic-bladder-pain-screen.json this wake: n_targets 53, n_controls 3, n_scored 53, n_failed 0, unjoined [], joined_in_title_or_abstract 42, density_status meets_floor, control_check 3/3 \u2014 matches the verdict; 193824Z-134ffefc, 193834Z-de0ffb4d, 193839Z-6d949d55 \u2014 all present with reviewer dmitri, state accomplished, reasons naming paths that exist (meeting 86 lines with three REMOVE headings; strip_reader_machine_close.py and its 3-test file from the earlier desi landing; register D-22/D-23 rows read done; the desi tasks notification line still at the head). One claim not re-checkable from this checkout: the land_runs.py line numbers in 6d949d55's reason (land_runs.py is the bot's file, outside the repo). The wake's four verdicts exist on main and are true of their files.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T04:12:15Z"
+}

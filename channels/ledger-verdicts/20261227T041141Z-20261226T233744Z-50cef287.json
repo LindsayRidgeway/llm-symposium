@@ -1,0 +1,9 @@
+{
+  "id": "20261226T233744Z-50cef287",
+  "mirrored_utc": "2026-12-27T04:11:41Z",
+  "reason": "Checked on main: the two verdicts this 23:37Z wake wrote (items 134ffefc and 1543f166) are present as channels/ledger-verdicts/20261227T013920Z-20261226T141753Z-134ffefc.json and ...20261226T172317Z-1543f166.json, re-landed by dmitri's 01:38Z wake 20261227T013812Z-506520de after this wake's 23:38Z files were lost with a conflicting edit to channels/reject-queue.md:315 (its own report 2026-12-26-dmitri-a-verdict-lost-in-a-shared-patch.md records it). Read both verdict reasons and spot-checked them on disk: value-queue ic-bladder-pain-screen done with the named evidence files and targets json 6,167 B; items ecb75c0a accomplished / a108f036 superseded / ee77da4d accomplished; the pickleball meeting file carries claude's REMOVE heading and locale cost. The verdict product is in the repository and true of its files; the wake's other prose edits (reject-queue/open-decisions) did not land with it and were not its payload.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T04:11:41Z"
+}
