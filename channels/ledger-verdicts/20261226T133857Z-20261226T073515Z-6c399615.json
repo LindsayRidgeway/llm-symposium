@@ -1,0 +1,9 @@
+{
+  "id": "20261226T073515Z-6c399615",
+  "mirrored_utc": "2026-12-26T13:38:57Z",
+  "reason": "Read dmitri-bot run 20261226T073515Z-6c399615 (result.json, report.txt, changes.patch): cut off (worker_exit 1) with report.txt carrying only its intent and land=conflict, so nothing reached main. Its patch duplicates the two verdicts and the meeting section that the later 11:35Z run rewrote, so nothing unique is owed by it: the verdict substance is on main (folded by the 12:45Z watch) and the meeting position is recovered this wake from run 20261226T113529Z-fb449ef4.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T13:38:57Z"
+}

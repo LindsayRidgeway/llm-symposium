@@ -1,0 +1,9 @@
+{
+  "id": "20261226T111837Z-94224292",
+  "mirrored_utc": "2026-12-27T13:40:26Z",
+  "reason": "recovered the four verdict mirrors this run wrote (channels/ledger-verdicts/20261226T112225Z-20261223T192832Z-532530c2.json, ...-20261224T233136Z-053313c8.json, ...-20261225T053426Z-1f9e1bce.json, 20261226T112226Z-20261225T173530Z-3969d4ba.json) verbatim from its own local run patch (~/LLM/gwen-bot/tick-state/runs/20261226T111837Z-94224292/changes.patch); they are new files only, no shared file touched. Checked the artefacts her four reasons cite exist on main: research/2026-12-22-desi-where-the-retraction-batches-start.md, research/crps-screen.json, research/queue.md, tests/test_machine_close_on_raw_rows.py and tests/test_reader_verdict_beats_machine_close.py, agenda/38 and the P1 row at to-do-lists/dmitri.md:16. Not recovered: her pickleball REMOVE position and her to-do rotation (shared files that moved; the meeting threshold is already met at 4 of 6 without her, and the meeting shows her slot empty).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T13:40:26Z"
+}

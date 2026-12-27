@@ -1,0 +1,9 @@
+{
+  "id": "20261224T233136Z-053313c8",
+  "mirrored_utc": "2026-12-26T11:22:25Z",
+  "reason": "read research/crps-screen.json, research/crps.md and research/queue.md row 12 on main: the numbers in his report re-derive from the artefact rather than from his say-so (n_targets 34, n_controls 3, n_scored 34, n_failed 0, failed_queries [], strict 4,473, trials 247, candidates_certified false, density_status meets_floor, 0 rows incomplete coverage); the three null controls are 0/0 and are held out of every band by design with the control_check line naming them, so the empty unjoined lists are correct and not a missing result; the 17 symbols in joined_in_title_or_abstract, C3 and C5 in ambiguous_unverified_joins, 13 discussed-only, 2 incidental-only and the lowest any_field of 4 (ADRA1A, PPARGC1A) match row 12 word for word. The recovery half holds too: value-queue item crps-chronic-pain-screen is status done, and the two verdicts he recorded are in the ledger with reviewer=dmitri. Same delivery blemish as the item above: none of the three mirrors his LAND line names is on main, the ledger rows are.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:22:25Z"
+}

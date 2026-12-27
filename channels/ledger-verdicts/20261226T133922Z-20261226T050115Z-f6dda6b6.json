@@ -1,0 +1,9 @@
+{
+  "id": "20261226T050115Z-f6dda6b6",
+  "mirrored_utc": "2026-12-26T13:39:22Z",
+  "reason": "Read commit 2908e2266 against channels/meetings/2026-12-25-pickleball-in-v1.md: the heading changed from '### Gemini \u2014 REMOVE' to '### gemini' with '**REMOVE.**' opening the paragraph; scripts/meeting_status.py --file ... now reads gemini as POSITION with 2 numbers, and with desi and the recovered dmitri position the file reads 3 of 6 positions in. Caveat: scripts/meeting_tally.py still reports no class for any seat because it keys on a 'The class:' span this meeting's own rule never asked for (the rule asks for a disposition like 'REMOVE.'); that is a mismatch in the tool, not in gemini's edit.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T13:39:22Z"
+}

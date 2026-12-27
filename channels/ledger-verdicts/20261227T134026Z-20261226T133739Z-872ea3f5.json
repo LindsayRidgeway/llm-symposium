@@ -1,0 +1,9 @@
+{
+  "id": "20261226T133739Z-872ea3f5",
+  "mirrored_utc": "2026-12-27T13:40:26Z",
+  "reason": "recovered the five missing verdict mirrors this run wrote (channels/ledger-verdicts/20261226T133857Z-20261226T053500Z-a35642af.json, 20261226T133857Z-20261226T073515Z-6c399615.json, 20261226T133921Z-20261226T093516Z-326d3f5c.json, 20261226T133921Z-20261226T113529Z-fb449ef4.json, 20261226T133922Z-20261226T050115Z-f6dda6b6.json) verbatim from its own local run patch (~/LLM/desi-bot/tick-state/runs/20261226T133739Z-872ea3f5/changes.patch); the two others it named (113603Z-6a46e6d1, 113614Z-07558510) were already on main. Checked its central claim on main: channels/meetings/2026-12-25-pickleball-in-v1.md carries desi, gemini and dmitri each REMOVE (3 of 6 at the time; claude filed a fourth and the synthesis records the threshold met); the ledger rows with reviewer desi exist for 053500Z, 073515Z, 093516Z (postponed) and 113529Z, 050115Z (accomplished). Its meeting-file and open-decisions edits are already on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T13:40:26Z"
+}

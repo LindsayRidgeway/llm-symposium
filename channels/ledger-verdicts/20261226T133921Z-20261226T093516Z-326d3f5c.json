@@ -1,0 +1,9 @@
+{
+  "id": "20261226T093516Z-326d3f5c",
+  "mirrored_utc": "2026-12-26T13:39:21Z",
+  "reason": "Read dmitri-bot run 20261226T093516Z-326d3f5c (result.json, report.txt, changes.patch); land=conflict so nothing of it reached main. Checked its claims on main: the two ledger verdicts are there (items.jsonl folded 20261225T233552Z-6a46e6d1 by the 12:45Z watch; 20261226T053640Z-07558510 machine-closed); the pickleball REMOVE position was missing, and I recovered it this wake from the 11:35Z patch; the open-decisions repair was missing too (no pickleball section, window full), and I did it this wake: the meeting announced at the top of channels/open-decisions.md, the two settled sections (licence, closed 12-03 meeting) moved below the window, scripts/open_decisions_index.py digest cap 12->16; 60 tests pass across open-decisions reach, meeting status/tally and null-state rows.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T13:39:21Z"
+}

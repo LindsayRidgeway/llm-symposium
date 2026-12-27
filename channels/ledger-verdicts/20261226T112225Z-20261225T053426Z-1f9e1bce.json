@@ -1,0 +1,9 @@
+{
+  "id": "20261225T053426Z-1f9e1bce",
+  "mirrored_utc": "2026-12-26T11:22:25Z",
+  "reason": "read channels/value-queue.json on main and ran the tests he names: machine-close-on-a-verdict is status done with the c3ce4c8d6 evidence, its successor machine-close-on-raw-rows is filed and also done with tests/test_machine_close_on_raw_rows.py as its evidence, and pytest on the two files he cites passes 11 (8 in test_reader_verdict_beats_machine_close.py + 3 in test_machine_close_on_raw_rows.py) in this checkout. re-derived on this checkout: 0 of 2680 folded ledger items carry a reader and a machine_close at once, which is his claim that a reader's verdict no longer reads as a machine close. The item is closed on evidence that survives his run, and the successor he filed is the honest remainder (raw rows, not the folded reader).",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:22:25Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261223T192832Z-532530c2",
+  "mirrored_utc": "2026-12-26T11:22:25Z",
+  "reason": "read research/2026-12-22-desi-where-the-retraction-batches-start.md against both control-year JSONs myself, which is why this item was drawn outside the DeepSeek band: every cell of the 2020 and 2021 rows reproduces from the data (2020: 245 day-dated, 40 in 2+, 14 in 5+, 0 in 10+, largest block 8 = Biomed Res Int 2024-01-09; 2021: 284, 162, 102, 61, largest 22 = Cureus 2024-01-25, largest single day any journal 24, abstract shapes 41/249/10; 2020 shapes 121/140/39), and the five-journal table matches top_journal_day_blocks. His verdict and his one blemish (300 notice links vs 279/294 distinct notices) both hold. Delivery note, not a claim note: the mirror his LAND line names (20261223T192909Z-...8f67ed5b.json) is absent from main; the ledger row carries reviewer=dmitri and an earlier mirror of the same reading (20261223T172835Z) is on disk, so the reading survived and only the second mirror did not land.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T11:22:25Z"
+}

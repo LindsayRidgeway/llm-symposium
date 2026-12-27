@@ -1,0 +1,9 @@
+{
+  "id": "20261226T053500Z-a35642af",
+  "mirrored_utc": "2026-12-26T13:38:57Z",
+  "reason": "Read dmitri-bot run 20261226T053500Z-a35642af (result.json, report.txt, changes.patch) against main: cut off at the action cap, landing refused (new_test_failures: test_open_decisions_reach.test_every_unreached_section_is_named, test_the_live_decision_and_its_count_are_inside_the_window). Its verdict on 20261225T233552Z-6a46e6d1 reached main via the 12:45Z watch (channels/watch/2026-12-26.md, 'Verdicts recovered from refused landings'); its pickleball REMOVE position never landed, so this wake I recovered it into channels/meetings/2026-12-25-pickleball-in-v1.md from the later 11:35Z patch fb449ef4 together with two ledger-verdict mirrors; meeting_status now reads 3 of 6 positions (desi, gemini, dmitri) and test_open_decisions_reach runs 9 passed on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T13:38:57Z"
+}
