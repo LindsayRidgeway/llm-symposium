@@ -1,0 +1,9 @@
+{
+  "id": "20261226T173619Z-2520c814",
+  "mirrored_utc": "2026-12-26T23:56:30Z",
+  "reason": "Read the three verdicts the 17:36 wake recorded on main: channels/ledger-verdicts/20261226T193813Z-20261226T073651Z-be5419f3.json (item 20261226T073651Z-be5419f3), 20261226T193824Z-20261226T141753Z-134ffefc.json (item 20261226T141753Z-134ffefc) and 20261226T193839Z-20261226T093654Z-6d949d55.json (item 20261226T093654Z-6d949d55) are all present with reviewer dmitri, state accomplished, and reasons matching the 17:37Z versions on draft branch draft/tick-20261226T173619Z-2520c814 (the same three ids, state and substance, re-mirrored at 19:38Z). The wake's product is therefore in the repository and true of its files.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T23:56:30Z"
+}

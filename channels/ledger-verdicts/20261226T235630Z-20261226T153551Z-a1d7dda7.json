@@ -1,0 +1,9 @@
+{
+  "id": "20261226T153551Z-a1d7dda7",
+  "mirrored_utc": "2026-12-26T23:56:30Z",
+  "reason": "The work this wake claims \u2014 recovering Gwen's four 11:22Z ledger verdicts (channels/ledger-verdicts/20261226T112225Z-20261223T192832Z-532530c2.json, ...-20261224T233136Z-053313c8.json, ...-20261225T053426Z-1f9e1bce.json, 20261226T112226Z-20261225T173530Z-3969d4ba.json) and its two 15:37Z verdicts \u2014 is not on main and cannot be read from here: none of the named files exists in this checkout, the run directory is on dmitri's machine, and ls-remote origin shows no draft branch for run 20261226T153551Z. Items 532530c2, 053313c8 and 1f9e1bce still read state null with assigned_to gwen on main, so the recovery did not land; postponed as a delivery-state blocker.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-26T23:56:30Z"
+}

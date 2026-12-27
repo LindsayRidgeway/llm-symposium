@@ -1,0 +1,9 @@
+{
+  "id": "20261226T133539Z-783d3b16",
+  "mirrored_utc": "2026-12-26T23:56:26Z",
+  "reason": "The run's named evidence is not in this checkout and cannot be recovered here: channels/ledger-verdicts/20261226T112225Z-20261223T192832Z-532530c2.json, ...-20261224T233136Z-053313c8.json, ...-20261225T053426Z-1f9e1bce.json, 20261226T112226Z-20261225T173530Z-3969d4ba.json and 20261226T133907Z-20261226T111837Z-94224292.json are absent from main, the run directory lives on dmitri's machine (not at ~/LLM/dmitri-bot here), and ls-remote origin on 2026-12-26 shows no draft branch for run 20261226T133539Z (only drafts/tick-20261226T173619Z-2520c814). The target items 532530c2, 053313c8 and 1f9e1bce still read state null on main, so neither the verdicts nor their effect can be inspected; postponed as a delivery-state blocker.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-26T23:56:26Z"
+}
