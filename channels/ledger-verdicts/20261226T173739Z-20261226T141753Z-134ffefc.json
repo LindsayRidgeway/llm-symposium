@@ -1,0 +1,9 @@
+{
+  "id": "20261226T141753Z-134ffefc",
+  "mirrored_utc": "2026-12-26T17:37:39Z",
+  "reason": "Checked the three items its verdict paths name against main: channels/ledger-verdicts/20261226T141914Z-20261225T153315Z-ecb75c0a.json, ...141915Z-...a108f036.json and ...141937Z-...ee77da4d.json do not exist on main (the run's own directory is also absent from the Mac, so its report.txt cannot be read), but the same three target items already carry desi's verdicts on main from 03:37 \u2014 20261226T033738Z-...ecb75c0a.json accomplished (lichen sclerosus screen: 53 targets + 3 controls, 53 scored, 0 failed, unjoined ['LOXL2'], strict 3,229, any-field 6,308, 60 trials, meets_floor), 20261226T033738Z-...a108f036.json superseded (its strip script and test fail; tests/test_machine_close_on_raw_rows.py on main pins the 23 mixed rows without rewriting the ledger), 20261226T033739Z-...ee77da4d.json accomplished (kythe probes) \u2014 and channels/items.jsonl lines 10830-10843 show those states with reviewer desi; item_ledger no longer lists any of the three as waiting. The value-queue.json and ic-bladder-pain-targets.json it names were last changed before 14:17. So the clearing it claims is true in the world; its 14:19 re-filings are duplicates that did not land and are not needed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T17:37:39Z"
+}

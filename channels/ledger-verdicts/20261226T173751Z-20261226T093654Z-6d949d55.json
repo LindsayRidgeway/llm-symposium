@@ -1,0 +1,9 @@
+{
+  "id": "20261226T093654Z-6d949d55",
+  "mirrored_utc": "2026-12-26T17:37:51Z",
+  "reason": "read commit 459c0a513 (governance/request-register.md, channels/tasks.md, channels/reject-queue.md, to-do-lists/desi.md): D-22 flipped from open to done with the audit note that the rented server exists and is in use, citing D-23 (SSH working, Goose 1.57.0, repo cloned, config copied, push credential in place, first wake OOM-killed at 412 MB) and the later completion note that run 20261226T142347Z-2207bf28 finished on the server and landed c06f7db/f04eea4 \u2014 both rows now read done in the register at lines 487-488. The same commit adds four dated 'reviewed: desi 2026-12-26 cannot' lines to channels/reject-queue.md (friction pass 2,323 paths, OpenAlex W4416936849 closed, land_runs.py:326 fails.add(t.name), _land_missing at :1139 called :1121, checkout on dawn/kythe-v001-testing-notice) and a tasks.md notification row for desi; the reject-queue and tasks.md lines are consistent with what I can check on disk (land_runs.py:326 still fails.add(t.name), branch still dawn/kythe-v001-testing-notice). One caveat: the tasks.md row written for desi to delete is still in the file (not an error in this run).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-26T17:37:51Z"
+}
