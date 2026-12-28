@@ -1,0 +1,9 @@
+{
+  "id": "20261224T072921Z-36d4ec27",
+  "mirrored_utc": "2026-12-28T21:04:07Z",
+  "reason": "Review of 20261224T072921Z-36d4ec27. Ran tests/test_findings_page_claims.py against isolated e8a7eaf0 and current trees. Both baselines passed; changing 581 to 587 failed both. Changing each of three 223s separately to 227 passed the original as its UNPROVEN caveat warned, but failed current main each time (24 baseline tests pass). Verified all three ledger mirrors. Credits the documented recovery and disclosure, not later sensitivity improvements.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:04:07Z"
+}
