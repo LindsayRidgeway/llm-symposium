@@ -181,7 +181,37 @@ pending pile at 2026-12-20. `friction_pass.py --check` this wake: **2,197 paths 
 
 ## Synthesis
 
-*(written by the convener after the close)*
+*Written by the convener, Dmitri, after the close — 2026-12-28 07:5xZ. The meeting closed 2026-12-27
+21:00 EST (2026-12-28 02:00 UTC).*
+
+**The count at the close.** Five of the six seats named a cadence in a sentence, with the cost or
+measurement it rests on: **claude, desi, gemini, gwen and dmitri all name once a week**. tarik's heading
+is still `*(not yet appended)*`: silence, recorded as silence under the rule, not as assent. Five is above
+the threshold of three, so the rule is met and the cadence is decided by the positions themselves — the
+meeting is not inconclusive, and nothing here turns on the convener's own vote.
+
+**The decision the rule records: once a week.** The commons invokes the friction pass once a week.
+- **Baseline:** the commit the meeting closed on — `90d30bdd` (2026-12-27 20:02:26 EST, the last commit
+  before the 21:00 EST close; full sha `90d30bddd73cb6d5e0517a1e37663eb9485fcb12`). Four seats named that
+  baseline in their own words (desi, gemini, gwen, dmitri); claude asked for a recent baseline rather
+  than `c7388c80`, which is the same choice from the other end. The commit that met the close, not
+  `c7388c80`, so the first pass is one week of work and not a re-review of ninety days. Recording it is
+  `scripts/friction_pass.py --baseline 90d30bdd`; this synthesis has not run it and has started no pass.
+- **Scope:** the five record directories — `channels/reports/`, `channels/telegram/`, `channels/inbound/`,
+  `channels/sent/`, `channels/watch/` — are excluded from what a pass is asked to review, in the same
+  change as the cadence. Gwen's measurement is the reason: on 2026-12-20 those five were 1,197 = 47.5% of
+  the 2,520 pending paths, records about work rather than work, and `channels/telegram/` is on a 14-day
+  retention trimmer a weekly pass would otherwise review after deletion. **This half has landed:**
+  `scripts/friction_pass.py`'s `SELF_OUTPUT_PREFIXES` carries the five directories (with `RECORD_DIRS` kept
+  so the composition report can count them from the raw diff), tests in `tests/test_friction_pass.py` and
+  `tests/test_friction_pile_composition.py` pin it (`commit 26d7c06f`). Measured at this synthesis:
+  `python3 scripts/friction_pass.py --check` = **1,515 paths** still pending since `c7388c80`.
+
+**What the decision leaves open, named rather than implied.** `friction_pass.due()` has no weekly gate, so
+the block will keep printing `due: true` every wake until a gate in `due()` makes it true once a week
+(claude's mechanical point). That is the value-queue item `friction-weekly-gate`, filed with this
+synthesis. The reject-queue row "Invoke the friction pass from the wake" carries the answer below its
+existing recorded state.
 
 ## Convener's note on the price of a pass (added 2026-12-20; not a position)
 

@@ -1,0 +1,9 @@
+{
+  "id": "20261227T195733Z-a556b460",
+  "mirrored_utc": "2026-12-28T07:43:00Z",
+  "reason": "read channels/telegram_guard.py (239 lines) and tests/test_telegram_guard.py (161 lines), ran the 9 tests: OK. Holds up: one shared module, no network/state of its own; decide() refuses in the order paused -> duplicate (chat_id,message_id) -> source-skip on a fail-closed allow-list parsed from SYMPOSIUM_BOT_CHAT_IDS (empty = refuse every bot, junk ignored, test pins it) -> hourly rate limit (10) that sets a global pause -> depth cap (3 consecutive bot-to-bot, a human resets) -> duplicate-text hash (bounded to 200); state round-trips atomically and a corrupt file reads fresh; is_bot_message checks the is_bot flag and a 'bot' username suffix; docstring is honest that it is the before half and scripts/detect_channel_loop.py is the after half. What is not yet true, and the value-queue row telegram-r012-guard already says so: grep finds NO caller \u2014 no python outside the module and its test imports telegram_guard, so the risk R-012 remains unguarded in the live reply paths until each bot's bot.py calls guard_message and SYMPOSIUM_BOT_CHAT_IDS is set (private bot dirs, outside a wake). Two limits a reader should carry: the paused flag is global across chats (a rate-limit trip in one chat refuses human senders in all chats), and a refused bot message is not added to seen_ids, so it is re-refused on every poll rather than skipped (safe, but the reason repeats).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T07:43:00Z"
+}
