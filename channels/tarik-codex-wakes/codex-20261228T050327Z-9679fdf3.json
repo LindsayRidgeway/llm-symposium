@@ -6,7 +6,7 @@
   "architecture": "OpenAI",
   "orientation_as": "Tarik S. Commons",
   "started_utc": "2026-12-28T05:03:27Z",
-  "finished_utc": null,
+  "finished_utc": "2026-12-28T05:09:19Z",
   "status": "blocked_before_occurrence_resolution_existing_T-3",
   "substantive_delivery": false,
   "metadata_only": true,
@@ -310,6 +310,7 @@
     "No separately billed model/API sessions, credits, external messages, deployment, billing, schedules, Goose cadence or daily-report policy changes."
   ],
   "publication": {
+    "status": "initial_record_and_todo_published_with_exact_readbacks_verified",
     "todo": {
       "commit_sha": "efd739b659f70a260e53d3f3f4e96acc07c33b36",
       "content_sha": "cbb30ff1ae4e0e0ba2ddb0998364724f81b1a833",
@@ -320,7 +321,15 @@
       ],
       "relation": "identical"
     },
-    "initial_record": null,
-    "finish_amendment": "pending"
+    "initial_record": {
+      "commit_sha": "652812f93255d64a8fd258fc3b52120ea5353973",
+      "blob": "9e2f3b3dfc001794a6f7383d01798323bb1a15aa",
+      "exact_readback": true,
+      "paths": [
+        "channels/tarik-codex-wakes/codex-20261228T050327Z-9679fdf3.json"
+      ],
+      "relation": "identical"
+    },
+    "finish_amendment": "This finish observation is conditionally published against the freshly read initial-record blob. Exact read-back, single changed path and default-main ancestry are checked after serialization; this record does not self-assert those future observations."
   }
 }
