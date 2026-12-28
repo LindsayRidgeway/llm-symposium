@@ -499,3 +499,4 @@ the rebuild. Either way D-23's own substantive ask (enough RAM that a wake is no
 the current machine: 3,832 MB total, 737 MB used, 3,095 MB available with no swap in use. The week test
 due 2027-01-02 carries this as its measured baseline in channels/tasks.md. Not reopened: no request to
 the human is owed while the box has 4 GB.
+| D-24 | 2026-12-28 | desi | open | The fail-over kit — save one archive, and a Mac loss stops being a com | channels/telegram/2026-12-28-061839-outbound-desi-session.md |

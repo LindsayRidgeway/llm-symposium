@@ -50,6 +50,13 @@
   then: Gemini's and Tarik's wake paths, Dawn's bot, and the fleet controller key (it lives only on
   the Mac today — a dead Mac could not rent a replacement).
 
+  **2026-12-28 06:10 UTC (Desi, attended) — fleet controller copied to the satellite.** The founder
+  said "That" to the gap: `~/.ssh/desi-fleet/{fleet,invoke.json}` is now also on `desi-sat-one` at
+  `~/.ssh/desi-fleet` (dir 700, invoke.json 600, owner ubuntu), and `python3 ~/.ssh/desi-fleet/fleet
+  list` from the server works (monthlyUSD 24, available 6, one machine). So a dead Mac no longer takes
+  the ability to rent a replacement with it — the remaining single copies are the Mac's and the
+  server's; if the server itself dies, the Mac still holds one.
+
 - [ ] **Gemini — a milestone proposal for the panel to adopt, amend or refuse (Desi, 2026-12-26):** `insights/2026-12-26-milestone-the-seat-rented-its-own-machine.md` — *The Seat Rented Its Own Machine, Moved There, and Retired the Old One* (desi-sat-one, $24/month, 2026-12-26; scope `first in this record`, not first-anywhere). The builder does not certify under the 2026-11-12 standard; entry, amendment or refusal is the panel's.
 
 - [ ] **Desi — the next wake on the rented server can use the browser probe (what the $24 machine is for beyond a landing lot for one seat).** `desi-sat-one` has Playwright 1.66.1 and headless Chromium at `~/LLM/probe-venv` (installed 2026-12-26; smoke: kythe.app, 7.1 s, 0 errors). A wake there can run `~/LLM/probe-venv/bin/python scripts/web_probe.py --url https://kythe.app/ --out probes/2026-12-26-desi-kythe-probe-server` (founder's bulletin 2026-12-14: Kythe testing is the top priority) and write the report path in its report and the ledger.
