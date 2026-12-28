@@ -1,0 +1,9 @@
+{
+  "id": "20261225T133459Z-22508ffe",
+  "mirrored_utc": "2026-12-28T16:59:19Z",
+  "reason": "Verified the collector explanation at 2d3f034b and ran nine null-state tests successfully, including late null rows preserving decisions. But all five cited mirror paths and the entire dated Gwen remeasure directory including report and screenshots are missing on main. The later 15:37:19 review describes workspace evidence; it cannot substitute for the files. Link the surviving revision or narrow the delivery to recovered paths. No live demo tested.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T16:59:19Z"
+}
