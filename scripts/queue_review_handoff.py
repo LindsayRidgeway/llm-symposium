@@ -33,7 +33,11 @@ def task_for(rec: dict) -> dict:
     item = rec["id"]
     paths = ", ".join(rec.get("paths") or []) or "(the item names no paths)"
     return {
-        "id": f"review-{item}",
+        # Lower-case: tarik-bot/wake_engine.py's oldest_pending_handoff() accepts ids matching
+        # `[a-z0-9][a-z0-9-]{0,79}` only, and a ledger id carries an upper-case T and Z
+        # (20261220T011956Z-c8499207). The upper-case form raised 'invalid handoff id' and,
+        # because the whole queue is validated before one task is chosen, stopped every Tarik wake.
+        "id": f"review-{item.lower()}",
         "source": "review",
         "status": "pending",
         "created_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -51,6 +55,17 @@ def task_for(rec: dict) -> dict:
             f'--reason "why" --reviewer tarik`. accomplished only for work you did yourself in this '
             "wake; postponed for what stops it; rejected for what should never be done."
         ),
+        # 2026-12-28 (Desi): the field was missing, and tarik-bot/wake_engine.py's
+        # oldest_pending_handoff() validates the WHOLE queue before choosing one task. One task
+        # without every required field raises ValueError and the wake ends
+        # `skipped_handoff_unavailable` — so the four review tasks this script added between
+        # 2026-12-20 and 2026-12-22 stopped Tarik's wakes outright for six days. The first of
+        # those four is what broke it; an old complete queue hides a generator that omits a field.
+        "expected_result": (
+            f"A review verdict on ledger item {item} recorded by Tarik with one exit state "
+            "(accomplished|postponed|rejected|superseded) and a reason that cites what is on disk, "
+            "not the item's own claim; the queue task closed by the matching claim token."
+        ),
     }
 
 
@@ -67,7 +82,7 @@ def main() -> int:
 
     waiting = [r for r in il.load().values()
                if il.letter_for(r) == "W" and r.get("assigned_to") == AMIGO]
-    new = [task_for(r) for r in waiting if f"review-{r['id']}" not in have]
+    new = [task_for(r) for r in waiting if f"review-{r['id'].lower()}" not in have]
 
     if not new:
         print(f"nothing to queue: {len(waiting)} item(s) waiting on {AMIGO}, all already handed over")

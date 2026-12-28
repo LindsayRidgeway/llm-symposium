@@ -1912,7 +1912,7 @@ def oldest_pending_handoff(queue):
         if not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,79}', task['id']) or task['id'] in seen:
             raise ValueError('invalid handoff id')
         seen.add(task['id'])
-        if task['status'] not in ('pending', 'in_progress', 'completed', 'blocked', 'uncertain') or task['source'] != 'codex':
+        if task['status'] not in ('pending', 'in_progress', 'completed', 'blocked', 'uncertain') or task['source'] not in ('codex', 'review'):
             raise ValueError('invalid handoff status or source')
         if 'allowed_targets' in task and (not isinstance(task['allowed_targets'], list) or
                 any(not isinstance(target, str) or not target.strip() for target in task['allowed_targets'])):

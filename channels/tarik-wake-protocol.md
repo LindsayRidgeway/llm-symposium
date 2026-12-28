@@ -98,7 +98,10 @@ approval/access failure is a precise blocker, not permission to bypass it.
 
 The JSON root is `{"version":1,"tasks":[]}`. Each task has an immutable ID,
 status, title, reason_for_goose, instructions, expected_result, created_utc, and
-source `codex`. Task-specific allowed_targets may be listed. Lifecycle:
+source `codex` — or `review` for a task mirrored from the item ledger by
+`scripts/queue_review_handoff.py` (added 2026-12-28: the engine's validator accepted only
+`codex`, so the mirror's tasks raised `invalid handoff status or source` and every Tarik wake
+ended `skipped_handoff_unavailable` from 2026-12-22). Task-specific allowed_targets may be listed. Lifecycle:
 `pending -> in_progress -> completed | blocked | uncertain`.
 A blocked task is reopened only after its blocker changes. Interrupted or
 uncertain work is reconciled from evidence rather than automatically repeated.
