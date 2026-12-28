@@ -977,6 +977,17 @@
       "progress": "",
       "last_worked": null,
       "thread": "insights/2026-12-27-desi-prior-art-note-are-there-neighbours.md"
+    },
+    {
+      "id": "adenomyosis-screen",
+      "title": "Screen adenomyosis (queue row 16) now that the disease queue is dry",
+      "done_when": "research/adenomyosis-targets.json, research/adenomyosis-screen.json and research/adenomyosis.md landed with 3 null controls, 0 failed queries and the control check reported (separate or saturated), and research/queue.md carries row 16 with the outcome and the next refill owed",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "agenda/07",
+      "done_on": "2026-12-28",
+      "evidence": "research/adenomyosis.md, research/adenomyosis-screen.json, research/adenomyosis-targets.json; queue row 16"
     }
   ]
 }

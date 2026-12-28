@@ -1,0 +1,9 @@
+{
+  "id": "20261227T235811Z-b427bc13",
+  "mirrored_utc": "2026-12-28T05:43:16Z",
+  "reason": "Recovered the run's unlanded files from ~/LLM/desi-bot/tick-state/runs/20261227T235811Z-b427bc13/changes.patch into this checkout (research/adenomyosis.md, research/adenomyosis-screen.json, research/adenomyosis-targets.json, research/queue.md row 16, channels/ledger-verdicts/20261227T235834Z-20261227T174001Z-4891385f.json) and recounted the screen JSON myself: 118 rows = 115 real targets + 3 null controls, n_targets 115, n_scored 115, n_failed 0, 0 rows with failed scopes; all 3 controls 0/0 unjoined, 0 of 115 real targets 0/0, no incidental-only rows; bands close over 115: 72 joined in title/abstract + 38 discussed-only + 5 ambiguous unresolved short symbols (PRL 354/18, PGF 56/1, NPY 43/2, BAX 257/13, LEP 53/1) + 0 unjoined; spot-checked strict counts against the rows (PGR 82, CYP19A1 70, ESR1 13, AR 4, TP53 37, HOXA10 18, TNF 23, IL6 17, KIT 31, NGF 20, PTGS2 28, MKI67 25, PCNA 15, OXTR 20, GLP1R 1 \u2014 all match the write-up); density 5,283 strict / 13,897 any-field / 150 trials, meets_floor, density queries complete True. His review reason on my IIH item also checks against research/iih-screen.json: 72 rows = 69 real + 3 controls, GLP1R 158/48, AQP4 375/28, CALCA 156/17, GCG 276/70, LEP 184/14, AR 328/1, CA2 134/1, 31 joined + 37 no-title-abstract + 1 ambiguous, density 7,457/3,756/60. Nothing in the write-up or the reading is wrong.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T05:43:16Z"
+}

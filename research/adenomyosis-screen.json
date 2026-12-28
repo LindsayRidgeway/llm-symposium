@@ -1,0 +1,5646 @@
+{
+ "disease": "adenomyosis",
+ "disease_resolved": "adenomyosis",
+ "efo_id": "MONDO_0010888",
+ "disease_papers_any_field": 13897,
+ "disease_papers_strict": 5283,
+ "registered_trials_for_disease": 150,
+ "disease_forms_searched": [
+  "adenomyosis"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 115,
+ "n_controls": 3,
+ "n_scored": 115,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [],
+ "no_title_abstract_join": [
+  "HSD17B2",
+  "SRD5A1",
+  "SRD5A2",
+  "KLF15",
+  "HOXA9",
+  "PBX1",
+  "WNT7A",
+  "GSK3B",
+  "AXIN2",
+  "TCF7L2",
+  "TGFB2",
+  "TGFBR1",
+  "TGFBR2",
+  "SMAD7",
+  "TWIST1",
+  "COL1A1",
+  "COL3A1",
+  "FN1",
+  "LOXL2",
+  "HIF1A",
+  "SCN9A",
+  "NOS1",
+  "IL17A",
+  "PTGES",
+  "S100A8",
+  "S100A9",
+  "HMOX1",
+  "NQO1",
+  "SOD2",
+  "FTH1",
+  "PTGER2",
+  "PTGER4",
+  "LEPR",
+  "ADIPOQ",
+  "ADIPOR1",
+  "INSR",
+  "PPARG",
+  "PPARGC1A"
+ ],
+ "no_strict_join_but_discussed": [
+  "HSD17B2",
+  "SRD5A1",
+  "SRD5A2",
+  "KLF15",
+  "HOXA9",
+  "PBX1",
+  "WNT7A",
+  "GSK3B",
+  "AXIN2",
+  "TCF7L2",
+  "TGFB2",
+  "TGFBR1",
+  "TGFBR2",
+  "SMAD7",
+  "TWIST1",
+  "COL1A1",
+  "COL3A1",
+  "FN1",
+  "LOXL2",
+  "HIF1A",
+  "SCN9A",
+  "NOS1",
+  "IL17A",
+  "PTGES",
+  "S100A8",
+  "S100A9",
+  "HMOX1",
+  "NQO1",
+  "SOD2",
+  "FTH1",
+  "PTGER2",
+  "PTGER4",
+  "LEPR",
+  "ADIPOQ",
+  "ADIPOR1",
+  "INSR",
+  "PPARG",
+  "PPARGC1A"
+ ],
+ "joined_in_title_or_abstract": [
+  "ESR1",
+  "ESR2",
+  "GPER1",
+  "CYP19A1",
+  "HSD17B1",
+  "CYP1B1",
+  "AR",
+  "PGR",
+  "IGFBP1",
+  "FOXO1",
+  "HAND2",
+  "BMP2",
+  "HOXA10",
+  "HOXA11",
+  "MEIS1",
+  "CTNNB1",
+  "WNT5A",
+  "WNT4",
+  "LEF1",
+  "TGFB1",
+  "SMAD2",
+  "SMAD3",
+  "SNAI1",
+  "ZEB1",
+  "ACTA2",
+  "CCN2",
+  "MMP2",
+  "MMP9",
+  "TIMP1",
+  "LOX",
+  "NGF",
+  "NGFR",
+  "NTRK1",
+  "BDNF",
+  "VEGFA",
+  "KDR",
+  "FLT1",
+  "ANGPT2",
+  "PIEZO1",
+  "TRPV1",
+  "CALCA",
+  "TAC1",
+  "NOS3",
+  "TNF",
+  "IL1B",
+  "IL6",
+  "IL10",
+  "NLRP3",
+  "TLR4",
+  "CCL2",
+  "CXCL8",
+  "PTGS2",
+  "CXCR4",
+  "STAT3",
+  "BECN1",
+  "ATG5",
+  "BCL2",
+  "TP53",
+  "MKI67",
+  "PCNA",
+  "NFE2L2",
+  "GPX1",
+  "OXTR",
+  "GLP1R",
+  "SUSD2",
+  "MCAM",
+  "PDGFRA",
+  "CD44",
+  "KIT",
+  "NANOG",
+  "POU5F1",
+  "SOX2"
+ ],
+ "ambiguous_unverified_joins": [
+  "PRL",
+  "PGF",
+  "NPY",
+  "BAX",
+  "LEP"
+ ],
+ "false_gaps_repaired_by_names": [
+  "SNAI1",
+  "CCN2",
+  "NTRK1",
+  "KDR",
+  "FLT1",
+  "CALCA",
+  "TAC1",
+  "NOS3",
+  "CCL2",
+  "MKI67",
+  "NFE2L2",
+  "MCAM",
+  "POU5F1"
+ ],
+ "ambiguous_joins_to_read": [
+  "AR",
+  "PGR",
+  "PRL",
+  "LOX",
+  "NGF",
+  "KDR",
+  "PGF",
+  "NPY",
+  "TNF",
+  "IL6",
+  "BAX",
+  "LEP",
+  "KIT"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "adenomyosis",
+   "any_field": 13897,
+   "strict": 5283
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 266.7,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 289,
+   "strict": 13,
+   "symbol_only_strict": 13,
+   "symbol_only_any_field": 289,
+   "matched_name": "ESR1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "adenomyosis",
+     "strict": 13,
+     "any_field": 289,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor alpha",
+     "disease_form": "adenomyosis",
+     "strict": 9,
+     "any_field": 180,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42768448",
+     "title": "Hypoxia and estrogen cooperatively enhance angiogenesis through the GPER/ESR1-HIF-1\u03b1/VEGF axis in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42958672",
+     "title": "Integrative network pharmacology and experimental validation to decipher the anti-angiogenic mechanisms of Xuandan Sanjie decotion in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42329179",
+     "title": "Elevated ESR2 and BRCA1 gene expression in adenomyosis associated with endometrial cancer: a pilot study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.29840176907939625,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 118,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 118,
+   "matched_name": "ESR2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 118,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor beta",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 76,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42329179",
+     "title": "Elevated ESR2 and BRCA1 gene expression in adenomyosis associated with endometrial cancer: a pilot study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "34131719",
+     "title": "Adenomyosis pathogenesis: insights from next-generation sequencing.",
+     "year": "2021"
+    },
+    {
+     "pmid": "27535957",
+     "title": "Developmental Toxicant Exposure Is Associated with Transgenerational Adenomyosis in a Murine Model.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.03484826434710452,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "GPER1",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 5,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 23,
+   "matched_name": "G protein-coupled estrogen receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GPER1",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "G protein-coupled estrogen receptor",
+     "disease_form": "adenomyosis",
+     "strict": 5,
+     "any_field": 54,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42768448",
+     "title": "Hypoxia and estrogen cooperatively enhance angiogenesis through the GPER/ESR1-HIF-1\u03b1/VEGF axis in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42958672",
+     "title": "Integrative network pharmacology and experimental validation to decipher the anti-angiogenic mechanisms of Xuandan Sanjie decotion in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "32321334",
+     "title": "G protein-coupled estrogen receptor 1 expression in normal myometrium, leiomyoma, and adenomyosis tissues of premenopausal women.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.0778147953694924,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "CYP19A1",
+   "is_control": false,
+   "any_field": 905,
+   "strict": 70,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 140,
+   "matched_name": "aromatase",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP19A1",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 140,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "adenomyosis",
+     "strict": 70,
+     "any_field": 905,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42892070",
+     "title": "Gonadotrophin releasing hormone agonist-aromatase inhibitor pretreatment before frozen embryo transfer in patients with endometriosis, adenomyosis, or both.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43102288",
+     "title": "Diagnosis and management of adenomyosis and its impact on ART-an international expert consensus from GynFoch 2025.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43020417",
+     "title": "Different strategies for medical management before frozen embryo transfer in patients with adenomyosis.",
+     "year": "2027"
+    }
+   ],
+   "open_targets_score": 0.19894182252225176,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "HSD17B2",
+   "is_control": false,
+   "any_field": 43,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 43,
+   "matched_name": "HSD17B2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD17B2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.004588949862335047,
+   "verdict": "discussed (43 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "HSD17B1",
+   "is_control": false,
+   "any_field": 35,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 35,
+   "matched_name": "HSD17B1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD17B1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35563206",
+     "title": "Overexpression of Human Estrogen Biosynthetic Enzyme Hydroxysteroid (17beta) Dehydrogenase Type 1 Induces Adenomyosis-like Phenotype in Transgenic Mice.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.04194731350671365,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "CYP1B1",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 33,
+   "matched_name": "CYP1B1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP1B1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "24965973",
+     "title": "COMT 158G/A and CYP1B1 432C/G polymorphisms increase the risk of endometriosis and adenomyosis: a meta-analysis.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.019218152443604492,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 196,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 455,
+   "matched_name": "androgen receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "adenomyosis",
+    "strict": 4,
+    "any_field": 196,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "41968335",
+      "title": "Pathogenesis of Adenomyosis: An Integrated Review of Cellular Origins, Molecular Mechanisms, and Intersecting Diseases.",
+      "year": "2026"
+     },
+     {
+      "pmid": "39935764",
+      "title": "Hormone receptor profile of ectopic and eutopic endometrium in adenomyosis: a systematic review.",
+      "year": "2025"
+     },
+     {
+      "pmid": "1291578",
+      "title": "Immunohistochemical localization of androgen receptor in the human endometrium, decidua, placenta and pathological conditions of the endometrium.",
+      "year": "1992"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 455,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 196,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41968335",
+     "title": "Pathogenesis of Adenomyosis: An Integrated Review of Cellular Origins, Molecular Mechanisms, and Intersecting Diseases.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39935764",
+     "title": "Hormone receptor profile of ectopic and eutopic endometrium in adenomyosis: a systematic review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "1291578",
+     "title": "Immunohistochemical localization of androgen receptor in the human endometrium, decidua, placenta and pathological conditions of the endometrium.",
+     "year": "1992"
+    }
+   ],
+   "open_targets_score": 0.032412769222272826,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "PGR",
+   "is_control": false,
+   "any_field": 1172,
+   "strict": 82,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 303,
+   "matched_name": "progesterone receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "progesterone receptor",
+    "disease_form": "adenomyosis",
+    "strict": 82,
+    "any_field": 1172,
+    "query": "(TITLE:\"progesterone receptor\" OR ABSTRACT:\"progesterone receptor\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "PPR1340610",
+      "title": "Progesterone receptor expression is selectively reduced in adenomyosis among endometriosis-associated lesions: a cross-sectional immunohistochemical study of 118 specimens from 100 women",
+      "year": "2026"
+     },
+     {
+      "pmid": "42329179",
+      "title": "Elevated ESR2 and BRCA1 gene expression in adenomyosis associated with endometrial cancer: a pilot study.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41630301",
+      "title": "Endometrial adenocarcinoma arising from adenomyosis: A case report and literature review.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGR",
+     "disease_form": "adenomyosis",
+     "strict": 6,
+     "any_field": 303,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "adenomyosis",
+     "strict": 82,
+     "any_field": 1172,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1340610",
+     "title": "Progesterone receptor expression is selectively reduced in adenomyosis among endometriosis-associated lesions: a cross-sectional immunohistochemical study of 118 specimens from 100 women",
+     "year": "2026"
+    },
+    {
+     "pmid": "42329179",
+     "title": "Elevated ESR2 and BRCA1 gene expression in adenomyosis associated with endometrial cancer: a pilot study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41630301",
+     "title": "Endometrial adenocarcinoma arising from adenomyosis: A case report and literature review.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.2291153585013848,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "SRD5A1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "SRD5A1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SRD5A1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "estrogen / steroid signalling",
+   "symbol": "SRD5A2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SRD5A2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SRD5A2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "PRL",
+   "is_control": false,
+   "any_field": 354,
+   "strict": 18,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 354,
+   "matched_name": "PRL",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PRL",
+     "disease_form": "adenomyosis",
+     "strict": 18,
+     "any_field": 354,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43146240",
+     "title": "Clinical Correlates and Postoperative Changes in Serum Prolactin Among Patients with Endometriosis and Adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41543130",
+     "title": "Mifepristone reduces serum cancer antigen 125 and prolactin levels to improve pregnancy rates in uterine adenomyosis mouse models\u2020.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42858077",
+     "title": "FSP1+ stromal cell-associated macrophage efferocytosis contributes to impaired decidualization in adenomyosis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.09711292060073315,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "IGFBP1",
+   "is_control": false,
+   "any_field": 162,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 162,
+   "matched_name": "IGFBP1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGFBP1",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 162,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42858077",
+     "title": "FSP1+ stromal cell-associated macrophage efferocytosis contributes to impaired decidualization in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37972693",
+     "title": "Dysregulated expression of GATA2 and GATA6 transcription factors in adenomyosis: implications for impaired endometrial receptivity.",
+     "year": "2024"
+    },
+    {
+     "pmid": "33533396",
+     "title": "Impaired decidualization of human endometrial stromal cells from women with adenomyosis\u2020.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0057438869082247395,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "FOXO1",
+   "is_control": false,
+   "any_field": 167,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 167,
+   "matched_name": "FOXO1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FOXO1",
+     "disease_form": "adenomyosis",
+     "strict": 9,
+     "any_field": 167,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42329179",
+     "title": "Elevated ESR2 and BRCA1 gene expression in adenomyosis associated with endometrial cancer: a pilot study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1396258",
+     "title": "Molecular Targets in Endometriosis-Associated Infertility: Compartment, Timing, and Reproductive Outcomes",
+     "year": "2026"
+    },
+    {
+     "pmid": "34746956",
+     "title": "Scribble downregulation in adenomyosis compromises endometrial stromal decidualization by decreasing FOXO1 expression.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.017025321633324323,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "HAND2",
+   "is_control": false,
+   "any_field": 76,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 76,
+   "matched_name": "HAND2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HAND2",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 76,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38084072",
+     "title": "Activation of HAND2-FGFR signaling pathway by lncRNA HAND2-AS1 in adenomyosis\u2020.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38850127",
+     "title": "Correction to: Activation of HAND2-FGFR signaling pathway by lncRNA HAND2-AS1 in adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38477360",
+     "title": "Correction to: Activation of HAND2-FGFR signaling pathway by lncRNA HAND2-AS1 in adenomyosis.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.038519870998796016,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "BMP2",
+   "is_control": false,
+   "any_field": 72,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 72,
+   "matched_name": "BMP2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BMP2",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 72,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "21285872",
+     "title": "Patterns of bone morphogenetic protein-2 expression in smooth muscle tumors of the uterine corpus and other uterine tissues.",
+     "year": "2011"
+    },
+    {
+     "pmid": "28142396",
+     "title": "Abnormal Uterine Bleeding Is Associated With Increased BMP7 Expression in Human Endometrium.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.00794596687572109,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "progesterone resistance / decidualisation",
+   "symbol": "KLF15",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "KLF15",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLF15",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "HOX / Mullerian patterning",
+   "symbol": "HOXA10",
+   "is_control": false,
+   "any_field": 391,
+   "strict": 18,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 391,
+   "matched_name": "HOXA10",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HOXA10",
+     "disease_form": "adenomyosis",
+     "strict": 18,
+     "any_field": 391,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43225494",
+     "title": "Serum HOXA10 and EMX2 expression and changes in estrogen metabolism-related indicators in endometriosis and adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39499452",
+     "title": "Role of HOXA10 in pathologies of the endometrium.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40305321",
+     "title": "&lt;i&gt;HOXA10&lt;/i&gt; and &lt;i&gt;HOXA11&lt;/i&gt; in Human Endometrial Benign Disorders: Unraveling Molecular Pathways and Their Impact on Reproduction.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.06529645215919175,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "HOX / Mullerian patterning",
+   "symbol": "HOXA11",
+   "is_control": false,
+   "any_field": 113,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 113,
+   "matched_name": "HOXA11",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HOXA11",
+     "disease_form": "adenomyosis",
+     "strict": 8,
+     "any_field": 113,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42145181",
+     "title": "The effects of endometrial polyps, leiomyomas, adenomyosis, and endometriosis on endometrial receptivity: phenotype, molecular pathways, and clinical implications.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41836804",
+     "title": "Integrated bulk and single-cell transcriptomic profiling reveals bromocriptine sensitivity genes and cellular targets in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40305321",
+     "title": "&lt;i&gt;HOXA10&lt;/i&gt; and &lt;i&gt;HOXA11&lt;/i&gt; in Human Endometrial Benign Disorders: Unraveling Molecular Pathways and Their Impact on Reproduction.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.026433467908084714,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "HOX / Mullerian patterning",
+   "symbol": "HOXA9",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 44,
+   "matched_name": "HOXA9",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HOXA9",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (44 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "HOX / Mullerian patterning",
+   "symbol": "MEIS1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 18,
+   "matched_name": "MEIS1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MEIS1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41374450",
+     "title": "Exome-Based Identification of Candidate Genes in Sporadic Adenomyosis Cases.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "HOX / Mullerian patterning",
+   "symbol": "PBX1",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "PBX1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PBX1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "CTNNB1",
+   "is_control": false,
+   "any_field": 101,
+   "strict": 6,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 158,
+   "matched_name": "beta-catenin",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CTNNB1",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 158,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-catenin",
+     "disease_form": "adenomyosis",
+     "strict": 6,
+     "any_field": 101,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42466702",
+     "title": "Ultrasound-Assisted Cerium-Doped Zeolite Nanocomplex Attenuates Adenomyosis via Wnt/beta-Catenin Pathway Inhibition and IGFBP5 Downregulation in SFRP4+ NKT Cells.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PMC7571896",
+     "title": "Autophagy in Endometriosis: Beta-Catenin Suppressive Role",
+     "year": "2020"
+    },
+    {
+     "pmid": "19137776",
+     "title": "[The specific features of the expression of E-cadherin and beta-catenin in adenomyosis].",
+     "year": "2008"
+    }
+   ],
+   "open_targets_score": 0.017446825758213956,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "WNT7A",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 62,
+   "matched_name": "WNT7A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "WNT7A",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 62,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (62 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "WNT5A",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 65,
+   "matched_name": "WNT5A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "WNT5A",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 65,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "19197916",
+     "title": "Dicer is required for female reproductive tract development and fertility in the mouse.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.012590334729991139,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "WNT4",
+   "is_control": false,
+   "any_field": 150,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 150,
+   "matched_name": "WNT4",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "WNT4",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 150,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41462999",
+     "title": "Genetic and Epigenetic Components in the Pathogenesis of Adenomyosis and Endometriosis in Adolescents.",
+     "year": "2025"
+    },
+    {
+     "pmid": "19197916",
+     "title": "Dicer is required for female reproductive tract development and fertility in the mouse.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.0929697819241162,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "GSK3B",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "GSK3B",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GSK3B",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "AXIN2",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "AXIN2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AXIN2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (39 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "LEF1",
+   "is_control": false,
+   "any_field": 35,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 35,
+   "matched_name": "LEF1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEF1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39794729",
+     "title": "Decreased expression of LEF1 caused defective decidualization by inhibiting IL-11 expression in patients with adenomyosis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.02808806895603734,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "Wnt / beta-catenin",
+   "symbol": "TCF7L2",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 27,
+   "matched_name": "TCF7L2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TCF7L2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (27 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 83,
+   "strict": 4,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 83,
+   "matched_name": "transforming growth factor beta 1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 83,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 83,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42609181",
+     "title": "Correlation of PGP9.5 and TGF-\u03b21 Levels in Menstrual Blood with Dysmenorrhea Severity in Adenomyosis Patients: A Cross-Sectional Study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38765506",
+     "title": "Transforming growth factor beta-1 (TGF-\u03b21) expression in patients with adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "41540162",
+     "title": "Curcumin Inhibits Fibroblast Differentiation and Epithelial-Mesenchymal Transition to Alleviate Adenomyosis through TGF-\u03b21/Smad3 Pathway.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.07449374670216666,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TGFB2",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 65,
+   "matched_name": "TGFB2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 65,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.08087146380210646,
+   "verdict": "discussed (65 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TGFBR1",
+   "is_control": false,
+   "any_field": 48,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 48,
+   "matched_name": "TGFBR1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 48,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (48 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TGFBR2",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "TGFBR2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.011087395640541052,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "SMAD2",
+   "is_control": false,
+   "any_field": 164,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 164,
+   "matched_name": "SMAD2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD2",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 164,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38452697",
+     "title": "Paris polyphylla ethanol extract and polyphyllin I ameliorate adenomyosis by inhibiting epithelial-mesenchymal transition.",
+     "year": "2024"
+    },
+    {
+     "pmid": "30695033",
+     "title": "Connective tissue growth factor mediates transforming growth factor \u03b2-induced collagen expression in human endometrial stromal cells.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.006447115242833132,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "SMAD3",
+   "is_control": false,
+   "any_field": 133,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 133,
+   "matched_name": "SMAD3",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD3",
+     "disease_form": "adenomyosis",
+     "strict": 8,
+     "any_field": 133,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41540162",
+     "title": "Curcumin Inhibits Fibroblast Differentiation and Epithelial-Mesenchymal Transition to Alleviate Adenomyosis through TGF-\u03b21/Smad3 Pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "35207707",
+     "title": "Establishment of Adenomyosis Organoids as a Preclinical Model to Study Infertility.",
+     "year": "2022"
+    },
+    {
+     "pmid": "32046395",
+     "title": "High-Expression of Neuropilin 1 Correlates to Estrogen-Induced Epithelial-Mesenchymal Transition of Endometrial Cells in Adenomyosis.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.031873009786712,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "SMAD7",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 30,
+   "matched_name": "SMAD7",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD7",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (30 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "SNAI1",
+   "is_control": false,
+   "any_field": 168,
+   "strict": 7,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "snail",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SNAI1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "snail",
+     "disease_form": "adenomyosis",
+     "strict": 7,
+     "any_field": 168,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26307032",
+     "title": "Aberrant expression of Notch1/numb/snail signaling, an epithelial mesenchymal transition related pathway, in adenomyosis.",
+     "year": "2015"
+    },
+    {
+     "pmid": "29871559",
+     "title": "The Possible Role of Eukaryotic Translation Initiation Factor 3 Subunit e (eIF3e) in the Epithelial-Mesenchymal Transition in Adenomyosis.",
+     "year": "2019"
+    },
+    {
+     "pmid": "28763746",
+     "title": "Rhein ameliorates adenomyosis by inhibiting NF-\u03baB and \u03b2-Catenin signaling pathway.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.05002571316369676,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TWIST1",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "TWIST1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TWIST1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.013489664695991615,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "ZEB1",
+   "is_control": false,
+   "any_field": 116,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 116,
+   "matched_name": "ZEB1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ZEB1",
+     "disease_form": "adenomyosis",
+     "strict": 8,
+     "any_field": 116,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41226749",
+     "title": "Non-Coding RNAs (microRNAs, lncRNAs, circRNAs) in Adenomyosis: A Systematic Review of Mechanistic and Translational Evidence.",
+     "year": "2025"
+    },
+    {
+     "pmid": "34844164",
+     "title": "SKP2 regulates ZEB1 expression and stimulates eutopic endometrial stromal cell invasion and proliferation of adenomyosis.",
+     "year": "2022"
+    },
+    {
+     "pmid": "37597576",
+     "title": "Increased chemokine ligand 26 expression and its involvement in epithelial-mesenchymal transition in the endometrium with adenomyosis.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.019064160837485866,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 139,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 139,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 139,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "discussed (139 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 70,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 70,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 70,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "discussed (70 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "FN1",
+   "is_control": false,
+   "any_field": 257,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 257,
+   "matched_name": "FN1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FN1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 257,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibronectin 1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.020090771544943372,
+   "verdict": "discussed (257 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "ACTA2",
+   "is_control": false,
+   "any_field": 94,
+   "strict": 9,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 105,
+   "matched_name": "alpha smooth muscle actin",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACTA2",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 105,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha smooth muscle actin",
+     "disease_form": "adenomyosis",
+     "strict": 9,
+     "any_field": 94,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42074233",
+     "title": "Identification of Misplaced Endometrial Glands and Stroma in the Myometrium of Foetal Uteri Evocative of Developmental Adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38396681",
+     "title": "Adenomyotic Lesions Are Induced in the Mouse Uterus after Exposure to NSAID and EE2 Mixtures at Environmental Doses.",
+     "year": "2024"
+    },
+    {
+     "pmid": "34640603",
+     "title": "Identifying Common Pathogenic Features in Deep Endometriotic Nodules and Uterine Adenomyosis.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.004989328038243475,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "CCN2",
+   "is_control": false,
+   "any_field": 61,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "connective tissue growth factor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCN2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "connective tissue growth factor",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 61,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33431336",
+     "title": "Abnormal expression of connective tissue growth factor and its correlation with fibrogenesis in adenomyosis.",
+     "year": "2021"
+    },
+    {
+     "pmid": "30695033",
+     "title": "Connective tissue growth factor mediates transforming growth factor \u03b2-induced collagen expression in human endometrial stromal cells.",
+     "year": "2019"
+    },
+    {
+     "pmid": "28093048",
+     "title": "Myofibroblasts Are Evidence of Chronic Tissue Microtrauma at the Endometrial-Myometrial Junctional Zone in Uteri With Adenomyosis.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.028991486378599943,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 191,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 191,
+   "matched_name": "MMP2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "adenomyosis",
+     "strict": 5,
+     "any_field": 191,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40876404",
+     "title": "MMP2/TIMP2 ratio as a measurable indicator for differentiating diffuse adenomyosis, ovarian endometriosis, and their co-existence.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40873782",
+     "title": "Exploring &lt;i&gt;Salvia miltiorrhiza&lt;/i&gt;'s Therapeutic Effects on Adenomyosis by Inhibiting TNF-\u03b1/HIF-1\u03b1/IL-17-Driven Inflammatory Cascade: Mechanistic Insights from Target Prediction and Experimental Validation.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33624428",
+     "title": "LncRNA MIR22HG is downregulated in adenomyosis and upregulates miR-2861 through demethylation to inhibit endometrial cell proliferation.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.02686035799294924,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 325,
+   "strict": 8,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 325,
+   "matched_name": "MMP9",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "adenomyosis",
+     "strict": 8,
+     "any_field": 325,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41272701",
+     "title": "Bioinformatic analysis and validation of candidate genes in the eutopic endometrium reveal differential expressions in diffuse adenomyosis, endometrioma, and their co-existence.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40181364",
+     "title": "Role of SMOC2 in adenomyosis: implications for ECM remodeling and EMT pathogenesis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40873782",
+     "title": "Exploring &lt;i&gt;Salvia miltiorrhiza&lt;/i&gt;'s Therapeutic Effects on Adenomyosis by Inhibiting TNF-\u03b1/HIF-1\u03b1/IL-17-Driven Inflammatory Cascade: Mechanistic Insights from Target Prediction and Experimental Validation.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.03580566618503127,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "TIMP1",
+   "is_control": false,
+   "any_field": 85,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 85,
+   "matched_name": "TIMP1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TIMP1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 85,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41272701",
+     "title": "Bioinformatic analysis and validation of candidate genes in the eutopic endometrium reveal differential expressions in diffuse adenomyosis, endometrioma, and their co-existence.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.017411317598479286,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "LOX",
+   "is_control": false,
+   "any_field": 84,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 84,
+   "matched_name": "LOX",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "lysyl oxidase",
+    "disease_form": "adenomyosis",
+    "strict": 2,
+    "any_field": 36,
+    "query": "(TITLE:\"lysyl oxidase\" OR ABSTRACT:\"lysyl oxidase\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "37907804",
+      "title": "Uterine Collagen Cross-Linking: Biology, Role in Disorders, and Therapeutic Implications.",
+      "year": "2024"
+     },
+     {
+      "pmid": "26908845",
+      "title": "Corroborating evidence for platelet-induced epithelial-mesenchymal transition and fibroblast-to-myofibroblast transdifferentiation in the development of adenomyosis.",
+      "year": "2016"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOX",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 84,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 36,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "30387822",
+     "title": "Correlation of LOX\u20115 and COX\u20112 expression with inflammatory pathology and clinical features of adenomyosis.",
+     "year": "2019"
+    },
+    {
+     "pmid": "37907804",
+     "title": "Uterine Collagen Cross-Linking: Biology, Role in Disorders, and Therapeutic Implications.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "TGF-beta / fibrosis / EMT",
+   "symbol": "LOXL2",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "LOXL2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOXL2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 160,
+   "strict": 20,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 157,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "adenomyosis",
+    "strict": 20,
+    "any_field": 160,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "41968803",
+      "title": "Association Between Impaired Dendritic Cell Maturation and Uterine Adenomyosis Pain.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42312098",
+      "title": "Comparison of BDNF and NGF Levels in Adenomyotic Tissue, Adjacent Myometrium, and Normal Myometrium and Their Correlation with Pain Severity.",
+      "year": "2026"
+     },
+     {
+      "pmid": "38720155",
+      "title": "Association of Uterine Tissue Innervation and Peripheral Nerve Density with Adenomyosis Related Pain. A Systematic Review.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "adenomyosis",
+     "strict": 18,
+     "any_field": 157,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "adenomyosis",
+     "strict": 20,
+     "any_field": 160,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41968803",
+     "title": "Association Between Impaired Dendritic Cell Maturation and Uterine Adenomyosis Pain.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42312098",
+     "title": "Comparison of BDNF and NGF Levels in Adenomyotic Tissue, Adjacent Myometrium, and Normal Myometrium and Their Correlation with Pain Severity.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38720155",
+     "title": "Association of Uterine Tissue Innervation and Peripheral Nerve Density with Adenomyosis Related Pain. A Systematic Review.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.09949190450730987,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 12,
+   "matched_name": "NGFR",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75 neurotrophin receptor",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "20854189",
+     "title": "Effects of LNG-IUS on nerve growth factor and its receptors expression in patients with adenomyosis.",
+     "year": "2010"
+    },
+    {
+     "pmid": "12580757",
+     "title": "Comparison of the effect of oestradiol, tamoxifen and raloxifene on nerve growth factor-alpha expression in specific neonatal mouse uterine cell types using laser capture microdissection.",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": 0.03296713900429988,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 5,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "TrkA",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "adenomyosis",
+     "strict": 5,
+     "any_field": 44,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33130143",
+     "title": "Ultrasonic Imaging Combined with Hysteroscopy in Diagnosis of Endometrial Polyps Based on Multioperator Algorithm and Analysis of Nerve Growth Factor Receptor Transmembrane Protein Expression.",
+     "year": "2021"
+    },
+    {
+     "pmid": "22454143",
+     "title": "Neurotrophin expression is not affected in uteri of women with adenomyosis.",
+     "year": "2012"
+    },
+    {
+     "pmid": "20854189",
+     "title": "Effects of LNG-IUS on nerve growth factor and its receptors expression in patients with adenomyosis.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.04122355295795611,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 135,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 135,
+   "matched_name": "BDNF",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 135,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42312098",
+     "title": "Comparison of BDNF and NGF Levels in Adenomyotic Tissue, Adjacent Myometrium, and Normal Myometrium and Their Correlation with Pain Severity.",
+     "year": "2026"
+    },
+    {
+     "pmid": "23545214",
+     "title": "Evidence of neurotrophic events due to peritoneal endometriotic lesions.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.02774682355687846,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 164,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 164,
+   "matched_name": "VEGFA",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 164,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41464535",
+     "title": "The Levonorgestrel Intrauterine System Attenuates the Expression of Angiopoietin-1, Angiopoietin-2, and Vascular Endothelial Growth Factor in Adenomyosis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41625592",
+     "title": "Ectopic endometrial mesenchymal stem cell-derived exosomal miR-4466 promotes angiogenesis by targeting RUNX1 in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "31888628",
+     "title": "Effect of ovarian steroids on vascular endothelial growth factor a expression in bovine uterine endothelial cells during adenomyosis.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.10123872051008201,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "KDR",
+   "is_control": false,
+   "any_field": 140,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 70,
+   "matched_name": "VEGFR2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "VEGFR2",
+    "disease_form": "adenomyosis",
+    "strict": 1,
+    "any_field": 140,
+    "query": "(TITLE:\"VEGFR2\" OR ABSTRACT:\"VEGFR2\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "31888628",
+      "title": "Effect of ovarian steroids on vascular endothelial growth factor a expression in bovine uterine endothelial cells during adenomyosis.",
+      "year": "2019"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KDR",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 70,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFR2",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 140,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31888628",
+     "title": "Effect of ovarian steroids on vascular endothelial growth factor a expression in bovine uterine endothelial cells during adenomyosis.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.2715179999083609,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "FLT1",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 38,
+   "matched_name": "VEGFR1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FLT1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFR1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 47,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31888628",
+     "title": "Effect of ovarian steroids on vascular endothelial growth factor a expression in bovine uterine endothelial cells during adenomyosis.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.26702144500969704,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "PGF",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 56,
+   "matched_name": "PGF",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGF",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "placental growth factor",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 68,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41836349",
+     "title": "Impaired PIEZO1 function drives uterine hypercontractility in adenomyosis-associated dysmenorrhea.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "HIF1A",
+   "is_control": false,
+   "any_field": 351,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 351,
+   "matched_name": "HIF1A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HIF1A",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 351,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.039207720076469554,
+   "verdict": "discussed (351 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "ANGPT2",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 19,
+   "matched_name": "ANGPT2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ANGPT2",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41464535",
+     "title": "The Levonorgestrel Intrauterine System Attenuates the Expression of Angiopoietin-1, Angiopoietin-2, and Vascular Endothelial Growth Factor in Adenomyosis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.037697145177839585,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "PIEZO1",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 21,
+   "matched_name": "PIEZO1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41836349",
+     "title": "Impaired PIEZO1 function drives uterine hypercontractility in adenomyosis-associated dysmenorrhea.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.045088742271533616,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 81,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 81,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "adenomyosis",
+     "strict": 5,
+     "any_field": 81,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43030274",
+     "title": "Berberine and Berberine-Containing Alkaloid Preparations in Preclinical Models of Endometriosis and Adenomyosis: A Systematic Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40190806",
+     "title": "Inhibition of TRPM3 by Primidone Provides a Potential Therapeutic Method for Adenomyosis Management.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR713039",
+     "title": "Inhibition of TRPM3 by primidone provides a potential therapeutic method for adenomyosis management",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0240446600236452,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 62,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 62,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40985151",
+     "title": "Nociceptive Nerve-Derived CGRP Exacerbates Uterine Fibrogenesis in Adenomyosis by Promoting CD140b&lt;sup&gt;+&lt;/sup&gt; CD146&lt;sup&gt;+&lt;/sup&gt; Fibroblast Differentiation.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 97,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "substance P",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 97,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33602248",
+     "title": "Possible involvement of neuropeptide and neurotransmitter receptors in Adenomyosis.",
+     "year": "2021"
+    },
+    {
+     "pmid": "23755957",
+     "title": "Remodeling of estrogen-dependent sympathetic nerve fibers seems to be disturbed in adenomyosis.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.0018478992734235094,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 43,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 43,
+   "matched_name": "NPY",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37994446",
+     "title": "Clinical analysis of acute postoperative pain after total laparoscopic hysterectomy for adenomyosis and uterine fibroids - a prospective observational study.",
+     "year": "2023"
+    },
+    {
+     "pmid": "24807378",
+     "title": "The potential role of endometrial nerve fibers in the pathogenesis of pain during endometrial biopsy at office hysteroscopy.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 92,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 32,
+   "matched_name": "eNOS",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "eNOS",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 92,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41836349",
+     "title": "Impaired PIEZO1 function drives uterine hypercontractility in adenomyosis-associated dysmenorrhea.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41476263",
+     "title": "Comparative analysis of low-dose letrozole versus GnRH agonist on implantation markers and IVF outcomes in symptomatic adenomyosis: a randomized trial.",
+     "year": "2025"
+    },
+    {
+     "pmid": "24284220",
+     "title": "[Expression of nitric oxide in uterine junctional zone of patients with adenomyosis].",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.03668817960380699,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroangiogenesis / innervation",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "nNOS",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "nNOS",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 954,
+   "strict": 23,
+   "symbol_only_strict": 23,
+   "symbol_only_any_field": 954,
+   "matched_name": "TNF",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "adenomyosis",
+    "strict": 19,
+    "any_field": 620,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "41263501",
+      "title": "Establishment and characterization of a new immortalized human adenomyosis epithelial-like cell line, tAEC21\u2020.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41789648",
+      "title": "Mechanistic insights into inflammatory cytokines in adenomyosis\u2011induced infertility (Review).",
+      "year": "2026"
+     },
+     {
+      "pmid": "PPR1037525",
+      "title": "Establishment and Characterization of a New Immortalized Human Adenomyosis Epithelial-Like Cell Line, tAEC21",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "adenomyosis",
+     "strict": 23,
+     "any_field": 954,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "adenomyosis",
+     "strict": 19,
+     "any_field": 620,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42858077",
+     "title": "FSP1+ stromal cell-associated macrophage efferocytosis contributes to impaired decidualization in adenomyosis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42947782",
+     "title": "Modulation of immune and inflammatory responses involving selected galectins and selected immune-inflammatory mediators in women with deep endometriosis coexisting with adenomyosis - preliminary study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42438819",
+     "title": "Inflammatory and Molecular Mechanisms of Adenomyosis Associated Pain: Insights from Multiple Analytic Approaches.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.06433619431811134,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 133,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 133,
+   "matched_name": "IL1B",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 133,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 74,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42438819",
+     "title": "Inflammatory and Molecular Mechanisms of Adenomyosis Associated Pain: Insights from Multiple Analytic Approaches.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41789648",
+     "title": "Mechanistic insights into inflammatory cytokines in adenomyosis\u2011induced infertility (Review).",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.02518352262933401,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 415,
+   "strict": 17,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 779,
+   "matched_name": "interleukin-6",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin-6",
+    "disease_form": "adenomyosis",
+    "strict": 17,
+    "any_field": 415,
+    "query": "(TITLE:\"interleukin-6\" OR ABSTRACT:\"interleukin-6\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "PPR1105952",
+      "title": "Interleukin-6: A Potential Biomarker for Dysmenorrhea and Disease Severity in Adenomyosis",
+      "year": "2025"
+     },
+     {
+      "pmid": "42788264",
+      "title": "A clinical study on the efficacy of a novel herbal medicine cocktail in enhancing HIFU treatment for adenomyosis: a pilot randomized controlled trial.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41263501",
+      "title": "Establishment and characterization of a new immortalized human adenomyosis epithelial-like cell line, tAEC21\u2020.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 779,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "adenomyosis",
+     "strict": 17,
+     "any_field": 415,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1105952",
+     "title": "Interleukin-6: A Potential Biomarker for Dysmenorrhea and Disease Severity in Adenomyosis",
+     "year": "2025"
+    },
+    {
+     "pmid": "42788264",
+     "title": "A clinical study on the efficacy of a novel herbal medicine cocktail in enhancing HIFU treatment for adenomyosis: a pilot randomized controlled trial.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41263501",
+     "title": "Establishment and characterization of a new immortalized human adenomyosis epithelial-like cell line, tAEC21\u2020.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.05429033162900244,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 289,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 289,
+   "matched_name": "IL10",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 289,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36721984",
+     "title": "Extracellular vesicles contribute to EMT in adenomyosis by inducing macrophage polarization\u2020.",
+     "year": "2023"
+    },
+    {
+     "pmid": "32933042",
+     "title": "Determining the Molecular Background of Endometrial Receptivity in Adenomyosis.",
+     "year": "2020"
+    },
+    {
+     "pmid": "33099635",
+     "title": "Immunological changes associated with adenomyosis: a systematic review.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.07136317895933587,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "IL17A",
+   "is_control": false,
+   "any_field": 26,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 26,
+   "matched_name": "IL17A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17A",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.08742964575274312,
+   "verdict": "discussed (26 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 125,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 125,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 125,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39121559",
+     "title": "Blockage of the NLRP3 inflammasome by MCC950 inhibits migration and invasion in adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "39595579",
+     "title": "Research Advances in Adenomyosis-Related Signaling Pathways and Promising Targets.",
+     "year": "2024"
+    },
+    {
+     "pmid": "34906422",
+     "title": "GRIM19 downregulation-induced pyroptosis of macrophages through NLRP3 pathway in adenomyosis.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.03492529626770432,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 204,
+   "strict": 7,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 204,
+   "matched_name": "TLR4",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "adenomyosis",
+     "strict": 7,
+     "any_field": 204,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43030274",
+     "title": "Berberine and Berberine-Containing Alkaloid Preparations in Preclinical Models of Endometriosis and Adenomyosis: A Systematic Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37967572",
+     "title": "Expression of high-mobility group box-1 in eutopic/ectopic endometrium and correlations with inflammation-related factors in adenomyosis.",
+     "year": "2023"
+    },
+    {
+     "pmid": "32921982",
+     "title": "Levonorgestrel Ameliorates Adenomyosis via lncRNA H19/miR-17/TLR4 Pathway.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.059497946828436246,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 219,
+   "strict": 8,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 174,
+   "matched_name": "MCP-1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 174,
+     "failed_scopes": []
+    },
+    {
+     "name": "MCP-1",
+     "disease_form": "adenomyosis",
+     "strict": 8,
+     "any_field": 219,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38862014",
+     "title": "Chitinase-3-like protein 1, matrix metalloproteinase-9, and monocyte chemoattractant protein-1 as potential biomarkers and treatment targets of adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "36870297",
+     "title": "Characterising the immune cell phenotype of ectopic adenomyosis lesions compared with eutopic endometrium: A systematic review.",
+     "year": "2023"
+    },
+    {
+     "pmid": "33533396",
+     "title": "Impaired decidualization of human endometrial stromal cells from women with adenomyosis\u2020.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.045462182851984285,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 161,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 121,
+   "matched_name": "interleukin-8",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 161,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38463587",
+     "title": "Effects of Shixiao Huoxue Decoction on pain, tumor necrosis factor-\u03b1, and interleukin-8 in patients with adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37967572",
+     "title": "Expression of high-mobility group box-1 in eutopic/ectopic endometrium and correlations with inflammation-related factors in adenomyosis.",
+     "year": "2023"
+    },
+    {
+     "pmid": "16500343",
+     "title": "Expression of interleukin-8 receptors in patients with adenomyosis.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": 0.04391838771645822,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "PTGS2",
+   "is_control": false,
+   "any_field": 426,
+   "strict": 28,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 308,
+   "matched_name": "COX-2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGS2",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 308,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "adenomyosis",
+     "strict": 28,
+     "any_field": 426,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43030274",
+     "title": "Berberine and Berberine-Containing Alkaloid Preparations in Preclinical Models of Endometriosis and Adenomyosis: A Systematic Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38239300",
+     "title": "Proteomic detection of COX-2 pathway-related factors in patients with adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "41215681",
+     "title": "Prolonged Pregnancy Following Long-Term Celecoxib Use in a Case of Uterine Adenomyosis: A Case Report.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.08102593673364225,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "PTGES",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "PTGES",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGES",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "microsomal prostaglandin E synthase",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "S100A8",
+   "is_control": false,
+   "any_field": 52,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 52,
+   "matched_name": "S100A8",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100A8",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 52,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (52 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "S100A9",
+   "is_control": false,
+   "any_field": 42,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 42,
+   "matched_name": "S100A9",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100A9",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 42,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (42 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "CXCR4",
+   "is_control": false,
+   "any_field": 159,
+   "strict": 7,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 159,
+   "matched_name": "CXCR4",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCR4",
+     "disease_form": "adenomyosis",
+     "strict": 7,
+     "any_field": 159,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1305576",
+     "title": "Spatial transcriptomics reveals coordinated epithelial invasion and stromal remodeling in adenomyosis",
+     "year": "2026"
+    },
+    {
+     "pmid": "41958884",
+     "title": "Early modulation of autophagy-associated markers in murine adenomyosis and selective persistence in human stromal lesions.",
+     "year": "2026"
+    },
+    {
+     "pmid": "33228346",
+     "title": "[Expression and significance of chemokine CXCL12 and receptor CXCR4 in adenomyosis].",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.0676724200266527,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune / inflammation",
+   "symbol": "STAT3",
+   "is_control": false,
+   "any_field": 366,
+   "strict": 18,
+   "symbol_only_strict": 18,
+   "symbol_only_any_field": 366,
+   "matched_name": "STAT3",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "STAT3",
+     "disease_form": "adenomyosis",
+     "strict": 18,
+     "any_field": 366,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43030274",
+     "title": "Berberine and Berberine-Containing Alkaloid Preparations in Preclinical Models of Endometriosis and Adenomyosis: A Systematic Review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41477983",
+     "title": "Tongmai Huazheng mixture attenuates adenomyosis by inducing ferroptosis through suppression of the JAK2/STAT3 signaling pathway.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42471623",
+     "title": "Inactivation of the leukemia inhibitory factor/signal transducer and activator of transcription 3 pathway: a pivotal mechanism in adenomyosis-related embryo implantation failure.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.056468548449174226,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "BECN1",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 33,
+   "matched_name": "beclin 1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BECN1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "beclin 1",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 60,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35761172",
+     "title": "Decreased Kr\u00fcppel-like factor 4 in adenomyosis impairs decidualization by repressing autophagy in human endometrial stromal cells.",
+     "year": "2022"
+    },
+    {
+     "pmid": "19921231",
+     "title": "Decreased expression of Beclin 1 in eutopic endometrium of women with adenomyosis.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.03663480841776255,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "ATG5",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 34,
+   "matched_name": "ATG5",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATG5",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35761172",
+     "title": "Decreased Kr\u00fcppel-like factor 4 in adenomyosis impairs decidualization by repressing autophagy in human endometrial stromal cells.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.0025870589827929123,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "BCL2",
+   "is_control": false,
+   "any_field": 187,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 187,
+   "matched_name": "BCL2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BCL2",
+     "disease_form": "adenomyosis",
+     "strict": 6,
+     "any_field": 187,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41958884",
+     "title": "Early modulation of autophagy-associated markers in murine adenomyosis and selective persistence in human stromal lesions.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40873782",
+     "title": "Exploring &lt;i&gt;Salvia miltiorrhiza&lt;/i&gt;'s Therapeutic Effects on Adenomyosis by Inhibiting TNF-\u03b1/HIF-1\u03b1/IL-17-Driven Inflammatory Cascade: Mechanistic Insights from Target Prediction and Experimental Validation.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41488728",
+     "title": "Molecular and Immune Microenvironmental Changes Across Endometrial Lesions: A Comprehensive Immunohistochemical and Clinical Analysis of Progression From Benignity to Carcinoma.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.008460709484440283,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "BAX",
+   "is_control": false,
+   "any_field": 257,
+   "strict": 13,
+   "symbol_only_strict": 13,
+   "symbol_only_any_field": 257,
+   "matched_name": "BAX",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BAX",
+     "disease_form": "adenomyosis",
+     "strict": 13,
+     "any_field": 257,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41958884",
+     "title": "Early modulation of autophagy-associated markers in murine adenomyosis and selective persistence in human stromal lesions.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39116499",
+     "title": "ARG2 knockdown promotes G0/G1 cell cycle arrest and mitochondrial dysfunction in adenomyosis via regulation NF-\u03baB and Wnt/\u0392-catenin signaling cascades.",
+     "year": "2024"
+    },
+    {
+     "pmid": "36660689",
+     "title": "Melatonin improves pregnancy outcomes in adenomyosis mice by restoring endometrial receptivity via NF-\u03baB/apoptosis signaling.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.027191716291241154,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "TP53",
+   "is_control": false,
+   "any_field": 733,
+   "strict": 37,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 304,
+   "matched_name": "p53",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TP53",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 304,
+     "failed_scopes": []
+    },
+    {
+     "name": "p53",
+     "disease_form": "adenomyosis",
+     "strict": 37,
+     "any_field": 733,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43005620",
+     "title": "Impact of Coexisting Adenomyosis on the Histopathological, Immunohistochemical, and Molecular Features of Endometrial Cancer and on Adjuvant Therapy Allocation: A Single-Center Retrospective Cohort Study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41630301",
+     "title": "Endometrial adenocarcinoma arising from adenomyosis: A case report and literature review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37958382",
+     "title": "Molecular Signature of Endometrial Cancer with Coexistent Adenomyosis: A Multicentric Exploratory Analysis.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.053938248358236504,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "MKI67",
+   "is_control": false,
+   "any_field": 452,
+   "strict": 25,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 64,
+   "matched_name": "Ki-67",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MKI67",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "Ki-67",
+     "disease_form": "adenomyosis",
+     "strict": 25,
+     "any_field": 452,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42222383",
+     "title": "Case Report: Intramyometrial uterine large-cell neuroendocrine carcinoma mimicking adenomyosis and leiomyomas with rapid fatal relapse.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39629520",
+     "title": "The matrix stiffness is increased in the eutopic endometrium of adenomyosis patients: a study based on atomic force microscopy and histochemistry.",
+     "year": "2024"
+    },
+    {
+     "pmid": "38674271",
+     "title": "Breast Cancer in Patients with Previous Endometriosis Showed Low Aggressive Subtype.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.009969198687234984,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "cell survival / autophagy",
+   "symbol": "PCNA",
+   "is_control": false,
+   "any_field": 190,
+   "strict": 15,
+   "symbol_only_strict": 15,
+   "symbol_only_any_field": 190,
+   "matched_name": "PCNA",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PCNA",
+     "disease_form": "adenomyosis",
+     "strict": 15,
+     "any_field": 190,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR655836",
+     "title": "Abnormal activation of the Wnt3a/\u03b2-catenin signaling pathway promotes the expression of TBX3 and the EMT pathway to mediate the occurrence of adenomyosis",
+     "year": "2023"
+    },
+    {
+     "pmid": "37878207",
+     "title": "Abnormal activation of the Wnt3a/\u03b2-catenin signaling pathway promotes the expression of T-box transcription factor 3(TBX3) and the epithelial-mesenchymal transition pathway to mediate the occurrence of adenomyosis.",
+     "year": "2023"
+    },
+    {
+     "pmid": "29871559",
+     "title": "The Possible Role of Eukaryotic Translation Initiation Factor 3 Subunit e (eIF3e) in the Epithelial-Mesenchymal Transition in Adenomyosis.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.04179845495413231,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 53,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 54,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.011826555349910457,
+   "verdict": "discussed (54 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "NQO1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "NFE2L2",
+   "is_control": false,
+   "any_field": 120,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "Nrf2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NFE2L2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nrf2",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 120,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39631297",
+     "title": "Bushen Jianpi Tiaoxue Decoction (BJTD) ameliorates oxidative stress and apoptosis induced by uterus ageing through activation of the SIRT1/NRF2 pathway.",
+     "year": "2025"
+    },
+    {
+     "pmid": "28817677",
+     "title": "Abnormal expression of Nrf2 may play an important role in the pathogenesis and development of adenomyosis.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "SOD2",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 60,
+   "matched_name": "SOD2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 60,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.022174791281082105,
+   "verdict": "discussed (60 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "GPX1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 25,
+   "matched_name": "GPX1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GPX1",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36660689",
+     "title": "Melatonin improves pregnancy outcomes in adenomyosis mice by restoring endometrial receptivity via NF-\u03baB/apoptosis signaling.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress / iron",
+   "symbol": "FTH1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "FTH1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FTH1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "ferritin heavy chain",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxytocin / prostaglandin",
+   "symbol": "OXTR",
+   "is_control": false,
+   "any_field": 132,
+   "strict": 20,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 134,
+   "matched_name": "oxytocin receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXTR",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 134,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "adenomyosis",
+     "strict": 20,
+     "any_field": 132,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1364801",
+     "title": "Spatiotemporal mapping of ex vivo myometrial contractions in adenomyosis",
+     "year": "2026"
+    },
+    {
+     "pmid": "42799216",
+     "title": "Endometrial Preparation Strategies for Frozen Embryo Transfer in Women with Adenomyosis: A Systematic Review of Hormone Replacement Therapy, Gonadotropin-Releasing Hormone Agonist, and Oxytocin Antagonists.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38997744",
+     "title": "Improvement of early miscarriage rates in women with adenomyosis via oxytocin receptor antagonist during frozen embryo transfer-a propensity score-matched study.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.08584928278264208,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxytocin / prostaglandin",
+   "symbol": "PTGER2",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "PTGER2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGER2",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxytocin / prostaglandin",
+   "symbol": "PTGER4",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 34,
+   "matched_name": "PTGER4",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGER4",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.012996891556412015,
+   "verdict": "discussed (34 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "LEP",
+   "is_control": false,
+   "any_field": 53,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 53,
+   "matched_name": "LEP",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEP",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 196,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "30254953",
+     "title": "Efficacy of Hormonal Therapies for Decreasing Uterine Volume in Patients with Adenomyosis.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.005913277674955229,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "LEPR",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "leptin receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEPR",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin receptor",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (38 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "ADIPOQ",
+   "is_control": false,
+   "any_field": 89,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "adiponectin",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOQ",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 89,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (89 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "ADIPOR1",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "ADIPOR1",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOR1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "INSR",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 47,
+   "matched_name": "INSR",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INSR",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 47,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (47 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "GLP1R",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 5,
+   "matched_name": "glucagon-like peptide-1 receptor",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLP1R",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide-1 receptor",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1278897",
+     "title": "Patient-reported endometriosis symptom change during GLP-1 receptor agonist use, and its relationship to weight loss: an international cross-sectional survey (GLEAM)",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.006652437384324632,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "PPARG",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 56,
+   "matched_name": "PPARG",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PPARG",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 56,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.009393487973236171,
+   "verdict": "discussed (56 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic overlap",
+   "symbol": "PPARGC1A",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "PPARGC1A",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PPARGC1A",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGC-1 alpha",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "SUSD2",
+   "is_control": false,
+   "any_field": 59,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 59,
+   "matched_name": "SUSD2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SUSD2",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 59,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39623118",
+     "title": "Primary culture of endometrial mesenchymal stem cells derived from ectopic lesions of patients with adenomyosis.",
+     "year": "2024"
+    },
+    {
+     "pmid": "33922226",
+     "title": "Characterization of the Endometrial MSC Marker Ectonucleoside Triphosphate Diphosphohydrolase-2 (NTPDase2/CD39L1) in Low- and High-Grade Endometrial Carcinomas: Loss of Stromal Expression in the Invasive Phenotypes.",
+     "year": "2021"
+    },
+    {
+     "pmid": "31123897",
+     "title": "The ectonucleoside triphosphate diphosphohydrolase-2 (NTPDase2) in human endometrium: a novel marker of basal stroma and mesenchymal stem cells.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "MCAM",
+   "is_control": false,
+   "any_field": 91,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 31,
+   "matched_name": "CD146",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MCAM",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD146",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 91,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40985151",
+     "title": "Nociceptive Nerve-Derived CGRP Exacerbates Uterine Fibrogenesis in Adenomyosis by Promoting CD140b&lt;sup&gt;+&lt;/sup&gt; CD146&lt;sup&gt;+&lt;/sup&gt; Fibroblast Differentiation.",
+     "year": "2025"
+    },
+    {
+     "pmid": "26552890",
+     "title": "Endometrial stem/progenitor cells: the first 10 years.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.011087395640541052,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "PDGFRA",
+   "is_control": false,
+   "any_field": 78,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 78,
+   "matched_name": "PDGFRA",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDGFRA",
+     "disease_form": "adenomyosis",
+     "strict": 1,
+     "any_field": 78,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37779174",
+     "title": "Reversing Uteropathies Including Cancer-Like Changes in Mice by Transplanting Mesenchymal Stromal Cells or XAR Treatment.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.25962984791600296,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "CD44",
+   "is_control": false,
+   "any_field": 227,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 227,
+   "matched_name": "CD44",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CD44",
+     "disease_form": "adenomyosis",
+     "strict": 3,
+     "any_field": 227,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36499654",
+     "title": "Osteopontin Splicing Isoforms Contribute to Endometriotic Proliferation, Migration, and Epithelial-Mesenchymal Transition in Endometrial Epithelial Cells.",
+     "year": "2022"
+    },
+    {
+     "pmid": "28990139",
+     "title": "Association between Morphological Patterns of Myometrial Invasion and Cancer Stem Cell Markers in Endometrial Endometrioid Carcinoma.",
+     "year": "2019"
+    },
+    {
+     "pmid": "26552890",
+     "title": "Endometrial stem/progenitor cells: the first 10 years.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.0036957985468470188,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 1681,
+   "strict": 31,
+   "symbol_only_strict": 31,
+   "symbol_only_any_field": 1681,
+   "matched_name": "KIT",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "c-kit",
+    "disease_form": "adenomyosis",
+    "strict": 4,
+    "any_field": 112,
+    "query": "(TITLE:\"c-kit\" OR ABSTRACT:\"c-kit\") AND (TITLE:\"adenomyosis\" OR ABSTRACT:\"adenomyosis\")",
+    "strict_hits": [
+     {
+      "pmid": "37779174",
+      "title": "Reversing Uteropathies Including Cancer-Like Changes in Mice by Transplanting Mesenchymal Stromal Cells or XAR Treatment.",
+      "year": "2024"
+     },
+     {
+      "pmid": "35389139",
+      "title": "Molecular Insights into Endometrial Cancer in Mice.",
+      "year": "2022"
+     },
+     {
+      "pmid": "25826497",
+      "title": "The immunoprofile of interstitial Cajal cells within adenomyosis/endometriosis lesions.",
+      "year": "2015"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "adenomyosis",
+     "strict": 31,
+     "any_field": 1681,
+     "failed_scopes": []
+    },
+    {
+     "name": "c-kit",
+     "disease_form": "adenomyosis",
+     "strict": 4,
+     "any_field": 112,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40386953",
+     "title": "Investigating endometrial metabolic characteristics in patients with adenomyosis using gas chromatography/mass spectrometry.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41213066",
+     "title": "NLRC3 Inhibits the Migration and Invasion of Adenomyosis by Modulating the PI3K/AKT/mTOR Pathway in Endometrial Cells.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39081170",
+     "title": "Value of serum muscular creatinine phosphokinase levels in patients with adenomyosis as a non-invasive diagnostic marker.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.04619748183558772,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "NANOG",
+   "is_control": false,
+   "any_field": 92,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 92,
+   "matched_name": "NANOG",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NANOG",
+     "disease_form": "adenomyosis",
+     "strict": 5,
+     "any_field": 92,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26416515",
+     "title": "Expression of pluripotency markers in the bovine uterus with adenomyosis.",
+     "year": "2015"
+    },
+    {
+     "pmid": "36488194",
+     "title": "Mouse uterine stem cells are affected by endocrine disruption and initiate uteropathies.",
+     "year": "2023"
+    },
+    {
+     "pmid": "37779174",
+     "title": "Reversing Uteropathies Including Cancer-Like Changes in Mice by Transplanting Mesenchymal Stromal Cells or XAR Treatment.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.018848572588919792,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "POU5F1",
+   "is_control": false,
+   "any_field": 79,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 34,
+   "matched_name": "Oct4",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POU5F1",
+     "disease_form": "adenomyosis",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "Oct4",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 79,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33728073",
+     "title": "A Case of Myoepithelial Hamartoma: Morphological Variation Supported by OCT4 Expression.",
+     "year": "2021"
+    },
+    {
+     "pmid": "26416515",
+     "title": "Expression of pluripotency markers in the bovine uterus with adenomyosis.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.02206186410326178,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "endometrial progenitor / stemness",
+   "symbol": "SOX2",
+   "is_control": false,
+   "any_field": 97,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 97,
+   "matched_name": "SOX2",
+   "matched_disease_form": "adenomyosis",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOX2",
+     "disease_form": "adenomyosis",
+     "strict": 2,
+     "any_field": 97,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26416515",
+     "title": "Expression of pluripotency markers in the bovine uterus with adenomyosis.",
+     "year": "2015"
+    },
+    {
+     "pmid": "34750780",
+     "title": "Mice Uterine Stem Cells are Affected by Neonatal Endocrine Disruption &amp; Initiate Uteropathies in Adult Life Independent of Circulatory Ovarian Hormones.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.018273670592743586,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  }
+ ]
+}
