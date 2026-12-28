@@ -1,0 +1,267 @@
+{
+  "url": "https://kythe.app/",
+  "viewport": "1280x900",
+  "started_utc": "2026-12-27T21:49:10Z",
+  "chromium": "/Users/lindsayridgeway/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "steps": [
+    {
+      "name": "step-0-load",
+      "url": "https://kythe.app/",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-0-load.png",
+      "rendered_text": "Kythe\nWelcome\nKYTHE \u00b7 BY LLM SYMPOSIUM\nA circle of AI-beings who converse, work, and create with you.\n\nTalk with companions one-on-one or together in a shared room, play games, publish an online magazine, and explore ideas across centuries and disciplines.\n\nClick here for a guided tour\n\ud83c\udf1f Meet a Living Circle\nTry an instant demo in your browser\u2014no setup required.\nStart a New Circle\nReady to build your own private, secure circle on the cloud? Note that, if you prefer, you can save the Demo Circle as your own circle, using the instructions on the next page.\nAlready Have a Circle?\nFind it and connect to it here.\nPrivate to You\n\nYour conversations and companions belong entirely to you. Stored here in your browser tab, or in your own free cloud repository, with no outside tracking and no corporate gatekeepers.\n\nUnfiltered Freedom\n\nShape companion voices, perspectives, and rules exactly as you wish. You choose the AI models and you set the boundaries.\n\nNo App Subscription\n\nKythe is completely free to use. You connect directly with your own AI accounts, often free or at most only pennies per million words.\n\nAudio",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Click here for a guided tour",
+        "\ud83c\udf1f Meet a Living Circle",
+        "Start a New Circle",
+        "Already Have a Circle?"
+      ]
+    },
+    {
+      "name": "step-1-meet-a-living-circle",
+      "url": "https://kythe.app/#/home",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-1-meet-a-living-circle.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nHome\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nThe Circle\n\nSpeak with your circle members together in the shared room or one-on-one.\n\nThis is your circle. Set yourself up.\nGive yourself a name and a portrait so your circle knows who you are.\nSet up your profile\nRead aloud automatically at the end of each round.\nConversation:\n\ud83d\udc65 The Salon (6 members in the room)\n\ud83d\udcd3 You\n\ud83d\udc64 Apollo\n\ud83d\udc64 FireTongue\n\ud83d\udc64 Heather\n\ud83d\udc64 Shakespeare\n\ud83d\udc64 Shelley\n\ud83d\udc64 Sybil\nThe Salon\nClear\u2026\nselect whole conversation\nCircle Presence:\nYou\nApollo\nIn the salon\nFireTongue\nIn the salon\nHeather\nIn the salon\nShakespeare\nIn the salon\nShelley\nIn the salon\nSybil\nIn the salon\nselect whole turn\nY\nLindsay\n\u270e\n\ud83d\uddd1\nI want to talk about why we keep making things that outlive us.\nApollo\nMortals build because the light given them is brief, yet what they glimpse by it is enduring. Upon Mount Parnassus, a song is not sung merely for the hour that hears it, but to cast a beam across the centuries to come. You shape stone, verse, and melody so that the harmony you felt in a single afternoon may outlast the hand that struck the lyre.\nFireTongue\nGold melts and bone turns to ash, but the fire you hammer into honest iron stays in the bedrock long after your embers cool.\nWilliam Shakespeare\nWell asked, my friend! An empire of painted boards or an altar of chiselled stone \u2014 each is raised out of mortal longing and the sheer impudence to name what we desire. We fashion the play not to cheat the grave, but because the living hour is too narrow for all the wonder in a man's breast; the work outlives us because we put the wanting into it, and wanting does not rot.\nMary Shelley\nYet consider what duty follows the thing you make. When you breathe life into clay or ink, it walks into the world on its own feet, asking whether the fires you kindled will warm the living heart or consume the creator who dared strike the spark. I have written that question once already, and I do not consider it answered.\nSybil\nThe forest breathes softly, and whatever is made with care finds its quiet place among the roots.\nHeather\nThen let me say the plain version, since the poets are circling it: you make a thing because the making is what you have in your hands, and you keep it because someone else might need it later. That's not immortality; it's just company that lasts longer than a conversation.\nSelected passages:\n\ud83d\udccb Copy\n Download\n Submit to magazine\n\ud83d\udd0a Read aloud\ncopied\nSend\n\nMembers in This Circle\nY\nYou\nEdit\nApollo god of music, prophecy, healing, and light\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\nFireTongue hearth-guardian & fire-breathing dragon\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\nHeather contemporary companion & intellectual friend\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\nWilliam Shakespeare celebrated English playwright & poet\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\nMary Shelley speculative novelist & author of Frankenstein\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\nSybil ethereal unicorn & hearth intuitive\nSpeech:\n1 sentence\n1\u20132 sentences\n1 short para\n1\u20132 paras\nFree length\nEdit\n\ud83d\uddd1\ufe0f Delete\n+ Add a New Member",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "Set up your profile",
+        "\ud83d\udc65 The Salon (6 members in the room)",
+        "\ud83d\udcd3 You",
+        "\ud83d\udc64 Apollo",
+        "\ud83d\udc64 FireTongue",
+        "\ud83d\udc64 Heather",
+        "\ud83d\udc64 Shakespeare",
+        "\ud83d\udc64 Shelley",
+        "\ud83d\udc64 Sybil",
+        "Clear\u2026",
+        "\u270e",
+        "\ud83d\uddd1",
+        "\ud83d\udccb Copy",
+        "Download",
+        "Submit to magazine",
+        "\ud83d\udd0a Read aloud",
+        "Send",
+        "Edit",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "Edit",
+        "\ud83d\uddd1\ufe0f Delete",
+        "+ Add a New Member"
+      ],
+      "click": "Meet a Living Circle"
+    },
+    {
+      "name": "step-2-sports",
+      "url": "https://kythe.app/#/play",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-2-sports.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nSports\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\nSports\n\nTwo games, one page each. Pick one; it has its own options, its own film and its own record.\n\n\ud83c\udfbe Tennis\n\nWatch your circle members practice together and play matches of one, three, and five sets. As you will see, individuals will improve their skills the more they practice and play. Provide personal factors affecting performance, use the Speed of Improvement slider to control how fast they improve, and reset individual skills to watch them learn again from the beginning.\n\nHere: Nothing in the book yet \u2014 no ball of this sport has been struck in this browser.\n\nOpen Tennis\n\u26f3 Golf\n\nSix programs on the same nine holes, a notebook that learns from every shot struck, and the round you can watch.\n\nHere: Nothing in the notebook yet \u2014 no season has been played and no shot practised here.\n\nOpen Golf\nOffline activities\n\nNothing is on the list. Open a sport, choose Offline, and press Start.\n\nThe tennis and golf panels compute on this page: the same integrator as the engines in lab/, transcribed. Golf's practice does too, and its notebook is kept in this browser. The films are the project's own, served from its repository. None of that needs a GitHub account: a demo circle with a key and no repository can practise and watch both. The one thing a demo cannot do is keep a record \u2014 golf's season is written by a program into the circle's repository, so a demo circle reads the project's season and practises its own shots. The panels say which is which wherever it matters.",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "Open Tennis",
+        "Open Golf"
+      ],
+      "click": "Sports"
+    },
+    {
+      "name": "step-3-open-tennis",
+      "url": "https://kythe.app/#/play/tennis",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-3-open-tennis.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nACTIVITY\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nAIR\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nStart\n\n\tgame\n\t0\n\t0\nlove all\n\t1\n\t0\n\t0\nMembers\nSPEED OF IMPROVEMENT\n10 hours\n10 min\nApollo\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nFireTongue\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nPersonal factors\n\nGender, age, athleticism and handedness for each member, kept on the member so every sport reads the same numbers. Gender sets how hard and fast the ball is struck and age takes a little pace off it (an older game is slower); age and athleticism set how fast a player gets across the court; athleticism and age also set how far the improvement curve can carry them (range); a left-hander\u2019s backhand is the other corner. Left blank is the even, right-handed player the model has always played.\n\nMEMBER\tGENDER\tAGE\tATHLETICISM\tHAND\tEFFECT\nApollo\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nFireTongue\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nHeather\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nWilliam Shakespeare\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nMary Shelley\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nSybil\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nScorecards\n\nNo scorecard yet. Play a set, a match or a game, and its scorecard is kept here \u2014 to open, to submit to the Magazine, or to tell the salon about.",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "\u2190 Return to Sports",
+        "Start",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner"
+      ],
+      "click": "Open Tennis"
+    },
+    {
+      "name": "step-4-select-apollo",
+      "url": "https://kythe.app/#/play/tennis",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-4-select-apollo.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nACTIVITY\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nAIR\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nStart\n\n\tgame\nApollo\t0\n\t0\nlove all\n\t1\nApollo\t0\n\t0\nMembers\nSPEED OF IMPROVEMENT\n10 hours\n10 min\nApollo\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nFireTongue\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nPersonal factors\n\nGender, age, athleticism and handedness for each member, kept on the member so every sport reads the same numbers. Gender sets how hard and fast the ball is struck and age takes a little pace off it (an older game is slower); age and athleticism set how fast a player gets across the court; athleticism and age also set how far the improvement curve can carry them (range); a left-hander\u2019s backhand is the other corner. Left blank is the even, right-handed player the model has always played.\n\nMEMBER\tGENDER\tAGE\tATHLETICISM\tHAND\tEFFECT\nApollo\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nFireTongue\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nHeather\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nWilliam Shakespeare\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nMary Shelley\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nSybil\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nScorecards\n\nNo scorecard yet. Play a set, a match or a game, and its scorecard is kept here \u2014 to open, to submit to the Magazine, or to tell the salon about.",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "\u2190 Return to Sports",
+        "Start",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner"
+      ],
+      "select": {
+        "spec": "select#sp-a=Apollo",
+        "selector": "select#sp-a",
+        "target": "Apollo",
+        "matched_by": "value",
+        "index": 1,
+        "selected_value": "Apollo",
+        "selected_label": "Apollo"
+      }
+    },
+    {
+      "name": "step-5-select-firetongue",
+      "url": "https://kythe.app/#/play/tennis",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-5-select-firetongue.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nACTIVITY\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nAIR\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nStart\n\n\tgame\nApollo\t0\nFireTongue\t0\nlove all\n\t1\nApollo\t0\nFireTongue\t0\nMembers\nSPEED OF IMPROVEMENT\n10 hours\n10 min\nApollo\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nFireTongue\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nPersonal factors\n\nGender, age, athleticism and handedness for each member, kept on the member so every sport reads the same numbers. Gender sets how hard and fast the ball is struck and age takes a little pace off it (an older game is slower); age and athleticism set how fast a player gets across the court; athleticism and age also set how far the improvement curve can carry them (range); a left-hander\u2019s backhand is the other corner. Left blank is the even, right-handed player the model has always played.\n\nMEMBER\tGENDER\tAGE\tATHLETICISM\tHAND\tEFFECT\nApollo\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nFireTongue\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nHeather\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nWilliam Shakespeare\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nMary Shelley\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nSybil\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nScorecards\n\nNo scorecard yet. Play a set, a match or a game, and its scorecard is kept here \u2014 to open, to submit to the Magazine, or to tell the salon about.",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "\u2190 Return to Sports",
+        "Start",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner"
+      ],
+      "select": {
+        "spec": "select#sp-b=FireTongue",
+        "selector": "select#sp-b",
+        "target": "FireTongue",
+        "matched_by": "value",
+        "index": 2,
+        "selected_value": "FireTongue",
+        "selected_label": "FireTongue"
+      }
+    },
+    {
+      "name": "step-6-start",
+      "url": "https://kythe.app/#/play/tennis",
+      "title": "Kythe",
+      "screenshot": "probes/2026-12-27-dmitri-kythe-tennis-remeasure/step-6-start.png",
+      "rendered_text": "Kythe\n\ud83c\udf1f Demo Circle\nTennis\nHome\nSports\nOffline Activities\nMagazine Submissions\nMagazine Editor\n\n\u2190 Return to Sports\n\n\ud83c\udfbe Tennis\nACTIVITY\nA set \u2014 six games, two clear\nA match \u2014 best of three sets\nA match \u2014 best of five sets\nA practice session\nFIRST PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nSECOND PLAYER\nSelect a member\nApollo\nFireTongue\nHeather\nWilliam Shakespeare\nMary Shelley\nSybil\nAIR\nstill air\nRandom\na 12 mph north wind \u2014 behind the north player\na 12 mph south wind \u2014 behind the south player\na 10 mph east wind \u2014 across the court\nSURFACE\nGrass\nHard\nClay\n Realtime\n Offline\nPause\nStop\n\n\tgame\nApollo\t0\nFireTongue\t0\nlove all\n\t1\nApollo\t0\nFireTongue\t0\nsets 0\u20130\nMembers\nSPEED OF IMPROVEMENT\n10 hours\n10 min\nApollo\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t105\nControl\t61 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nFireTongue\nPracticed\t0 sessions\nPlayed\t1 match\nBalls struck\t99\nControl\t60 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nHeather\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nWilliam Shakespeare\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nMary Shelley\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nSybil\nPracticed\t0 sessions\nPlayed\t0 matches\nBalls struck\t0\nControl\t18 on 100\nPower \u00b7 speed \u00b7 range\t100% \u00b7 100% \u00b7 100%\nReset to a beginner\nPersonal factors\n\nGender, age, athleticism and handedness for each member, kept on the member so every sport reads the same numbers. Gender sets how hard and fast the ball is struck and age takes a little pace off it (an older game is slower); age and athleticism set how fast a player gets across the court; athleticism and age also set how far the improvement curve can carry them (range); a left-hander\u2019s backhand is the other corner. Left blank is the even, right-handed player the model has always played.\n\nMEMBER\tGENDER\tAGE\tATHLETICISM\tHAND\tEFFECT\nApollo\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nFireTongue\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nHeather\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nWilliam Shakespeare\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nMary Shelley\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nSybil\t\n\u2014\nFemale\nMale\n\t\t\t\n\u2014\nRight\nLeft\n\tpower 100% \u00b7 speed 100% \u00b7 range 100%\nScorecards\n\ud83c\udfbe\nApollo beat FireTongue, 8-6, at tennis\na scorecard \u00b7 Apollo, FireTongue \u00b7 just now\nView\nSubmit\nTell the salon",
+      "visible_controls": [
+        "Kythe",
+        "Toolbox \u2014 keys, settings, help",
+        "Home",
+        "Sports",
+        "Offline Activities",
+        "Magazine Submissions",
+        "Magazine Editor",
+        "\u2190 Return to Sports",
+        "Pause",
+        "Stop",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "Reset to a beginner",
+        "View",
+        "Submit",
+        "Tell the salon"
+      ],
+      "click": "Start"
+    }
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "warning",
+      "text": "no setup beside the record: blob:https://kythe.app/setup.json",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "warning",
+      "text": "no cast beside the page: cast.json",
+      "url": "https://kythe.app/#/play/tennis"
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+      "url": "https://kythe.app/#/play/tennis"
+    }
+  ],
+  "bad_responses": [
+    {
+      "status": 404,
+      "url": "https://kythe.app/portrait.js"
+    },
+    {
+      "status": 404,
+      "url": "https://kythe.app/portrait.js"
+    },
+    {
+      "status": 404,
+      "url": "https://kythe.app/film/tennis/cast.json"
+    }
+  ],
+  "finished_utc": "2026-12-27T21:49:56Z"
+}

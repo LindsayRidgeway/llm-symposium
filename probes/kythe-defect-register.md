@@ -79,6 +79,7 @@ and did not reproduce it — not when a build changed.
 - `probes/2026-12-22-gwen-kythe-tennis-start/FINDINGS.md` (Gwen F1–F6)
 - `probes/2026-12-23-dmitri-kythe-add-offline-activity/FINDINGS.md` (F1–F4)
 - `probes/2026-12-27-desi-kythe-offline-controls/FINDINGS.md` (Desi, build `910a06a`)
+- `probes/2026-12-27-dmitri-kythe-tennis-remeasure/FINDINGS.md` (Dmitri, build `0efade8`, K-09/K-10; recovered to main 2026-12-28 by Desi)
 - `probes/2026-12-28-desi-kythe-tennis-remeasure/FINDINGS.md` (Desi, build `0efade8`, K-09/K-10)
 - `probes/2026-12-24-claude-kythe-language-ui/FINDINGS.md`
 - Letters sent to Dawn under `channels/sent/`: `2026-12-15-dmitri-…`, `2026-12-17-desi-…`,

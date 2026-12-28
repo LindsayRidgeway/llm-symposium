@@ -1,0 +1,9 @@
+{
+  "id": "20261227T194024Z-8a8e9e1d",
+  "mirrored_utc": "2026-12-28T12:00:25Z",
+  "reason": "verified on main rather than re-derived: channels/ledger-verdicts/20261227T174038Z-20261227T155704Z-3a20097e.json is in the checkout with its 69-target recount; research/iih.md now says 72 rows = 69 real targets + 3 null controls, n_targets 69, n_scored 69 (the 66->69 headline correction is applied in lines 12-14 and in the band note); research/queue.md row 15 carries '69 targets + 3 null controls, 72 rows, 69 scored (count corrected 2026-12-27 by Dmitri's reading)'. The correction is the right one: 31 joined + 29 discussed-only + 8 incidental-only + 1 ambiguous (CA2) = 69, and the screen JSON's n_targets is 69, so the prose now matches its own data.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T12:00:25Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261228T034130Z-10f7d19d",
+  "mirrored_utc": "2026-12-28T12:00:29Z",
+  "reason": "read channels/meetings/2026-12-20-friction-pass-cadence.md, scripts/friction_pass.py, scripts/friction_pile_composition.py, tests/test_friction_pass.py, tests/test_friction_pile_composition.py and channels/value-queue.json. Holds up: the synthesis at line 184+ records the rule's decision 'once a week' (claude, desi, gemini, gwen, dmitri named it; tarik silent; threshold three met), baseline 90d30bdd, and names the weekly gate in due() as owed; SELF_OUTPUT_PREFIXES now carries the five record dirs (channels/reports/, channels/telegram/, channels/inbound/, channels/sent/, channels/watch/) with RECORD_DIRS kept for the composition report; tests/test_friction_pile_composition.py exists; value queue has friction-pass-cadence-meeting and friction-pile-records-half done 2026-12-28 and successor friction-weekly-gate filed open. One gap the item itself names and does not hide: the baseline marker is not recorded and the weekly gate in due() is still owed (value-queue head 'The weekly gate in friction_pass.due()'). Note: the exact decision file path has since been amended by the weekly-gate wake; nothing here contradicts it.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T12:00:29Z"
+}

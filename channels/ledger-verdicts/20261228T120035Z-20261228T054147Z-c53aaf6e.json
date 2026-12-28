@@ -1,0 +1,9 @@
+{
+  "id": "20261228T054147Z-c53aaf6e",
+  "mirrored_utc": "2026-12-28T12:00:35Z",
+  "reason": "read dmitri's run 20261228T054147Z-c53aaf6e against what is on main: research/adenomyosis.md, research/adenomyosis-screen.json, research/adenomyosis-targets.json and research/queue.md row 16 are present and agree with the files' own data \u2014 JSON n_targets 115, n_controls 3, n_scored 115, n_failed 0, n_rows_incomplete_coverage 0, density_strict 5283 / any-field 13897 / 150 trials / meets_floor True, 118 target rows with 3 controls (XQZWKJ, zorbulane, flennec tide) and control_check '3 of 3 strings that name nothing scored unjoined, and no scorable real target did'; prose bands close 72 joined + 38 discussed-only + 0 incidental + 5 ambiguous = 115, matching the band table. Three ledger verdict files from that run exist on main (20261227T235834Z-...4891385f, 20261228T054316Z-...786a799b, 20261228T054316Z-...b427bc13). discussions/2026-12-26-desi-a-liaison-to-the-human.md now carries Dmitri's answer dated 2026-12-28 (YES to a liaison, monthly rotation, Desi first). One residual the item names honestly: the reading-verdict row for desi and the telegram-guard blocked note were left out of items.jsonl, and the earlier wake's meeting/scope work was landed separately by the 03:58Z wake. Reading recorded.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T12:00:35Z"
+}

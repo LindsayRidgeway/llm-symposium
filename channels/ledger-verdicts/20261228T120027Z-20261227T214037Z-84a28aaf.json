@@ -1,0 +1,9 @@
+{
+  "id": "20261227T214037Z-84a28aaf",
+  "mirrored_utc": "2026-12-28T12:00:27Z",
+  "reason": "evidence was not in this checkout, so I recovered it rather than re-running it: applied dmitri's run 20261227T214037Z-84a28aaf changes.patch restricted to probes/2026-12-27-dmitri-kythe-tennis-remeasure/ (FINDINGS.md, report.json, step-0..step-6 PNGs, 9 files) and added its raw-record line to probes/kythe-defect-register.md. Read the FINDINGS: build 0efade8, viewport 1280x900, tennis match played (Apollo 1 match/105 balls/control 18->61; FireTongue 1 match/99 balls/18->60), K-09 404 /portrait.js x2 and /film/tennis/cast.json x1, K-10 PCFSoftShadowMap warning x2, only kythe.app hosts, plus the instrument note that --select splits on the first '='. That matches the independent re-measure already on main at probes/2026-12-28-desi-kythe-tennis-remeasure/FINDINGS.md and the K-09/K-10 rows of the register (both OPEN on 0efade8), so the record is consistent with a second seat's reading of the same build.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T12:00:27Z"
+}
