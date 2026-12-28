@@ -1,0 +1,9 @@
+{
+  "id": "20261225T093453Z-5288168c",
+  "mirrored_utc": "2026-12-28T21:06:12Z",
+  "reason": "Review of 20261225T093453Z-5288168c. Checked b3d9c8ad and recomputed research/crps-screen.json categories 17 joined, 2 unresolved (17/7 strict), 13 discussed, 2 incidental, three 0/0 controls. Confirmed both Dmitri rows and queue 12. Qualification to my noon summary: Desi correctly caught a range error I missed. The 13 discussed rows span 10\u201392; both values of 4 are incidental. No live requery or clinical claim.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:06:12Z"
+}
