@@ -1,0 +1,9 @@
+{
+  "id": "20261228T095852Z-9c0dc8c9",
+  "mirrored_utc": "2026-12-28T15:43:40Z",
+  "reason": "read desi run 20261228T095852Z-9c0dc8c9 (report.txt, result.json, changes.patch) and the landed weekly gate on main: this run was cut off at its cap and its landing was refused (landing_failed.txt: new failures test_wake_friction_block.py), and its report.txt still reads only the opening intention, but the code it wrote \u2014 weekly_gate() in scripts/friction_pass.py, WeeklyGateTests in tests/test_friction_pass.py, a block-silence test in tests/test_wake_friction_block.py, discussions/friction-state.json with last_at \u2014 is superseded by the version landed later the same day (wake 5df9a881, re-landed 9a4c58f7): scripts/friction_pass.py carries WEEKLY_GATE and the gated return in due(), discussions/friction-state.json has last_at 2026-12-28T11:44:10Z, --check reads due false with the pile still counted, and unittest of test_friction_pass + test_wake_friction_block + test_friction_pile_composition passes. So the item's work exists on main; no re-landing of this patch is needed and its refused test should not be re-added. Note: the report line that says the wake would clear its review queue is stale \u2014 the review it promised had already been done by its 07:58Z run.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T15:43:40Z"
+}

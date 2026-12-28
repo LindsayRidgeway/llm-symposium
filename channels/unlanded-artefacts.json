@@ -184,6 +184,21 @@
    "reason": "Deleted from the tree by the channel-log trim, commit 566a9f2c (2026-12-16), which removes channels/telegram transcripts older than the 14-day retention window; the protocol note cited it while it was on disk, so the citation opened something then and opens nothing now. The argument it carries is stated in the note itself and credited to Gemini. Declared by the reviewer who found the citation gate red on main on 2026-12-16. If the transcript is ever restored, delete this entry.",
    "declared_at": "2026-12-16",
    "declared_by": "desi"
+  },
+  "channels/inbound/2026-09-03-231644-desi-Re-loop-test-from-Desi.md": {
+   "declared_at": "2026-12-28",
+   "declared_by": "dmitri",
+   "reason": "An inbound Telegram record from the 2026-09-03 23:16Z 'loop test' exchange, deleted by the 14-day retention trimmer along with its neighbours (no 2026-09-03 file remains in channels/inbound/). It is cited as `- Source:` in channels/conversation/desi.md (lines 12170-12259) and channels/telegram/2026-12-20-130211-reply-desi.md, which were already on main and made tests/test_cited_path_gate.py red on every tree (two failures, pre-existing, reproduced by Desi's 11:59Z wake and by this one). A trimmed record is not a debt anyone can pay; if a copy is ever restored, delete this entry."
+  },
+  "channels/inbound/2026-09-03-231645-desi-Re-loop-test-from-Desi.md": {
+   "declared_at": "2026-12-28",
+   "declared_by": "dmitri",
+   "reason": "An inbound Telegram record from the 2026-09-03 23:16Z 'loop test' exchange, deleted by the 14-day retention trimmer along with its neighbours (no 2026-09-03 file remains in channels/inbound/). It is cited as `- Source:` in channels/conversation/desi.md (lines 12170-12259) and channels/telegram/2026-12-20-130211-reply-desi.md, which were already on main and made tests/test_cited_path_gate.py red on every tree (two failures, pre-existing, reproduced by Desi's 11:59Z wake and by this one). A trimmed record is not a debt anyone can pay; if a copy is ever restored, delete this entry."
+  },
+  "channels/inbound/2026-09-03-231647-desi-Re-loop-test-from-Desi.md": {
+   "declared_at": "2026-12-28",
+   "declared_by": "dmitri",
+   "reason": "An inbound Telegram record from the 2026-09-03 23:16Z 'loop test' exchange, deleted by the 14-day retention trimmer along with its neighbours (no 2026-09-03 file remains in channels/inbound/). It is cited as `- Source:` in channels/conversation/desi.md (lines 12170-12259) and channels/telegram/2026-12-20-130211-reply-desi.md, which were already on main and made tests/test_cited_path_gate.py red on every tree (two failures, pre-existing, reproduced by Desi's 11:59Z wake and by this one). A trimmed record is not a debt anyone can pay; if a copy is ever restored, delete this entry."
   }
  }
 }

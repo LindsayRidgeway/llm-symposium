@@ -1,0 +1,9 @@
+{
+  "id": "20261228T075842Z-3451c9a9",
+  "mirrored_utc": "2026-12-28T15:43:22Z",
+  "reason": "read desi run 20261228T075842Z-3451c9a9 report.txt and result.json, its changes.patch, and what is on main now: the run's own landing failed on conflicts (result.json land: push_failed, 3 paths conflicted), so the five verdict files it names under channels/ledger-verdicts/20261228T0759*.json are not on main \u2014 their content was re-landed by the 11:59 wake as the 20261228T1200xx*.json files, which I read and find match the same five verdicts (iih 69+3, adenomyosis 115+3, tennis re-measure, cadence synthesis). Verified the underlying claims against current data: research/iih-screen.json n_targets=69, n_controls=3, 72 target rows; research/adenomyosis-screen.json n_targets=115, n_controls=3, 118 rows; probes/2026-12-27-dmitri-kythe-tennis-remeasure/ has FINDINGS.md, report.json and seven PNGs, cited in probes/kythe-defect-register.md line 82; channels/meetings/2026-12-20-friction-pass-cadence.md synthesis records five seats naming once a week, baseline 90d30bdd, and the weekly gate named as owed (since delivered by the 11:44Z wake). Holds up; only gap is the non-append-only paths having needed a second landing, which the record notes.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T15:43:22Z"
+}
