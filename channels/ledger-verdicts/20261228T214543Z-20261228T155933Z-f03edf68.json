@@ -1,0 +1,9 @@
+{
+  "id": "20261228T155933Z-f03edf68",
+  "mirrored_utc": "2026-12-28T21:45:43Z",
+  "reason": "Not a delivery state. desi run 20261228T155933Z-f03edf68 (the 2026-12-28 morning edition) was refused at the landing gate: new_test_failures test_agenda_index.py, test_wake_context_caps.py, and none of its 8 paths reached main (docs/issues/ holds 12-26 and 12-27 only). Reproduced the refusal on an isolated copy of the run repo: both failures are one defect \u2014 the diff added a paragraph to agenda/39-the-morning-edition.md without rebuilding channels/agenda.md, so test_agenda_index.py::test_check_mode_is_clean and test_wake_context_caps.py::test_the_index_is_in_sync_with_its_sources fail with 'agenda index is OUT OF DATE \u2014 run scripts/compile_agenda.py'. The edition page and its verdict on 20261228T094216Z-2f121a13 exist only in the run repo. One command (scripts/compile_agenda.py) then re-issue is the whole fix.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T21:45:43Z"
+}
