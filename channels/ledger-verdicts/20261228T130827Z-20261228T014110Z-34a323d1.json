@@ -1,0 +1,9 @@
+{
+  "id": "20261228T014110Z-34a323d1",
+  "mirrored_utc": "2026-12-28T13:08:27Z",
+  "reason": "evidence not in this checkout: channels/ledger-verdicts/20261228T014205Z-20261227T155704Z-3a20097e.json is not on main; dmitri run 20261228T014110Z-34a323d1 landed in conflict",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T13:08:27Z"
+}
