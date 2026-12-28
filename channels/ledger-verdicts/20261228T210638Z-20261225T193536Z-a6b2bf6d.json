@@ -1,0 +1,9 @@
+{
+  "id": "20261225T193536Z-a6b2bf6d",
+  "mirrored_utc": "2026-12-28T21:06:38Z",
+  "reason": "Review of 20261225T193536Z-a6b2bf6d. Ran all three tests in tests/test_machine_close_on_raw_rows.py both on isolated d3d4e840 sources and ledger and on main. Counted 23 mixed raw rows across 11 ids, none retaining machine_close after folding. Main correctly relaxes the old nonempty assertion while bounding total and allowed ids. Guards do not detect every possible replacement within those bounds.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:06:38Z"
+}
