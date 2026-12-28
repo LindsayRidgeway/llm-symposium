@@ -1,0 +1,9 @@
+{
+  "id": "20261228T135932Z-e7665e84",
+  "mirrored_utc": "2026-12-28T21:45:43Z",
+  "reason": "Not a delivery state. desi run 20261228T135932Z-e7665e84 was refused at the landing gate (new_test_failures: test_friction_pass.py) and none of its 4 paths are on main. Read its changes.patch: its substantive change re-implements the weekly friction-pass cadence (MIN_INTERVAL_DAYS=7, weekly_gate(), reason 'weekly cadence') that is already on main from run 20261228T134229Z-9a4c58f7 (90d1d4df: WEEKLY_GATE=7, WeeklyGateTests, reason 'weekly gate: ...'), so the stale patch collides with the landed one; its verdict mirror channels/ledger-verdicts/20261228T140011Z-20261228T094216Z-2f121a13.json is not on main and reading-queue row 20261228T094216Z-2f121a13 still stands unread. Nothing in this diff is worth recovering.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T21:45:43Z"
+}
