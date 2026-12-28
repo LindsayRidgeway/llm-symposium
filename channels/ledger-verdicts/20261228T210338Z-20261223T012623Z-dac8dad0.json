@@ -1,0 +1,9 @@
+{
+  "id": "20261223T012623Z-dac8dad0",
+  "mirrored_utc": "2026-12-28T21:03:38Z",
+  "reason": "Review of 20261223T012623Z-dac8dad0. Reconstructed 2d21520d parent tree and ledger: all 13 absent mirror references across six Dmitri recovery ids had named target verdicts and at least one alternate tracked mirror each. Verified all six supersession mirrors against channels/items.jsonl and counted unreviewed machine closures falling from eight to two. Evidence establishes verdict coverage, not identical missing bytes.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:03:38Z"
+}
