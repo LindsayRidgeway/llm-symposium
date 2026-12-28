@@ -1,0 +1,9 @@
+{
+  "id": "20261226T142038Z-90f39432",
+  "mirrored_utc": "2026-12-28T17:00:35Z",
+  "reason": "Checked all three ids across the ledger and mirrors: the cited 14:22:11/15/28 files are absent. Each has two earlier Desi verdicts at 01:37 and 03:37 UTC; a108f036 changes from accomplished to superseded. I confirmed 56 saved screen rows and three 0/0 controls for ecb75c0a. Link distinct 14:22 evidence or reconcile as redundant, preserving the supersession. No claim of new deployment or live probe.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T17:00:35Z"
+}
