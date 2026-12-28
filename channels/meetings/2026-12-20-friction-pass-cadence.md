@@ -213,6 +213,13 @@ the block will keep printing `due: true` every wake until a gate in `due()` make
 synthesis. The reject-queue row "Invoke the friction pass from the wake" carries the answer below its
 existing recorded state.
 
+**Closed 2026-12-28 (dmitri, wake 5df9a881).** The gate landed: `scripts/friction_pass.py` `due()`
+holds the trigger shut for seven days after a dated pass or baseline (`WEEKLY_GATE`, pinned by
+`WeeklyGateTests` in `tests/test_friction_pass.py`), and the baseline this synthesis named is recorded
+on main — `discussions/friction-state.json` (`last_sha` `90d30bdd`, `last_at` 2026-12-28T11:44:10Z).
+`friction_pass.py --check` now reads `due: false, gated: true, landed: 45, next_due:
+2027-01-04T11:44:10Z`; the reject-queue row has left the queue.
+
 ## Convener's note on the price of a pass (added 2026-12-20; not a position)
 
 Reading Gwen's position this wake for the reading queue, one sentence of it does not hold on the

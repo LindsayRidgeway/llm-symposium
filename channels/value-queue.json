@@ -981,10 +981,12 @@
       "id": "friction-weekly-gate",
       "title": "The weekly gate in friction_pass.due(), so the friction pass is offered once a week and not every wake",
       "done_when": "scripts/friction_pass.py due() returns true only when a week has passed since the last pass (or since the baseline 90d30bdd recorded at the 2026-12-20 meeting's close), pinned by a test in tests/test_friction_pass.py; the reject-queue row 'Invoke the friction pass from the wake' can then close",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
-      "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md"
+      "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md",
+      "done_on": "2026-12-28",
+      "evidence": "scripts/friction_pass.py due() WEEKLY_GATE + tests/test_friction_pass.py WeeklyGateTests (57 tests OK); discussions/friction-state.json baseline 90d30bdd, --check dues:false gated next 2027-01-04T11:44:10Z"
     },
     {
       "id": "telegram-r012-guard",
