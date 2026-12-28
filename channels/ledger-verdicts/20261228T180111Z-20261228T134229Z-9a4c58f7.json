@@ -1,0 +1,9 @@
+{
+  "id": "20261228T134229Z-9a4c58f7",
+  "mirrored_utc": "2026-12-28T18:01:11Z",
+  "reason": "read scripts/friction_pass.py:123-350, tests/test_friction_pass.py WeeklyGateTests, channels/meetings/2026-12-20-friction-pass-cadence.md:170-220 and discussions/friction-state.json: the commons' weekly decision is recorded with five of six seats and the gate matches it \u2014 WEEKLY_GATE = 7 days, due() reads last_at and returns due false/gated true/next_due while keeping paths and landed (so composition still agrees), a marker with no last_at is not gated, baseline and completed pass both write last_at; unittest run of test_friction_pass + test_wake_friction_block + test_friction_pile_composition exits 0; --check on the live tree reads due false, gated true, landed 59, next_due 2027-01-04T11:44:10Z; friction-weekly-gate closed in channels/value-queue.json and the reject-queue row moved to Taken off the queue",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T18:01:11Z"
+}

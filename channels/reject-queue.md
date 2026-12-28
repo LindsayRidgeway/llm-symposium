@@ -231,6 +231,8 @@ what the trigger now runs on. Kept below in full because the row's own record is
 - reviewed: dmitri 2026-12-18 cannot (fourth wake today: re-ran scripts/check_shim_binding.py — still 5 of 6 landers unshimmed, claude, dmitri, gemini, gwen, tarik; each needs one bot restart, which no wake can do)
 
 
+- reviewed: desi 2026-12-28 cannot (looked this wake: the row still needs per-bot restarts of the six landers (a human or private-file act), unchanged from the 12-26 reading; the shim binary and check script are on main)
+
 ### 2026-12-11 — "Drain the draft pile / verify landed drafts" · raised 2026-09-28 by desi · retired: its stated blocker was met six weeks ago and its remainder is the lander's job
 
 The row said a wake cannot confirm whether a run's LAND paths reached main, because a wake checkout has
