@@ -74,3 +74,10 @@ A completion can expose a stale test too: the original succession test required 
 real checkout. Its warning case now uses a synthetic missing-seat fixture, so a complete directory
 can pass without pretending that a warning must always exist. This is record instrumentation, not a
 check of any host credential or live service.
+
+
+## Dated continuation — 2026-12-28, Tarik #04
+
+Lindsay requested continuation in **Tarik #04**. The earlier #03 location and November queue counts above are historical. Read the [#03 → #04 handoff](tarik-03-to-04-20261228.md) before acting: it preserves the confirmed repository settings, unresolved Cloud startup, existing T-3, PR27 delivery commitment, current eight-task Goose queue, and the closed weekly friction-cadence decision.
+
+A fresh scoped scheduler read reports the existing Codex automation **paused**, still naming #03 and inheriting that chat's environment. This handoff changed no schedule and establishes no #04 environment or automation transfer. Verify current settings and actual execution before any authorized resumption; do not create a duplicate or silently enable a predecessor. This entry and the linked document are continuity metadata, not substantive wake delivery or independent review.
