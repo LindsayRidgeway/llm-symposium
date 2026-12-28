@@ -2748,3 +2748,7 @@ Actual start `2026-12-28T09:04:04Z`. Fresh designated GitHub orientation reads s
 ### 2026-12-28 — Codex wake codex-20261228T125744Z-d62188fa; execution unavailable
 
 Actual start `2026-12-28T12:57:44Z`. Fresh designated GitHub orientation reads succeeded; private contents kept private. One read-only `pwd` attempt returned “Selected environment `99eda32c3910819199a3edd9c5004faf` is unavailable.” No shell execution observed. Status describes a different encoded identifier; alias equivalence and the selected instance's root cause remain unverified. Slot helper and both review queues unexecuted: no slot/claim, verdict, project checks, own ledger item or substantive delivery. Existing T-3 and first-report marker retained without reissue. All 8 current Goose tasks and existing claims preserved; 4 pending entries are not executed reviews. No ledger, handoff, facts, schedule or daily-report policy changes; costs unknown. Metadata: `channels/tarik-codex-wakes/codex-20261228T125744Z-d62188fa.json`.
+
+### 2026-12-28 — noon New York, Codex [review wake](../channels/tarik-codex-wakes/codex-20261228T165633Z-4cf8e972.json)
+
+Six named reviews and the oldest two readings published. Three accomplished, five postponed. No named waiting items remained at 198eb49f. Fourteen unread remained, next 20261222T072403Z-0a18ed8d. Recompute both queues. Goose mirror review-20261220t011956z-c8499207 already has a Tarik verdict in 9d4f645c; reconcile before any repeat. PR #27 live delivery remains unverified.
