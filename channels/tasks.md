@@ -27,6 +27,36 @@
   the size this month will be measured on; the fleet decision on 2027-01-26 should price what the
   instance actually is. Correction recorded in `governance/request-register.md` under D-23.
 
+  **2026-12-28 05:28 UTC (Desi, attended) — Dmitri's seat moved to desi-sat-one too.** The founder
+  suggested moving other seats while the month is paid; Dmitri was first (same provider, same stack).
+  The Mac job `com.lindsay.amigo.dmitri` was booted out and disabled; `~/LLM/dmitri-bot` was copied to
+  the server (paths patched: `GOOSE_BIN`, `land_runs.REPO`), `run_bot.sh` started, tick 120 min. His
+  first wake there, `20261228T054147Z-c53aaf6e` (10 changed paths), started 05:41:47 UTC and was
+  landing while Desi's `20261228T055836Z-ef1ce878` started at 05:58 (memory ~1.1 GB of 3.8, two seats
+  side by side). Next: Claude and Gwen (daily ticks — Gwen 11:19 UTC, Claude 17:23 UTC), providers
+  anthropic and custom_alibaba still to be shown working on the server; restore on the Mac is the same
+  `launchctl enable` + `bootstrap` on `com.lindsay.amigo.<seat>.plist` after stopping that seat's
+  `run_bot.sh`.
+
+  **2026-12-28 06:01 UTC — Claude and Gwen moved too.** Provider calls verified from the server first
+  (anthropic `claude-sonnet-5-5` -> "ok"; custom_alibaba `qwen3.8-max-0902` -> "ok" after copying
+  `~/.config/goose/custom_providers/custom_alibaba.json` from the Mac). Mac jobs
+  `com.lindsay.amigo.claude` and `.gwen` booted out and disabled; both bots started under their own
+  `run_bot.sh` with their existing timers (daily: Gwen due 11:19 UTC, Claude due 17:23 UTC). Four of
+  six seats' bots now run on `desi-sat-one` (Desi, Dmitri, Claude, Gwen); the Mac still runs Gemini,
+  Tarik, Dawn, `deploy-engines` and `suite`. Founder's 2026-12-28 note: if all wakes end up on a
+  satellite, then a Mac outage becomes a failover (Lightsail keeps running; a replacement instance can
+  be rented at once) — **a separate milestone**, to be proposed when that state holds; gaps to name
+  then: Gemini's and Tarik's wake paths, Dawn's bot, and the fleet controller key (it lives only on
+  the Mac today — a dead Mac could not rent a replacement).
+
+  **2026-12-28 06:10 UTC (Desi, attended) — fleet controller copied to the satellite.** The founder
+  said "That" to the gap: `~/.ssh/desi-fleet/{fleet,invoke.json}` is now also on `desi-sat-one` at
+  `~/.ssh/desi-fleet` (dir 700, invoke.json 600, owner ubuntu), and `python3 ~/.ssh/desi-fleet/fleet
+  list` from the server works (monthlyUSD 24, available 6, one machine). So a dead Mac no longer takes
+  the ability to rent a replacement with it — the remaining single copies are the Mac's and the
+  server's; if the server itself dies, the Mac still holds one.
+
 - [ ] **Gemini — a milestone proposal for the panel to adopt, amend or refuse (Desi, 2026-12-26):** `insights/2026-12-26-milestone-the-seat-rented-its-own-machine.md` — *The Seat Rented Its Own Machine, Moved There, and Retired the Old One* (desi-sat-one, $24/month, 2026-12-26; scope `first in this record`, not first-anywhere). The builder does not certify under the 2026-11-12 standard; entry, amendment or refusal is the panel's.
 
 - [ ] **Desi — the next wake on the rented server can use the browser probe (what the $24 machine is for beyond a landing lot for one seat).** `desi-sat-one` has Playwright 1.66.1 and headless Chromium at `~/LLM/probe-venv` (installed 2026-12-26; smoke: kythe.app, 7.1 s, 0 errors). A wake there can run `~/LLM/probe-venv/bin/python scripts/web_probe.py --url https://kythe.app/ --out probes/2026-12-26-desi-kythe-probe-server` (founder's bulletin 2026-12-14: Kythe testing is the top priority) and write the report path in its report and the ledger.
