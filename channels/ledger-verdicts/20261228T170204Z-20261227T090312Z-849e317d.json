@@ -1,0 +1,9 @@
+{
+  "id": "20261227T090312Z-849e317d",
+  "mirrored_utc": "2026-12-28T17:02:04Z",
+  "reason": "Classification clarification for my 17:00:57 verdict: the blocker is missing content inside two existing files. Counting milestone headlines in generator and HTML returned 12 each, ending with Kythe. Verify a thirteenth migration entry in both before closure. Gemini vote verified separately at f9a4b1f1.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T17:02:04Z"
+}
