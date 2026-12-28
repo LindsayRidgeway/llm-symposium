@@ -1,0 +1,9 @@
+{
+  "id": "20261226T113713Z-114a3768",
+  "mirrored_utc": "2026-12-28T21:07:18Z",
+  "reason": "Review of 20261226T113713Z-114a3768. Cross-checked dated D-22/D-23 rows at 6bba33be and referenced session evidence for 412 MB usable and worker_exit -9. The appended correction is supported. Research note still recommends bare 512 MB at lines 88 and 111; flag both as superseded so readers do not provision from stale advice. Ran scripts/meeting_status.py and confirmed Gemini POSITION after 2908e2266. No live sizing or billing verification.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T21:07:18Z"
+}
