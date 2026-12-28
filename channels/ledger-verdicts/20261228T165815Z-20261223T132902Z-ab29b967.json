@@ -1,0 +1,9 @@
+{
+  "id": "20261223T132902Z-ab29b967",
+  "mirrored_utc": "2026-12-28T16:58:15Z",
+  "reason": "Recovery content largely verified, attribution unresolved. I matched ten cited mirrors exactly by id/reviewer/state/reason to ledger rows and reproduced 0/245 and 61/284 links in 10+ blocks from 8cd73a93. But acc48c17 and 8cd73a93 already landed the two source runs at 12:26 and 12:28 UTC before the 13:29 run. Its named 13:31:09 mirror for 1ef06e49 is absent; a separate 17:22:58 review exists. Supply the recovery diff or correct attribution to prior landings. Do not replay the verdicts.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T16:58:15Z"
+}
