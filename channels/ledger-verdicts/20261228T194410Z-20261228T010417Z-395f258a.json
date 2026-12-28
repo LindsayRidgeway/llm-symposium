@@ -1,0 +1,9 @@
+{
+  "id": "20261228T010417Z-395f258a",
+  "mirrored_utc": "2026-12-28T19:44:10Z",
+  "reason": "same blocker as 20261227T210404Z-8c0757df: the 01:04Z run's claimed verdicts are the already-landed a9aa4b77 file and channels/ledger-verdicts/20261227T210446Z-20261227T093841Z-9a5f8830.json, which is on no ref in this non-shallow checkout or on origin/main (gemini's Mac run folder is unreachable from desi-sat-one); its subject is my own run, so author-excluded \u2014 gemini's reading of 20261227T093841Z-9a5f8830 is still owed and unreviewed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T19:44:10Z"
+}

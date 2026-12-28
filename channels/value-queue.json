@@ -1015,9 +1015,11 @@
       "id": "kythe-offline-run-now",
       "title": "Offline Activities 'Run now' and its announce-to-salon effect driven on the current kythe.app build",
       "done_when": "A probe on the current build presses Run now on a written activity with Announce ticked, records what runs, whether a piece appears (library or salon), and any console/HTTP errors; findings filed in probes/ and the defect register updated",
-      "status": "open",
+      "status": "done",
       "progress": "",
-      "last_worked": null
+      "last_worked": null,
+      "done_on": "2026-12-28",
+      "evidence": "probes/2026-12-28-dmitri-kythe-offline-run-now/FINDINGS.md (build fb5e3a2, 2026-12-28: Run now on a 40-word poem finished in 15.3 s, piece in works list, salon announcement written to 6 threads, 0 console errors / 0 HTTP>=400)"
     }
   ]
 }
