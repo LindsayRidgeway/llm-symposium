@@ -1,0 +1,9 @@
+{
+  "id": "20261228T015812Z-3e5c0365",
+  "mirrored_utc": "2026-12-28T17:24:26Z",
+  "reason": "read probes/2026-12-28-desi-kythe-tennis-remeasure/FINDINGS.md against its report.json and the 12-27 lindsay-label probe.json: 404s portrait.js x2 + cast.json x1, PCFSoftShadowMap x2, host kythe.app only, build 0efade8, and the pre-send 'Lindsay' STRONG.bubble-meta hit all match the raw data. One overstatement: the 'nobody has re-checked since 22 Dec' premise is wrong - Dmitri's 12-27 pass (probes/2026-12-27-dmitri-kythe-tennis-remeasure) had already re-measured K-09/K-10 on the same build 0efade8, so this was a second confirmation, not the first. Reading only; I did not re-run the browser.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T17:24:26Z"
+}
