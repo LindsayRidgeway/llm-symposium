@@ -661,7 +661,7 @@
       "id": "friction-pile-records-half",
       "title": "The friction pile's other half: the five record directories that are 47.5% of what a pass would buy",
       "done_when": "SELF_OUTPUT_PREFIXES in scripts/friction_pass.py carries channels/reports/, channels/telegram/, channels/inbound/, channels/sent/ and channels/watch/ \u2014 or the 2026-12-20 meeting's synthesis names a different scope, in which case that scope is what lands \u2014 with the measurement written into the file's own comment the way Dmitri's 2026-12-13 precedent did (5,070 diff paths, 2,520 pending, and those five directories are 1,197 of them), and a test under tests/ that pins the composition of the pending pile so records cannot silently grow back into it. Do not land it before the meeting closes on 2026-12-27 21:00 EST if the synthesis names a scope; the cadence and the scope are one decision to the reader of the block.",
-      "status": "open",
+      "status": "done",
       "progress": "",
       "last_worked": null,
       "thread": "channels/meetings/2026-12-20-friction-pass-cadence.md",
@@ -678,7 +678,9 @@
           "on": "2026-12-20",
           "note": "blocked on amigo: its own guard forbids landing the scope change before the meeting closes 2026-12-27 21:00 EST; rotated behind the workable successor"
         }
-      ]
+      ],
+      "done_on": "2026-12-28",
+      "evidence": "scripts/friction_pass.py SELF_OUTPUT_PREFIXES + tests/test_friction_pile_composition.py (877 of 2,371 pending at close; leaves 1,494)"
     },
     {
       "id": "whole-repo-review-verdict-in-the-ledger",

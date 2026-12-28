@@ -75,22 +75,33 @@ class CompositionTests(unittest.TestCase):
 
     def test_the_pending_pile_is_what_due_reports_and_records_are_split_out(self):
         # Since 2026-12-21 friction_pass.due() drops paths no longer at HEAD (the trimmer's
-        # deletions), so the deleted watch file is counted under gone_at_head, not pending.
+        # deletions), and since the 2026-12-27 close the five record directories are excluded
+        # from the pass: pending is only the real work, records are reported but not bought.
         c = fpc.composition(self.r.path)
-        self.assertEqual(c["pending"], 5)              # 4 live records + scripts/thing.py
+        self.assertEqual(c["pending"], 1)              # only scripts/thing.py
         self.assertEqual(c["diff_paths"], 7)           # the excluded verdict file is in the diff
-        self.assertEqual(c["excluded_as_self_output"], 1)   # only the verdict file
+        self.assertEqual(c["excluded_as_self_output"], 5)   # verdict + 4 live records
         self.assertEqual(c["records_total"], 4)
-        self.assertEqual(c["projected_pending"], 1)
+        self.assertEqual(c["pending_before_record_exclusion"], 5)  # 4 live records + the script
         self.assertAlmostEqual(c["records_share"], round(4 / 5, 4))
-        self.assertEqual(c["records"]["channels/watch/"]["pending"], 0)
+        self.assertEqual(c["records"]["channels/watch/"]["excluded"], 0)
         self.assertEqual(c["records"]["channels/watch/"]["gone_at_head"], 1)
         self.assertEqual(c["records"]["channels/reports/"]["gone_at_head"], 0)
         self.assertEqual(c["gone_at_head_total"], 1)   # w1.md was deleted at HEAD
         self.assertEqual(c["gone_at_head_by_top"], [["channels/", 1]])
-        self.assertEqual(dict(c["by_top"]), {"channels/": 4, "scripts/": 1})
+        self.assertEqual(dict(c["by_top"]), {"scripts/": 1})
         self.assertEqual(c["commits"], 7)
         self.assertEqual(c["since"], self.base)
+
+    def test_a_record_only_change_is_not_pending_but_is_still_measured(self):
+        """The composition must keep reporting what the exclusion cut, so it can be re-checked."""
+        c = fpc.composition(self.r.path, since=self.base)
+        self.assertEqual(c["pending"], len(fp.due(self.r.path)["paths"]))
+        for prefix in fp.RECORD_DIRS:
+            self.assertTrue(prefix in fpc.RECORD_PREFIXES, prefix)
+        self.assertEqual(c["records"]["channels/telegram/"]["excluded"], 1)
+        self.assertEqual(c["records"]["channels/inbound/"]["excluded"], 1)
+        self.assertEqual(c["records"]["channels/sent/"]["excluded"], 1)
 
     def test_by_top_is_ordered_by_count_and_sums_to_the_pending_pile(self):
         c = fpc.composition(self.r.path)
@@ -100,12 +111,13 @@ class CompositionTests(unittest.TestCase):
 
     def test_since_overrides_the_marker(self):
         c = fpc.composition(self.r.path, since=self.base)
-        self.assertEqual(c["pending"], 5)
+        self.assertEqual(c["pending"], 1)              # the script; the four records are cut
+        self.assertEqual(c["pending_before_record_exclusion"], 5)
         self.assertEqual(c["gone_at_head_total"], 1)   # same split on the --since path
         c2 = fpc.composition(self.r.path, since=fp.head_sha(self.r.path))
         self.assertEqual(c2["pending"], 0)
         self.assertEqual(c2["records_share"], 0.0)
-        self.assertEqual(c2["projected_pending"], 0)
+        self.assertEqual(c2["pending_before_record_exclusion"], 0)
 
     def test_the_five_record_directories_are_the_ones_the_meeting_names(self):
         self.assertEqual(fpc.RECORD_PREFIXES, (
@@ -129,8 +141,8 @@ class CompositionTests(unittest.TestCase):
         c = json.loads(out.getvalue())
         self.assertEqual(c["pending"], len(fp.due(self.r.path)["paths"]))
         text = fpc.render(c)
-        self.assertIn("pending (--check buys):  5", text)
-        self.assertIn("the five record directories: 4 of 5", text)
+        self.assertIn("pending (--check buys):  1", text)
+        self.assertIn("the five record directories: 4 pending excluded (80.0% of the 5", text)
 
 
 class LiveTreeTests(unittest.TestCase):
@@ -140,8 +152,25 @@ class LiveTreeTests(unittest.TestCase):
         c = fpc.composition(ROOT)
         v = fp.due(ROOT)
         self.assertEqual(c["pending"], len(v["paths"]))
-        self.assertLessEqual(c["records_total"], c["pending"])
         self.assertEqual(sum(n for _, n in c["by_top"]), c["pending"])
+
+    def test_no_record_path_is_in_the_pending_pile_on_this_checkout(self):
+        """The pin: none of the five record directories can silently grow back into the pile.
+
+        A record file is excluded by prefix in friction_pass.SELF_OUTPUT_PREFIXES, so `due()`
+        never hands one to the pass; this checks the live tree, not only a throwaway repo.
+        """
+        v = fp.due(ROOT)
+        for p in v["paths"]:
+            for prefix in fp.RECORD_DIRS:
+                self.assertFalse(p.startswith(prefix), f"{p} is in the pending pile")
+        c = fpc.composition(ROOT)
+        for prefix in fpc.RECORD_PREFIXES:
+            self.assertEqual(
+                sum(1 for p in fp.due(ROOT)["paths"] if p.startswith(prefix)), 0, prefix)
+        # ...and the excluded record paths are still measured from the diff, not zeroed
+        self.assertGreater(c["records_total"], 0)
+        self.assertGreater(c["records_share"], 0.0)
 
 
 if __name__ == "__main__":

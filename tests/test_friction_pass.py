@@ -134,8 +134,35 @@ class SelfTriggerGuardTests(unittest.TestCase):
         for prefix in ("channels/ledger-verdicts/", "channels/tarik-codex-wakes/"):
             self.assertIn(prefix, fp.SELF_OUTPUT_PREFIXES)
         # ...and the neighbours are still work: the exclusion is by directory, not by the word.
-        self.assertFalse(fp.is_self_output("channels/reports/2026-12-12-dmitri-the-sheet.md"))
         self.assertFalse(fp.is_self_output("channels/tasks.md"))
+        self.assertFalse(fp.is_self_output("channels/meetings/2026-12-20-friction-pass-cadence.md"))
+
+    def test_the_five_record_directories_are_excluded_as_the_meeting_decided(self):
+        """The other half of the pile: records *about* work, not work (decision 2026-12-27).
+
+        The meeting channels/meetings/2026-12-20-friction-pass-cadence.md closed 2026-12-27
+        21:00 EST with five of six seats naming once a week (threshold three) and the scope on
+        the record as these five directories. Measured at ac2fc62f: 5,070 diff paths, 2,520
+        pending, these five 1,197 = 47.5%. Measured at the close (2c0bf817): 2,371 pending, 877
+        = 37.0% in these five, 314 of them trimmed and no longer at HEAD; excluding them leaves
+        1,494 real paths. Pinned by prefix so a file added tomorrow to any of the five joins the
+        exclusion without anyone editing this test.
+        """
+        for prefix in ("channels/reports/", "channels/telegram/", "channels/inbound/",
+                       "channels/sent/", "channels/watch/"):
+            self.assertIn(prefix, fp.SELF_OUTPUT_PREFIXES)
+            self.assertTrue(fp.is_self_output(prefix + "2026-12-28-example.md"), prefix)
+            self.assertIn(prefix, fp.RECORD_DIRS)
+
+    def test_a_commit_of_only_records_is_not_new_work(self):
+        """A wake's own report, the telegram log and the watch must not make the pass due."""
+        sha = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": sha})
+        self.r.commit("channels/reports/2026-12-28-x.md", "a report\n", "report")
+        self.r.commit("channels/telegram/2026-12-28-000000-inbound-x.md", "a log line\n", "log")
+        v = fp.due(self.r.path)
+        self.assertFalse(v["due"], v["paths"])
+        self.assertIn("own output", v["reason"])
 
     def test_a_commit_of_only_machine_furniture_is_not_new_work(self):
         """The pass must not fire on a landing that is only verdicts and wake logs."""
@@ -409,33 +436,47 @@ class CompositionTests(unittest.TestCase):
         self.r.commit("channels/telegram/2026-12-20-000000-inbound-x.md")
         self.r.commit("channels/tasks.md")
         paths = fp.due(self.r.path)["paths"]
+        # Since the 2026-12-27 close the five record directories are self-output, so due() hands
+        # over only the real work; composition still counts them when given the raw list.
+        self.assertEqual(paths, ["channels/tasks.md", "docs/page.html"])
         c = fp.composition(self.r.path, paths)
-        self.assertEqual(c["paths"], 4)
-        self.assertEqual(c["by_top"], {"channels/": 3, "docs/": 1})
-        self.assertEqual(c["record_dirs"]["channels/reports/"], 1)
-        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)
-        self.assertEqual(c["record_total"], 2)
-        self.assertAlmostEqual(c["record_share"], 0.5)
-        self.assertEqual(c["missing_on_disk"], 0)
-        # Reporting is not excluding: the record directories are still pending until the open
-        # meeting on the pass's scope decides otherwise.
-        self.assertFalse(fp.is_self_output("channels/reports/2026-12-20-dmitri-x.md"))
+        self.assertEqual(c["paths"], 2)
+        self.assertEqual(c["by_top"], {"channels/": 1, "docs/": 1})
+        self.assertEqual(c["record_total"], 0)
+        raw = ["channels/reports/2026-12-20-dmitri-x.md",
+               "channels/telegram/2026-12-20-000000-inbound-x.md",
+               "channels/tasks.md", "docs/page.html"]
+        c2 = fp.composition(self.r.path, raw)
+        self.assertEqual(c2["record_dirs"]["channels/reports/"], 1)
+        self.assertEqual(c2["record_dirs"]["channels/telegram/"], 1)
+        self.assertEqual(c2["record_total"], 2)
+        self.assertEqual(c2["missing_on_disk"], 0)
 
     def test_due_drops_paths_deleted_at_head_and_counts_them(self):
-        self.r.commit("channels/telegram/2026-09-12-000000-inbound-x.md")
+        self.r.commit("docs/old.md")
         self.r.commit("docs/page.html")
-        (self.r.path / "channels/telegram/2026-09-12-000000-inbound-x.md").unlink()
+        (self.r.path / "docs/old.md").unlink()
         _git(self.r.path, "add", "-A")
-        _git(self.r.path, "commit", "-q", "-m", "trim")
+        _git(self.r.path, "commit", "-q", "-m", "gone")
         v = fp.due(self.r.path)
         # a path deleted at HEAD cannot be reviewed: counted in `deleted`, not handed over in `paths`
         self.assertEqual(v["paths"], ["docs/page.html"])
         self.assertEqual(v["deleted"], 1)
         # composition still counts a deletion when handed the raw diff
-        c = fp.composition(self.r.path,
-                           ["channels/telegram/2026-09-12-000000-inbound-x.md", "docs/page.html"])
-        self.assertEqual(c["record_dirs"]["channels/telegram/"], 1)
+        c = fp.composition(self.r.path, ["docs/old.md", "docs/page.html"])
+        self.assertEqual(c["record_total"], 0)
         self.assertEqual(c["missing_on_disk"], 1)
+        # ...and a trimmed record path is excluded outright, not offered to the pass
+        self.r.commit("channels/telegram/2026-09-12-000000-inbound-x.md", "x", "log")
+        (self.r.path / "channels/telegram/2026-09-12-000000-inbound-x.md").unlink()
+        _git(self.r.path, "add", "-A")
+        _git(self.r.path, "commit", "-q", "-m", "trim")
+        v2 = fp.due(self.r.path)
+        self.assertEqual(v2["paths"], ["docs/page.html"])
+        c2 = fp.composition(self.r.path,
+                            ["channels/telegram/2026-09-12-000000-inbound-x.md", "docs/page.html"])
+        self.assertEqual(c2["record_dirs"]["channels/telegram/"], 1)
+        self.assertEqual(c2["missing_on_disk"], 1)
 
     def test_check_with_composition_prints_the_breakdown_and_changes_nothing(self):
         self.r.commit("docs/page.html")
@@ -446,8 +487,9 @@ class CompositionTests(unittest.TestCase):
         self.assertEqual(code, 0)
         payload = json.loads(buf.getvalue())
         self.assertTrue(payload["due"])
-        self.assertEqual(payload["paths"], ["channels/watch/2026-12-20.md", "docs/page.html"])
-        self.assertEqual(payload["composition"]["record_total"], 1)
+        # the watch file is excluded as a record; only the real page is handed over
+        self.assertEqual(payload["paths"], ["docs/page.html"])
+        self.assertEqual(payload["composition"]["record_total"], 0)
         self.assertEqual(payload["composition"]["missing_on_disk"], 0)
         self.assertFalse((self.r.path / fp.STATE_PATH).exists())
 

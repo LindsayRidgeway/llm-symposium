@@ -23,9 +23,10 @@ opened up. It changes nothing.
 
 The five `RECORD_PREFIXES` are the directories the meeting's brief names as records *about* work
 rather than work: reports a wake wrote about what it did, the telegram log (on a 14-day retention
-trimmer, `channels/retention.py`), inbound and sent mail, and the daily watch. Whether they are
-excluded from the pass is the meeting's decision, not this script's — this script only measures
-what each part of the pile is worth.
+trimmer, `channels/retention.py`), inbound and sent mail, and the daily watch. The meeting that
+named them closed on 2026-12-27 21:00 EST, and since 2026-12-28 they are excluded from the pass
+(`friction_pass.SELF_OUTPUT_PREFIXES`). This script still measures them from the raw diff, so what
+the exclusion cut is a number a reader can check, not one quoted from the meeting file.
 """
 from __future__ import annotations
 
@@ -96,24 +97,27 @@ def composition(repo: Path, since: str | None = None) -> dict:
         diff = fp.changed_paths(repo, since) if since else fp.all_paths(repo)
     # Since 2026-12-21 `friction_pass.due()` drops paths that are no longer at HEAD (the telegram
     # trimmer's deletions; 314 at 0fe62db8), because a path that does not exist cannot be reviewed.
-    # This script splits the same way: `pending` is what a pass would buy, `gone_at_head` is the
-    # rest of the changed pile, and `excluded_as_self_output` is only the pass's own output.
-    changed = [p for p in diff if not fp.is_self_output(p)]
-    excluded = len(diff) - len(changed)
-    pending = [p for p in changed if p in tracked]
-    gone = [p for p in changed if p not in tracked]
-    gone_set = set(gone)
+    # Since 2026-12-28 the five record directories are excluded in `friction_pass.py` itself, on
+    # the close of the meeting that named them as the scope, so `due()` no longer hands them over.
+    # This script still counts them, from the raw diff, so what the exclusion cut can be
+    # re-measured with one command instead of quoted from the meeting file.
+    def _is_record(p: str) -> bool:
+        return any(p.startswith(prefix) for prefix in RECORD_PREFIXES)
+
+    pending = [p for p in diff if not fp.is_self_output(p) and p in tracked]
+    gone = [p for p in diff if p not in tracked and not (fp.is_self_output(p) and not _is_record(p))]
+    excluded = len(diff) - len(pending) - len(gone)
 
     records = {}
     for prefix in RECORD_PREFIXES:
-        hit = [p for p in pending if p.startswith(prefix)]
+        hit = [p for p in diff if p.startswith(prefix)]
         records[prefix] = {
-            "pending": len(hit),
-            "gone_at_head": sum(1 for p in gone if p.startswith(prefix)),
+            "excluded": sum(1 for p in hit if p in tracked),
+            "gone_at_head": sum(1 for p in hit if p not in tracked),
         }
-    records_total = sum(v["pending"] for v in records.values())
+    records_total = sum(v["excluded"] for v in records.values())
     n = len(pending)
-    projected = n - records_total
+    before = n + records_total          # the pile as it stood before the record exclusion
 
     days = 0.0
     commits = 0
@@ -138,11 +142,10 @@ def composition(repo: Path, since: str | None = None) -> dict:
         "by_top": _count_by_top(pending),
         "records": records,
         "records_total": records_total,
-        "records_share": round(records_total / n, 4) if n else 0.0,
-        "projected_pending": projected,
-        "projected_share": round(projected / n, 4) if n else 0.0,
+        "records_share": round(records_total / before, 4) if before else 0.0,
+        "pending_before_record_exclusion": before,
         "per_day": round(n / days, 1) if days else 0.0,
-        "projected_per_day": round(projected / days, 1) if days else 0.0,
+        "before_per_day": round(before / days, 1) if days else 0.0,
         "gone_at_head_total": len(gone),
         "gone_at_head_by_top": _count_by_top(gone),
     }
@@ -162,15 +165,13 @@ def render(c: dict) -> str:
     if c["by_top"]:
         lines.append("  by top-level directory:  "
                      + ", ".join(f"{t} {n}" for t, n in c["by_top"]))
-    lines.append(f"  the five record directories: {c['records_total']} of {c['pending']} "
-                 f"({c['records_share'] * 100:.1f}%)")
+    lines.append(f"  the five record directories: {c['records_total']} pending excluded "
+                 f"({c['records_share'] * 100:.1f}% of the {c['pending_before_record_exclusion']} "
+                 f"before that exclusion)")
     for prefix in RECORD_PREFIXES:
         r = c["records"][prefix]
         extra = f", {r['gone_at_head']} no longer at HEAD" if r["gone_at_head"] else ""
-        lines.append(f"    {prefix:<26} {r['pending']}{extra}")
-    lines.append(f"  if those five were excluded: {c['projected_pending']} pending "
-                 f"({c['projected_share'] * 100:.1f}% of the pile)"
-                 + (f", {c['projected_per_day']}/day" if c["days"] else ""))
+        lines.append(f"    {prefix:<26} {r['excluded']}{extra}")
     if c["gone_at_head_total"]:
         lines.append(f"  changed paths no longer at HEAD (deleted or trimmed since their change): "
                      f"{c['gone_at_head_total']} — "

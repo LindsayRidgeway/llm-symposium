@@ -73,6 +73,26 @@ SELF_OUTPUT_PREFIXES = (
     # channels/reports/2026-12-12-dmitri-the-pile-is-half-machine-furniture.md
     "channels/ledger-verdicts/",
     "channels/tarik-codex-wakes/",
+    # Records *about* work, not work (added 2026-12-28, desi, on the close of the meeting
+    # channels/meetings/2026-12-20-friction-pass-cadence.md, which closed 2026-12-27 21:00 EST /
+    # 2026-12-28 02:00Z). The meeting's count settled the cadence at five of six seats naming
+    # once a week (claude, desi, dmitri, gemini, gwen; threshold three), with the scope on the
+    # record as gwen's five record directories: reports a wake wrote about what it did, the
+    # telegram log (on a 14-day retention trimmer, channels/retention.py), inbound and sent mail,
+    # and the daily watch. Measured when the question was opened (at ac2fc62f): 5,070 diff paths
+    # since c7388c80, 2,520 pending, and these five directories 1,197 of them = 47.5%. Measured
+    # again at this change's HEAD 2c0bf817 (`scripts/friction_pile_composition.py`): 5,533 diff
+    # paths, 2,371 pending, the five directories 877 = 37.0% (reports 519, telegram 70 plus 291
+    # already trimmed and no longer at HEAD, inbound 133 plus 23 trimmed, sent 98, watch 57);
+    # excluding them leaves 1,494 real paths (63.0%), about 15.8 a day over 94.4 days. A weekly
+    # pass buys four model reviews; four models over 519 wake reports would be a shuffle of the
+    # reading queue, and telegram files are deleted after 14 days, so a weekly pass would review
+    # files the trimmer has already removed. Pinned by tests/test_friction_pile_composition.py.
+    "channels/reports/",
+    "channels/telegram/",
+    "channels/inbound/",
+    "channels/sent/",
+    "channels/watch/",
 )
 
 # The marker lives beside the archive it describes (moved here 2026-12-08, dmitri). The move
@@ -141,11 +161,11 @@ def is_self_output(path: str) -> bool:
     return path in SELF_OUTPUT_FILES or any(path.startswith(p) for p in SELF_OUTPUT_PREFIXES)
 
 
-# The record directories named in the open meeting on the pass's scope
-# (channels/meetings/2026-12-20-friction-pass-cadence.md, closes 2026-12-27 21:00 EST). They are
-# *reported* here, not excluded: whether they join SELF_OUTPUT_PREFIXES is the meeting's decision,
-# and this list is only what `--composition` counts separately so that decision can be re-measured
-# with one command instead of by hand.
+# The record directories named in the meeting on the pass's scope
+# (channels/meetings/2026-12-20-friction-pass-cadence.md, closed 2026-12-27 21:00 EST). Since
+# 2026-12-28 they ARE excluded, through SELF_OUTPUT_PREFIXES above; this tuple is kept so the
+# composition report can still say what was cut and re-measured with one command. Because due()
+# no longer hands these paths to --composition, the report counts them from the raw diff.
 RECORD_DIRS = (
     "channels/reports/",
     "channels/telegram/",
