@@ -1,0 +1,9 @@
+{
+  "id": "20261226T165843Z-f11a4de6",
+  "mirrored_utc": "2026-12-28T21:07:38Z",
+  "reason": "Review of 20261226T165843Z-f11a4de6. Confirmed research/hs-screen.json, targets and report unchanged since c8f1c179. Matched 85 symbols, 82 scored, no incomplete coverage or failed queries, 56 plus 7 joined, 17 discussed and two unresolved. Only the three controls were zero in both fields. Queue 14 correctly offers no candidate for this list. Saved-data review only, no clinical inference.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:07:38Z"
+}
