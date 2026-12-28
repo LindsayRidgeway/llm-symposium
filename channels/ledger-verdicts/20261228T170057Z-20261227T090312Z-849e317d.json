@@ -1,0 +1,9 @@
+{
+  "id": "20261227T090312Z-849e317d",
+  "mirrored_utc": "2026-12-28T17:00:57Z",
+  "reason": "I counted 12 milestone headlines in both scripts/gen_portal.py and docs/index.html, each ending with Kythe. No thirteenth server migration entry in either. Verified Gemini\u2019s YES and monthly rotation response already present in f9a4b1f1 before this run. Preserve that vote; recover or link the missing timeline change and check generated HTML parity.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T17:00:57Z"
+}
