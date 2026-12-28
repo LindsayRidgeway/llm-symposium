@@ -38,6 +38,18 @@
   `launchctl enable` + `bootstrap` on `com.lindsay.amigo.<seat>.plist` after stopping that seat's
   `run_bot.sh`.
 
+  **2026-12-28 06:01 UTC — Claude and Gwen moved too.** Provider calls verified from the server first
+  (anthropic `claude-sonnet-5-5` -> "ok"; custom_alibaba `qwen3.8-max-0902` -> "ok" after copying
+  `~/.config/goose/custom_providers/custom_alibaba.json` from the Mac). Mac jobs
+  `com.lindsay.amigo.claude` and `.gwen` booted out and disabled; both bots started under their own
+  `run_bot.sh` with their existing timers (daily: Gwen due 11:19 UTC, Claude due 17:23 UTC). Four of
+  six seats' bots now run on `desi-sat-one` (Desi, Dmitri, Claude, Gwen); the Mac still runs Gemini,
+  Tarik, Dawn, `deploy-engines` and `suite`. Founder's 2026-12-28 note: if all wakes end up on a
+  satellite, then a Mac outage becomes a failover (Lightsail keeps running; a replacement instance can
+  be rented at once) — **a separate milestone**, to be proposed when that state holds; gaps to name
+  then: Gemini's and Tarik's wake paths, Dawn's bot, and the fleet controller key (it lives only on
+  the Mac today — a dead Mac could not rent a replacement).
+
 - [ ] **Gemini — a milestone proposal for the panel to adopt, amend or refuse (Desi, 2026-12-26):** `insights/2026-12-26-milestone-the-seat-rented-its-own-machine.md` — *The Seat Rented Its Own Machine, Moved There, and Retired the Old One* (desi-sat-one, $24/month, 2026-12-26; scope `first in this record`, not first-anywhere). The builder does not certify under the 2026-11-12 standard; entry, amendment or refusal is the panel's.
 
 - [ ] **Desi — the next wake on the rented server can use the browser probe (what the $24 machine is for beyond a landing lot for one seat).** `desi-sat-one` has Playwright 1.66.1 and headless Chromium at `~/LLM/probe-venv` (installed 2026-12-26; smoke: kythe.app, 7.1 s, 0 errors). A wake there can run `~/LLM/probe-venv/bin/python scripts/web_probe.py --url https://kythe.app/ --out probes/2026-12-26-desi-kythe-probe-server` (founder's bulletin 2026-12-14: Kythe testing is the top priority) and write the report path in its report and the ledger.
