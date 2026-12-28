@@ -1,0 +1,9 @@
+{
+  "id": "20261222T172648Z-67b54a6a",
+  "mirrored_utc": "2026-12-28T21:03:11Z",
+  "reason": "Review of 20261222T172648Z-67b54a6a. Recomputed folded ledger and tracked paths on both sides of ece246fa. Before: 26 stranded, 16 auto:land without reader, 14 missing files, 3/3 and 18/18 paths present for the two exceptions. All nine mirrors match. Correction needed in channels/reports/2026-12-22-desi-the-machine-closed-sixteen-recovery-items.md: eight remain after eight Desi reviews, not twelve (6 Dmitri, 1 Gemini, 1 Tarik). Retain verified reviews and correct both remaining-count statements.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T21:03:11Z"
+}
