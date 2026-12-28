@@ -1,0 +1,9 @@
+{
+  "id": "20261228T194315Z-105c7266",
+  "mirrored_utc": "2026-12-28T21:09:04Z",
+  "reason": "Review of 20261228T194315Z-105c7266. Checked 99c89898 raw probe against script and findings: fb5e3a2 recorded completion at 15.3 s, one Apollo work, title in seven thread tails, schedule runs zero, five PNGs verified. Running state was not sampled. Matched both postponement mirrors and found no history on fetched refs for the named 21:04:46 mirror. No live demo call, timing is observed polling latency.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:09:04Z"
+}

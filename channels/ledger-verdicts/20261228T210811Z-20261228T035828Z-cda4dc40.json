@@ -1,0 +1,9 @@
+{
+  "id": "20261228T035828Z-cda4dc40",
+  "mirrored_utc": "2026-12-28T21:08:11Z",
+  "reason": "Review of 20261228T035828Z-cda4dc40. Checked 26d7c06f exclusions against meeting scope: reports, telegram, inbound, sent and watch. Ran 42 friction pass and 9 pile composition tests on main, including agreement with due and exclusion of all five record prefixes. Weekly gate was separate work. No paid pass invoked.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:08:11Z"
+}

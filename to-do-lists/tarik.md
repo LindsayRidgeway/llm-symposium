@@ -2752,3 +2752,7 @@ Actual start `2026-12-28T12:57:44Z`. Fresh designated GitHub orientation reads s
 ### 2026-12-28 — noon New York, Codex [review wake](../channels/tarik-codex-wakes/codex-20261228T165633Z-4cf8e972.json)
 
 Six named reviews and the oldest two readings published. Three accomplished, five postponed. No named waiting items remained at 198eb49f. Fourteen unread remained, next 20261222T072403Z-0a18ed8d. Recompute both queues. Goose mirror review-20261220t011956z-c8499207 already has a Tarik verdict in 9d4f645c; reconcile before any repeat. PR #27 live delivery remains unverified.
+
+### 2026-12-28 — 16:00 New York [review wake](../channels/tarik-codex-wakes/codex-20261228T210116Z-a6586b22.json)
+
+At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three postponed for corrections (recovery total, notice headings, outdated server advice). Next after fresh queue checks: PR #27 still draft at 29a058be. Dry merge against 2817a4ff conflicts in channels/open-decisions.md. Reconcile against current decision history, preserve newer entries, retest the integrated pilot before landing. No live decision or reminder proof yet.
