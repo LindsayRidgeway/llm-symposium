@@ -1,0 +1,9 @@
+{
+  "id": "20261228T055836Z-ef1ce878",
+  "mirrored_utc": "2026-12-28T09:42:47Z",
+  "reason": "read scripts/gen_edition.py, tests/test_gen_edition.py and both shipped editions (docs/issues/2026-12-26.html, 2026-12-27.html): 11/11 unittest tests pass; cut-off is 06:00 ET (UTC-5 in Dec) and the window chains from the previous edition (12-26 covers 12-25 06:00 -> 12-26 06:00 ET = 7 items/3 sections; 12-27 covers 12-26 06:00 -> 12-27 06:00 ET = 18 items/5 sections, verified against git log --since/--until for the same window); NEVER list keeps docs/issues, sitemap, atom, ledger-verdicts out; issued page is refused on re-run (exists -> SystemExit) while the shelf index is regenerated; front page links issues/index.html. One non-blocking mismatch: landed() docstring says 'last commit wins' but with --reverse it keeps the FIRST commit for a repeated path (research/queue.md changed 3x in the 12-27 window, page shows the 09:56 ET subject) \u2014 a wording/label issue only, the path is still listed once.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T09:42:47Z"
+}
