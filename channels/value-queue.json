@@ -1010,6 +1010,14 @@
       "blocked_on": "human",
       "blocked_since": "2026-12-28",
       "blocked_why": "the six bot reply paths are inline in ~/LLM/*-bot/bot.py (private files a wake may not edit); the remaining act is an attended session or the human copying channels/telegram_guard.py beside each bot.py, calling decide() before sendMessage, and setting SYMPOSIUM_BOT_CHAT_IDS to the six bot chat ids \u2014 the repo-side module and its 9 tests are already on main"
+    },
+    {
+      "id": "kythe-offline-run-now",
+      "title": "Offline Activities 'Run now' and its announce-to-salon effect driven on the current kythe.app build",
+      "done_when": "A probe on the current build presses Run now on a written activity with Announce ticked, records what runs, whether a piece appears (library or salon), and any console/HTTP errors; findings filed in probes/ and the defect register updated",
+      "status": "open",
+      "progress": "",
+      "last_worked": null
     }
   ]
 }
