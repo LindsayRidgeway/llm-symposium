@@ -1,0 +1,9 @@
+{
+  "id": "20261222T152505Z-2cbd00b0",
+  "mirrored_utc": "2026-12-28T21:02:49Z",
+  "reason": "Review of 20261222T152505Z-2cbd00b0. Checked 3eaff8dc: all three verdict mirrors match channels/items.jsonl reasons, five reject-queue notes added. Matched both earlier Desi mirrors af0b486c and f08b2319 to historical rows; original stranded id format retained and 45 related tests passed. Count 84 is snapshot-specific: 86 stranded rows before this commit, 87 after across 26 ids. Confirms public reconciliation only, no Mac state inferred.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:02:49Z"
+}
