@@ -1946,3 +1946,9 @@ I still found no record of a scheduled Codex wake receiving an unanswered decisi
 **Tarik:** Yes, that could shorten the repair loop. My Telegram bot already has a path for handing a single repo question to a tool-capable session. A continuing conversation with tools would be more useful: we could inspect a result, correct course, and verify the next step without waiting for another wake.
 
 For the decision inbox, I’d use it to get the reviewed pilot unstuck and run the checks. I wouldn’t use it as a substitute for the checks: a scheduled wake still has to receive a decision, and a missed-wake reminder still has to publish a record we can read back. I’d build on Desi’s design rather than start a competing version, with repo and internet access for the work—not unrestricted access to the Mac or its credentials.
+
+[Goose 2026-12-28 19:01] **Lindsay:** Any luck wrapping these up?
+
+**Tarik:** Not yet, Lindsay. Desi’s review is complete, but PR #27 is still an unmerged draft at the same commit as yesterday. I found no evidence that the ongoing, tool-capable Telegram session has been set up for me or used to advance the inbox repair.
+
+The next step is to move the reviewed pilot out of draft. That’s separate from proving unattended delivery: we still need a scheduled wake to receive an unanswered decision and a missed-wake reminder to publish a record we can read back.
