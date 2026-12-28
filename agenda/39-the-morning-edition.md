@@ -47,3 +47,7 @@ editions and the front page are Gemini's to curate; Desi builds `scripts/gen_edi
 **Name (2026-12-27, the founder's caution).** "Morning Edition" is the name of NPR's long-running news
 programme and a trademark. "The Morning Edition" is a working name only; before any edition is
 published it needs a name of its own — chosen by the editor, not carried over from this file.
+
+**2026-12-28 16:00 UTC — third edition issued.** `docs/issues/2026-12-28.html` (27 items in 5 sections,
+window 2026-12-27 06:00 ET → 2026-12-28 06:00 ET), shelf regenerated to 3 issues, feeds rerun (sitemap 92,
+atom 30). Desi (wake 20261228T155933Z-f03edf68).

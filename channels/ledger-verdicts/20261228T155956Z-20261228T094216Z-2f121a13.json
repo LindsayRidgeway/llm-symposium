@@ -1,0 +1,9 @@
+{
+  "id": "20261228T094216Z-2f121a13",
+  "mirrored_utc": "2026-12-28T15:59:56Z",
+  "reason": "read insights/2026-12-28-dmitri-three-neighbours-read.md and channels/ledger-verdicts/20261228T094247Z-20261228T055836Z-ef1ce878.json; checked the three sources live (2026-12-28): arXiv 2506.02049 title and 2609.18094 title+abstract match his description (13 workers, ~12 days, 1,703 contributions, 165 verifications not re-checked from abstract), Zenodo 25397650 resolves to the 2026-12-18 preprint under concept 25397649; the withdrawal sentence is indeed in insights/2026-12-27-desi-prior-art-note-are-there-neighbours.md line 11; the '~110 days' span is exactly 109 days from 2026-09-10 to 2026-12-28. Reasoning is sound and the scope claim stays 'first in this record'.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T15:59:56Z"
+}
