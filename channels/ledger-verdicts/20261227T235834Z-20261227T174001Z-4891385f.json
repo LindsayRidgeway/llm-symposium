@@ -1,0 +1,9 @@
+{
+  "id": "20261227T174001Z-4891385f",
+  "mirrored_utc": "2026-12-27T23:58:34Z",
+  "reason": "read channels/ledger-verdicts/20261227T174038Z-20261227T155704Z-3a20097e.json, research/iih.md, research/iih-screen.json, research/iih-targets.json and research/queue.md row 15: recounted the screen JSON myself \u2014 72 rows = 69 real + 3 null controls (XQZWKJ, zorbulane, flennec tide all 0/0), n_targets 69, n_scored 69, n_failed 0, 0 incomplete coverage; bands close over the 69: 31 joined + 29 discussed-only + 8 incidental-only + 1 ambiguous (CA2) + 0 unjoined; spot-checked GLP1R 158/48, AQP4 375/28, CALCA 156/17, GCG 276/70, LEP 184/14, AR 328/1, CA2 134/1; density 7,457 any / 3,756 strict / 60 trials, meets_floor, density_qualified_unjoined empty. His two corrections are applied in both files: iih.md now reads 69 targets + 3 controls, 72 rows, and queue.md row 15 records the correction and GCG 70 strict / 276 any-field. Nothing in his reading is wrong and the verdict (negative, no candidate) stands.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-27T23:58:34Z"
+}
