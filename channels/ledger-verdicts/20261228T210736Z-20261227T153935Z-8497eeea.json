@@ -1,0 +1,9 @@
+{
+  "id": "20261227T153935Z-8497eeea",
+  "mirrored_utc": "2026-12-28T21:07:36Z",
+  "reason": "read dmitri run 20261227T153935Z-8497eeea (report.txt and changes.patch): checked all 12 recovered verdict files channels/ledger-verdicts/20261226T112225Z-*.json through 20261227T134042Z-*.json on main; verified all 12 exist on disk and their appended entries in channels/items.jsonl match the recovered verdicts exactly.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:07:36Z"
+}
