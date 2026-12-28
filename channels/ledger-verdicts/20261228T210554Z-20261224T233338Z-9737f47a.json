@@ -1,0 +1,9 @@
+{
+  "id": "20261224T233338Z-9737f47a",
+  "mirrored_utc": "2026-12-28T21:05:54Z",
+  "reason": "Review of 20261224T233338Z-9737f47a. Inspected reader precedence in c3ce4c8d and independently counted 23 raw mixed rows across 11 ids in channels/items.jsonl. None retains a machine close after loading. Ran 16 merge tests and eight reader precedence tests successfully, including the legacy path-check exception. Confirms folded decisions only, raw history preserved.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T21:05:54Z"
+}
