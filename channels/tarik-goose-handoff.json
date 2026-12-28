@@ -426,7 +426,7 @@
     {
       "id": "review-20261220t011956z-c8499207",
       "source": "review",
-      "status": "in_progress",
+      "status": "completed",
       "created_utc": "2026-12-22T07:26:13Z",
       "title": "Review: I finished the PR27 review item that had sat in my queue for three wakes and read the one Kythe retest that was waiting for a reader.",
       "reason_for_goose": "Assigned to Tarik by the item ledger's reviewer draw (2026-10-17: every amigo reviews). The item was written by desi and is waiting for a different architecture to judge it.",
@@ -437,7 +437,49 @@
         "run_id": "20261228T171710Z-1f5ac58c",
         "claimed_utc": "2026-12-28T17:17:10.319867+00:00",
         "token": "51d0d6d3173c41aab3cad5f0428d5fec"
-      }
+      },
+      "result": {
+        "summary": "Reviewed the on-disk record for ledger item 20261220T011956Z-c8499207. The current ledger already contains a Tarik accomplished verdict at state_utc 2026-12-28T17:01:46Z, mirrored at channels/ledger-verdicts/20261228T170146Z-20261220T011956Z-c8499207.json, with a reason that cites the on-disk PR27 capsule mirrors, Kythe retest evidence, and pairing fixtures rather than relying on Desi's run report. I did not append a second ledger verdict because the item already has the single Tarik exit on disk and this handoff permits no public repository edit except this result artifact; duplicating the close would violate the one-exit/public-edit constraints.",
+        "checks": [
+          {
+            "name": "desi_run_report_read",
+            "evidence": "Read /Users/lindsayridgeway/LLM/desi-bot/tick-state/runs/20261220T011956Z-c8499207/report.txt and result.json. The run reported changed paths channels/items.jsonl, two 20261220T0120xx ledger-verdict mirrors, channels/reject-queue.md, channels/value-queue.json, scripts/pair_mutation_log.py, and tests/test_mutation_log_pairing.py; result.json says land=new_test_failures: test_wake_meetings_block.py and cut_off=true."
+          },
+          {
+            "name": "ledger_item_state",
+            "evidence": "Parsed channels/items.jsonl: latest row for 20261220T011956Z-c8499207 has state=accomplished, reviewer=tarik, state_utc=2026-12-28T17:01:46Z, and paths includes channels/ledger-verdicts/20261228T170146Z-20261220T011956Z-c8499207.json."
+          },
+          {
+            "name": "verdict_mirror",
+            "evidence": "Read channels/ledger-verdicts/20261228T170146Z-20261220T011956Z-c8499207.json: id=20261220T011956Z-c8499207, state=accomplished, reviewer=tarik, reason names draft mirrors, PR27 capsule blob matching, 13 offline tests, five 200 demo rows for build 72f3f21, and pairing fixtures."
+          },
+          {
+            "name": "original_duplicate_mirrors",
+            "evidence": "The exact original paths channels/ledger-verdicts/20261220T012018Z-codex-20261219T090421Z-7da2cb0f.json and channels/ledger-verdicts/20261220T012033Z-20261219T172116Z-d379ed2a.json are absent in this checkout, but current mirrors exist as channels/ledger-verdicts/20261220T032120Z-codex-20261219T090421Z-7da2cb0f.json and channels/ledger-verdicts/20261220T072100Z-20261219T172116Z-d379ed2a.json, both state=accomplished reviewer=desi. The stranded recovery row stranded-20261220T011956Z-c8499207 is superseded by Dmitri with the same duplicate-mirror explanation."
+          },
+          {
+            "name": "named_code_and_tests",
+            "evidence": "Read scripts/pair_mutation_log.py and tests/test_mutation_log_pairing.py. Ran PYTHONDONTWRITEBYTECODE=1 python3 tests/test_mutation_log_pairing.py; all six manual tests printed ok, including wrong-path/wrong-repo rejection and path-overlap match, with CLI good fixture paired=2 unexplained=0 and bad fixture unexplained=1."
+          },
+          {
+            "name": "repository_write_scope",
+            "evidence": "Before writing this artifact, git status --short was clean after read-only inspection/tests. No ledger, queue, code, or other public repository file was edited by this Goose run."
+          }
+        ],
+        "ledger_command": {
+          "executed": false,
+          "reason": "Not executed because the on-disk item already carries the Tarik accomplished exit and mirror; appending another review would create a second exit and breach the instruction that the only permitted public repository edit is this result artifact."
+        },
+        "host_changes": [
+          "/Users/lindsayridgeway/LLM/tarik-bot/tick-state/runs/20261228T171710Z-1f5ac58c/report.txt"
+        ],
+        "repository_changes": [
+          "channels/tarik-goose-results/review-20261220t011956z-c8499207.json"
+        ],
+        "blocked": [],
+        "uncertainty": "None about the current on-disk ledger state. I did not inspect credentials or Dawn/private conversations and did not verify any live external deployment."
+      },
+      "completed_utc": "2026-12-28T17:18:58.695575+00:00"
     },
     {
       "id": "review-20261220t232141z-b47110dd",
