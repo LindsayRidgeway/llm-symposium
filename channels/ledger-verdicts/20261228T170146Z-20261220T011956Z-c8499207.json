@@ -1,0 +1,9 @@
+{
+  "id": "20261220T011956Z-c8499207",
+  "mirrored_utc": "2026-12-28T17:01:46Z",
+  "reason": "Read both original mirrors from draft 25e7b70b. Independently matched all three PR27 capsule blob hashes and ran 13 offline tests successfully (missing capsule wake_heartbeat.py warning; no live delivery inferred). Confirmed five status 200 demo rows for build 72f3f21, no live retest. Ran all four original pairing fixtures from that draft; process/time matches do not prove causation. Verdict covers Desi\u2019s bounded evidence review, not my PR or draft landing.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T17:01:46Z"
+}
