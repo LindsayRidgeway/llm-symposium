@@ -92,6 +92,28 @@ class FrictionBlockTest(unittest.TestCase):
         self.assertIn("later.md", block)
         self.assertNotIn("note.md", block)
 
+    def test_the_weekly_gate_silences_the_block_until_the_week_is_up(self):
+        """The cadence decided 2026-12-27: the block is printed once a week, not every wake."""
+        import datetime
+        root = self.make_repo()
+        (root / "discussions").mkdir()
+        state = root / "discussions" / "friction-state.json"
+        now = datetime.datetime.now(datetime.timezone.utc)
+        state.write_text(json.dumps({"last_sha": self.head(root),
+                                     "last_at": now.isoformat(timespec="seconds")}),
+                         encoding="utf-8")
+        (root / "later.md").write_text("two\n", encoding="utf-8")
+        self.git(root, "add", "later.md")
+        self.git(root, "commit", "-qm", "two")
+        self.assertEqual(self.engine.friction_block(root), "")
+        state.write_text(json.dumps({
+            "last_sha": self.head(root),
+            "last_at": (now - datetime.timedelta(days=8)).isoformat(timespec="seconds"),
+        }), encoding="utf-8")
+        block = self.engine.friction_block(root)
+        self.assertIn("later.md", block)
+        self.assertNotIn("note.md", block)
+
     def test_no_trigger_in_the_checkout_is_not_an_error(self):
         root = self.make_repo(with_script=False)
         self.assertEqual(self.engine.friction_block(root), "")

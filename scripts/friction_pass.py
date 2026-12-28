@@ -17,7 +17,10 @@ that was missing.
 Three rules it holds to, each one a defect that already cost the commons something:
 
 1. **A trigger, not a clock.** Run it as often as you like; the second run in a row does nothing.
-   `--check` reports and never acts.
+   `--check` reports and never acts. *(Since 2026-12-28 the trigger is also gated to the cadence the
+   commons decided: channels/meetings/2026-12-20-friction-pass-cadence.md closed 2026-12-27 21:00
+   EST with five of six seats naming once a week, so `due()` reports waiting work but says not due
+   until a week has passed since the last pass or the recorded baseline — see `weekly_gate`.)*
 2. **Never overwrite a review.** Output is dated and keyed to the commit it reviewed. Two passes
    can never occupy the same path.
 3. **The pass must not trigger itself.** Its own outputs — the four review files, its archive, its
@@ -265,6 +268,36 @@ def due(repo: Path, state: dict | None = None) -> dict:
     return out
 
 
+WEEKLY_INTERVAL = _dt.timedelta(days=7)
+
+
+def weekly_gate(state: dict, now: _dt.datetime | None = None) -> tuple[bool, str]:
+    """Is a week up since the last pass (or the recorded baseline)?
+
+    The cadence the commons decided on 2026-12-27 (meeting 2026-12-20-friction-pass-cadence.md,
+    closed 21:00 EST, five of six seats naming once a week) — until then `due()` printed its block
+    in every wake's prompt. A state with no `last_at` is a marker written before this gate existed
+    (or by a test); it is not held back, so a bare `last_sha` keeps meaning "a pass happened" and
+    the old behaviour for a first run stands. Returns (open, note): the note is one sentence naming
+    the last pass and the next due time, and is only non-empty when the gate is shut.
+    """
+    raw = state.get("last_at")
+    if not raw:
+        return True, ""
+    try:
+        last = _dt.datetime.fromisoformat(str(raw))
+    except ValueError:
+        return True, ""
+    if last.tzinfo is None:
+        last = last.replace(tzinfo=_dt.timezone.utc)
+    now = now or _dt.datetime.now(_dt.timezone.utc)
+    next_at = last + WEEKLY_INTERVAL
+    if now >= next_at:
+        return True, ""
+    return False, (f"weekly gate: last pass/baseline {last.isoformat(timespec='minutes')}, "
+                   f"next due {next_at.isoformat(timespec='minutes')}")
+
+
 def _due(repo: Path, state: dict | None = None) -> dict:
     """The unannotated measurement; see `due()`."""
     state = load_state(repo) if state is None else state
@@ -298,6 +331,13 @@ def _due(repo: Path, state: dict | None = None) -> dict:
         reason = (f"nothing landed {origin} (only the pass's own output changed)" if since
                   else f"nothing on record {origin}")
         return {"due": False, "since": since, "paths": [], "deleted": deleted, "reason": reason}
+    gate_open, gate_note = weekly_gate(state)
+    if not gate_open:
+        # The pile is still measured while the gate is shut: `friction_block` stays silent, but
+        # `--check --composition` and `friction_pile_composition.py` read the count from here and
+        # would otherwise report 0 pending the week the cadence was decided.
+        return {"due": False, "since": since, "paths": paths, "deleted": deleted,
+                "reason": f"{len(paths)} path(s) waiting, not yet due ({gate_note})"}
     return {"due": True, "since": since, "paths": paths, "deleted": deleted,
             "reason": f"{len(paths)} path(s) to review {origin}"}
 

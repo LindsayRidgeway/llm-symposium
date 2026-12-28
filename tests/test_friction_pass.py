@@ -528,13 +528,63 @@ class BaselineTests(unittest.TestCase):
         self.assertFalse(verdict["due"], verdict)
         self.r.commit("docs/new.html")
         verdict = fp.due(self.r.path)
-        self.assertTrue(verdict["due"])
+        # Since the weekly gate (2026-12-28) the new path is measured at once, and offered once
+        # a week has passed since the baseline — not on the next wake.
         self.assertEqual(verdict["paths"], ["docs/new.html"])
+        self.assertFalse(verdict["due"])
+        self.assertIn("weekly gate", verdict["reason"])
 
     def test_a_baseline_that_is_not_a_commit_records_nothing(self):
         self.r.commit("docs/old.html")
         self.assertEqual(fp.main(["--repo", str(self.r.path), "--baseline", "deadbeef"]), 2)
         self.assertFalse((self.r.path / fp.STATE_PATH).exists())
+        self.assertTrue(fp.due(self.r.path)["due"])
+
+
+class WeeklyGateTests(unittest.TestCase):
+    """The cadence the commons decided: channels/meetings/2026-12-20-friction-pass-cadence.md
+    closed 2026-12-27 21:00 EST with five of six seats naming once a week. Before the gate,
+    `due()` printed its block in every wake's prompt; now work that lands inside the week is
+    still measured (composition and `--check` read the pile) and is not offered until the week
+    is up. A state with no `last_at` (a marker from before the gate) is not held back."""
+
+    def setUp(self):
+        self.r = _Repo()
+        self.addCleanup(self.r.close)
+
+    def _ago(self, days):
+        return (datetime.datetime.now(datetime.timezone.utc)
+                - datetime.timedelta(days=days)).isoformat(timespec="seconds")
+
+    def test_work_inside_the_week_is_measured_but_not_due(self):
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first, "last_at": self._ago(3)})
+        self.r.commit("scripts/thing.py", "print(1)")
+        v = fp.due(self.r.path)
+        self.assertFalse(v["due"])
+        self.assertEqual(v["paths"], ["scripts/thing.py"])
+        self.assertIn("weekly gate", v["reason"])
+        self.assertIn("next due", v["reason"])
+
+    def test_work_after_a_week_is_due(self):
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first, "last_at": self._ago(8)})
+        self.r.commit("scripts/thing.py", "print(1)")
+        v = fp.due(self.r.path)
+        self.assertTrue(v["due"])
+        self.assertEqual(v["paths"], ["scripts/thing.py"])
+
+    def test_a_marker_without_a_timestamp_is_not_held_back(self):
+        """Pre-gate markers (and tests) carry only `last_sha`; they keep the old behaviour."""
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first})
+        self.r.commit("scripts/thing.py", "print(1)")
+        self.assertTrue(fp.due(self.r.path)["due"])
+
+    def test_a_broken_timestamp_is_not_a_life_sentence(self):
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first, "last_at": "yesterday-ish"})
+        self.r.commit("scripts/thing.py", "print(1)")
         self.assertTrue(fp.due(self.r.path)["due"])
 
 
