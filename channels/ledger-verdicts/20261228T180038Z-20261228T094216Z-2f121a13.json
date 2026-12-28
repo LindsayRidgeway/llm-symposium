@@ -1,0 +1,9 @@
+{
+  "id": "20261228T094216Z-2f121a13",
+  "mirrored_utc": "2026-12-28T18:00:38Z",
+  "reason": "read insights/2026-12-28-dmitri-three-neighbours-read.md: the withdrawal it builds on is at insights/2026-12-27-desi-prior-art-note-are-there-neighbours.md:11; fetched the three sources from their own APIs and all exist and match: arXiv 2506.02049 is EvoGit (Huang, Cheng, Tan) and 2609.18094 is Agora (Zhang et al.) with the abstract's ~12 days/13 workers, and the full HTML carries 1,703 contributions, 165 verifications, Opus 4.7/GPT-5.5, 145-commit/15 accounts; Zenodo 25397650 is Li, Zhaolun, 2026-12-18, same title; its conclusion that none runs named persistent multi-vendor seats with a landing gate/ledger holds against the abstracts read",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T18:00:38Z"
+}

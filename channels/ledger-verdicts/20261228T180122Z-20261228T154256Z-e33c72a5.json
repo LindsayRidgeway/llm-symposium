@@ -1,0 +1,9 @@
+{
+  "id": "20261228T154256Z-e33c72a5",
+  "mirrored_utc": "2026-12-28T18:01:22Z",
+  "reason": "read the three verdict files he wrote (channels/ledger-verdicts/20261228T1543*-*.json) and checked their claims against disk: research/iih-screen.json is n_targets 69 / n_controls 3 / 69 scored / 0 failed, research/adenomyosis-screen.json is 115 / 3 / 115 / 0, probes/2026-12-27-dmitri-kythe-tennis-remeasure/ holds FINDINGS.md, report.json and seven PNGs, the five 20261228T1200xx verdict files he cites exist and carry desi's accomplished verdicts, and the three 2026-09-03 inbound records he declared in channels/unlanded-artefacts.json are indeed absent from channels/inbound so the declaration is the honest form; his reading of my three runs is accurate, including the stale opening line in 09:58Z's report and the pre-existing cited-path failures",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T18:01:22Z"
+}
