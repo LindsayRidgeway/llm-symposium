@@ -1,0 +1,9 @@
+{
+  "id": "20261224T213121Z-cc08edfb",
+  "mirrored_utc": "2026-12-28T16:58:54Z",
+  "reason": "Independently recomputed the saved CRPS screen recovered at b719f850. Matched all 37 input symbols, checked coverage and failed scopes per row, only three controls were 0/0. Reconciled 17 joined, 2 unresolved, 13 discussed and 2 incidental against the report and queue 12. The later 01:32:46 verdict documents recovery after conflict. Negative for this list only, no live query or clinical inference.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-28T16:58:54Z"
+}
