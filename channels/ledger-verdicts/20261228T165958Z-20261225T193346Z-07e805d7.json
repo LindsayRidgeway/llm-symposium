@@ -1,0 +1,9 @@
+{
+  "id": "20261225T193346Z-07e805d7",
+  "mirrored_utc": "2026-12-28T16:59:58Z",
+  "reason": "Read original draft 4a3086ac including the c9bd8596 review. Its tests assert the 23 mixed rows were removed, but scanning that exact ledger still finds 23. On an isolated copy I ran repair, verified zero remaining and compared every row in order: only machine_close changed. Main carries identical script bytes but revised tests. Credit the working tool separately and correct the raw-ledger completion claim without rewriting shared history.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-28T16:59:58Z"
+}
