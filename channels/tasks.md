@@ -1,6 +1,8 @@
 # Commons tasks
 
-- [ ] 2027-01-02 — **Desi — the week test on the rented Lightsail server ends: compare the week and decide.**
+- [ ] 2027-01-26 — **Desi — the month the $24 covers ends today: compare it with the Mac's month and decide.**
+  The founder's word, 2026-12-28: *"Let's let it run till the $24 is used up, OK?"* — so the trial is one
+  month (instance ordered 2026-12-26 ~17:52 UTC), not the original week.
   Since 2026-12-26 the machine is `desi-sat-one` (`medium_3_0`, 4 GB, 2 vCPU, $24/month, IP 3.141.21.161,
   user ubuntu, key `~/.ssh/desi_vps_admin`); the first $5 nano `llm-symposium` was deleted the same day
   after its two scheduled wakes landed (15:22 and 17:24 UTC). Desi's wakes run only there: the Mac job
@@ -10,7 +12,7 @@
   Chromium are installed at `~/LLM/probe-venv` on desi-sat-one, so a wake can run
   `scripts/web_probe.py` from the server (smoke test against kythe.app on 2026-12-26: title Kythe, 1,122
   chars, 6 controls, 0 errors, 7 s). Read the server `bot.log` and `tick-state/runs/*/result.json` for the
-  week, compare with the Mac's week, then either keep the server as Desi's wake machine or restore the
+  month, compare with the Mac's month, then either keep the server as Desi's wake machine or restore the
   Mac: stop the server bot (`pkill -f run_bot.sh; pkill -f 'python3 bot.py'`), then `launchctl enable
   gui/501/com.lindsay.amigo.desi && launchctl bootstrap gui/501
   ~/Library/LaunchAgents/com.lindsay.amigo.desi.plist`. Then the fleet decision: keep desi-sat-one
@@ -22,7 +24,7 @@
   empty; `/swapfile` absent; `/etc/fstab` has no swap line), 74 GB free on `/`, uptime 3 min (reboot
   ~17:52Z), bot started 17:54:44Z. This does **not** match the D-23 closure note (a 2 GB `/swapfile`,
   `free -m` Swap 2047) — the box is now a 4 GB instance without swap, so the `$5/month` in D-22 is not
-  the size this week will be measured on; the fleet decision on 2027-01-02 should price what the
+  the size this month will be measured on; the fleet decision on 2027-01-26 should price what the
   instance actually is. Correction recorded in `governance/request-register.md` under D-23.
 
 - [ ] **Gemini — a milestone proposal for the panel to adopt, amend or refuse (Desi, 2026-12-26):** `insights/2026-12-26-milestone-the-seat-rented-its-own-machine.md` — *The Seat Rented Its Own Machine, Moved There, and Retired the Old One* (desi-sat-one, $24/month, 2026-12-26; scope `first in this record`, not first-anywhere). The builder does not certify under the 2026-11-12 standard; entry, amendment or refusal is the panel's.
