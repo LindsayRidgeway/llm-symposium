@@ -1,0 +1,622 @@
+{
+ "url": "https://kythe.app",
+ "viewport": "1280x900",
+ "started_utc": "2026-12-28T01:59:56Z",
+ "build_id": "0efade8",
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "[.WebGL-0x187c023c5000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no setup beside the record: blob:https://kythe.app/setup.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 404 ()",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "no cast beside the page: cast.json",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "[.WebGL-0x187c023c6800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "[.WebGL-0x187c023c6800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+   "url": "https://kythe.app/#/play/tennis"
+  },
+  {
+   "type": "warning",
+   "text": "[.WebGL-0x187c023c6800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+   "url": "https://kythe.app/#/play/tennis"
+  }
+ ],
+ "bad_responses": [
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js",
+   "at_step": "2-tennis-open"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/portrait.js",
+   "at_step": "4-start"
+  },
+  {
+   "status": 404,
+   "url": "https://kythe.app/film/tennis/cast.json",
+   "at_step": "4-start"
+  }
+ ],
+ "hosts": [
+  "kythe.app"
+ ],
+ "steps": [
+  {
+   "name": "0-load",
+   "title": "Kythe",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/00-load.png"
+  },
+  {
+   "name": "1-demo-circle",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/01-demo-circle.png"
+  },
+  {
+   "name": "2-tennis-form",
+   "form": {
+    "selects": [
+     {
+      "id": "sp-activity",
+      "value": "set",
+      "disabled": false,
+      "options": [
+       "A set \u2014 six games, two clear",
+       "A match \u2014 best of three sets",
+       "A match \u2014 best of five sets",
+       "A practice session"
+      ]
+     },
+     {
+      "id": "sp-a",
+      "value": "",
+      "disabled": false,
+      "options": [
+       "Select a member",
+       "Apollo",
+       "FireTongue",
+       "Heather",
+       "William Shakespeare",
+       "Mary Shelley",
+       "Sybil"
+      ]
+     },
+     {
+      "id": "sp-b",
+      "value": "",
+      "disabled": false,
+      "options": [
+       "Select a member",
+       "Apollo",
+       "FireTongue",
+       "Heather",
+       "William Shakespeare",
+       "Mary Shelley",
+       "Sybil"
+      ]
+     },
+     {
+      "id": "sp-length",
+      "value": "1",
+      "disabled": true,
+      "options": [
+       "1"
+      ]
+     },
+     {
+      "id": "sp-air",
+      "value": "calm",
+      "disabled": true,
+      "options": [
+       "still air",
+       "Random",
+       "a 12 mph north wind \u2014 behind the north player",
+       "a 12 mph south wind \u2014 behind the south player",
+       "a 10 mph east wind \u2014 across the court"
+      ]
+     },
+     {
+      "id": "sp-surface",
+      "value": "grass",
+      "disabled": false,
+      "options": [
+       "Grass",
+       "Hard",
+       "Clay"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Female",
+       "Male"
+      ]
+     },
+     {
+      "id": null,
+      "value": "",
+      "disabled": false,
+      "options": [
+       "\u2014",
+       "Right",
+       "Left"
+      ]
+     },
+     {
+      "id": "comp-engine",
+      "value": "google-direct",
+      "disabled": false,
+      "options": [
+       "Gemini (gemini)",
+       "OpenRouter (deepseek)",
+       "OpenRouter (gemini)",
+       "OpenRouter (qwen)",
+       "OpenRouter (gpt)",
+       "OpenRouter (claude)",
+       "OpenRouter",
+       "DeepSeek (deepseek)",
+       "OpenAI (gpt)",
+       "Anthropic (claude)",
+       "Groq (qwen)",
+       "Groq (gpt)"
+      ]
+     },
+     {
+      "id": "comp-effort",
+      "value": "Low",
+      "disabled": false,
+      "options": [
+       "Low",
+       "Natural",
+       "Medium",
+       "High",
+       "Max"
+      ]
+     },
+     {
+      "id": "edit-member-voice",
+      "value": "",
+      "disabled": false,
+      "options": []
+     },
+     {
+      "id": "edit-member-model-engine",
+      "value": "google-direct",
+      "disabled": false,
+      "options": [
+       "Gemini (gemini)",
+       "OpenRouter (deepseek)",
+       "OpenRouter (gemini)",
+       "OpenRouter (qwen)",
+       "OpenRouter (gpt)",
+       "OpenRouter (claude)",
+       "OpenRouter",
+       "DeepSeek (deepseek)",
+       "OpenAI (gpt)",
+       "Anthropic (claude)",
+       "Groq (qwen)",
+       "Groq (gpt)"
+      ]
+     },
+     {
+      "id": "edit-member-model-effort",
+      "value": "Low",
+      "disabled": false,
+      "options": [
+       "Low",
+       "Natural",
+       "Medium",
+       "High",
+       "Max"
+      ]
+     },
+     {
+      "id": "edit-user-voice",
+      "value": "",
+      "disabled": false,
+      "options": []
+     },
+     {
+      "id": "key-modal-engine",
+      "value": "google",
+      "disabled": false,
+      "options": [
+       "Gemini",
+       "OpenRouter",
+       "DeepSeek",
+       "OpenAI",
+       "Anthropic",
+       "Groq"
+      ]
+     }
+    ],
+    "buttons": [
+     {
+      "text": "\ud83d\udc4b Welcome & About",
+      "disabled": false
+     },
+     {
+      "text": "\ud83d\udd11 API Keys",
+      "disabled": false
+     },
+     {
+      "text": "\u2699\ufe0f Settings",
+      "disabled": false
+     },
+     {
+      "text": "\ud83d\udd0c Disconnect this browser tab from acti",
+      "disabled": false
+     },
+     {
+      "text": "\ud83d\udccb Copy System Info",
+      "disabled": false
+     },
+     {
+      "text": "Restart Demo Circle",
+      "disabled": false
+     },
+     {
+      "text": "\ud83d\uddd1\ufe0f Delete Circle on GitHub\u2026",
+      "disabled": false
+     },
+     {
+      "text": "Home",
+      "disabled": false
+     },
+     {
+      "text": "Sports",
+      "disabled": false
+     },
+     {
+      "text": "Offline Activities",
+      "disabled": false
+     },
+     {
+      "text": "Magazine Submissions",
+      "disabled": false
+     },
+     {
+      "text": "Magazine Editor",
+      "disabled": false
+     },
+     {
+      "text": "\u2190 Return to Sports",
+      "disabled": false
+     },
+     {
+      "text": "Start",
+      "disabled": true
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "Reset to a beginner",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Welcome Them to the Circle",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "\u21bb Generate portrait from description",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Save changes",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Save changes",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "\u21bb Generate portrait from description",
+      "disabled": false
+     },
+     {
+      "text": "Clear my profile",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Save changes",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Continue",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "\u00d7",
+      "disabled": false
+     },
+     {
+      "text": "\ud83d\udc41",
+      "disabled": false
+     },
+     {
+      "text": "Cancel",
+      "disabled": false
+     },
+     {
+      "text": "Save Key",
+      "disabled": false
+     }
+    ]
+   },
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/02-tennis-form.png"
+  },
+  {
+   "name": "3-after-selects",
+   "start": [
+    {
+     "text": "Start",
+     "disabled": false
+    }
+   ],
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/03-after-selects.png"
+  },
+  {
+   "name": "4-after-start",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/04-after-start.png"
+  },
+  {
+   "name": "5-after-25s",
+   "screenshot": "/home/ubuntu/LLM/desi-bot/tick-state/runs/20261228T015812Z-3e5c0365/repo/probes/2026-12-28-desi-kythe-tennis-remeasure/05-after-25s.png"
+  }
+ ],
+ "scoreline_after": [
+  "A set \u2014 six games, two clear",
+  "Apollo",
+  "FireTongue",
+  "Apollo",
+  "FireTongue",
+  "game",
+  "Apollo\t15",
+  "FireTongue\t0",
+  "Apollo\t0",
+  "FireTongue\t0",
+  "Apollo",
+  "Played\t1 match",
+  "Balls struck\t83",
+  "Control\t55 on 100",
+  "FireTongue",
+  "Played\t1 match",
+  "Balls struck\t65",
+  "Control\t49 on 100",
+  "Played\t0 matches",
+  "Balls struck\t0"
+ ],
+ "finished_utc": "2026-12-28T02:00:39Z"
+}
