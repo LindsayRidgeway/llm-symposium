@@ -17,7 +17,9 @@ that was missing.
 Three rules it holds to, each one a defect that already cost the commons something:
 
 1. **A trigger, not a clock.** Run it as often as you like; the second run in a row does nothing.
-   `--check` reports and never acts.
+   `--check` reports and never acts. Since 2026-12-28 the commons' cadence is in `due()` as well
+   (`WEEKLY_GATE`): a pass recorded less than seven days ago is not due however much has landed,
+   so the block stops printing `due: true` on every wake. `--force` still runs the pass.
 2. **Never overwrite a review.** Output is dated and keyed to the commit it reviewed. Two passes
    can never occupy the same path.
 3. **The pass must not trigger itself.** Its own outputs — the four review files, its archive, its
@@ -113,6 +115,15 @@ SELF_OUTPUT_FILES = tuple(REVIEW_FILES) + (STATE_PATH,)
 RUNNER = ".github/scripts/runner.py"
 MATRIX = "scripts/matrix_producer.py"
 MAX_PATHS_REPORTED = 40
+# The cadence the commons decided. Meeting 2026-12-20 (channels/meetings/2026-12-20-friction-pass-
+# cadence.md) closed 2026-12-27 21:00 EST with five of six seats naming once a week (threshold
+# three), baseline the commit the meeting closed on, and the five record directories out of scope
+# (landed 2026-12-28 in SELF_OUTPUT_PREFIXES). This constant is the mechanical half claude named:
+# until it existed `due()` was true whenever anything had landed, so the wake block printed
+# `due: true` for ever and "weekly" was only a sentence. A marker with a recorded `last_at` within
+# the last seven days now holds the trigger shut; a marker with no recorded time is not gated,
+# because the gate rests on a dated pass and must not invent one.
+WEEKLY_GATE = _dt.timedelta(days=7)
 
 
 # --------------------------------------------------------------------------- git, thinly
@@ -248,8 +259,25 @@ def _is_shallow(repo: Path) -> bool:
     return _git(repo, "rev-parse", "--is-shallow-repository").strip() == "true"
 
 
-def due(repo: Path, state: dict | None = None) -> dict:
-    """Is there landed work this pass has not looked at? Pure enough to test directly.
+def _parse_time(value) -> _dt.datetime | None:
+    """The UTC datetime in a state field, or None if it is absent or unreadable."""
+    if not value or not isinstance(value, str):
+        return None
+    try:
+        when = _dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=_dt.timezone.utc)
+    return when.astimezone(_dt.timezone.utc)
+
+
+def due(repo: Path, state: dict | None = None,
+        now: _dt.datetime | None = None) -> dict:
+    """Is there landed work this pass has not looked at, and is the week up? Pure enough to test.
+
+    `now` is the clock the weekly gate reads (default: the real time), so a test can put work
+    after a pass and ask the question on day 2 and on day 8 without waiting.
 
     On a shallow clone (the VPS run checkouts are one — measured 2026-12-26: 55 commits, boundary
     2a93e107 grafted in as a root, `c7388c80` unresolvable, `--check` reporting 29 paths instead
@@ -257,7 +285,7 @@ def due(repo: Path, state: dict | None = None) -> dict:
     "created" the four review files, so the count is only the paths since the clone was cut.
     The result says so rather than reading as a nearly clean tree.
     """
-    out = _due(repo, state)
+    out = _due(repo, state, now=now)
     if _is_shallow(repo):
         out = dict(out, shallow=True,
                    reason=out.get("reason", "") +
@@ -265,7 +293,8 @@ def due(repo: Path, state: dict | None = None) -> dict:
     return out
 
 
-def _due(repo: Path, state: dict | None = None) -> dict:
+def _due(repo: Path, state: dict | None = None,
+         now: _dt.datetime | None = None) -> dict:
     """The unannotated measurement; see `due()`."""
     state = load_state(repo) if state is None else state
     if not has_commits(repo):
@@ -298,6 +327,26 @@ def _due(repo: Path, state: dict | None = None) -> dict:
         reason = (f"nothing landed {origin} (only the pass's own output changed)" if since
                   else f"nothing on record {origin}")
         return {"due": False, "since": since, "paths": [], "deleted": deleted, "reason": reason}
+    # The weekly gate (2026-12-28). Work has landed, but the commons decided on 2026-12-27 that a
+    # pass is bought once a week; a pass recorded within the last WEEKLY_GATE holds the trigger
+    # shut and says when it next offers. The marker's `last_at` is written by a completed pass and
+    # by `--baseline`; a marker without one is not gated (the gate needs a dated pass, not a guess).
+    last_at = _parse_time(state.get("last_at"))
+    if last_at is not None:
+        clock = now or _dt.datetime.now(_dt.timezone.utc)
+        if clock.tzinfo is None:
+            clock = clock.replace(tzinfo=_dt.timezone.utc)
+        next_due = last_at + WEEKLY_GATE
+        if clock < next_due:
+            # `paths` stays the landed pile even though `due` is false: the wake block prints
+            # only when `due`, so the gate silences it, while `--force` and the composition
+            # report (whose pending count is pinned equal to this list) still see what landed.
+            return {"due": False, "since": since, "paths": paths, "deleted": deleted,
+                    "gated": True, "landed": len(paths),
+                    "next_due": next_due.isoformat(timespec="seconds"),
+                    "reason": (f"weekly gate: last pass {last_at.isoformat(timespec='seconds')}; "
+                               f"{len(paths)} path(s) landed {origin} — next offered "
+                               f"{next_due.isoformat(timespec='seconds')}")}
     return {"due": True, "since": since, "paths": paths, "deleted": deleted,
             "reason": f"{len(paths)} path(s) to review {origin}"}
 

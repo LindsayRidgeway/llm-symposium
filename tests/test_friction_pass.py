@@ -527,7 +527,11 @@ class BaselineTests(unittest.TestCase):
         verdict = fp.due(self.r.path)
         self.assertFalse(verdict["due"], verdict)
         self.r.commit("docs/new.html")
-        verdict = fp.due(self.r.path)
+        # Since the weekly gate (2026-12-28) the baseline's recorded time holds the trigger shut
+        # for seven days; the new work is due again once the week is up.
+        self.assertFalse(fp.due(self.r.path)["due"])
+        later = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=8)
+        verdict = fp.due(self.r.path, now=later)
         self.assertTrue(verdict["due"])
         self.assertEqual(verdict["paths"], ["docs/new.html"])
 
@@ -536,6 +540,99 @@ class BaselineTests(unittest.TestCase):
         self.assertEqual(fp.main(["--repo", str(self.r.path), "--baseline", "deadbeef"]), 2)
         self.assertFalse((self.r.path / fp.STATE_PATH).exists())
         self.assertTrue(fp.due(self.r.path)["due"])
+
+
+class WeeklyGateTests(unittest.TestCase):
+    """The commons decided once a week (meeting 2026-12-20, closed 2026-12-27 21:00 EST, five of
+    six seats naming weekly, threshold three). claude's mechanical point is pinned here: a cadence
+    that is only a sentence in a meeting file changes nothing while `due()` is true whenever
+    anything has landed, because every wake's block then keeps printing `due: true` for ever.
+    `due()` therefore holds the trigger shut for seven days after a dated pass or baseline."""
+
+    def setUp(self):
+        self.r = _Repo()
+        self.addCleanup(self.r.close)
+        self.when = datetime.datetime(2026, 12, 28, 2, 0, tzinfo=datetime.timezone.utc)
+
+    def test_a_recorded_pass_holds_the_trigger_shut_for_a_week(self):
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first,
+                                    "last_at": self.when.isoformat(timespec="seconds")})
+        self.r.commit("scripts/thing.py", "print(1)")
+        # inside the week: work has landed but the weekly gate says not yet
+        v = fp.due(self.r.path, now=self.when + datetime.timedelta(days=3))
+        self.assertFalse(v["due"])
+        self.assertTrue(v.get("gated"))
+        # The pile stays listed while the gate is shut, so the composition report (pinned equal
+        # to this list on the live tree in test_friction_pile_composition) and `--force` still
+        # see what landed; only `due` — what the wake block obeys — is false.
+        self.assertEqual(v["paths"], ["scripts/thing.py"])
+        self.assertEqual(v["landed"], 1)
+        self.assertEqual(fp.composition(self.r.path, v["paths"])["paths"], 1)
+        self.assertIn("weekly gate", v["reason"])
+        self.assertEqual(v["next_due"], (self.when + datetime.timedelta(days=7)).isoformat(timespec="seconds"))
+        # the day before the week is up is still shut; the day after, the work is offered
+        self.assertFalse(fp.due(self.r.path, now=self.when + datetime.timedelta(days=6))["due"])
+        v = fp.due(self.r.path, now=self.when + datetime.timedelta(days=8))
+        self.assertTrue(v["due"])
+        self.assertEqual(v["paths"], ["scripts/thing.py"])
+
+    def test_the_block_is_silent_inside_the_week(self):
+        """wake_engine.friction_block prints nothing when due is false, so the gate silences it."""
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first,
+                                    "last_at": datetime.datetime.now(
+                                        datetime.timezone.utc).isoformat(timespec="seconds")})
+        self.r.commit("scripts/thing.py", "print(1)")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            self.assertEqual(fp.main(["--repo", str(self.r.path), "--check"]), 0)
+        payload = json.loads(buf.getvalue())
+        self.assertFalse(payload["due"])
+        self.assertTrue(payload["gated"])
+        self.assertFalse((self.r.path / "discussions" / "friction").exists())
+
+    def test_a_marker_with_no_recorded_time_is_not_gated(self):
+        """A hand-written or older marker carries no pass time: the gate must not invent one."""
+        first = self.r.commit("docs/page.html")
+        fp.save_state(self.r.path, {"last_sha": first})
+        self.r.commit("scripts/thing.py", "print(1)")
+        v = fp.due(self.r.path, now=self.when)
+        self.assertTrue(v["due"])
+        self.assertEqual(v["paths"], ["scripts/thing.py"])
+
+    def test_a_baseline_records_the_time_the_gate_reads(self):
+        self.r.commit("docs/page.html")
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(fp.main(["--repo", str(self.r.path), "--baseline"]), 0)
+        state = fp.load_state(self.r.path)
+        self.assertIn("last_at", state)
+        self.r.commit("scripts/thing.py", "print(1)")
+        self.assertFalse(fp.due(self.r.path)["due"])
+        later = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=8)
+        self.assertTrue(fp.due(self.r.path, now=later)["due"])
+
+    def test_a_completed_pass_records_the_time_the_gate_reads(self):
+        self.r.commit("docs/page.html")
+        for rel in fp.REVIEW_FILES:
+            p = self.r.path / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text("stale answer\n", encoding="utf-8")
+
+        def fake(cmd, cwd):
+            if fp.RUNNER in cmd:
+                for rel in fp.REVIEW_FILES:
+                    (cwd / rel).write_text("fresh answer for " + rel, encoding="utf-8")
+            return 0
+
+        original = fp._run
+        self.addCleanup(setattr, fp, "_run", original)
+        fp._run = fake
+        res = fp.run_pass(self.r.path, when=datetime.date(2026, 12, 28))
+        self.assertFalse(res["failed"], res)
+        state = fp.load_state(self.r.path)
+        self.assertIn("last_at", state)
+        self.assertFalse(fp.due(self.r.path)["due"])
 
 
 class ShallowCloneTests(unittest.TestCase):
