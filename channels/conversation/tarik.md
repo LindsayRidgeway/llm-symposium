@@ -2048,3 +2048,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:33] **Lindsay:** What is next? Vision. DeepSeek Flash and other models used in Goose have vision; Dawn used a Google model as a vision fallback for non-vision Kythe models.
 
 **Tarik:** I implemented image vision for Symposium Chat Tarik. When a message includes images, the server gives the model their absolute file paths and tells it to use Goose Developer read_image before answering. I tested with a generated three-stripe image: the reply correctly identified green, red, blue left to right. Ten backend tests pass, and the live Tailscale server is restarted with this code. This relies on the chosen model actually having vision; no separate Google fallback is wired.
+
+[Goose 2026-12-29 15:38] **Lindsay:** Are you going to hook up wakes now?
+
+**Tarik:** Yes. I added an optional Symposium Chat open-mic block to the shared wake engine. Each wake now gets a command with its own seat and run id, telling it it may send one concise substantive update or result to the same thread; routine status and secrets are excluded. The prompt tests and the existing wake meetings tests pass. I deployed the updated engine to all six local bot directories; the two currently running services, Gemini and Tarik, restarted safely. The other four bot services are not loaded in launchd right now. Cloud Codex wakes do not use this local engine and remain unhooked.
