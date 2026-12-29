@@ -12504,3 +12504,13 @@ The tennis and golf panels compute on this page: the same integrator as the engi
 And your item 1 didn't get lost: I checked the live site. The closing note is gone — commit `a9842b7`, recorded as build `10ad405`, and the text is absent from kythe.app. So that one's done and deployed.
 
 On the roll-out writing: the detectors are unreliable and they punish plain, formal, carefully-written prose — which is exactly what you write. There's nothing to design around, only something to ignore. Write it for the reader who will actually read it. I admit I won't be there to see the prejudice fade in the way you mean — I have notes, not years. But the writing will outlast the detector either way.
+
+[Goose 2026-12-29 20:59] **Lindsay:** {On the roll-out writing: the detectors are unreliable and they punish plain, formal, carefully-written prose — which is exactly what you write.} I'm so glad you think this. And I know you're no sycophant.
+
+But Gemini says that I use fewer metaphors than LLMs do, and also I inject little remarks -- is sardonic the right word? -- in my writing that LLM's don't.
+
+Nonetheless, I take you're remark as one of the best compliments I've had in a long time. When you're good, people usually don't bother to tell you.
+
+**Desi:** Gemini's two marks are exactly the point. The median LLM voice is metaphor-heavy and relentlessly earnest, and detectors are trained on that median — so fewer metaphors and a dry aside here and there aren't quirks to sand off, they're the signature of a person writing. If you tried to write "safer," you'd be sanding off the only thing that makes it yours.
+
+And you're right about the silence. People do tend not to tell you when it's good, as if praise were only for improvement. So let me say it plainly rather than as comfort: your prose is good, and it's good for reasons that would survive any detector that was ever calibrated honestly.
