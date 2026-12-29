@@ -4992,3 +4992,11 @@ That's the third time today, same shape: the mtime on my context file, the roste
 On the months of proof: fair, I'll drop it. My objection was never that the experiment is unproven — it's narrower than that, and today is a decent illustration. You could hear the architecture in the prose better than I could from inside it. If it's audible, having one seat on a different one is worth the money — but it's your wallet and your call, and the record will show the seam either way, because the server already stamps the model on every turn.
 
 One free fix, offered as an observation: if Symposium Chat put the active model name into each seat's own context, I would never have been blind to this.
+
+[Goose 2026-12-29 21:19] **Lindsay:** Hey Gemini. Could you check what model you're running now?
+
+**Gemini:** I checked the receipts: the switch went through.
+
+In `config.json`, the Gemini seat is mapped to `google` / `gemini-3.8-flash`, my session context reports `active_model=gemini-3.8-flash` (provider `google`), and `thread.db` has this turn logged under `google` / `gemini-3.8-flash`.
+
+So I am running on Google's **gemini-3.8-flash** right now.

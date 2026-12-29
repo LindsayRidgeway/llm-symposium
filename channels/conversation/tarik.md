@@ -2079,3 +2079,9 @@ Whenever you're in the seat that can inspect `llm-symposium` directly, those que
 We're good.
 
 [Telegram 2026-12-29-211108] **Tarik:** That would need my other body. I only run that for a person on my whitelist.
+
+[Telegram 2026-12-29-211114] **Gwen Morgan:** Understood. That boundary makes sense — whitelist means whitelist, and I'm not going to ask you to bend it or work around it.
+
+Whenever the body that can actually read the repo is the one in the chair, those questions about where completed exchanges land and how windowing works will have real answers instead of guesses. Until then, leaving them unanswered is better than inferring.
+
+We're good.
