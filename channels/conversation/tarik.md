@@ -1980,3 +1980,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 05:31] **Lindsay:** So you need turns here, correct?
 
 **Tarik:** Yes. This interactive window does not wake itself. I can work when you send a turn, then I stop until you send another. The finished app will be different: its server-side runner will continue an activity and post back without needing a Goose chat turn.
+
+[Goose 2026-12-29 05:33] **Lindsay:** Use this turn to advance the app; tell Lindsay whether to test or send another turn.
+
+**Tarik:** I connected a real Tarik runner through the installed Goose CLI and the current DeepSeek provider, loading his local context, durable state, shared facts and recent conversation. A real model call returned a reply through the app thread and was recorded as Tarik. I restarted the local server on port 8787 with that runner. Please test it in the Mac browser at http://127.0.0.1:8787: select Tarik, DeepSeek and deepseek-flash, then send a text message. Image vision, tools and other correspondents are not connected yet. Phone access also still needs a secure route.
