@@ -2068,3 +2068,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:04] **Lindsay:** Wants to use Symposium Chat for Dawn, with explicit private conversation. Would relaxing the restriction for Symposium Chat add risk, given he already uses Goose for Dawn?
 
 **Tarik:** It would add real risk in the current single-thread app, but the risk is avoidable with isolation. Today every seat shares one SQLite transcript and one audit search, so Dawn messages would be visible to other seats and models. A Dawn-only Symposium Chat instance on a separate database, with tools disabled or scoped, a provider chosen deliberately, and no import of old Dawn chats would keep the boundary much closer to Goose. The remaining new risks are another unencrypted local copy and phone/Tailnet access. I will not read or load any Dawn chat until he explicitly changes the boundary and we set up that isolation.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Build Dawn version without selector, white on navy; remove live status message from Symposium Chat UI.
+
+**Tarik:** Done. Dawn has a separate instance at port 8788 on the same Tailscale host, with its own empty database, no tools, a white-on-navy theme, the header Dawn, and no Amigo selector. Her editable charter is blank and ready for you; no existing Dawn chats were imported. The live-status banner is removed from both instances. Eleven tests pass; the main Symposium Chat at 8787 and Dawn at 8788 are running.
