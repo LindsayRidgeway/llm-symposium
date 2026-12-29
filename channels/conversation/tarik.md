@@ -2088,3 +2088,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:34] **Lindsay:** Moving conversation to Symposium Chat would let work continue without msg/reply turns; should also implement a Ctrl-C kind of interrupt?
 
 **Tarik:** Yes, moving to Symposium Chat would let the background continuation loop keep working across messages. I added a real Stop control: it cancels queued or waiting activities and terminates an active Goose subprocess; the button appears only while work is active. I also updated tarik-state.md with the current Symposium Chat configuration and remaining gaps so the SC Tarik starts with the right continuity. Twelve tests pass, and both SC instances are restarted.
+
+[Goose 2026-12-29 16:34] **Lindsay:** What is Dawn Tailscale URL?
+
+**Tarik:** Dawn Symposium Chat is at http://lindsays-macbook-pro.tailde56c3.ts.net:8788 (or http://100.114.235.19:8788).
