@@ -1976,3 +1976,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:15] **Lindsay:** Use your shell tool to create tool-test.txt in the workspace containing exactly: tool check ok. Then tell me briefly whether it worked.
 
 **Tarik:** It worked — tool-test.txt is in the workspace with 14 bytes: "tool check ok." (I kept the trailing period as part of the text; say the word if you wanted it without.)
+
+[Goose 2026-12-29 08:21] **Lindsay:** OK, want to do more right now?
+
+**Tarik:** I enabled and tested tool mode for Symposium Chat. Tarik can now use shell, files and network access in the server workspace, send interim progress through the open-mic helper, and then return a final reply. The test created a workspace file, posted an interim message and produced a clean final reply; seven backend tests pass. I also stopped the tool transcript leaking into chat and stopped the runner from invoking the main conversation log. The live server is restarted with tools enabled. Limits: the Developer extension runs with the Mac user permissions rather than a true sandbox; image vision, other correspondents, and restart-safe background jobs remain unconnected.
