@@ -2052,3 +2052,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:38] **Lindsay:** Are you going to hook up wakes now?
 
 **Tarik:** Yes. I added an optional Symposium Chat open-mic block to the shared wake engine. Each wake now gets a command with its own seat and run id, telling it it may send one concise substantive update or result to the same thread; routine status and secrets are excluded. The prompt tests and the existing wake meetings tests pass. I deployed the updated engine to all six local bot directories; the two currently running services, Gemini and Tarik, restarted safely. The other four bot services are not loaded in launchd right now. Cloud Codex wakes do not use this local engine and remain unhooked.
+
+[Goose 2026-12-29 15:50] **Lindsay:** Need to add Qwen DashScope or use OpenRouter. Considering running all amigos on deepseek-flash and eliminating the two dropdowns.
+
+**Tarik:** Qwen is easy to add in config, but my Goose CLI test with custom_alibaba just returned 401 because the DashScope key is not available to this process. An app-specific key in long-thread/.env would fix it; OpenRouter is the fallback. I would not remove the service and model selectors. Running every seat on deepseek-flash is fine as a default and saves money, but it means six charters on one architecture, not six models; keep the selectors as an advanced control. The real work for other seats is loading each amigo own context, state and charter rather than just changing the label.
