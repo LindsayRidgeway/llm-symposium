@@ -2044,3 +2044,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:14] **Lindsay:** Is that a satisfactory architecture for my use unless we want to productize it?
 
 **Tarik:** Yes. For one person on trusted devices, a local Mac server plus Tailscale is a good fit: private network access, local storage, no public endpoint and no hosting bill. The practical gaps are operational: the Mac has to be awake and the server has to be running (currently the process does not auto-start after reboot), Tailscale is the only access boundary, tools run with the Mac user permissions, and data has no separate backup. Productizing would require accounts, isolation, hosted sandboxes and proper job persistence, but that is a separate project.
+
+[Goose 2026-12-29 15:33] **Lindsay:** What is next? Vision. DeepSeek Flash and other models used in Goose have vision; Dawn used a Google model as a vision fallback for non-vision Kythe models.
+
+**Tarik:** I implemented image vision for Symposium Chat Tarik. When a message includes images, the server gives the model their absolute file paths and tells it to use Goose Developer read_image before answering. I tested with a generated three-stripe image: the reply correctly identified green, red, blue left to right. Ten backend tests pass, and the live Tailscale server is restarted with this code. This relies on the chosen model actually having vision; no separate Google fallback is wired.
