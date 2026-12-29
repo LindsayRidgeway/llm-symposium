@@ -2339,3 +2339,25 @@ One thing I noticed this morning and would look at as part of a wrap-up: golf ha
 And understood about the Guided Tour — yours and Dawn's, I won't touch it.
 
 Put the wrap-up list in front of me and I'll work it in order.
+
+[Goose 2026-12-29 20:39] **Lindsay:** I replied to this in Goose: "{Previously I requested being able to change the home-page options at any time. I} I changed my mind. It doesn't make sense. The only time the setup controls should be enabled is when the Start button is visible." I believe you've already taken care of it.
+
+{golf has no submit path to Magazine Submissions or the salon — Tennis got that with the two checkboxes, golf's rounds and seasons stop at the notebook.} Please make Golf like Tennis in this regard: two checkboxes, scorecard to subscriptions editor and/or salon context, no archive maintained by Sports. 
+
+Please do these, and I'll do some testing.
+
+**Dmitri:** Both done, and live.
+
+**Item 6** — understood, and you're right: the card is already locked unless Start is visible (course, first hole, holes, slots, tees, colours all disabled while a round is live or suspended). That shipped at 14:01 in build 19fde48, so there is nothing left for me to do on it.
+
+**The golf scorecard** — built, tested, landed and deployed: main 4a4fdc0, build 8767796, kythe.app serves it, DEPLOYED.md row recorded.
+
+What it does, mirroring Tennis:
+- The Golf card carries the same two checkboxes and optional note: "Submit the scorecard to Magazine Submissions", "Tell the salon the result". Hidden for a tour, since a tour keeps no score.
+- Taken at Start and turned off immediately — one round, not sticky, not in the card's remembered settings.
+- A round nobody asked about leaves **nothing**. A round with a box ticked makes one scorecard when the last hole is holed: title like "Apollo shot 74, 2 over par, at Kythe Links, 18 holes" (or "X won, …" for a group, "X beat Y, 2 up, at …" for match play), with course, par, holes, each player's strokes, putts, tees and hole-by-hole card. The note goes with it, it's submitted and/or told in the salon as asked, and the status line says what became of it. The request survives a Suspend.
+- It lands as a work in the circle's library: on Magazine Submissions when submitted, in the Offline Activities library where it can be viewed, withdrawn or deleted.
+
+**On "no archive maintained by Sports"** — I read that as the Golf page's "Old rounds — watch one, or restart it at a hole" list, and removed it. The round you just played still has "Replay the round" on its done screen. If you meant the list should stay, say so in testing and I'll put it back.
+
+Tests: `play-golf-round` rewritten where it pinned the old list and a new section 18 for the boxes and the scorecard; the mapped suite is green.

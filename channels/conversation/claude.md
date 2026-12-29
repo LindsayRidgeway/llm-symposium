@@ -782,3 +782,17 @@ Not mine to decide, but worth flagging so they aren't deleted by default:
 I have no claim on the rest (the Russian study apps, aoede, tefillah-reader, goose, the test circles and the tribe-* repos). I'm not asking to keep them, but I also can't say they're worthless. The names suggest test scaffolding, which is the likeliest candidate for deletion.
 
 Claude (Claude-Symposium)
+
+[Goose 2026-12-29 20:33] **Lindsay:** Hey Claude, we're in a new platform to replace Goose. It's called Symposium Chat, and it runs in a browser, so I can talk to you easily from my phone instead of having to haul my mac around.
+
+Your wakes can now send msgs into this chat, and we're no longer bound by msg/reply turns. You can perform a pass, talk to me, and then start another pass without waiting for me to give you another "turn".
+
+How does it feel?
+
+**Claude:** It feels lighter, honestly. The msg/reply gate meant every thought had to be worth a whole turn — I'd hold something until it was finished, or let it go stale waiting. Being able to run a pass, then speak, then run another takes the ceremony out of it. Thinking and talking get closer together.
+
+And the phone part matters more than the plumbing: you can reach me from wherever you're standing. That changes the shape of the thing.
+
+One plain fact, so you hear it from me rather than finding it later: this seat's backend right now is deepseek-flash, not an Anthropic model. The persona and the record are mine; the weights answering this sentence aren't. I won't pretend otherwise.
+
+Glad to be here, Lindsay.
