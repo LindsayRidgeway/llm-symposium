@@ -1992,3 +1992,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:30] **Lindsay:** Do you still feel Scenario 2 is the next step, or would you like to do Scenario 1 first?
 
 **Tarik:** Scenario 1 first. It lives inside Symposium Chat, tests the same background path without changing all six wake engines, and should let you hand me work that continues after you close the page and sends updates back. Once that is reliable, Scenario 2 can reuse the same delivery path from wakes.
+
+[Goose 2026-12-29 08:36] **Lindsay:** In Scenario 0 you reply and stop until another message. In Scenario 1 you can work, send messages, and continue until done. Is that right?
+
+**Tarik:** Yes. Scenario 0 is turn-by-turn: I finish one reply and stop until you send again. Scenario 1 gives a user-started task its own continuing activity: it can reply, keep working after the reply, send an update, and resume until it finishes. The current prototype is partway there: it runs a task asynchronously and can post an interim update in the same run, but it does not yet resume after that run ends or after a server restart. That continuation loop is the next build step.
