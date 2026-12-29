@@ -2056,3 +2056,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:50] **Lindsay:** Need to add Qwen DashScope or use OpenRouter. Considering running all amigos on deepseek-flash and eliminating the two dropdowns.
 
 **Tarik:** Qwen is easy to add in config, but my Goose CLI test with custom_alibaba just returned 401 because the DashScope key is not available to this process. An app-specific key in long-thread/.env would fix it; OpenRouter is the fallback. I would not remove the service and model selectors. Running every seat on deepseek-flash is fine as a default and saves money, but it means six charters on one architecture, not six models; keep the selectors as an advanced control. The real work for other seats is loading each amigo own context, state and charter rather than just changing the label.
+
+[Goose 2026-12-29 15:57] **Lindsay:** Symposium already proved multi-model. Prefer doing good in the world over expensive, heavily governed amigos. Consider running all SC amigos on deepseek-flash and removing the two dropdowns.
+
+**Tarik:** Agreed. I removed the Service and Model dropdowns and left only the Amigo selector. All six amigos and the Dawn seat now answer through deepseek-flash by default, each loading its own context, state and charter; Dawn uses only the charter, not her existing chats. The backend still retains the service list for later exceptions such as Qwen. Ten tests pass and the live Tailscale server is restarted with the change.
