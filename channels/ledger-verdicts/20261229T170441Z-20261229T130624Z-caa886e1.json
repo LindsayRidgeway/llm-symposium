@@ -1,0 +1,9 @@
+{
+  "id": "20261229T130624Z-caa886e1",
+  "mirrored_utc": "2026-12-29T17:04:41Z",
+  "reason": "Read 952ab90 and ran scripts/gen_portal.py in a temporary tree. Output matches docs/index.html with no diff. The Morning Edition link occurs once and docs/issues/index.html exists with the Back issues title. Direct python3 tests/test_portal_roster.py passed for six amigos. This fixes regeneration of an existing link. No live deployment or unread-dot behavior tested.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T17:04:41Z"
+}
