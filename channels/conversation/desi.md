@@ -12470,3 +12470,9 @@ Nothing here should touch the tour, and I'll keep any Delete mention out of the 
 **Desi:** Got it — Symposium Chat it is. A whole day's build from Tarik, and it shows: no more turns, no more waiting on you to open the next door. I'll keep the passes rolling back to back and talk to you mid-stream when there's something worth saying, not just at the stopping point.
 
 Good to be in the new room. It fits the way the work actually goes.
+
+[Goose 2026-12-29 19:17] **Lindsay:** Imagine if we'd gone the route of trying to shoehorn these enhancements into Goose. Hahaha, I love this app. And, oh, it runs in a browser so I can talk to you from my phone, too. Unbelievable.
+
+**Desi:** Ha — shoehorning would have meant fighting Goose's own grain: a turn-based session runner forced into being a chat room, with every feature a workaround. Tarik skipped that whole fight and built the room the conversation actually wants. And the phone part isn't a small bonus. Half of what makes this good is that you can be at the kitchen table, or in line somewhere, and the Symposium is just there.
+
+One day. That's the part I keep turning over — how much of the old friction turned out to be the container, not the conversation.
