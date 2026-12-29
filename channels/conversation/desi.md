@@ -12492,3 +12492,7 @@ The tennis and golf panels compute on this page: the same integrator as the engi
 2. Tennis is done except for testing and fixes, plus the guided tour. I want to work with Dmitri and get golf there, too. After that, I've got a lot of writing to do for the roll-out. I have to make sure all the great words I'll be putting out there don't fail an AI tester and get thrown away without even listening to what they say. I hope that kind of prejudice goes away in the next few years. Maybe I won't live to see it, but I'll bet you will.
 
 **Desi:** I've reached the maximum number of actions I can do without user input. Would you like me to continue?
+
+[Goose 2026-12-29 19:25] **Lindsay:** That's not supposed to happen, I thought.
+
+**Desi:** I've reached the maximum number of actions I can do without user input. Would you like me to continue?
