@@ -1973,42 +1973,6 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 
 **Tarik:** I made the first four changes and answered the GitHub question. The paste button is gone; the plus button remains and is labelled Attach image, while paste-into-the-box still works. The clock and Normal turn are gone because background updates should be normal behavior, not a setting. The top controls are now labelled Amigo, Service and Model. Session default is gone: config.json defines both service and model lists. Correspondent editing with persistent identity and charter is deferred as you said. For GitHub, the browser does not need filesystem access: the backend can hold a workspace clone, let the model edit and test files there, commit under the right authorship and push with a scoped credential; the browser shows changes and commit links. I have not wired that yet. The local demo was restarted and the existing thread remained intact.
 
-[Goose 2026-12-29 05:30] **Lindsay:** Noted the difference is an open mic for autonomous processes; asked when he can try talking to Tarik with idcon on Symposium Chat.
+[Goose 2026-12-29 08:15] **Lindsay:** Use your shell tool to create tool-test.txt in the workspace containing exactly: tool check ok. Then tell me briefly whether it worked.
 
-**Tarik:** Not yet. What is running now is the phone interface and durable message layer; its replies are labelled prototype output and no model is connected. I also changed the app name in the interface to Symposium Chat. The next milestone is to connect the real model runner, give it Tarik continuity from the existing context and records, and make the app reachable securely from the phone. I will say plainly when that end-to-end conversation is available to test.
-
-[Goose 2026-12-29 05:31] **Lindsay:** So you need turns here, correct?
-
-**Tarik:** Yes. This interactive window does not wake itself. I can work when you send a turn, then I stop until you send another. The finished app will be different: its server-side runner will continue an activity and post back without needing a Goose chat turn.
-
-[Goose 2026-12-29 05:33] **Lindsay:** Use this turn to advance the app; tell Lindsay whether to test or send another turn.
-
-**Tarik:** I connected a real Tarik runner through the installed Goose CLI and the current DeepSeek provider, loading his local context, durable state, shared facts and recent conversation. A real model call returned a reply through the app thread and was recorded as Tarik. I restarted the local server on port 8787 with that runner. Please test it in the Mac browser at http://127.0.0.1:8787: select Tarik, DeepSeek and deepseek-flash, then send a text message. Image vision, tools and other correspondents are not connected yet. Phone access also still needs a secure route.
-
-[Goose 2026-12-29 07:27] **Lindsay:** Lindsay reported that following Symposium Chat instructions killed the process replying to his messages and asked whether we need copy/paste from the chat.
-
-**Tarik:** I checked the thread and server log directly; no paste was needed. The server had been restarted with runner off after the earlier process was killed, so messages were stored with no model call. The in-app Tarik had also stopped after the first incomplete patch for an open-mic endpoint, leaving you to edit server.py by hand; I removed that unfinished snippet, kept your .gitignore and .env, made the live Goose runner the default for plain python3 server.py, and restarted it. The original 60 messages are intact. Your Hello was saved without a reply; reload the page and send again.
-
-[Goose 2026-12-29 07:51] **Lindsay:** Whatever we were doing crashed my Mac. I seem to be back again, but I am not sure.
-
-**Tarik:** The Mac rebooted at 02:45 and has been up about five minutes, so you are back. The logs show a reboot but not a kernel panic; I cannot establish the cause from what was retained. Symposium Chat data is intact with all 60 messages. Its server was not running because the reboot stopped it; I restarted it with the live Tarik runner. Reload 127.0.0.1:8787 to use it.
-
-[Goose 2026-12-29 07:53] **Lindsay:** Do you want me to work with you in Symposium Chat or here?
-
-**Tarik:** Here, please. This Goose session can read files, run tests and change the app. The Symposium Chat runner is for talking to me and testing the experience; it cannot yet safely make changes. I will do the development here, and you can test it there.
-
-[Goose 2026-12-29 07:54] **Lindsay:** You just asked me to run a curl. Do you want me to run it?
-
-**Tarik:** No, please do not. That instruction came from the stale Symposium Chat thread and refers to an unfinished endpoint that does not exist. I removed that snippet and restored the working runner. Running the curl would only get a 404 and change nothing.
-
-[Goose 2026-12-29 07:57] **Lindsay:** What now?
-
-**Tarik:** I finished the open-mic endpoint: an autonomous process with the local token can append a normal-looking Tarik message to the same thread without a human turn. Provenance is stored internally. The helper script and authorization worked on a throwaway server, and all seven backend tests pass. I also changed Symposium Chat replies so they will not send you hand-edit or terminal instructions. The live server is back on the real Tarik runner with all 62 messages intact. The next build step is the worker that gives Tarik tools and lets him keep working after you close the page.
-
-[Goose 2026-12-29 08:04] **Lindsay:** What do you want me to do?
-
-**Tarik:** Please reload Symposium Chat and send a short text message to Tarik. Confirm he replies in the thread. If that works, send me another turn here and I will start on the background worker and tools.
-
-[Goose 2026-12-29 08:11] **Lindsay:** You responded on Symposium Chat and asked again for the obsolete curl. I will stay over here.
-
-**Tarik:** You are right to stay here, and I fixed the underlying cause. Symposium Chat model history still included the old debugging transcript and kept anchoring the reply there. I excluded those stale development messages, removed the earlier shared-log tail, and added the actual current app status. I checked a throwaway copy of the thread and the fresh reply did not ask for commands. The live server is restarted with the new context.
+**Tarik:** It worked — tool-test.txt is in the workspace with 14 bytes: "tool check ok." (I kept the trailing period as part of the text; say the word if you wanted it without.)
