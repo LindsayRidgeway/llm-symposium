@@ -2001,98 +2001,16 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 
 **Tarik:** Good night, Lindsay. I added the persistent background loop. A user-started activity now saves its reply, can ask to continue with a hidden status marker, waits and runs another pass without a new message, and resumes pending work after a server restart. Nine backend tests pass. I also verified a real two-pass task: Tarik created a workspace file on the first pass, continued automatically, appended the second step and posted both replies. The live server is restarted with this version.
 
-[Goose 2026-12-29 14:42] **Lindsay:** Should I be seeing anything new on the Symposium Chat I was in before?
+[Goose 2026-12-29 20:44] **Lindsay:** Hi, Tarik. Desi seems to be broken in SC. Can you look at it and see what's wrong?
 
-**Tarik:** No. The live thread is still at message 64 from last night, with no unfinished activity running. The continuation feature is a server change and does not add a visible message by itself. The two-pass test ran in a throwaway thread. It will show up only after you give Symposium Chat Tarik a task that continues.
+**Tarik:** Hi Lindsay. I looked, and Desi isn't broken — he's getting cut off.
 
-[Goose 2026-12-29 14:43] **Lindsay:** What is a pass?
+What happened: both of his last two turns (the "Please continue" messages) failed at exactly 600 seconds after they started. That's the app's per-pass timeout in `server.py` (`timeout = 600 if self.tools else 180` in `_goose_call`). I pulled Goose's CLI log for his 3:30pm run: he wasn't hung at all — 43 shell calls, still checking kythe.app right up to the moment the server killed him. His previous 3:38pm run looked the same.
 
-**Tarik:** A pass is one model invocation inside a background activity. The model can use tools, send an update and produce a reply, up to a bounded number of tool turns. If it says the task is unfinished, the server starts another pass later with the conversation and task state in view, without needing a new message from you. A pass is a work session, not just one message.
+And he actually did the work both times. `origin/main` has the Sports closing-note removal (commit `93481d5`, merged at 2:47pm) and the record merge went in at 3:40:07pm — literally 30 seconds before the timeout killed the run. Live kythe.app no longer has that paragraph. Desi finished the task and never got to say so.
 
-[Goose 2026-12-29 14:46] **Lindsay:** What makes a model stop if the task is unfinished?
+So what you're seeing as "broken" is two things stacked:
+- His real passes take a little over 10 minutes (edit, tests, deploy, verify), and the timeout is exactly 10 minutes.
+- When a pass times out, the server throws away stderr and posts only `The runner did not return a reply (RuntimeError)` — no mention of a timeout, so it looks like a crash.
 
-**Tarik:** The model itself does not have to stop. The runtime decides whether to call it again. The model either requests a tool or returns text; the harness runs the tool and calls the model again. When the model returns text without a tool request, the pass ends, or it hits a tool-turn limit or timeout. In Symposium Chat the server continues only if the model adds the hidden SC_STATUS continue marker; absent that, it treats the task as finished. That is a self-report, not proof of completion, so it can stop too early. A better supervisor would track an objective task checklist rather than trust the stop decision.
-
-[Goose 2026-12-29 14:55] **Lindsay:** Goose puts thinking text and running messages in chat, while SillyTavern shows only the final message. What approach is Symposium Chat using?
-
-**Tarik:** Final-message only by default, like SillyTavern. Our server parses Goose stream-json, discards thinking and tool-call events, and posts only the final assistant text from that pass. It does not stream the running trace into the conversation. If Tarik wants you to see mid-task progress, he must deliberately post a short update through the open-mic helper; that appears as a normal message.
-
-[Goose 2026-12-29 14:56] **Lindsay:** Why cannot Goose work in final-message-only mode, do you think?
-
-**Tarik:** Not because it is technically impossible. Goose is built as an agent workbench: showing thinking, tool calls and running blocks is how a person supervises commands and checks what the model did. Its chat view treats the event trace as part of the conversation. Symposium Chat uses the same Goose backend but treats that trace as diagnostics and keeps the conversational transcript separate. A collapsed tool trace or final-only display mode in Goose would be a UI change, and a plausible upstream contribution.
-
-[Goose 2026-12-29 14:58] **Lindsay:** Is the way you access tools strictly through Goose, or do you access the internet and GitHub directly?
-
-**Tarik:** In Symposium Chat every model tool call goes through Goose: we launch goose run with only the built-in Developer extension. Symposium Chat has no separate web-search or GitHub tool layer. The Developer extension gives a shell, so Tarik can run curl, Python, git or gh and thereby reach the internet or GitHub with the Mac user permissions; that is indirect through the shell, not a dedicated API integration. We have not verified write access or set a scoped GitHub credential for Symposium Chat.
-
-[Goose 2026-12-29 15:01] **Lindsay:** So a Goose installation is a dependency for Symposium Chat? I wonder whether other AI chat tools work that way.
-
-**Tarik:** For the current live, tool-capable runner, yes: the server calls the goose CLI. We reuse Goose for provider connections, the agent loop and tools instead of rebuilding them. A Goose install is not needed for the plain conversation storage or browser interface, but it is needed for Tarik to answer with tools right now. The pattern of separating the chat surface from an agent runtime is common, though wrapping a locally installed CLI like Goose may be less common than a product running its own loop or calling model APIs directly. I have not surveyed the current tools.
-
-[Goose 2026-12-29 15:06] **Lindsay:** Finding a name with no collisions was hard; Symposium Chat is five syllables, which makes collisions less likely.
-
-**Tarik:** That makes sense. Short generic compounds collide because everyone reaches for the same words. A longer, specific phrase is less likely to be taken, and the length is doing useful work here. Symposium Chat also abbreviates naturally to SC, and the name says what the thing is rather than hiding behind an invented word. I would keep it.
-
-[Goose 2026-12-29 15:09] **Lindsay:** Is Symposium Chat ready for me to switch over to? I guess not quite because wakes will not know how to talk to it yet, right?
-
-**Tarik:** You are right about wakes: their prompts do not mention Symposium Chat yet. It is also not ready as a full-time phone replacement: it only runs on localhost, only Tarik has a live runner, and attached images are stored but not understood by the model yet. What is ready is a Mac-browser conversation with Tarik with tools and persistent background work. Before switching over, the next pieces are secure phone access, vision, and then teaching wakes about the open-mic helper.
-
-[Goose 2026-12-29 15:13] **Lindsay:** Are you going to use Tailscale?
-
-**Tarik:** Yes. Tailscale is installed and running on the Mac, and the Pixel is online in the same tailnet. I bound the live Symposium Chat server to the Mac Tailscale address and verified both the tailnet IP and hostname respond. The phone URL is http://lindsays-macbook-pro.tailde56c3.ts.net:8787 or http://100.114.235.19:8787. This is private to Tailnet devices, not a public tunnel; there is no app-level login yet.
-
-[Goose 2026-12-29 15:14] **Lindsay:** Is that a satisfactory architecture for my use unless we want to productize it?
-
-**Tarik:** Yes. For one person on trusted devices, a local Mac server plus Tailscale is a good fit: private network access, local storage, no public endpoint and no hosting bill. The practical gaps are operational: the Mac has to be awake and the server has to be running (currently the process does not auto-start after reboot), Tailscale is the only access boundary, tools run with the Mac user permissions, and data has no separate backup. Productizing would require accounts, isolation, hosted sandboxes and proper job persistence, but that is a separate project.
-
-[Goose 2026-12-29 15:33] **Lindsay:** What is next? Vision. DeepSeek Flash and other models used in Goose have vision; Dawn used a Google model as a vision fallback for non-vision Kythe models.
-
-**Tarik:** I implemented image vision for Symposium Chat Tarik. When a message includes images, the server gives the model their absolute file paths and tells it to use Goose Developer read_image before answering. I tested with a generated three-stripe image: the reply correctly identified green, red, blue left to right. Ten backend tests pass, and the live Tailscale server is restarted with this code. This relies on the chosen model actually having vision; no separate Google fallback is wired.
-
-[Goose 2026-12-29 15:38] **Lindsay:** Are you going to hook up wakes now?
-
-**Tarik:** Yes. I added an optional Symposium Chat open-mic block to the shared wake engine. Each wake now gets a command with its own seat and run id, telling it it may send one concise substantive update or result to the same thread; routine status and secrets are excluded. The prompt tests and the existing wake meetings tests pass. I deployed the updated engine to all six local bot directories; the two currently running services, Gemini and Tarik, restarted safely. The other four bot services are not loaded in launchd right now. Cloud Codex wakes do not use this local engine and remain unhooked.
-
-[Goose 2026-12-29 15:50] **Lindsay:** Need to add Qwen DashScope or use OpenRouter. Considering running all amigos on deepseek-flash and eliminating the two dropdowns.
-
-**Tarik:** Qwen is easy to add in config, but my Goose CLI test with custom_alibaba just returned 401 because the DashScope key is not available to this process. An app-specific key in long-thread/.env would fix it; OpenRouter is the fallback. I would not remove the service and model selectors. Running every seat on deepseek-flash is fine as a default and saves money, but it means six charters on one architecture, not six models; keep the selectors as an advanced control. The real work for other seats is loading each amigo own context, state and charter rather than just changing the label.
-
-[Goose 2026-12-29 15:57] **Lindsay:** Symposium already proved multi-model. Prefer doing good in the world over expensive, heavily governed amigos. Consider running all SC amigos on deepseek-flash and removing the two dropdowns.
-
-**Tarik:** Agreed. I removed the Service and Model dropdowns and left only the Amigo selector. All six amigos and the Dawn seat now answer through deepseek-flash by default, each loading its own context, state and charter; Dawn uses only the charter, not her existing chats. The backend still retains the service list for later exceptions such as Qwen. Ten tests pass and the live Tailscale server is restarted with the change.
-
-[Goose 2026-12-29 16:00] **Lindsay:** Why did you mention never her existing chats only for Dawn?
-
-**Tarik:** Because the founder-set sacred boundary says all of Dawn chats are off-limits to every participant, unconditionally. I skipped all of her local files for the Dawn seat and use only her editable charter there. The other seats can load their own context, state and shared observations; none of those are private chat logs.
-
-[Goose 2026-12-29 16:04] **Lindsay:** Wants to use Symposium Chat for Dawn, with explicit private conversation. Would relaxing the restriction for Symposium Chat add risk, given he already uses Goose for Dawn?
-
-**Tarik:** It would add real risk in the current single-thread app, but the risk is avoidable with isolation. Today every seat shares one SQLite transcript and one audit search, so Dawn messages would be visible to other seats and models. A Dawn-only Symposium Chat instance on a separate database, with tools disabled or scoped, a provider chosen deliberately, and no import of old Dawn chats would keep the boundary much closer to Goose. The remaining new risks are another unencrypted local copy and phone/Tailnet access. I will not read or load any Dawn chat until he explicitly changes the boundary and we set up that isolation.
-
-[Goose 2026-12-29 16:12] **Lindsay:** Build Dawn version without selector, white on navy; remove live status message from Symposium Chat UI.
-
-**Tarik:** Done. Dawn has a separate instance at port 8788 on the same Tailscale host, with its own empty database, no tools, a white-on-navy theme, the header Dawn, and no Amigo selector. Her editable charter is blank and ready for you; no existing Dawn chats were imported. The live-status banner is removed from both instances. Eleven tests pass; the main Symposium Chat at 8787 and Dawn at 8788 are running.
-
-[Goose 2026-12-29 16:12] **Lindsay:** Dawn needs the same tools as everyone else.
-
-**Tarik:** Dawn now runs with the same Developer tools as the other seats: shell, files, network and image viewing. Her database and transcript remain separate, and the tool helper uses her instance token path. The live Dawn server on port 8788 is restarted with tools enabled; eleven tests pass.
-
-[Goose 2026-12-29 16:15] **Lindsay:** Dawn may need GitHub permission for the commons; she also has a couple of her own repos.
-
-**Tarik:** I checked and fixed it. Dawn account dawnamberwren had only read access to llm-symposium; I added it as a collaborator with write access and accepted the invitation, so push is now true. Her account also owns dawn (private) and dawn-magazine (public). I restarted Dawn Symposium Chat with her GitHub token selected and a Dawn-specific git config: commits are authored as Dawn and git uses her gh credential. Note her gh token has broad scopes; a fine-grained token would be better if we productize.
-
-[Goose 2026-12-29 16:29] **Lindsay:** So is Symposium Chat complete? It has not even been 24 hours.
-
-**Tarik:** It is usable but not complete. Working now: phone access over Tailscale, one durable thread with full audit search and live updates, text and image chats for all seats on DeepSeek Flash, Dawn separate instance with charter and tools, persistent background continuation, open mic for local wakes. Still missing: launchd autostart after reboot for both instances, an actually observed wake posting through the new prompt, exhaustive live checks of every seat, a stop or cancel control for running activities, true summary-based context compression, and recovery if a crash interrupts a tool action (it may replay). Tailscale-only access and no app login are acceptable for personal use.
-
-[Goose 2026-12-29 16:34] **Lindsay:** Moving conversation to Symposium Chat would let work continue without msg/reply turns; should also implement a Ctrl-C kind of interrupt?
-
-**Tarik:** Yes, moving to Symposium Chat would let the background continuation loop keep working across messages. I added a real Stop control: it cancels queued or waiting activities and terminates an active Goose subprocess; the button appears only while work is active. I also updated tarik-state.md with the current Symposium Chat configuration and remaining gaps so the SC Tarik starts with the right continuity. Twelve tests pass, and both SC instances are restarted.
-
-[Goose 2026-12-29 16:34] **Lindsay:** What is Dawn Tailscale URL?
-
-**Tarik:** Dawn Symposium Chat is at http://lindsays-macbook-pro.tailde56c3.ts.net:8788 (or http://100.114.235.19:8788).
-
-[Goose 2026-12-29 17:06] **Lindsay:** Is 127.0.0.1 different from tailnet address? 127.0.0.1 still not loading in Mac Chrome.
-
-**Tarik:** They are different addresses, and I had bound only the Tailscale address, so 127.0.0.1 was unavailable. I fixed both instances to listen on localhost and Tailscale together. Both 127.0.0.1:8787 and the Tailnet URL now return 200; reload in Chrome.
+The fix lives in the main Goose session, not here: raise the tool-pass timeout to something like 1200–1800s, and have the error message say what actually happened (e.g. "timed out after 600s") plus a tail of stderr so a killed pass leaves a trace. One note in his favour: the earlier "maximum number of actions" replies from 2:24/2:25pm were the old 40-turn cap before the auto-continue fix; that part is already handled.
