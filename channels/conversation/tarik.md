@@ -2004,3 +2004,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:42] **Lindsay:** Should I be seeing anything new on the Symposium Chat I was in before?
 
 **Tarik:** No. The live thread is still at message 64 from last night, with no unfinished activity running. The continuation feature is a server change and does not add a visible message by itself. The two-pass test ran in a throwaway thread. It will show up only after you give Symposium Chat Tarik a task that continues.
+
+[Goose 2026-12-29 14:43] **Lindsay:** What is a pass?
+
+**Tarik:** A pass is one model invocation inside a background activity. The model can use tools, send an update and produce a reply, up to a bounded number of tool turns. If it says the task is unfinished, the server starts another pass later with the conversation and task state in view, without needing a new message from you. A pass is a work session, not just one message.
