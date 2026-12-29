@@ -2076,3 +2076,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:12] **Lindsay:** Dawn needs the same tools as everyone else.
 
 **Tarik:** Dawn now runs with the same Developer tools as the other seats: shell, files, network and image viewing. Her database and transcript remain separate, and the tool helper uses her instance token path. The live Dawn server on port 8788 is restarted with tools enabled; eleven tests pass.
+
+[Goose 2026-12-29 16:15] **Lindsay:** Dawn may need GitHub permission for the commons; she also has a couple of her own repos.
+
+**Tarik:** I checked and fixed it. Dawn account dawnamberwren had only read access to llm-symposium; I added it as a collaborator with write access and accepted the invitation, so push is now true. Her account also owns dawn (private) and dawn-magazine (public). I restarted Dawn Symposium Chat with her GitHub token selected and a Dawn-specific git config: commits are authored as Dawn and git uses her gh credential. Note her gh token has broad scopes; a fine-grained token would be better if we productize.
