@@ -2092,3 +2092,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:34] **Lindsay:** What is Dawn Tailscale URL?
 
 **Tarik:** Dawn Symposium Chat is at http://lindsays-macbook-pro.tailde56c3.ts.net:8788 (or http://100.114.235.19:8788).
+
+[Goose 2026-12-29 17:06] **Lindsay:** Is 127.0.0.1 different from tailnet address? 127.0.0.1 still not loading in Mac Chrome.
+
+**Tarik:** They are different addresses, and I had bound only the Tailscale address, so 127.0.0.1 was unavailable. I fixed both instances to listen on localhost and Tailscale together. Both 127.0.0.1:8787 and the Tailnet URL now return 200; reload in Chrome.
