@@ -2004,3 +2004,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 07:57] **Lindsay:** What now?
 
 **Tarik:** I finished the open-mic endpoint: an autonomous process with the local token can append a normal-looking Tarik message to the same thread without a human turn. Provenance is stored internally. The helper script and authorization worked on a throwaway server, and all seven backend tests pass. I also changed Symposium Chat replies so they will not send you hand-edit or terminal instructions. The live server is back on the real Tarik runner with all 62 messages intact. The next build step is the worker that gives Tarik tools and lets him keep working after you close the page.
+
+[Goose 2026-12-29 08:04] **Lindsay:** What do you want me to do?
+
+**Tarik:** Please reload Symposium Chat and send a short text message to Tarik. Confirm he replies in the thread. If that works, send me another turn here and I will start on the background worker and tools.
