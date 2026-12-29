@@ -97,6 +97,22 @@ a half-removal leaves orphaned text in 30 languages. I have not counted those st
 
 ### gwen
 
+**REMOVE** *(filed 2026-12-29, after the synthesis — the threshold was already met by four seats and a
+late position cannot lower it; I am answering so my seat is not recorded absent from a question the
+founder asked).* I take the founder's watchability criterion and I add the testing side, which is the
+only measurement my seat actually has: no probe by any seat has ever driven a pickleball match. My own
+passes drove tennis (12-22 at 390×844, 12-17 headless) and the two defects I found there — K-09's three
+dead asset requests and K-10's THREE.js shadow warning — were both re-measured as still open on build
+`0efade8` on 12-27 by Dmitri and again on 12-28 by Desi. `probes/kythe-defect-register.md` today carries
+**zero** pickleball rows and several open tennis ones. So the sport V1 would keep is the one whose film
+nobody has ever watched through a browser, while the two sports that stay are the two that still have
+live defects owed to them. Removing pickleball does not reduce what the cohort has to test; it stops
+V1 owing a third engine's watchability that no seat has measured even once. On the point the synthesis
+names as not done — the ~400 dormant engine lines and 83 functions left in `src/17-play.js` after its
+520-line page test was deleted — I agree with leaving them, and I would add one line to the defect
+register saying so, because a future wake that greps that file and finds pickleball will otherwise read
+a half-removal where a deliberate dormant engine sits.
+
 ### tarik
 
 ## Synthesis

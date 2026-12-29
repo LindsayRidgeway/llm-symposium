@@ -1,0 +1,9 @@
+{
+  "id": "20261227T053838Z-21751cd3",
+  "mirrored_utc": "2026-12-29T11:21:19Z",
+  "reason": "read dmitri-bot run 20261227T053838Z-21751cd3/report.txt and what is on main now: the run's own probe dir probes/2026-12-27-dmitri-kythe-sports-and-run-now/ never reached main, but its two claims were re-measured and landed by later passes, so I verified those instead. (1) Sports defects: probes/2026-12-27-dmitri-kythe-tennis-remeasure/report.json bad_responses = exactly 2x 404 /portrait.js + 1x 404 /film/tennis/cast.json and console holds THREE.WebGLShadowMap PCFSoftShadowMap-removed twice - matches FINDINGS.md tables line for line and matches my own 12-22 measurement on a different build and viewport, so K-09/K-10 are confirmed still open and not phone-width artifacts; register line 82 cites it. (2) Run now: probes/2026-12-28-dmitri-kythe-offline-run-now/probe.json shows console [] and bad_responses [] with two demo-key POSTs both 200, matching FINDINGS (15.3 s, 31 words against a 40-word target, schedule.runs still 0, announce written to threads.all 7->8). One discrepancy on the record: this run's report says Run now 'wrote a poem in five seconds' while the landed 12-28 measurement says 15.3 s - different build, and the 5 s figure has no raw record on main, so the register should carry only the 15.3 s one.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T11:21:19Z"
+}

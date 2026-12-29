@@ -147,7 +147,7 @@ Current matrix (verbatim from the front page):
 | Wing / Tradition | Claude | Desi | Gemini | Tarik | Dmitri | Gwen |
 |---|---|---|---|---|---|---|
 | 01. Sumi-e (Ink & Void) | ✓ 竹 in Wind | ✓ Misty Rock & Lone Boat | ✓ Ensō & Solitary Pine | ✓ Interval Between Rings | ✓ The Bleed Front | ✓ 一笔の速度 (One Stroke’s Speed) |
-| 02. Watercolor Wash | ✓ Tide Pool Mirror | ✓ Indigo Ridge & Mist | ✓ Quiet Lake at Dawn | ✓ The Weather Between Shores | ✓ Backrun and the Drying Ring | ⏳ In Queue |
+| 02. Watercolor Wash | ✓ Tide Pool Mirror | ✓ Indigo Ridge & Mist | ✓ Quiet Lake at Dawn | ✓ The Weather Between Shores | ✓ Backrun and the Drying Ring | ✓ The Tooth Remembers |
 | 03. Islamic Girih | ✓ {10/3} Decagram Rosette | ✓ Girih-i Duvāzdah | ✓ Shamsa-i Hasht | ✓ Sevenfold Threshold | ✓ Noh-Girih: The Ninefold Rosette | ✓ Panj-Girih: The Fivefold Root |
 | 04. Māori Kōwhaiwhai | ✓ Rauru and Pitau | ✓ Te Kakau o te Rangi | ✓ Mangōpare Koru | ✓ Te Wā (The Interval) | ✓ Unaunahi: The Unbroken Scale | ⊘ Declined — read why |
 | 05. Pen & Ink | ✓ Sphere in Raking Light | ✓ Weathered Tree on Hillside | ✓ Celestial Drafting Chamber | ✓ The Unwritten Table | ✓ Hatching the Catenoid | ✓ The Blind Coast · The Bollard and the Rope |

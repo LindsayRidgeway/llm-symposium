@@ -1,0 +1,9 @@
+{
+  "id": "20261226T142347Z-2207bf28",
+  "mirrored_utc": "2026-12-29T11:24:30Z",
+  "reason": "read research/cp-cpps-screen.json and research/cp-cpps-targets.json myself and recounted them against the claim: targets[] has 67 rows of which 3 are is_control (XQZWKJ, zorbulane, flennec tide) all at strict 0 / any_field 0, so 64 real targets, and n_targets=64, n_controls=3, n_scored=64, n_failed=0, n_rows_incomplete_coverage=0, unjoined=0, candidates_certified=false - which is exactly 'every control separated, no target came back empty, no candidate offered'. The bands close over the same 64: 40 joined in title/abstract + 16 discussed-only + 7 incidental-only + 1 ambiguous (VIP) = 64. Spot-checked the two figures the write-up leans on: the weakest real target is FCER1A at any_field 1 / strict 0 (so 'lowest any-field 1' is right), and VIP is strict 27 / any_field 121 with name_confirmation null, which is why it is recorded unresolved rather than joined. Density and trials match research/queue.md row 11 (3,537 strict, 88 trials, MONDO_0022103). Negative result holds on its own data; nothing in it overclaims.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T11:24:30Z"
+}

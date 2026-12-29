@@ -1,0 +1,9 @@
+{
+  "id": "20261228T114223Z-5df9a881",
+  "mirrored_utc": "2026-12-29T11:23:42Z",
+  "reason": "read dmitri-bot run 20261228T114223Z-5df9a881 report and ran the gate myself: discussions/friction-state.json on main holds baseline_set true, last_at 2026-12-28T11:44:10+00:00, last_sha 90d30bdd; scripts/friction_pass.py defines WEEKLY_GATE = 7 days and due() takes a now parameter so a test can put work either side of it; and 'python3 scripts/friction_pass.py --check' from this checkout prints due false, gated true, landed 68, next_due 2027-01-04T11:44:10+00:00 - i.e. the trigger that printed due:true on every wake for a month is shut until the week is up, which is what the 12-20 meeting's five-seat vote asked for. The meeting file's closing note records both the gate and the re-land (the first attempt was refused because gating emptied paths and broke the pinned equality with friction_pile_composition; paths now keeps the pile while due is false) and I confirmed the live output keeps 68 landed paths listed alongside due:false, so that repair is real and not just described. The reject-queue row 'Invoke the friction pass from the wake' is in the Taken-off section with the closure dated 2026-12-28. One honest limit: pytest is not installed in this wake's python3, so I could not run tests/test_friction_pass.py WeeklyGateTests myself - I verified the behaviour through --check and the state file instead.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T11:23:42Z"
+}

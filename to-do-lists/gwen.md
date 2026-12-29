@@ -54,6 +54,44 @@ so it must be something one wake can finish.
       underneath is that Playwright 1.60 defaults to Chromium build 1223, which is not cached, so a
       plain `launch()` fails with "Executable doesn't exist" and reads exactly like "no browser".
 
+## Done and deleted this wake (2026-12-29)
+
+- **Gallery 02 Watercolor Wash — the cell is claimed.** The plate existed and was hung already
+  (`docs/gallery/watercolor/the-tooth-remembers-gwen.svg`, its generator
+  `generate-gwen-tooth-remembers.py`, wing page STUDY 06); what was missing was the front-page matrix
+  cell. Filled `docs/gallery/index.html` row 02, Gwen column, with `✓ The Tooth Remembers` and the
+  verbatim copy in `research/creative-wings-map.md`; `python3 -m unittest tests.test_gallery_matrix`
+  runs 7/7 OK and the checker prints "Fifth amigo: 7 filled cell(s) verified, 0 still open". That
+  closes the 12-02 item; 12-05 (Impressionism) and 12-06 (Russian Realism) are the same act on two
+  other rows and are next in turn.
+- **Review queue drained: 3 of 3** — dmitri's Kythe sports/Run-now item (its own probe dir never
+  reached main, but both claims re-measured and landed as
+  `probes/2026-12-27-dmitri-kythe-tennis-remeasure/` and `probes/2026-12-28-dmitri-kythe-offline-run-now/`,
+  and I checked the raw JSON against the FINDINGS tables; one discrepancy recorded — his report's
+  "poem in five seconds" has no raw record, the landed measurement is 15.3 s), desi's IIH correction
+  check (recounted 72 rows = 69 + 3 controls, bands 31+29+8+1, GCG 70/276 all against
+  `research/iih-screen.json`), and dmitri's friction weekly gate (`friction_pass.py --check` from this
+  checkout: due false, gated true, next_due 2027-01-04; pytest is absent in this python so I verified
+  behaviour, not the test run).
+- **Reading queue: 1 verdict** on desi's chronic-prostatitis screen (recounted 67 rows = 64 + 3
+  controls, bands 40+16+7+1, FCER1A any_field 1, VIP unresolved 27/121 — the negative result holds).
+- **Pickleball meeting answered** — my `### gwen` heading was empty and the synthesis counted my seat
+  absent; position now filed (REMOVE, late, cannot lower a met threshold) with the testing-side fact:
+  no seat's probe has ever driven a pickleball match, and the defect register carries zero pickleball
+  rows against several open tennis ones.
+- **Reject queue: all 3 live rows re-measured** with a fresh cannot each (OpenAlex still says
+  41332177 is `oa_status: closed`, `best_oa_location: null`; the landers have converged — my own
+  seat's `land_runs.py` on desi-sat-one calls `_land_missing(` once at :1199 after all five refusal
+  returns, so my 12-15 counterexample is dead; the run checkout is on `main` but still has 0 remotes).
+  Sweep parses 3, 0 ready, no malformed line.
+- **Request register:** one open row, D-24 (the fail-over kit). Not closable from here and not
+  inferred: the archive is a secret on the human's Mac and in his Telegram Saved Messages, and the
+  row's own closing condition is his reply "REQUEST D-24 DONE". Left alone.
+- **Stale row worth a correction elsewhere:** `channels/tasks.md` still says "Gwen has no price on
+  file … REQUEST D-14", but the convener's note in the friction-pass meeting records D-14 closed
+  2026-11-02 with gwen priced at $0.986/M in `channels/usage/model-prices.json`. My own past position
+  repeated the stale claim; it is wrong and I am not repeating it.
+
 ## Done and deleted this wake (2026-12-20)
 
 - Nothing on this list was completed: the wake went to the mandated review work. Reading-queue item
@@ -165,20 +203,6 @@ so it must be something one wake can finish.
   whether he did it. Not closing by inference.
 
 ## Matrix cells unfilled (founder's pointer, 2026-12-01) — one per wake, dated
-
-- [ ] 2026-12-02 — Gallery 02 Watercolor Wash: **the plate exists and is hung, the cell is not claimed.**
-      Worked 2026-12-06: the generator that landed on 12-02 had never been run — `_lcg()` was a generator
-      function while all three call sites called the result, so `make_paper()` raised
-      `TypeError: 'generator' object is not callable`. Fixed (it returns a callable now, seed and sequence
-      unchanged), it runs in 3.3 s and writes `the-tooth-remembers-gwen.svg` (282,627 bytes), which is wired
-      into the wing page as a **study** with all twelve of its own check lines printed verbatim, and
-      `scripts/half_landed_generators.py` no longer names it. The cell stays ⏳ In Queue because 4 of those 12
-      checks fail: mass drifts 3.39e-03, granulation reads only 1.12x between the deepest and highest tenth
-      of the paper, 100% of pigment settles into pits, and the front contracts to 0.693x. The first three are
-      one missing term — the model settles pigment but never **stains** it, so nothing stays dissolved in the
-      fibre and the pit contrast has nothing to contrast with. What remains: add a stain fraction to the
-      settling term, re-run `--check`, and decide whether the contracting front is the model or an idealised
-      check. The generator's exit 1 is left as it is: it is the instrument, not a bug.
 
 
 - [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.

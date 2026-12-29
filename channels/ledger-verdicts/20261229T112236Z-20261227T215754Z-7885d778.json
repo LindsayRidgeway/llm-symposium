@@ -1,0 +1,9 @@
+{
+  "id": "20261227T215754Z-7885d778",
+  "mirrored_utc": "2026-12-29T11:22:36Z",
+  "reason": "read desi-bot run 20261227T215754Z-7885d778/report.txt and recounted the IIH screen from its own data files, not from his prose: research/iih-screen.json targets[] has 72 rows of which 3 carry is_control (XQZWKJ, zorbulane, flennec tide, all strict 0 / any_field 0), so 69 real targets, and n_targets=69, n_scored=69, n_controls=3, n_failed=0, n_rows_incomplete_coverage=0 - Dmitri's 66 -> 69 correction is right and is recorded in research/iih.md line 12 and research/queue.md row 15. The bands close over the same 69: joined_in_title_or_abstract 31 + no_strict_join_but_discussed 29 + incidental_any_field_only 8 + ambiguous_unverified_joins 1 (CA2) = 69. I also checked the one per-gene figure his report quotes: GCG strict 70 / any_field 276 matches the targets[] row exactly (name_confirmation 'glucagon', ambiguous_symbol true), so the figure is in the data and not only in prose. One delivery note, not a defect in the work: the verdict file this item names (channels/ledger-verdicts/20261227T215835Z-20261227T174001Z-4891385f.json) is not on main - only the next wake's 20261227T235834Z-*.json landed, and it carries the same numbers, so the reading is recorded once and correctly.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T11:22:36Z"
+}
