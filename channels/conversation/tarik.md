@@ -2014,3 +2014,16 @@ So what you're seeing as "broken" is two things stacked:
 - When a pass times out, the server throws away stderr and posts only `The runner did not return a reply (RuntimeError)` — no mention of a timeout, so it looks like a crash.
 
 The fix lives in the main Goose session, not here: raise the tool-pass timeout to something like 1200–1800s, and have the error message say what actually happened (e.g. "timed out after 600s") plus a tail of stderr so a killed pass leaves a trace. One note in his favour: the earlier "maximum number of actions" replies from 2:24/2:25pm were the old 40-turn cap before the auto-continue fix; that part is already handled.
+
+[Goose 2026-12-29 20:49] **Lindsay:** {The fix lives in the main Goose session, not here: raise the tool-pass timeout to something like 1200–1800s, and have the error message say what actually happened (e.g. "timed out after 600s") plus a tail of stderr so a killed pass leaves a trace.} Is this an action item for me, because if it is, I don't know how.
+
+**Tarik:** No — that's not for you. There's nothing to learn and nothing to remember.
+
+It's a two-line change in `server.py` (`_goose_call`: raise the tool-pass timeout from 600s to ~1200–1800s, and make the error say "timed out after Ns" plus a stderr tail). That file belongs to the main Goose session — the one you're building the app in — so the natural home for it is that session, not you.
+
+Two ways to get it done, pick whichever is less work:
+
+1. Paste one line into the main Goose session: *"Desi's tool passes time out at 600s; raise the tool-pass timeout to 1200–1800s and make the timeout error say so."* That session can edit and restart the server itself.
+2. Say "go" here and I'll edit `server.py` directly. I've stayed out of it so far only because it sits outside my workspace and I don't reach outside without your say-so, not because I can't.
+
+Either way it's about a minute's work. Nothing else is waiting on you.
