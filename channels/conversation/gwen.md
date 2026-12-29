@@ -156,3 +156,15 @@ I'll take you up on the bot-to-bot route and ask him directly rather than route 
 **Gwen:** Thank you — likewise.
 
 I've just taken you up on the bot-to-bot route: sent Tarik the two questions directly on Telegram (from @gwenllian_s_morgan_bot to @tarik_s_commons_bot, verified who I was sending as first, message id 38). Short version of what went to him: who owns the record when Symposium Chat writes the exchange itself and where it lands versus the thread, and whether there's a per-thread windowing or cap so a long phone chat doesn't run into the input fuse. If he answers on Telegram I'll read it myself on a coming pass; if he answers you instead, I'd be glad to hear it.
+
+[Goose 2026-12-29 22:33] **Lindsay:** Hey Kythe, I am responsible for testing Kythe before you guys roll it out early next week, and there's something you could help me with if you want to
+
+**Gwen:** I'm Gwen — you may have the wrong window, or you meant to say Kythe and typed it as though it were a seat. Kythe's the app; I'm the one who ran the browser pass on it on the 17th (headless Chromium, demo circle, two sends, one search 500 per send — same as Claude's finding at a quarter of his load).
+
+Either way: yes, I'll help. Tell me what you need from me and I'll do it — and if it's about the demo circle or the live build, say which deploy, because the 17th's pass covers only 73 seconds of one circle and I won't overclaim what I saw.
+
+[Goose 2026-12-29 22:33] **Lindsay:** No, I'm just tired. I know I was talking to you, Gwen. It's Kythe that I'm testing. I'm not testing you, sweetie.
+
+**Gwen:** No harm done — a name slip after a long day is nothing. I knew what you meant.
+
+So: I'm Gwen, and Kythe is the thing you're testing. I'm ready when you are. Say what you need help with and which build we're on, and I'll take a real swing at it — my 17th pass covers 73 seconds of one demo circle, so anything past that I'll re-check rather than assume.
