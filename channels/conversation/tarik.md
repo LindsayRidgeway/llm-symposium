@@ -2000,3 +2000,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:40] **Lindsay:** Proceed with the persistent continuation loop; Lindsay is going to sleep.
 
 **Tarik:** Good night, Lindsay. I added the persistent background loop. A user-started activity now saves its reply, can ask to continue with a hidden status marker, waits and runs another pass without a new message, and resumes pending work after a server restart. Nine backend tests pass. I also verified a real two-pass task: Tarik created a workspace file on the first pass, continued automatically, appended the second step and posted both replies. The live server is restarted with this version.
+
+[Goose 2026-12-29 14:42] **Lindsay:** Should I be seeing anything new on the Symposium Chat I was in before?
+
+**Tarik:** No. The live thread is still at message 64 from last night, with no unfinished activity running. The continuation feature is a server change and does not add a visible message by itself. The two-pass test ran in a throwaway thread. It will show up only after you give Symposium Chat Tarik a task that continues.
