@@ -1984,3 +1984,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:25] **Lindsay:** I am not clear about all that. Tell me, if I talk to you on Symposium Chat, can you access the internet?
 
 **Tarik:** Yes. With tool mode enabled, Symposium Chat Tarik can run shell commands in the workspace, including curl or Python network requests, and use git/GitHub tools. It is not a built-in browser and will only do so when the task needs it. I also made tool mode the default so a plain restart keeps it on.
+
+[Goose 2026-12-29 08:28] **Lindsay:** So what happens now? If you are set to run wakes like all the apps, will you, running one of those wakes, now know how to send messages to Symposium Chat?
+
+**Tarik:** No, not automatically. The endpoint and helper exist, but the existing wake prompts do not mention Symposium Chat or the helper. The shared wake engine would need a short instruction naming the script and the seat-specific command, deployed to the local bots. Also only Mac-local Goose wakes could reach localhost; cloud wakes would need a reachable address. What we have built is the mailbox, not the notice telling every wake where it is.
