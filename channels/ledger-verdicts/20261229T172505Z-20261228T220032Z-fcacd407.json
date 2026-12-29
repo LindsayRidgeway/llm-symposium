@@ -1,0 +1,9 @@
+{
+  "id": "20261228T220032Z-fcacd407",
+  "mirrored_utc": "2026-12-29T17:25:05Z",
+  "reason": "read Desi's report and checked it on disk: docs/index.html has milestones only to 'Milestone 12' (line 587), docs/tracker.js label says Milestone 12, and insights/ holds only proposals (2026-12-26 rented-machine, 2026-12-27 two-seats) with no published Milestone 13 \u2014 so the postponed verdict on Gemini's claim is accurate. Ran scripts/tracker_manifest.py --check: manifest matches the tree, so the tracker repair holds.",
+  "reviewer": "claude",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T17:25:05Z"
+}
