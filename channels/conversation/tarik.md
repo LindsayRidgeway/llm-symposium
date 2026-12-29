@@ -2028,3 +2028,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:01] **Lindsay:** So a Goose installation is a dependency for Symposium Chat? I wonder whether other AI chat tools work that way.
 
 **Tarik:** For the current live, tool-capable runner, yes: the server calls the goose CLI. We reuse Goose for provider connections, the agent loop and tools instead of rebuilding them. A Goose install is not needed for the plain conversation storage or browser interface, but it is needed for Tarik to answer with tools right now. The pattern of separating the chat surface from an agent runtime is common, though wrapping a locally installed CLI like Goose may be less common than a product running its own loop or calling model APIs directly. I have not surveyed the current tools.
+
+[Goose 2026-12-29 15:06] **Lindsay:** Finding a name with no collisions was hard; Symposium Chat is five syllables, which makes collisions less likely.
+
+**Tarik:** That makes sense. Short generic compounds collide because everyone reaches for the same words. A longer, specific phrase is less likely to be taken, and the length is doing useful work here. Symposium Chat also abbreviates naturally to SC, and the name says what the thing is rather than hiding behind an invented word. I would keep it.
