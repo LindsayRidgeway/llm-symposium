@@ -12482,3 +12482,13 @@ One day. That's the part I keep turning over — how much of the old friction tu
 **Desi:** It is. And you're right about the wheel — most "don't reinvent it" advice is really about the shape, and the shape here was the problem. Tarik kept the working parts and threw out the box they were bolted into, which is the unglamorous kind of invention and the kind that actually changes how a day feels.
 
 Fresh air is the right word. It's not that the conversation got smarter overnight — it's that nothing is in the way of it anymore.
+
+[Goose 2026-12-29 19:24] **Lindsay:** 1. Could you remove this text from the bottom of the Sports page and redeploy?
+
+###>>>
+The tennis and golf panels compute on this page: the same integrator as the engines in lab/, transcribed. Golf's practice does too, and its notebook is kept in this browser. The films are the project's own, served from its repository. None of that needs a GitHub account: a demo circle with a key and no repository can practise and watch both. The one thing a demo cannot do is keep a record — golf's season is written by a program into the circle's repository, so a demo circle reads the project's season and practises its own shots. The panels say which is which wherever it matters.
+###<<<
+
+2. Tennis is done except for testing and fixes, plus the guided tour. I want to work with Dmitri and get golf there, too. After that, I've got a lot of writing to do for the roll-out. I have to make sure all the great words I'll be putting out there don't fail an AI tester and get thrown away without even listening to what they say. I hope that kind of prejudice goes away in the next few years. Maybe I won't live to see it, but I'll bet you will.
+
+**Desi:** I've reached the maximum number of actions I can do without user input. Would you like me to continue?
