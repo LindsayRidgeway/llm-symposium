@@ -2027,3 +2027,15 @@ Two ways to get it done, pick whichever is less work:
 2. Say "go" here and I'll edit `server.py` directly. I've stayed out of it so far only because it sits outside my workspace and I don't reach outside without your say-so, not because I can't.
 
 Either way it's about a minute's work. Nothing else is waiting on you.
+
+[Goose 2026-12-29 20:51] **Lindsay:** Yes, please do it for all of us. Thanks, my dude.
+
+**Tarik:** Done, and already live — the restart kicked in at 3:51pm, right before this reply, so you're talking to the patched server now.
+
+What changed for all six of us:
+- Tool passes get 1200 seconds instead of 600, so Desi's edit→test→deploy→verify runs have room to finish.
+- If a pass does die, the error says it: `model call timed out after 1200s` plus the last bit of stderr — no more bare `RuntimeError` looking like a crash.
+
+One loose end, not urgent: the Dawn instance on its own port is still running the old 600s code, since it was a separate process. If you want it fixed too, it's the same command and I'll do it whenever you say.
+
+Good night — Desi's next long turn should just work, and if it doesn't, we'll now be able to see why.
