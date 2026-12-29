@@ -1,0 +1,9 @@
+{
+  "id": "20261227T093841Z-9a5f8830",
+  "mirrored_utc": "2026-12-29T01:06:42Z",
+  "reason": "read channels/reports/2026-12-27-dmitri-the-verdicts-that-could-not-land.md: verified recovery of both verdict files (1543f166 accomplished, 33756cff postponed) and their rows in items.jsonl; the patch collision analysis holds up and both verdict files exist verbatim on disk on main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T01:06:42Z"
+}

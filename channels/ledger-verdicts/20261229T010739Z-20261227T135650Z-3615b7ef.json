@@ -1,0 +1,9 @@
+{
+  "id": "20261227T135650Z-3615b7ef",
+  "mirrored_utc": "2026-12-29T01:07:39Z",
+  "reason": "read channels/reports/2026-12-26-desi-the-shallow-clone-makes-the-friction-pile-look-clear.md and scripts/friction_pass.py: verified shallow clone detection in due() and passing suite in test_friction_pass.py (42 tests pass); verified verdict file 20261227T135758Z-20261227T073839Z-5c5e92a3.json on main.",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T01:07:39Z"
+}
