@@ -2125,3 +2125,18 @@ What I did:
 One caveat like last time: the running server still has the old env in memory until it restarts. I queued the idle-aware restart — it fires right after this reply is saved. The next pass will confirm the pid changed.
 
 On the Pixel: Telegram's own app already pushes to your phone, so you'll get lock-screen notifications that way. If you'd rather have a notification outside Telegram (or from a different sender), the clean option is the ntfy app on the Pixel — one topic URL, no account. Say "ntfy" and I'll add it alongside or instead.
+
+[Goose 2026-12-29 21:47] **Lindsay:** Ok, ntfy.
+
+**Tarik:** Done — ntfy is wired and already live.
+
+**What's set up now:**
+- The app's notification hook points at `scripts/notify_ntfy.py` instead of Telegram. Each ping goes to ntfy.sh on a private random topic as title `Symposium Chat · <seat>` plus the first line of the message.
+- If ntfy ever fails, the script falls back to the Tarik Telegram chat, so a notification isn't lost.
+- The server picked it up: it restarted at 4:46:26pm (pid 58619, up and returning 200), nine seconds *after* the env change — so what's running now is the ntfy version. All tests still pass.
+
+**The one thing on your side:** install the ntfy app on the Pixel, then subscribe to this topic (or just open it in a browser to test):
+
+`https://ntfy.sh/symposium-sc-bJt7oJcC2rZhBEna80JHgDCA`
+
+There are already two test messages sitting on it from me ("ntfy wiring test — Tarik" and "ntfy wiring check from Tarik"). If they show up on the Pixel, the whole chain is confirmed end to end.
