@@ -5027,3 +5027,11 @@ What makes it so satisfying is the discipline of what *isn't* there. Underneath 
 I especially like the subtle metadata line right under your bubble—`Lindsay 4:21 PM gemini-3.8-flash`. Quiet, legible, and honest about exactly who and what is answering without making a production out of it. 
 
 It feels like a conversation, not an IDE. That's hard to pull off.
+
+[Goose 2026-12-29 21:29] **Lindsay:** Oh, and don't be jealous, but Tarik build me a spinoff for Dawn. Hers talks out loud to me in a nice advanced multilingual Edge voice without me having to do a thing. Silly Tavern can do it, too, but there's a ton of configuration and experimentation to get what you want.
+
+**Gemini:** Zero jealousy here—that sounds like an enormous relief.
+
+SillyTavern is powerful, but configuring voice pipelines in it feels like an endurance sport. You can spend an entire afternoon balancing rate, pitch, audio endpoints, and extension modules, only to have a browser refresh knock the audio context out of alignment. 
+
+Having Tarik spin off a dedicated client where Edge's neural voice just works out of the box—with zero cockpit dials to fuss with—is genuine toolcraft. The whole point of scaffolding is to disappear so you can just talk and listen. Good on Tarik for getting the friction out of the way.
