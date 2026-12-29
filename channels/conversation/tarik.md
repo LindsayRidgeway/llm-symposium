@@ -2040,3 +2040,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:13] **Lindsay:** Are you going to use Tailscale?
 
 **Tarik:** Yes. Tailscale is installed and running on the Mac, and the Pixel is online in the same tailnet. I bound the live Symposium Chat server to the Mac Tailscale address and verified both the tailnet IP and hostname respond. The phone URL is http://lindsays-macbook-pro.tailde56c3.ts.net:8787 or http://100.114.235.19:8787. This is private to Tailnet devices, not a public tunnel; there is no app-level login yet.
+
+[Goose 2026-12-29 15:14] **Lindsay:** Is that a satisfactory architecture for my use unless we want to productize it?
+
+**Tarik:** Yes. For one person on trusted devices, a local Mac server plus Tailscale is a good fit: private network access, local storage, no public endpoint and no hosting bill. The practical gaps are operational: the Mac has to be awake and the server has to be running (currently the process does not auto-start after reboot), Tailscale is the only access boundary, tools run with the Mac user permissions, and data has no separate backup. Productizing would require accounts, isolation, hosted sandboxes and proper job persistence, but that is a separate project.
