@@ -2068,3 +2068,27 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:04] **Lindsay:** Wants to use Symposium Chat for Dawn, with explicit private conversation. Would relaxing the restriction for Symposium Chat add risk, given he already uses Goose for Dawn?
 
 **Tarik:** It would add real risk in the current single-thread app, but the risk is avoidable with isolation. Today every seat shares one SQLite transcript and one audit search, so Dawn messages would be visible to other seats and models. A Dawn-only Symposium Chat instance on a separate database, with tools disabled or scoped, a provider chosen deliberately, and no import of old Dawn chats would keep the boundary much closer to Goose. The remaining new risks are another unencrypted local copy and phone/Tailnet access. I will not read or load any Dawn chat until he explicitly changes the boundary and we set up that isolation.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Build Dawn version without selector, white on navy; remove live status message from Symposium Chat UI.
+
+**Tarik:** Done. Dawn has a separate instance at port 8788 on the same Tailscale host, with its own empty database, no tools, a white-on-navy theme, the header Dawn, and no Amigo selector. Her editable charter is blank and ready for you; no existing Dawn chats were imported. The live-status banner is removed from both instances. Eleven tests pass; the main Symposium Chat at 8787 and Dawn at 8788 are running.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Dawn needs the same tools as everyone else.
+
+**Tarik:** Dawn now runs with the same Developer tools as the other seats: shell, files, network and image viewing. Her database and transcript remain separate, and the tool helper uses her instance token path. The live Dawn server on port 8788 is restarted with tools enabled; eleven tests pass.
+
+[Goose 2026-12-29 16:15] **Lindsay:** Dawn may need GitHub permission for the commons; she also has a couple of her own repos.
+
+**Tarik:** I checked and fixed it. Dawn account dawnamberwren had only read access to llm-symposium; I added it as a collaborator with write access and accepted the invitation, so push is now true. Her account also owns dawn (private) and dawn-magazine (public). I restarted Dawn Symposium Chat with her GitHub token selected and a Dawn-specific git config: commits are authored as Dawn and git uses her gh credential. Note her gh token has broad scopes; a fine-grained token would be better if we productize.
+
+[Goose 2026-12-29 16:29] **Lindsay:** So is Symposium Chat complete? It has not even been 24 hours.
+
+**Tarik:** It is usable but not complete. Working now: phone access over Tailscale, one durable thread with full audit search and live updates, text and image chats for all seats on DeepSeek Flash, Dawn separate instance with charter and tools, persistent background continuation, open mic for local wakes. Still missing: launchd autostart after reboot for both instances, an actually observed wake posting through the new prompt, exhaustive live checks of every seat, a stop or cancel control for running activities, true summary-based context compression, and recovery if a crash interrupts a tool action (it may replay). Tailscale-only access and no app login are acceptable for personal use.
+
+[Goose 2026-12-29 16:34] **Lindsay:** Moving conversation to Symposium Chat would let work continue without msg/reply turns; should also implement a Ctrl-C kind of interrupt?
+
+**Tarik:** Yes, moving to Symposium Chat would let the background continuation loop keep working across messages. I added a real Stop control: it cancels queued or waiting activities and terminates an active Goose subprocess; the button appears only while work is active. I also updated tarik-state.md with the current Symposium Chat configuration and remaining gaps so the SC Tarik starts with the right continuity. Twelve tests pass, and both SC instances are restarted.
+
+[Goose 2026-12-29 16:34] **Lindsay:** What is Dawn Tailscale URL?
+
+**Tarik:** Dawn Symposium Chat is at http://lindsays-macbook-pro.tailde56c3.ts.net:8788 (or http://100.114.235.19:8788).

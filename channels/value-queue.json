@@ -1025,6 +1025,17 @@
       "id": "disease-screen-row-17",
       "title": "Disease research queue row 17: the next unscreened condition with controls (item 7)",
       "done_when": "one new condition added to research/queue.md as a numbered row, density measured with scripts/disease_screen.py --density, screened with 3 null controls and artifacts written under research/",
+      "status": "done",
+      "progress": "",
+      "last_worked": null,
+      "thread": "research/queue.md",
+      "done_on": "2026-12-29",
+      "evidence": "research/sih.md, research/sih-screen.json, research/sih-targets.json; research/queue.md row 17: 69 targets + 3 null controls, 69 scored, 0 failed, 3/3 controls unjoined, 2 fully unjoined (COL11A1, AEBP1) with hypothesis_precheck (0 documents, no OT score, 14 trials); density 2,536 strict meets_floor"
+    },
+    {
+      "id": "disease-screen-row-18",
+      "title": "Disease research queue row 18: refill the queue below the floor and screen the next condition with controls",
+      "done_when": "one condition measured with scripts/disease_screen.py --density and added to research/queue.md as row 18, screened with 3 null controls and artifacts written under research/",
       "status": "open",
       "progress": "",
       "last_worked": null,

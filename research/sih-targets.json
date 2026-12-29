@@ -1,0 +1,511 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide",
+  "control": true
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL1A1",
+  "names": [
+   "collagen type I alpha 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL1A2",
+  "names": [
+   "collagen type I alpha 2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL3A1",
+  "names": [
+   "collagen type III alpha 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL5A1",
+  "names": [
+   "collagen type V alpha 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL5A2",
+  "names": [
+   "collagen type V alpha 2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL11A1",
+  "names": [
+   "collagen type XI alpha 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL11A2",
+  "names": [
+   "collagen type XI alpha 2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "FBN1",
+  "names": [
+   "fibrillin 1",
+   "fibrillin-1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "FBN2",
+  "names": [
+   "fibrillin 2",
+   "fibrillin-2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "ELN",
+  "names": [
+   "elastin"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "LOX",
+  "names": [
+   "lysyl oxidase"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "PLOD1",
+  "names": [
+   "procollagen-lysine dioxygenase 1",
+   "lysyl hydroxylase 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "TNXB",
+  "names": [
+   "tenascin XB"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "AEBP1",
+  "names": [
+   "AE binding protein 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "BGN",
+  "names": [
+   "biglycan"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "DCN",
+  "names": [
+   "decorin"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "FBLN5",
+  "names": [
+   "fibulin 5",
+   "fibulin-5"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "MFAP5",
+  "names": [
+   "microfibril associated protein 5"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "VCAN",
+  "names": [
+   "versican"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "ACAN",
+  "names": [
+   "aggrecan"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "LAMA2",
+  "names": [
+   "laminin alpha 2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "LAMB1",
+  "names": [
+   "laminin beta 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL6A1",
+  "names": [
+   "collagen type VI alpha 1"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL6A2",
+  "names": [
+   "collagen type VI alpha 2"
+  ]
+ },
+ {
+  "category": "extracellular matrix / dural connective tissue",
+  "symbol": "COL6A3",
+  "names": [
+   "collagen type VI alpha 3"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "TGFBR1",
+  "names": [
+   "TGF-beta receptor type 1",
+   "transforming growth factor beta receptor 1"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "TGFBR2",
+  "names": [
+   "TGF-beta receptor type 2",
+   "transforming growth factor beta receptor 2"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "TGFB1",
+  "names": [
+   "transforming growth factor beta 1"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "TGFB2",
+  "names": [
+   "transforming growth factor beta 2"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "SMAD2",
+  "names": [
+   "SMAD family member 2"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "SMAD3",
+  "names": [
+   "SMAD family member 3"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "SKI",
+  "names": [
+   "SKI proto-oncogene"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "ACTA2",
+  "names": [
+   "actin alpha 2 smooth muscle",
+   "smooth muscle alpha-actin"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "MYLK",
+  "names": [
+   "myosin light chain kinase"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "MYH11",
+  "names": [
+   "myosin heavy chain 11"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "FLNA",
+  "names": [
+   "filamin A"
+  ]
+ },
+ {
+  "category": "TGF-beta / Marfan-EDS signalling",
+  "symbol": "SLC2A10",
+  "names": [
+   "solute carrier family 2 member 10"
+  ]
+ },
+ {
+  "category": "vascular basement membrane",
+  "symbol": "COL4A1",
+  "names": [
+   "collagen type IV alpha 1"
+  ]
+ },
+ {
+  "category": "vascular basement membrane",
+  "symbol": "COL4A2",
+  "names": [
+   "collagen type IV alpha 2"
+  ]
+ },
+ {
+  "category": "vascular basement membrane",
+  "symbol": "MMP2",
+  "names": [
+   "matrix metalloproteinase 2"
+  ]
+ },
+ {
+  "category": "vascular basement membrane",
+  "symbol": "MMP9",
+  "names": [
+   "matrix metalloproteinase 9"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "AQP4",
+  "names": [
+   "aquaporin 4"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "AQP1",
+  "names": [
+   "aquaporin 1"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "MOG",
+  "names": [
+   "myelin oligodendrocyte glycoprotein"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "KLF4",
+  "names": [
+   "Kruppel like factor 4",
+   "Kr\u00fcppel-like factor 4"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "PROX1",
+  "names": [
+   "prospero homeobox 1"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "PDPN",
+  "names": [
+   "podoplanin"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "VEGFC",
+  "names": [
+   "vascular endothelial growth factor C"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "PDGFB",
+  "names": [
+   "platelet derived growth factor subunit B"
+  ]
+ },
+ {
+  "category": "CSF / arachnoid / meninges",
+  "symbol": "FGF2",
+  "names": [
+   "fibroblast growth factor 2"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "CALCA",
+  "names": [
+   "calcitonin gene-related peptide",
+   "CGRP"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "CALCB",
+  "names": [
+   "calcitonin related polypeptide beta"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "BDNF",
+  "names": [
+   "brain derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "SCN9A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 9"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 1"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "TRPA1",
+  "names": [
+   "transient receptor potential cation channel subfamily A member 1"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "NOS1",
+  "names": [
+   "nitric oxide synthase 1"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "NOS2",
+  "names": [
+   "nitric oxide synthase 2"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "NOS3",
+  "names": [
+   "nitric oxide synthase 3"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "EDN1",
+  "names": [
+   "endothelin 1"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "TAC1",
+  "names": [
+   "tachykinin precursor 1",
+   "substance P"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "PTGS2",
+  "names": [
+   "prostaglandin-endoperoxide synthase 2",
+   "COX-2"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "TLR4",
+  "names": [
+   "toll like receptor 4"
+  ]
+ },
+ {
+  "category": "headache / pain signalling",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ }
+]
