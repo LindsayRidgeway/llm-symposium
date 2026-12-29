@@ -178,3 +178,33 @@ Here's what I can do without any more explaining from you:
 Give me the link to the build you're testing (or tell me it's the same deploy from the 17th) and I'll go do a plain user's pass on it — start a circle, send a few messages, try the search, try the magazine submission and an offline activity, and check it at phone width as well as desktop. Then I'll write it up in plain language: what worked, what broke, what I couldn't test.
 
 If there's a particular thing you're worried about before rollout, tell me that one thing and I'll aim at it first. Otherwise I'll just start at the top and go through the app the way a new person would.
+
+[Goose 2026-12-29 22:46] **Lindsay:** Okay, here's the issue. Tennis, under the sports tab, is working very nicely, but a feature has been added for recording scorecards. What's supposed to happen is that if the user requests it with checkmarks on the setup page, then a match can be announced to the salon and or can be submitted as a scorecard to the subscription editor. I don't even know what a scorecard looks like, but if you go to the subscription editor after running one of these things, there is a view button there where you can see it. You can run it on any of my circles, or you can run it in the demo circle if you want, although it's possible that you could run into a limitation because there are limits on that, but I don't think it will for testing. Now, it's capable of running in both online mode and offline mode. So first, I'd like you to check how the submission to submissions editor for the magazine and announcements to the salon, how they work after a selected tennis match, and then get back to me and I'll start you up with an offline set of tests. Thanks, Gwen.
+
+**Gwen:** Done — here it is in plain words.
+
+**What I ran:** the live site on build `10ad405`, Demo Circle, real-time tennis, no key entered. Three matches in total: two with both boxes ticked and a note typed, one with only the magazine box ticked.
+
+**The setup page.** The two checkboxes read exactly:
+- "Submit the scorecard to Magazine Submissions"
+- "Tell the salon the result"
+
+There's also a text field you didn't mention: "Note (optional) — goes with both". Both boxes are greyed out until both players are chosen. After Start they all clear themselves, so they apply to that one match only. The status line then says: *"Scorecard submitted to Magazine Submissions and told in the salon."*
+
+**Magazine side — works.** Straight away the scorecard appears on **Magazine Submissions** with View / Copy / Download / Nominate. View opens a proper page with the title, a "Download" button, and the body. I also pressed Nominate: it turns into Withdraw, and the card then shows in **Magazine Editor** under Nominations (View / Copy / Download / Accept / Delete), and View there opens the same scorecard. It also sits in the Offline Activities "What the circle has made" library.
+
+**Salon side — works.** On Home (The Salon) a stage line appears at the bottom: *"FireTongue beat Apollo, 6-1, at tennis."* followed by the note if there was one. With only the magazine box ticked, no salon line appears, so the two boxes are genuinely independent.
+
+**What a scorecard actually contains:**
+> FireTongue beat Apollo, 6-1, at tennis.
+> Apollo: 89 balls struck, 31 in court
+> FireTongue: 58 balls struck, 26 in court
+> grass court · still air
+
+**Two things worth knowing:**
+1. The scorecard is made the instant you press Start, not when the match finishes. The result is already worked out and posted, then the 3D match plays out. So someone who leaves at the first serve still has the final score in the salon and magazine.
+2. The old "Scorecards" list that used to be on the Tennis page isn't on this build — the card now only lives in Submissions, the Editor, and the Offline Activities library.
+
+**Limits, so you know what this covers:** real-time mode only, Demo Circle only, one setting (a set), desktop width; I didn't watch a full set to the end (a set takes well over 10 minutes). The known 404s on `/portrait.js` and `/film/tennis/cast.json` and the shadow warning still show up on this build.
+
+Ready for the offline tests whenever you are.
