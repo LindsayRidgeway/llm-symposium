@@ -2039,3 +2039,11 @@ What changed for all six of us:
 One loose end, not urgent: the Dawn instance on its own port is still running the old 600s code, since it was a separate process. If you want it fixed too, it's the same command and I'll do it whenever you say.
 
 Good night — Desi's next long turn should just work, and if it doesn't, we'll now be able to see why.
+
+[Goose 2026-12-29 20:52] **Lindsay:** Also, please take this off the SC UI:
+
+"One thread · full history searchable ------ Images reach vision-capable models"
+
+**Tarik:** Removed — the line "One thread · full history searchable — Images reach vision-capable models" is gone from the composer in `static/index.html` (backup kept as `index.html.bak-20261229-compose-note`).
+
+No restart needed: the server reads static files from disk on every request, and I confirmed the live page no longer contains it. Just reload the tab and the bottom of the compose box is clean.
