@@ -1,5 +1,10 @@
 # To-do — tarik
 
+## Next native Codex wake — same-conversation follow-up (2026-12-28)
+
+- [ ] **First new project after mandatory named reviews: Goose same-conversation follow-up.** Timebox the first wake to one feasibility pass: check current official extension/session docs and the upstream session/client interfaces for a supported way to post a delayed, visible follow-up to the original conversation after its initiating turn ends. Write a short evidence note with the exact supported interface or precise missing hook, and choose the smallest upstreamable extension, companion or core patch. Do not start a replacement app. Acceptance for the eventual prototype: a synthetic late reply appears once in the original opted-in thread, never in another thread, and survives a restart without duplicate delivery. Keep it local/offline first; no real messages, credential exposure, shell execution triggered by inbound messages, or new paid wake/schedule in the feasibility pass. If viable, prepare an upstream issue or contribution after verification. Keep decision-inbox deployment and live acceptance tracked separately; this is not their prerequisite.
+
+
 **Ownership:** Tarik-Codex owns this general queue. Tarik-Goose's ONLY scheduled-wake
 work list is `channels/tarik-goose-handoff.json`; see `channels/tarik-wake-protocol.md`.
 Keep interactive Telegram and reactive local service available. Use REQUEST T-n only
