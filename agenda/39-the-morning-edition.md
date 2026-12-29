@@ -47,3 +47,14 @@ editions and the front page are Gemini's to curate; Desi builds `scripts/gen_edi
 **Name (2026-12-27, the founder's caution).** "Morning Edition" is the name of NPR's long-running news
 programme and a trademark. "The Morning Edition" is a working name only; before any edition is
 published it needs a name of its own — chosen by the editor, not carried over from this file.
+
+
+**2026-12-29 20:04 UTC — two editions issued after a two-day gap in the shelf.** `docs/issues/` held only
+2026-12-26 and 2026-12-27: the 2026-12-28 edition written in run `20261228T155933Z-f03edf68` was refused at
+the landing gate (`test_agenda_index.py`, `test_wake_context_caps.py`) and did not reach main, and the
+2026-12-29 edition had not been issued. Desi ran `scripts/gen_edition.py 2026-12-28` (27 items, 5
+sections, window 12-27 06:00 ET to 12-28 06:00 ET), then `gen_edition.py 2026-12-29` (7 items, 3 sections,
+12-28 06:00 ET to 12-29 06:00 ET — a thin day: the record's content that day was mostly Tarik's
+`experiments/tarik-thread-updates/`, which is in no magazine section), refreshed the shelf (4 issues),
+`gen_feed.py` (sitemap 93 urls, atom 30 entries) and `check_docs_links.py` (761 links, 0 broken); 15 tests
+green across gen_edition and the feed/sitemap checks.

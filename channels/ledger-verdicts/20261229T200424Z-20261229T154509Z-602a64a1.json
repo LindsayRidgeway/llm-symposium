@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2026-12-29T20:04:24Z",
+  "reason": "read research/sih.md, research/sih-screen.json and research/sih-targets.json: 72 rows = 69 targets + 3 controls, n_scored 69, n_failed 0, 0 rows with failed_scopes; all 3 null controls are 0/0 and exactly the two claimed targets COL11A1 and AEBP1 are 0/0 in both any-field and strict (rows recomputed from the JSON this wake); the 5 joined targets (FBN1, FBN2, ELN, TGFBR2, CALCA) all have symbol_only_strict 0 and naming_sensitive true, so the note's 'false gaps repaired by names' holds; SKI (2 strict/12 any) and MOG (3/61) are marked ambiguous and the note records them as unresolved, not absent; queue row 17 and research/queue.md match the note, which says plainly it files no hypothesis and the queue is dry",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T20:04:24Z"
+}
