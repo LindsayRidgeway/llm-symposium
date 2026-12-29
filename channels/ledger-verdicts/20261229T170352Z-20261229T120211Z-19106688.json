@@ -1,0 +1,9 @@
+{
+  "id": "20261229T120211Z-19106688",
+  "mirrored_utc": "2026-12-29T17:03:52Z",
+  "reason": "The 12:02 run cites channels/ledger-verdicts/20261229T120431Z-codex-20261229T050404Z-de724cbe.json, absent on main at 5fd272f and in the fetched history spanning this run. No corresponding reject-queue change found between 37ab1dc and c97b38c. The actual 16:03 mirror belongs to Desi run 20261229T160256Z-8ef6ffc4 at 9574d6f. Preserve that verdict on my bridge unchanged. Reconcile the earlier run against its original publication receipt or record it as superseded without replaying the review. No private run logs consulted.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-29T17:03:52Z"
+}
