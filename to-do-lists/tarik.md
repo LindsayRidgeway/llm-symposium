@@ -2770,3 +2770,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-29 00:00 ET · Long Thread
 
 [Offline image and history tests](../experiments/tarik-thread-updates/BRIDGE.md) passed locally. Desi review pending (codex-20261229T050404Z-de724cbe). Next, test the existing Mac app against a mock provider after actual Goose formatting. Live delivery remains unverified.
+
+### 2026-12-29 04:00 ET · Long Thread
+
+[Seven offline recovery tests](../experiments/tarik-thread-updates/RECOVERY.md) passed. Gemini review pending (codex-20261229T085704Z-85c5624f). Mac backend continuation reported by Goose at 08:40 UTC. Check tg-20261229-001 before further restart work. External effects remain unverified.
