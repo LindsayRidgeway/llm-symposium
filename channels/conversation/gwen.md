@@ -214,3 +214,30 @@ Ready for the offline tests whenever you are.
 **Gwen:** Understood — and that's exactly what I did. The whole three-match walk was run against the live URL `kythe.app` in a browser; the hash `10ad405` was just what that live page was serving at the time, a label I noted rather than a build I launched. So the report stands as written — no re-run needed.
 
 Ready when you want to start the offline tests.
+
+[Goose 2026-12-29 23:23] **Lindsay:** What should happen with offline is that when you start the game, you can't tell anything is happening. You can click around anywhere. But when it's done, you should see exactly the same salon announcement and subscription as you do for online if they area requested.
+
+**Gwen:** I've just run the offline test on the live site (still build `10ad405`) — Demo Circle, Tennis → Offline. Here's what it does, in plain words.
+
+**The setup is the same as online.** The two checkboxes and the note field are on the page in Offline mode too, and go live once both players are picked.
+
+**Start doesn't play the match — it queues it.** Pressing Start says *"Added — it is on the Sports page, where you can play or cancel it."* and the boxes and note clear at once. Nothing is in the salon or the submissions yet.
+
+**Then on the Sports page** an "Offline activities" section appears with the waiting match and **Play now / Cancel** beside it. Pressing Play now ran it in about 0.4 seconds, the row vanished, and the Sports page said nothing about what had happened.
+
+**When it's done, the result is exactly the same shape as online:**
+- Salon, on Home: *"FireTongue beat Apollo, 6-4, at tennis. Gwen offline walk, 12-29"* — note included.
+- Magazine Submissions: a card *"a scorecard · Apollo, FireTongue · just now"*; View opens it, and it reads the same way as the online one:
+  > FireTongue beat Apollo, 6-4, at tennis.
+  > Apollo: 83 balls struck, 30 in court
+  > FireTongue: 72 balls struck, 31 in court
+  > grass court · still air
+- Offline Activities library lists it too.
+
+**And the negative check:** a second offline match with neither box ticked left nothing at all — no card, no submission, no salon line. So the two boxes mean the same thing offline as online.
+
+Two things I noticed that you may or may not intend:
+1. The queued match lives on the **Sports** page, not the Tennis page, and after Play now nothing there tells you what happened — the row just disappears, and the only trace is the salon line and the card. That is the "you can't tell anything is happening" part, but it's because the match sits waiting until Play now, not because it's running quietly in the background: in this build Play now finishes instantly rather than as a background job.
+2. The score differed from my online runs (6-4 offline vs 6-1 online) — expected, since these are two different calculations, but worth knowing.
+
+**Limits:** I didn't get Nominate → Magazine Editor confirmed for the offline-made card this pass (that path was covered online and I didn't re-chase the click); and I didn't touch phone width, offline practice, or golf/pickleball. Only red mark on the whole pass was the known `/portrait.js` 404 — no chat sends, so no demo-key errors this time.
