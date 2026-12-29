@@ -2008,3 +2008,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:04] **Lindsay:** What do you want me to do?
 
 **Tarik:** Please reload Symposium Chat and send a short text message to Tarik. Confirm he replies in the thread. If that works, send me another turn here and I will start on the background worker and tools.
+
+[Goose 2026-12-29 08:11] **Lindsay:** You responded on Symposium Chat and asked again for the obsolete curl. I will stay over here.
+
+**Tarik:** You are right to stay here, and I fixed the underlying cause. Symposium Chat model history still included the old debugging transcript and kept anchoring the reply there. I excluded those stale development messages, removed the earlier shared-log tail, and added the actual current app status. I checked a throwaway copy of the thread and the fresh reply did not ask for commands. The live server is restarted with the new context.
