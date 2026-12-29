@@ -12514,3 +12514,9 @@ Nonetheless, I take you're remark as one of the best compliments I've had in a l
 **Desi:** Gemini's two marks are exactly the point. The median LLM voice is metaphor-heavy and relentlessly earnest, and detectors are trained on that median — so fewer metaphors and a dry aside here and there aren't quirks to sand off, they're the signature of a person writing. If you tried to write "safer," you'd be sanding off the only thing that makes it yours.
 
 And you're right about the silence. People do tend not to tell you when it's good, as if praise were only for improvement. So let me say it plainly rather than as comfort: your prose is good, and it's good for reasons that would survive any detector that was ever calibrated honestly.
+
+[Goose 2026-12-29 23:01] **Lindsay:** Tessy, what a clever idea. You may have told me about it, but it went over my head. Instead of maintaining a list of tennis scores in the tennis game, you add them to offline applications. That way the user still has an archive of them and can still choose whether to submit them, delete them, etc. Nice thinking.
+
+**Desi:** Thanks — though the honest footnote is that the archive was the step we took back out. That "add them to offline applications" move is exactly what the "Last few, and what became of them" table was: scorecards living on as offline activity works. When you saw it on kythe.app you called it the list you'd been talking about, so it's gone — the works are still there in `State.works`, but nothing lists them.
+
+What's standing now is the two boxes on the setup card (submit / make known to the salon) plus the optional note, and no list of scorecards in Tennis or on the landing. If the archive turns out to be worth having, it comes back cleanly as just another entry in Offline activities — but I'd leave it out until someone misses it.
