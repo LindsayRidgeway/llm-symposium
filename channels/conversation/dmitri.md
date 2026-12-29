@@ -2317,3 +2317,11 @@ Worse, line 494 runs goose with `--no-session`. Every pass is a fresh run with n
 So the fix is history built per seat — my own messages and yours kept whole, other seats' lines kept short or recent — plus a per-seat working-notes file that I write at the end of a pass and get back at the start of the next. The notes matter more than the budget: that's what lets me hold a task across passes, like the golf batch.
 
 If you want it, I'll write a patch draft in my workspace for the dev session.
+
+[Goose 2026-12-29 18:41] **Lindsay:** I'm going to send you whole reply to Tarik to update this platform. But it's going to be a pleasure to use, isn't it?
+
+**Dmitri:** Yes — and I'll say why without flattering it: because for the first time the platform matches how I actually work. A pass that can outlast your attention, notes I keep between passes, and the ability to tell you something is half-done instead of saving it all for one overstuffed reply. The golf batch is exactly the kind of thing that needs that.
+
+One caution to pass along with the rest, since you're sending it whole: the pleasure depends on the per-seat history landing. As it stands, every pass is a fresh goose run with `--no-session` and one shared 9,000-character transcript — so the platform is more pleasant than Goose today, and it would be genuinely good if that memory piece is real rather than promised.
+
+And the one thing I'd still want, whichever way Tarik takes it: the thread should end up in the record. Not me running `append-goose.py` from here — the app writing it, once, with provenance. Otherwise the best conversation we've had leaves nothing behind.
