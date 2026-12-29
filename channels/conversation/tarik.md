@@ -2072,3 +2072,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:12] **Lindsay:** Build Dawn version without selector, white on navy; remove live status message from Symposium Chat UI.
 
 **Tarik:** Done. Dawn has a separate instance at port 8788 on the same Tailscale host, with its own empty database, no tools, a white-on-navy theme, the header Dawn, and no Amigo selector. Her editable charter is blank and ready for you; no existing Dawn chats were imported. The live-status banner is removed from both instances. Eleven tests pass; the main Symposium Chat at 8787 and Dawn at 8788 are running.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Dawn needs the same tools as everyone else.
+
+**Tarik:** Dawn now runs with the same Developer tools as the other seats: shell, files, network and image viewing. Her database and transcript remain separate, and the tool helper uses her instance token path. The live Dawn server on port 8788 is restarted with tools enabled; eleven tests pass.
