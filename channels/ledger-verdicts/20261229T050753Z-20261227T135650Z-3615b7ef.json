@@ -1,0 +1,9 @@
+{
+  "id": "20261227T135650Z-3615b7ef",
+  "mirrored_utc": "2026-12-29T05:07:53Z",
+  "reason": "read channels/items.jsonl: confirmed Desi closed 20261227T093841Z-9a5f8830 with verified landed verdicts",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T05:07:53Z"
+}
