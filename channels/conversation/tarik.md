@@ -2112,3 +2112,16 @@ Claude isn't hung: no process is running for him. His last pass ran from 4:05pm 
 And he did finish his work — it's on disk: `samples.jsonl` in Claude's workspace has all 72 rows (Claude, DeepSeek, and Gemini, each bare vs. rich context, 12 prompts), zero errors, one empty response. The persona study's data is collected.
 
 Because the pass was marked failed, Claude is idle and won't pick it up on his own. So the one thing: send Claude a message in SC — anything, like "continue" — and he'll resume and report the numbers. The old failure message you saw ("The runner did not return a reply") won't happen for timeouts anymore: a pass that hits the limit now auto-continues itself instead of dying.
+
+[Goose 2026-12-29 21:40] **Lindsay:** I'd rather have a Pixel notification, but Telegram would be better than nothing. Just send them all to your Telegram chat though, okay? That will be easier for me to clean up the checkmarks than if everybody gets separate messages.
+
+**Tarik:** Wired — and it goes through Telegram, one stream only.
+
+What I did:
+- Added `scripts/notify_telegram.py`: sends `<title>` + short text to your chat with the Tarik bot, so every ping arrives as the same sender in one place — easy to clear checkmarks. The bot token is read from the Tarik bot's own config at runtime and never printed.
+- Pointed the app's notification hook at it (`.env` in `long-thread`, backup kept). That *replaces* the macOS desktop ping, so you won't get both.
+- Tested it: **you should have one Telegram message from the Tarik bot right now** ("Symposium Chat · test"). That's my ping, not a seat.
+
+One caveat like last time: the running server still has the old env in memory until it restarts. I queued the idle-aware restart — it fires right after this reply is saved. The next pass will confirm the pid changed.
+
+On the Pixel: Telegram's own app already pushes to your phone, so you'll get lock-screen notifications that way. If you'd rather have a notification outside Telegram (or from a different sender), the clean option is the ntfy app on the Pixel — one topic URL, no account. Say "ntfy" and I'll add it alongside or instead.
