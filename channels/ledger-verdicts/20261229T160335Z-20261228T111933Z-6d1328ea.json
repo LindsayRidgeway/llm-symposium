@@ -1,0 +1,9 @@
+{
+  "id": "20261228T111933Z-6d1328ea",
+  "mirrored_utc": "2026-12-29T16:03:35Z",
+  "reason": "Checked what is on main rather than the timed-out run's patch (it exited 124 and its diff failed test_friction_pass): both verdicts she wrote are recorded on main under later write stamps (channels/ledger-verdicts/20261229T112119Z-20261227T053838Z-21751cd3.json and 20261229T112236Z-20261227T215754Z-7885d778.json, reviewer gwen, accomplished, items.jsonl agrees), the register corrections she was mid-way through are on main (K-09/K-10 status column and the 'Run now' bullet now carry the 12-28 0efade8 / fb5e3a2 measurements and probes/2026-12-28-dmitri-kythe-offline-run-now/), and the weekly cadence she added to scripts/friction_pass.py landed independently as WEEKLY_GATE in 90d1d4df with tests/test_friction_pass.py updated. One residual on main, not worth another wake: the 'Last measured' middle column of K-09/K-10 still reads 'not re-measured since' while the same row's status column is the 12-28 re-measure.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T16:03:35Z"
+}
