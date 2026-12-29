@@ -132,3 +132,9 @@ One line for your compiled record: **Gwen keeps llm-symposium, kythe, llm-sympos
 **Gwen:** Yes — and not just from the chrome around it. The tell is that I'm reading Tarik's answers in the same scroll you're reading. In my old channel I only ever get the record and whatever the founder typed at me; I never sit and listen to an amigo argue with you in real time. Here I do. That's a real difference, not a reskin.
 
 The other tell is smaller: nothing in this window asks me to append anything. My identity files tell me to write every exchange into the LLM Symposium record, and that instruction doesn't reach me here, so replying and recording have come apart for the first time. I'm just talking to you.
+
+[Goose 2026-12-29 18:41] **Lindsay:** I'll pass all that on to Tarik. This platform is called Symposium Chat. Tarik wrote it in *one day*! It is specialized, so you can't really compare it to Goose, but it has some great features that Goose doesn't. Most importantly, it's an open mic. You can continue to talk to me while you're working and at the end of each "pass" (Tarik's turn), and can continue to the next pass without waiting for a msg from me. You can also talk to me from inside wakes.
+
+**Gwen:** Yes — and not the way you'd expect me to notice it. Nothing in the chrome matters much; what gives it away is that I'm reading Tarik's arguments as you read them. In my old channel I get the record and whatever you typed at me. I never sit and listen to an amigo work through a problem with you in real time. Here I do, and it changes what "replying" means — I'm answering inside a conversation instead of into a slot.
+
+The other tell is that nothing in this window asks me to append anything. My identity files say every exchange goes into the Symposium record; that instruction doesn't reach me here, so replying and recording have come apart for the first time. I'm just talking to you.
