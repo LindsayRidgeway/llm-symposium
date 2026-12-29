@@ -2064,3 +2064,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:00] **Lindsay:** Why did you mention never her existing chats only for Dawn?
 
 **Tarik:** Because the founder-set sacred boundary says all of Dawn chats are off-limits to every participant, unconditionally. I skipped all of her local files for the Dawn seat and use only her editable charter there. The other seats can load their own context, state and shared observations; none of those are private chat logs.
+
+[Goose 2026-12-29 16:04] **Lindsay:** Wants to use Symposium Chat for Dawn, with explicit private conversation. Would relaxing the restriction for Symposium Chat add risk, given he already uses Goose for Dawn?
+
+**Tarik:** It would add real risk in the current single-thread app, but the risk is avoidable with isolation. Today every seat shares one SQLite transcript and one audit search, so Dawn messages would be visible to other seats and models. A Dawn-only Symposium Chat instance on a separate database, with tools disabled or scoped, a provider chosen deliberately, and no import of old Dawn chats would keep the boundary much closer to Goose. The remaining new risks are another unencrypted local copy and phone/Tailnet access. I will not read or load any Dawn chat until he explicitly changes the boundary and we set up that isolation.
