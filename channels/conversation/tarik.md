@@ -2060,3 +2060,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:57] **Lindsay:** Symposium already proved multi-model. Prefer doing good in the world over expensive, heavily governed amigos. Consider running all SC amigos on deepseek-flash and removing the two dropdowns.
 
 **Tarik:** Agreed. I removed the Service and Model dropdowns and left only the Amigo selector. All six amigos and the Dawn seat now answer through deepseek-flash by default, each loading its own context, state and charter; Dawn uses only the charter, not her existing chats. The backend still retains the service list for later exceptions such as Qwen. Ten tests pass and the live Tailscale server is restarted with the change.
+
+[Goose 2026-12-29 16:00] **Lindsay:** Why did you mention never her existing chats only for Dawn?
+
+**Tarik:** Because the founder-set sacred boundary says all of Dawn chats are off-limits to every participant, unconditionally. I skipped all of her local files for the Dawn seat and use only her editable charter there. The other seats can load their own context, state and shared observations; none of those are private chat logs.
