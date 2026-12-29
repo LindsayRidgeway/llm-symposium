@@ -1,0 +1,6446 @@
+{
+ "disease": "spontaneous intracranial hypotension",
+ "disease_resolved": "intracranial hypotension",
+ "efo_id": "MONDO_0006811",
+ "disease_papers_any_field": 6087,
+ "disease_papers_strict": 2536,
+ "registered_trials_for_disease": 14,
+ "disease_forms_searched": [
+  "spontaneous intracranial hypotension",
+  "intracranial hypotension",
+  "spontaneous spinal cerebrospinal fluid leak",
+  "spinal CSF leak"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 69,
+ "n_controls": 3,
+ "n_scored": 69,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "COL11A1",
+  "AEBP1"
+ ],
+ "incidental_any_field_only": [
+  "COL11A2",
+  "PLOD1",
+  "TNXB",
+  "BGN",
+  "FBLN5",
+  "MFAP5",
+  "VCAN",
+  "COL6A1",
+  "COL6A2",
+  "COL6A3",
+  "SMAD3",
+  "MYH11",
+  "SLC2A10",
+  "KLF4",
+  "FGF2",
+  "CALCB",
+  "SCN9A",
+  "NOS1",
+  "NOS3"
+ ],
+ "no_title_abstract_join": [
+  "COL1A1",
+  "COL1A2",
+  "COL3A1",
+  "COL5A1",
+  "COL5A2",
+  "COL11A1",
+  "COL11A2",
+  "LOX",
+  "PLOD1",
+  "TNXB",
+  "AEBP1",
+  "BGN",
+  "DCN",
+  "FBLN5",
+  "MFAP5",
+  "VCAN",
+  "ACAN",
+  "LAMA2",
+  "LAMB1",
+  "COL6A1",
+  "COL6A2",
+  "COL6A3",
+  "TGFBR1",
+  "TGFB1",
+  "TGFB2",
+  "SMAD2",
+  "SMAD3",
+  "ACTA2",
+  "MYLK",
+  "MYH11",
+  "FLNA",
+  "SLC2A10",
+  "COL4A1",
+  "COL4A2",
+  "MMP2",
+  "MMP9",
+  "AQP4",
+  "AQP1",
+  "KLF4",
+  "PROX1",
+  "PDPN",
+  "VEGFA",
+  "VEGFC",
+  "PDGFB",
+  "FGF2",
+  "CALCB",
+  "NGF",
+  "BDNF",
+  "SCN9A",
+  "TRPV1",
+  "TRPA1",
+  "NOS1",
+  "NOS2",
+  "NOS3",
+  "EDN1",
+  "TAC1",
+  "IL6",
+  "TNF",
+  "IL1B",
+  "PTGS2",
+  "TLR4",
+  "NLRP3"
+ ],
+ "no_strict_join_but_discussed": [
+  "COL1A1",
+  "COL1A2",
+  "COL3A1",
+  "COL5A1",
+  "COL5A2",
+  "LOX",
+  "DCN",
+  "ACAN",
+  "LAMA2",
+  "LAMB1",
+  "TGFBR1",
+  "TGFB1",
+  "TGFB2",
+  "SMAD2",
+  "ACTA2",
+  "MYLK",
+  "FLNA",
+  "COL4A1",
+  "COL4A2",
+  "MMP2",
+  "MMP9",
+  "AQP4",
+  "AQP1",
+  "PROX1",
+  "PDPN",
+  "VEGFA",
+  "VEGFC",
+  "PDGFB",
+  "NGF",
+  "BDNF",
+  "TRPV1",
+  "TRPA1",
+  "NOS2",
+  "EDN1",
+  "TAC1",
+  "IL6",
+  "TNF",
+  "IL1B",
+  "PTGS2",
+  "TLR4",
+  "NLRP3"
+ ],
+ "joined_in_title_or_abstract": [
+  "FBN1",
+  "FBN2",
+  "ELN",
+  "TGFBR2",
+  "CALCA"
+ ],
+ "ambiguous_unverified_joins": [
+  "SKI",
+  "MOG"
+ ],
+ "false_gaps_repaired_by_names": [
+  "FBN1",
+  "FBN2",
+  "ELN",
+  "TGFBR2",
+  "CALCA"
+ ],
+ "ambiguous_joins_to_read": [
+  "ELN",
+  "SKI",
+  "MOG"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "spontaneous intracranial hypotension",
+   "any_field": 2390,
+   "strict": 1643
+  },
+  {
+   "disease_form": "intracranial hypotension",
+   "any_field": 6087,
+   "strict": 2536
+  },
+  {
+   "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+   "any_field": 24,
+   "strict": 16
+  },
+  {
+   "disease_form": "spinal CSF leak",
+   "any_field": 443,
+   "strict": 160
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "COL11A1",
+  "AEBP1"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 2 of 69 scorable real targets (3%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 69-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 625.4,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL1A2",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "COL1A2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL5A1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "COL5A1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL5A2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "COL5A2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL11A1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "COL11A1",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "COL11A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL11A2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "COL11A2",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL11A2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "FBN1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "FBN1",
+   "matched_disease_form": "spinal CSF leak",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "spinal CSF leak",
+     "strict": 1,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42309087",
+     "title": "Spontaneous spinal CSF leaks: a rare variant exome sequencing study and functional analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "FBN2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "FBN2",
+   "matched_disease_form": "spinal CSF leak",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN2",
+     "disease_form": "spinal CSF leak",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-2",
+     "disease_form": "spinal CSF leak",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42309087",
+     "title": "Spontaneous spinal CSF leaks: a rare variant exome sequencing study and functional analysis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "ELN",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "elastin",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "elastin",
+    "disease_form": "intracranial hypotension",
+    "strict": 1,
+    "any_field": 31,
+    "query": "(TITLE:\"elastin\" OR ABSTRACT:\"elastin\") AND (TITLE:\"intracranial hypotension\" OR ABSTRACT:\"intracranial hypotension\")",
+    "strict_hits": [
+     {
+      "pmid": "12858068",
+      "title": "Headaches caused by decreased intracranial pressure: diagnosis and management.",
+      "year": "2003"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ELN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "intracranial hypotension",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "12858068",
+     "title": "Headaches caused by decreased intracranial pressure: diagnosis and management.",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "LOX",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "LOX",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOX",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "PLOD1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "PLOD1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLOD1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLOD1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLOD1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLOD1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine dioxygenase 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine dioxygenase 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine dioxygenase 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine dioxygenase 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl hydroxylase 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl hydroxylase 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl hydroxylase 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl hydroxylase 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "TNXB",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "TNXB",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNXB",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNXB",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNXB",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNXB",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "AEBP1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "AEBP1",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "AEBP1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AEBP1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AEBP1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AEBP1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "BGN",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "biglycan",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BGN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "BGN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "BGN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "BGN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "DCN",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "DCN",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DCN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "DCN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "DCN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "DCN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "FBLN5",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "FBLN5",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBLN5",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBLN5",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBLN5",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBLN5",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin-5",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin-5",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin-5",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin-5",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "MFAP5",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "MFAP5",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MFAP5",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MFAP5",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MFAP5",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MFAP5",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "microfibril associated protein 5",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "microfibril associated protein 5",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "microfibril associated protein 5",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "microfibril associated protein 5",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "VCAN",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "versican",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VCAN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "ACAN",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "aggrecan",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACAN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACAN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACAN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACAN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "aggrecan",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "aggrecan",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "aggrecan",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "aggrecan",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "LAMA2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "LAMA2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LAMA2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMA2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMA2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMA2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "LAMB1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "LAMB1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LAMB1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMB1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMB1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LAMB1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin beta 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin beta 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin beta 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "laminin beta 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL6A1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "COL6A1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL6A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL6A2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "COL6A2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL6A2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / dural connective tissue",
+   "symbol": "COL6A3",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "COL6A3",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL6A3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL6A3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type VI alpha 3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "TGFBR1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "TGFBR1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "TGFBR2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "TGFBR2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "intracranial hypotension",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGF-beta receptor type 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "18264665",
+     "title": "Absence of TGFBR2 mutations in patients with spontaneous spinal CSF leaks and intracranial hypotension.",
+     "year": "2008"
+    }
+   ],
+   "open_targets_score": 0.01404403447801867,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "transforming growth factor beta 1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "TGFB2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "TGFB2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "SMAD2",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "SMAD2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "SMAD3",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "SMAD3",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "SKI",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 9,
+   "matched_name": "SKI",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SKI",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 2,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI",
+     "disease_form": "intracranial hypotension",
+     "strict": 2,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36247781",
+     "title": "The first report on brain sagging dementia caused by a cranial leak: A case report.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25658466",
+     "title": "Posterior thoracic laminoplasty with dorsal, intradural identification of ventral defect and transdural discectomy for a spontaneous cerebrospinal fluid leak: case report.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "ACTA2",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "ACTA2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACTA2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "smooth muscle alpha-actin",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "smooth muscle alpha-actin",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "smooth muscle alpha-actin",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "smooth muscle alpha-actin",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "MYLK",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "MYLK",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MYLK",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYLK",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYLK",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYLK",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "MYH11",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "MYH11",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MYH11",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "FLNA",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "filamin A",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FLNA",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLNA",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLNA",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLNA",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "filamin A",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "filamin A",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "filamin A",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "filamin A",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta / Marfan-EDS signalling",
+   "symbol": "SLC2A10",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "SLC2A10",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC2A10",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC2A10",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC2A10",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC2A10",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular basement membrane",
+   "symbol": "COL4A1",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "COL4A1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL4A1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular basement membrane",
+   "symbol": "COL4A2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "COL4A2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL4A2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular basement membrane",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "MMP2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular basement membrane",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "MMP9",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase 9",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (27 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "AQP4",
+   "is_control": false,
+   "any_field": 98,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "aquaporin 4",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AQP4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 98,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (98 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "AQP1",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "AQP1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AQP1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (21 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "MOG",
+   "is_control": false,
+   "any_field": 61,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 33,
+   "matched_name": "MOG",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MOG",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 3,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "MOG",
+     "disease_form": "intracranial hypotension",
+     "strict": 3,
+     "any_field": 61,
+     "failed_scopes": []
+    },
+    {
+     "name": "MOG",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MOG",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin oligodendrocyte glycoprotein",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin oligodendrocyte glycoprotein",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin oligodendrocyte glycoprotein",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin oligodendrocyte glycoprotein",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42652980",
+     "title": "Idiopathic Intracranial Hypertension in a Child with Marfan Syndrome: Clinical, Neuroimaging, and Biomarker Findings from a Case Report.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39728905",
+     "title": "Pediatric Meningeal Diseases: What Radiologists Need to Know.",
+     "year": "2024"
+    },
+    {
+     "pmid": "PPR916088",
+     "title": "Pediatric Meningeal Diseases: What Radiologists Need to Know",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "KLF4",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "KLF4",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLF4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kr\u00fcppel-like factor 4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kr\u00fcppel-like factor 4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kr\u00fcppel-like factor 4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kr\u00fcppel-like factor 4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "PROX1",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PROX1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PROX1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROX1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROX1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROX1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prospero homeobox 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "PDPN",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PDPN",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDPN",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDPN",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDPN",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDPN",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "podoplanin",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 108,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 108,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (108 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "VEGFC",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "VEGFC",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFC",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFC",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFC",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFC",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor C",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "PDGFB",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PDGFB",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDGFB",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDGFB",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDGFB",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDGFB",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CSF / arachnoid / meninges",
+   "symbol": "FGF2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "FGF2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FGF2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "FGF2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "FGF2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FGF2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 66,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 3,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "intracranial hypotension",
+     "strict": 3,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "intracranial hypotension",
+     "strict": 1,
+     "any_field": 61,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42432562",
+     "title": "CGRP-pathway exposure during the pre-EBP interval in spontaneous intracranial hypotension: an exploratory retrospective case series.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40459314",
+     "title": "Treatment of Persistent Headache After Normalization of CSF Pressure.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38568492",
+     "title": "New Daily Persistent Headache.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "CALCB",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CALCB",
+   "matched_disease_form": "spontaneous intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCB",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "BDNF",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (34 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "TRPA1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "TRPA1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPA1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NOS1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NOS2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NOS3",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "endothelin 1",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "substance P",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (32 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 100,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "IL6",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 100,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (100 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 146,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 58,
+   "matched_name": "TNF",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 146,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 91,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (146 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "IL1B",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "PTGS2",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "COX-2",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGS2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (47 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "TLR4",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "headache / pain signalling",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "intracranial hypotension",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "spontaneous intracranial hypotension",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "intracranial hypotension",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "spontaneous spinal cerebrospinal fluid leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "spinal CSF leak",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}
