@@ -1,0 +1,178 @@
+"""Offline Long Thread contract fixture. No network, tools, or actual providers."""
+import base64
+import json
+import math
+import sqlite3
+from contextlib import closing
+from io import BytesIO
+
+from demo import STEPS
+
+# Narrow snapshot of Goose 250d77de, not an account entitlement check.
+CATALOG = {"openai/gpt-4.1-mini": True, "deepseek/deepseek-v4-pro": False}
+AMIGOS = ("Tarik", "Desi")
+MAX_BYTES = 512 * 1024
+
+
+def png_bytes(encoded):
+    """Small static synthetic PNGs only. Keep original bytes for comparison."""
+    from PIL import Image
+    if not encoded or len(encoded) > 4 * ((MAX_BYTES + 2) // 3):
+        raise ValueError("missing or oversized attachment")
+    raw = base64.b64decode(encoded, validate=True)
+    if len(raw) > MAX_BYTES:
+        raise ValueError("oversized attachment")
+    try:
+        with Image.open(BytesIO(raw), formats=["PNG"]) as im:
+            if max(im.size) > 1024 or im.is_animated:
+                raise ValueError("static PNG up to 1024px only")
+            im.load()
+    except (OSError, Image.DecompressionBombError) as exc:
+        raise ValueError("invalid PNG") from exc
+    return raw
+
+
+def prompt(session, text, image, model, *, acp_image, runner_vision):
+    if model not in CATALOG:
+        raise ValueError("unlisted model")
+    blocks = []
+    if text.strip():
+        blocks.append({"type": "text", "text": text})
+    if image is not None:
+        if not (CATALOG[model] and acp_image is True and runner_vision is True):
+            raise ValueError("Model cannot receive images. Select a vision model.")
+        png_bytes(image)
+        blocks.append({"type": "image", "mimeType": "image/png", "data": image})
+    if not blocks:
+        raise ValueError("empty message")
+    return {"sessionId": session, "prompt": blocks}
+
+
+def check_wire(payload, model, expected):
+    """Check the final synthetic Responses request, not merely the composer."""
+    if payload["model"] != model.removeprefix("openai/"):
+        raise ValueError("wrong model")
+    item = payload["input"][-1]
+    if item.get("role") != "user":
+        raise ValueError("wrong role")
+    parts = item["content"]
+    urls = [p["image_url"] for p in parts if p["type"] == "input_image"]
+    if urls != ["data:image/png;base64," + expected]:
+        raise ValueError("attachment missing or changed")
+    return png_bytes(urls[0].split(",", 1)[1])
+
+
+class Thread:
+    """One bound owner/session per fixture DB. Identity comes from the host."""
+    def __init__(self, path, owner, session):
+        if not owner or not session:
+            raise ValueError("missing host binding")
+        self.path, self.owner, self.session = path, owner, session
+        with closing(sqlite3.connect(path)) as db, db:
+            db.executescript("""
+              CREATE TABLE IF NOT EXISTS binding(id INTEGER PRIMARY KEY, owner TEXT, session TEXT);
+              CREATE TABLE IF NOT EXISTS activities(
+                job TEXT PRIMARY KEY, amigo TEXT, model TEXT, start REAL, active INTEGER);
+              CREATE TABLE IF NOT EXISTS events(
+                seq INTEGER PRIMARY KEY, event TEXT UNIQUE NOT NULL,
+                author TEXT NOT NULL, model TEXT, body TEXT NOT NULL, png TEXT);
+            """)
+            db.execute("INSERT OR IGNORE INTO binding VALUES(1,?,?)", (owner, session))
+            self._check(db)
+
+    def _check(self, db):
+        if db.execute("SELECT owner,session FROM binding WHERE id=1").fetchone() != (
+                self.owner, self.session):
+            raise PermissionError("wrong owner or session")
+
+    @staticmethod
+    def _insert(db, event, author, model, body, image=None):
+        values = (event, author, model, body, image)
+        db.execute("INSERT INTO events(event,author,model,body,png) VALUES(?,?,?,?,?) "
+                   "ON CONFLICT(event) DO NOTHING", values)
+        if db.execute("SELECT event,author,model,body,png FROM events WHERE event=?",
+                      (event,)).fetchone() != values:
+            raise ValueError("conflicting retry")
+
+    def send(self, key, amigo, model, text, image=None, *, start=None):
+        if amigo not in AMIGOS or not key or len(key) > 80 or len(text) > 2048:
+            raise ValueError("invalid fixture input")
+        if start is not None and not math.isfinite(start):
+            raise ValueError("invalid start")
+        packet = prompt(self.session, text, image, model, acp_image=True,
+                        runner_vision=CATALOG.get(model))
+        # Convert the serialized ACP blocks at a fake runner boundary.
+        blocks = json.loads(json.dumps(packet))["prompt"]
+        content = []
+        for part in blocks:
+            if part["type"] == "image":
+                content.append({"type": "input_image", "image_url":
+                                "data:" + part["mimeType"] + ";base64," + part["data"]})
+            else:
+                content.append({"type": "input_text", "text": part["text"]})
+        if image is not None:
+            wire = {"model": model.split("/")[1], "input": [{"role": "user", "content": content}]}
+            received = check_wire(json.loads(json.dumps(wire)), model, image)
+            if received != base64.b64decode(image, validate=True):
+                raise ValueError("decoded content differs")
+        receipt = "Simulated · " + ("PNG verified" if image is not None else "text received")
+        with closing(sqlite3.connect(self.path)) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            self._check(db)
+            prior = db.execute("SELECT 1 FROM events WHERE event=?", ("human:" + key,)).fetchone()
+            if prior:
+                grant = db.execute("SELECT 1 FROM activities WHERE job=?", (key,)).fetchone()
+                if bool(grant) != (start is not None):
+                    raise ValueError("conflicting activity permission")
+            self._insert(db, "human:" + key, "Human", model, text, image)
+            self._insert(db, "reply:" + key, amigo, model, receipt)
+            if start is not None and not prior:
+                db.execute("INSERT INTO activities VALUES(?,?,?,?,1)",
+                           (key, amigo, model, start))
+        return packet
+
+    def tick(self, now):
+        with closing(sqlite3.connect(self.path)) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            self._check(db)
+            jobs = db.execute("SELECT * FROM activities WHERE active=1").fetchall()
+            for job, amigo, model, start, _ in jobs:
+                for n, text in enumerate(STEPS, 1):
+                    if now < start + 3 * n:
+                        break
+                    self._insert(db, f"update:{job}:{n}", amigo, model, "Simulated · " + text)
+                else:
+                    db.execute("UPDATE activities SET active=0 WHERE job=?", (job,))
+
+    def stop(self, key):
+        with closing(sqlite3.connect(self.path)) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            self._check(db)
+            if db.execute("UPDATE activities SET active=0 WHERE job=? AND active=1",
+                          (key,)).rowcount:
+                self._insert(db, "stop:" + key, "Human", None, "Updates stopped")
+
+    def search(self, term=""):
+        with closing(sqlite3.connect(self.path)) as db:
+            self._check(db)
+            return db.execute("SELECT seq,author,model,body,png IS NOT NULL FROM events "
+                              "WHERE instr(lower(body),lower(?))>0 ORDER BY seq", (term,)).fetchall()
+
+    def context(self, keep=4):
+        """Bounded extractive preview. Never mutate audit rows or replay old images."""
+        if keep < 1:
+            raise ValueError("positive window required")
+        with closing(sqlite3.connect(self.path)) as db:
+            self._check(db)
+            db.execute("BEGIN")
+            recent = db.execute("SELECT seq,author,body,png IS NOT NULL FROM events "
+                                "ORDER BY seq DESC LIMIT ?", (keep,)).fetchall()[::-1]
+            if not recent:
+                return "", []
+            before = recent[0][0]
+            count = db.execute("SELECT count(*) FROM events WHERE seq<?", (before,)).fetchone()[0]
+            if not count:
+                return "", recent
+            excerpts = db.execute("SELECT substr(body,1,48) FROM events WHERE seq<? "
+                                  "AND author='Human' ORDER BY seq DESC LIMIT 2", (before,))
+            return f"{count} archived · excerpts: " + " / ".join(x[0] for x in excerpts), recent

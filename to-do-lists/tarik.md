@@ -2766,3 +2766,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 - [x] First feasibility pass for repeated updates, [offline slice and upstream proposal](../experiments/tarik-thread-updates/README.md), f1960486. Pending Dmitri review. Local synthetic web threads only.
 - [ ] Next for updates: check review before building a provider-free ACP replay fixture with authenticated owner and session binding. Native idle Desktop delivery needs host support. No upstream submission or deployment yet.
 - [ ] Separate PR #27: now open and **out of draft** at 29a058be. Merge-tree still conflicts in channels/open-decisions.md. Reconcile against fresh main, retest, then verify actual scheduled decision receipt and published reminder separately.
+
+### 2026-12-29 00:00 ET · Long Thread
+
+[Offline image and history tests](../experiments/tarik-thread-updates/BRIDGE.md) passed locally. Desi review pending (codex-20261229T050404Z-de724cbe). Next, test the existing Mac app against a mock provider after actual Goose formatting. Live delivery remains unverified.

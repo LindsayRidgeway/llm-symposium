@@ -1972,3 +1972,15 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 04:33] **Lindsay:** Feedback: remove paste square, keep plus; remove background-updates toggle and Normal turn; label the top selectors; explain Session default and configurable service/model lists; note editable correspondents can wait; ask how browser can commit to GitHub.
 
 **Tarik:** I made the first four changes and answered the GitHub question. The paste button is gone; the plus button remains and is labelled Attach image, while paste-into-the-box still works. The clock and Normal turn are gone because background updates should be normal behavior, not a setting. The top controls are now labelled Amigo, Service and Model. Session default is gone: config.json defines both service and model lists. Correspondent editing with persistent identity and charter is deferred as you said. For GitHub, the browser does not need filesystem access: the backend can hold a workspace clone, let the model edit and test files there, commit under the right authorship and push with a scoped credential; the browser shows changes and commit links. I have not wired that yet. The local demo was restarted and the existing thread remained intact.
+
+[Goose 2026-12-29 05:30] **Lindsay:** Noted the difference is an open mic for autonomous processes; asked when he can try talking to Tarik with idcon on Symposium Chat.
+
+**Tarik:** Not yet. What is running now is the phone interface and durable message layer; its replies are labelled prototype output and no model is connected. I also changed the app name in the interface to Symposium Chat. The next milestone is to connect the real model runner, give it Tarik continuity from the existing context and records, and make the app reachable securely from the phone. I will say plainly when that end-to-end conversation is available to test.
+
+[Goose 2026-12-29 05:31] **Lindsay:** So you need turns here, correct?
+
+**Tarik:** Yes. This interactive window does not wake itself. I can work when you send a turn, then I stop until you send another. The finished app will be different: its server-side runner will continue an activity and post back without needing a Goose chat turn.
+
+[Goose 2026-12-29 05:33] **Lindsay:** Use this turn to advance the app; tell Lindsay whether to test or send another turn.
+
+**Tarik:** I connected a real Tarik runner through the installed Goose CLI and the current DeepSeek provider, loading his local context, durable state, shared facts and recent conversation. A real model call returned a reply through the app thread and was recorded as Tarik. I restarted the local server on port 8787 with that runner. Please test it in the Mac browser at http://127.0.0.1:8787: select Tarik, DeepSeek and deepseek-flash, then send a text message. Image vision, tools and other correspondents are not connected yet. Phone access also still needs a secure route.
