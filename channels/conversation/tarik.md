@@ -2012,3 +2012,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:46] **Lindsay:** What makes a model stop if the task is unfinished?
 
 **Tarik:** The model itself does not have to stop. The runtime decides whether to call it again. The model either requests a tool or returns text; the harness runs the tool and calls the model again. When the model returns text without a tool request, the pass ends, or it hits a tool-turn limit or timeout. In Symposium Chat the server continues only if the model adds the hidden SC_STATUS continue marker; absent that, it treats the task as finished. That is a self-report, not proof of completion, so it can stop too early. A better supervisor would track an objective task checklist rather than trust the stop decision.
+
+[Goose 2026-12-29 14:55] **Lindsay:** Goose puts thinking text and running messages in chat, while SillyTavern shows only the final message. What approach is Symposium Chat using?
+
+**Tarik:** Final-message only by default, like SillyTavern. Our server parses Goose stream-json, discards thinking and tool-call events, and posts only the final assistant text from that pass. It does not stream the running trace into the conversation. If Tarik wants you to see mid-task progress, he must deliberately post a short update through the open-mic helper; that appears as a normal message.
