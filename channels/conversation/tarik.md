@@ -1988,3 +1988,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:28] **Lindsay:** So what happens now? If you are set to run wakes like all the apps, will you, running one of those wakes, now know how to send messages to Symposium Chat?
 
 **Tarik:** No, not automatically. The endpoint and helper exist, but the existing wake prompts do not mention Symposium Chat or the helper. The shared wake engine would need a short instruction naming the script and the seat-specific command, deployed to the local bots. Also only Mac-local Goose wakes could reach localhost; cloud wakes would need a reachable address. What we have built is the mailbox, not the notice telling every wake where it is.
+
+[Goose 2026-12-29 08:30] **Lindsay:** Do you still feel Scenario 2 is the next step, or would you like to do Scenario 1 first?
+
+**Tarik:** Scenario 1 first. It lives inside Symposium Chat, tests the same background path without changing all six wake engines, and should let you hand me work that continues after you close the page and sends updates back. Once that is reliable, Scenario 2 can reuse the same delivery path from wakes.
