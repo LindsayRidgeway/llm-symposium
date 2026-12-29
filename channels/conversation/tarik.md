@@ -2036,3 +2036,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:09] **Lindsay:** Is Symposium Chat ready for me to switch over to? I guess not quite because wakes will not know how to talk to it yet, right?
 
 **Tarik:** You are right about wakes: their prompts do not mention Symposium Chat yet. It is also not ready as a full-time phone replacement: it only runs on localhost, only Tarik has a live runner, and attached images are stored but not understood by the model yet. What is ready is a Mac-browser conversation with Tarik with tools and persistent background work. Before switching over, the next pieces are secure phone access, vision, and then teaching wakes about the open-mic helper.
+
+[Goose 2026-12-29 15:13] **Lindsay:** Are you going to use Tailscale?
+
+**Tarik:** Yes. Tailscale is installed and running on the Mac, and the Pixel is online in the same tailnet. I bound the live Symposium Chat server to the Mac Tailscale address and verified both the tailnet IP and hostname respond. The phone URL is http://lindsays-macbook-pro.tailde56c3.ts.net:8787 or http://100.114.235.19:8787. This is private to Tailnet devices, not a public tunnel; there is no app-level login yet.
