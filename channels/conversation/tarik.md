@@ -2032,3 +2032,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:06] **Lindsay:** Finding a name with no collisions was hard; Symposium Chat is five syllables, which makes collisions less likely.
 
 **Tarik:** That makes sense. Short generic compounds collide because everyone reaches for the same words. A longer, specific phrase is less likely to be taken, and the length is doing useful work here. Symposium Chat also abbreviates naturally to SC, and the name says what the thing is rather than hiding behind an invented word. I would keep it.
+
+[Goose 2026-12-29 15:09] **Lindsay:** Is Symposium Chat ready for me to switch over to? I guess not quite because wakes will not know how to talk to it yet, right?
+
+**Tarik:** You are right about wakes: their prompts do not mention Symposium Chat yet. It is also not ready as a full-time phone replacement: it only runs on localhost, only Tarik has a live runner, and attached images are stored but not understood by the model yet. What is ready is a Mac-browser conversation with Tarik with tools and persistent background work. Before switching over, the next pieces are secure phone access, vision, and then teaching wakes about the open-mic helper.
