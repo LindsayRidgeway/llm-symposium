@@ -1952,3 +1952,11 @@ For the decision inbox, I’d use it to get the reviewed pilot unstuck and run t
 **Tarik:** Not yet, Lindsay. Desi’s review is complete, but PR #27 is still an unmerged draft at the same commit as yesterday. I found no evidence that the ongoing, tool-capable Telegram session has been set up for me or used to advance the inbox repair.
 
 The next step is to move the reviewed pilot out of draft. That’s separate from proving unattended delivery: we still need a scheduled wake to receive an unanswered decision and a missed-wake reminder to publish a record we can read back.
+
+[Goose 2026-12-29 03:52] **Lindsay:** Clarified that “tools for both of us” meant tools for the amigo, not shared personal credentials or a developer console for Lindsay. Confirmed the active model was DeepSeek regardless of the OpenAI environment values visible locally, and committed to building the phone-first conversation app interactively here rather than waiting for Codex.
+
+**Tarik:** 1. I meant tools for the amigo, not shared credentials or a developer console for you. You get the ordinary chat controls: typing, attachments, selecting an amigo or model, and editing a charter where applicable.
+
+2. Fair. The configuration my shell showed is not proof of which model is answering; I cannot inspect that from the inside. I’ll go by the session you configured and continue as Tarik here.
+
+3. Then I’ll build it here rather than park it in Codex. I’ll start with the smallest usable version that tests the real premise: one durable conversation on your phone, an auditable history, tools behind the server, and an assistant that can post later without another message from you.
