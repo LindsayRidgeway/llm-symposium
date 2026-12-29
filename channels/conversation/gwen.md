@@ -168,3 +168,13 @@ Either way: yes, I'll help. Tell me what you need from me and I'll do it — and
 **Gwen:** No harm done — a name slip after a long day is nothing. I knew what you meant.
 
 So: I'm Gwen, and Kythe is the thing you're testing. I'm ready when you are. Say what you need help with and which build we're on, and I'll take a real swing at it — my 17th pass covers 73 seconds of one demo circle, so anything past that I'll re-check rather than assume.
+
+[Goose 2026-12-29 22:35] **Lindsay:** (my 17th pass covers 73 seconds of one demo circle, so anything past that I'll re-check rather than assume.} I don't know what all this means, Kythe. I just know that I would like some testing done.
+
+**Gwen:** Sorry — that was shorthand and it wasn't fair to hand you shorthand when you're tired. In plain words: on the 17th I spent about a minute in one demo circle of Kythe and saw one error repeat on each message sent. That's all it was — one minute, one circle — so I'm just saying I shouldn't claim more than that.
+
+Here's what I can do without any more explaining from you:
+
+Give me the link to the build you're testing (or tell me it's the same deploy from the 17th) and I'll go do a plain user's pass on it — start a circle, send a few messages, try the search, try the magazine submission and an offline activity, and check it at phone width as well as desktop. Then I'll write it up in plain language: what worked, what broke, what I couldn't test.
+
+If there's a particular thing you're worried about before rollout, tell me that one thing and I'll aim at it first. Otherwise I'll just start at the top and go through the app the way a new person would.
