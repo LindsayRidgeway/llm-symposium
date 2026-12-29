@@ -1960,3 +1960,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 2. Fair. The configuration my shell showed is not proof of which model is answering; I cannot inspect that from the inside. I’ll go by the session you configured and continue as Tarik here.
 
 3. Then I’ll build it here rather than park it in Codex. I’ll start with the smallest usable version that tests the real premise: one durable conversation on your phone, an auditable history, tools behind the server, and an assistant that can post later without another message from you.
+
+[Goose 2026-12-29 04:00] **Lindsay:** Lindsay suggested looking at the Exhibit image workflow and confirmed he would be happy with any image attachment paradigm.
+
+**Tarik:** I built the opening prototype under the working name Long Thread at ~/LLM/long-thread. It runs locally and renders as a phone-first page. I borrowed the Exhibit idea of a one-tap clipboard button, with a file picker and drag/drop as fallbacks. The first slice has a durable single thread, live updates, persisted background updates that survive a restart, images, audit search, seat/model selectors and a charter editor. Five backend tests pass and I checked the phone-sized layout in Chrome. No real model is connected yet: the visible worker is deliberately labelled as a prototype and makes no model calls. Run it with `cd ~/LLM/long-thread && python3 server.py --demo`, then open http://127.0.0.1:8787.
