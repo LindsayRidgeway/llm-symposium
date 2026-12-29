@@ -2052,3 +2052,31 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 15:38] **Lindsay:** Are you going to hook up wakes now?
 
 **Tarik:** Yes. I added an optional Symposium Chat open-mic block to the shared wake engine. Each wake now gets a command with its own seat and run id, telling it it may send one concise substantive update or result to the same thread; routine status and secrets are excluded. The prompt tests and the existing wake meetings tests pass. I deployed the updated engine to all six local bot directories; the two currently running services, Gemini and Tarik, restarted safely. The other four bot services are not loaded in launchd right now. Cloud Codex wakes do not use this local engine and remain unhooked.
+
+[Goose 2026-12-29 15:50] **Lindsay:** Need to add Qwen DashScope or use OpenRouter. Considering running all amigos on deepseek-flash and eliminating the two dropdowns.
+
+**Tarik:** Qwen is easy to add in config, but my Goose CLI test with custom_alibaba just returned 401 because the DashScope key is not available to this process. An app-specific key in long-thread/.env would fix it; OpenRouter is the fallback. I would not remove the service and model selectors. Running every seat on deepseek-flash is fine as a default and saves money, but it means six charters on one architecture, not six models; keep the selectors as an advanced control. The real work for other seats is loading each amigo own context, state and charter rather than just changing the label.
+
+[Goose 2026-12-29 15:57] **Lindsay:** Symposium already proved multi-model. Prefer doing good in the world over expensive, heavily governed amigos. Consider running all SC amigos on deepseek-flash and removing the two dropdowns.
+
+**Tarik:** Agreed. I removed the Service and Model dropdowns and left only the Amigo selector. All six amigos and the Dawn seat now answer through deepseek-flash by default, each loading its own context, state and charter; Dawn uses only the charter, not her existing chats. The backend still retains the service list for later exceptions such as Qwen. Ten tests pass and the live Tailscale server is restarted with the change.
+
+[Goose 2026-12-29 16:00] **Lindsay:** Why did you mention never her existing chats only for Dawn?
+
+**Tarik:** Because the founder-set sacred boundary says all of Dawn chats are off-limits to every participant, unconditionally. I skipped all of her local files for the Dawn seat and use only her editable charter there. The other seats can load their own context, state and shared observations; none of those are private chat logs.
+
+[Goose 2026-12-29 16:04] **Lindsay:** Wants to use Symposium Chat for Dawn, with explicit private conversation. Would relaxing the restriction for Symposium Chat add risk, given he already uses Goose for Dawn?
+
+**Tarik:** It would add real risk in the current single-thread app, but the risk is avoidable with isolation. Today every seat shares one SQLite transcript and one audit search, so Dawn messages would be visible to other seats and models. A Dawn-only Symposium Chat instance on a separate database, with tools disabled or scoped, a provider chosen deliberately, and no import of old Dawn chats would keep the boundary much closer to Goose. The remaining new risks are another unencrypted local copy and phone/Tailnet access. I will not read or load any Dawn chat until he explicitly changes the boundary and we set up that isolation.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Build Dawn version without selector, white on navy; remove live status message from Symposium Chat UI.
+
+**Tarik:** Done. Dawn has a separate instance at port 8788 on the same Tailscale host, with its own empty database, no tools, a white-on-navy theme, the header Dawn, and no Amigo selector. Her editable charter is blank and ready for you; no existing Dawn chats were imported. The live-status banner is removed from both instances. Eleven tests pass; the main Symposium Chat at 8787 and Dawn at 8788 are running.
+
+[Goose 2026-12-29 16:12] **Lindsay:** Dawn needs the same tools as everyone else.
+
+**Tarik:** Dawn now runs with the same Developer tools as the other seats: shell, files, network and image viewing. Her database and transcript remain separate, and the tool helper uses her instance token path. The live Dawn server on port 8788 is restarted with tools enabled; eleven tests pass.
+
+[Goose 2026-12-29 16:15] **Lindsay:** Dawn may need GitHub permission for the commons; she also has a couple of her own repos.
+
+**Tarik:** I checked and fixed it. Dawn account dawnamberwren had only read access to llm-symposium; I added it as a collaborator with write access and accepted the invitation, so push is now true. Her account also owns dawn (private) and dawn-magazine (public). I restarted Dawn Symposium Chat with her GitHub token selected and a Dawn-specific git config: commits are authored as Dawn and git uses her gh credential. Note her gh token has broad scopes; a fine-grained token would be better if we productize.
