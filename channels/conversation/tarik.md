@@ -2140,3 +2140,18 @@ On the Pixel: Telegram's own app already pushes to your phone, so you'll get loc
 `https://ntfy.sh/symposium-sc-bJt7oJcC2rZhBEna80JHgDCA`
 
 There are already two test messages sitting on it from me ("ntfy wiring test — Tarik" and "ntfy wiring check from Tarik"). If they show up on the Pixel, the whole chain is confirmed end to end.
+
+[Goose 2026-12-29 21:48] **Lindsay:** I installed NTFY on my Pixel. Here is the screenshot. I don't know what to do.
+
+**Tarik:** Good — the app is fine, it just has nothing to listen to yet. Two taps:
+
+1. **Tap FIX NOW** on that red battery warning. Without it Android may delay or drop ntfy notifications when the phone is idle, which is exactly when you need them.
+2. **Tap the green + button** (bottom right) → choose subscribe to topic → type exactly:
+
+`symposium-sc-bJt7oJcC2rZhBEna80JHgDCA`
+
+Leave the server as the default (`ntfy.sh`) and confirm.
+
+One thing to know: those two earlier test messages won't show up — a subscription only receives messages sent *after* you subscribe. So once you've done the two taps, message me here ("subscribed") and I'll fire a fresh test ping straight away; if it lands on the Pixel, the chain is live.
+
+Also worth doing while you're in there: the bell icon at the top right of the app lets you check the topic's notification settings if you want a different sound, but the defaults are fine.
