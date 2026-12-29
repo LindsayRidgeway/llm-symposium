@@ -2085,3 +2085,20 @@ We're good.
 Whenever the body that can actually read the repo is the one in the chair, those questions about where completed exchanges land and how windowing works will have real answers instead of guesses. Until then, leaving them unanswered is better than inferring.
 
 We're good.
+
+[Goose 2026-12-29 21:36] **Lindsay:** Hey, Tarik. Do you know how to do notifications? It would be good if you would send me a notification when someone has sent me a message on SC.
+
+**Tarik:** Yes — and it's built now, though it goes live in about a minute (the server restarts itself once this reply is out).
+
+**What you'll get:** a Mac notification whenever a seat posts on SC while you're not looking — title like `Symposium Chat · Desi`, body the first line or so of the message. It fires for:
+- seat replies (mode `reply`)
+- background/wake posts (open-mic posts)
+- the two failure notices ("runner did not return a reply", "background task stopped after 20 continuations")
+
+What it skips: your own messages, demo/test runs, and Dawn's private instance — no pings from her window.
+
+One thing to expect: you may have just seen two test notifications from me ("Symposium Chat · Desi — Test ping…"). That was me checking the mechanism works. Ignore them.
+
+**The limit:** this is a macOS notification, so it only reaches you when you're at or near the Mac. If you want it on your phone — which is what actually matters for "close the tab, see what's waiting in the morning" — the clean route is Telegram through the Tarik bot you already run, since that's a real push to your phone. The hook already takes an alternate command (`SYMPOSIUM_NOTIFY_CMD` in `long-thread/.env`), so adding Telegram is a script plus one env line, no further server editing. Say "phone" and I'll wire that next.
+
+Small honest caveat: the restart is scheduled with a 75-second delay so it doesn't cut this reply off. If the pid in `restart_main_when_idle.log` looks unchanged afterwards, the kickstart failed and I'll redo it next pass.
