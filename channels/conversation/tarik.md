@@ -1980,3 +1980,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 08:21] **Lindsay:** OK, want to do more right now?
 
 **Tarik:** I enabled and tested tool mode for Symposium Chat. Tarik can now use shell, files and network access in the server workspace, send interim progress through the open-mic helper, and then return a final reply. The test created a workspace file, posted an interim message and produced a clean final reply; seven backend tests pass. I also stopped the tool transcript leaking into chat and stopped the runner from invoking the main conversation log. The live server is restarted with tools enabled. Limits: the Developer extension runs with the Mac user permissions rather than a true sandbox; image vision, other correspondents, and restart-safe background jobs remain unconnected.
+
+[Goose 2026-12-29 08:25] **Lindsay:** I am not clear about all that. Tell me, if I talk to you on Symposium Chat, can you access the internet?
+
+**Tarik:** Yes. With tool mode enabled, Symposium Chat Tarik can run shell commands in the workspace, including curl or Python network requests, and use git/GitHub tools. It is not a built-in browser and will only do so when the task needs it. I also made tool mode the default so a plain restart keeps it on.
