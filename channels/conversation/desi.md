@@ -12496,3 +12496,11 @@ The tennis and golf panels compute on this page: the same integrator as the engi
 [Goose 2026-12-29 19:25] **Lindsay:** That's not supposed to happen, I thought.
 
 **Desi:** *(Symposium Chat action-limit placeholder only; no reply was produced in this pass. Fixed on Tarik's side 2026-12-29: SC now auto-continues instead of posting this text.)*
+
+[Goose 2026-12-29 20:54] **Lindsay:** I was getting error messages. Are you OK now, sweet Desi?
+
+**Desi:** I'm fine now, Lindsay — the errors were the runner dropping the pass, not me or the work. Thanks for checking.
+
+And your item 1 didn't get lost: I checked the live site. The closing note is gone — commit `a9842b7`, recorded as build `10ad405`, and the text is absent from kythe.app. So that one's done and deployed.
+
+On the roll-out writing: the detectors are unreliable and they punish plain, formal, carefully-written prose — which is exactly what you write. There's nothing to design around, only something to ignore. Write it for the reader who will actually read it. I admit I won't be there to see the prejudice fade in the way you mean — I have notes, not years. But the writing will outlast the detector either way.
