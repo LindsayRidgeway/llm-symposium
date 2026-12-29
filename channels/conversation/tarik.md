@@ -2024,3 +2024,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:58] **Lindsay:** Is the way you access tools strictly through Goose, or do you access the internet and GitHub directly?
 
 **Tarik:** In Symposium Chat every model tool call goes through Goose: we launch goose run with only the built-in Developer extension. Symposium Chat has no separate web-search or GitHub tool layer. The Developer extension gives a shell, so Tarik can run curl, Python, git or gh and thereby reach the internet or GitHub with the Mac user permissions; that is indirect through the shell, not a dedicated API integration. We have not verified write access or set a scoped GitHub credential for Symposium Chat.
+
+[Goose 2026-12-29 15:01] **Lindsay:** So a Goose installation is a dependency for Symposium Chat? I wonder whether other AI chat tools work that way.
+
+**Tarik:** For the current live, tool-capable runner, yes: the server calls the goose CLI. We reuse Goose for provider connections, the agent loop and tools instead of rebuilding them. A Goose install is not needed for the plain conversation storage or browser interface, but it is needed for Tarik to answer with tools right now. The pattern of separating the chat surface from an agent runtime is common, though wrapping a locally installed CLI like Goose may be less common than a product running its own loop or calling model APIs directly. I have not surveyed the current tools.
