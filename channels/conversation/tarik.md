@@ -1988,3 +1988,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 07:27] **Lindsay:** Lindsay reported that following Symposium Chat instructions killed the process replying to his messages and asked whether we need copy/paste from the chat.
 
 **Tarik:** I checked the thread and server log directly; no paste was needed. The server had been restarted with runner off after the earlier process was killed, so messages were stored with no model call. The in-app Tarik had also stopped after the first incomplete patch for an open-mic endpoint, leaving you to edit server.py by hand; I removed that unfinished snippet, kept your .gitignore and .env, made the live Goose runner the default for plain python3 server.py, and restarted it. The original 60 messages are intact. Your Hello was saved without a reply; reload the page and send again.
+
+[Goose 2026-12-29 07:51] **Lindsay:** Whatever we were doing crashed my Mac. I seem to be back again, but I am not sure.
+
+**Tarik:** The Mac rebooted at 02:45 and has been up about five minutes, so you are back. The logs show a reboot but not a kernel panic; I cannot establish the cause from what was retained. Symposium Chat data is intact with all 60 messages. Its server was not running because the reboot stopped it; I restarted it with the live Tarik runner. Reload 127.0.0.1:8787 to use it.
