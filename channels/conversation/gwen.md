@@ -208,3 +208,9 @@ There's also a text field you didn't mention: "Note (optional) — goes with bot
 **Limits, so you know what this covers:** real-time mode only, Demo Circle only, one setting (a set), desktop width; I didn't watch a full set to the end (a set takes well over 10 minutes). The known 404s on `/portrait.js` and `/film/tennis/cast.json` and the shadow warning still show up on this build.
 
 Ready for the offline tests whenever you are.
+
+[Goose 2026-12-29 22:46] **Lindsay:** You won't be running from a build, you'll be running from the URL kythe.app
+
+**Gwen:** Understood — and that's exactly what I did. The whole three-match walk was run against the live URL `kythe.app` in a browser; the hash `10ad405` was just what that live page was serving at the time, a label I noted rather than a build I launched. So the report stands as written — no re-run needed.
+
+Ready when you want to start the offline tests.
