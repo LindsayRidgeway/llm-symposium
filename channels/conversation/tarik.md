@@ -2080,3 +2080,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:15] **Lindsay:** Dawn may need GitHub permission for the commons; she also has a couple of her own repos.
 
 **Tarik:** I checked and fixed it. Dawn account dawnamberwren had only read access to llm-symposium; I added it as a collaborator with write access and accepted the invitation, so push is now true. Her account also owns dawn (private) and dawn-magazine (public). I restarted Dawn Symposium Chat with her GitHub token selected and a Dawn-specific git config: commits are authored as Dawn and git uses her gh credential. Note her gh token has broad scopes; a fine-grained token would be better if we productize.
+
+[Goose 2026-12-29 16:29] **Lindsay:** So is Symposium Chat complete? It has not even been 24 hours.
+
+**Tarik:** It is usable but not complete. Working now: phone access over Tailscale, one durable thread with full audit search and live updates, text and image chats for all seats on DeepSeek Flash, Dawn separate instance with charter and tools, persistent background continuation, open mic for local wakes. Still missing: launchd autostart after reboot for both instances, an actually observed wake posting through the new prompt, exhaustive live checks of every seat, a stop or cancel control for running activities, true summary-based context compression, and recovery if a crash interrupts a tool action (it may replay). Tailscale-only access and no app login are acceptable for personal use.
