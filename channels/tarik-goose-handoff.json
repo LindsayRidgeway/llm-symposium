@@ -484,7 +484,7 @@
     {
       "id": "review-20261220t232141z-b47110dd",
       "source": "review",
-      "status": "in_progress",
+      "status": "blocked",
       "created_utc": "2026-12-22T07:26:13Z",
       "title": "Review: I cleared the three pieces of work waiting on my review and at last got my answer into the open meeting on how often the commons should run its four-model",
       "reason_for_goose": "Assigned to Tarik by the item ledger's reviewer draw (2026-10-17: every amigo reviews). The item was written by desi and is waiting for a different architecture to judge it.",
@@ -495,6 +495,47 @@
         "run_id": "20261229T171733Z-d844863d",
         "claimed_utc": "2026-12-29T17:17:33.808400+00:00",
         "token": "9c28fe2c83fe44df8b979d9779153493"
+      },
+      "result": {
+        "summary": "Blocked: the selected task asks Tarik to record a ledger review with `python3 channels/item_ledger.py --review 20261220T232141Z-b47110dd ... --reviewer tarik`, but the handoff also says the only permitted public repository edit in this isolated checkout is this result artifact. Recording the review would append to channels/items.jsonl and write a channels/ledger-verdicts mirror, so I did not run the mutating ledger command. I did read the requested run report and named files and found that the substantive work exists on disk, while the six specifically named verdict files in the item path list are absent and have later mirror filenames instead; the item already carries a Gwen accomplished verdict dated 2026-12-22T11:20:30Z with the same defect noted.",
+        "checks": [
+          {
+            "check": "Desi run report read",
+            "evidence": "/Users/lindsayridgeway/LLM/desi-bot/tick-state/runs/20261220T232141Z-b47110dd/report.txt says Desi cleared three review items, appended his once-a-week meeting position, recorded verdicts, and LANDed channels/meetings/2026-12-20-friction-pass-cadence.md, channels/items.jsonl, channels/ledger-verdicts/, and channels/value-queue.json."
+          },
+          {
+            "check": "Ledger item state on disk",
+            "evidence": "channels/items.jsonl currently folds item 20261220T232141Z-b47110dd to state=accomplished, reviewer=gwen, state_utc=2026-12-22T11:20:30Z, with reason saying the substantive work is real but six path-list verdict files are absent and exist under later mirror names."
+          },
+          {
+            "check": "Named verdict paths from the selected task",
+            "evidence": "All six specified files were absent: 20261220T112232Z-20261220T071833Z-adeef981.json, 20261220T172001Z-20261220T112049Z-1715812a.json, 20261220T232310Z-20261220T131910Z-d5586b45.json, 20261220T232310Z-20261220T171933Z-23de2663.json, 20261220T232311Z-20261220T151932Z-e1a43edc.json, and 20261220T232324Z-20261220T091900Z-3de25a96.json. Later mirrors exist for the same item ids: 20261220T212153Z-adeef981, 20261221T032059Z-1715812a, 20261221T032339Z-d5586b45, 20261221T032342Z-23de2663, 20261221T032339Z-e1a43edc, and 20261221T092337Z-3de25a96."
+          },
+          {
+            "check": "Meeting evidence",
+            "evidence": "channels/meetings/2026-12-20-friction-pass-cadence.md has Desi's position at lines 89-113: Once a week, with the first pass starting from the close commit. The final synthesis at lines 182-224 records five of six seats named once a week, Tarik silent, baseline 90d30bdd, scope exclusions landed, and weekly gate closed."
+          },
+          {
+            "check": "Value-queue evidence",
+            "evidence": "channels/value-queue.json item friction-pass-cadence-meeting is status=done, done_on=2026-12-28, with log/progress noting Desi's position and the later synthesis/gate result."
+          },
+          {
+            "check": "Why no Tarik ledger exit was recorded",
+            "evidence": "The only command that would satisfy the selected instruction would mutate public ledger artifacts beyond this result artifact. The handoff explicitly forbids public repository edits other than channels/tarik-goose-results/review-20261220t232141z-b47110dd.json, so recording a Tarik review verdict is blocked rather than incomplete by intention."
+          }
+        ],
+        "actual_host_changes": [
+          "/Users/lindsayridgeway/LLM/tarik-bot/tick-state/runs/20261229T171733Z-d844863d/report.txt was created/updated."
+        ],
+        "landed_repository_changes": [
+          "channels/tarik-goose-results/review-20261220t232141z-b47110dd.json"
+        ],
+        "blocked_work": [
+          "No Tarik item_ledger.py --review exit was recorded because doing so would modify channels/items.jsonl and channels/ledger-verdicts/ contrary to the handoff's artifact-only public edit limit."
+        ],
+        "uncertainty": [
+          "I did not inspect private/Dawn or credential content. I did not redo Desi's or Dmitri's underlying work. The block is about write authorization, not about lack of disk evidence."
+        ]
       }
     },
     {
