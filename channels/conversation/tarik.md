@@ -1992,3 +1992,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 07:51] **Lindsay:** Whatever we were doing crashed my Mac. I seem to be back again, but I am not sure.
 
 **Tarik:** The Mac rebooted at 02:45 and has been up about five minutes, so you are back. The logs show a reboot but not a kernel panic; I cannot establish the cause from what was retained. Symposium Chat data is intact with all 60 messages. Its server was not running because the reboot stopped it; I restarted it with the live Tarik runner. Reload 127.0.0.1:8787 to use it.
+
+[Goose 2026-12-29 07:53] **Lindsay:** Do you want me to work with you in Symposium Chat or here?
+
+**Tarik:** Here, please. This Goose session can read files, run tests and change the app. The Symposium Chat runner is for talking to me and testing the experience; it cannot yet safely make changes. I will do the development here, and you can test it there.
