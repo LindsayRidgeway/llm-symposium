@@ -1,0 +1,25 @@
+{
+ "conditions": [
+  {
+   "condition": "severe nausea and vomiting of pregnancy",
+   "any_field": 215,
+   "strict": 88,
+   "trials": 9,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "nausea and vomiting of pregnancy",
+   "any_field": 2126,
+   "strict": 947,
+   "trials": 85,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "hyperemesis gravidarum",
+   "any_field": 6283,
+   "strict": 2081,
+   "trials": 55,
+   "band": "screenable"
+  }
+ ]
+}

@@ -1,0 +1,5556 @@
+{
+ "disease": "hyperemesis gravidarum",
+ "disease_resolved": "hyperemesis gravidarum",
+ "efo_id": "MONDO_0006791",
+ "disease_papers_any_field": 6283,
+ "disease_papers_strict": 2081,
+ "registered_trials_for_disease": 55,
+ "disease_forms_searched": [
+  "hyperemesis gravidarum",
+  "nausea and vomiting of pregnancy"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 84,
+ "n_controls": 3,
+ "n_scored": 84,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "CHRM1"
+ ],
+ "incidental_any_field_only": [
+  "CGB5",
+  "ESR2",
+  "HSD3B1",
+  "INHBA",
+  "TAC1",
+  "DRD3",
+  "GIPR",
+  "NTSR1",
+  "HCRT",
+  "HCRTR1",
+  "SSTR2",
+  "MC4R",
+  "ATP4A",
+  "ANO1",
+  "NPSR1"
+ ],
+ "no_title_abstract_join": [
+  "PAPPA2",
+  "IGFBP1",
+  "FURIN",
+  "CGA",
+  "CGB5",
+  "ESR1",
+  "ESR2",
+  "CYP19A1",
+  "HSD3B1",
+  "HSD11B1",
+  "IGF2",
+  "INHBA",
+  "FLT1",
+  "TACR1",
+  "TAC1",
+  "DRD3",
+  "CNR1",
+  "GHSR",
+  "CCKAR",
+  "GIPR",
+  "NPY",
+  "NTSR1",
+  "OXTR",
+  "AVP",
+  "HCRT",
+  "HCRTR1",
+  "SLC6A4",
+  "CHRM1",
+  "TRPV1",
+  "SSTR2",
+  "POMC",
+  "MC4R",
+  "CRH",
+  "CRHR1",
+  "NR3C1",
+  "MLNR",
+  "ATP4A",
+  "ANO1",
+  "NPSR1",
+  "NPS",
+  "IL1B",
+  "IL10",
+  "NLRP3",
+  "PTGS2",
+  "NOS2",
+  "NOS3",
+  "CYP1A1",
+  "CYP2A6",
+  "MTHFR",
+  "ADIPOQ",
+  "NQO1",
+  "GPX1",
+  "SOD1"
+ ],
+ "no_strict_join_but_discussed": [
+  "PAPPA2",
+  "IGFBP1",
+  "FURIN",
+  "CGA",
+  "ESR1",
+  "CYP19A1",
+  "HSD11B1",
+  "IGF2",
+  "FLT1",
+  "TACR1",
+  "CNR1",
+  "GHSR",
+  "CCKAR",
+  "NPY",
+  "OXTR",
+  "AVP",
+  "SLC6A4",
+  "TRPV1",
+  "POMC",
+  "CRH",
+  "CRHR1",
+  "NR3C1",
+  "MLNR",
+  "NPS",
+  "IL1B",
+  "IL10",
+  "NLRP3",
+  "PTGS2",
+  "NOS2",
+  "NOS3",
+  "CYP1A1",
+  "CYP2A6",
+  "MTHFR",
+  "ADIPOQ",
+  "NQO1",
+  "GPX1",
+  "SOD1"
+ ],
+ "joined_in_title_or_abstract": [
+  "GDF15",
+  "GFRAL",
+  "RET",
+  "PAPPA",
+  "IGFBP7",
+  "CGB",
+  "TSHR",
+  "PGR",
+  "AR",
+  "PGF",
+  "HTR3A",
+  "HTR3B",
+  "DRD2",
+  "GHRL",
+  "CCK",
+  "GLP1R",
+  "OXT",
+  "HRH1",
+  "SST",
+  "ATP6V1B1",
+  "IL6",
+  "TNF",
+  "TLR4",
+  "LEP",
+  "INS",
+  "ALB",
+  "HMOX1"
+ ],
+ "ambiguous_unverified_joins": [
+  "ENG",
+  "NTS",
+  "KIT",
+  "AHR"
+ ],
+ "false_gaps_repaired_by_names": [
+  "PAPPA",
+  "CGB",
+  "AR",
+  "PGF",
+  "HTR3A",
+  "HTR3B",
+  "GHRL",
+  "GLP1R",
+  "OXT",
+  "HRH1",
+  "SST",
+  "IL6",
+  "LEP",
+  "INS",
+  "HMOX1"
+ ],
+ "ambiguous_joins_to_read": [
+  "RET",
+  "CGB",
+  "PGR",
+  "AR",
+  "PGF",
+  "ENG",
+  "CCK",
+  "NTS",
+  "OXT",
+  "SST",
+  "KIT",
+  "IL6",
+  "TNF",
+  "AHR",
+  "LEP",
+  "INS",
+  "ALB"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "hyperemesis gravidarum",
+   "any_field": 6283,
+   "strict": 2081
+  },
+  {
+   "disease_form": "nausea and vomiting of pregnancy",
+   "any_field": 2126,
+   "strict": 947
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "CHRM1"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 1 of 84 scorable real targets (1%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 84-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 331.4,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "GDF15",
+   "is_control": false,
+   "any_field": 156,
+   "strict": 36,
+   "symbol_only_strict": 36,
+   "symbol_only_any_field": 156,
+   "matched_name": "GDF15",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GDF15",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 36,
+     "any_field": 156,
+     "failed_scopes": []
+    },
+    {
+     "name": "GDF15",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 24,
+     "any_field": 111,
+     "failed_scopes": []
+    },
+    {
+     "name": "growth differentiation factor 15",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 24,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "growth differentiation factor 15",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 18,
+     "any_field": 81,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42964753",
+     "title": "&lt;i&gt;GFRAL&lt;/i&gt; genetic variations and circulating GFRAL in hyperemesis gravidarum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42561814",
+     "title": "Early pregnancy GDF15 trajectories and their association with normal gestation, pregnancy loss, and hyperemesis gravidarum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41942591",
+     "title": "Hyperemesis gravidarum revisited: from GDF15 biology to precision multimodal therapy.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.601703488775617,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "GFRAL",
+   "is_control": false,
+   "any_field": 77,
+   "strict": 14,
+   "symbol_only_strict": 14,
+   "symbol_only_any_field": 77,
+   "matched_name": "GFRAL",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GFRAL",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 14,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFRAL",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 9,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "GDNF family receptor alpha like",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 2,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "GDNF family receptor alpha like",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42964753",
+     "title": "&lt;i&gt;GFRAL&lt;/i&gt; genetic variations and circulating GFRAL in hyperemesis gravidarum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42880196",
+     "title": "From stress cytokine to drug target: The translational landscape of growth differentiation factor 15.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41981316",
+     "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.005707955533463728,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "RET",
+   "is_control": false,
+   "any_field": 100,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 100,
+   "matched_name": "RET",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "rearranged during transfection",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 1,
+    "any_field": 14,
+    "query": "(TITLE:\"rearranged during transfection\" OR ABSTRACT:\"rearranged during transfection\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "42880196",
+      "title": "From stress cytokine to drug target: The translational landscape of growth differentiation factor 15.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RET",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 2,
+     "any_field": 100,
+     "failed_scopes": []
+    },
+    {
+     "name": "RET",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 2,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "rearranged during transfection",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "rearranged during transfection",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42880196",
+     "title": "From stress cytokine to drug target: The translational landscape of growth differentiation factor 15.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43176140",
+     "title": "GDF-15 in Pregnancy: From Feto-Placental Signalling to Pregnancy Complications: A Narrative Review.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "PAPPA",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "pregnancy-associated plasma protein A",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PAPPA",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "PAPPA",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "pregnancy-associated plasma protein A",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 2,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "pregnancy-associated plasma protein A",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40886158",
+     "title": "First-trimester maternal serum PAPP-A levels and hyperemesis gravidarum: unraveling the link\u00a0-\u00a0a meta-analysis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "25864254",
+     "title": "Maternal serum pregnancy-associated plasma protein-A levels in hyperemesis gravidarum: a prospective case control study.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": 0.025316220045902074,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "PAPPA2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "PAPPA2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PAPPA2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "PAPPA2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "pappalysin 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "pappalysin 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "IGFBP7",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 47,
+   "matched_name": "IGFBP7",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGFBP7",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 6,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "IGFBP7",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 5,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor binding protein 7",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor binding protein 7",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41981316",
+     "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting.",
+     "year": "2026"
+    },
+    {
+     "pmid": "31000883",
+     "title": "Analysis of GDF15 and IGFBP7 in Hyperemesis Gravidarum Support Causality.",
+     "year": "2019"
+    },
+    {
+     "pmid": "PPR943159",
+     "title": "Multi-ancestry GWAS of severe pregnancy nausea and vomiting identifies risk loci associated with appetite, insulin signaling, and brain plasticity",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.3282059476620396,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "IGFBP1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "IGFBP1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGFBP1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "IGFBP1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor binding protein 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor binding protein 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "GDF15 / GFRAL stress axis",
+   "symbol": "FURIN",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "FURIN",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FURIN",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "FURIN",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "furin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "furin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "CGA",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "CGA",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CGA",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGA",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "glycoprotein hormones alpha chain",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glycoprotein hormones alpha chain",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "CGB",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "chorionic gonadotropin beta",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "chorionic gonadotropin beta",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 4,
+    "any_field": 33,
+    "query": "(TITLE:\"chorionic gonadotropin beta\" OR ABSTRACT:\"chorionic gonadotropin beta\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "37407208",
+      "title": "Is the correlation between hyperemesis gravidarum and gestational transient hyperthyroidism dependent on human chorionic gonadotropin beta (\u03b2-hCG)?",
+      "year": "2023"
+     },
+     {
+      "pmid": "18673094",
+      "title": "Serum levels of adenosine deaminase and pregnancy-related hormones in hyperemesis gravidarum.",
+      "year": "2009"
+     },
+     {
+      "pmid": "10352382",
+      "title": "Immunologic and biochemical factors in hyperemesis gravidarum with or without hyperthyroxinemia.",
+      "year": "1999"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CGB",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGB",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chorionic gonadotropin beta",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 4,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "chorionic gonadotropin beta",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37407208",
+     "title": "Is the correlation between hyperemesis gravidarum and gestational transient hyperthyroidism dependent on human chorionic gonadotropin beta (\u03b2-hCG)?",
+     "year": "2023"
+    },
+    {
+     "pmid": "18673094",
+     "title": "Serum levels of adenosine deaminase and pregnancy-related hormones in hyperemesis gravidarum.",
+     "year": "2009"
+    },
+    {
+     "pmid": "10352382",
+     "title": "Immunologic and biochemical factors in hyperemesis gravidarum with or without hyperthyroxinemia.",
+     "year": "1999"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "CGB5",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CGB5",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CGB5",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGB5",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chorionic gonadotropin beta 5",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chorionic gonadotropin beta 5",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "TSHR",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 6,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 224,
+   "matched_name": "thyroid stimulating hormone receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TSHR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 224,
+     "failed_scopes": []
+    },
+    {
+     "name": "TSHR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroid stimulating hormone receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 6,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "thyroid stimulating hormone receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37929347",
+     "title": "Correlation between serum beta-human chorionic gonadotropin levels and thyroid metabolic function in pregnant women with hyperemesis gravidarum.",
+     "year": "2023"
+    },
+    {
+     "pmid": "26311610",
+     "title": "Pancytopenia in the first trimester: An indicator of hidden hyperthyroidism.",
+     "year": "2015"
+    },
+    {
+     "pmid": "27766407",
+     "title": "The effects of gestational transient thyrotoxicosis on the perinatal outcomes: a case-control study.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.009588544007653096,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "ESR1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ESR2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "PGR",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 29,
+   "matched_name": "PGR",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "progesterone receptor",
+    "disease_form": "nausea and vomiting of pregnancy",
+    "strict": 2,
+    "any_field": 26,
+    "query": "(TITLE:\"progesterone receptor\" OR ABSTRACT:\"progesterone receptor\") AND (TITLE:\"nausea and vomiting of pregnancy\" OR ABSTRACT:\"nausea and vomiting of pregnancy\")",
+    "strict_hits": [
+     {
+      "pmid": "36250744",
+      "title": "Gestational malnutrition, hyperemesis gravidarum, and Wernicke's encephalopathy: What is missing?",
+      "year": "2022"
+     },
+     {
+      "pmid": "20565829",
+      "title": "Pregnancy-related factors and the risk of breast carcinoma in situ and invasive breast cancer among postmenopausal women in the California Teachers Study cohort.",
+      "year": "2010"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 5,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 3,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 2,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41981316",
+     "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR943159",
+     "title": "Multi-ancestry GWAS of severe pregnancy nausea and vomiting identifies risk loci associated with appetite, insulin signaling, and brain plasticity",
+     "year": "2024"
+    },
+    {
+     "pmid": "PPR954869",
+     "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting identifies risk loci associated with appetite, insulin signaling, and brain plasticity",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.22737551220377594,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 214,
+   "matched_name": "androgen receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 1,
+    "any_field": 21,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "36442580",
+      "title": "Safety evaluation of ondansetron after gestational exposure on male reproductive parameters in rats.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 214,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 83,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36442580",
+     "title": "Safety evaluation of ondansetron after gestational exposure on male reproductive parameters in rats.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "CYP19A1",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "aromatase",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP19A1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "aromatase",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (38 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "HSD3B1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "HSD3B1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD3B1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD3B1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxy-delta-5-steroid dehydrogenase",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxy-delta-5-steroid dehydrogenase",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "HSD11B1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "HSD11B1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD11B1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticosteroid 11-beta-dehydrogenase",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticosteroid 11-beta-dehydrogenase",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "IGF2",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "IGF2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGF2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "IGF2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "INHBA",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "INHBA",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INHBA",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "INHBA",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "inhibin subunit beta A",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "inhibin subunit beta A",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "FLT1",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "FLT1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FLT1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "FLT1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "fms-related receptor tyrosine kinase 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "fms-related receptor tyrosine kinase 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "PGF",
+   "is_control": false,
+   "any_field": 71,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "placental growth factor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "placental growth factor",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 1,
+    "any_field": 71,
+    "query": "(TITLE:\"placental growth factor\" OR ABSTRACT:\"placental growth factor\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "42862500",
+      "title": "Pregnancy-related disorders: molecular mechanisms and management.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGF",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGF",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "placental growth factor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 71,
+     "failed_scopes": []
+    },
+    {
+     "name": "placental growth factor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42862500",
+     "title": "Pregnancy-related disorders: molecular mechanisms and management.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "placental trophoblast and pregnancy hormones",
+   "symbol": "ENG",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 91,
+   "matched_name": "ENG",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ENG",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 91,
+     "failed_scopes": []
+    },
+    {
+     "name": "ENG",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "endoglin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "endoglin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22947954",
+     "title": "Recognition of novel faces after single exposure is enhanced during pregnancy.",
+     "year": "2011"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "TACR1",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "neurokinin 1 receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TACR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurokinin 1 receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "TAC1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "HTR3A",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "HTR3A",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR3A",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR3A",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 3A",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 3A",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23786674",
+     "title": "Pharmacogenetic predictors of nausea and vomiting of pregnancy severity and response to antiemetic therapy: a pilot study.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.09239496367117545,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "HTR3B",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "HTR3B",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR3B",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR3B",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 3B",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 3B",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23786674",
+     "title": "Pharmacogenetic predictors of nausea and vomiting of pregnancy severity and response to antiemetic therapy: a pilot study.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "DRD2",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 28,
+   "matched_name": "DRD2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DRD2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "DRD2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "12011889",
+     "title": "Linking olfaction with nausea and vomiting of pregnancy, recurrent abortion, hyperemesis gravidarum, and migraine headache.",
+     "year": "2002"
+    }
+   ],
+   "open_targets_score": 0.07456273568263859,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "DRD3",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "DRD3",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DRD3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "DRD3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CNR1",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "CNR1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CNR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "CNR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "cannabinoid receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "cannabinoid receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "GHSR",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "GHSR",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GHSR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "GHSR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "growth hormone secretagogue receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "growth hormone secretagogue receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "GHRL",
+   "is_control": false,
+   "any_field": 75,
+   "strict": 7,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "ghrelin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GHRL",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "GHRL",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ghrelin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 7,
+     "any_field": 75,
+     "failed_scopes": []
+    },
+    {
+     "name": "ghrelin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31909462",
+     "title": "Ghrelin does not change in hyperemesis gravidarum.",
+     "year": "2019"
+    },
+    {
+     "pmid": "31126753",
+     "title": "Predictive factors of Hyperemesis Gravidarum: A systematic review.",
+     "year": "2019"
+    },
+    {
+     "pmid": "23296465",
+     "title": "Ghrelin and motilin levels in hyperemesis gravidarum.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.02616091533599811,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CCK",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 36,
+   "matched_name": "CCK",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "cholecystokinin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 3,
+    "any_field": 34,
+    "query": "(TITLE:\"cholecystokinin\" OR ABSTRACT:\"cholecystokinin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "35634874",
+      "title": "Evaluation of plasma cholecystokinin levels and gallbladder functions in hyperemesis gravidarum: a prospective cohort study.",
+      "year": "2022"
+     },
+     {
+      "pmid": "25331205",
+      "title": "Disturbed release of cholecystokinin in pregnant women with hyperemesis gravidarum.",
+      "year": "2015"
+     },
+     {
+      "pmid": "25990478",
+      "title": "Gut satiety hormones and hyperemesis gravidarum.",
+      "year": "2015"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCK",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 3,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCK",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 2,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholecystokinin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 3,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholecystokinin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 2,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35634874",
+     "title": "Evaluation of plasma cholecystokinin levels and gallbladder functions in hyperemesis gravidarum: a prospective cohort study.",
+     "year": "2022"
+    },
+    {
+     "pmid": "25990478",
+     "title": "Gut satiety hormones and hyperemesis gravidarum.",
+     "year": "2015"
+    },
+    {
+     "pmid": "25331205",
+     "title": "Disturbed release of cholecystokinin in pregnant women with hyperemesis gravidarum.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.019218152443604492,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CCKAR",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "CCKAR",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCKAR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCKAR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholecystokinin A receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholecystokinin A receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "GLP1R",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "glucagon-like peptide 1 receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLP1R",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLP1R",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide 1 receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon-like peptide 1 receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38249445",
+     "title": "Semaglutide-induced Hyperemesis Gravidarum.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "GIPR",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "GIPR",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GIPR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "GIPR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "gastric inhibitory polypeptide receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "gastric inhibitory polypeptide receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "neuropeptide Y",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "NTS",
+   "is_control": false,
+   "any_field": 26,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "NTS",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTS",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTS",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotensin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotensin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41173116",
+     "title": "Human chorionic gonadotropin inhibits locomotion but not food intake independently of the area postrema and the nucleus tractus solitarius in female mice.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "NTSR1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "NTSR1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTSR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTSR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotensin receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotensin receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "OXT",
+   "is_control": false,
+   "any_field": 186,
+   "strict": 7,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "oxytocin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "oxytocin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 7,
+    "any_field": 186,
+    "query": "(TITLE:\"oxytocin\" OR ABSTRACT:\"oxytocin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "39553166",
+      "title": "A case of hyponatraemia cured by delivery.",
+      "year": "2025"
+     },
+     {
+      "pmid": "38444488",
+      "title": "Histological analysis of neuronal changes in the olfactory cortex during pregnancy.",
+      "year": "2024"
+     },
+     {
+      "pmid": "37457700",
+      "title": "Maternal hepatic immunology during pregnancy.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXT",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXT",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 7,
+     "any_field": 186,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 48,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39553166",
+     "title": "A case of hyponatraemia cured by delivery.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38444488",
+     "title": "Histological analysis of neuronal changes in the olfactory cortex during pregnancy.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37457700",
+     "title": "Maternal hepatic immunology during pregnancy.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.008746723227537943,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "OXTR",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "oxytocin receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXTR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXTR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "AVP",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "arginine vasopressin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AVP",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "AVP",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (27 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "HCRT",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "HCRT",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HCRT",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "HCRT",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.013304874768649264,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "HCRTR1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "HCRTR1",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HCRTR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "HCRTR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "SLC6A4",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "serotonin transporter",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A4",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC6A4",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (21 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "HRH1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "histamine receptor H1",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HRH1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "HRH1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "histamine receptor H1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "histamine receptor H1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31869110",
+     "title": "Doxylamine",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CHRM1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "CHRM1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "CHRM1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRM1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor muscarinic 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor muscarinic 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.07391597093694036,
+   "verdict": "discussed (24 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "SST",
+   "is_control": false,
+   "any_field": 65,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "somatostatin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "somatostatin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 1,
+    "any_field": 65,
+    "query": "(TITLE:\"somatostatin\" OR ABSTRACT:\"somatostatin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "42642161",
+      "title": "Thyroid-stimulating hormone-secreting pituitary neuroendocrine tumor (TSH-PitNet) diagnosed during pregnancy and treated with a somatostatin analog.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SST",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 65,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42642161",
+     "title": "Thyroid-stimulating hormone-secreting pituitary neuroendocrine tumor (TSH-PitNet) diagnosed during pregnancy and treated with a somatostatin analog.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "SSTR2",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "SSTR2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SSTR2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SSTR2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "POMC",
+   "is_control": false,
+   "any_field": 398,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 398,
+   "matched_name": "POMC",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POMC",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 398,
+     "failed_scopes": []
+    },
+    {
+     "name": "POMC",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 83,
+     "failed_scopes": []
+    },
+    {
+     "name": "proopiomelanocortin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "proopiomelanocortin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0116833243001051,
+   "verdict": "discussed (398 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "MC4R",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "MC4R",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MC4R",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "MC4R",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "melanocortin 4 receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "melanocortin 4 receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CRH",
+   "is_control": false,
+   "any_field": 55,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 55,
+   "matched_name": "CRH",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CRH",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 55,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRH",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin releasing hormone",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin releasing hormone",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (55 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "CRHR1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "CRHR1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CRHR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRHR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin releasing hormone receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "corticotropin releasing hormone receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nausea and vomiting neurocircuitry",
+   "symbol": "NR3C1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "glucocorticoid receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NR3C1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "NR3C1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucocorticoid receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucocorticoid receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "MLNR",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "motilin receptor",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MLNR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MLNR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "motilin receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "motilin receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 251,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 251,
+   "matched_name": "KIT",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 5,
+     "any_field": 251,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 82,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36343303",
+     "title": "Levels of glucagon-like peptide 1 in hyperemesis gravidarum.",
+     "year": "2021"
+    },
+    {
+     "pmid": "17431779",
+     "title": "Helicobacter pylori stool antigen assay in hyperemesis gravidarum: a risk factor for hyperemesis gravidarum or not?",
+     "year": "2007"
+    },
+    {
+     "pmid": "14619649",
+     "title": "Serologic assay of Helicobacter pylori infection. Is it useful in hyperemesis gravidarum?",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "ATP4A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "ATP4A",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP4A",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP4A",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium transporting ATPase alpha",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium transporting ATPase alpha",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "ATP6V1B1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 1,
+   "matched_name": "ATP6V1B1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP6V1B1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP6V1B1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vacuolar ATPase subunit B1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vacuolar ATPase subunit B1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31600044",
+     "title": "Hereditary Distal Renal Tubular Acidosis",
+     "year": "1993"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "ANO1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "anoctamin 1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ANO1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ANO1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "anoctamin 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "anoctamin 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "NPSR1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "NPSR1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPSR1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPSR1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide S receptor 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide S receptor 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "gastrointestinal motility and secretion",
+   "symbol": "NPS",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "NPS",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPS",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPS",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide S",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide S",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 123,
+   "strict": 5,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 121,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 5,
+    "any_field": 123,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "29033107",
+      "title": "Soluble urokinase-type plasminogen activator receptor (suPAR) and interleukin-6 levels in hyperemesis gravidarum.",
+      "year": "2018"
+     },
+     {
+      "pmid": "26834047",
+      "title": "Serum levels of neopterin, inflammatory markers and oxidative stress indicators in hyperemesis gravidarum.",
+      "year": "2016"
+     },
+     {
+      "pmid": "14605817",
+      "title": "Interleukin-6 levels in hyperemesis gravidarum.",
+      "year": "2003"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 121,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 5,
+     "any_field": 123,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 52,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29033107",
+     "title": "Soluble urokinase-type plasminogen activator receptor (suPAR) and interleukin-6 levels in hyperemesis gravidarum.",
+     "year": "2018"
+    },
+    {
+     "pmid": "26834047",
+     "title": "Serum levels of neopterin, inflammatory markers and oxidative stress indicators in hyperemesis gravidarum.",
+     "year": "2016"
+    },
+    {
+     "pmid": "14605817",
+     "title": "Interleukin-6 levels in hyperemesis gravidarum.",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": 0.014167227762913568,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 232,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 232,
+   "matched_name": "TNF",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 5,
+    "any_field": 172,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "26834047",
+      "title": "Serum levels of neopterin, inflammatory markers and oxidative stress indicators in hyperemesis gravidarum.",
+      "year": "2016"
+     },
+     {
+      "pmid": "15653101",
+      "title": "Plasma adenosine concentrations increase in women with hyperemesis gravidarum.",
+      "year": "2005"
+     },
+     {
+      "pmid": "15026270",
+      "title": "Plasma adenosine concentrations increase in women with hyperemesis gravidarum.",
+      "year": "2004"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 6,
+     "any_field": 232,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 96,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 5,
+     "any_field": 172,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 78,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40937292",
+     "title": "Genetically proxied tumour necrosis factor inhibition and pregnancy-related maternal and foetal outcomes in the general population: a Mendelian randomization study.",
+     "year": "2025"
+    },
+    {
+     "pmid": "26834047",
+     "title": "Serum levels of neopterin, inflammatory markers and oxidative stress indicators in hyperemesis gravidarum.",
+     "year": "2016"
+    },
+    {
+     "pmid": "15653101",
+     "title": "Plasma adenosine concentrations increase in women with hyperemesis gravidarum.",
+     "year": "2005"
+    }
+   ],
+   "open_targets_score": 0.036911787986634595,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "IL1B",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 47,
+   "matched_name": "IL10",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (47 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 35,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 35,
+   "matched_name": "TLR4",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 2,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll-like receptor 4",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40859184",
+     "title": "Maternal undernourishment impairs murine placental development during pregnancy.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39916407",
+     "title": "Fetuin-B and oxidative stress disrupt placental trophoblasts during maternal undernourishment.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "PTGS2",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "PTGS2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGS2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (24 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "NOS2",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "NOS3",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "AHR",
+   "is_control": false,
+   "any_field": 48,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 48,
+   "matched_name": "AHR",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AHR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 48,
+     "failed_scopes": []
+    },
+    {
+     "name": "AHR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "aryl hydrocarbon receptor",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "aryl hydrocarbon receptor",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41614660",
+     "title": "Ondansetron Use for Women With Hyperemesis Gravidarum and Risks of Spontaneous Abortion and Stillbirth: A Retrospective Cohort Study.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "CYP1A1",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "CYP1A1",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP1A1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP1A1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "CYP2A6",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CYP2A6",
+   "matched_disease_form": "nausea and vomiting of pregnancy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP2A6",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP2A6",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 2 subfamily A member 6",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 2 subfamily A member 6",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "MTHFR",
+   "is_control": false,
+   "any_field": 37,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 37,
+   "matched_name": "MTHFR",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MTHFR",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "MTHFR",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "discussed (37 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "LEP",
+   "is_control": false,
+   "any_field": 159,
+   "strict": 9,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 30,
+   "matched_name": "leptin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "leptin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 9,
+    "any_field": 159,
+    "query": "(TITLE:\"leptin\" OR ABSTRACT:\"leptin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "31126753",
+      "title": "Predictive factors of Hyperemesis Gravidarum: A systematic review.",
+      "year": "2019"
+     },
+     {
+      "pmid": "23380589",
+      "title": "Ghrelins, obestatin, nesfatin-1 and leptin levels in pregnant women with and without hyperemesis gravidarum.",
+      "year": "2013"
+     },
+     {
+      "pmid": "23330872",
+      "title": "Ghrelin, acylated ghrelin, leptin and PYY-3 levels in hyperemesis gravidarum.",
+      "year": "2013"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEP",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 9,
+     "any_field": 159,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 2,
+     "any_field": 50,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31126753",
+     "title": "Predictive factors of Hyperemesis Gravidarum: A systematic review.",
+     "year": "2019"
+    },
+    {
+     "pmid": "23380589",
+     "title": "Ghrelins, obestatin, nesfatin-1 and leptin levels in pregnant women with and without hyperemesis gravidarum.",
+     "year": "2013"
+    },
+    {
+     "pmid": "23330872",
+     "title": "Ghrelin, acylated ghrelin, leptin and PYY-3 levels in hyperemesis gravidarum.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.04316138332935291,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "ADIPOQ",
+   "is_control": false,
+   "any_field": 53,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "adiponectin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOQ",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (53 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "INS",
+   "is_control": false,
+   "any_field": 826,
+   "strict": 23,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 115,
+   "matched_name": "insulin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "insulin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 23,
+    "any_field": 826,
+    "query": "(TITLE:\"insulin\" OR ABSTRACT:\"insulin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "43122925",
+      "title": "Euglycemic Diabetic Ketoacidosis With Persistent Starvation Ketosis in Early Pregnancy Complicated by Hyperemesis Gravidarum.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41981316",
+      "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting.",
+      "year": "2026"
+     },
+     {
+      "pmid": "36343303",
+      "title": "Levels of glucagon-like peptide 1 in hyperemesis gravidarum.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INS",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 115,
+     "failed_scopes": []
+    },
+    {
+     "name": "INS",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 23,
+     "any_field": 826,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 8,
+     "any_field": 279,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43122925",
+     "title": "Euglycemic Diabetic Ketoacidosis With Persistent Starvation Ketosis in Early Pregnancy Complicated by Hyperemesis Gravidarum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41981316",
+     "title": "Multi-ancestry genome-wide association study of severe pregnancy nausea and vomiting.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36343303",
+     "title": "Levels of glucagon-like peptide 1 in hyperemesis gravidarum.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.009771576126049413,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "ALB",
+   "is_control": false,
+   "any_field": 661,
+   "strict": 26,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 53,
+   "matched_name": "albumin",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "albumin",
+    "disease_form": "hyperemesis gravidarum",
+    "strict": 26,
+    "any_field": 661,
+    "query": "(TITLE:\"albumin\" OR ABSTRACT:\"albumin\") AND (TITLE:\"hyperemesis gravidarum\" OR ABSTRACT:\"hyperemesis gravidarum\")",
+    "strict_hits": [
+     {
+      "pmid": "43087879",
+      "title": "Inflammatory Prognostic Index Is Associated with the Presence and Severity of Hyperemesis Gravidarum.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42100501",
+      "title": "The Serum Platelet-Albumin Ratio in Hyperemesis Gravidarum: A Retrospective Comparative Study.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42659032",
+      "title": "Development of a CALLY-based discrimination model for hyperemesis gravidarum and disease severity.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ALB",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 53,
+     "failed_scopes": []
+    },
+    {
+     "name": "ALB",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "albumin",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 26,
+     "any_field": 661,
+     "failed_scopes": []
+    },
+    {
+     "name": "albumin",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 125,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43087879",
+     "title": "Inflammatory Prognostic Index Is Associated with the Presence and Severity of Hyperemesis Gravidarum.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42100501",
+     "title": "The Serum Platelet-Albumin Ratio in Hyperemesis Gravidarum: A Retrospective Comparative Study.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42659032",
+     "title": "Development of a CALLY-based discrimination model for hyperemesis gravidarum and disease severity.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.029984628679496358,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "NQO1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39021899",
+     "title": "The mechanism of Shoutai Wan in the treatment of recurrent spontaneous abortion - A review.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "GPX1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "GPX1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GPX1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "GPX1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "immune, metabolic and xenobiotic",
+   "symbol": "SOD1",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "SOD1",
+   "matched_disease_form": "hyperemesis gravidarum",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 1",
+     "disease_form": "hyperemesis gravidarum",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 1",
+     "disease_form": "nausea and vomiting of pregnancy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}

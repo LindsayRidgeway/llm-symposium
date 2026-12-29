@@ -1,0 +1,102 @@
+{
+ "conditions": [
+  {
+   "condition": "post-orgasmic illness syndrome",
+   "any_field": 55,
+   "strict": 40,
+   "trials": 0,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "vulvar lichen planus",
+   "any_field": 99,
+   "strict": 46,
+   "trials": 5,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "refractory chronic cough",
+   "any_field": 732,
+   "strict": 283,
+   "trials": 64,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "persistent postural-perceptual dizziness",
+   "any_field": 903,
+   "strict": 376,
+   "trials": 20,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "superior semicircular canal dehiscence",
+   "any_field": 998,
+   "strict": 533,
+   "trials": 5,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "idiopathic hypersomnia",
+   "any_field": 1612,
+   "strict": 612,
+   "trials": 56,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "glossopharyngeal neuralgia",
+   "any_field": 1503,
+   "strict": 728,
+   "trials": 5,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "stiff person syndrome",
+   "any_field": 2640,
+   "strict": 912,
+   "trials": 20,
+   "band": "below floor \u2014 the unjoined band saturates; work by reading, not by screen"
+  },
+  {
+   "condition": "thromboangiitis obliterans",
+   "any_field": 4852,
+   "strict": 1164,
+   "trials": 19,
+   "band": "screenable"
+  },
+  {
+   "condition": "vestibular migraine",
+   "any_field": 3053,
+   "strict": 1224,
+   "trials": 53,
+   "band": "screenable"
+  },
+  {
+   "condition": "laryngopharyngeal reflux",
+   "any_field": 3745,
+   "strict": 1903,
+   "trials": 89,
+   "band": "screenable"
+  },
+  {
+   "condition": "orthostatic intolerance",
+   "any_field": 5939,
+   "strict": 1965,
+   "trials": 410,
+   "band": "screenable"
+  },
+  {
+   "condition": "hyperemesis gravidarum",
+   "any_field": 6283,
+   "strict": 2081,
+   "trials": 55,
+   "band": "screenable"
+  },
+  {
+   "condition": "autoimmune pancreatitis",
+   "any_field": 7045,
+   "strict": 2961,
+   "trials": 39,
+   "band": "screenable"
+  }
+ ]
+}

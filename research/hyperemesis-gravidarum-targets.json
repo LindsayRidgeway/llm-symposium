@@ -1,0 +1,607 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide",
+  "control": true
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "GDF15",
+  "names": [
+   "growth differentiation factor 15"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "GFRAL",
+  "names": [
+   "GDNF family receptor alpha like"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "RET",
+  "names": [
+   "rearranged during transfection"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "PAPPA",
+  "names": [
+   "pregnancy-associated plasma protein A"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "PAPPA2",
+  "names": [
+   "pappalysin 2"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "IGFBP7",
+  "names": [
+   "insulin-like growth factor binding protein 7"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "IGFBP1",
+  "names": [
+   "insulin-like growth factor binding protein 1"
+  ]
+ },
+ {
+  "category": "GDF15 / GFRAL stress axis",
+  "symbol": "FURIN",
+  "names": [
+   "furin"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "CGA",
+  "names": [
+   "glycoprotein hormones alpha chain"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "CGB",
+  "names": [
+   "chorionic gonadotropin beta"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "CGB5",
+  "names": [
+   "chorionic gonadotropin beta 5"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "TSHR",
+  "names": [
+   "thyroid stimulating hormone receptor"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "ESR1",
+  "names": [
+   "estrogen receptor 1"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "ESR2",
+  "names": [
+   "estrogen receptor 2"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "PGR",
+  "names": [
+   "progesterone receptor"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "AR",
+  "names": [
+   "androgen receptor"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "CYP19A1",
+  "names": [
+   "aromatase"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "HSD3B1",
+  "names": [
+   "hydroxy-delta-5-steroid dehydrogenase"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "HSD11B1",
+  "names": [
+   "corticosteroid 11-beta-dehydrogenase"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "IGF2",
+  "names": [
+   "insulin-like growth factor 2"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "INHBA",
+  "names": [
+   "inhibin subunit beta A"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "FLT1",
+  "names": [
+   "fms-related receptor tyrosine kinase 1"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "PGF",
+  "names": [
+   "placental growth factor"
+  ]
+ },
+ {
+  "category": "placental trophoblast and pregnancy hormones",
+  "symbol": "ENG",
+  "names": [
+   "endoglin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "TACR1",
+  "names": [
+   "tachykinin receptor 1",
+   "neurokinin 1 receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "TAC1",
+  "names": [
+   "tachykinin precursor 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "HTR3A",
+  "names": [
+   "5-hydroxytryptamine receptor 3A"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "HTR3B",
+  "names": [
+   "5-hydroxytryptamine receptor 3B"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "DRD2",
+  "names": [
+   "dopamine receptor D2"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "DRD3",
+  "names": [
+   "dopamine receptor D3"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CNR1",
+  "names": [
+   "cannabinoid receptor 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "GHSR",
+  "names": [
+   "growth hormone secretagogue receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "GHRL",
+  "names": [
+   "ghrelin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CCK",
+  "names": [
+   "cholecystokinin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CCKAR",
+  "names": [
+   "cholecystokinin A receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "GLP1R",
+  "names": [
+   "glucagon-like peptide 1 receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "GIPR",
+  "names": [
+   "gastric inhibitory polypeptide receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "NPY",
+  "names": [
+   "neuropeptide Y"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "NTS",
+  "names": [
+   "neurotensin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "NTSR1",
+  "names": [
+   "neurotensin receptor 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "OXT",
+  "names": [
+   "oxytocin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "OXTR",
+  "names": [
+   "oxytocin receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "AVP",
+  "names": [
+   "arginine vasopressin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "HCRT",
+  "names": [
+   "hypocretin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "HCRTR1",
+  "names": [
+   "hypocretin receptor 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "SLC6A4",
+  "names": [
+   "solute carrier family 6 member 4",
+   "serotonin transporter"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "HRH1",
+  "names": [
+   "histamine receptor H1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CHRM1",
+  "names": [
+   "cholinergic receptor muscarinic 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential vanilloid 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "SST",
+  "names": [
+   "somatostatin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "SSTR2",
+  "names": [
+   "somatostatin receptor 2"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "POMC",
+  "names": [
+   "proopiomelanocortin"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "MC4R",
+  "names": [
+   "melanocortin 4 receptor"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CRH",
+  "names": [
+   "corticotropin releasing hormone"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "CRHR1",
+  "names": [
+   "corticotropin releasing hormone receptor 1"
+  ]
+ },
+ {
+  "category": "nausea and vomiting neurocircuitry",
+  "symbol": "NR3C1",
+  "names": [
+   "glucocorticoid receptor"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "MLNR",
+  "names": [
+   "motilin receptor"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "KIT",
+  "names": [
+   "KIT proto-oncogene receptor tyrosine kinase"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "ATP4A",
+  "names": [
+   "potassium transporting ATPase alpha"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "ATP6V1B1",
+  "names": [
+   "vacuolar ATPase subunit B1"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "ANO1",
+  "names": [
+   "anoctamin 1"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "NPSR1",
+  "names": [
+   "neuropeptide S receptor 1"
+  ]
+ },
+ {
+  "category": "gastrointestinal motility and secretion",
+  "symbol": "NPS",
+  "names": [
+   "neuropeptide S"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "IL10",
+  "names": [
+   "interleukin 10"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "TLR4",
+  "names": [
+   "toll-like receptor 4"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "PTGS2",
+  "names": [
+   "prostaglandin-endoperoxide synthase 2"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "NOS2",
+  "names": [
+   "nitric oxide synthase 2"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "NOS3",
+  "names": [
+   "nitric oxide synthase 3"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "AHR",
+  "names": [
+   "aryl hydrocarbon receptor"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "CYP1A1",
+  "names": [
+   "cytochrome P450 family 1 subfamily A member 1"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "CYP2A6",
+  "names": [
+   "cytochrome P450 family 2 subfamily A member 6"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "MTHFR",
+  "names": [
+   "methylenetetrahydrofolate reductase"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "LEP",
+  "names": [
+   "leptin"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "ADIPOQ",
+  "names": [
+   "adiponectin"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "INS",
+  "names": [
+   "insulin"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "ALB",
+  "names": [
+   "albumin"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "NQO1",
+  "names": [
+   "NAD(P)H quinone dehydrogenase 1"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase 1"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "GPX1",
+  "names": [
+   "glutathione peroxidase 1"
+  ]
+ },
+ {
+  "category": "immune, metabolic and xenobiotic",
+  "symbol": "SOD1",
+  "names": [
+   "superoxide dismutase 1"
+  ]
+ }
+]
