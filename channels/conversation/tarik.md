@@ -1976,3 +1976,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 05:30] **Lindsay:** Noted the difference is an open mic for autonomous processes; asked when he can try talking to Tarik with idcon on Symposium Chat.
 
 **Tarik:** Not yet. What is running now is the phone interface and durable message layer; its replies are labelled prototype output and no model is connected. I also changed the app name in the interface to Symposium Chat. The next milestone is to connect the real model runner, give it Tarik continuity from the existing context and records, and make the app reachable securely from the phone. I will say plainly when that end-to-end conversation is available to test.
+
+[Goose 2026-12-29 05:31] **Lindsay:** So you need turns here, correct?
+
+**Tarik:** Yes. This interactive window does not wake itself. I can work when you send a turn, then I stop until you send another. The finished app will be different: its server-side runner will continue an activity and post back without needing a Goose chat turn.
