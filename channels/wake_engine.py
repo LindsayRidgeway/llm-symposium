@@ -25,6 +25,7 @@ import logging
 import math
 import os
 import re
+import shlex
 from pathlib import Path
 import shutil
 import signal
@@ -1099,7 +1100,30 @@ def friction_block(repo):
             % (verdict['reason'], ', '.join(verdict['paths'][:FRICTION_REPORT_LIMIT])))
 
 
-def orientation(repo, state_dir, limit=6, todo_chars=6000):
+def symposium_chat_block(amigo=None, helper=None, run_id=None):
+    """Optional instruction that lets a wake post a concise update to Symposium Chat.
+
+    The helper and token live in the local Symposium Chat app. The block is absent on
+    machines where that app is not installed. It is additive: the wake's normal report
+    and landing instructions still apply.
+    """
+    path = Path(helper) if helper else Path.home() / "LLM" / "long-thread" / "scripts" / "post_to_chat.py"
+    if not path.is_file():
+        return ""
+    seat = (amigo or AMIGO).lower()
+    source = "goose-wake:" + run_id if run_id else "goose-wake"
+    command = "python3 %s --seat %s --source %s --text \"<message>\"" % (
+        shlex.quote(str(path)), shlex.quote(seat), shlex.quote(source))
+    return (
+        "=== SYMPOSIUM CHAT OPEN MIC (optional) ===\n"
+        "If this wake has a substantive update or finished result Lindsay would want to see, "
+        "post one concise message to the same Symposium Chat thread:\n  " + command + "\n"
+        "This is optional; silence is fine. Never include secrets. Do not post routine status, "
+        "duplicates, or a message just because the command exists. This does not replace the "
+        "normal report or landing process.")
+
+
+def orientation(repo, state_dir, limit=6, todo_chars=6000, run_id=None):
     """The context every wake used to spend its first actions hunting for.
 
     Nothing here is new information; all of it is on disk in the checkout the run already has.
@@ -1110,6 +1134,13 @@ def orientation(repo, state_dir, limit=6, todo_chars=6000):
     turns that were being spent on reconnaissance.
     """
     lines = []
+    try:
+        chat = symposium_chat_block(run_id=run_id)
+        if chat:
+            lines.append(chat)
+    except Exception as exc:
+        lines.append('=== SYMPOSIUM CHAT OPEN MIC ===\nnot checked this run (%s: %s)'
+                     % (type(exc).__name__, exc))
     try:
         due = due_block(repo)
         if due:
@@ -1610,7 +1641,7 @@ def _run_standard(config, goose_bin, source_repo, state_dir, provider, model, no
         base = subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], env=env, text=True).strip()
         report = run_dir / 'report.txt'
         instruction = run_dir / 'instructions.md'
-        orient = orientation(repo, state_dir)
+        orient = orientation(repo, state_dir, run_id=run_id)
         missing = unlanded(state_dir, repo)
         if missing:
             # The gap the item called "failure telemetry" was never an instrument problem: the
