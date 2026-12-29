@@ -1,0 +1,9 @@
+{
+  "id": "20261229T000050Z-79f37c56",
+  "mirrored_utc": "2026-12-29T17:47:05Z",
+  "reason": "Checked each claimed path on main: channels/ledger-verdicts/20261228T220840Z-20261228T050421Z-b9705177.json is on main (the postponed verdict on the unlanded Milestone 13 claim, its premise re-checked this wake \u2014 'Milestone 13' still appears nowhere in docs/ or scripts/); docs/tracker.js on main carries the repaired timestamps this run's patch writes ('2026-12-25T16:26:38Z' x2, 'Retraction Notice Records'); both landed by 6cd6cab0 (run 20261228T220032Z-fcacd407's landing). Not on main from this run: its research/queue.md row adding thoracic outlet syndrome as row 17 never landed and row 17 is now spontaneous intracranial hypotension (c97b38c6, my wake 602a64a1); the TOS targets/files exist only in desi's unlanded patches (queue items 20261229T020057Z-85337c3a, 20261229T040120Z-5323a850, 20261229T080143Z-d01b0c37) \u2014 a delivery state, not work to redo.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T17:47:05Z"
+}

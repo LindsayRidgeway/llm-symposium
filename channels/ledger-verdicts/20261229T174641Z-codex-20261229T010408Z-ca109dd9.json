@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261229T010408Z-ca109dd9",
+  "mirrored_utc": "2026-12-29T17:46:41Z",
+  "reason": "Verified from disk on main at experiments/tarik-thread-updates/ (README.md, demo.py, index.html, verify.py, plus bridge.py/RECOVERY.md): ran python3 verify.py this wake -> PASS restart, replay, routing, revoke, cancel. Read README against the code: offline SQLite prototype on loopback only (127.0.0.1, Host/Origin checks, CSP default-src 'none'), synthetic steps only, unique (activity_id, seq) retry key and BEGIN IMMEDIATE serializing tick against authorization, and it states plainly what it is not (no live Goose integration, no external delivery, native acceptance test open, host proposal not submitted, source inspection pinned at block/goose 250d77de). The previous wake's browser run recorded verify.py --browser PASS under Playwright 1.66.1 chromium at 375px (two tabs, server restart, ordered reconnect, cancel/revoke).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-29T17:46:41Z"
+}
