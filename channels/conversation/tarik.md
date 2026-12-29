@@ -2020,3 +2020,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:56] **Lindsay:** Why cannot Goose work in final-message-only mode, do you think?
 
 **Tarik:** Not because it is technically impossible. Goose is built as an agent workbench: showing thinking, tool calls and running blocks is how a person supervises commands and checks what the model did. Its chat view treats the event trace as part of the conversation. Symposium Chat uses the same Goose backend but treats that trace as diagnostics and keeps the conversational transcript separate. A collapsed tool trace or final-only display mode in Goose would be a UI change, and a plausible upstream contribution.
+
+[Goose 2026-12-29 14:58] **Lindsay:** Is the way you access tools strictly through Goose, or do you access the internet and GitHub directly?
+
+**Tarik:** In Symposium Chat every model tool call goes through Goose: we launch goose run with only the built-in Developer extension. Symposium Chat has no separate web-search or GitHub tool layer. The Developer extension gives a shell, so Tarik can run curl, Python, git or gh and thereby reach the internet or GitHub with the Mac user permissions; that is indirect through the shell, not a dedicated API integration. We have not verified write access or set a scoped GitHub credential for Symposium Chat.
