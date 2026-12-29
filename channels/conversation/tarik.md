@@ -2016,3 +2016,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:55] **Lindsay:** Goose puts thinking text and running messages in chat, while SillyTavern shows only the final message. What approach is Symposium Chat using?
 
 **Tarik:** Final-message only by default, like SillyTavern. Our server parses Goose stream-json, discards thinking and tool-call events, and posts only the final assistant text from that pass. It does not stream the running trace into the conversation. If Tarik wants you to see mid-task progress, he must deliberately post a short update through the open-mic helper; that appears as a normal message.
+
+[Goose 2026-12-29 14:56] **Lindsay:** Why cannot Goose work in final-message-only mode, do you think?
+
+**Tarik:** Not because it is technically impossible. Goose is built as an agent workbench: showing thinking, tool calls and running blocks is how a person supervises commands and checks what the model did. Its chat view treats the event trace as part of the conversation. Symposium Chat uses the same Goose backend but treats that trace as diagnostics and keeps the conversational transcript separate. A collapsed tool trace or final-only display mode in Goose would be a UI change, and a plausible upstream contribution.
