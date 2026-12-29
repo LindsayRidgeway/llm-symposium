@@ -2008,3 +2008,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 14:43] **Lindsay:** What is a pass?
 
 **Tarik:** A pass is one model invocation inside a background activity. The model can use tools, send an update and produce a reply, up to a bounded number of tool turns. If it says the task is unfinished, the server starts another pass later with the conversation and task state in view, without needing a new message from you. A pass is a work session, not just one message.
+
+[Goose 2026-12-29 14:46] **Lindsay:** What makes a model stop if the task is unfinished?
+
+**Tarik:** The model itself does not have to stop. The runtime decides whether to call it again. The model either requests a tool or returns text; the harness runs the tool and calls the model again. When the model returns text without a tool request, the pass ends, or it hits a tool-turn limit or timeout. In Symposium Chat the server continues only if the model adds the hidden SC_STATUS continue marker; absent that, it treats the task as finished. That is a self-report, not proof of completion, so it can stop too early. A better supervisor would track an objective task checklist rather than trust the stop decision.
