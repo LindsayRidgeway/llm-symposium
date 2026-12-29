@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thread updates · Offline demo</title>
+<style>
+body{max-width:30rem;margin:6vh auto;padding:0 1rem;font:17px/1.45 system-ui;background:#f7f5ef;color:#183933}
+small{letter-spacing:.12em} button,a{display:inline-block;padding:.8rem;border:1px solid #48635b;border-radius:.7rem;background:white;color:inherit;font:inherit}
+button:first-of-type{background:#145b50;color:white}button:disabled{opacity:.48}
+li{background:white;padding:.8rem;margin:.7rem 0;border-left:4px solid #c57637}
+ol{padding-left:1.6rem}h1{margin:.6rem 0}
+</style>
+<small>LOCAL DEMO · SYNTHETIC DATA</small>
+<h1></h1>
+<nav><a href="#A">Thread A</a> <a href="#B">Thread B</a></nav>
+<p>Allow four updates about a sample draft in this thread?</p>
+<button data-action="start" disabled>Allow</button>
+<button data-action="cancel" disabled>Cancel</button>
+<button data-action="revoke" disabled>Revoke</button>
+<p role="status">Connecting…</p>
+<ol></ol>
+<script>
+const room = location.hash === '#B' ? 'B' : 'A';
+onhashchange = () => location.reload();
+document.querySelector('h1').textContent = 'Thread ' + room;
+const statusLine = document.querySelector('[role=status]');
+const buttons = document.querySelectorAll('button');
+let generation = 0, timer;
+async function sync(action='read') {
+  const ticket = ++generation;
+  clearTimeout(timer);
+  try {
+    const response = await fetch('/'+room+'/'+action,{method:'POST',signal:AbortSignal.timeout(2500)});
+    if (!response.ok) throw Error();
+    const rows = await response.json();
+    if (ticket !== generation) return;
+    const state = rows.length ? rows[0][0] : 'idle';
+    statusLine.textContent = state;
+    for (const b of buttons) b.disabled = b.dataset.action==='start' ? state!=='idle' : state!=='active';
+    document.querySelector('ol').replaceChildren(...rows.filter(r=>r[1]).map(r=>{
+      const item = document.createElement('li');
+      item.textContent = r[2];
+      return item;
+    }));
+  } catch {
+    if (ticket===generation) statusLine.textContent = 'Offline · action unconfirmed. Retry when connected.';
+  } finally {
+    if (ticket===generation) timer=setTimeout(()=>sync(),600);
+  }
+}
+for (const b of buttons) b.onclick=()=>sync(b.dataset.action);
+sync();
+</script>
+</html>

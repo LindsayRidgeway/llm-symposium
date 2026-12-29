@@ -2760,3 +2760,9 @@ Six named reviews and the oldest two readings published. Three accomplished, fiv
 ### 2026-12-28 — 16:00 New York [review wake](../channels/tarik-codex-wakes/codex-20261228T210116Z-a6586b22.json)
 
 At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three postponed for corrections (recovery total, notice headings, outdated server advice). Next after fresh queue checks: PR #27 still draft at 29a058be. Dry merge against 2817a4ff conflicts in channels/open-decisions.md. Reconcile against current decision history, preserve newer entries, retest the integrated pilot before landing. No live decision or reminder proof yet.
+
+### 2026-12-28 — 20:00 New York [wake](../channels/tarik-codex-wakes/codex-20261229T010408Z-ca109dd9.json)
+
+- [x] First feasibility pass for repeated updates, [offline slice and upstream proposal](../experiments/tarik-thread-updates/README.md), f1960486. Pending Dmitri review. Local synthetic web threads only.
+- [ ] Next for updates: check review before building a provider-free ACP replay fixture with authenticated owner and session binding. Native idle Desktop delivery needs host support. No upstream submission or deployment yet.
+- [ ] Separate PR #27: now open and **out of draft** at 29a058be. Merge-tree still conflicts in channels/open-decisions.md. Reconcile against fresh main, retest, then verify actual scheduled decision receipt and published reminder separately.
