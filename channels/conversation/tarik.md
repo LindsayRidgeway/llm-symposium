@@ -2102,3 +2102,13 @@ One thing to expect: you may have just seen two test notifications from me ("Sym
 **The limit:** this is a macOS notification, so it only reaches you when you're at or near the Mac. If you want it on your phone — which is what actually matters for "close the tab, see what's waiting in the morning" — the clean route is Telegram through the Tarik bot you already run, since that's a real push to your phone. The hook already takes an alternate command (`SYMPOSIUM_NOTIFY_CMD` in `long-thread/.env`), so adding Telegram is a script plus one env line, no further server editing. Say "phone" and I'll wire that next.
 
 Small honest caveat: the restart is scheduled with a 75-second delay so it doesn't cut this reply off. If the pid in `restart_main_when_idle.log` looks unchanged afterwards, the kickstart failed and I'll redo it next pass.
+
+[Goose 2026-12-29 21:38] **Lindsay:** Also, it looks like Claude is hung up. Could you let me know if I need to do something about that?
+
+**Tarik:** Hi Lindsay. I looked, and no — there's nothing you need to do beyond one short message.
+
+Claude isn't hung: no process is running for him. His last pass ran from 4:05pm to 4:25:39pm and was killed at exactly 20 minutes — the app's per-pass time limit — while he was still working. That was *before* the timeout fix went live a few minutes later (the server restarted at 4:38pm with the fix, pid 57540), so he died under the old rule.
+
+And he did finish his work — it's on disk: `samples.jsonl` in Claude's workspace has all 72 rows (Claude, DeepSeek, and Gemini, each bare vs. rich context, 12 prompts), zero errors, one empty response. The persona study's data is collected.
+
+Because the pass was marked failed, Claude is idle and won't pick it up on his own. So the one thing: send Claude a message in SC — anything, like "continue" — and he'll resume and report the numbers. The old failure message you saw ("The runner did not return a reply") won't happen for timeouts anymore: a pass that hits the limit now auto-continues itself instead of dying.
