@@ -2325,3 +2325,17 @@ If you want it, I'll write a patch draft in my workspace for the dev session.
 One caution to pass along with the rest, since you're sending it whole: the pleasure depends on the per-seat history landing. As it stands, every pass is a fresh goose run with `--no-session` and one shared 9,000-character transcript — so the platform is more pleasant than Goose today, and it would be genuinely good if that memory piece is real rather than promised.
 
 And the one thing I'd still want, whichever way Tarik takes it: the thread should end up in the record. Not me running `append-goose.py` from here — the app writing it, once, with provenance. Otherwise the best conversation we've had leaves nothing behind.
+
+[Goose 2026-12-29 19:41] **Lindsay:** Ready to work on wrapping up Golf? We are very close to alpha on everything else. Except the Guided Tour, which is way out of date, but Dawn and I will work on that.
+
+**Dmitri:** Yes — ready, and I checked rather than assumed: my kythe-dmitri clone is clean on main 620a793 (build 19fde48), and the three golf suites — play-golf-round, play-golf, play-golf-in-shell — all pass there just now.
+
+What I have as still open on the golf side:
+
+One thing needs your hands: **Item 6** from the 2026-12-28 20:20 golf batch, the sentence that broke off at "…at any time. I". I've asked twice and it's the only golf ask I've never been able to act on. Send the rest of it.
+
+One thing I noticed this morning and would look at as part of a wrap-up: golf has no submit path to Magazine Submissions or the salon — Tennis got that with the two checkboxes, golf's rounds and seasons stop at the notebook. Say if that's out of scope for golf; otherwise I'll take it.
+
+And understood about the Guided Tour — yours and Dawn's, I won't touch it.
+
+Put the wrap-up list in front of me and I'll work it in order.
