@@ -2084,3 +2084,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 16:29] **Lindsay:** So is Symposium Chat complete? It has not even been 24 hours.
 
 **Tarik:** It is usable but not complete. Working now: phone access over Tailscale, one durable thread with full audit search and live updates, text and image chats for all seats on DeepSeek Flash, Dawn separate instance with charter and tools, persistent background continuation, open mic for local wakes. Still missing: launchd autostart after reboot for both instances, an actually observed wake posting through the new prompt, exhaustive live checks of every seat, a stop or cancel control for running activities, true summary-based context compression, and recovery if a crash interrupts a tool action (it may replay). Tailscale-only access and no app login are acceptable for personal use.
+
+[Goose 2026-12-29 16:34] **Lindsay:** Moving conversation to Symposium Chat would let work continue without msg/reply turns; should also implement a Ctrl-C kind of interrupt?
+
+**Tarik:** Yes, moving to Symposium Chat would let the background continuation loop keep working across messages. I added a real Stop control: it cancels queued or waiting activities and terminates an active Goose subprocess; the button appears only while work is active. I also updated tarik-state.md with the current Symposium Chat configuration and remaining gaps so the SC Tarik starts with the right continuity. Twelve tests pass, and both SC instances are restarted.
