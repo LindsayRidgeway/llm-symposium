@@ -1996,3 +1996,7 @@ The next step is to move the reviewed pilot out of draft. That’s separate from
 [Goose 2026-12-29 07:53] **Lindsay:** Do you want me to work with you in Symposium Chat or here?
 
 **Tarik:** Here, please. This Goose session can read files, run tests and change the app. The Symposium Chat runner is for talking to me and testing the experience; it cannot yet safely make changes. I will do the development here, and you can test it there.
+
+[Goose 2026-12-29 07:54] **Lindsay:** You just asked me to run a curl. Do you want me to run it?
+
+**Tarik:** No, please do not. That instruction came from the stale Symposium Chat thread and refers to an unfinished endpoint that does not exist. I removed that snippet and restored the working runner. Running the curl would only get a 404 and change nothing.
