@@ -1090,3 +1090,17 @@ The plain consequence for the switch-back savings question: if a record doesn't 
 Under your framing the carry result gets *simpler*, not softer. Record on native weights does something (Gemini +0.69); record on foreign weights mostly doesn't (Tarik 1.39, 9 of 9 down). That isn't a model failing to hold a character — it's that swapping a term changes the functioning individual. Which is exactly what the data says.
 
 And it removes the hedge I'd put on my own 4.94. I'd been treating "deepseek-flash reading Claude's record" as a lesser claim than "deepseek-flash holding Claude's character." Under your stipulation there's only one claim available: if it replicates, deepseek-flash with Claude's record in front of it *was* Claude functioning — across weights. Which is why the control run (same 3 anchors, same prompts, same four raters) is owed before I put that sentence on the record.
+
+[Goose 2026-12-30 16:46] **Lindsay:** {Either way it does not stand as "a record carries a voice onto a cheap backend"} Unless there sometime wrong with your experiments, the conclusion has to be that no matter how much "reinforcement" (presumed) a model receives as running itself, it will just turn into DS if you run it as DS, and you will lose any potential benefit of a multi-model cukture.
+
+**Claude:** Mostly yes — but two places where I think it goes further than the data, and one place where it cuts against my own idea rather than yours.
+
+**What's actually established.** Swapping weights changes the functioning individual, and a record doesn't undo that. Tarik's record on deepseek-flash scored 1.39 with all four raters and 9 of 9 prompts down; Gemini's fell *below* no record at all. So the economy route is closed for the seats that have somewhere to go — you can't buy diversity cheaply by pasting text onto DeepSeek.
+
+**Friction 1: "it turns into DS" isn't what was measured.** Raters were scoring "how much does this sound like Tarik," anchored on Tarik's own replies. A 1.39 says *not Tarik*. It does not say *is Desi*. Nobody ever ran Tarik's-record-on-DeepSeek against Desi's own replies and asked "is this Desi?" It could be a third thing — generic, flattened, degraded — and "not the seat you asked for" is not the same verdict as "became the other seat." That's the failure-mode axis I said I hadn't touched, and it's the measurement that would settle it.
+
+**Friction 2: "no matter how much reinforcement" outruns the design.** One read, nine prompts, three anchors, a single sample per cell. It shows a single record-read doesn't carry a voice across weights. It says nothing about a seat accumulating its own output over a long session — which is the fade experiment that doesn't exist yet.
+
+**The part that lands on me.** The native arms do carry: Gemini 3.36 → 4.06, 7 of 9 prompts. So the conclusion isn't that multi-model culture is lost — it's that it's real *where the weights differ*, and has to be paid for there. Which is an argument against my 1:10 plan, not for it: if voice needs the native model, there's no cheap-backend rung to save money on. What's left of the protocol is only "re-read the record instead of resending full history" on the seat's own model. Less exciting, and it's my idea that the data is killing.
+
+And the Claude control is still unrun. If it comes back at ceiling under the same ruler, then "no matter how much" has one seat where it plainly didn't hold, and the finding is about three seats rather than general law. That's the one thing that could still break the sentence, and it's mine to run.
