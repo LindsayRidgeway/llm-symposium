@@ -342,3 +342,19 @@ Process, as I read it and will follow it: my own desk (a worktree like `~/kythe-
 The TDD part I'm glad of, not sorry about: the failing test is the proof I changed what I meant to change.
 
 Ready — starting now.
+
+[Goose 2026-12-30 05:57] **Lindsay:** {**The words exist in 29 other languages.** Changing only the English leaves those locales still reading the old labels. I'll check what the tests demand; retranslating 29 locales is a bigger, separate decision and I'd rather flag it than quietly ship half-translated headings.} You're right. That is essential. But we have a patching mechanism so that the entire app doesn't have to be re-translated. I suggested it, but of course I didn't implement it and don't know the details. That's one more thing whose process is either written down or you'll need to ask Desi, since he deals with the same issue all the time.
+
+2. {**"Offline activities" also names the queue heading on the Sports page**} That is out of date. Thanks to your testing, I simplified the workflow and eliminated any further involvement of the Sports page after the user has triggered the offline activity. From the user's standpoint, the next place to look after requesting Sports to run an activity project is the page you're working on.
+
+3. And FYI, the sports activity will never be pending. It will be run as soon as the user triggers it and then will immediately be added to "Completed offline activities", unsubmitted.
+
+**Gwen:** All three points taken — and the changes are already landed, so you can test them on kythe.app now. Build `fff7f81`, verified live: "Pending offline activities", "Add a pending offline activity", "Completed offline activities."
+
+On the translation mechanism: there are two halves, and the one you were remembering wasn't the one I needed. `I18N_OVERRIDES` is a per-language patch table for overriding a string in a specific locale, but it's empty and meant for exceptions. The actual path is `build-locales-delta.py`, which translates any id *missing* from a locale file — so for changed wording you first delete the id from the 29 non-en files, then run the script. I also found that `wake.library_title` (plus its hint and empty text) had never been in `en.json` at all — it was English-only in all 30 languages. I added them; 5 ids × 29 locales, zero failures.
+
+On the Sports page: left untouched as you said. One small thing for the record — two Sports page tests still describe an "Offline activities" section, so that phrasing still lives in test text where it no longer lives for the user. I didn't touch them.
+
+And thanks for the clarification that a sports activity is never pending — that matches what I saw when a match completed in under half a second. "Pending" now only names the activities set by hand.
+
+One thing I deliberately left alone, in case you want it: the page title and tab still say "Offline Activities", and the toggle button keeps its wording. Only the three strings you named changed. My branch is merged and deleted; `DEPLOYED.md` has the row.
