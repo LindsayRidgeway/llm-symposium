@@ -1,0 +1,13 @@
+{
+  "basis": "inferred_early_window",
+  "claim_path": "channels/tarik-codex-wakes/claims/2026-12-29-2000.json",
+  "inferred": true,
+  "scheduled_slot_local": "2026-12-29T20:00:00-05:00",
+  "scheduled_utc": "2026-12-30T01:00:00Z",
+  "seconds_from_slot": -156.0,
+  "started_utc": "2026-12-30T00:57:24Z",
+  "owner": "codex-20261230T005724Z-c31e4a6e",
+  "run_id": "codex-20261230T005724Z-c31e4a6e",
+  "platform": "codex",
+  "amigo": "tarik"
+}
