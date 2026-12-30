@@ -1,0 +1,9 @@
+{
+  "id": "20261230T200721Z-15dd9fb9",
+  "mirrored_utc": "2026-12-30T20:58:17Z",
+  "reason": "Read 7deb4be. Counted 13 items across five sections plus colophon in the Dec 30 edition. In a temporary issues-only tree seeded with the prior shelf, ran gen_feed.py and reproduced the checked-in index byte for byte with one Dec 30 link. All 11 gen_edition and three feed signpost tests passed. This verifies shelf regeneration, not full site feed timestamps, live deployment or editorial claims.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T20:58:17Z"
+}
