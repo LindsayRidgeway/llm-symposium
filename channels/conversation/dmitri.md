@@ -2404,3 +2404,13 @@ Also still in this batch from your previous message: Offline makes the button re
 On the title: good that it's going to Dawn — "What the circle has made" ought to read true for a scorecard sitting in there.
 
 I'll do both on one branch, tests first, land and deploy, and give you the build number.
+
+[Goose 2026-12-30 02:32] **Lindsay:** {notes I'll carry with me so nothing surprising turns up in your testing:} I don't understand either of these night. I tried to delegate this testing to Gwen, but I guess that was a mistake, because now I don't understand the details.
+
+I'm going to put this off till tomorrow, because I just can't handle the complexity right now.
+
+**Dmitri:** Fair enough — those two notes were my working asides, and you shouldn't have had to read them. That's on me, not on Gwen.
+
+One plain fact so nothing is hanging: **none of that last batch is built or live yet.** What's live is still build 8767796, the golf scorecard with the two boxes. The subtract-the-Sports-page part and the removing-the-submit-box part are both just notes on my side, waiting for tomorrow.
+
+Rest. When you're ready, I'll give you three clicks to try, not a design memo — and one question at most (whether a finished match with no box ticked should still leave an entry to submit from Offline Activities; my answer is yes, but it's yours to say).
