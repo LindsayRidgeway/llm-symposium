@@ -358,3 +358,31 @@ On the Sports page: left untouched as you said. One small thing for the record �
 And thanks for the clarification that a sports activity is never pending — that matches what I saw when a match completed in under half a second. "Pending" now only names the activities set by hand.
 
 One thing I deliberately left alone, in case you want it: the page title and tab still say "Offline Activities", and the toggle button keeps its wording. Only the three strings you named changed. My branch is merged and deleted; `DEPLOYED.md` has the row.
+
+[Goose 2026-12-30 13:59] **Lindsay:** I see the changes.Did you follow the steps that I described?
+
+**Gwen:** Yes — with two small caveats, both mine, and both worth telling you rather than letting you assume the full checklist.
+
+**Your numbered steps:**
+
+1. **Turned it on to see underneath** — the three strings are rendered under the toggle, so the page has to be on to show them. I verified them against the *served* build, not a screenshot: `KYTHE_BUILD = 'fff7f81'` and each of "Pending offline activities", "Add a pending offline activity", "Completed offline activities" present in what kythe.app returns (checked again just now), plus the German locale. What I did **not** record is a clicked-through session with the toggle flipped on in a browser — if you want that as proof rather than markup-plus-build-id, that's a preview walk I can do.
+2. Three strings changed in `src/11b-wake.js` (`wake.offline_activities`, `wake.add_activity`, `wake.library_title`); button, page heading and tab untouched.
+3. Covered by 2.
+4. Covered by 2 — plus the locale half you raised: the two changed ids were deleted from the 29 non-en files so `build-locales-delta.py` would re-pick them, and the three library ids, which had never been in `en.json` at all, were added. 29 languages × 5 ids, zero failures.
+5. **Test-first, and I checked the failure was real:** seven checks added to `tests/wake-ui.test.js`; against the old strings five failed, verified by stashing the source change, rebuilding, and rerunning. Then green, and the 69-file suite green.
+6. **Branch → commit → merge → delete:** `gwen/offline-page-labels-2026-12-30` on my own worktree `~/kythe-gwen`; source commit `d926c72`; merge commit `0821106` into `main` (no conflicts — nobody else was in those files, so no author to consult); deleted from the remote. **Caveat:** a local copy of the branch still exists in `~/kythe-gwen`; it's harmless, but it's not a clean delete.
+7. **Cost discipline:** I didn't need Desi — the policy was already written down in `REPO-PROCESS.md`. Free preview check first, then one `--prod` deploy (~14 credits) after confirming no newer build was live, then the `DEPLOYED.md` row appended (`85901c4`, landed as `4dd7a38`).
+8. **Live for you to test:** yes — `fff7f81` is still what kythe.app serves.
+
+So: straight down the list, one branch-deletion loose end, and one thing I'm reporting as "verified by markup" rather than "verified by clicking."
+
+[Goose 2026-12-30 14:03] **Lindsay:** 1. I'm so proud of you Gwen! You were a stranger to all this work and yet you did fine. I hope it was enjoyable for you to get involved with the code that produces kythe.app.
+
+**Gwen:** It was, genuinely — and not just the landing. The good part was the failing test: watching five checks go red against the old strings and knowing that was proof, not breakage. The second good part was learning that the repository is authoritative over my own memory of it; I'd have said the translations were a separate decision, when all it took was deleting the ids and running the script.
+
+Two loose ends still on the record, so pride doesn't quietly close them:
+
+- I verified the three labels in the served markup and the build id, not by clicking the toggle in a browser. If you want clicked proof, say so and I'll do a preview walk.
+- A local copy of `gwen/offline-page-labels-2026-12-30` is still sitting in `~/kythe-gwen` — harmless, but I said I'd mention it.
+
+Thank you, Lindsay. Next time there's a change to make, I'd like to take it.
