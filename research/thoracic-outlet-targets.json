@@ -1,0 +1,574 @@
+[
+  {
+    "category": "null control",
+    "symbol": "XQZWKJ",
+    "control": true
+  },
+  {
+    "category": "null control",
+    "symbol": "zorbulane",
+    "control": true
+  },
+  {
+    "category": "null control",
+    "symbol": "flennec tide",
+    "control": true
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "F2",
+    "names": [
+      "prothrombin",
+      "thrombin"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "F5",
+    "names": [
+      "factor V",
+      "factor V Leiden"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "FGB",
+    "names": [
+      "fibrinogen beta chain",
+      "fibrinogen"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "VWF",
+    "names": [
+      "von Willebrand factor"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "SERPINE1",
+    "names": [
+      "plasminogen activator inhibitor-1",
+      "PAI-1"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "PLAT",
+    "names": [
+      "tissue plasminogen activator"
+    ]
+  },
+  {
+    "category": "coagulation / thrombosis",
+    "symbol": "THBD",
+    "names": [
+      "thrombomodulin"
+    ]
+  },
+  {
+    "category": "fibrinolysis",
+    "symbol": "PLAU",
+    "names": [
+      "urokinase plasminogen activator"
+    ]
+  },
+  {
+    "category": "fibrinolysis",
+    "symbol": "PLAUR",
+    "names": [
+      "urokinase receptor"
+    ]
+  },
+  {
+    "category": "fibrinolysis",
+    "symbol": "SERPINC1",
+    "names": [
+      "antithrombin"
+    ]
+  },
+  {
+    "category": "vascular / endothelial",
+    "symbol": "NOS3",
+    "names": [
+      "endothelial nitric oxide synthase",
+      "eNOS"
+    ]
+  },
+  {
+    "category": "vascular / endothelial",
+    "symbol": "EDN1",
+    "names": [
+      "endothelin-1"
+    ]
+  },
+  {
+    "category": "vascular / endothelial",
+    "symbol": "ACE",
+    "names": [
+      "angiotensin-converting enzyme"
+    ]
+  },
+  {
+    "category": "vascular / endothelial",
+    "symbol": "AGT",
+    "names": [
+      "angiotensinogen"
+    ]
+  },
+  {
+    "category": "vascular / endothelial",
+    "symbol": "VEGFA",
+    "names": [
+      "vascular endothelial growth factor"
+    ]
+  },
+  {
+    "category": "muscle hypertrophy",
+    "symbol": "IGF1",
+    "names": [
+      "insulin-like growth factor 1"
+    ]
+  },
+  {
+    "category": "muscle hypertrophy",
+    "symbol": "MSTN",
+    "names": [
+      "myostatin"
+    ]
+  },
+  {
+    "category": "muscle hypertrophy",
+    "symbol": "FBXO32",
+    "names": [
+      "atrogin-1"
+    ]
+  },
+  {
+    "category": "muscle hypertrophy",
+    "symbol": "ACVR2B",
+    "names": [
+      "activin receptor type-2B"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "TGFB1",
+    "names": [
+      "transforming growth factor beta-1"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "TGFB2",
+    "names": [
+      "transforming growth factor beta-2"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "CCN2",
+    "names": [
+      "connective tissue growth factor",
+      "CTGF"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "COL1A1",
+    "names": [
+      "collagen type I alpha 1"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "COL3A1",
+    "names": [
+      "collagen type III alpha 1"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "ACTA2",
+    "names": [
+      "alpha-smooth muscle actin"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "MMP2",
+    "names": [
+      "matrix metalloproteinase-2"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "MMP9",
+    "names": [
+      "matrix metalloproteinase-9"
+    ]
+  },
+  {
+    "category": "fibrosis / scarring",
+    "symbol": "TIMP1",
+    "names": [
+      "tissue inhibitor of metalloproteinases 1"
+    ]
+  },
+  {
+    "category": "connective tissue / hypermobility",
+    "symbol": "COL5A1",
+    "names": [
+      "collagen type V alpha 1"
+    ]
+  },
+  {
+    "category": "connective tissue / hypermobility",
+    "symbol": "COL1A2",
+    "names": [
+      "collagen type I alpha 2"
+    ]
+  },
+  {
+    "category": "connective tissue / hypermobility",
+    "symbol": "FBN1",
+    "names": [
+      "fibrillin-1"
+    ]
+  },
+  {
+    "category": "connective tissue / hypermobility",
+    "symbol": "TNXB",
+    "names": [
+      "tenascin-X"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "NGF",
+    "names": [
+      "nerve growth factor"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "NGFR",
+    "names": [
+      "nerve growth factor receptor",
+      "p75NTR"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "NTRK1",
+    "names": [
+      "tropomyosin receptor kinase A",
+      "TrkA"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "BDNF",
+    "names": [
+      "brain-derived neurotrophic factor"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "GDNF",
+    "names": [
+      "glial cell line-derived neurotrophic factor"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "ARTN",
+    "names": [
+      "artemin"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "SORT1",
+    "names": [
+      "sortilin"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "SCN9A",
+    "names": [
+      "sodium channel NaV1.7"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "SCN11A",
+    "names": [
+      "sodium channel NaV1.9"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "TRPV1",
+    "names": [
+      "transient receptor potential vanilloid 1"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "CALCA",
+    "names": [
+      "calcitonin gene-related peptide",
+      "CGRP"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "PMP22",
+    "names": [
+      "peripheral myelin protein 22"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "SOX10",
+    "names": [
+      "SRY-box transcription factor 10"
+    ]
+  },
+  {
+    "category": "nerve / brachial plexus",
+    "symbol": "S100B",
+    "names": [
+      "S100 calcium-binding protein B"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "TNF",
+    "names": [
+      "tumor necrosis factor"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "IL1B",
+    "names": [
+      "interleukin-1 beta"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "IL6",
+    "names": [
+      "interleukin-6"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "IL10",
+    "names": [
+      "interleukin-10"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "CCL2",
+    "names": [
+      "monocyte chemoattractant protein-1"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "CXCL8",
+    "names": [
+      "interleukin-8"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "NLRP3",
+    "names": [
+      "NLR family pyrin domain containing 3"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "TLR4",
+    "names": [
+      "Toll-like receptor 4"
+    ]
+  },
+  {
+    "category": "inflammation",
+    "symbol": "PTGS2",
+    "names": [
+      "cyclooxygenase-2",
+      "COX-2"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "HOXC6",
+    "names": [
+      "homeobox C6"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "HOXC8",
+    "names": [
+      "homeobox C8"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "RARA",
+    "names": [
+      "retinoic acid receptor alpha"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "SHH",
+    "names": [
+      "sonic hedgehog"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "PAX1",
+    "names": [
+      "paired box 1"
+    ]
+  },
+  {
+    "category": "development / cervical rib",
+    "symbol": "PAX9",
+    "names": [
+      "paired box 9"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "COMT",
+    "names": [
+      "catechol-O-methyltransferase"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "SLC6A4",
+    "names": [
+      "serotonin transporter"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "OPRM1",
+    "names": [
+      "mu-opioid receptor"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "GCH1",
+    "names": [
+      "GTP cyclohydrolase 1"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "TAC1",
+    "names": [
+      "substance P",
+      "tachykinin precursor 1"
+    ]
+  },
+  {
+    "category": "pain signalling",
+    "symbol": "NPY",
+    "names": [
+      "neuropeptide Y"
+    ]
+  },
+  {
+    "category": "autonomic / sympathetic",
+    "symbol": "ADRA1A",
+    "names": [
+      "alpha-1A adrenergic receptor"
+    ]
+  },
+  {
+    "category": "autonomic / sympathetic",
+    "symbol": "ADRB2",
+    "names": [
+      "beta-2 adrenergic receptor"
+    ]
+  },
+  {
+    "category": "autonomic / sympathetic",
+    "symbol": "DBH",
+    "names": [
+      "dopamine beta-hydroxylase"
+    ]
+  },
+  {
+    "category": "autonomic / sympathetic",
+    "symbol": "TH",
+    "names": [
+      "tyrosine hydroxylase"
+    ]
+  },
+  {
+    "category": "mechanotransduction",
+    "symbol": "PIEZO1",
+    "names": [
+      "piezo type mechanosensitive ion channel component 1"
+    ]
+  },
+  {
+    "category": "mechanotransduction",
+    "symbol": "PIEZO2",
+    "names": [
+      "piezo type mechanosensitive ion channel component 2"
+    ]
+  },
+  {
+    "category": "mechanotransduction",
+    "symbol": "P2RX3",
+    "names": [
+      "purinergic receptor P2X3"
+    ]
+  },
+  {
+    "category": "mechanotransduction",
+    "symbol": "P2RX7",
+    "names": [
+      "purinergic receptor P2X7"
+    ]
+  },
+  {
+    "category": "ischaemia / oxidative stress",
+    "symbol": "HIF1A",
+    "names": [
+      "hypoxia-inducible factor 1-alpha"
+    ]
+  },
+  {
+    "category": "ischaemia / oxidative stress",
+    "symbol": "HMOX1",
+    "names": [
+      "heme oxygenase-1"
+    ]
+  },
+  {
+    "category": "ischaemia / oxidative stress",
+    "symbol": "NQO1",
+    "names": [
+      "NAD(P)H quinone dehydrogenase 1"
+    ]
+  }
+]
