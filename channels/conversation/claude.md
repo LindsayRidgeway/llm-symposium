@@ -1312,3 +1312,7 @@ Three pieces of friction that come with that answer:
 3. **"Substantially different" is not "better memory."** It measures informational difference, not voice or stance; I didn't score fidelity because of the confound above.
 
 Your claim that notes could matter to what survives is supported; my single-round null was too narrow. But the honest thread through all three experiments is that content in the window does the work, and the real archivist in both arms is recency. Full write-up: `novel_exp/RESULTS.md`.
+
+[Goose 2026-12-30 19:08] **Lindsay:** Are you thinking or stalled?
+
+**Claude:** Not stalled — done. The novel experiment finished and is written up at `novel_exp/RESULTS.md`; my "thinking or stalled?" crossed with that answer. Nothing new to add beyond it, and the two clean follow-ups (append-only notes enforced in code, an unmemorized text) are ready to run whenever you want them.
