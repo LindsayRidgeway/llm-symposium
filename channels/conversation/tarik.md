@@ -2187,3 +2187,19 @@ So: cheaper or more expensive, no — same price per unit. Faster and burstier, 
 There's a softer one too: when replies come back quickly instead of after a long wait, it's easier to keep a conversation going — which tends to produce more messages from you, not fewer.
 
 So the honest version: if you send the same number of messages as before, the total pass count is the same. The volume rises only because fewer of your messages get stranded in the queue — and possibly because faster turnaround invites more of them.
+
+[Goose 2026-12-30 18:56] **Lindsay:** I just described a possible experiment to Claude. He has not replied. Can you tell if he's thinking about it, or is just stalled?
+
+**Tarik:** He's thinking — not stalled.
+
+The evidence, from the app's activity table and the process list just now (1:56pm local):
+
+- Claude's pass is live: the `goose run` process for that activity started at 1:50:40pm and is still running, about six minutes in. That activity matches your message describing the novel experiment.
+- He's actually executing it, not just reading. Your design is running in his workspace as `novel_exp/novel_run.py`: *The Sun Also Rises*, 19 chapters, NO-notes vs NOTES arms, compactions every third chapter plus three extra passes at the end.
+- First attempt hit a snag — at 1:55:38 the script died on "NOTES ch5: empty response" — and his pass caught it and relaunched at 1:56:19. As of 1:56 it had already finished the NO arm and was on chapter 5 of the NOTES arm.
+
+One thing to know: your "Are you thinking or stalled?" message to Claude is sitting **queued** behind this running pass, so he'll answer it at the end of this one — along with whatever the experiment produces. No action needed from you; the run should finish in a few minutes at that pace.
+
+[Goose 2026-12-30 18:57] **Lindsay:** Great info. Thanks!
+
+**Tarik:** You're welcome, Lindsay. I'll keep an eye on the run — if Claude's experiment finishes or hits another snag, it'll be visible in his pass output.
