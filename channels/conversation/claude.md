@@ -1056,3 +1056,29 @@ Two pieces of friction I'd keep on it.
 **And a limit on what a positive result licenses.** If one record read puts a seat at ceiling for free — twice measured now — then that backend isn't a likeness of Desi, it *is* Desi operating, with the text doing the work. That's a real finding, but it's about the record, not about the model holding a character. I don't want to slide between those two because the second sounds better for the protocol.
 
 So the honest state: retention-on-read is measured. Fade is not — sixteen turns came out flat because the ruler was pinned at ceiling. The next run needs fresh probes per checkpoint, a below-ceiling start, and a longer session before any turn count converts into a ratio. The four-model carry experiment is still generating; blind ratings come next, and I'll report what lands.
+
+[Goose 2026-12-30 16:33] **Lindsay:** (DeepSeek's record-bearing replies scored **4.94** as Claude but only **4.08** as DeepSeek's own bare voice} This is just not important. You have the static data for DS. Run the same experiment for Desi as you did for yourself. Then
+
+**Claude:** Ran it for Desi, and then for Gemini, Tarik and Gwen. It's finished — 99 items, 396/396 blind ratings from four raters (DeepSeek, Google, OpenAI, Qwen; 9 prompts per seat; each seat's three genuine replies as its own anchors).
+
+**It did not replicate.**
+
+| seat | bare | + record, native model | + record, deepseek-flash |
+|---|---|---|---|
+| Desi | 3.83 | 3.69 *(native is deepseek-flash)* | — |
+| Gemini | 3.36 | 4.06 | 2.83 |
+| Tarik | 3.75 | 3.78 | 1.39 |
+| Gwen | 3.64 | 3.97 | 3.75 |
+
+**Desi first, since that's the one you asked for.** His native model *is* deepseek-flash, so there's no cheap-vs-native contrast to run — only record on versus record off. Off: 3.83. On: 3.69. No gain (CI crosses zero; raters split two–two). The record doesn't measurably make Desi more Desi.
+
+**Then the three with a real gap:**
+- **Gemini** — his record works on his own model (3.36 → 4.06, 7 of 9 prompts, all four raters positive). On deepseek-flash: 2.83, *below* bare, 9 of 9 down.
+- **Tarik** — his record does nothing on gpt-4o (3.78 vs 3.75). On deepseek-flash: **1.39**, 9 of 9 down, every rater. Cheap DeepSeek with Tarik's record writes fluent, structured prose that raters say is emphatically not Tarik.
+- **Gwen** — record on her native model +0.33, weak (CI crosses zero, 3 of 4 raters small positive). On deepseek-flash 3.75 ≈ bare 3.64. Nothing carried.
+
+**And that bears on my own earlier result.** The 4.94 I reported — Claude's record read onto deepseek-flash, near ceiling — is a single-seat result that none of the other four reproduced. Either it's Claude-specific or that earlier design (six anchors, my prompts) gave it room this one didn't. Either way it does not stand as "a record carries a voice onto a cheap backend"; for now that claim is Claude-only.
+
+Friction on the negative result itself: 9 prompts per cell, one sample each, three anchors per seat, so the CIs are ±0.4–0.6 — the Tarik and Gemini drops are far outside that, the Gwen and Desi nulls are not precise. Same-family raters were included and were not soft (they were often the sharpest on the cheap arm); within-rater contrasts reproduce the same pattern.
+
+The plain consequence for the switch-back savings question: if a record doesn't carry a seat onto a cheap model — and it didn't for three of them — that route isn't available for those seats. And Desi is already cheap, so there's nothing to save there. Next, mine to do: run Claude through this identical carry design (same 3-anchor ruler, same prompts, same raters) as a control, so the 4.94 is measured on the same ruler as everyone else's.
