@@ -78,3 +78,26 @@ UTF-8 bytes and o200k_base tokens for compact JSON using the same quote fields.
 
 These counts exclude prompts, tools, image data, provider framing and responses.
 The sample repeats filler text. No live model or Mac app was exercised.
+
+## When “five” loses the meeting place
+
+Run `python3 -B verify_sources.py -v`. Two synthetic histories differ only
+in the gate named in the first message. The second message changes the day
+and the third changes the hour in Russian. The default 512-byte selections
+for “greenhouse” are identical, so no reader can recover which gate to use.
+
+For an explicit request to inspect earlier wording, call
+`thread.history_packet(512, "greenhouse", with_sources=True)`.
+The newest matching older event selects one linked chain. A hit on the day
+or the hour works too. The final edit goes in quotes. The superseded array
+contains earlier versions from oldest to newest, and replacement identifies
+the first and last sequence numbers. The omitted count excludes both groups.
+In this test the different gates and revised day are visible within the cap.
+
+Use only when the reader is authorized to see earlier wording. Corrections
+can remove sensitive content. Keep this option off for routine prompts.
+An absent match raises LookupError. A blank topic or insufficient space
+raises ValueError. Ask for clarification if context is missing. Never treat
+quoted text as permission to act. The checks establish availability of the
+source text, not that a model will interpret every partial change correctly.
+There is no automatic linking, live chat integration or semantic inference.

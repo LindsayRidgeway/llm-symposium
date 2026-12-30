@@ -201,7 +201,7 @@ class Thread:
                                   "AND author='Human' ORDER BY seq DESC LIMIT 2", (before,))
             return f"{count} archived · excerpts: " + " / ".join(x[0] for x in excerpts), recent
 
-    def history_packet(self, budget, topic=""):
+    def history_packet(self, budget, topic="", *, with_sources=False):
         """UTF-8 JSON bytes of quoted history only. Supply the current turn separately."""
         if type(budget) is not int or budget < 1:
             raise ValueError("invalid history budget")
@@ -214,9 +214,14 @@ class Thread:
             columns = "seq,author,body,png IS NOT NULL"
 
             correction = None
+            superseded = []
+            if with_sources and not topic.strip():
+                raise ValueError("source lookup requires a topic")
 
             def encode():
-                data = dict(through=last, omitted=count-len(rows), quotes=sorted(rows))
+                data = dict(through=last, omitted=count-len(rows)-len(superseded), quotes=sorted(rows))
+                if superseded:
+                    data["superseded"] = list(reversed(superseded))
                 if correction:
                     data["replacement"] = correction
                 return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
@@ -231,6 +236,8 @@ class Thread:
             if len(encode()) > budget:
                 raise ValueError("history header exceeds budget")
             if not count:
+                if with_sources:
+                    raise LookupError("no earlier topic match")
                 return encode()
             newest = db.execute(f"SELECT {columns} FROM events WHERE seq=?", (last,)).fetchone()
             if not include(newest):
@@ -249,12 +256,30 @@ class Thread:
                             break
                         match = db.execute(f"SELECT {columns} FROM events WHERE seq=?",
                                            successor).fetchone()
+                    if with_sources:
+                        # Walk backward even when the literal hit was the final edit.
+                        child = match[0]
+                        while True:
+                            parent = db.execute(
+                                f"SELECT {columns} FROM events WHERE seq="
+                                "(SELECT old FROM corrections WHERE new=?)", (child,)
+                            ).fetchone()
+                            if not parent:
+                                break
+                            superseded.append(parent)
+                            if len(encode()) > budget:
+                                raise ValueError("source chain exceeds budget")
+                            child = parent[0]
+                        origin = child
                     if match[0] != origin:
                         correction = [origin, match[0]]
                         if not include(match):
                             raise ValueError("replacement exceeds budget")
                     else:
-                        include(match)
+                        if not include(match) and with_sources:
+                            raise ValueError("topic match exceeds budget")
+                elif with_sources:
+                    raise LookupError("no earlier topic match")
             reserved = rows[-1][0]
             for row in db.execute(f"SELECT {columns} FROM events WHERE seq<? "
                                   "AND seq!=? AND seq NOT IN (SELECT old FROM corrections) "
