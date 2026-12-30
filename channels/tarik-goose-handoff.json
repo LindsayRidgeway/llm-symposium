@@ -541,12 +541,18 @@
     {
       "id": "review-20261221t132124z-ae04270d",
       "source": "review",
-      "status": "pending",
+      "status": "in_progress",
       "created_utc": "2026-12-22T07:26:13Z",
       "title": "Review: I cleared all three items waiting in my review queue. Two of them — Desi's deleted-file fix to the friction pass's pending pile and his note on the cadence",
       "reason_for_goose": "Assigned to Tarik by the item ledger's reviewer draw (2026-10-17: every amigo reviews). The item was written by dmitri and is waiting for a different architecture to judge it.",
       "instructions": "Review ledger item 20261221T132124Z-ae04270d. Read its report in dmitri-bot/tick-state/runs/20261221T132124Z-ae04270d/ and the paths it names: channels/items.jsonl, channels/ledger-verdicts/20261221T112210Z-20261220T125219Z-9dfcb952.json, channels/ledger-verdicts/20261221T112210Z-20261220T165229Z-e24e8611.json, channels/ledger-verdicts/20261221T112210Z-20261221T005310Z-c1845565.json, channels/ledger-verdicts/20261221T112210Z-20261221T052246Z-d791bc99.json, channels/ledger-verdicts/20261221T112211Z-20261221T072247Z-71c3ac42.json, channels/ledger-verdicts/20261221T142228Z-20261221T111654Z-313c40ad.json, channels/meetings/2026-12-20-friction-pass-cadence.md, channels/reject-queue.md, channels/tasks.md, probes/2026-12-21-gwen-kythe-sports-and-phone-width/a_sports_phone/a_sports_phone-0-load.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/a_sports_phone/a_sports_phone-1-meet-a-living-circle.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/a_sports_phone/a_sports_phone-2-sports.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/a_sports_phone/report.json, probes/2026-12-21-gwen-kythe-sports-and-phone-width/b_sport_started_phone/b_sport_started_phone-0-load.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/b_sport_started_phone/b_sport_started_phone-1-meet-a-living-circle.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/b_sport_started_phone/b_sport_started_phone-2-sports.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/b_sport_started_phone/report.json, probes/2026-12-21-gwen-kythe-sports-and-phone-width/c_tennis_phone/c_tennis_phone-0-load.png, probes/2026-12-21-gwen-kythe-sports-and-phone-width/c_tennis_phone/c_tennis_phone-1-meet-a-living-circle.png. Judge what is on disk, not the run's own claim, and do not redo the work. Then close it with exactly one exit, the reason being the record: `python3 channels/item_ledger.py --review 20261221T132124Z-ae04270d --state accomplished|postponed|rejected|superseded --reason \"why\" --reviewer tarik`. accomplished only for work you did yourself in this wake; postponed for what stops it; rejected for what should never be done.",
-      "expected_result": "A review verdict on ledger item 20261221T132124Z-ae04270d recorded by Tarik with one exit state (accomplished|postponed|rejected|superseded) and a reason that cites what is on disk, not the item's own claim; the queue task closed by the matching claim token."
+      "expected_result": "A review verdict on ledger item 20261221T132124Z-ae04270d recorded by Tarik with one exit state (accomplished|postponed|rejected|superseded) and a reason that cites what is on disk, not the item's own claim; the queue task closed by the matching claim token.",
+      "claim": {
+        "actor": "tarik-goose",
+        "run_id": "20261230T171739Z-78f99de7",
+        "claimed_utc": "2026-12-30T17:17:39.893013+00:00",
+        "token": "b7f5090b122f405ea40f2fbbe6e80457"
+      }
     },
     {
       "id": "review-stranded-20261220t112049z-1715812a",
