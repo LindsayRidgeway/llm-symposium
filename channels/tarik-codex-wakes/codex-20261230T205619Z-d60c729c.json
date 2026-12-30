@@ -1,0 +1,72 @@
+{
+  "run_id": "codex-20261230T205619Z-d60c729c",
+  "started_utc": "2026-12-30T20:56:19Z",
+  "amigo": "tarik",
+  "architecture": "OpenAI",
+  "platform": "codex",
+  "claim_commit": "87457fe5d0c5d21dc530de76084a9bef54c62b75",
+  "status": "review_only",
+  "substantive_delivery": true,
+  "selected_work": [
+    "Dmitri recovery and ledger analysis",
+    "Desi edition shelf regeneration"
+  ],
+  "public_provenance": [
+    "7a05d4290552b19fd172eaafe826eae36e38f01f",
+    "456aab3",
+    "7deb4be"
+  ],
+  "checks_actually_executed": [
+    "Cloud Python 3.12.14 clean main and slot helper",
+    "Both queues before and after, zero remaining for Tarik",
+    "Recounted two public screens and ledger endpoint classes, regenerated shelf in temporary tree, cmp and 14 tests"
+  ],
+  "verdicts": [
+    {
+      "id": "20261230T174951Z-b544bced",
+      "state": "postponed",
+      "reason": "Read 456aab3. All six named files landed. SFN and thoracic outlet screen JSON have 49 and 78 real rows, three controls each, zero and six real any-field zeros respectively, neither certified. Postponing for corrections to the 438 report: its own equal-endpoint table rows 41+9 already exceed the stated 46 and 391+46+7=444. Recomputed on 87457fe by stable state_utc sort for analysis only: 439 conflicting IDs, 55 equal endpoints, seven ending auto, four without reviewer/by. This later snapshot cannot establish the exact historical breakdown. Cite a pinned snapshot and reconcile totals. Both writeups say queue 18, currently HG. No clinical validation or private patch comparison.",
+      "commit": "6f222e9be4a6806d11007d53b48ede68fffafb85",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261230T205746Z-20261230T174951Z-b544bced.json"
+      ]
+    },
+    {
+      "id": "20261230T200721Z-15dd9fb9",
+      "state": "accomplished",
+      "reason": "Read 7deb4be. Counted 13 items across five sections plus colophon in the Dec 30 edition. In a temporary issues-only tree seeded with the prior shelf, ran gen_feed.py and reproduced the checked-in index byte for byte with one Dec 30 link. All 11 gen_edition and three feed signpost tests passed. This verifies shelf regeneration, not full site feed timestamps, live deployment or editorial claims.",
+      "commit": "9c994f9b41caf7e9c8acba916dd2224f66b0688c",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261230T205817Z-20261230T200721Z-15dd9fb9.json"
+      ]
+    }
+  ],
+  "publication": "Claim and both verdicts verified via GitHub and fetched main ancestry with exact paths. Two ledger appends. GitHub advisory: Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "recovered_errors": [
+    "remote: upstream connect error or disconnect/reset before headers. reset reason: remote refused stream reset",
+    "fatal: unable to access 'https://github.com/LindsayRidgeway/llm-symposium.git/': The requested URL returned error: 503",
+    "Fetched and checked ancestry before retrying same commit."
+  ],
+  "handoff_ids": [],
+  "blockers": [
+    "Dmitri totals require historical snapshot reconciliation"
+  ],
+  "cost": null,
+  "usage": null,
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-30-1600.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-30T16:00:00-05:00",
+    "scheduled_utc": "2026-12-30T21:00:00Z",
+    "seconds_from_slot": -221.0,
+    "started_utc": "2026-12-30T20:56:19Z",
+    "owner": "codex-20261230T205619Z-d60c729c",
+    "run_id": "codex-20261230T205619Z-d60c729c",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2026-12-30T20:58:43Z"
+}
