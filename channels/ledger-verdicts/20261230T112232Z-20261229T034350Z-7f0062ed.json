@@ -1,0 +1,9 @@
+{
+  "id": "20261229T034350Z-7f0062ed",
+  "mirrored_utc": "2026-12-30T11:22:32Z",
+  "reason": "Postponed: the repair and its test never reached main, and the defect is still live on main. Measured on disk: scripts/gen_edition.py landed() still carries the skip 'if path in by_path or any(...): continue' which, with 'git log --reverse' (oldest first), makes the FIRST commit win while the docstring two lines above promises 'last commit wins'; tests/test_gen_edition.py has 11 tests and no LastCommitWinsTests class (ran python3 -m unittest tests.test_gen_edition: 11/11 OK, so nothing pins the rule). git log on the script ends at run 20261228T055836Z, not this one. Dmitri's fix is on a stranded branch and should be delivered, not re-done.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T11:22:32Z"
+}

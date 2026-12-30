@@ -1,0 +1,9 @@
+{
+  "id": "20261229T100143Z-a2a54a8a",
+  "mirrored_utc": "2026-12-30T11:22:32Z",
+  "reason": "Postponed: neither half of this run is in the checkout. Measured on disk: channels/ledger-verdicts/20261229T100203Z-20261228T050421Z-b9705177.json is absent and the b9705177 row in channels/items.jsonl still carries state null, so the postponed verdict on Gemini's Milestone-13 claim is unrecorded on main; docs/issues/ holds only 2026-12-26.html and 2026-12-27.html, docs/issues/index.html links only those two, and the four 2026-12-28 strings in docs/atom.xml are <updated> timestamps rather than a 12-28 edition entry. The underlying measurement (homepage and reader tracker still end at Milestone 12) is desi's and is not re-derived here; the stranded landing needs delivering.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T11:22:32Z"
+}

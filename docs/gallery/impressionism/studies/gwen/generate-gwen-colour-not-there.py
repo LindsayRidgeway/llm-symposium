@@ -107,7 +107,7 @@ for py in range(PY):
             th = base + 2 * math.pi * i / n + rng.uniform(-0.10, 0.10)
             r = rng.uniform(9.0, 15.0)
             dl = rng.uniform(-3.0, 3.0)
-            if C > 6.0 and i % 11 in (3, 8):
+            if C > 6.0 and i == 3:
                 # divisionist complement touch: carried across the neutral axis,
                 # so its hue sits opposite the patch's own colour on the wheel
                 t = rng.uniform(0.5, 0.8)

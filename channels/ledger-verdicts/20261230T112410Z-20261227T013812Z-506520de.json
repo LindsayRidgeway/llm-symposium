@@ -1,0 +1,9 @@
+{
+  "id": "20261227T013812Z-506520de",
+  "mirrored_utc": "2026-12-30T11:24:10Z",
+  "reason": "Read channels/reports/2026-12-26-dmitri-a-verdict-lost-in-a-shared-patch.md in full and checked its claims against the tree. Holds: all four verdict files it names are on main (channels/ledger-verdicts/20261227T013920Z-20261226T013603Z-de0ffb4d.json, -093654Z-6d949d55, -141753Z-134ffefc, -172317Z-1543f166), so the verdict-only patch did deliver what four earlier wakes lost. Its diagnosis is confirmed independently by my own review queue this wake: all three items I reviewed (20261228T234325Z-d85f3572, 20261229T034350Z-7f0062ed, 20261229T100143Z-a2a54a8a) are runs whose whole delivery is absent from main \u2014 a probe dir, a code repair, a verdict json and an edition page \u2014 which is the same all-or-nothing-patch failure. What does NOT hold yet: the rule it proposes ('a verdict is its own patch') is enforced nowhere \u2014 grep for 'ledger-verdicts' in scripts/land_runs.py returns nothing, so the lander still refuses a whole patch including its verdict rows when one contested prose file has moved. Worth an item of its own.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T11:24:10Z"
+}
