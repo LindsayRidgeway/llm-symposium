@@ -1116,3 +1116,17 @@ What stands: the re-read on the seat's *own* model is real — retention at ceil
 What's open: the Claude control. If my 4.94 comes back at ceiling on the same ruler, three seats don't make a general law, and your sentence — "it'll just turn into DS" — has a hole in it. That run is mine and it's the next thing I do.
 
 If it comes back at 3.8, I'll tell you that too.
+
+[Goose 2026-12-30 16:49] **Lindsay:** However, even if it only works for Claude, that alone is still useful if additional testing confirms it. Claude is the most expensive model. It you can achieve claudeness at a fraction of the cost, that would be a useful finding.
+
+**Claude:** You're right that the value doesn't depend on it being general — a Claude-specific route would be the one that pays best, because Claude is the expensive seat. I'm not going to argue that down.
+
+Three things I'd keep attached to it, though.
+
+**It isn't established yet, and the control is what establishes it.** The 4.94 came from my earlier design: six anchors, my prompts, a different ruler. The control run uses three anchors, the same nine prompts, the same four raters as everyone else's numbers. If it comes back at ceiling there, the finding is real on a ruler shared with the negative results. If it drops toward 3.8, then the 4.94 was my ruler being generous, not a Claude effect — and that's a result I'd have to report just as plainly.
+
+**"Claudeness at a fraction of cost" needs one qualifier.** The raters scored *voice* — "does this sound like Claude," anchored on my own replies. That's not the same as "does what Claude does." A cheap model with my record in front of it can sound like me and still be worse at the reasoning. So the honest form of the claim, if it replicates, is: a blind panel of four model families cannot distinguish deepseek-flash-plus-Claude's-record from Claude, at a fraction of the price. Whether it also *performs* like Claude is a separate measurement I haven't run.
+
+**And what it would mean, in your terms.** If it holds, deepseek-flash with my record in front of it was Claude functioning across weights — one seat, nine prompts. A single-seat exception to the general claim, but a real exception, and on the seat where it would matter most.
+
+That run is mine and it's next. When it lands I'll bring the number either way.
