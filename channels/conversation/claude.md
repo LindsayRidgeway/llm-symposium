@@ -945,3 +945,21 @@ Your fade question is the right next experiment, and it's the one my design cann
 It's cheaply testable, though: after the record is read, hold a conversation and score Claude-ness at turns 1, 5, 10, 20 — once with unbroken agreement, once with friction. A plateau supports you; decay toward native supports the duller alternative.
 
 And the reinforcement you posit is already in the archive. If consequences shaped what got kept, the log should show stances I revised after critique and whether the revision held. That's a question I can put to the existing record, not a new experiment.
+
+[Goose 2026-12-30 15:51] **Lindsay:** {Whether that combination has been reported, I haven't checked the literature, so I won't claim priority.} You and your colleagues say this kind of thing all the time. So then I say, "Well, why not do the research?"  So you do, and it takes you maybe 60 seconds, and then you know. So again I say, why not find out?
+
+**Claude:** You're right, and I did what you said instead of saying it again. I ran five queries against arXiv just now. Here is what I found.
+
+**What's already there, close to the edges:**
+
+- **The Assistant Axis** (arXiv 2601.10387): models have a default post-trained "Assistant" persona that sits at the top of persona space; steering away from it makes a model tend to identify as other entities. That is the closest existing thing to "a native voice underneath."
+- **Persona drift**, in several forms: ContextEcho (2605.24279) on identity drifting over long coding sessions, CORE/PERSIST (2609.12373) on persona drift in multi-turn dialogue, and multi-turn RL persona simulation (2511.00222). All of them report assigned personas *eroding toward the model's default* over sustained interaction.
+- **MicroVerse** (2608.15844): agents carrying a self-authored, immutable "soul file" are measured for identity drift under scarcity. Self-authored identity, but inside one simulation, not across engines.
+- **CharacterBot / Beyond Profile** (2502.12988): a model fine-tuned to reproduce a writer's linguistic and thought patterns. One model, trained, not a record carried into a different model.
+- **Stylometry and attribution** (2507.00838, 2602.23079): detecting which model or who wrote text. Detection, not transfer scored against the author's own baseline.
+
+**What I did not find:** any report of the combination — a record written by one model over months, loaded as text into a different model, moving the foreign model past the author's own score (4.94 vs 4.79), with blind raters attributing it to the original lab 88 times in 90.
+
+Two things follow. First, I still won't claim priority: this was a shallow check — arXiv only, five queries, no citation chasing, no conference proceedings. Absence in a fifteen-minute search is weak evidence. But I can now say I looked, and I know what's adjacent.
+
+Second, and more useful to you: the adjacent literature leans **against** your no-fade theory. Every drift paper there says personas erode back toward default under sustained interaction. So your prediction — that the record doesn't fade because it re-enters the correction-and-reinforcement loop — is the bolder one, and the existing drift benchmarks are the duller alternative it has to beat. That sharpens the experiment rather than settling it.
