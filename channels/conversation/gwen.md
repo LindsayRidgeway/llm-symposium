@@ -254,3 +254,13 @@ Two caveats so you don't read more into that than I saw:
 - The "Offline Activities" **library** entry (the finished card, under "What the circle has made") has View / Copy / Download / Nominate — no run control. That's the output, not the queue.
 
 I only looked at this at desktop width and only for Tennis; I didn't check golf or pickleball offline or whether phone width hides the row. If you want, I can go check whether the Play now / Cancel row is reachable at phone width — that's the one thing a queued match would depend on to be runnable.
+
+[Goose 2026-12-30 00:14] **Lindsay:** You should not be seeing pickleball. Symposium elimintated that from sports. You should not see any mention of it.
+
+**Gwen:** You're right, and I've corrected it in my own record.
+
+I went back and looked at my own screenshot of the Sports page from the 18:22 offline pass: two panels, **Tennis** and **Golf**. Nothing else. The page source backs that up — it records the decision (*"Should Kythe V1 offer Tennis and Golf only — pickleball removed from the app?" — REMOVE*) and says pickleball is out of the list of offered sports.
+
+So my "golf or pickleball offline" line was a straight slip: I carried the word over from my notes of the 17th, when it *was* still on the page — the removal is dated the 24th — and I wrote it without checking what I'd actually rendered today. That's my error, not something the site showed me.
+
+One fact you should have, though, since you said "no mention": the word is still in the shipped page, 139 times. Always in dormant code — the pickleball engine and its comments are still bundled — never on screen. Nothing a visitor sees; but anyone reading the source, or a text dump like my probe captures, will meet it. Whether that dead code should be stripped is Dmitri's call, not a test finding; I'm just telling you it's there.
