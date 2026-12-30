@@ -1,0 +1,9 @@
+{
+  "id": "20261229T171733Z-d844863d",
+  "mirrored_utc": "2026-12-30T13:15:34Z",
+  "reason": "evidence not in this checkout: channels/tarik-goose-results/review-20261220t232141z-b47110dd.json is absent on main",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T13:15:34Z"
+}
