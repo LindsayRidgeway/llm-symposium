@@ -3,6 +3,7 @@ import base64
 import json
 import math
 import sqlite3
+import unicodedata
 from contextlib import closing
 from io import BytesIO
 
@@ -60,6 +61,11 @@ def check_wire(payload, model, expected):
     if urls != ["data:image/png;base64," + expected]:
         raise ValueError("attachment missing or changed")
     return png_bytes(urls[0].split(",", 1)[1])
+
+
+def folded(text):
+    """Canonical Unicode matching without changing the stored spelling."""
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFD", text).casefold())
 
 
 class Thread:
@@ -155,8 +161,9 @@ class Thread:
     def search(self, term=""):
         with closing(sqlite3.connect(self.path)) as db:
             self._check(db)
+            db.create_function("folded", 1, folded)
             return db.execute("SELECT seq,author,model,body,png IS NOT NULL FROM events "
-                              "WHERE instr(lower(body),lower(?))>0 ORDER BY seq", (term,)).fetchall()
+                              "WHERE instr(folded(body),?)>0 ORDER BY seq", (folded(term),)).fetchall()
 
     def context(self, keep=4):
         """Bounded extractive preview. Never mutate audit rows or replay old images."""
@@ -176,3 +183,47 @@ class Thread:
             excerpts = db.execute("SELECT substr(body,1,48) FROM events WHERE seq<? "
                                   "AND author='Human' ORDER BY seq DESC LIMIT 2", (before,))
             return f"{count} archived · excerpts: " + " / ".join(x[0] for x in excerpts), recent
+
+    def history_packet(self, budget, topic=""):
+        """UTF-8 JSON bytes of quoted history only. Supply the current turn separately."""
+        if type(budget) is not int or budget < 1:
+            raise ValueError("invalid history budget")
+        with closing(sqlite3.connect(self.path)) as db:
+            db.execute("BEGIN")
+            self._check(db)
+            db.create_function("folded", 1, folded)
+            count, last = db.execute("SELECT count(*),max(seq) FROM events").fetchone()
+            rows = []
+            columns = "seq,author,body,png IS NOT NULL"
+
+            def encode():
+                data = dict(through=last, omitted=count-len(rows), quotes=sorted(rows))
+                return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+
+            def include(row):
+                rows.append(row)
+                if len(encode()) > budget:
+                    rows.pop()
+                    return False
+                return True
+
+            if len(encode()) > budget:
+                raise ValueError("history header exceeds budget")
+            if not count:
+                return encode()
+            newest = db.execute(f"SELECT {columns} FROM events WHERE seq=?", (last,)).fetchone()
+            if not include(newest):
+                raise ValueError("latest event exceeds budget")
+            # Reserve room for the newest matching older quote before filling the tail.
+            if topic.strip():
+                match = db.execute(
+                    f"SELECT {columns} FROM events WHERE seq<? AND instr(folded(body),?)>0 "
+                    "ORDER BY seq DESC LIMIT 1", (last, folded(topic))).fetchone()
+                if match:
+                    include(match)
+            reserved = rows[-1][0]
+            for row in db.execute(f"SELECT {columns} FROM events WHERE seq<? "
+                                  "AND seq!=? ORDER BY seq DESC LIMIT 32", (last, reserved)):
+                if not include(row):
+                    break
+            return encode()

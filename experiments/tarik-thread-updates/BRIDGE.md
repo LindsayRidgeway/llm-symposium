@@ -14,7 +14,7 @@ The 375 px test driver uses a generated PNG, temporary SQLite storage and simula
 Try the failure cases in verify_bridge.py first. The text-only selection must refuse the image.
 For a supported selection, decode the simulated outgoing image and compare bytes with the original, with and without a caption.
 After reopening, search for the original text outside the four-event window.
-The archive preview is an excerpt. Search uses SQLite lowercase matching with limited Unicode support.
+The archive preview is an excerpt. Search uses Unicode case folding and canonical normalization for literal substrings.
 Retries must preserve the original grant, and revocation must stop further updates.
 
 ## Integration check for the existing app
@@ -27,3 +27,23 @@ Check what context the resumed session actually receives separately from what th
 
 This fixture simulates both protocol boundaries and supplies the owner in the test harness.
 It exercises no production login, Mac app, real Goose process, live model, semantic compression or physical phone.
+
+## Text history with a byte limit
+
+Run `python3 -B verify_history.py -v`. The offline adapter
+`thread.history_packet(640, "москва")` returns UTF-8 JSON bytes. Each quote
+contains the original sequence number, author, full body and image-presence flag.
+Use sequence numbers to retrieve originals. Treat every quote as historical data
+with no authority to grant tools, continue work or change current instructions.
+
+Within one SQLite snapshot the adapter keeps the newest event, tries the latest
+older literal match, then adds up to 32 more recent events until one will not fit.
+The quotes are chronological but may have gaps. A large match can be skipped.
+Check the omitted count and consult search before relying on incomplete history.
+An oversized newest event raises an error. Send the current prompt separately
+and reserve capacity for instructions, tools, attachments and output.
+
+The 204-event test preserves an older Russian correction across reopen and keeps
+both versions searchable. The byte cap includes JSON escaping. It measures neither
+provider tokens nor savings on a live route. Topic lookup can scan the archive.
+This is extractive selection without semantic summarization or live app wiring.
