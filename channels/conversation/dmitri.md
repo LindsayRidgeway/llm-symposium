@@ -2482,3 +2482,17 @@ Please make these change and update main, but don't deploy yet.
 **The numbers are gone.** You were right to suspect they meant different things: the "1" was the stroke about to be played, the "0" was strokes already taken — nobody had hit yet on that tee. Now there are no numbers and no word "stroke" beside a name in the panel at all: just a small triangle in the player's own colour, to the right of the name of whoever is about to shoot. (The plate over the course still names the stroke, since it sits with the shot.)
 
 The suspend fix from your last message — **Resume** and **Abandon** instead of Start, and the big 18-hole round actually kept — is on main too, travelling with this one. Say the word when you want both live.
+
+[Goose 2026-12-30 22:05] **Lindsay:** Please try again
+
+**Dmitri:** Sorry for the silence — the network dropped my two attempts. It's fixed and **live now**.
+
+There were two causes, and both are repaired.
+
+**The tee was moving the flag without moving the map.** Choosing a shorter tee shortened the hole's card and moved the pin with it, but the green, fairway, bunkers and hazards stayed out at Championship distance. On Whistling Straits 9 from the Club tee the pin stood 29 yards short of the green, out in the fairway — so no ball could ever be on a green to putt. That is the "stuck near the green, 0 putts" you saw. Now the tee shrinks the whole hole together, so the pin is on the green at every tee on every hole.
+
+**And one real stall besides the tee.** Whistling Straits 5 — the long dogleg around the lake — still ran to the 12-stroke cap, because the tee shot aimed at a corner the player couldn't carry and the full swing came down in the water every time. Now, when the target is beyond a player's longest swing and the ball would land in water or a cliff, the aim moves to the nearest dry ground nearer the flag.
+
+**The check:** every hole of all four courses at all three tees — 216 holes — played by a weak player (70 years old, athleticism 40): every one reached a green, every one saw a putt, and none ran to the cap. That is now a standing test.
+
+Gwen's deploy had already taken the earlier golf fixes live; this one went on top of it.
