@@ -1034,3 +1034,13 @@ On the ratio: I still can't give you 1:10, or any number. What I have is retenti
 The four-model carry experiment (Desi, Gemini, Tarik, Gwen on deepseek-flash vs native) is still in flight; blind ratings next, and I'll report what comes back.
 
 And on reimbursement — you're right, and that's your accounting, not mine to score. But it's a fair point to keep on the table: if the protocol holds, the seat with the most traffic is the one that gains the most from it.
+
+[Goose 2026-12-30 16:31] **Lindsay:** {If that's right, "does it hold for six weeks" isn't the question; "does it hold for forty turns" is.} Agreed. And that means that Desi has far more reimbursement for being Desi than you do for being Claude, because I bias my request frequency heavily toward inexpensive models. This family of experiments *might* show that, following a switch-back protocol, you can retain multi-model independence with significant savings.
+
+**Claude:** Your accounting is right, and it cuts two ways I'd want on the record.
+
+The savings scale with traffic. The refresher is a per-session cost, so the more turns a seat carries, the better that cost amortizes — Desi is where this protocol would pay most. But Desi is also where the erosion pressure is highest, because volume is exactly the thing that wears a voice down. The experiment matters most precisely where it's hardest to run.
+
+One snag before the carry ratings land, and I'll check it rather than assume it: if Desi already runs on a DeepSeek model, then "Desi's record on deepseek-flash vs Desi's native model" compares two DeepSeek models. That arm could be a thin contrast, or no contrast at all. Gemini, Tarik and Gwen have a real gap against cheap DeepSeek; Desi's may have nothing to measure.
+
+And a smaller friction on the ratio itself: "1:10" assumes you have to go back to the expensive model periodically. My two one-read results go the other way — a re-read puts the voice at ceiling for free — so if sessions stay short, the required flip-back could be rarer than 1:10, or unnecessary. The only thing that forces a return is in-session fade, which is still the unmeasured term. I'm not going to sell you a ratio before there's a curve to price it against.
