@@ -287,3 +287,69 @@ class Thread:
                 if not include(row):
                     break
             return encode()
+
+    def plan_packet(self, budget, topic, *, selected=None, with_sources=False):
+        """Resolve a human plan separately from the conversation tail.
+
+        selected is a (root, latest) pair from a previous choices response.
+        Revalidate the pair against this snapshot before quoting anything.
+        """
+        if type(with_sources) is not bool:
+            raise ValueError("explicit boolean required for prior wording")
+        if type(budget) is not int or budget < 1 or not topic.strip():
+            raise ValueError("positive budget and nonblank topic required")
+        if selected is not None and (
+                type(selected) not in (list, tuple) or len(selected) != 2
+                or any(type(n) is not int or n < 1 for n in selected)):
+            raise ValueError("expected two positive sequence numbers")
+
+        def packet(**data):
+            raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+            if len(raw) > budget:
+                raise ValueError("plan exceeds budget or needs a narrower topic")
+            return raw
+
+        with closing(sqlite3.connect(self.path)) as db:
+            db.execute("BEGIN")
+            self._check(db)
+            db.create_function("folded", 1, folded)
+            # Each human event belongs to exactly one forward-only chain.
+            pairs = db.execute("""
+                WITH RECURSIVE chain(root, seq) AS (
+                    SELECT seq, seq FROM events WHERE event LIKE 'human:%'
+                    AND seq NOT IN (SELECT new FROM corrections)
+                    UNION ALL
+                    SELECT root, new FROM chain JOIN corrections ON old=seq
+                )
+                SELECT root, max(seq) FROM chain JOIN events USING(seq)
+                GROUP BY root HAVING max(instr(folded(body), ?)) > 0
+                ORDER BY root
+            """, (folded(topic),))
+            if selected is None:
+                choices = pairs.fetchmany(33)
+                if not choices:
+                    raise LookupError("no matching plan")
+                if len(choices) > 32:
+                    raise ValueError("narrow the topic")
+                if len(choices) > 1:
+                    return packet(choices=choices)
+                root, latest = choices[0]
+            else:
+                root, latest = selected
+                if (root, latest) not in pairs:
+                    raise LookupError("stale or unrelated choice")
+
+            def quote(seq):
+                return db.execute("SELECT seq,author,body,png IS NOT NULL FROM events "
+                                  "WHERE seq=?", (seq,)).fetchone()
+
+            result = dict(plan=[root, latest], current=quote(latest))
+            if with_sources:
+                old = result["superseded"] = []
+                seq = root
+                while seq != latest:
+                    old.append(quote(seq))
+                    packet(**result)
+                    seq = db.execute("SELECT new FROM corrections WHERE old=?",
+                                     (seq,)).fetchone()[0]
+            return packet(**result)

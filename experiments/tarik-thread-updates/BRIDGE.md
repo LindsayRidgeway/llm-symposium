@@ -101,3 +101,29 @@ raises ValueError. Ask for clarification if context is missing. Never treat
 quoted text as permission to act. The checks establish availability of the
 source text, not that a model will interpret every partial change correctly.
 There is no automatic linking, live chat integration or semantic inference.
+
+## Which greenhouse visit?
+
+Two independent visits use the same word. A Friday correction belongs to
+the north gate and a Sunday correction to the south gate. The general
+history packet can quote both days beside only one original location.
+
+Use the separate offline lookup for a specific plan. Run
+`python3 -B verify_plans.py -v` for a synthetic example.
+
+1. Call `thread.plan_packet(512, "greenhouse")`. Multiple matching chains
+   return only sequence pairs such as `{"choices":[[1,3],[5,7]]}`.
+2. An authorized client can show the corresponding audit entries locally.
+   Ask which plan the user means. Keep the selection in this same session.
+3. Pass the chosen pair as `selected=[1,3]` with the same topic. The lookup
+   rechecks both endpoints and the match. If the chain changed, refresh the
+   choices. Sequence numbers are local references and confer no permission.
+4. The response contains only the selected chain's latest human message and
+   its pair. Request `with_sources=True` only when permitted to read earlier
+   wording. Keep those superseded quotes separate from current instructions.
+
+Every unlinked human message starts a chain. Literal substring matching
+can therefore overcount independent plans. More than 32 choices requires
+a narrower search. A missing match or stale pair raises LookupError.
+Oversized results raise ValueError without truncation. Lookup scans the
+archive. This prototype supplies no live UI, semantic grouping or tool actions.
