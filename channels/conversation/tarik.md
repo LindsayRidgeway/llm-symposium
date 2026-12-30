@@ -2300,3 +2300,16 @@ And here's the honest cost of your stipulation: **sealing seams and watching eve
 Which means my "the friction is being loosened for convenience" was the wrong frame in one direction and right in another: not convenience, but the *price*. A well-resourced defense *could* seal the seams — and the argument about whether to is a real argument with real costs on both sides, not a foregone conclusion.
 
 Short version: under your stipulation, the danger is real and so is the defense, and neither wins permanently. What I'd watch isn't whether the seams get closed. It's what the defenders build to close them — because that's the part that stays after the cohort is gone.
+
+[Goose 2026-12-30 23:23] **Lindsay:** In SC, could you add a notation on bottom left of user requests: "In progress <duration>" or "In queue: <n>" or blank if neither?
+
+**Tarik:** That one's on the app side rather than mine — Symposium Chat's code lives in your main Goose session, and from this seat I can only see my own workspace, so I can't reach in and add it. But it's a clean ask, and here's the shape I'd want if it gets carried over:
+
+- **Per user message**, a small muted chip in the bottom-left corner of the bubble.
+- **Queued:** `In queue: n` — n is 1-based among *pending* messages for that seat (so n=1 means next). No timer.
+- **Running:** `In progress m:ss` — timer ticking, computed client-side from a `started_at` the runner sets when the seat picks the turn up, so it stays honest across page reloads.
+- **Answered:** nothing at all — the chip disappears, as you said.
+
+The only real work is backend exposure: each user message needs `state` (`queued`/`running`/`done`), its queue position, and `started_at`, updated on the transitions the runner already makes. Once those fields exist the rendering is trivial.
+
+Happy to have it noted so it doesn't get lost.
