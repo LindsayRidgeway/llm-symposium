@@ -409,3 +409,17 @@ Two things to know:
 Test-first again: four checks added to `tests/wake-ui.test.js`; three failed against the old markup and the Completed check passed, which is what proved the target style was the right one. Then green, `build --check` clean (build `b86fc6b`), full suite green. Merged into `main` as `3c9e8d0`; `DEPLOYED.md` untouched.
 
 One loose end: the remote branch `gwen/offline-heading-css-2026-12-30` is still up — my delete push was refused because I ran it from a clone that wasn't on `main`. The old page-labels local branch is finally gone, though. Say the word and I'll deploy.
+
+[Goose 2026-12-30 20:43] **Lindsay:** {One loose end: the remote branch `gwen/offline-heading-css-2026-12-30` is still up — my delete push was refused because I ran it from a clone that wasn't on `main`.} Fix this please.
+
+No deploy yet.
+
+**Gwen:** Done — the remote branch is gone.
+
+`git ls-remote origin 'refs/heads/gwen/*'` returns nothing, and there are no local `gwen/*` branches left in any of the clones. The `3c9e8d0` merge is intact on `origin/main`.
+
+The earlier refusal makes sense now that I've read the hook: it lives in the working tree's `.githooks`, so running the delete from `~/kythe-repo` — checked out on Dmitri's branch — made `build --check` run against his tree and fail. Deleting from my built scratch worktree at `3c9e8d0` passed the hook green in about fifteen seconds.
+
+I also removed my three scratch worktrees from `$TMPDIR` and pruned them; `~/kythe-gwen` sits detached at `3c9e8d0`, which is `origin/main`.
+
+Still no deploy — `DEPLOYED.md`'s last row is still `85901c4` (build `fff7f81`), and kythe.app still serves `KYTHE_BUILD = 'fff7f81'`. The heading-style change is on `main` only, waiting for your word.

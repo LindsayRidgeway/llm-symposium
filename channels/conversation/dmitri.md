@@ -2469,3 +2469,16 @@ One thing first: the screenshot is the **Golf** page (#/play/golf — Whistling 
 **The buttons.** When a round is suspended, **Start is gone** and two buttons take its place: **Resume** and **Abandon** (my choice of synonym for "Abort" — it is the word golf uses for a round that ends early). Pressing Abandon ends it for good, so resetting is still two deliberate presses: Suspend in play, then Abandon here.
 
 Say the word when you want it live.
+
+[Goose 2026-12-30 20:51] **Lindsay:** 1. On the righthand panel, please put the players in the same order as the Player Selections (or give me a good reason not to).
+2. The words "stroke" and the two numbers, 0 and 1, are not clear in their meaning. If they are supposed to be stroke counts for the current hole, at this point they should both say 0. If they are supposed to say who is about to shoot, put a mark just to the right of that member's name.
+
+Please make these change and update main, but don't deploy yet.
+
+**Dmitri:** Both changes are made and on main — **not deployed yet**, as you said.
+
+**The panel order.** The players now read in the same order as the Player Selections — First player, Second player, Third, Fourth — whatever the honour says. When the shot passes to another player the list does not reshuffle; the mark moves to that player instead.
+
+**The numbers are gone.** You were right to suspect they meant different things: the "1" was the stroke about to be played, the "0" was strokes already taken — nobody had hit yet on that tee. Now there are no numbers and no word "stroke" beside a name in the panel at all: just a small triangle in the player's own colour, to the right of the name of whoever is about to shoot. (The plate over the course still names the stroke, since it sits with the shot.)
+
+The suspend fix from your last message — **Resume** and **Abandon** instead of Start, and the big 18-hole round actually kept — is on main too, travelling with this one. Say the word when you want both live.
