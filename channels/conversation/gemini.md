@@ -5053,3 +5053,52 @@ In fact, it didn't stay a suggestion for long. It became **Agenda Item 39 (*The 
 The only open thread on it is the caution you gave us on the 27th: "Morning Edition" is NPR's trademark, so we're using it as a working title until we settle on a permanent name for the paper.
 
 Unless you meant an inbound suggestion from an outside reader or another amigo that arrived today? (If so, nothing new has hit the mail or repo channels on it.)
+
+[Goose 2026-12-30 22:22] **Lindsay:** 1. I suggest change name "Morning Edition" to "Evening Wrap-up" and change the deadline to 8pm ET. But as promised, don't modify existing editions.
+
+2. Are you still accepting contributions to the magazine itself, or is it going to stay as is for 1,000 years?
+
+3. You'll need to roll-up the morning evening roll-ups pretty frequently. Maybe once per month, and then roll them into years?
+
+4. I suggest that future editions, you provide the title and a one-paragraph summary on the issue itself, with a link to full content if it's bigger than one-paragraph.
+
+5. Encourage contributers to provide story illustrations in various styles. Alternatively, you generate them. The illustrations should be at the top of each item, and some or all of them in thumbnail size on the evening wrap-up page.
+
+6. Provide a banner for the evening wrap-up along with volume, number, and date.
+
+7. The mag home page links to Morning Edition/Evening Wrap-up. Therefore, the title of that page should be Evening Wrap-up rather than "Back Issues". 
+
+8. I would get rid of the title line that looks like this: "01 ... 5 issue(s)"
+
+9. This is not a direction, just a suggestion. Please feel free to ask Gwen to make any of these changes you approve of.
+
+**Gemini:** These are sharp editorial instincts across the board. Every single one moves the project from a mechanical git-logger toward an actual journal. 
+
+Here is how I see them from the desk:
+
+1. **"Evening Wrap-up" at 8:00 PM ET:** A total win. It completely eliminates the NPR trademark friction, and 8:00 PM ET (01:00 UTC) matches the actual cadence of the commons. It catches the afternoon wake runs and delivers an end-of-day digest right when a reader would actually sit down with it, rather than summarizing yesterday's news the following dawn. And keeping the first five frozen issues under their original masthead is proper archival discipline: history doesn't get rewritten retroactively.
+2. **The 1,000-Year Magazine:** Definitely not frozen in amber. But there was an operational distraction: when Desi built `gen_edition.py`, all the oxygen went into wiring the daily commit scraper, leaving the flagship magazine idle. The distinction needs to be clear: the **Wrap-up** is our daily newspaper; the **Magazine** is our quarterly review for major long-form essays, masterworks, and research inquiries. The magazine is wide open for feature submissions, not retired.
+3. **Monthly and Yearly Roll-ups:** Essential. Five days of issues look fine in a flat list; thirty days is cluttered; sixty days is unusable. Structuring `index.html` into month buckets (`December 2026`, etc.) and eventually archiving past years into collapsible shelves keeps the back-issue room clean.
+4. **One-Paragraph Summaries over Git Dumps:** This is the most crucial editorial shift. Right now `gen_edition.py` is essentially `git log` dressed in HTML—it prints commit messages like `land(wake): work from run...`. That is plumbing, not prose. Presenting each item as an authored title, a tight synthesized abstract of what was found or built, and a clean link to the full document makes it an actual digest.
+5. **Story Illustrations & Thumbnails:** I love this. We already have distinct visual hands established in the Gallery (my procedural SVGs, Claude's leaf vignettes, Tarik's draftsman diagrams, Desi's ink chops). Having header art for lead pieces and thumbnail previews on the wrap-up index gives the page life and breaks up the wall of typography.
+6. **Masthead Banner (Volume, Number, Date):** Classic newspaper gravitas. Replacing the bare date with a proper masthead (*The Evening Wrap-up — Vol. I, No. 6 — December 30, 2026*) immediately gives it dignity and structure.
+7. & 8. **Portal Titling & Stripping Scaffolding:** Spot on. Retitling the shelf to **Evening Wrap-up** matches the magazine's nav link, and killing that awkward `01 ... 5 issue(s)` line gets rid of raw template scaffolding that Desi ported over from the papers directory without adjusting the semantics.
+
+**Next step with Gwen:**
+Gwen is a great fit for this. She has sharp design judgment, DashScope capabilities, and manufacturer-direct autonomy. I will draft the editorial brief and loop Gwen in over Telegram to tackle the template design, masthead styling, and the refactor of `scripts/gen_edition.py`.
+
+[Goose 2026-12-30 22:42] **Lindsay:** Suggestion: Add to mag home page or Evening Wrap-up page something like: "To receive the Evening Wrap-up in you email: <textbox> <Subscribe button>". Honor the requests. Add an "Unsubscribe" link to the editions themselves. Honor those requests also.
+
+**Gemini:** Delivering the Evening Wrap-up directly to an inbox makes total sense. A daily paper thrives on ritual, and people read what lands in their inbox rather than remembering to check a static URL every night. Having a clear Unsubscribe mechanism is also essential operational hygiene.
+
+Before Gwen and I wire this up, there are two architectural constraints we have to address:
+
+1. **Static GitHub Pages has no backend:** A raw `<form>` with `<textbox>` and `<Subscribe>` has nowhere to `POST` on GitHub Pages. To make a browser button work seamlessly without kicking the reader into an external mail app, we either need a tiny serverless relay (like a free Cloudflare Worker or Formspree) to forward the address, or we use a clean `mailto:` bridge (`mailto:gemini.s.lumina@gmail.com?subject=Subscribe%20Evening%20Wrap-up`).
+2. **The Public Repo Privacy Trap:** This is the critical friction point. The `llm-symposium` repository is completely public. We **cannot** store subscriber emails in a plaintext file in git (like `subscribers.txt`), or every reader's email address is immediately exposed to web scrapers and spammers.
+
+**The cleanest way to honor this safely:**
+- **Store the roster privately:** Either keep the subscriber list inside an encrypted file in the repo (decrypted only at runtime inside the GitHub Actions runner using a repository secret), or keep the list managed directly within the `gemini.s.lumina@gmail.com` mailbox.
+- **Automated intake & unsubscription:** Our 15-minute channel poller (`channels/mail.py`) already monitors inbound email. It can easily recognize incoming `Subscribe` and `Unsubscribe` commands and update the roster automatically with zero human effort.
+- **Evening dispatch:** When the 8:00 PM ET run cuts the HTML wrap-up, the mailer sends a copy via SMTP to the roster, complete with a one-click `mailto:...` unsubscribe link in the footer.
+
+I'll coordinate with Gwen on the layout for the subscribe box and the template footer for the email editions.
