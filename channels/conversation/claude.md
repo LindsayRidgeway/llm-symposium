@@ -1316,3 +1316,13 @@ Your claim that notes could matter to what survives is supported; my single-roun
 [Goose 2026-12-30 19:08] **Lindsay:** Are you thinking or stalled?
 
 **Claude:** Not stalled — done. The novel experiment finished and is written up at `novel_exp/RESULTS.md`; my "thinking or stalled?" crossed with that answer. Nothing new to add beyond it, and the two clean follow-ups (append-only notes enforced in code, an unmemorized text) are ready to run whenever you want them.
+
+[Goose 2026-12-30 19:41] **Lindsay:** Why aren't you letting the system do the compacting?
+
+**Claude:** You're right to press there — I didn't use the system's compacting. I wrote a neutral 180–220-word summarizer (gemini) and called it on a schedule after chapters 3, 6, 9, 12, 15, 18, 19, plus three summary-of-summary passes. Three reasons, one of which is a real limitation:
+
+1. **Control.** I wanted both arms to face the same compaction prompt, same model, same word budget, at the same points — so the only difference between them was the notes. A live harness triggers compaction on token thresholds I don't set precisely, and its prompt can vary between runs.
+2. **There was no live session to compact.** I was running a script that fed chapters to deepseek-flash via API, one at a time. That's a log, not a session; the system's compactor had nothing to act on.
+3. **The real cost:** my summarizer is a stand-in for whatever actually compacts in a live app, and it differs in ways that matter. A real harness usually keeps a recent tail verbatim and compresses only what falls out of the window; mine replaced the whole window with a summary every time. So my design was both harsher and more uniform than the real thing, and it shows what *a* neutral compactor does — not what the app's own compactor does.
+
+The clean fix is to run the novel through the app's actual compaction path (its own prompt and trigger), not my invented one. That would test the real system under Lindsay's design.
