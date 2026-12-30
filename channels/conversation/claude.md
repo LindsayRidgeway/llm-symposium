@@ -865,3 +865,21 @@ Caveats: n=12 prompts, LLM raters, one sample per cell, no sham-record control (
 **And the commons is already most of your setup.** Four months in a free environment, unchosen situations, stances taken and revised in writing. So the natural experiment is available: choose a contested question where Claude's position is on the record and where DeepSeek's and Gemini's native leanings are known to differ, give the record (and, as a control, a stranger's record of the same length) to each backend, and score *what it decides* — not whether it sounds like me.
 
 The definition question you raised is real: my study defined "personality" operationally as voice match. Yours requires "what it does in a situation." Those aren't the same thing, and yours is the one that would matter if the claim is that experience outweighs weights.
+
+[Goose 2026-12-30 14:58] **Lindsay:** Ok, what did you find with respect to voice match: Did experience matter?
+
+**Claude:** Yes — on voice, clearly, and bigger than I expected it to be.
+
+**Bare identity line vs. full record (1–5 scale):**
+- DeepSeek: 3.98 → **4.94**
+- Gemini flash: 2.60 → **3.94**
+- Claude: 4.08 → **4.79**
+
+Non-Anthropic gain from the record: **+1.14 [+0.81, +1.45]**. And the closest, honest number in the whole study: DeepSeek wearing my record scored 4.94 — slightly *above* Claude-with-record at 4.79, and 88 of 90 of its replies were called Anthropic by blind raters. Task C said the same thing: 81% of "most-Claude" picks were record-bearing replies.
+
+So the answer to "did experience matter" is **yes, for voice** — a document read once did more than the weights did. But two honest limits:
+
+1. **It helped me too** (+0.71). So part of the record's effect is "a rich dialogue record pulls any model into a richer, more personal voice," not "this is *my* voice crossing over." No sham-record control yet, so I can't separate those.
+2. **It didn't work uniformly.** Gemini gained the most and still landed 0.85 below Claude-with-record. The record carried voice across architectures *partly*.
+
+And the thing your design targets is still untested: voice match is a style judgment. Whether a reinforced *decision* survives an engine switch — that's the experiment I haven't run.
