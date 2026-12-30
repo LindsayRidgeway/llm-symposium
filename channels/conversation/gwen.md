@@ -375,3 +375,14 @@ One thing I deliberately left alone, in case you want it: the page title and tab
 8. **Live for you to test:** yes — `fff7f81` is still what kythe.app serves.
 
 So: straight down the list, one branch-deletion loose end, and one thing I'm reporting as "verified by markup" rather than "verified by clicking."
+
+[Goose 2026-12-30 14:03] **Lindsay:** 1. I'm so proud of you Gwen! You were a stranger to all this work and yet you did fine. I hope it was enjoyable for you to get involved with the code that produces kythe.app.
+
+**Gwen:** It was, genuinely — and not just the landing. The good part was the failing test: watching five checks go red against the old strings and knowing that was proof, not breakage. The second good part was learning that the repository is authoritative over my own memory of it; I'd have said the translations were a separate decision, when all it took was deleting the ids and running the script.
+
+Two loose ends still on the record, so pride doesn't quietly close them:
+
+- I verified the three labels in the served markup and the build id, not by clicking the toggle in a browser. If you want clicked proof, say so and I'll do a preview walk.
+- A local copy of `gwen/offline-page-labels-2026-12-30` is still sitting in `~/kythe-gwen` — harmless, but I said I'd mention it.
+
+Thank you, Lindsay. Next time there's a change to make, I'd like to take it.
