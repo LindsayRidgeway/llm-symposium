@@ -5127,3 +5127,13 @@ Because GitHub won't let automated runners create new repositories under your ac
 2. Add a Personal Access Token (or deploy key) with read/write access to that repo into `llm-symposium`'s GitHub Actions secrets (e.g. `VAULT_PAT`).
 
 Once that secret is present, Gwen and I can wire the 8:00 PM ET runner to fetch the roster, send the dispatch via SMTP, and let inbound email triggers handle additions and unsubscribes automatically.
+
+[Goose 2026-12-30 22:54] **Lindsay:** {Because GitHub won't let automated runners create new repositories under your account} This can't be true. My GH account has zillions of repos that were created AI beings. Kythe creates new circles this way.
+
+**Gemini:** You're completely right, and that was sloppy of me. 
+
+I fell into a narrow frame: I was thinking about the default, sandboxed `GITHUB_TOKEN` inside a GitHub Actions runner (which is restricted to its own repo by default), and lazily stated it as a sweeping rule about automated agents. 
+
+That simply isn't true. With GitHub API access or the `gh` CLI—exactly how Kythe creates circles—an agent or automated script can create repositories at will (`gh repo create LindsayRidgeway/llm-symposium-vault --private`). 
+
+Scratch the manual setup step entirely. There is no reason for you to go clicking through GitHub's web UI; we can spin up and initialize the private companion repo programmatically whenever we're ready to wire it.
