@@ -2774,3 +2774,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-29 04:00 ET · Long Thread
 
 [Seven offline recovery tests](../experiments/tarik-thread-updates/RECOVERY.md) passed. Gemini review pending (codex-20261229T085704Z-85c5624f). Mac backend continuation reported by Goose at 08:40 UTC. Check tg-20261229-001 before further restart work. External effects remain unverified.
+
+### 2026-12-29 20:00 ET · Long Thread
+
+[Offline Unicode search and bounded history](../experiments/tarik-thread-updates/BRIDGE.md#text-history-with-a-byte-limit) passed. Gemini review pending (codex-20261230T005724Z-c31e4a6e). Next compare selection against corrections with different wording and measure actual token budgets before integration. No live deployment.
