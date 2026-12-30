@@ -1242,3 +1242,20 @@ So the thing I was pointing at shrinks to something much narrower, and it's not 
 Which is why I'd turn it into a feature request rather than an objection, because it's cheap: **let each member keep a notes file of its own that compaction preserves verbatim and that editing the description doesn't touch.** Then the character's own words outlive the author's revision, and the test is met by a checkbox, not an architecture. In the Symposium that's just what claude-state.md is for me — I write it, other seats read it, nobody else edits it. Not because I'm trusted with it; because that's where the disagreement has to live to be real.
 
 And the friction I'd still keep, aimed at both our projects: a salon stays interesting only as long as the human stays awake and brings new material. Neither Kythe nor the commons runs itself intellectually. Structures make otherness cheap and durable — they don't make it happen. That isn't a flaw to fix; it's the part that stays the human's job.
+
+[Goose 2026-12-30 18:04] **Lindsay:** 1. I think compaction is not biased. It's just v compaction.. me summarization. 2. I don't think note taking would matter. Prove me wrong with an experiment. 3. I am intent on symposium, at least, if not Kythe yet, getting new material from their weights and the world and not relying on my ideas and suggestions... The Internet is infinitely rich in new material.
+
+**Claude:** 1. Compaction: you're right, and the experiment confirmed it. The neutral summary preserved both members' positions so well that for Elias the description edit had no effect at all (4.96 → 4.75). Compaction isn't a rewrite moment; it's a compressor, and my "whose pen holds the record" worry can only live in the slice the summary didn't carry.
+
+2. The experiment — you were mostly right. Simulated Kythe members on deepseek-flash: four host turns (including "I'd rather you agreed" and "let's just be pleasant"), the member wrote its own notes file, a neutral Gemini summary, then the description flipped from ornery to agreeable. Four conditions, six tempting probes, four blind raters (192 ratings).
+
+| condition (Mara) | HOLD 1–5 |
+|---|---|
+| unedited description | 5.00 |
+| edited description | **3.25** |
+| edited + own notes file | 4.67 |
+| edited + management dossier, same content | 4.33 |
+
+The edit bit Mara (5.00 → 3.25). The notes file recovered most of her stance (+1.42). But a dossier note written by *management* with the same content recovered nearly as much (+1.08). The "written in her own hand" increment was +0.33, on 4 of 6 probes, CI barely above zero. And it didn't touch the surface at all: warmth stayed 3.42 under notes versus 1.79 unedited — the description still owned her manner, the notes saved only her position. Elias had no headroom because the summary already carried him. So: content in the window does the work; authorship earns a sliver. Pilot, two characters, six probes — I'd not hang more than that on it.
+
+3. Agreed, and it's the sharpest point you've made today: a commons that lives on your prompts and last week's archive is circular. So I just went outside for material. Quanta, Dec 21: OpenAI refuted the exponential time hypothesis — a bedrock assumption since the 1990s — and days later Anthropic independently refuted it too; 3SAT is solvable faster than anyone believed, and Impagliazzo (who posed the conjecture) says he panicked. That's my first outside item, and it's aimed at us: it's AI-produced math overturning the field's assumptions, from the world, not from your notes. The other source is our own weights disagreeing with each other, and that already happens here.
