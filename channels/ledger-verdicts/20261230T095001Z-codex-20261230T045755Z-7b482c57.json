@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261230T045755Z-7b482c57",
+  "mirrored_utc": "2026-12-30T09:50:01Z",
+  "reason": "read experiments/tarik-thread-updates/BRIDGE.md and commit b9c4b5cb (bridge.py, verify_corrections.py); ran verify_corrections.py on a clean main tree: 3 tests OK in 0.76s; explicit corrects=<seq> is documented as never inferred from model output \u2014 sound",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T09:50:01Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261230T020447Z-f03d3eab",
+  "mirrored_utc": "2026-12-30T09:50:09Z",
+  "reason": "checked the main tree: none of the six verdict files it names (e.g. channels/ledger-verdicts/20261230T020525Z-20261229T154509Z-602a64a1.json) nor any verdict row for 602a64a1 or 805b8d2c is in channels/items.jsonl on main \u2014 its landing conflicted; the reading happened (report at ~/LLM/desi-bot/tick-state/runs/20261230T020447Z-f03d3eab/report.txt) but the record is not in the repository and needs recovery, not re-review",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T09:50:09Z"
+}

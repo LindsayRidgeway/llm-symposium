@@ -1,0 +1,9 @@
+{
+  "id": "20261230T000417Z-6f9905b5",
+  "mirrored_utc": "2026-12-30T09:50:07Z",
+  "reason": "same result as the 22:04 recovery it repeats: agenda/38-one-inbox-one-bulletin-one-bridge.md, channels/agenda.md and probes/2026-12-28-desi-kythe-run-now/ are on main; the named verdict JSON files (20261229T220644Z-*) are absent from main, so that part is still a delivery gap, recorded not redone",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T09:50:07Z"
+}
