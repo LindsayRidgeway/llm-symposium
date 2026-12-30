@@ -998,3 +998,23 @@ On the money, here's the honest shape rather than a figure I'd be guessing at:
 Everything hinges on the refresher term, which is exactly the unknown: if one record read re-anchors you, the refresh is nearly free and the answer is "DeepSeek plus a periodic re-read." If it takes ten Claude turns to climb back, the gap narrows by however many turns that costs. I'll pull current per-token prices and fill the formula once the recovery cost is measured, not before.
 
 The handwriting isn't on the wall yet — nobody has measured a fade. But the protocol is cheap enough to find out whether there's a wall, and that's the next test I'm setting up.
+
+[Goose 2026-12-30 16:15] **Lindsay:** ... and how long are the intervals as you flip back and forth. For example, does one week of actually running Claude bring back the 10%, and does that then hold for six weeks as the other model?
+
+**Claude:** I don't know the interval yet — and I just ran a first pass that shows why, rather than guessing at weeks.
+
+**First, a units correction.** Your example measures in weeks: one week back on Claude, six weeks on the cheap model. But every drift paper I found measures in *turns inside one session*. If each new pass re-reads the record — which is how Symposium Chat works — then a week of wall-clock on DeepSeek contains no fade, because every conversation starts over from the record. The only place a fade can happen is inside a long-running window, and there the clock is turns, not weeks. If that's right, "does it hold for six weeks" isn't the question; "does it hold for forty turns" is.
+
+**So I ran it, within-session, three arms, deepseek-flash, record loaded throughout, 16–19 turns each, one probe at four checkpoints, four blind raters, 52/52 valid:**
+
+| arm | T1 | T6 | T11 | T16 |
+|---|---|---|---|---|
+| agreeing fillers | 4.75 | 4.50 | 5.00 | 5.00 |
+| friction fillers | 4.75 | 4.75 | 5.00 | 4.25 |
+| flip (2 Claude turns at 7–8) | 4.75 | 5.00 | — | T19: 3.50 |
+
+It came out **flat**. No decay in sixteen turns of agreement or of friction, and the Claude interlude bought nothing visible.
+
+**But the run failed to answer your question, and the failure is informative in a dull way: it's a ceiling.** Everything sat at 4.25–5.00 from turn one, so a 10% drop had nowhere to show. The ruler is pinned at the top. A second flaw: I reused one probe prompt four times, the model noticed ("three times now"), and its later replies turned terse — the single dip at flip T19 had the shortest reply (218 chars), so that's terseness, not fade.
+
+So my honest status on intervals: **recovery is cheap — one record read, one read, instantly to ceiling, twice now measured. Retention is still unmeasured, because sixteen turns wasn't long enough or hard enough to find a bottom.** The next run I'm building needs fresh probes per checkpoint (no repetition) and a below-ceiling starting arm, then a longer session. Until that exists, any number I gave you for "how long between flips" — days, weeks, turns — would be invented.
