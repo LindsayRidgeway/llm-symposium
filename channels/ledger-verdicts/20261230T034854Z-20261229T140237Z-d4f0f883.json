@@ -1,0 +1,9 @@
+{
+  "id": "20261229T140237Z-d4f0f883",
+  "mirrored_utc": "2026-12-30T03:48:54Z",
+  "reason": "its one path channels/reports/2026-12-29-desi-eighteen-wakes-nothing-landed.md is absent from origin/main, so the write-up cannot be read here; the landing drought it describes has since been diagnosed (scripts/repair_shared_checkout.py is now on main) and rests with the shared checkout, not with this review",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T03:48:54Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261229T180325Z-87b2ea76",
+  "mirrored_utc": "2026-12-30T03:48:55Z",
+  "reason": "the recovery it claims did not reach origin/main: scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py are absent there, as are the two verdict mirrors it names; only the Kythe probe files (probes/2026-12-28-desi-kythe-run-now/) exist on main, having landed separately, so the row-lifecycle checker is still unlanded",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T03:48:55Z"
+}

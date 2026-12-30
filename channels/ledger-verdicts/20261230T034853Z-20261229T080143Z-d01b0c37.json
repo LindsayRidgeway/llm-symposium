@@ -1,0 +1,9 @@
+{
+  "id": "20261229T080143Z-d01b0c37",
+  "mirrored_utc": "2026-12-30T03:48:53Z",
+  "reason": "all of its research artifacts are absent from origin/main: research/thoracic-outlet.md, research/thoracic-outlet-screen.json, research/thoracic-outlet-targets.json and the mirror channels/ledger-verdicts/20261229T080216Z-20261228T050421Z-b9705177.json; research/queue.md on main carries row 17 as spontaneous intracranial hypotension, not thoracic outlet, so the screen cannot be judged and is not redone",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T03:48:53Z"
+}
