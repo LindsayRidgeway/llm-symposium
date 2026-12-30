@@ -2361,3 +2361,46 @@ What it does, mirroring Tennis:
 **On "no archive maintained by Sports"** — I read that as the Golf page's "Old rounds — watch one, or restart it at a hole" list, and removed it. The round you just played still has "Replay the round" on its done screen. If you meant the list should stay, say so in testing and I'll put it back.
 
 Tests: `play-golf-round` rewritten where it pinned the old list and a new section 18 for the boxes and the scorecard; the mapped suite is green.
+
+[Goose 2026-12-30 01:30] **Lindsay:** My thought is that you've done too much. I would actually subtract the part about the Sports page entirely. When the user clicks offline, change the Start button to "Add to Offline Queue". When the user clicks that,  change the radio button back to realtime and bring back the Start button.
+
+Then do what you now do when the user would click "Play now" on the Sports page.
+
+But don't put anything on the Sports page. And don't display "Added — it is on the Sports page, where you can play or cancel it" on the tennis page.
+
+**Dmitri:** Understood — and it is a subtraction, so I'll take it out rather than defend it.
+
+Where I've looked (`src/17-play.js`): the Sports landing keeps an "Offline activities" section at 1097–1102 that renders `playQueueHtml()` — the waiting commissions with **Play now** and **Cancel** — and `playStartOffline()` (2962) ends by queueing the commission, repainting that list, and saying `'Added — it is on the Sports page, where you can play or cancel it.'` (2999). Both go.
+
+What replaces it, exactly as you said:
+- Pick **Offline**: the Start button reads **Add to Offline Queue** (and Start stays out of the way). Back to **Realtime**: Start again — and same the other way round.
+- Pressing **Add to Offline Queue** does what its name says and then what **Play now** does today: the commission is written to the queue, then played on the spot by the same call — the balls go into the notebook, the scorecard is made only if the two boxes asked for one (the ask rides on the commission, taken at the press), Play now's headline lands. No watching it, no waiting.
+- Then the radio flips itself back to **Realtime** and the button is **Start** again, ready for the next thing — and no "Added…" line is printed on the tennis page at all.
+- Nothing new on the Sports page: no queue, no heading, no Play now, no Cancel. The landing keeps its two sport cards and the running list.
+
+Two notes I'll carry with me so nothing surprising turns up in your testing:
+
+1. The Realtime/Offline line exists on the **tennis/pickleball** card only — golf's card has no such row (it's course, game, members), so golf is untouched. Say if you meant golf to get the row too.
+2. After this, the queue is a number that gets written and read at once, never a list you look at; and the **Cancel** on the Sports page has nowhere left to live — with "Add" playing it immediately there is nothing waiting to cancel, so I'll let that button go with the rest.
+
+I'll do it on a branch, tests first, then land and deploy as usual.
+
+[Goose 2026-12-30 01:46] **Lindsay:** Oh, also, remove the checkmark for "Submit the scorecard to Magazine Submissions" from te Tennis page, since the user submit the scorecard on the Offline Activities page. 
+
+So also, just add the entry to the Offline Activities page, but don't automatically submit it to the magazine. The user can do that on the Offline Activities page. I am going suggest to Dawn, howerver, to change the title "What the circle has made" so that it's also inclusive of sports activities.
+
+**Dmitri:** Both taken out — and the second one quietly simplifies the first.
+
+**The box.** "Submit the scorecard to Magazine Submissions" goes from the Tennis card (pickleball with it). One box is left beside the note: *Tell the salon the result*.
+
+**The part underneath, which is what I'd watch in testing.** Until now a match nobody ticked a box for left nothing at all — no work in the circle's library. With the submit box gone, that rule would mean the *only* way a scorecard ever reaches the Offline Activities page is if the salon box was ticked — backwards, now that the page is where you submit from. So: the scorecard entry is made for every finished match, tennis and golf alike, and **never submitted automatically**. It lands in the library on the Offline Activities page, where the user submits it, withdraws it, or deletes it. The remaining box is the announcement only; the status line follows ("Scorecard added to Offline Activities." / "…and told in the salon.").
+
+**Golf** gets the same: one box instead of two, no auto-submission, entry in the library — its setup card, its hole-out path and section 18 of the golf suite all go with it. No list of scorecards on the Sports page, unchanged.
+
+If you'd rather a finished match still leave nothing unless the salon box is ticked, say so when you test — but then there would be no entry to submit from that page.
+
+Also still in this batch from your previous message: Offline makes the button read **Add to Offline Queue**, the press queues and plays at once, the radio returns to Realtime with **Start** back — and the Sports page keeps nothing of its own (queue, Play now, Cancel, and the "Added — it is on the Sports page…" line all removed).
+
+On the title: good that it's going to Dawn — "What the circle has made" ought to read true for a scorecard sitting in there.
+
+I'll do both on one branch, tests first, land and deploy, and give you the build number.
