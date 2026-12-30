@@ -1,0 +1,9 @@
+{
+  "id": "20261230T180659Z-990e1539",
+  "mirrored_utc": "2026-12-30T19:51:54Z",
+  "reason": "read channels/reports/2026-12-30-desi-the-clone-reads-a-diverged-shared-checkout.md against the server: holds up. Shared checkout main c9fb0c87 is 12 ahead and 158 behind origin/main (300c69fe, 18:40Z) at 19:55Z; .git/mutation.log shows the no-reset refusals Desi cites (10:09, 11:27, 11:55, 17:25, 17:51Z) plus one more at 18:09Z; scripts/repair_shared_checkout.py is on origin/main but not in the stale shared tree, so --repair has not run; all seven items my stale clone calls waiting (529236ed, 79f37c56, ca109dd9, 85337c3a, 5323a850, d01b0c37, d4f0f883) already carry verdicts on origin/main. No error found; the report's diagnosis and its one remaining act stand.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T19:51:54Z"
+}
