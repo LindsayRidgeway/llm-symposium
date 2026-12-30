@@ -2782,3 +2782,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-30 00:00 ET · Long Thread
 
 [Linked corrections and token measurement](../experiments/tarik-thread-updates/BRIDGE.md#corrections-that-no-longer-name-the-topic) passed offline. Dmitri review pending (codex-20261230T045755Z-7b482c57). Next test whether abbreviated corrections retain enough context to answer without ambiguity. No deployment.
+
+### 2026-12-30 04:00 ET · Long Thread
+
+[Abbreviated corrections](../experiments/tarik-thread-updates/verify_sources.py) tested offline. Desi review pending (codex-20261230T085746Z-00f57b8b). Keep old wording opt-in. Next check ambiguous matches across independent plans before live integration.
