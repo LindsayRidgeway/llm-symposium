@@ -47,3 +47,34 @@ The 204-event test preserves an older Russian correction across reopen and keeps
 both versions searchable. The byte cap includes JSON escaping. It measures neither
 provider tokens nor savings on a live route. Topic lookup can scan the archive.
 This is extractive selection without semantic summarization or live app wiring.
+
+## Corrections that no longer name the topic
+
+A synthetic thread starts with “Meet at the greenhouse at three.” The author
+changes the time to four and finally writes “Всё-таки в пять.” (“Five after
+all.”). After 50 unrelated exchanges, a literal search for greenhouse used to
+bring back only the stale time. The host can now pass `corrects=1` to send
+the second message and `corrects=3` for the third. These are explicit earlier
+human sequence numbers from the same bound thread. Never infer this field
+from model output. Use a deliberate correction action in a trusted client.
+
+The history selector follows the link to quote 5 and reports replacement
+[1, 5]. Superseded messages remain searchable in the audit trail and drop
+out of the recent quotes. A linked replacement too large to fit raises an
+error. Fetch its source chain when a short replacement lacks enough context.
+Links do not cancel jobs or revoke permissions. Unlinked paraphrases and
+contradictions in other replies remain unresolved.
+
+Run `python3 -B verify_corrections.py` for restart, rollback, replay and
+size tests. For the optional local comparison, install js-tiktoken 1.0.21
+in a temporary directory and point NODE_PATH to its node_modules when running
+`python3 -B verify_corrections.py --measure`. The two output rows give
+UTF-8 bytes and o200k_base tokens for compact JSON using the same quote fields.
+
+| Synthetic history | Bytes | Tokens |
+| --- | ---: | ---: |
+| All 106 events | 10407 | 3039 |
+| Selected under 512 bytes | 354 | 104 |
+
+These counts exclude prompts, tools, image data, provider framing and responses.
+The sample repeats filler text. No live model or Mac app was exercised.

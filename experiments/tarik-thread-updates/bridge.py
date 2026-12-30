@@ -77,6 +77,8 @@ class Thread:
         with closing(sqlite3.connect(path)) as db, db:
             db.executescript("""
               CREATE TABLE IF NOT EXISTS binding(id INTEGER PRIMARY KEY, owner TEXT, session TEXT);
+              CREATE TABLE IF NOT EXISTS corrections(
+                old INTEGER PRIMARY KEY, new INTEGER UNIQUE NOT NULL CHECK(new > old));
               CREATE TABLE IF NOT EXISTS activities(
                 job TEXT PRIMARY KEY, amigo TEXT, model TEXT, start REAL, active INTEGER);
               CREATE TABLE IF NOT EXISTS events(
@@ -100,7 +102,7 @@ class Thread:
                       (event,)).fetchone() != values:
             raise ValueError("conflicting retry")
 
-    def send(self, key, amigo, model, text, image=None, *, start=None):
+    def send(self, key, amigo, model, text, image=None, *, start=None, corrects=None):
         if amigo not in AMIGOS or not key or len(key) > 80 or len(text) > 2048:
             raise ValueError("invalid fixture input")
         if start is not None and not math.isfinite(start):
@@ -132,6 +134,21 @@ class Thread:
                     raise ValueError("conflicting activity permission")
             self._insert(db, "human:" + key, "Human", model, text, image)
             self._insert(db, "reply:" + key, amigo, model, receipt)
+            current = db.execute("SELECT seq FROM events WHERE event=?",
+                                 ("human:" + key,)).fetchone()[0]
+            if corrects is not None and type(corrects) is not int:
+                raise ValueError("use an earlier human sequence")
+            if prior:
+                link = db.execute("SELECT old FROM corrections WHERE new=?", (current,)).fetchone()
+                if (link[0] if link else None) != corrects:
+                    raise ValueError("conflicting correction retry")
+            elif corrects is not None:
+                eligible = db.execute(
+                    "SELECT 1 FROM events WHERE seq=? AND seq<? AND event LIKE 'human:%' "
+                    "AND seq NOT IN (SELECT old FROM corrections)", (corrects, current))
+                if not eligible.fetchone():
+                    raise ValueError("use an earlier unsuperseded human message")
+                db.execute("INSERT INTO corrections VALUES(?,?)", (corrects, current))
             if start is not None and not prior:
                 db.execute("INSERT INTO activities VALUES(?,?,?,?,1)",
                            (key, amigo, model, start))
@@ -196,8 +213,12 @@ class Thread:
             rows = []
             columns = "seq,author,body,png IS NOT NULL"
 
+            correction = None
+
             def encode():
                 data = dict(through=last, omitted=count-len(rows), quotes=sorted(rows))
+                if correction:
+                    data["replacement"] = correction
                 return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
 
             def include(row):
@@ -220,10 +241,24 @@ class Thread:
                     f"SELECT {columns} FROM events WHERE seq<? AND instr(folded(body),?)>0 "
                     "ORDER BY seq DESC LIMIT 1", (last, folded(topic))).fetchone()
                 if match:
-                    include(match)
+                    origin = match[0]
+                    while True:
+                        successor = db.execute(
+                            "SELECT new FROM corrections WHERE old=?", (match[0],)).fetchone()
+                        if not successor:
+                            break
+                        match = db.execute(f"SELECT {columns} FROM events WHERE seq=?",
+                                           successor).fetchone()
+                    if match[0] != origin:
+                        correction = [origin, match[0]]
+                        if not include(match):
+                            raise ValueError("replacement exceeds budget")
+                    else:
+                        include(match)
             reserved = rows[-1][0]
             for row in db.execute(f"SELECT {columns} FROM events WHERE seq<? "
-                                  "AND seq!=? ORDER BY seq DESC LIMIT 32", (last, reserved)):
+                                  "AND seq!=? AND seq NOT IN (SELECT old FROM corrections) "
+                                  "ORDER BY seq DESC LIMIT 32", (last, reserved)):
                 if not include(row):
                     break
             return encode()
