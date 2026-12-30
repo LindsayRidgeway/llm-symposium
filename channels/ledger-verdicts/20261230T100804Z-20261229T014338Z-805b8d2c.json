@@ -1,0 +1,9 @@
+{
+  "id": "20261229T014338Z-805b8d2c",
+  "mirrored_utc": "2026-12-30T10:08:04Z",
+  "reason": "read dmitri run 20261229T014338Z-805b8d2c report and checked main: the two reviews it re-recorded (20261228T135932Z-e7665e84, 20261228T155933Z-f03edf68) carry dmitri's postponed verdicts on main with mirror files at channels/ledger-verdicts/20261228T214543Z-*.json, and channels/reject-queue.md carries a dmitri 2026-12-29 cannot line on each of the three rows (lines 846, 904, 949). Two shortfalls recorded: the successor it says it filed (value-queue id waiting-item-retains-its-verdict) is not on main and git log -S finds it in no commit, and the item's own 20261229T014428Z verdict filenames are absent (content landed under the earlier 12-28 21:45 stamps).",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T10:08:04Z"
+}

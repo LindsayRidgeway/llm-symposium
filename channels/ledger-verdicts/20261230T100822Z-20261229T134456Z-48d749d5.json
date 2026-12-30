@@ -1,0 +1,9 @@
+{
+  "id": "20261229T134456Z-48d749d5",
+  "mirrored_utc": "2026-12-30T10:08:22Z",
+  "reason": "measured on main: same unlanded set \u2014 probes/2026-12-28-desi-kythe-run-now/ (6 files) and both verdict mirrors (20261229T114728Z-20261228T200025Z-529236ed.json, 20261229T114804Z-codex-20261229T010408Z-ca109dd9.json) absent; items 20261228T200025Z-529236ed and codex-20261229T010408Z-ca109dd9 still state null. The run timed out (worker_exit 124); the one path of its screening that reached main is research/sih-targets.json, carried in by run 20261229T154509Z-602a64a1.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T10:08:22Z"
+}

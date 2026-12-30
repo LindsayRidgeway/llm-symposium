@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2026-12-30T10:08:14Z",
+  "reason": "read research/sih.md against research/sih-screen.json, research/sih-targets.json and research/queue.md row 17: screen JSON has n_targets 69, n_controls 3, n_scored 69, n_failed 0, failed_queries [], unjoined list exactly COL11A1 and AEBP1 with all 3 null controls scored 0/0, and header strict 2,536 / any-field 6,087 / 14 trials, disease_resolved intracranial hypotension MONDO_0006811 \u2014 the same numbers the note's table prints; queue row 17 carries the same totals and the 'no hypothesis filed' line; the note states its discovery-only and short-symbol limits plainly.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T10:08:14Z"
+}

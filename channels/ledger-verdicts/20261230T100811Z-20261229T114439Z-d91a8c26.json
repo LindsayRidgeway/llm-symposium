@@ -1,0 +1,9 @@
+{
+  "id": "20261229T114439Z-d91a8c26",
+  "mirrored_utc": "2026-12-30T10:08:11Z",
+  "reason": "measured on main: none of the six probes/2026-12-28-desi-kythe-run-now/ files and neither verdict mirror (channels/ledger-verdicts/20261229T114728Z-20261228T200025Z-529236ed.json, 20261229T114804Z-codex-20261229T010408Z-ca109dd9.json) exist; ledger rows for 20261228T200025Z-529236ed and codex-20261229T010408Z-ca109dd9 are still state null. The run was cut off (result.json cut_off true) and its changes.patch holds the probe and verdicts unlanded on a review branch.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T10:08:11Z"
+}

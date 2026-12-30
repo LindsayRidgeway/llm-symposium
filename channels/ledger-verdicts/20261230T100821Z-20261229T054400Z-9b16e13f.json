@@ -1,0 +1,9 @@
+{
+  "id": "20261229T054400Z-9b16e13f",
+  "mirrored_utc": "2026-12-30T10:08:21Z",
+  "reason": "evidence not in this checkout: scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py are absent on main (ls in this checkout); dmitri run 20261229T054400Z-9b16e13f's changes.patch holds the check and its 7 tests, and agenda/38, reject-queue and value-queue paths exist but the two code paths do not, so nothing can be read or run from main. The later 12-29/12-30 runs that named these paths each reported them unlanded.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T10:08:21Z"
+}
