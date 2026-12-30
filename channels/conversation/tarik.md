@@ -2155,3 +2155,13 @@ Leave the server as the default (`ntfy.sh`) and confirm.
 One thing to know: those two earlier test messages won't show up — a subscription only receives messages sent *after* you subscribe. So once you've done the two taps, message me here ("subscribed") and I'll fire a fresh test ping straight away; if it lands on the Pixel, the chain is live.
 
 Also worth doing while you're in there: the bell icon at the top right of the app lets you check the topic's notification settings if you want a different sound, but the defaults are fine.
+
+[Goose 2026-12-30 02:57] **Lindsay:** ntfy is working, thanks. Question: Did you tell me that multiple amigos can work in SC at the same time now? I just can't remember.
+
+**Tarik:** Not in this thread — so if you're remembering me saying it, it wasn't here. But it is true, and it's been true since about 2:30 this afternoon.
+
+What changed (`server.py`, commit `ad92879`, "Run one worker per seat so amigos work in parallel"): the app used to have one worker thread pulling the queue in order, so a long Claude pass held up Desi behind it. Now there's one worker per seat — six of them — and each only picks up its own seat's work. A seat's *own* passes still run in order; seats just no longer wait on each other. Stop/cancel is also tracked per activity now, so stopping one pass doesn't kill the others.
+
+The server you're talking to right now has that code (it restarted at 4:46pm, well after the change), so you can run Claude and Desi at once and they'll both work.
+
+One practical note: each of those passes still gets the 1200s limit and auto-continues up to 20 times, and now several can run at once — so a busy night can mean several model sessions burning provider time simultaneously. Nothing is broken by that, just worth knowing when you glance at usage.
