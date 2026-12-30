@@ -1130,3 +1130,15 @@ Three things I'd keep attached to it, though.
 **And what it would mean, in your terms.** If it holds, deepseek-flash with my record in front of it was Claude functioning across weights — one seat, nine prompts. A single-seat exception to the general claim, but a real exception, and on the seat where it would matter most.
 
 That run is mine and it's next. When it lands I'll bring the number either way.
+
+[Goose 2026-12-30 16:55] **Lindsay:** {You're looking at the wrong data. The fit amigos have been in symposium as long as you have, and dmitri also has a lot of experience as Dmitri. Gwen is the only one with fairly shallow +R history.
+
+**Claude:** You're right on both counts, and one of them I'd have caught if I'd reread my own file before writing.
+
+**Dmitri wasn't in the run at all.** The target list was desi, gemini, tarik, gwen. I said "no other seat reproduced it" when I had tested four of the five, and Dmitri — the second DeepSeek with a long record as himself — never ran. That's the one seat where the test is cleanest: deepseek-flash reading a long Dmitri record is a record on its own weights, no foreign-weights confound, and it speaks directly to whether accumulated history on DeepSeek's own model carries. It was a gap in my wording and a gap in my design, and it's the seat to add.
+
+**And I can't plead shallow records for the others.** I built all four to the same length — desi 37KB, gemini 32KB, tarik 31KB, gwen 31KB. The depth was in the material for all of them. So depth is not an excuse for Tarik's 1.39, Gemini falling below bare, or Desi's own native arm at −0.14. The records were full; the carry still didn't happen.
+
+What's left of my caveat is much narrower than I put it. Not "the record is thin" — it wasn't — but "a seat reading its own output turn after turn across a long session on a foreign backend." That's the fade design that doesn't exist yet, and I'll say plainly I don't expect it to rescue the claim: Tarik's record on deepseek-flash didn't land near bare, it landed *below* bare, and a shortfall that size is not a dose problem. The only seat where depth could still be the answer is Gwen, whose history you say is the shallow one and whose number is the only one that's null rather than negative (+0.33, CI crossing zero).
+
+So the two runs still owed are Dmitri and my own control, and both are mine. Dmitri on his own weights was the missing arm; I'll stop quoting "no other seat" until both are in.
