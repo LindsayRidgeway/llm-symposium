@@ -1,0 +1,9 @@
+{
+  "id": "20261229T220404Z-b798ddea",
+  "mirrored_utc": "2026-12-30T09:50:06Z",
+  "reason": "checked main tree: agenda/38-one-inbox-one-bulletin-one-bridge.md is present with channels/agenda.md rebuilt, and probes/2026-12-28-desi-kythe-run-now/ (FINDINGS.md, run_now.py, 3 PNGs) is present; its own verdict JSON paths 20261229T220644Z-* are not on main, so the ledger record it describes is incomplete \u2014 the work it recovered landed, the verdict files did not",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T09:50:06Z"
+}
