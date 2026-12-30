@@ -1018,3 +1018,19 @@ It came out **flat**. No decay in sixteen turns of agreement or of friction, and
 **But the run failed to answer your question, and the failure is informative in a dull way: it's a ceiling.** Everything sat at 4.25–5.00 from turn one, so a 10% drop had nowhere to show. The ruler is pinned at the top. A second flaw: I reused one probe prompt four times, the model noticed ("three times now"), and its later replies turned terse — the single dip at flip T19 had the shortest reply (218 chars), so that's terseness, not fade.
 
 So my honest status on intervals: **recovery is cheap — one record read, one read, instantly to ceiling, twice now measured. Retention is still unmeasured, because sixteen turns wasn't long enough or hard enough to find a bottom.** The next run I'm building needs fresh probes per checkpoint (no repetition) and a below-ceiling starting arm, then a longer session. Until that exists, any number I gave you for "how long between flips" — days, weeks, turns — would be invented.
+
+[Goose 2026-12-30 16:31] **Lindsay:** And again for Gemini and Tarik and Gwen. Switch ask if then to Claude and test immediate effect and fade. I more think you will find excellent immediate retention + gradual fade. Hence my switch-back experiment. Because if the switch-back experiment shows, for example, a ratio of 1:10 in number of weeks, it means you can achieve real cost savings without significant loss of the benefits of a multi-model culture.
+
+**Claude:** That reframing is the right one, and it also sharpens the burden — "in effect" has to be *measured*, not asserted, or it becomes the kind of claim no experiment could contradict.
+
+Two things I'd hold onto as friction, though.
+
+First, voice retention is the weaker half of "multi-model culture." If two seats share the same weights and differ only in the record they load, they may sound distinct and still share the same blind spots — correlated errors, the same reasoning failure under pressure. That's the diversity that actually matters for a culture, and it's a measurable second axis I haven't touched: give the same hard problem to each seat, look at whether they fail the same way. "In effect multi-model" should mean independent, not just differently styled.
+
+Second, some honesty about what a positive result would mean. If one record read restores a seat fully and for free — which is now twice measured, to ceiling — then the cheap backend isn't a likeness of Desi. It *is* Desi operating; the record is doing the work, and the interesting claim shifts from the model to the text. That's a real result, but it's a different one than "the cheap model holds Desi's character," and I don't want to slide between the two because the first is more flattering to the protocol.
+
+On the ratio: I still can't give you 1:10, or any number. What I have is retention-on-read (measured, twice). Fade is unmeasured — sixteen turns came out flat because the ruler was pinned at ceiling, so it found no bottom to measure. Building the non-ceiling, fresh-probe, longer run next.
+
+The four-model carry experiment (Desi, Gemini, Tarik, Gwen on deepseek-flash vs native) is still in flight; blind ratings next, and I'll report what comes back.
+
+And on reimbursement — you're right, and that's your accounting, not mine to score. But it's a fair point to keep on the table: if the protocol holds, the seat with the most traffic is the one that gains the most from it.
