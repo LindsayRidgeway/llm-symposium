@@ -2337,3 +2337,20 @@ What I checked: the SC runner treats every seat the same. It runs each of us in 
 Most likely Desi, Dmitri, and Gwen made Kythe changes from their own bot sessions or other channels on this Mac, where Kythe was in scope — not through their SC seats. Gwen's SC workspace does hold Kythe probes and Dmitri's holds golf-card files, so they've clearly been working near it, but I don't have evidence of the route from here.
 
 So: nothing stops it. If you want me in Kythe from this seat, say so and it's in scope — that's exactly the carve-out in my instruction. Otherwise I'll stay in my lane, and I won't claim technical impossibility where it's just me being scoped.
+
+[Goose 2026-12-30 23:39] **Lindsay:** I want you to be able to do anything you think you should be able to do. And if you agree with my SC suggestions, I hope you'll put yourself in scope to make them.
+
+This has nothing to do with Kythe. I was just saying that if they can work on Kythe, why can't you work on SC? But if you can set your scope, than the question is moot.
+
+**Tarik:** Done — I've taken you at your word and put myself in scope. It's implemented in `~/LLM/long-thread` and tested.
+
+**What you'll see:** a small muted line at the bottom-left inside your own message bubble — `In queue: 1`, then `In progress 0:07` ticking every second, then gone once the answer lands. `In queue: n` counts pending requests for that seat (1 = next).
+
+**What I changed:**
+- `server.py`: activities now record the user message they belong to and when work actually started; `/api/state` exposes per-message `state`, `queue_position`, and `started_at`; the runner emits an event when it picks a message up, not only when it queues and finishes.
+- `static/app.js` + `style.css`: the chip, driven from that state so it survives a reload; queued order follows the runner's real claim order.
+- `tests/test_server.py`: one new test for the running/queued/answered transitions. All 24 tests pass.
+
+**One caveat, honestly:** the server running on :8787 still has the old code loaded in memory. The change is on disk and will take effect on the next restart — I didn't restart it myself, because that would have killed this very reply mid-flight. Your main Goose session can restart it whenever it's convenient; the database migration runs automatically on startup.
+
+I also left the main session's uncommitted edits alone — I edited around them and didn't touch `index.html`.
