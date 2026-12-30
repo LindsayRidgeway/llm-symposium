@@ -2455,3 +2455,17 @@ The short answer: it was my own habit, carried over from the code. Pickleball wa
 What you see offers **Tennis and Golf** and no Pickleball anywhere — no page, no card, no menu item — and the tests hold that line. So there is nothing wrong on the screen; the wrong word was mine.
 
 I've struck the phrase from my notes. I'll say Tennis. Nothing needed from you.
+
+[Goose 2026-12-30 20:35] **Lindsay:** I started this setup, then suspended it. Here's the Tennis home page after suspending. The status says suspended. But the only button says "Start". That button should not appear. Instead, there should be two buttons: "Resume" and "Abort" (or some more attractive synonym).
+
+Please make this change but do not deploy yet.
+
+**Dmitri:** Done, and **not deployed** — it's built and tested on a branch, waiting for your word.
+
+One thing first: the screenshot is the **Golf** page (#/play/golf — Whistling Straits, hole 9, Abraham Lincoln against Harriet Tubman). That is where Suspend lives; tennis has only Pause and Stop. So the change is on golf.
+
+**What was actually wrong.** The card said "suspended." while the round had never been saved: a full 18-hole round carried every hole's map polygons, which came to about 200 KB against a 120 KB allowance, so the browser store refused it in silence. Fixed — the round is now stored without those polygons and they are put back from the course on Resume. And if a save is ever refused again, the page will say the round could not be kept rather than claim "suspended." over a Start button.
+
+**The buttons.** When a round is suspended, **Start is gone** and two buttons take its place: **Resume** and **Abandon** (my choice of synonym for "Abort" — it is the word golf uses for a round that ends early). Pressing Abandon ends it for good, so resetting is still two deliberate presses: Suspend in play, then Abandon here.
+
+Say the word when you want it live.

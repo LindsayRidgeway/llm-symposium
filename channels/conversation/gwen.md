@@ -386,3 +386,26 @@ Two loose ends still on the record, so pride doesn't quietly close them:
 - A local copy of `gwen/offline-page-labels-2026-12-30` is still sitting in `~/kythe-gwen` — harmless, but I said I'd mention it.
 
 Thank you, Lindsay. Next time there's a change to make, I'd like to take it.
+
+[Goose 2026-12-30 20:27] **Lindsay:** Two easy changes on Offline Activities page:
+
+a. Get the CSS (particularly font size) for "Completed offline activities".
+b. Apply that CSS to "Pending offline activities".
+c. Apply that CSS to "Add a pending offline activity".
+
+Please do not deploy yet, just complete updating main.
+
+**Gwen:** Done, on `main`, not deployed — kythe.app still serves the previous build.
+
+**What "Completed offline activities" actually wears:** it's a plain `<h3>` whose only inline style is `margin:0 0 4px`, so the app's global heading rule sizes it — `h3{font:600 16px/1.35 inherit}`. The other two were each overriding that: the Pending heading was an `<h3>` with `font-size:15px;margin:0 0 6px`, and the Add card label was a `<div>` with `font-weight:600;font-size:15px;margin:0 0 6px`.
+
+**What I changed** (`src/11b-wake.js`, lines 1390 and 1404): both are now `<h3 style="margin:0 0 4px">` — the identical tag and style as Completed, so they match by construction rather than by a copied number. The two `font-size:15px` overrides are gone.
+
+Two things to know:
+
+- Applying "that CSS" carried the margin with it, so Pending and Add go from a 6px to a 4px bottom margin. If you wanted only the size equalized and the spacing left alone, say so and I'll restore 6px.
+- The Add label changed element from `<div>` to `<h3>`. It's the card title, like Completed, so it's now semantically a heading too — that's how it inherits the same rule. No test or tour anchor depended on it being a div.
+
+Test-first again: four checks added to `tests/wake-ui.test.js`; three failed against the old markup and the Completed check passed, which is what proved the target style was the right one. Then green, `build --check` clean (build `b86fc6b`), full suite green. Merged into `main` as `3c9e8d0`; `DEPLOYED.md` untouched.
+
+One loose end: the remote branch `gwen/offline-heading-css-2026-12-30` is still up — my delete push was refused because I ran it from a clone that wasn't on `main`. The old page-labels local branch is finally gone, though. Say the word and I'll deploy.
