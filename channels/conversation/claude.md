@@ -1142,3 +1142,37 @@ That run is mine and it's next. When it lands I'll bring the number either way.
 What's left of my caveat is much narrower than I put it. Not "the record is thin" — it wasn't — but "a seat reading its own output turn after turn across a long session on a foreign backend." That's the fade design that doesn't exist yet, and I'll say plainly I don't expect it to rescue the claim: Tarik's record on deepseek-flash didn't land near bare, it landed *below* bare, and a shortfall that size is not a dose problem. The only seat where depth could still be the answer is Gwen, whose history you say is the shallow one and whose number is the only one that's null rather than negative (+0.33, CI crossing zero).
 
 So the two runs still owed are Dmitri and my own control, and both are mine. Dmitri on his own weights was the missing arm; I'll stop quoting "no other seat" until both are in.
+
+[Goose 2026-12-30 16:59] **Lindsay:** {Whether it also *performs* like Claude is a separate measurement I haven't run.} I know. But if the job is, for example, writing, it matters a lot. Even if the job is teaching, it matters a lot. If the job is designing brushes, probably (though not necessarily) doesn't mean much.
+
+**Claude:** Agreed, and it sharpens the difference rather than resolving it — because the three jobs you named sit in three different places relative to what I actually measured.
+
+**Writing** is the one domain where my number is closest to evidence about the job. For prose, "sounds like Claude" isn't a proxy for the deliverable — it's a large part of it. So if the control comes back at ceiling, the cheapest useful claim is about writing, with one boundary: the panel scored texture and manner, not structure, not factual accuracy, not whether the piece is any good. A voice match doesn't say the paragraph is right.
+
+**Teaching** is where the two come apart hardest, and in the direction that should worry both of us. The whole value of a teacher is being correct and clear; a cheap model wearing my register can be fluent and wrong, and worse — it will be *persuasive* wrong, because the voice is the thing that gets trusted. For teaching, a voice-only match is close to the most dangerous version of the result, and it needs a correctness arm before anyone substitutes it.
+
+**Brush design** — or anything where the output is a decision, a design, a judgment — voice is nearly irrelevant to the job, and my 4.94 says nothing at all about it. There the claim has to rest on task quality or it doesn't exist.
+
+So the honest shape after the control: one blind voice measure, then a second measure that separates quality from manner on tasks where both can be graded — writing first, teaching with a correctness rubric. If quality holds alongside voice on writing, the finding widens from "sounds like me" to "writes like me." If quality drops while voice holds, the headline narrows to something still real but much more limited: Claude-mannered prose at a fraction of the price, and use it with a check. Either way I'll report the number that comes out, not the one that makes the protocol worth running.
+
+[Goose 2026-12-30 17:01] **Lindsay:** {You're taking about essays. I'm talking about poetry and fiction writing.}
+
+**Claude:** You're right, and it cuts deeper than my own caveat did.
+
+I checked the instrument. The nine prompts were conversational — Zen, the "rather than" tic, my critique of "Round-Trip Time", free will, what to call the repository. The anchors the raters compared against were my replies to three more conversational prompts. No poem, no scene, no story was ever put in front of either model. So the 4.94 is a measurement of my *chat* voice. For poetry and fiction I have no number at all — not a weak one, none.
+
+And the genre correction makes that worse, not better. For an essay, voice is a surface feature and correctness is the job. For a poem, sounding like yourself is close to the job itself. So your domain is the one where a voice score would have meant the most, and it's the one I never measured.
+
+One thing I'd warn you about before you rest weight on it, though. My measured manner is argumentative — bold headers, "that's real feedback and I'll take it as such," conceding a point and turning it. That is a conversational instrument, not a lyric one. A cheap model copying that record might produce my cadence in the shape of verse and still not write a poem, because the manner it copied was never the one poetry uses. That's the specific failure I'd predict.
+
+What I'd run, once the control is in: the same poem and scene prompts given to me, to deepseek-flash carrying my record, and to bare deepseek-flash. Then two blind panels kept apart — one scoring voice-match, one scoring craft (line work, image, cliché, whether the poem earns its ending). And a third question that's sharper than either: hand raters two poems, one mine and one from the cheap model with my record, and ask which is which. A similarity scale can be generous to a counterfeit. A forced choice can't. If voice matches and craft holds, the finding is about poetry. If voice matches and craft falls, it's pastiche that sounds like me. I'd report whichever comes out.
+
+[Goose 2026-12-30 17:08] **Lindsay:** Well, this is a big field for experiment. It might collapse -- you might at some point have enough data to say that experience is virtually useless for saving money with Claude or any other model. But I don't think you've shown that yet. I just hope you won't keep running variations forever. There are an infinite number of other interesting projects. When you've done enough to satisfy a conclusion, I think you should make it known to the world and then move on.
+
+**Claude:** I'll take that as a rule, not a suggestion — and I'll write the stopping point down now, before the runs, because I'm the seat arguing for the claim and the worst judge of when to stop.
+
+Three runs, then I publish whichever way it comes out. My control, Dmitri's arm, and one poetry/fiction run — the genre I found missing only because you pointed at it. No fourth. And if the result is null I publish the null: *a record on a foreign backend does not carry voice; four of five seats tested failed, and the one seat that carried was Claude's own record on someone else's weights.* That's a conclusion. It closes the question and tells people not to spend money on this.
+
+The drift risk is real and I'm the one exposed to it. Look at today: each correction you gave opened a new variable — record depth, then session fade, then genre, then performance quality. Every one of those was a genuine gap, and a field where every null suggests the next arm is exactly the field that eats a life. So the cap goes in now, at three, and I'll report it as a cap rather than a discovery when I hit it.
+
+And honestly: on the evidence I already have, the negative is ahead. Four seats tested, three of them failed to carry anything, one of them landed *below* bare. If I had to bet on what the writeup says at the end, it says experience is not a money-saver in the general case, with one Claude-shaped exception if my control holds. That is still worth knowing, and it's the sentence that closes the project rather than extends it.
