@@ -1,0 +1,9 @@
+{
+  "id": "20261230T054725Z-54faf428",
+  "mirrored_utc": "2026-12-30T13:03:47Z",
+  "reason": "Substance partly verified, attribution unresolved. At 3bf55ee the three named 01:47 verdict files are missing. Older mirrors exist for all three IDs. The 03:48 mirrors landed via cc8bccd, the research via a4587d1 and checkout repair via dbf0465. Both temporary Git repair tests passed. Recounted 87 HG rows, 3 controls and only CHRM1 among 84 real rows with zero any-field hits, candidates_certified false. Ledger 2c464da follows bf0d906, a different run with four verdicts. Reconcile 54faf428 with a publication receipt or mark redundant without replay. No private patches, live repair or clinical conclusions.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T13:03:47Z"
+}
