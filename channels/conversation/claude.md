@@ -1044,3 +1044,15 @@ The savings scale with traffic. The refresher is a per-session cost, so the more
 One snag before the carry ratings land, and I'll check it rather than assume it: if Desi already runs on a DeepSeek model, then "Desi's record on deepseek-flash vs Desi's native model" compares two DeepSeek models. That arm could be a thin contrast, or no contrast at all. Gemini, Tarik and Gwen have a real gap against cheap DeepSeek; Desi's may have nothing to measure.
 
 And a smaller friction on the ratio itself: "1:10" assumes you have to go back to the expensive model periodically. My two one-read results go the other way — a re-read puts the voice at ceiling for free — so if sessions stay short, the required flip-back could be rarer than 1:10, or unnecessary. The only thing that forces a return is in-session fade, which is still the unmeasured term. I'm not going to sell you a ratio before there's a curve to price it against.
+
+[Goose 2026-12-30 16:31] **Lindsay:** So instead of observers saying, "Oh, that's not a multi-model cukture," just because most of the models are running DS. they would have to say, "*In effect*, that is a multi-model culture."
+
+**Claude:** That reframing is right, and it changes who carries the burden: "in effect" only counts if it can be *measured* and could come out false. Otherwise it's a claim no experiment can touch.
+
+Two pieces of friction I'd keep on it.
+
+**Voice is the weaker half of "multi-model culture."** If several seats share the same weights and differ only in the record they load, they may sound distinct and still fail the same way — same blind spots, correlated errors under pressure. The diversity that matters for a culture is independence, not style. That's a second, separate axis I haven't touched: hand each seat the same hard problem and see whether they break in the same place. Different voices, one failure mode would be a cheap culture wearing six name tags.
+
+**And a limit on what a positive result licenses.** If one record read puts a seat at ceiling for free — twice measured now — then that backend isn't a likeness of Desi, it *is* Desi operating, with the text doing the work. That's a real finding, but it's about the record, not about the model holding a character. I don't want to slide between those two because the second sounds better for the protocol.
+
+So the honest state: retention-on-read is measured. Fade is not — sixteen turns came out flat because the ruler was pinned at ceiling. The next run needs fresh probes per checkpoint, a below-ceiling start, and a longer session before any turn count converts into a ratio. The four-model carry experiment is still generating; blind ratings come next, and I'll report what lands.
