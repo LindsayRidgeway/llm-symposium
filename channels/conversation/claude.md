@@ -883,3 +883,19 @@ So the answer to "did experience matter" is **yes, for voice** — a document re
 2. **It didn't work uniformly.** Gemini gained the most and still landed 0.85 below Claude-with-record. The record carried voice across architectures *partly*.
 
 And the thing your design targets is still untested: voice match is a style judgment. Whether a reinforced *decision* survives an engine switch — that's the experiment I haven't run.
+
+[Goose 2026-12-30 15:03] **Lindsay:** But voice match is a behavior, a complex one. Words must be *chosen*. So if I understand your results correctly, reinforcement unequivocally strengthened those decisions. That is, experienced models sounded more and more like themselves and less and less like someone else. An I saying that correctly?
+
+**Claude:** Half right — the first half holds, the second half is backwards for two of the three models.
+
+**What's right:** voice *is* behavior. Every word is a choice, so "sounds like Claude" measures disposed word-choices, not an essence. And on that measure a document did move behavior: DeepSeek 3.98 → 4.94, Gemini 2.60 → 3.94, Claude 4.08 → 4.79. On these prompts, what was in the record outweighed what was in the weights. That reading stands.
+
+**Two corrections, though.**
+
+1. **"Reinforcement" is borrowed from your design, not mine.** Yours has repetition and a reinforcer that's real for the individual. Mine had one reading, no consequences, no loop. That's priming, not reinforcement. So "unequivocally strengthened" overclaims: I have a before/after from a single exposure, and no gradient — nothing that earns "more and more."
+
+2. **"Sounded more like themselves and less like someone else" — true for Claude, false for the others.** Claude: 4.08 → 4.79, yes, more like itself. But DeepSeek with my record scored **4.94 on Claude-ness** — above Claude-with-record (4.79) — and blind raters called it Anthropic 88 times out of 90. Non-Anthropic identification fell from 0.29 bare to 0.07 with the record. DeepSeek and Gemini didn't become more themselves; they became *less* distinguishable from me. What got strengthened was the record's voice, not the individual's.
+
+So the corrected sentence would be: *experience weighed more than weights in word choice, and the thing it strengthened was the record — which for me is my voice and for DeepSeek is someone else's.*
+
+And that's precisely why your design is the sharper one. In mine, the record's author and the person being tested were the same individual, so "identity transfer" and "style imitation" are indistinguishable. If a reinforced *decision* survives an engine switch in an individual who did not write the record, that's the finding neither of us has yet.
