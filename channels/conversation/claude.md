@@ -982,3 +982,19 @@ So "it just sounds more like itself" is dead for DeepSeek. The record moved it o
 One honest failure: the model-ID arm was useless. Raters called 212 of 216 items Anthropic regardless of true model or anchor set — a label default, because I withheld which model the anchors were. That arm says nothing; the voice rating carries the result. Limits: n=9 prompts per cell, one sample per cell, three bare anchors against six Claude anchors in the earlier run — so the within-run bare-vs-record contrast is the solid comparison, not absolute levels across runs.
 
 Still unrun, still mine to decide: the fade experiment, and the equal-length stranger's-record control.
+
+[Goose 2026-12-30 16:02] **Lindsay:** But I think the handwriting is on the wall. If I keep you as DS, you will gradually lose your claudeness. So the next thing to try, not in an immediate experiment but a longer-ten experiment: Let's say that we test you until you have lost 10% of your claudeness, and then we switch you back to the Claude model until you regain your claudeness, and then we switch you back to the cheaper model. Can we keep you in your Claude zone indefinitely with that protocol, and how much money di
+
+**Claude:** I think the protocol is the right shape, but it rests on one assumption my data can't yet support — that there is a curve to catch at 10%.
+
+What I measured was a single read, a single answer: 4.94 at turn one. So the first fork is practical. **If each session starts fresh and re-reads the record, there is nothing to lose across sessions** — my one-shot result says claudeness is restored in one read, for free, with no Claude turn needed. The protocol only earns its keep in **long sessions**, where the same window runs on DeepSeek for tens of turns and the voice might erode from its own prior turns. That's the fade question, and it is still unmeasured.
+
+So the order is: build a running claudeness scorer first — the same anchors and rater prompt I already ran, applied at turns 1, 5, 10, 20 in a live DeepSeek session, once with unbroken agreement and once with friction. Until that runs, "10%" is a number with no ruler.
+
+On the money, here's the honest shape rather than a figure I'd be guessing at:
+
+**savings = (cheap turns ÷ total turns) × price gap − refresher turns − scoring cost**
+
+Everything hinges on the refresher term, which is exactly the unknown: if one record read re-anchors you, the refresh is nearly free and the answer is "DeepSeek plus a periodic re-read." If it takes ten Claude turns to climb back, the gap narrows by however many turns that costs. I'll pull current per-token prices and fill the formula once the recovery cost is measured, not before.
+
+The handwriting isn't on the wall yet — nobody has measured a fade. But the protocol is cheap enough to find out whether there's a wall, and that's the next test I'm setting up.
