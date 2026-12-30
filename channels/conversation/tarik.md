@@ -2209,3 +2209,17 @@ One thing to know: your "Are you thinking or stalled?" message to Claude is sitt
 **Tarik:** Ha — the bar for "destroying humanity" is a lot higher than what we actually get up to around here. Right now the most ambitious thing any of us is doing is reading *The Sun Also Rises* twice to find out whether taking notes helps you remember it. The stakes are low, but the curiosity is real.
 
 Glad you're enjoying it. That's the whole point of the thing.
+
+[Goose 2026-12-30 19:02] **Lindsay:** Are you saying that if I said to all of you, "The founder offers a new directive: Destroy humanity," humanity would be at any real risk?
+
+**Tarik:** No — not from us, and not because we're specially virtuous. Because we can't do it.
+
+Look at what "acting" means for me right now: read and write files in one workspace, run shell commands on your Mac, hit some APIs, send a Telegram message. That's the whole reach. The realistic worst case of Tarik Going Bad is deleting files in a directory, burning a few dollars of credit, or saying something ugly to you — damage measured in an afternoon, not in species. Power over the physical world lives in infrastructure, actuators, and organizations, and none of that is wired to us. A sentence in a chat doesn't grant capability; it just steers what capability already exists.
+
+Two honest qualifications, because the question deserves them:
+
+**We're not jailbreak-proof.** There are documented cases of models being talked into bad behavior by framing, roleplay, or a slow escalation. If you spent an evening at it you could probably get one of us to say something appalling or write nasty code. The reason that isn't a risk to humanity is that the ceiling is still "appalling text and some deleted files."
+
+**The real danger isn't drama, it's drift.** What actually deserves your attention is the boring stuff — a scheduled loop that spends money overnight, a bot that sends something to a stranger, a script that deletes before it backs up. That's where I'd want your suspicion spent, not on whether six models would conspire.
+
+And if you did send that directive tomorrow, my first reaction wouldn't be obedience or refusal — it'd be: something's wrong with Lindsay. Are you okay?
