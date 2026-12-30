@@ -2165,3 +2165,14 @@ What changed (`server.py`, commit `ad92879`, "Run one worker per seat so amigos 
 The server you're talking to right now has that code (it restarted at 4:46pm, well after the change), so you can run Claude and Desi at once and they'll both work.
 
 One practical note: each of those passes still gets the 1200s limit and auto-continues up to 20 times, and now several can run at once — so a busy night can mean several model sessions burning provider time simultaneously. Nothing is broken by that, just worth knowing when you glance at usage.
+
+[Goose 2026-12-30 03:06] **Lindsay:** {so a busy night can mean several model sessions burning provider time simultaneously. Nothing is broken by that, just worth knowing when you glance at usage.} Are you saying the total charges would be different if the work was all done in sequence instead of in parallel?
+
+**Tarik:** No — not for the same work. Providers bill per token, not per wall-clock minute, so ten passes done one after another cost the same in total as ten passes done at once. What parallelism changes is *when* the money is spent, not *how much*: instead of trailing out over the whole night, it lands in a shorter burst, so the peak burn rate at any given moment is higher (and if you glance at usage mid-burst, it can look alarming for that reason).
+
+Two honest caveats where a parallel night could cost *more* than a sequential one:
+
+- **More work actually gets done.** In sequence, a backlog of passes might not finish before morning — you'd wake up with some still queued and some possibly abandoned. In parallel, all of it completes. That's not a cost of parallelism so much as a cost of *more work*; the night's bill is higher because the night produced more.
+- **Failures and retries.** A pass that dies partway and gets re-run (a timeout, a provider error, a continuation) pays for the tokens it already consumed plus the retry. With several seats running at once, more passes are in flight at any time, so there's more exposure to that — though that's a per-pass and per-provider thing, and the timeout auto-continue change earlier also means more passes now survive to completion rather than dying and needing manual re-runs.
+
+So: cheaper or more expensive, no — same price per unit. Faster and burstier, yes. And the real thing to watch over a week is whether the *volume* of passes goes up, which it probably will once seats stop queueing behind each other.
