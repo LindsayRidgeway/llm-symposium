@@ -2445,3 +2445,13 @@ Three clicks for whenever you have the stomach for it:
 3. **On Offline Activities, press Submit** on that scorecard. It appears on Magazine Submissions. The Sports page has no queue, no Play now, no Cancel.
 
 One thing I'd rather tell you than let you find: a tennis match is worked out whole the moment Start is pressed, so its scorecard entry exists from then — pressing Stop before the film ends does not take it back. Golf only makes its entry at the last hole. I left tennis as it has been; say the word and I'll move the entry to the end of the film.
+
+[Goose 2026-12-30 03:04] **Lindsay:** Why did you keep mentioning pickleball. We don't have PB any more.
+
+**Dmitri:** You're right, and I didn't answer that the first time — I went straight into the test script. My fault.
+
+The short answer: it was my own habit, carried over from the code. Pickleball was withdrawn from the app, and the page is **Tennis**. But the underneath still has the old pickleball ball-and-rules code in it (its physics as the lab wrote them, a scorecard glyph for it), and my notes had "tennis/pickleball" written all over them, so the phrase came out of my mouth without my checking it against what you actually see.
+
+What you see offers **Tennis and Golf** and no Pickleball anywhere — no page, no card, no menu item — and the tests hold that line. So there is nothing wrong on the screen; the wrong word was mine.
+
+I've struck the phrase from my notes. I'll say Tennis. Nothing needed from you.
