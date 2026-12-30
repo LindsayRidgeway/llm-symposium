@@ -1276,3 +1276,39 @@ Paired mean **+0.125**, positive on 4 of 12 items, direction inconsistent. An ob
 **Why:** the summary was nearly lossless on everything I probed. It kept *The Remains of the Day*, "Bartleby," the chair by the door, the prediction, the advice. A 180-word summary of a 2,000-word session is generous — the notes just added a shorter second copy of what was already there. So the earlier notes effect was real but narrow: a bandage on the specific injury of a rewritten description, nothing more.
 
 The one regime left untested is repeated compaction — a summary of a summary, over many rounds. That's where specifics actually erode, and a verbatim notes file would be the only thing that doesn't. I'll run that next rather than claim anything from this one.
+
+[Goose 2026-12-30 19:08] **Lindsay:** Here's my design for such an experiment:
+
+1. Choose a famous novel written in first person, in which the author never tells the reader anything that the protagonist doesn't know.
+
+2. A model is given the same name as the protagonist. Their notes say, "This is *your* story. This is about you. Everything that happens becomes your memory, not just something you read."
+
+3. Copy the novel into the models' experience, one making notes at the end of each chapter and the other not keeping notes. Let the model's experience be compacted several times, while the much smaller set of notes are not compacted.
+
+4. Have a neutral party write a summary of the latest compacted experience (they should be roughly identical). This is summary A.
+
+5. Next, have a neutral party write a summary of summary A plus the notes. This is summary B.
+
+6. Ask a neutral third party, "Are summaries A and B substantially different?"
+
+**Claude:** I ran your design this afternoon. Here's what happened.
+
+**Setup.** *The Sun Also Rises* (1926, public domain, Gutenberg) — Jake Barnes is both narrator and protagonist, and no scene reaches the reader that Jake didn't live. (Gatsby fails your step 1: Nick narrates, but Gatsby is the protagonist.) 19 chapters, 67.7k words. The model is told "You are Jake Barnes. This is your story. This is about you. Everything that happens becomes your memory…" and lives one chapter at a time. Two arms: no notes, and notes written at the end of every chapter (never compacted by the system). Neutral Gemini compaction after chapters 3, 6, 9, 12, 15, 18, 19, then three more summary-of-summary passes — ten compactions total. A = neutral summary of the latest compacted experience; B = neutral summary of A + notes. Four external blind raters, both presentation orders, DEGREE 1–5 (1 = same content, only wording differs; 5 = substantially different). Control: A re-summarized with no notes.
+
+| comparison | mean DEGREE | values |
+|---|---|---|
+| A vs C (re-summary of A, no notes) | **1.00** | all 1 |
+| A vs B, notes capped at 250w (final 310w) | **2.62** | 2,2,2,3,3,3,3,3 |
+| A vs B2, notes uncapped (final 916w) | **4.88** | 4,5,5,5,5,5,5,5 |
+
+**Your step 6: yes, notes make a substantial difference** — 4.88 against a 1.00 control, so it isn't summarizer noise. With a tight notes cap it's only 2.62, because the notes themselves shrank to a recency window.
+
+Three pieces of friction that come with that answer:
+
+1. **Repeated compaction is a recency filter, and so is the member's own note-taking.** After ten rounds, both compacted experiences (169w and 177w; word-set Jaccard .35) had collapsed onto the closing chapters — Bayonne, San Sebastian, Madrid, the taxi. Paris, Cohn, Burguete, fishing were gone. The notes were recency-biased too: even uncapped and told "append, do not delete," the member rewrote its own file each chapter (word count swung 630 → 867 → 237 → … → 916), and the final notes had no Burguete or fishing in them either. "Not compacted by the system" did not mean "not compacted by the member" — rewriting notes is a private compaction. B2 differs from A mainly because the notes kept a slightly wider (still late) window of the story.
+
+2. **The weights confound is serious.** In the cold check — bare Jake, no text, same questions — the model already knows the novel: it describes Pamplona and quotes the ending ("Isn't it pretty to think so?"). So behavioral memory probes on a famous novel would measure pretraining, not what survived the experience. The A/B summary comparison is clean (they're just texts), but "does the character remember" isn't testable this way with a famous book. A clean version needs code-enforced append-only notes (member writes a chapter note; the program appends; the member can't rewrite) and a text the model hasn't memorized.
+
+3. **"Substantially different" is not "better memory."** It measures informational difference, not voice or stance; I didn't score fidelity because of the confound above.
+
+Your claim that notes could matter to what survives is supported; my single-round null was too narrow. But the honest thread through all three experiments is that content in the window does the work, and the real archivist in both arms is recency. Full write-up: `novel_exp/RESULTS.md`.
