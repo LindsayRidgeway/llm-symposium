@@ -1,0 +1,3704 @@
+{
+ "disease": "thoracic outlet syndrome",
+ "disease_resolved": "thoracic outlet syndrome",
+ "efo_id": "MONDO_0005979",
+ "disease_papers_any_field": 5596,
+ "disease_papers_strict": 2520,
+ "registered_trials_for_disease": 42,
+ "disease_forms_searched": [
+  "thoracic outlet syndrome"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 78,
+ "n_controls": 3,
+ "n_scored": 78,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "ACVR2B",
+  "SORT1",
+  "HOXC6",
+  "PAX9",
+  "ADRA1A",
+  "P2RX3"
+ ],
+ "incidental_any_field_only": [
+  "PLAU",
+  "PLAUR",
+  "FBXO32",
+  "TGFB1",
+  "TGFB2",
+  "ACTA2",
+  "TIMP1",
+  "COL5A1",
+  "TNXB",
+  "NGFR",
+  "NTRK1",
+  "GDNF",
+  "ARTN",
+  "SCN9A",
+  "SCN11A",
+  "HOXC8",
+  "SHH",
+  "PAX1",
+  "SLC6A4",
+  "OPRM1",
+  "GCH1",
+  "ADRB2",
+  "DBH",
+  "PIEZO2",
+  "P2RX7",
+  "NQO1"
+ ],
+ "no_title_abstract_join": [
+  "SERPINE1",
+  "THBD",
+  "PLAU",
+  "PLAUR",
+  "NOS3",
+  "EDN1",
+  "ACE",
+  "AGT",
+  "VEGFA",
+  "IGF1",
+  "MSTN",
+  "FBXO32",
+  "ACVR2B",
+  "TGFB1",
+  "TGFB2",
+  "CCN2",
+  "COL1A1",
+  "COL3A1",
+  "ACTA2",
+  "MMP2",
+  "MMP9",
+  "TIMP1",
+  "COL5A1",
+  "COL1A2",
+  "FBN1",
+  "TNXB",
+  "NGF",
+  "NGFR",
+  "NTRK1",
+  "BDNF",
+  "GDNF",
+  "ARTN",
+  "SORT1",
+  "SCN9A",
+  "SCN11A",
+  "TRPV1",
+  "CALCA",
+  "SOX10",
+  "S100B",
+  "IL1B",
+  "IL6",
+  "IL10",
+  "CCL2",
+  "CXCL8",
+  "NLRP3",
+  "TLR4",
+  "PTGS2",
+  "HOXC6",
+  "HOXC8",
+  "RARA",
+  "SHH",
+  "PAX1",
+  "PAX9",
+  "COMT",
+  "SLC6A4",
+  "OPRM1",
+  "GCH1",
+  "TAC1",
+  "NPY",
+  "ADRA1A",
+  "ADRB2",
+  "DBH",
+  "PIEZO1",
+  "PIEZO2",
+  "P2RX3",
+  "P2RX7",
+  "HIF1A",
+  "HMOX1",
+  "NQO1"
+ ],
+ "no_strict_join_but_discussed": [
+  "SERPINE1",
+  "THBD",
+  "NOS3",
+  "EDN1",
+  "ACE",
+  "AGT",
+  "VEGFA",
+  "IGF1",
+  "MSTN",
+  "CCN2",
+  "COL1A1",
+  "COL3A1",
+  "MMP2",
+  "MMP9",
+  "COL1A2",
+  "FBN1",
+  "NGF",
+  "BDNF",
+  "TRPV1",
+  "CALCA",
+  "SOX10",
+  "S100B",
+  "IL1B",
+  "IL6",
+  "IL10",
+  "CCL2",
+  "CXCL8",
+  "NLRP3",
+  "TLR4",
+  "PTGS2",
+  "RARA",
+  "COMT",
+  "TAC1",
+  "NPY",
+  "PIEZO1",
+  "HIF1A",
+  "HMOX1"
+ ],
+ "joined_in_title_or_abstract": [
+  "F2",
+  "F5",
+  "FGB",
+  "VWF",
+  "PLAT",
+  "SERPINC1",
+  "PMP22",
+  "TNF"
+ ],
+ "ambiguous_unverified_joins": [
+  "TH"
+ ],
+ "false_gaps_repaired_by_names": [
+  "F2",
+  "F5",
+  "FGB",
+  "VWF",
+  "PLAT",
+  "SERPINC1",
+  "TNF"
+ ],
+ "ambiguous_joins_to_read": [
+  "F2",
+  "F5",
+  "FGB",
+  "VWF",
+  "TNF",
+  "TH"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "thoracic outlet syndrome",
+   "any_field": 5596,
+   "strict": 2520
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "ACVR2B",
+  "SORT1",
+  "HOXC6",
+  "PAX9",
+  "ADRA1A",
+  "P2RX3"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 6 of 78 scorable real targets (8%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 78-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 348.2,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "F2",
+   "is_control": false,
+   "any_field": 96,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 40,
+   "matched_name": "thrombin",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "thrombin",
+    "disease_form": "thoracic outlet syndrome",
+    "strict": 1,
+    "any_field": 96,
+    "query": "(TITLE:\"thrombin\" OR ABSTRACT:\"thrombin\") AND (TITLE:\"thoracic outlet syndrome\" OR ABSTRACT:\"thoracic outlet syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "37605660",
+      "title": "Platelet Releasate Injection as a Novel Treatment for Ulnar Neuritis at the Elbow: A Case Report.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "F2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "prothrombin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 160,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 96,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37605660",
+     "title": "Platelet Releasate Injection as a Novel Treatment for Ulnar Neuritis at the Elbow: A Case Report.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "F5",
+   "is_control": false,
+   "any_field": 136,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "factor V",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "factor V",
+    "disease_form": "thoracic outlet syndrome",
+    "strict": 3,
+    "any_field": 136,
+    "query": "(TITLE:\"factor V\" OR ABSTRACT:\"factor V\") AND (TITLE:\"thoracic outlet syndrome\" OR ABSTRACT:\"thoracic outlet syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "43157795",
+      "title": "Familial occurrence of Paget-Schroetter syndrome in biological brothers: a case report.",
+      "year": "2026"
+     },
+     {
+      "pmid": "37666570",
+      "title": "Exercise-induced deep vein thrombosis in the subclavian vein in an elite female athlete.",
+      "year": "2023"
+     },
+     {
+      "pmid": "19244272",
+      "title": "Paget-Schroetter syndrome forerunning the diagnoses of thoracic outlet syndrome and thrombophilia.",
+      "year": "2010"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "F5",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "factor V",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 3,
+     "any_field": 136,
+     "failed_scopes": []
+    },
+    {
+     "name": "factor V Leiden",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 3,
+     "any_field": 124,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43157795",
+     "title": "Familial occurrence of Paget-Schroetter syndrome in biological brothers: a case report.",
+     "year": "2026"
+    },
+    {
+     "pmid": "37666570",
+     "title": "Exercise-induced deep vein thrombosis in the subclavian vein in an elite female athlete.",
+     "year": "2023"
+    },
+    {
+     "pmid": "19244272",
+     "title": "Paget-Schroetter syndrome forerunning the diagnoses of thoracic outlet syndrome and thrombophilia.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "FGB",
+   "is_control": false,
+   "any_field": 118,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "fibrinogen",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "fibrinogen",
+    "disease_form": "thoracic outlet syndrome",
+    "strict": 2,
+    "any_field": 118,
+    "query": "(TITLE:\"fibrinogen\" OR ABSTRACT:\"fibrinogen\") AND (TITLE:\"thoracic outlet syndrome\" OR ABSTRACT:\"thoracic outlet syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "22422335",
+      "title": "Hemostatic properties of the lymph: relationships with occlusion and thrombosis.",
+      "year": "2012"
+     },
+     {
+      "pmid": "14503678",
+      "title": "Axillary vein thrombosis and congenital dysfibrinogenemia in a commercial pilot: a case report.",
+      "year": "2003"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FGB",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrinogen beta chain",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrinogen",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 2,
+     "any_field": 118,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22422335",
+     "title": "Hemostatic properties of the lymph: relationships with occlusion and thrombosis.",
+     "year": "2012"
+    },
+    {
+     "pmid": "14503678",
+     "title": "Axillary vein thrombosis and congenital dysfibrinogenemia in a commercial pilot: a case report.",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "VWF",
+   "is_control": false,
+   "any_field": 35,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "von Willebrand factor",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "von Willebrand factor",
+    "disease_form": "thoracic outlet syndrome",
+    "strict": 1,
+    "any_field": 35,
+    "query": "(TITLE:\"von Willebrand factor\" OR ABSTRACT:\"von Willebrand factor\") AND (TITLE:\"thoracic outlet syndrome\" OR ABSTRACT:\"thoracic outlet syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "22422335",
+      "title": "Hemostatic properties of the lymph: relationships with occlusion and thrombosis.",
+      "year": "2012"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VWF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "von Willebrand factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22422335",
+     "title": "Hemostatic properties of the lymph: relationships with occlusion and thrombosis.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "SERPINE1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "PAI-1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SERPINE1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "plasminogen activator inhibitor-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "PAI-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "PLAT",
+   "is_control": false,
+   "any_field": 98,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 46,
+   "matched_name": "tissue plasminogen activator",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLAT",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "tissue plasminogen activator",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 3,
+     "any_field": 98,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35740812",
+     "title": "Pediatric Stroke due to Thoracic Outlet Syndrome Treated with Thrombolysis and Thrombectomy: A Case Report.",
+     "year": "2022"
+    },
+    {
+     "pmid": "24709438",
+     "title": "Bilateral first rib resection and scalenectomy is effective for treatment of thoracic outlet syndrome.",
+     "year": "2014"
+    },
+    {
+     "pmid": "19375608",
+     "title": "Multiple treatment algorithms for successful outcomes in venous thoracic outlet syndrome.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation / thrombosis",
+   "symbol": "THBD",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "thrombomodulin",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "THBD",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombomodulin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrinolysis",
+   "symbol": "PLAU",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PLAU",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLAU",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "urokinase plasminogen activator",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "fibrinolysis",
+   "symbol": "PLAUR",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "PLAUR",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLAUR",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "urokinase receptor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "fibrinolysis",
+   "symbol": "SERPINC1",
+   "is_control": false,
+   "any_field": 119,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "antithrombin",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SERPINC1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "antithrombin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 119,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "22422335",
+     "title": "Hemostatic properties of the lymph: relationships with occlusion and thrombosis.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular / endothelial",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "endothelial nitric oxide synthase",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "eNOS",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / endothelial",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "endothelin-1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (24 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / endothelial",
+   "symbol": "ACE",
+   "is_control": false,
+   "any_field": 83,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 83,
+   "matched_name": "ACE",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 83,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin-converting enzyme",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 75,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (83 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / endothelial",
+   "symbol": "AGT",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "AGT",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGT",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / endothelial",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "vascular endothelial growth factor",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "muscle hypertrophy",
+   "symbol": "IGF1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "insulin-like growth factor 1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IGF1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin-like growth factor 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "muscle hypertrophy",
+   "symbol": "MSTN",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "myostatin",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MSTN",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myostatin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "muscle hypertrophy",
+   "symbol": "FBXO32",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "FBXO32",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBXO32",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "atrogin-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "muscle hypertrophy",
+   "symbol": "ACVR2B",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "ACVR2B",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "ACVR2B",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "activin receptor type-2B",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "TGFB1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "TGFB2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "TGFB2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta-2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "CCN2",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CTGF",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCN2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "connective tissue growth factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CTGF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.034740506340361965,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03455571641301962,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "ACTA2",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "alpha-smooth muscle actin",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACTA2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-smooth muscle actin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "MMP2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "MMP9",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metalloproteinase-9",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "fibrosis / scarring",
+   "symbol": "TIMP1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "TIMP1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TIMP1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "tissue inhibitor of metalloproteinases 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "COL5A1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "COL5A1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "COL1A2",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "COL1A2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "FBN1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "FBN1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.04065747981386404,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "TNXB",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "TNXB",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNXB",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin-X",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "NGFR",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "p75NTR",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGFR",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor receptor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "p75NTR",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "TrkA",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tropomyosin receptor kinase A",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "BDNF",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "GDNF",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "GDNF",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GDNF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial cell line-derived neurotrophic factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "ARTN",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "ARTN",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ARTN",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "artemin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "SORT1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "SORT1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "SORT1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sortilin",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium channel NaV1.7",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "SCN11A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "SCN11A",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN11A",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium channel NaV1.9",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "CGRP",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (39 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "PMP22",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 9,
+   "matched_name": "PMP22",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PMP22",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "peripheral myelin protein 22",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34565753",
+     "title": "[An 18-year-old man of hereditary neuropathy with liability to pressure palsies presenting with bilateral brachial plexopathy during military training].",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "SOX10",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "SOX10",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOX10",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SRY-box transcription factor 10",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nerve / brachial plexus",
+   "symbol": "S100B",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "S100B",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100B",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium-binding protein B",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 66,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 85,
+   "matched_name": "tumor necrosis factor",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "thoracic outlet syndrome",
+    "strict": 1,
+    "any_field": 66,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"thoracic outlet syndrome\" OR ABSTRACT:\"thoracic outlet syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "32214305",
+      "title": "Neurogenic Thoracic Outlet Syndrome and other Forms of Cervical Brachial Syndrome Treated with Plasma Concentrate Enriched for Alpha 2 Macroglobulin.",
+      "year": "2020"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 66,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32214305",
+     "title": "Neurogenic Thoracic Outlet Syndrome and other Forms of Cervical Brachial Syndrome Treated with Plasma Concentrate Enriched for Alpha 2 Macroglobulin.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "IL1B",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-1 beta",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "IL6",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-6",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "IL10",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-10",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "CCL2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "monocyte chemoattractant protein-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "interleukin-8",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin-8",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "TLR4",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "Toll-like receptor 4",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation",
+   "symbol": "PTGS2",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "COX-2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGS2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "cyclooxygenase-2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "COX-2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "HOXC6",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "HOXC6",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "HOXC6",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "homeobox C6",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "HOXC8",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HOXC8",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HOXC8",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "homeobox C8",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.046995774321706686,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "RARA",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "RARA",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RARA",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinoic acid receptor alpha",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "SHH",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "SHH",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SHH",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "sonic hedgehog",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "PAX1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "PAX1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PAX1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "paired box 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.04094205630197127,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "development / cervical rib",
+   "symbol": "PAX9",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "PAX9",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "PAX9",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "paired box 9",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "COMT",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "COMT",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COMT",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "SLC6A4",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "SLC6A4",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A4",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "OPRM1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "OPRM1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OPRM1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "mu-opioid receptor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "GCH1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "GCH1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GCH1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "GTP cyclohydrolase 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "substance P",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (36 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "pain signalling",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "neuropeptide Y",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autonomic / sympathetic",
+   "symbol": "ADRA1A",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "ADRA1A",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "ADRA1A",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha-1A adrenergic receptor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "autonomic / sympathetic",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / sympathetic",
+   "symbol": "DBH",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "DBH",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DBH",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine beta-hydroxylase",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / sympathetic",
+   "symbol": "TH",
+   "is_control": false,
+   "any_field": 116,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 116,
+   "matched_name": "TH",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TH",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 1,
+     "any_field": 116,
+     "failed_scopes": []
+    },
+    {
+     "name": "tyrosine hydroxylase",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR529483",
+     "title": "Evaluation of the socioprofessional consequences of thoracic outlet syndrome",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "mechanotransduction",
+   "symbol": "PIEZO1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "PIEZO1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mechanotransduction",
+   "symbol": "PIEZO2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "PIEZO2",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PIEZO2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "piezo type mechanosensitive ion channel component 2",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mechanotransduction",
+   "symbol": "P2RX3",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "P2RX3",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "P2RX3",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X3",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "mechanotransduction",
+   "symbol": "P2RX7",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "P2RX7",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX7",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X7",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "ischaemia / oxidative stress",
+   "symbol": "HIF1A",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "HIF1A",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HIF1A",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia-inducible factor 1-alpha",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ischaemia / oxidative stress",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "heme oxygenase-1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase-1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ischaemia / oxidative stress",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "NQO1",
+   "matched_disease_form": "thoracic outlet syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "thoracic outlet syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  }
+ ]
+}

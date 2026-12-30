@@ -1,0 +1,3558 @@
+{
+ "disease": "small fiber neuropathy",
+ "disease_resolved": "sodium channelopathy-related small fiber neuropathy",
+ "efo_id": "EFO_0700072",
+ "disease_papers_any_field": 5473,
+ "disease_papers_strict": 1263,
+ "registered_trials_for_disease": 65,
+ "disease_forms_searched": [
+  "small fiber neuropathy",
+  "small fibre neuropathy"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 49,
+ "n_controls": 3,
+ "n_scored": 49,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "PLEXINB2",
+  "TCN2",
+  "PDXK",
+  "SPTLC3"
+ ],
+ "no_title_abstract_join": [
+  "KCNQ2",
+  "CACNA1B",
+  "BDNF",
+  "PLEXINB2",
+  "IL6R",
+  "FCGRT",
+  "INSR",
+  "GLP1R",
+  "TCN2",
+  "MTHFR",
+  "SLC19A3",
+  "PDXK",
+  "SPTLC3",
+  "DNMT1",
+  "SETX",
+  "RETREG1",
+  "RAB7A",
+  "KIT",
+  "TPSAB1",
+  "IL31",
+  "IL31RA",
+  "SLC6A4"
+ ],
+ "no_strict_join_but_discussed": [
+  "KCNQ2",
+  "CACNA1B",
+  "BDNF",
+  "IL6R",
+  "FCGRT",
+  "INSR",
+  "GLP1R",
+  "MTHFR",
+  "SLC19A3",
+  "DNMT1",
+  "SETX",
+  "RETREG1",
+  "RAB7A",
+  "KIT",
+  "TPSAB1",
+  "IL31",
+  "IL31RA",
+  "SLC6A4"
+ ],
+ "joined_in_title_or_abstract": [
+  "SCN9A",
+  "SCN10A",
+  "SCN11A",
+  "TRPV1",
+  "TRPA1",
+  "TRPM8",
+  "NGF",
+  "NTRK1",
+  "GDNF",
+  "ARTN",
+  "FGFR3",
+  "MS4A1",
+  "TNF",
+  "IL6",
+  "INS",
+  "ATP7A",
+  "ALDH2",
+  "SPTLC1",
+  "SPTLC2",
+  "TTR",
+  "GLA",
+  "POLG",
+  "MPZ",
+  "PMP22",
+  "UCHL1",
+  "TAC1",
+  "CALCA"
+ ],
+ "ambiguous_unverified_joins": [],
+ "false_gaps_repaired_by_names": [
+  "ARTN",
+  "MS4A1",
+  "IL6",
+  "INS",
+  "UCHL1",
+  "TAC1",
+  "CALCA"
+ ],
+ "ambiguous_joins_to_read": [
+  "NGF",
+  "TNF",
+  "IL6",
+  "INS",
+  "TTR",
+  "GLA",
+  "MPZ"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "small fiber neuropathy",
+   "any_field": 5473,
+   "strict": 1263
+  },
+  {
+   "disease_form": "small fibre neuropathy",
+   "any_field": 1113,
+   "strict": 288
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 219.5,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 354,
+   "strict": 27,
+   "symbol_only_strict": 27,
+   "symbol_only_any_field": 354,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 27,
+     "any_field": 354,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 19,
+     "any_field": 88,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "small fiber neuropathy",
+     "strict": 24,
+     "any_field": 442,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.7",
+     "disease_form": "small fibre neuropathy",
+     "strict": 14,
+     "any_field": 93,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41216932",
+     "title": "Diffusion Tensor Imaging Reveals Altered Centrality of Pain-Related Regions in SCN9A-Associated Small Fiber Neuropathy.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42344103",
+     "title": "Co-Occurrence of &lt;i&gt;SCN9A&lt;/i&gt; and &lt;i&gt;PRRT2&lt;/i&gt; Variants in a Patient With Paroxysmal Extreme Pain Disorder, Contradictory Analgesia, and Intractable Paroxysmal Non-Kinesigenic Dyskinesia.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39433284",
+     "title": "The Evolving Landscape of Small Fiber Neuropathy.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.557333461610376,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "SCN10A",
+   "is_control": false,
+   "any_field": 318,
+   "strict": 14,
+   "symbol_only_strict": 13,
+   "symbol_only_any_field": 177,
+   "matched_name": "Nav1.8",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN10A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 13,
+     "any_field": 177,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN10A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 6,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.8",
+     "disease_form": "small fiber neuropathy",
+     "strict": 14,
+     "any_field": 318,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.8",
+     "disease_form": "small fibre neuropathy",
+     "strict": 5,
+     "any_field": 58,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40772640",
+     "title": "Small fiber neuropathy: expanding diagnosis with unsettled etiology.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40206072",
+     "title": "Sodium channels as a new target for pain treatment.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33775738",
+     "title": "Pain behavior in SCN9A (Nav1.7) and SCN10A (Nav1.8) mutant rodent models.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.6344980099724514,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "SCN11A",
+   "is_control": false,
+   "any_field": 148,
+   "strict": 9,
+   "symbol_only_strict": 9,
+   "symbol_only_any_field": 148,
+   "matched_name": "SCN11A",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN11A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 9,
+     "any_field": 148,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN11A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 6,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "small fiber neuropathy",
+     "strict": 8,
+     "any_field": 216,
+     "failed_scopes": []
+    },
+    {
+     "name": "Nav1.9",
+     "disease_form": "small fibre neuropathy",
+     "strict": 2,
+     "any_field": 43,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39433284",
+     "title": "The Evolving Landscape of Small Fiber Neuropathy.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41134538",
+     "title": "Altered NaV1.9 channel activity in two Tyr66Ser variant carriers with small fiber dysfunction.",
+     "year": "2025"
+    },
+    {
+     "pmid": "36448457",
+     "title": "Expanding the genetic causes of small-fiber neuropathy: SCN genes and beyond.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.3709837448271499,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 400,
+   "strict": 16,
+   "symbol_only_strict": 16,
+   "symbol_only_any_field": 400,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 16,
+     "any_field": 400,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 3,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 2,
+     "any_field": 124,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential vanilloid 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39518993",
+     "title": "Small Fiber Neuropathy in Burning Mouth Syndrome: A Systematic Review.",
+     "year": "2024"
+    },
+    {
+     "pmid": "PPR1219598",
+     "title": "OBESITY-INDUCED ENDOTHELIAL FENESTRATION AND CAPILLARY LEAKAGE CONTRIBUTE TO INCREASED PAIN SENSATION",
+     "year": "2026"
+    },
+    {
+     "pmid": "38052846",
+     "title": "Bortezomib-induced neuropathy is in part mediated by the sensitization of TRPV1 channels.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "TRPA1",
+   "is_control": false,
+   "any_field": 208,
+   "strict": 6,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 208,
+   "matched_name": "TRPA1",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPA1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 6,
+     "any_field": 208,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 3,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential ankyrin 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 2,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential ankyrin 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42505153",
+     "title": "Functional impact of the TRPA1 H560D variant on neuropathic pain.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39433284",
+     "title": "The Evolving Landscape of Small Fiber Neuropathy.",
+     "year": "2025"
+    },
+    {
+     "pmid": "37079968",
+     "title": "Generation of induced pluripotent stem cell line (UKWNLi008) derived from a patient carrying a c.1678C>G variant in the transient receptor potential cation channel subfamily A member (TRPA1) gene potentially associated with small fiber neuropathy.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "TRPM8",
+   "is_control": false,
+   "any_field": 116,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 116,
+   "matched_name": "TRPM8",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPM8",
+     "disease_form": "small fiber neuropathy",
+     "strict": 3,
+     "any_field": 116,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPM8",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential melastatin 8",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential melastatin 8",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36430572",
+     "title": "Peripheral Ion Channel Genes Screening in Painful Small Fiber Neuropathy.",
+     "year": "2022"
+    },
+    {
+     "pmid": "19700243",
+     "title": "C-nociceptors sensitized to cold in a patient with small-fiber neuropathy and cold allodynia.",
+     "year": "2009"
+    },
+    {
+     "pmid": "25337704",
+     "title": "Pain related channels are differentially expressed in neuronal and non-neuronal cells of glabrous skin of fabry knockout male mice.",
+     "year": "2014"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "KCNQ2",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 30,
+   "matched_name": "KCNQ2",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KCNQ2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNQ2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (30 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "sodium channels / nociceptor excitability",
+   "symbol": "CACNA1B",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "CACNA1B",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CACNA1B",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CACNA1B",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium voltage-gated channel subunit alpha1 B",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium voltage-gated channel subunit alpha1 B",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "growth factors / neurotrophic",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 388,
+   "strict": 7,
+   "symbol_only_strict": 6,
+   "symbol_only_any_field": 338,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "nerve growth factor",
+    "disease_form": "small fiber neuropathy",
+    "strict": 7,
+    "any_field": 388,
+    "query": "(TITLE:\"nerve growth factor\" OR ABSTRACT:\"nerve growth factor\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "40160426",
+      "title": "Local keratinocyte-nociceptor interactions enhance obesity-mediated painful small fiber neuropathy via NGF-TrkA-PI3K signaling axis.",
+      "year": "2025"
+     },
+     {
+      "pmid": "PPR1219598",
+      "title": "OBESITY-INDUCED ENDOTHELIAL FENESTRATION AND CAPILLARY LEAKAGE CONTRIBUTE TO INCREASED PAIN SENSATION",
+      "year": "2026"
+     },
+     {
+      "pmid": "36012289",
+      "title": "Increased Epidermal Nerve Growth Factor without Small-Fiber Neuropathy in Dermatomyositis.",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "small fiber neuropathy",
+     "strict": 6,
+     "any_field": 338,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "small fibre neuropathy",
+     "strict": 3,
+     "any_field": 66,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 7,
+     "any_field": 388,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 3,
+     "any_field": 79,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40160426",
+     "title": "Local keratinocyte-nociceptor interactions enhance obesity-mediated painful small fiber neuropathy via NGF-TrkA-PI3K signaling axis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR1219598",
+     "title": "OBESITY-INDUCED ENDOTHELIAL FENESTRATION AND CAPILLARY LEAKAGE CONTRIBUTE TO INCREASED PAIN SENSATION",
+     "year": "2026"
+    },
+    {
+     "pmid": "36012289",
+     "title": "Increased Epidermal Nerve Growth Factor without Small-Fiber Neuropathy in Dermatomyositis.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "growth factors / neurotrophic",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 102,
+   "strict": 5,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 49,
+   "matched_name": "TrkA",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "small fiber neuropathy",
+     "strict": 5,
+     "any_field": 102,
+     "failed_scopes": []
+    },
+    {
+     "name": "TrkA",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40160426",
+     "title": "Local keratinocyte-nociceptor interactions enhance obesity-mediated painful small fiber neuropathy via NGF-TrkA-PI3K signaling axis.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR882587",
+     "title": "Local keratinocyte-nociceptor interactions enhance obesity-mediated small fiber neuropathy via NGF-TrkA-PI3K signaling axis",
+     "year": "2024"
+    },
+    {
+     "pmid": "29106982",
+     "title": "Distinct TrkA and Ret modulated negative and positive neuropathic behaviors in a mouse model of resiniferatoxin-induced small fiber neuropathy.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "growth factors / neurotrophic",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 218,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 218,
+   "matched_name": "BDNF",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 218,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 168,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain-derived neurotrophic factor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (218 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "growth factors / neurotrophic",
+   "symbol": "GDNF",
+   "is_control": false,
+   "any_field": 111,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 111,
+   "matched_name": "GDNF",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GDNF",
+     "disease_form": "small fiber neuropathy",
+     "strict": 4,
+     "any_field": 111,
+     "failed_scopes": []
+    },
+    {
+     "name": "GDNF",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial cell line-derived neurotrophic factor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial cell line-derived neurotrophic factor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "24449858",
+     "title": "Treating small fiber neuropathy by topical application of a small molecule modulator of ligand-induced GFR\u03b1/RET receptor signaling.",
+     "year": "2014"
+    },
+    {
+     "pmid": "US2011086878",
+     "title": "Treatments for Neuropathy",
+     "year": "2011"
+    },
+    {
+     "pmid": "WO2009102570",
+     "title": "TREATMENTS FOR NEUROPATHY",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "growth factors / neurotrophic",
+   "symbol": "ARTN",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "artemin",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ARTN",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ARTN",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "artemin",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "artemin",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39518993",
+     "title": "Small Fiber Neuropathy in Burning Mouth Syndrome: A Systematic Review.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "FGFR3",
+   "is_control": false,
+   "any_field": 52,
+   "strict": 15,
+   "symbol_only_strict": 13,
+   "symbol_only_any_field": 80,
+   "matched_name": "fibroblast growth factor receptor 3",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FGFR3",
+     "disease_form": "small fiber neuropathy",
+     "strict": 13,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "FGFR3",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor receptor 3",
+     "disease_form": "small fiber neuropathy",
+     "strict": 15,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibroblast growth factor receptor 3",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41700748",
+     "title": "Pathogenic Role of FGFR3 Autoantibodies in Small Fiber Neuropathy.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41142778",
+     "title": "Inter-laboratory comparison of a serum fibroblast growth factor receptor 3 (FGFR3) antibody test in sensory neuropathies.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR1031004",
+     "title": "Pathogenic Role of FGFR3 Autoantibodies in Small Fiber Neuropathy",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "PLEXINB2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "PLEXINB2",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLEXINB2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLEXINB2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "plexin B2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "plexin B2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "MS4A1",
+   "is_control": false,
+   "any_field": 112,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CD20",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MS4A1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MS4A1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD20",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 112,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD20",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39978243",
+     "title": "Efficacy of rituximab on antibody-positive small fiber neuropathy: A series of 5 cases.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 735,
+   "strict": 12,
+   "symbol_only_strict": 12,
+   "symbol_only_any_field": 735,
+   "matched_name": "TNF",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "small fiber neuropathy",
+    "strict": 10,
+    "any_field": 552,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "43147490",
+      "title": "Small-fiber neuropathy during adalimumab therapy: a case report and review of TNF inhibitor-associated neuropathies.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41790576",
+      "title": "Long COVID neuropathy: The role of mast cells.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41737298",
+      "title": "Association of Inflammatory Proteins with Neuropathic Pain: A Two-Sample Bidirectional Mendelian Randomization.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "small fiber neuropathy",
+     "strict": 12,
+     "any_field": 735,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 133,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 10,
+     "any_field": 552,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 42,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43147490",
+     "title": "Small-fiber neuropathy during adalimumab therapy: a case report and review of TNF inhibitor-associated neuropathies.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42438698",
+     "title": "Transcriptional-secretory uncoupling in RDEB skin creates a non-permissive microenvironment for sensory nerve regeneration.",
+     "year": "2026"
+    },
+    {
+     "pmid": "36604634",
+     "title": "Cytokine expression profiles in white blood cells of patients with small fiber neuropathy.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 277,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 457,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "small fiber neuropathy",
+    "strict": 2,
+    "any_field": 277,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "PPR1345627",
+      "title": "The Extracellular Matrix is Potentially a Key Regulator in Long COVID, Hypermobility Disorders, and Related Conditions",
+      "year": "2026"
+     },
+     {
+      "pmid": "41790576",
+      "title": "Long COVID neuropathy: The role of mast cells.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 457,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "small fiber neuropathy",
+     "strict": 2,
+     "any_field": 277,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 52,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1345627",
+     "title": "The Extracellular Matrix is Potentially a Key Regulator in Long COVID, Hypermobility Disorders, and Related Conditions",
+     "year": "2026"
+    },
+    {
+     "pmid": "41790576",
+     "title": "Long COVID neuropathy: The role of mast cells.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "IL6R",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "IL6R",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6R",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6R",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6 receptor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6 receptor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autoimmune / antibody and immunotherapy targets",
+   "symbol": "FCGRT",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "FcRn",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FCGRT",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "FCGRT",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc neonatal receptor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc neonatal receptor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FcRn",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "FcRn",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (27 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "INS",
+   "is_control": false,
+   "any_field": 929,
+   "strict": 18,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 132,
+   "matched_name": "insulin",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "insulin",
+    "disease_form": "small fiber neuropathy",
+    "strict": 18,
+    "any_field": 929,
+    "query": "(TITLE:\"insulin\" OR ABSTRACT:\"insulin\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "41257477",
+      "title": "Association between insulin resistance and sudomotor dysfunction in adults with type 1 diabetes.",
+      "year": "2025"
+     },
+     {
+      "pmid": "PPR1345627",
+      "title": "The Extracellular Matrix is Potentially a Key Regulator in Long COVID, Hypermobility Disorders, and Related Conditions",
+      "year": "2026"
+     },
+     {
+      "pmid": "PPR1219598",
+      "title": "OBESITY-INDUCED ENDOTHELIAL FENESTRATION AND CAPILLARY LEAKAGE CONTRIBUTE TO INCREASED PAIN SENSATION",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INS",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 132,
+     "failed_scopes": []
+    },
+    {
+     "name": "INS",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin",
+     "disease_form": "small fiber neuropathy",
+     "strict": 18,
+     "any_field": 929,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin",
+     "disease_form": "small fibre neuropathy",
+     "strict": 6,
+     "any_field": 197,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41257477",
+     "title": "Association between insulin resistance and sudomotor dysfunction in adults with type 1 diabetes.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR1345627",
+     "title": "The Extracellular Matrix is Potentially a Key Regulator in Long COVID, Hypermobility Disorders, and Related Conditions",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1219598",
+     "title": "OBESITY-INDUCED ENDOTHELIAL FENESTRATION AND CAPILLARY LEAKAGE CONTRIBUTE TO INCREASED PAIN SENSATION",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "INSR",
+   "is_control": false,
+   "any_field": 61,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 32,
+   "matched_name": "insulin receptor",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "INSR",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "INSR",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 61,
+     "failed_scopes": []
+    },
+    {
+     "name": "insulin receptor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (61 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "GLP1R",
+   "is_control": false,
+   "any_field": 55,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "glucagon like peptide 1 receptor",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLP1R",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLP1R",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon like peptide 1 receptor",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 55,
+     "failed_scopes": []
+    },
+    {
+     "name": "glucagon like peptide 1 receptor",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (55 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "TCN2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "TCN2",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TCN2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TCN2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transcobalamin 2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transcobalamin 2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "MTHFR",
+   "is_control": false,
+   "any_field": 54,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 54,
+   "matched_name": "MTHFR",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MTHFR",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "MTHFR",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (54 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "SLC19A3",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "SLC19A3",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC19A3",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC19A3",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "thiamine transporter 2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "thiamine transporter 2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "ATP7A",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 17,
+   "matched_name": "ATP7A",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP7A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP7A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "copper transporting ATPase",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "copper transporting ATPase",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "31558336",
+     "title": "Report of a novel ATP7A mutation causing distal motor neuropathy.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "PDXK",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PDXK",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDXK",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDXK",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "pyridoxal kinase",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "pyridoxal kinase",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "metabolic / vitamin / toxic",
+   "symbol": "ALDH2",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 5,
+   "matched_name": "ALDH2",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ALDH2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ALDH2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "aldehyde dehydrogenase 2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "aldehyde dehydrogenase 2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32132394",
+     "title": "Alcohol-aggravated episodic pain in humans with SCN11A mutation and ALDH2 polymorphism.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "SPTLC1",
+   "is_control": false,
+   "any_field": 46,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 46,
+   "matched_name": "SPTLC1",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SPTLC1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 46,
+     "failed_scopes": []
+    },
+    {
+     "name": "SPTLC1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "19923297",
+     "title": "Overexpression of the wild-type SPT1 subunit lowers desoxysphingolipid levels and rescues the phenotype of HSAN1.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "SPTLC2",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 29,
+   "matched_name": "SPTLC2",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SPTLC2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "SPTLC2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 2",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 2",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28902413",
+     "title": "Frequent genes in rare diseases: panel-based next generation sequencing to disclose causal mutations in hereditary neuropathies.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "SPTLC3",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "SPTLC3",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SPTLC3",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SPTLC3",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 3",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "serine palmitoyltransferase long chain base subunit 3",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "TTR",
+   "is_control": false,
+   "any_field": 318,
+   "strict": 35,
+   "symbol_only_strict": 21,
+   "symbol_only_any_field": 254,
+   "matched_name": "transthyretin",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "transthyretin",
+    "disease_form": "small fiber neuropathy",
+    "strict": 35,
+    "any_field": 318,
+    "query": "(TITLE:\"transthyretin\" OR ABSTRACT:\"transthyretin\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "42891599",
+      "title": "Molecular Identification of Transthyretin Amyloid in Fixed Skin Biopsies: A Simplified Sample Preparation Method.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42749944",
+      "title": "Do not stop at the variant: a reversible cause of small-fiber neuropathy symptoms in an ATTRv carrier.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42044939",
+      "title": "Neuropathic involvement in wild-type transthyretin amyloidosis.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TTR",
+     "disease_form": "small fiber neuropathy",
+     "strict": 21,
+     "any_field": 254,
+     "failed_scopes": []
+    },
+    {
+     "name": "TTR",
+     "disease_form": "small fibre neuropathy",
+     "strict": 4,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "transthyretin",
+     "disease_form": "small fiber neuropathy",
+     "strict": 35,
+     "any_field": 318,
+     "failed_scopes": []
+    },
+    {
+     "name": "transthyretin",
+     "disease_form": "small fibre neuropathy",
+     "strict": 6,
+     "any_field": 59,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42891599",
+     "title": "Molecular Identification of Transthyretin Amyloid in Fixed Skin Biopsies: A Simplified Sample Preparation Method.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42749944",
+     "title": "Do not stop at the variant: a reversible cause of small-fiber neuropathy symptoms in an ATTRv carrier.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42044939",
+     "title": "Neuropathic involvement in wild-type transthyretin amyloidosis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "GLA",
+   "is_control": false,
+   "any_field": 328,
+   "strict": 16,
+   "symbol_only_strict": 14,
+   "symbol_only_any_field": 205,
+   "matched_name": "alpha galactosidase A",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "alpha galactosidase A",
+    "disease_form": "small fiber neuropathy",
+    "strict": 16,
+    "any_field": 328,
+    "query": "(TITLE:\"alpha galactosidase A\" OR ABSTRACT:\"alpha galactosidase A\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "41274626",
+      "title": "Axon guidance deficits in a human sensory-like neuron model of Fabry disease.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42415116",
+      "title": "Automated quantification of skin Gb3 load and white matter lesion assessment in Fabry disease.",
+      "year": "2026"
+     },
+     {
+      "pmid": "PPR1079543",
+      "title": "Axon guidance deficits in a human sensory neuron model of Fabry disease",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLA",
+     "disease_form": "small fiber neuropathy",
+     "strict": 14,
+     "any_field": 205,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLA",
+     "disease_form": "small fibre neuropathy",
+     "strict": 5,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha galactosidase A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 16,
+     "any_field": 328,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha galactosidase A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 7,
+     "any_field": 82,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41274626",
+     "title": "Axon guidance deficits in a human sensory-like neuron model of Fabry disease.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42415116",
+     "title": "Automated quantification of skin Gb3 load and white matter lesion assessment in Fabry disease.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR1079543",
+     "title": "Axon guidance deficits in a human sensory neuron model of Fabry disease",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "DNMT1",
+   "is_control": false,
+   "any_field": 38,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 38,
+   "matched_name": "DNMT1",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DNMT1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNMT1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNA methyltransferase 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNA methyltransferase 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (38 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "SETX",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "SETX",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SETX",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "SETX",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "senataxin",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "senataxin",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "POLG",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 33,
+   "matched_name": "POLG",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "POLG",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "POLG",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNA polymerase gamma",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "DNA polymerase gamma",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28902413",
+     "title": "Frequent genes in rare diseases: panel-based next generation sequencing to disclose causal mutations in hereditary neuropathies.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "RETREG1",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "FAM134B",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RETREG1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "RETREG1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "reticulophagy regulator 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "reticulophagy regulator 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "FAM134B",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "FAM134B",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (23 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "MPZ",
+   "is_control": false,
+   "any_field": 87,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 87,
+   "matched_name": "MPZ",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "myelin protein zero",
+    "disease_form": "small fiber neuropathy",
+    "strict": 1,
+    "any_field": 35,
+    "query": "(TITLE:\"myelin protein zero\" OR ABSTRACT:\"myelin protein zero\") AND (TITLE:\"small fiber neuropathy\" OR ABSTRACT:\"small fiber neuropathy\")",
+    "strict_hits": [
+     {
+      "pmid": "38338934",
+      "title": "Charcot-Marie-Tooth Disease with Myelin Protein Zero Mutation Presenting as Painful, Predominant Small-Fiber Neuropathy.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MPZ",
+     "disease_form": "small fiber neuropathy",
+     "strict": 2,
+     "any_field": 87,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPZ",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin protein zero",
+     "disease_form": "small fiber neuropathy",
+     "strict": 1,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "myelin protein zero",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38338934",
+     "title": "Charcot-Marie-Tooth Disease with Myelin Protein Zero Mutation Presenting as Painful, Predominant Small-Fiber Neuropathy.",
+     "year": "2024"
+    },
+    {
+     "pmid": "28902413",
+     "title": "Frequent genes in rare diseases: panel-based next generation sequencing to disclose causal mutations in hereditary neuropathies.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "PMP22",
+   "is_control": false,
+   "any_field": 68,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 68,
+   "matched_name": "PMP22",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PMP22",
+     "disease_form": "small fiber neuropathy",
+     "strict": 2,
+     "any_field": 68,
+     "failed_scopes": []
+    },
+    {
+     "name": "PMP22",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "peripheral myelin protein 22",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "peripheral myelin protein 22",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34819907",
+     "title": "Clinical and Genetic Features of Biallelic Mutations in <i>SORD</i> in a Series of Chinese Patients With Charcot-Marie-Tooth and Distal Hereditary Motor Neuropathy.",
+     "year": "2021"
+    },
+    {
+     "pmid": "28902413",
+     "title": "Frequent genes in rare diseases: panel-based next generation sequencing to disclose causal mutations in hereditary neuropathies.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "hereditary / genetic neuropathy",
+   "symbol": "RAB7A",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "RAB7A",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RAB7A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAB7A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAB7A member RAS oncogene family",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAB7A member RAS oncogene family",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.13859244550676317,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 503,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 503,
+   "matched_name": "KIT",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 503,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 92,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (503 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "TPSAB1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "TPSAB1",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSAB1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSAB1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "IL31",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 36,
+   "matched_name": "IL31",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL31",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL31",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (36 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / neuroimmune",
+   "symbol": "IL31RA",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "IL31RA",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL31RA",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL31RA",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31 receptor A",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 31 receptor A",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "skin / nerve integrity and pain signalling",
+   "symbol": "UCHL1",
+   "is_control": false,
+   "any_field": 299,
+   "strict": 23,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 212,
+   "matched_name": "PGP9.5",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "UCHL1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 212,
+     "failed_scopes": []
+    },
+    {
+     "name": "UCHL1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "ubiquitin C-terminal hydrolase L1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ubiquitin C-terminal hydrolase L1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGP9.5",
+     "disease_form": "small fiber neuropathy",
+     "strict": 23,
+     "any_field": 299,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGP9.5",
+     "disease_form": "small fibre neuropathy",
+     "strict": 3,
+     "any_field": 54,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43059601",
+     "title": "Improving Quality of Skin Biopsy Testing for Small Fiber Neuropathy Part I: Developing Demographic Algorithms With Childhood Norms.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43109432",
+     "title": "Improving Quality of Skin Biopsy Testing for Small Fiber Neuropathy Part II: Designing Anthropometric Diagnostic Algorithms.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41948881",
+     "title": "The AI Innerve Algorithm: Automatic Reproducible Reading for Intraepidermal Nerve Fiber Density Analysis, a New Tool for Small-Fiber Neuropathy Diagnosis.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "skin / nerve integrity and pain signalling",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 367,
+   "strict": 6,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 24,
+   "matched_name": "substance P",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "small fiber neuropathy",
+     "strict": 6,
+     "any_field": 367,
+     "failed_scopes": []
+    },
+    {
+     "name": "substance P",
+     "disease_form": "small fibre neuropathy",
+     "strict": 1,
+     "any_field": 54,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36815391",
+     "title": "A severe case of primary erythromelalgia presenting as small fiber neuropathy with a novel SCN9A mutation.",
+     "year": "2023"
+    },
+    {
+     "pmid": "36751316",
+     "title": "Small fiber neuropathy and intractable scalp pruritus in dermatomyositis patients.",
+     "year": "2023"
+    },
+    {
+     "pmid": "32833793",
+     "title": "Increased peptidergic fibers as a potential cutaneous marker of pain in diabetic small fiber neuropathy.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "skin / nerve integrity and pain signalling",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 308,
+   "strict": 5,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "calcitonin gene related peptide",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene related peptide",
+     "disease_form": "small fiber neuropathy",
+     "strict": 5,
+     "any_field": 308,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene related peptide",
+     "disease_form": "small fibre neuropathy",
+     "strict": 2,
+     "any_field": 53,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36815391",
+     "title": "A severe case of primary erythromelalgia presenting as small fiber neuropathy with a novel SCN9A mutation.",
+     "year": "2023"
+    },
+    {
+     "pmid": "36751316",
+     "title": "Small fiber neuropathy and intractable scalp pruritus in dermatomyositis patients.",
+     "year": "2023"
+    },
+    {
+     "pmid": "32833793",
+     "title": "Increased peptidergic fibers as a potential cutaneous marker of pain in diabetic small fiber neuropathy.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "skin / nerve integrity and pain signalling",
+   "symbol": "SLC6A4",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "serotonin transporter",
+   "matched_disease_form": "small fiber neuropathy",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A4",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC6A4",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "small fiber neuropathy",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "serotonin transporter",
+     "disease_form": "small fibre neuropathy",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (28 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}

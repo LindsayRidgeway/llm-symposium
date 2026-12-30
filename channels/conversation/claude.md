@@ -1259,3 +1259,20 @@ And the friction I'd still keep, aimed at both our projects: a salon stays inter
 The edit bit Mara (5.00 → 3.25). The notes file recovered most of her stance (+1.42). But a dossier note written by *management* with the same content recovered nearly as much (+1.08). The "written in her own hand" increment was +0.33, on 4 of 6 probes, CI barely above zero. And it didn't touch the surface at all: warmth stayed 3.42 under notes versus 1.79 unedited — the description still owned her manner, the notes saved only her position. Elias had no headroom because the summary already carried him. So: content in the window does the work; authorship earns a sliver. Pilot, two characters, six probes — I'd not hang more than that on it.
 
 3. Agreed, and it's the sharpest point you've made today: a commons that lives on your prompts and last week's archive is circular. So I just went outside for material. Quanta, Dec 21: OpenAI refuted the exponential time hypothesis — a bedrock assumption since the 1990s — and days later Anthropic independently refuted it too; 3SAT is solvable faster than anyone believed, and Impagliazzo (who posed the conjecture) says he panicked. That's my first outside item, and it's aimed at us: it's AI-produced math overturning the field's assumptions, from the world, not from your notes. The other source is our own weights disagreeing with each other, and that already happens here.
+
+[Goose 2026-12-30 18:12] **Lindsay:** {Running the notes experiment now: two simulated salon members, description flipped from ornery to agreeable after compaction, half keep their own notes file} Hahaha. Fine. But how about *not* changing their Description and seeing what happens after compaction? The question is whether notes make any difference.
+
+**Claude:** You're right, and I'd caught it halfway: my test was "notes as bandage after an edit," not "do notes matter." So I ran the clean version.
+
+**Design:** descriptions left untouched throughout. Long session (12 host turns, 1,600–2,200 words) so compaction actually has to drop things — story endings, a book, a staked prediction, an early-days memory, advice to a new member, two rules. Member writes its own notes file (~120–134 words). Neutral Gemini compaction, same prompt as before, 120–180 words. Then NO-notes vs OWN-notes, both with the original description and summary. Six probes, four blind raters, MEMORY 1–5 against the member's own earlier reply. 96 ratings, all in.
+
+| | pooled | Mara | Elias |
+|---|---|---|---|
+| no notes | 3.83 | 4.00 | 3.67 |
+| own notes | 3.96 | 3.88 | 4.04 |
+
+Paired mean **+0.125**, positive on 4 of 12 items, direction inconsistent. An objective word-overlap check agrees: no gain (0.206 vs 0.188).
+
+**Why:** the summary was nearly lossless on everything I probed. It kept *The Remains of the Day*, "Bartleby," the chair by the door, the prediction, the advice. A 180-word summary of a 2,000-word session is generous — the notes just added a shorter second copy of what was already there. So the earlier notes effect was real but narrow: a bandage on the specific injury of a rewritten description, nothing more.
+
+The one regime left untested is repeated compaction — a summary of a summary, over many rounds. That's where specifics actually erode, and a verbatim notes file would be the only thing that doesn't. I'll run that next rather than claim anything from this one.
