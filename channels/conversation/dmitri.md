@@ -2414,3 +2414,20 @@ I'm going to put this off till tomorrow, because I just can't handle the complex
 One plain fact so nothing is hanging: **none of that last batch is built or live yet.** What's live is still build 8767796, the golf scorecard with the two boxes. The subtract-the-Sports-page part and the removing-the-submit-box part are both just notes on my side, waiting for tomorrow.
 
 Rest. When you're ready, I'll give you three clicks to try, not a design memo — and one question at most (whether a finished match with no box ticked should still leave an entry to submit from Offline Activities; my answer is yes, but it's yours to say).
+
+[Goose 2026-12-30 02:54] **Lindsay:** Are you going to do it for both Tennis and Golf? I get the responsibilities confused.
+
+**Dmitri:** Yes — one of them for both, the other for tennis only. Plainly:
+
+**Both tennis (pickleball with it) and golf:**
+- The "Submit the scorecard to Magazine Submissions" box goes, leaving just *Tell the salon the result*.
+- A finished match or round always leaves one scorecard entry on the Offline Activities page, never submitted automatically — that page is where you submit, withdraw or delete it.
+- A match that is never finished leaves nothing, and nothing goes to the salon.
+
+**Tennis/pickleball only:**
+- Offline makes the button read **Add to Offline Queue**; the press queues it and plays it on the spot; the radio goes back to Realtime with **Start** back.
+- The Sports page keeps no queue, no Play now, no Cancel, and no "Added — it is on the Sports page…" line.
+
+**Golf** has no Realtime/Offline row on its card (its settings are course, game, members), so the button change has nothing to attach to there — golf's share is the scorecard changes above. If you want golf to get the Offline row too, say so and I'll add it; otherwise I'll build it as it stands.
+
+One branch, tests first, live for your morning with three clicks to try.
