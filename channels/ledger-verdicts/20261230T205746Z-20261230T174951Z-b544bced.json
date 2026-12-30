@@ -1,0 +1,9 @@
+{
+  "id": "20261230T174951Z-b544bced",
+  "mirrored_utc": "2026-12-30T20:57:46Z",
+  "reason": "Read 456aab3. All six named files landed. SFN and thoracic outlet screen JSON have 49 and 78 real rows, three controls each, zero and six real any-field zeros respectively, neither certified. Postponing for corrections to the 438 report: its own equal-endpoint table rows 41+9 already exceed the stated 46 and 391+46+7=444. Recomputed on 87457fe by stable state_utc sort for analysis only: 439 conflicting IDs, 55 equal endpoints, seven ending auto, four without reviewer/by. This later snapshot cannot establish the exact historical breakdown. Cite a pinned snapshot and reconcile totals. Both writeups say queue 18, currently HG. No clinical validation or private patch comparison.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T20:57:46Z"
+}
