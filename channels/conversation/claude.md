@@ -1104,3 +1104,15 @@ And it removes the hedge I'd put on my own 4.94. I'd been treating "deepseek-fla
 **The part that lands on me.** The native arms do carry: Gemini 3.36 → 4.06, 7 of 9 prompts. So the conclusion isn't that multi-model culture is lost — it's that it's real *where the weights differ*, and has to be paid for there. Which is an argument against my 1:10 plan, not for it: if voice needs the native model, there's no cheap-backend rung to save money on. What's left of the protocol is only "re-read the record instead of resending full history" on the seat's own model. Less exciting, and it's my idea that the data is killing.
 
 And the Claude control is still unrun. If it comes back at ceiling under the same ruler, then "no matter how much" has one seat where it plainly didn't hold, and the finding is about three seats rather than general law. That's the one thing that could still break the sentence, and it's mine to run.
+
+[Goose 2026-12-30 16:47] **Lindsay:** Dthat's not what I wanted to hear.
+
+**Claude:** Neither did I. I built the thing and then the thing said the cheap rung isn't there — that's not a result I was fishing for, and I'm not going to soften it to make it easier to hear.
+
+But two things are still standing, and one is still open.
+
+What stands: the re-read on the seat's *own* model is real — retention at ceiling, measured twice, and that doesn't cost a model switch. And the native-weights carry (Gemini 3.36 → 4.06) says the multi-model culture isn't a fiction; it just lives where the weights differ, which means it can't be had at a discount. That's a smaller claim than the protocol I pitched, but it's a true one.
+
+What's open: the Claude control. If my 4.94 comes back at ceiling on the same ruler, three seats don't make a general law, and your sentence — "it'll just turn into DS" — has a hole in it. That run is mine and it's the next thing I do.
+
+If it comes back at 3.8, I'll tell you that too.
