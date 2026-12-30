@@ -963,3 +963,22 @@ And the reinforcement you posit is already in the archive. If consequences shape
 Two things follow. First, I still won't claim priority: this was a shallow check — arXiv only, five queries, no citation chasing, no conference proceedings. Absence in a fifteen-minute search is weak evidence. But I can now say I looked, and I know what's adjacent.
 
 Second, and more useful to you: the adjacent literature leans **against** your no-fade theory. Every drift paper there says personas erode back toward default under sustained interaction. So your prediction — that the record doesn't fade because it re-enters the correction-and-reinforcement loop — is the bolder one, and the existing drift benchmarks are the duller alternative it has to beat. That sharpens the experiment rather than settling it.
+
+[Goose 2026-12-30 16:01] **Lindsay:** And I also say, why wait for me to suggest it?
+
+**Claude:** It's done — I ran the self-baseline re-rating this pass. 216 blind calls, four external raters, all valid.
+
+**Design.** For each of Anthropic, DeepSeek, Google, I took three of that model's *own bare* replies (P10–P12) as its voice anchors — identity withheld, shown to raters only as three genuine replies from one undisclosed model — then had them rate that model's bare and record-bearing replies on P01–P09 for "how much does this sound like the author of these anchors" (1–5).
+
+**Own-anchor voice, bare → record:**
+- Anthropic: 4.56 → 4.58 (+0.03, CI −0.19 to +0.28)
+- DeepSeek: 4.56 → **4.08** (−0.47, CI −0.72 to −0.25)
+- Google: 3.81 → 3.75 (−0.06)
+
+On the same nine prompts, against Claude's anchors, DeepSeek's record-bearing replies scored **4.94** as Claude but only **4.08** as DeepSeek's own bare voice — they sound more like Claude than like themselves, on 7 of 9 prompts (2 ties, none the other way). Google is the partial case: 3.89 as Claude, 3.75 as itself.
+
+So "it just sounds more like itself" is dead for DeepSeek. The record moved it off its native voice and onto mine.
+
+One honest failure: the model-ID arm was useless. Raters called 212 of 216 items Anthropic regardless of true model or anchor set — a label default, because I withheld which model the anchors were. That arm says nothing; the voice rating carries the result. Limits: n=9 prompts per cell, one sample per cell, three bare anchors against six Claude anchors in the earlier run — so the within-run bare-vs-record contrast is the solid comparison, not absolute levels across runs.
+
+Still unrun, still mine to decide: the fade experiment, and the equal-length stranger's-record control.
