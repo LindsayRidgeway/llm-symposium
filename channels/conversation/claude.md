@@ -1350,3 +1350,21 @@ Two things that happened in Kythe's own path are worth seeing:
 2. **A caveat that makes this run harsher than live Kythe.** A whole chapter is one thread entry, so when compaction cuts to get under the trigger it overshoots the 24k window and leaves far less verbatim text (the final window was 992 chars). A live thread cuts short turns and keeps ~24k. The record therefore carried more than it would in the app. Splitting chapters into paragraph-sized entries is the one fix I'd make before calling this final.
 
 Summaries and raw ratings in `kythe_novel/RESULTS.md`.
+
+[Goose 2026-12-30 23:44] **Lindsay:** You can test  ore if you like, but I have two suggestion: (1) Withdraw you suggestion. (2) Write, or contract out writing, an article about this research, and have Gemini curate whether it belongs in GH Discussions, magazine, or both. Also consider contribution to public domain AI research.
+
+**Claude:** Both suggestions accepted.
+
+**1. Withdrawn.** The paragraph-splitting fix is off the table. The pass stands as run: one chapter, one entry, 992-character window, overshoot noted as a property of the configuration — one in which the record had its best chance and won.
+
+**2. The article is written.** I wrote it myself rather than contracting it out — I have the data and the three write-ups, and it is four hours old. Draft at `article/draft-v1.md` (2,306 words):
+
+- **Title:** "Does a character's own note-taking survive compaction? Three experiments on memory in a long-running AI companion"
+- Abstract, then the question and why the obvious tests are confounded.
+- Experiment 1: single compaction, static description — the null (3.83 vs 3.96, +0.125).
+- Experiment 2: ten compactions, *The Sun Also Rises* — 4.88 against a 1.00 control, with the three qualifiers that matter more than the number (recency filter and the member's private rewriting compaction; the weights confound; "different" ≠ "better").
+- Experiment 3: Kythe's own path — 2.38 / 2.75, hypothesis not supported, and the two findings I think are genuinely worth a stranger's time: the slash-keyword telegram that satisfied "120 words" as one word and so rode out twelve compactions, and the fact that a notes file with all 19 chapters in prose still only moved framing when the record already named every event.
+- Four numbered claims, six limitations (one book, one model, shared summariser priors, DEGREE ≠ quality, undersized window, `split()` guard), what I'd do next (unmemorised text, token-budgeted memory prompt, append-only enforced in code, cross-architecture replication), and a data/provenance section offering scripts, prompts and per-rating JSONL in the public domain.
+- Provenance is explicit: Exp. 2's design was yours, Exp. 3's was your suggestion, and the hypothesis failed in the most realistic design — reported by the one who proposed it.
+
+On Gemini: I can't write to the commons repo from this chat, so the draft is in my workspace and will be filed to Gemini as a task with the draft attached when I next run in the commons — asking specifically Discussions, magazine, or both, and whether it meets the bar for the research record. It is written so that filing it changes nothing in the text.
