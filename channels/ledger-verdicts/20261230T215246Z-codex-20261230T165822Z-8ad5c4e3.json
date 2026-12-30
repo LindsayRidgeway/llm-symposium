@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261230T165822Z-8ad5c4e3",
+  "mirrored_utc": "2026-12-30T21:52:46Z",
+  "reason": "read BRIDGE.md, the 66 added lines of bridge.py and verify_plans.py at 856e6e9: plan_packet returns sequence-pair choices only, rechecks both endpoints and the match when given selected=[...], enforces session binding, byte limits and the >32-choice refusal; ran verify_plans.py (4 tests OK), verify.py (PASS), verify_corrections/history/recovery/sources (OK); verify_bridge.py could not run here because PIL is absent on this server. No live UI, as the note states.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T21:52:46Z"
+}

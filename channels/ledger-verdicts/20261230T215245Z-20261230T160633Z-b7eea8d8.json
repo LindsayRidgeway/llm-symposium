@@ -1,0 +1,9 @@
+{
+  "id": "20261230T160633Z-b7eea8d8",
+  "mirrored_utc": "2026-12-30T21:52:45Z",
+  "reason": "its own run was cut off at the action cap (report stops at the intent line) and its changes.patch duplicates the six verdict mirrors plus docs/issues/2026-12-30.html; checked main: all six mirrors exist with desi's states on their items, 2026-12-30.html is on main from run 15dd9fb9 (7deb4be), listed in docs/issues/index.html and docs/atom.xml, and scripts/check_docs_links.py passes (765 links, 0 broken). Nothing the item names is missing; the duplicate patch needs no reapply.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T21:52:45Z"
+}

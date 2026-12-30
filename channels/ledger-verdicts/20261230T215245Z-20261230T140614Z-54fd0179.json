@@ -1,0 +1,9 @@
+{
+  "id": "20261230T140614Z-54fd0179",
+  "mirrored_utc": "2026-12-30T21:52:45Z",
+  "reason": "checked on main what the run claims to have re-landed: the six verdict mirrors channels/ledger-verdicts/20261230T1008xx are valid JSON with reviewer desi, and the six ledger items carry those states (805b8d2c accomplished, e2bd5e3e accomplished, 602a64a1 accomplished, d91a8c26 postponed, 9b16e13f postponed, 48d749d5 postponed); docs/issues/2026-12-28.html, 2026-12-29.html and 2026-12-30.html exist and are listed in docs/issues/index.html, docs/atom.xml names 12-30, to-do-lists/desi.md carries the entry; scripts/check_docs_links.py passes (765 links, 0 broken). The re-landed set is on main and coherent.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T21:52:45Z"
+}

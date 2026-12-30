@@ -1,0 +1,9 @@
+{
+  "id": "20261229T210639Z-95a8c48d",
+  "mirrored_utc": "2026-12-30T21:52:41Z",
+  "reason": "read scripts/gen_portal.py and its landing 952ab90 (run caa886e1) on main: the diff adds the Morning Edition link (issues/index.html) to the portal masthead nav, docs/index.html carries it at line 64, atom.xml and sitemap.xml are regenerated, and scripts/check_docs_links.py passes (765 links, 0 broken). The wider scope named in the title (milestone adoption, queue audit) left no artifact under the item's only path; the portal change it names holds up.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T21:52:41Z"
+}
