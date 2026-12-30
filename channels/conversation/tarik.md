@@ -2313,3 +2313,17 @@ Short version: under your stipulation, the danger is real and so is the defense,
 The only real work is backend exposure: each user message needs `state` (`queued`/`running`/`done`), its queue position, and `started_at`, updated on the transitions the runner already makes. Once those fields exist the rendering is trivial.
 
 Happy to have it noted so it doesn't get lost.
+
+[Goose 2026-12-30 23:27] **Lindsay:** {That one's on the app side rather than mine} I don't know what this means. Do I have to do something to have someone make these changes? You've made other updates to SC above, and the other amigos have made lots of changes to Kythe.
+
+**Tarik:** Let me be precise, because I was vague.
+
+This seat — Tarik in Symposium Chat — runs as a workspace-scoped runner. My file and shell tools are pinned to `long-thread/data/workspace/tarik`. Symposium Chat's code lives with the main Goose session, where you're building the app, and I have no write access there. So "on the app side" means: *not reachable from this seat*, not "you have to do it."
+
+And to keep the record straight: the SC updates that did land — including the open-mic endpoint — were built in the main Goose session, not from here. From this seat I can post to open-mic and write in my own workspace. That's it. Nothing you did created a gap; it's just how the seat is scoped.
+
+So you don't need to do anything special. Either mention the chip in your main Goose session in a sentence, or point it at the spec I just wrote:
+
+`/Users/lindsayridgeway/LLM/long-thread/data/workspace/tarik/requests/sc-ui-in-progress-chip.md`
+
+It has the whole ask: per-message `state`, queue position, and `started_at` from the runner, with the client rendering `In queue: n` / `In progress m:ss` and nothing when answered. That's everything an implementer needs, so it doesn't depend on my paraphrase surviving.
