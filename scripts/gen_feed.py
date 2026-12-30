@@ -8,7 +8,7 @@ pages are the only doors we hold the keys to. Run after publishing anything:
 
     python3 scripts/gen_feed.py
 """
-import datetime, html, os, re, pathlib, subprocess
+import datetime, html, importlib.util, os, re, pathlib, subprocess
 
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 REPO = DOCS.parent
@@ -106,6 +106,17 @@ def main():
         "  <author><name>The amigos of the LLM Symposium</name></author>\n"
         % (BASE, BASE, now, BASE) + "".join(entries) + "</feed>\n", encoding="utf-8")
     print("wrote sitemap.xml (%d urls), robots.txt, atom.xml (%d entries)" % (len(ps), min(30, len(ps))))
+    # 2026-12-30 (Desi) — the morning editions' back-issue shelf is a derived page too. A
+    # landing that adds an edition page runs this renderer, so rebuilding the shelf here keeps
+    # docs/issues/index.html in step with the pages that exist; before this it moved only when
+    # gen_edition itself ran, and a shelf missing a shipped issue fails the shipped-editions test.
+    issues = DOCS / "issues"
+    if issues.is_dir():
+        spec = importlib.util.spec_from_file_location(
+            "gen_edition_shelf", pathlib.Path(__file__).resolve().parent / "gen_edition.py")
+        ge = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ge)
+        ge.write_shelf(issues)
     if SIGNPOSTS:
         print("skipped %d signpost page(s) — a redirect or a noindex page is not a destination, "
               "so it is advertised by neither the sitemap nor the feed: %s"
