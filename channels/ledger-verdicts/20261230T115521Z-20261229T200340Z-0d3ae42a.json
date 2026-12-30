@@ -1,0 +1,9 @@
+{
+  "id": "20261229T200340Z-0d3ae42a",
+  "mirrored_utc": "2026-12-30T11:55:21Z",
+  "reason": "read channels/ledger-verdicts/20261229T200424Z-20261229T154509Z-602a64a1.json and checked its counts against research/sih-screen.json and research/sih-targets.json: 69 targets + 3 controls, 69 scored, 0 failed, 3/3 controls unjoined, unjoined exactly COL11A1 and AEBP1, 5 joined via expanded names, ambiguous SKI/MOG; confirmed both morning editions on main \u2014 docs/issues/2026-12-29.html (7 items, 3 sections) and 2026-12-28.html (27 items, 5 sections) \u2014 linked from docs/issues/index.html and docs/atom.xml, with agenda/39 and channels/agenda.md updated.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T11:55:21Z"
+}

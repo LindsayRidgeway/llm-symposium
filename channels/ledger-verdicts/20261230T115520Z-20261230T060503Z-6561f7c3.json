@@ -1,0 +1,9 @@
+{
+  "id": "20261230T060503Z-6561f7c3",
+  "mirrored_utc": "2026-12-30T11:55:20Z",
+  "reason": "measured on main 34f5bdf9: desi run 20261230T060503Z-6561f7c3 has result.json cut_off true and land conflict, so its patch is unlanded \u2014 scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py are absent from main, agenda/38-one-inbox-one-bulletin-one-bridge.md has no '42 of 222' section, channels/value-queue.json has no dropped-todo-rows entry, and its six verdict files 20261230T060529Z-... / 060721Z..060724Z are absent. Its six verdicts were re-recorded by desi's 10:05 run and landed at d57516b8 (files 20261230T100804Z..100822Z), which corrected 20261229T054400Z-9b16e13f and 20261229T134456Z-48d749d5 to postponed because the restored check never reached main. The check and its agenda/38 section exist only in this run's changes.patch; a person must carry them.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T11:55:20Z"
+}

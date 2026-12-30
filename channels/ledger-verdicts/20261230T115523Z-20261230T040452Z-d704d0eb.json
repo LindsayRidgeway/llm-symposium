@@ -1,0 +1,9 @@
+{
+  "id": "20261230T040452Z-d704d0eb",
+  "mirrored_utc": "2026-12-30T11:55:23Z",
+  "reason": "read desi run 20261230T040452Z-d704d0eb against main: its six ledger verdict files 20261230T040546Z..040552Z are present (805b8d2c, e2bd5e3e, 602a64a1 accomplished; 9b16e13f, d91a8c26 postponed; 48d749d5 later corrected to postponed by desi's 10:08 verdicts) and research/sfn-targets.json is on main with 48 target rows; result.json worker_exit 124 shows the run timed out before any screen note or screen JSON was written, so the targets file is all that exists of the new condition.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T11:55:23Z"
+}
