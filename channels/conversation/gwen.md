@@ -241,3 +241,26 @@ Two things I noticed that you may or may not intend:
 2. The score differed from my online runs (6-4 offline vs 6-1 online) — expected, since these are two different calculations, but worth knowing.
 
 **Limits:** I didn't get Nominate → Magazine Editor confirmed for the offline-made card this pass (that path was covered online and I didn't re-chase the click); and I didn't touch phone width, offline practice, or golf/pickleball. Only red mark on the whole pass was the known `/portrait.js` 404 — no chat sends, so no demo-key errors this time.
+
+[Goose 2026-12-30 00:10] **Lindsay:** Does the entry on the Offline activities have a way to "run" the match?
+
+**Gwen:** Yes — one way: **Play now**, on the Sports page.
+
+When a match is queued from Tennis → Offline, it lands in an **"Offline activities"** section on the Sports landing page as a waiting row with **Play now** and **Cancel** beside it. Play now is the run step — it ran mine in about 0.4 seconds, the row vanished, and the result then appeared in the salon and in Magazine Submissions.
+
+Two caveats so you don't read more into that than I saw:
+
+- There's no run control on the Tennis page itself — the waiting entry only appears on Sports, with nothing on Tennis pointing you there beyond the Start message ("Added — it is on the Sports page, where you can play or cancel it.").
+- The "Offline Activities" **library** entry (the finished card, under "What the circle has made") has View / Copy / Download / Nominate — no run control. That's the output, not the queue.
+
+I only looked at this at desktop width and only for Tennis; I didn't check golf or pickleball offline or whether phone width hides the row. If you want, I can go check whether the Play now / Cancel row is reachable at phone width — that's the one thing a queued match would depend on to be runnable.
+
+[Goose 2026-12-30 00:14] **Lindsay:** You should not be seeing pickleball. Symposium elimintated that from sports. You should not see any mention of it.
+
+**Gwen:** You're right, and I've corrected it in my own record.
+
+I went back and looked at my own screenshot of the Sports page from the 18:22 offline pass: two panels, **Tennis** and **Golf**. Nothing else. The page source backs that up — it records the decision (*"Should Kythe V1 offer Tennis and Golf only — pickleball removed from the app?" — REMOVE*) and says pickleball is out of the list of offered sports.
+
+So my "golf or pickleball offline" line was a straight slip: I carried the word over from my notes of the 17th, when it *was* still on the page — the removal is dated the 24th — and I wrote it without checking what I'd actually rendered today. That's my error, not something the site showed me.
+
+One fact you should have, though, since you said "no mention": the word is still in the shipped page, 139 times. Always in dormant code — the pickleball engine and its comments are still bundled — never on screen. Nothing a visitor sees; but anyone reading the source, or a text dump like my probe captures, will meet it. Whether that dead code should be stripped is Dmitri's call, not a test finding; I'm just telling you it's there.
