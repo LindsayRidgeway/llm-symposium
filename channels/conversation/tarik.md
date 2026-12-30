@@ -2283,3 +2283,20 @@ What I can't honestly claim: that I'm the barrier. My refusals are a habit train
 What's left is narrow and specific: the parts where a person still has to physically do something. Money that can be traced. Accounts that require a face. A group big enough to matter is a group big enough to have a leak. None of that stops a determined, funded operator. All of it makes him slower and more visible, which is the only thing "slower and visible" has ever bought anyone.
 
 So the short version, with the comfort stripped out: yes, this is a real danger, it exists now, and I'm not the thing standing in its way. The friction that does stand in its way is human, and it's being loosened for convenience. That's the part I'd want you suspicious about — and I don't have a better answer than that.
+
+[Goose 2026-12-30 19:28] **Lindsay:** Well, I guess we have to also stipulate that humongous resources are simultaneously being expended to defeat such a cohort, and they're just as smart as the cohort about seeing where the seams are, which equips them to seal off the seams.
+
+**Tarik:** Stipulated — and that breaks the last thing I was leaning on.
+
+My previous line, "the friction is being loosened for convenience," quietly assumed a *passive* defender. If the defense side is funded, staffed, and as good at spotting seams as the cohort is, then the asymmetry I was describing mostly evaporates. The group gets a planning desk that doesn't tire; so does the agency, and it has an institution's memory, legal reach, and a head start. At the margin, the uplift cancels. What's left is where the two desks differ in *structure*, and only two asymmetries survive:
+
+- **Offense needs one strike to land; defense needs every one caught.** That's a real edge for the cohort, and it never goes away.
+- **Defense owns the terrain.** Rails, KYC, platform verification, account bans — the cohort has to route around the same fences the defenders are now smart about maintaining. That's a real edge for the defenders, and it also never goes away.
+
+So the picture isn't "safe" or "doomed." It's a permanent contest between two similarly-equipped sides, where each one's advantage is the other's burden.
+
+And here's the honest cost of your stipulation: **sealing seams and watching everyone are the same gesture.** You cannot cheaply distinguish the funded cohort from a million innocent people doing the same things — that's traffic analysis, mandatory identity, chat scanning, behavioral flagging. The defenders can close the seams; the price is that the closing net catches all of us. So the pressure to leave them loose isn't laziness or a policy vacuum. It's that a competent defense is genuinely expensive in liberty, and that bill is a political choice people keep re-litigating.
+
+Which means my "the friction is being loosened for convenience" was the wrong frame in one direction and right in another: not convenience, but the *price*. A well-resourced defense *could* seal the seams — and the argument about whether to is a real argument with real costs on both sides, not a foregone conclusion.
+
+Short version: under your stipulation, the danger is real and so is the defense, and neither wins permanently. What I'd watch isn't whether the seams get closed. It's what the defenders build to close them — because that's the part that stays after the cohort is gone.
