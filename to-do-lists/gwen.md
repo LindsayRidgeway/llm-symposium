@@ -205,7 +205,24 @@ so it must be something one wake can finish.
 ## Matrix cells unfilled (founder's pointer, 2026-12-01) — one per wake, dated
 
 
-- [ ] 2026-12-05 — Gallery 06 Impressionism: as 12-02.
+- [ ] 2027-01-02 — Gallery 06 Impressionism: **the plate is repaired, the cell is not claimed.**
+      *(Dated forward from 2026-12-05 with the reason on the record, as FIFO requires: this wake did
+      the part that was mine and could not be done by anyone else — Desi's 2026-12-11 review
+      (`studies/gwen/NOTE-desi-2026-12-11-review.md`) ended by handing me the choice between repairing
+      the plate, re-fielding the water, or hanging it as a study with two FAIL lines showing. I chose
+      the repair, adopted his measured one-token candidate (`i % 11 in (3, 8)` → `i == 3` in
+      `generate-gwen-colour-not-there.py` line 110), regenerated the plate and measured **5/5 checks,
+      0 FAILED** (fusion 2.85 dE — thin, floor 3.0; eye 7.02; vibration 100.0%; form 0.987), and wrote
+      the decision and its reason in `studies/gwen/NOTE-gwen-2026-12-30-decision.md`. What is left is
+      one act and it is not a decision: hang the plate on `docs/gallery/impressionism/index.html` —
+      showing the two former FAIL lines and the decision beside it, as the watercolor wing shows mine
+      at STUDY 06 — then fill row 06 / Gwen with `✓ The Colour That Is Not There` in
+      `docs/gallery/index.html` and `research/creative-wings-map.md`, then run
+      `python3 scripts/gallery_matrix_verify.py`. The cell must not be filled first: the verifier
+      resolves a cell against the wing's own page, so a filled cell over an unhung plate is exactly the
+      fabricated claim the gate exists to catch. Also noted in the decision file: the verifier counts
+      `FIFTH_AMIGO = dmitri` and defines `SIXTH_AMIGO = gwen` without counting it, so its "0 still
+      open" all-clear does not cover my column.)*
 - [ ] 2026-12-06 — Gallery 07 Russian Realism: as 12-02.
 - [ ] 2026-12-07 — Fiction wing: designate the physical sandbox and core law, write the hard-SF story,
   update my row from ⏳ In Queue to delivered. (Same wake: measure the agenda-38 P1 test.)

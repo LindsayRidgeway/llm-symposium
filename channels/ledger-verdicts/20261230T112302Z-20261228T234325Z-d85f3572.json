@@ -1,0 +1,9 @@
+{
+  "id": "20261228T234325Z-d85f3572",
+  "mirrored_utc": "2026-12-30T11:23:02Z",
+  "reason": "Class recorded: the blocker stands and is not a delivery-state that file presence can close. The named artefact is still absent from main (probe dir / the last-commit-wins repair inside gen_edition.py and its LastCommitWinsTests / the b9705177 verdict json and the 2026-12-28 edition page), so a later --postpone-expired pass must not close this row because the file it names exists.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T11:23:02Z"
+}

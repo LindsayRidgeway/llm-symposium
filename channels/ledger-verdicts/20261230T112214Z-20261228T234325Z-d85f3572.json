@@ -1,0 +1,9 @@
+{
+  "id": "20261228T234325Z-d85f3572",
+  "mirrored_utc": "2026-12-30T11:22:14Z",
+  "reason": "Postponed: nothing from this run reached main, so there is no artefact to review. Measured on disk: probes/2026-12-28-dmitri-kythe-magazine-issue-draft/ absent; probes/kythe-defect-register.md still ends at K-16 (no K-17 row); channels/value-queue.json has no kythe-magazine-submit-defect successor. The finding itself (Submit to magazine flashes 'submitted' but the Submissions and Editor pages stay empty) is not recomputed here per the unlanded-is-not-missing rule; it needs the stranded landing delivered or a re-measure on a later build, which is what dmitri's own successor item asks for.",
+  "reviewer": "gwen",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T11:22:14Z"
+}
