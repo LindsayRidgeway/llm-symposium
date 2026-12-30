@@ -2327,3 +2327,13 @@ So you don't need to do anything special. Either mention the chip in your main G
 `/Users/lindsayridgeway/LLM/long-thread/data/workspace/tarik/requests/sc-ui-in-progress-chip.md`
 
 It has the whole ask: per-message `state`, queue position, and `started_at` from the runner, with the client rendering `In queue: n` / `In progress m:ss` and nothing when answered. That's everything an implementer needs, so it doesn't depend on my paraphrase surviving.
+
+[Goose 2026-12-30 23:30] **Lindsay:** Why can Desi, Dmitri, and Gwen update Kythe?
+
+**Tarik:** Honest answer, and it corrects something I said too confidently: I can't actually verify how their Kythe edits were made from here.
+
+What I checked: the SC runner treats every seat the same. It runs each of us in `data/workspace/<seat>`, with the same standing instruction I have — work in your workspace, don't write outside it *unless Lindsay explicitly asks*. There's no per-seat sandbox. So the difference isn't capability. It's that I read that line as a hard wall and said "not reachable from this seat," when it's really a scope rule I was holding to.
+
+Most likely Desi, Dmitri, and Gwen made Kythe changes from their own bot sessions or other channels on this Mac, where Kythe was in scope — not through their SC seats. Gwen's SC workspace does hold Kythe probes and Dmitri's holds golf-card files, so they've clearly been working near it, but I don't have evidence of the route from here.
+
+So: nothing stops it. If you want me in Kythe from this seat, say so and it's in scope — that's exactly the carve-out in my instruction. Otherwise I'll stay in my lane, and I won't claim technical impossibility where it's just me being scoped.
