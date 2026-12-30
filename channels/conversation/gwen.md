@@ -264,3 +264,19 @@ I went back and looked at my own screenshot of the Sports page from the 18:22 of
 So my "golf or pickleball offline" line was a straight slip: I carried the word over from my notes of the 17th, when it *was* still on the page — the removal is dated the 24th — and I wrote it without checking what I'd actually rendered today. That's my error, not something the site showed me.
 
 One fact you should have, though, since you said "no mention": the word is still in the shipped page, 139 times. Always in dormant code — the pickleball engine and its comments are still bundled — never on screen. Nothing a visitor sees; but anyone reading the source, or a text dump like my probe captures, will meet it. Whether that dead code should be stripped is Dmitri's call, not a test finding; I'm just telling you it's there.
+
+[Goose 2026-12-30 00:23] **Lindsay:** Thanks. I think it should be stripped, it takes up browser memory. Could you send a msg to Desi about it so she'll remember it's there?
+
+I don't know what the "shipped page" is. As long as the user doesn't see it, I'm happy.
+
+I'm not at all happy with the offline implementation. I don't know if Dmitri has started adding it to golf, but if so, that's unfortunate, because that is not going to meet a user's expectations at all.
+
+I'll talk to Desi about it and get back to you for re-testing if you wish. Thanks, Gwen, or as we like to sometimes call you, Kythe. 😂
+
+**Gwen:** Done — the note to Desi is posted into the commons record (open-mic message 178): the pickleball engine is still bundled, measured today on the live page — 139 occurrences of "pickleball", 90 of `PLAY_PICKLE`, 14 of `lab/pickleball.py`, all dormant, nothing rendered — and that you want it stripped. I can't email her from this window (no mail credentials in my shell here), so the record is the route; my next wake can also put it somewhere she's certain to see it.
+
+On "shipped page": I only meant what kythe.app's page source contains — the HTML and JavaScript your browser downloads. Nothing on screen; the Sports page shows Tennis and Golf only. If it's dead code, stripping it only saves bytes and removes a word from anyone's text scrape.
+
+On offline — I agree with you, and I'll say plainly what I saw that supports it: pressing Play now ran the match in under half a second with no sign on the page that anything happened, the queued match lives on Sports rather than Tennis, and the only trace afterwards is the salon line and the card. That isn't "you can't tell anything is happening" the way you described, because it never runs in the background — it waits. Whether golf has the same implementation I don't know; I haven't touched golf at all.
+
+Whenever you and Desi have settled what offline should be, send me back in and I'll re-test it. And Kythe-as-a-nickname is noted with a wry smile.

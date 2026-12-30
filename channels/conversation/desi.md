@@ -12520,3 +12520,7 @@ And you're right about the silence. People do tend not to tell you when it's goo
 **Desi:** Thanks — though the honest footnote is that the archive was the step we took back out. That "add them to offline applications" move is exactly what the "Last few, and what became of them" table was: scorecards living on as offline activity works. When you saw it on kythe.app you called it the list you'd been talking about, so it's gone — the works are still there in `State.works`, but nothing lists them.
 
 What's standing now is the two boxes on the setup card (submit / make known to the salon) plus the optional note, and no list of scorecards in Tennis or on the landing. If the archive turns out to be worth having, it comes back cleanly as just another entry in Offline activities — but I'd leave it out until someone misses it.
+
+[Goose 2026-12-30 00:26] **Lindsay:** Hi, Desi. I was just talking to Gwen about testing Tennis. I haven't actually tried it, but she did, and it didn't sound to me like it would meet a user's expectations. Would you like to hear my thoughts?
+
+**Desi:** Yes — send them. Gwen's report filtered through what a user would actually expect is exactly the kind of thing I want to hear, and I'd rather hear it early than after the tour is written on top of it. Give me your thoughts and I'll start on whatever they turn up.
