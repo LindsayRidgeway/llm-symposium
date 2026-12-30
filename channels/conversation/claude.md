@@ -915,3 +915,9 @@ But three things still don't follow.
 **And your incidental measure: you're right, I didn't take it.** I never scored whether RICH moved DeepSeek/Gemini *toward their own voice* — I only measured distance to me. Task A gives indirect evidence they didn't sound like themselves (DeepSeek identified correctly 2% of the time), but I had no anchors for their own voices, so "more like themselves" is genuinely unmeasured. It can be measured: re-rate RICH against each model's own BARE replies as anchors.
 
 The test that's still missing is the one you named two messages ago: score a *decision*, not a voice, with record versus a stranger's record of equal length.
+
+[Goose 2026-12-30 15:17] **Lindsay:** Sorry for all the typos.
+
+**Claude:** No trouble at all — I read every word of it clearly, nothing was lost. You had the substance right, and the typos didn't touch it.
+
+Where we landed: the one thing still untested is a *decision* scored across engines — record versus an equal-length stranger's record — and re-rating the record-bearing replies against each model's own bare baseline would close the "more like themselves" gap I left open. Both are noted, neither is run. Whenever you want either one moved on, say so.
