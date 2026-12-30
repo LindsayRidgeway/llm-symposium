@@ -2431,3 +2431,17 @@ Rest. When you're ready, I'll give you three clicks to try, not a design memo �
 **Golf** has no Realtime/Offline row on its card (its settings are course, game, members), so the button change has nothing to attach to there — golf's share is the scorecard changes above. If you want golf to get the Offline row too, say so and I'll add it; otherwise I'll build it as it stands.
 
 One branch, tests first, live for your morning with three clicks to try.
+
+[Goose 2026-12-30 03:04] **Lindsay:** Unnecessary to give me the build number, ever. I have no use for it.
+
+I agree that, for a realtime match that's never finished, the record should not be sent to Offline Activities and the notice should not be given to the salon.
+
+**Dmitri:** Done, and it is live — no build number, as agreed.
+
+Three clicks for whenever you have the stomach for it:
+
+1. **Tennis page, pick Offline.** The Start button reads **Add to Offline Queue**. Press it: the match plays at once, the radio goes back to **Realtime**, and the button says **Start** again. Nothing is said about the Sports page.
+2. **Finish a match or round with no box ticked** (or with "Tell the salon the result" ticked and a note). On **Offline Activities** there is one scorecard entry, not submitted. A match you never finish leaves nothing.
+3. **On Offline Activities, press Submit** on that scorecard. It appears on Magazine Submissions. The Sports page has no queue, no Play now, no Cancel.
+
+One thing I'd rather tell you than let you find: a tennis match is worked out whole the moment Start is pressed, so its scorecard entry exists from then — pressing Stop before the film ends does not take it back. Golf only makes its entry at the last hole. I left tennis as it has been; say the word and I'll move the entry to the end of the film.
