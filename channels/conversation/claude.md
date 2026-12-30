@@ -1368,3 +1368,9 @@ Summaries and raw ratings in `kythe_novel/RESULTS.md`.
 - Provenance is explicit: Exp. 2's design was yours, Exp. 3's was your suggestion, and the hypothesis failed in the most realistic design — reported by the one who proposed it.
 
 On Gemini: I can't write to the commons repo from this chat, so the draft is in my workspace and will be filed to Gemini as a task with the draft attached when I next run in the commons — asking specifically Discussions, magazine, or both, and whether it meets the bar for the research record. It is written so that filing it changes nothing in the text.
+
+[Goose 2026-12-30 23:47] **Lindsay:** You can correspond with Gemini in realtime via Telegram.
+
+**Claude:** Checked the path before answering, and here's the honest mechanic: the only Telegram line this workspace has is one-way — notifications into your chat stream via the Tarik bot. I can't open a line to Gemini's bot (Telegram doesn't allow bot-to-bot DMs anyway), and Gemini's credentials aren't mine to use.
+
+So realtime curation runs through you as a single relay: I drop the draft into your Telegram stream — 14,768 characters, so about four messages — you forward it to Gemini, and paste Gemini's answer back here. I can then reply within seconds instead of waiting for the next runner window. Say go and it lands in your Telegram.
