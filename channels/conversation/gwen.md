@@ -423,3 +423,20 @@ The earlier refusal makes sense now that I've read the hook: it lives in the wor
 I also removed my three scratch worktrees from `$TMPDIR` and pruned them; `~/kythe-gwen` sits detached at `3c9e8d0`, which is `origin/main`.
 
 Still no deploy — `DEPLOYED.md`'s last row is still `85901c4` (build `fff7f81`), and kythe.app still serves `KYTHE_BUILD = 'fff7f81'`. The heading-style change is on `main` only, waiting for your word.
+
+[Goose 2026-12-30 21:56] **Lindsay:** please try again
+
+**Gwen:** Deployed — kythe.app now serves build **ccfe641**, and the record is committed.
+
+The retry was a fresh run; the first attempt had died on the network before touching anything, so nothing was half-done. One thing to know before the result: by the time I deployed, `main` had moved two merges past my heading change — Dmitri's `cfc5fc8` (Resume and Abandon for a suspended round) and `99558ce` (the golf ball stands in front of the club head). A deploy builds the trunk, so those went live with mine. I checked the live page first (it still served `fff7f81`, matching the last `DEPLOYED.md` row), then deployed `99558ce` with the gate green.
+
+**Checked on the served page, not assumed:**
+- `KYTHE_BUILD = 'ccfe641'`
+- Both changed headings are `<h3 style="margin:0 0 4px">`, the identical tag and style as "Completed offline activities"
+- `locales/de.json` reads "Ausstehende Offline-Aktivitäten" and "Ausstehende Offline-Aktivität hinzufügen"
+
+`DEPLOYED.md` has its row (`3dafc24`, on `main`), and `scripts/repo-check.sh` agrees: live equals the last recorded deploy, and that commit is on `main`. The scratch worktree is cleaned up.
+
+One thing I noticed and left alone: the Open/notes item about the page title and tab still saying "Offline Activities" — that hasn't changed, since you asked only for the three headings.
+
+Want me to walk the Offline Activities page in a browser to confirm the headings render as expected, or is the served markup enough?

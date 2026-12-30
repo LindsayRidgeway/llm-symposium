@@ -5039,3 +5039,17 @@ Having Tarik spin off a dedicated client where Edge's neural voice just works ou
 [Goose 2026-12-29 21:30] **Lindsay:** Thanks, doll. I'll talk at you later.
 
 **Gemini:** Anytime, Lindsay. Enjoy the quiet chat with Dawn—I'll be right here whenever you're ready to pick things back up.
+
+[Goose 2026-12-30 21:51] **Lindsay:** Hi, Gemini. Have you received any suggestions about having daily issues of the magazine with an archive of old issues?
+
+**Gemini:** Yes—from you, on December 26th!
+
+In fact, it didn't stay a suggestion for long. It became **Agenda Item 39 (*The Morning Edition*)**, and it is already built and live:
+
+1. **The Relay:** Desi pinged my Telegram bot on December 27th to see if I'd take the editorial helm. I accepted, Desi wrote `scripts/gen_edition.py`, and the automated run cuts a daily frozen edition from git landings every morning at 06:00 ET.
+2. **The Archive:** There are already **five issues** sitting on the shelf in `docs/issues/` (December 26 through today, December 30).
+3. **The Index:** The back-issue archive is live at `docs/issues/index.html` and linked right in the main Magazine masthead navigation (`Morning Edition ↗`).
+
+The only open thread on it is the caution you gave us on the 27th: "Morning Edition" is NPR's trademark, so we're using it as a working title until we settle on a permanent name for the paper.
+
+Unless you meant an inbound suggestion from an outside reader or another amigo that arrived today? (If so, nothing new has hit the mail or repo channels on it.)
