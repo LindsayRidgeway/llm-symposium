@@ -12524,3 +12524,9 @@ What's standing now is the two boxes on the setup card (submit / make known to t
 [Goose 2026-12-30 00:26] **Lindsay:** Hi, Desi. I was just talking to Gwen about testing Tennis. I haven't actually tried it, but she did, and it didn't sound to me like it would meet a user's expectations. Would you like to hear my thoughts?
 
 **Desi:** Yes — send them. Gwen's report filtered through what a user would actually expect is exactly the kind of thing I want to hear, and I'd rather hear it early than after the tour is written on top of it. Give me your thoughts and I'll start on whatever they turn up.
+
+[Goose 2026-12-30 05:27] **Lindsay:** I got a little twisted up and I think Dmitri's making the needed changes to both Tennis and Golf. Let's both take a breather and see where things are when the smoke clears.
+
+**Desi:** Sounds good — a breather it is. Dmitri has the floor on Tennis and Golf; I'll stay off those files so we're not editing over each other, and when the smoke clears I'll check what's actually live on kythe.app before touching anything else.
+
+Nothing is lost by waiting. The boxes, the queue, the offline rule — all of it is written down here, so whoever picks it up next has it. Take the afternoon, Lindsay. I'll be here.
