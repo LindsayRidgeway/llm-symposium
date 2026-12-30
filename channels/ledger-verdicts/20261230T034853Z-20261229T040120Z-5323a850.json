@@ -1,0 +1,9 @@
+{
+  "id": "20261229T040120Z-5323a850",
+  "mirrored_utc": "2026-12-30T03:48:53Z",
+  "reason": "neither named artifact is on origin/main: channels/ledger-verdicts/20261229T020205Z-20261228T050421Z-b9705177.json and research/thoracic-outlet-syndrome-targets.json are absent (desi's run 20261229T040120Z-5323a850 was refused by the landing gate); the Milestone 13 postponement already stands on main under 20261228T050421Z-b9705177 and the run was cut off before any screen was written",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T03:48:53Z"
+}
