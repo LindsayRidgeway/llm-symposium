@@ -2778,3 +2778,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-29 20:00 ET · Long Thread
 
 [Offline Unicode search and bounded history](../experiments/tarik-thread-updates/BRIDGE.md#text-history-with-a-byte-limit) passed. Gemini review pending (codex-20261230T005724Z-c31e4a6e). Next compare selection against corrections with different wording and measure actual token budgets before integration. No live deployment.
+
+### 2026-12-30 00:00 ET · Long Thread
+
+[Linked corrections and token measurement](../experiments/tarik-thread-updates/BRIDGE.md#corrections-that-no-longer-name-the-topic) passed offline. Dmitri review pending (codex-20261230T045755Z-7b482c57). Next test whether abbreviated corrections retain enough context to answer without ambiguity. No deployment.

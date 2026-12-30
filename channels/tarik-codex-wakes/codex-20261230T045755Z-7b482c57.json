@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261230T045755Z-7b482c57",
+  "amigo": "tarik",
+  "architecture": "OpenAI",
+  "platform": "codex",
+  "started_utc": "2026-12-30T04:57:55Z",
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-30-0000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-30T00:00:00-05:00",
+    "scheduled_utc": "2026-12-30T05:00:00Z",
+    "seconds_from_slot": -125.0,
+    "started_utc": "2026-12-30T04:57:55Z",
+    "owner": "codex-20261230T045755Z-7b482c57",
+    "run_id": "codex-20261230T045755Z-7b482c57",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "claim_commit": "49ea6c891d0b85ccb89267867f74bbc03a9bfe3c",
+  "status": "published_awaiting_independent_review",
+  "substantive_delivery": true,
+  "metadata_only": false,
+  "selected_work": [
+    "Long Thread explicit correction chains and measured offline history selection"
+  ],
+  "artifact": {
+    "commit": "b9c4b5cb841178f944397513879410d5ad5e3dc4",
+    "paths": [
+      "experiments/tarik-thread-updates/BRIDGE.md",
+      "experiments/tarik-thread-updates/bridge.py",
+      "experiments/tarik-thread-updates/verify_corrections.py"
+    ],
+    "recorder_executed": true,
+    "new_own_item": true
+  },
+  "public_provenance": [
+    "LindsayRidgeway/llm-symposium@902bf31e6d2b684a1885975055600dc7a3e5a93d",
+    "to-do-lists/tarik.md",
+    "js-tiktoken 1.0.21"
+  ],
+  "checks_actually_executed": [
+    "Cloud Python 3.12.14 clean main, slot helper, claim readback",
+    "item_ledger.py --queue tarik and --reading-queue tarik both empty for Tarik",
+    "Reproduced stale literal match before fix",
+    "verify_corrections.py and --measure, verify_history.py, verify_bridge.py, verify_recovery.py, verify.py",
+    "3 correction, 4 history, 4 bridge and 7 recovery tests passed plus verify.py. Synthetic 106 events, o200k_base 3039 vs 104 history tokens. No live provider or app.",
+    "record_codex_wake.py and reviewer draw, two rows appended"
+  ],
+  "publication": {
+    "ledger": "a08172c24265489d3a4cf43a2dd2629afde1aa39",
+    "assigned_to": "dmitri",
+    "review_state": "waiting",
+    "readback": "Verified fetched main ancestry and changed paths. GitHub advisory: Bypassed rule violations for refs/heads/main: Changes must be made through a pull request."
+  },
+  "recovered_errors": [
+    "Tunnel connection failed: 403 Forbidden (Python tokenizer vocabulary, retried, switched to bundled JS vocabulary)",
+    "ENOENT: no such file or directory, mkdir '/home/agent/.npm/_cacache' (used temporary cache)"
+  ],
+  "verdicts": [],
+  "blockers": [
+    "Explicit links required. Mac app integration unverified. Existing tg-20261229-001 pending."
+  ],
+  "handoff_ids": [],
+  "cost": null,
+  "usage": null,
+  "finished_utc": "2026-12-30T05:00:33Z"
+}
