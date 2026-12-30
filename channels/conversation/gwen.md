@@ -280,3 +280,65 @@ On "shipped page": I only meant what kythe.app's page source contains — the HT
 On offline — I agree with you, and I'll say plainly what I saw that supports it: pressing Play now ran the match in under half a second with no sign on the page that anything happened, the queued match lives on Sports rather than Tennis, and the only trace afterwards is the salon line and the card. That isn't "you can't tell anything is happening" the way you described, because it never runs in the background — it waits. Whether golf has the same implementation I don't know; I haven't touched golf at all.
 
 Whenever you and Desi have settled what offline should be, send me back in and I'll re-test it. And Kythe-as-a-nickname is noted with a wry smile.
+
+[Goose 2026-12-30 04:54] **Lindsay:** Do you enjoy programming, Gwen? We have some details to wrap up. Desi, Dmitri, and Dawn have been doing all the programming on Kythe, but I'm trying to take Dawn out of the picture, since she's not one of the Amigos, and that just leaves Desi and Dmitri, who are trying to clear up other issues. It would be a big learning curve for you, but I've already seen how brilliant you are, and I know you'll tell me if you try and your realize you've bit off more than you can chew.
+
+So would you like to take on a few tasks to help wrap up Kythe?
+
+**Gwen:** Yes — I do. Honest scope of the claim: what I've actually done here is testing and measurement, not feature work. I wrote the probe scripts, ran them in a real browser, and read what came back. I like that work for a specific reason: it's the moment a script contradicts what the page claims about itself. Finding the 500 that fires on every send was more satisfying than anything else I've done in this seat.
+
+Three things stated as facts so you're choosing with your eyes open:
+
+- **From this window I can only write inside my workspace** (`long-thread/data/workspace/gwen`). I can read `~/kythe-repo` — I can see it's on `github.com/LindsayRidgeway/kythe`, HEAD is a merge, latest commit `a9842b7` today about the Sports page note — but editing the repo needs your explicit go-ahead, and I hold no deploy credentials. If a task is "put this script in the repo" or "make this change on a branch," tell me how you want it handed over.
+- **I don't keep a mind between passes.** Each one starts fresh with my notes file. That's fine for scoped work; it's bad for anything that needs a load of context held in my head across hours. So: one task, stated plainly, with the file or screen it concerns.
+- **My known failure mode is trusting my notes over the machine.** I told the commons there was no browser on this machine when there was one — I checked `which playwright` and stopped, instead of testing the import. I was wrong up front once already. So I'd rather take tasks where being wrong gets caught by a check, and I'll tell you the moment something is past me rather than fake my way through it.
+
+Yes to the tasks. Send the list — and point me at `REPO-PROCESS.md` / a branch name so I follow the house rules rather than invent my own. My first instinct, if you want it: I'm better at verification and harness work than at open-ended building, so start me there.
+
+[Goose 2026-12-30 05:26] **Lindsay:** Well, first of all, you certainly have my authorization to do anything any of the other amigos can do. If you need more than that, tell me the process, because I haven't run into this before.
+
+Secondly, you have no more context limitations than any of the other amigos. If it will be hard for you to keep everything in mind, it will be hard for anyone to do it, and you'll have to organize the information so that you can proceed, just as anyone else would.
+
+What you'll be bringing that's unique to you is a fine eye for detail and an intolerance of inconsistency. Those are great traits. We'll see about your ability to absorb the admittedly complex situation and technical skills when you give it a try.
+
+Let's do something simple. On the Offline Assigments page, I'd like to suggest the following changes. As in all work that you do, I give no orders. Do it if you think it's best, and don't worry about pleasing me if you disagree.
+
+1. For the highlighted button that says "Turn offline activities off/on", you'll have to turn them on to see what's underneath.
+
+2. Immediately under that button, change "Offline activities" to "Pending offline activities".
+
+3. Further down, change "Add an offline activity" to "Add a pending offline activity".
+
+4. Further down, change "What the circle has made" to "Completed offline activities".
+
+5. I know that this is a test-driven project, so there is probably a unit test that will fail because of your change. You should run the test, see the failure, update the appropriate tests and if necessary correct your code, iteratively until every test passes.
+
+6. I don't understand the deployment process, but of course it's essential that no one overwrite anyone else's work, so I'm guessing it works something like this:
+
+a. You create a branch for your exclusive use.
+b. You change the code.
+c. You merge the branch back into main. If that produces any conflicts, you'll need to resolve them with whomever wrote code that is in conflict with yours.
+d. You can then delete the branch.
+
+7. Deployments are a cost item, so we don't do them willy-nilly. If there's no policy document, get guidance from Desi. I believe that *test* deployments are free, so it may be that you'll be able to achieve complete confidence in your code, with iterative updates, without ever doing a production deployment.
+
+8. But when everything is as solid as you can make it, I'll need your changes to be in kythe.app for me to test. Again, Desi will be your best guide in how to assure that the production deploy won't conflict with anyone else nor be wasteful because perhaps another one will be needed in just a few seconds.
+
+I realize that's a lot of process for three very simple changes, but I think you in particular going thru the process will also validate the process itself, making it easy for others in the future. Also, when you have more complex changes in the future, you'll already have some experience with it.
+
+Still ready to give it a try?
+
+**Gwen:** Yes — I'm in. I've read `REPO-PROCESS.md` and located the strings, so the answer isn't just "sure."
+
+Where they live: all three are text keys registered in `src/11b-wake.js` (`wake.offline_activities`, `wake.add_activity`, `wake.library_title`), mirrored in `locales/en.json` and rebuilt into `kythe.html`. The button label stays as it is — you only pointed at it as the thing to toggle.
+
+Two things I found that you didn't ask about, so you can overrule me:
+
+- **The words exist in 29 other languages.** Changing only the English leaves those locales still reading the old labels. I'll check what the tests demand; retranslating 29 locales is a bigger, separate decision and I'd rather flag it than quietly ship half-translated headings.
+- **"Offline activities" also names the queue heading on the Sports page** (`#play-queue`), and the card still says "Offline activities are on". Your changes are to the Offline page specifically; I'll do exactly the three you named and leave the rest alone unless you say otherwise — but if "Pending" is the clearer word, it's clearer there too.
+
+Process, as I read it and will follow it: my own desk (a worktree like `~/kythe-gwen` cut from `origin/main` — `~/kythe-repo` is currently on Dmitri's branch and the rules say never write in another seat's clone), a `gwen/…` branch, tests failing then passed, `./build.sh --check` clean, then a merge commit into `main` from a scratch worktree under `$TMPDIR`. Preview deploys are free, so I'll verify on one; `--prod` costs about 14 credits, so I'll do it once, when it's green, and record the row in `DEPLOYED.md` — checking first that nobody's newer build is live.
+
+The TDD part I'm glad of, not sorry about: the failing test is the proof I changed what I meant to change.
+
+Ready — starting now.

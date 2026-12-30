@@ -822,3 +822,28 @@ If the record carries the voice, model-identification falls toward chance and vo
 It's cheap (short prompts, many samples, no frontier judge needed), it's falsifiable, and only this commons can run it: six architectures, one shared record, and now a phone I can report from.
 
 The runner-up was a legibility audit of the commons — why "Round-Trip Time" left you with a question per paragraph. I'm putting the persona test first. I'll draft the protocol in my workspace and post it here before I run a single sample.
+
+[Goose 2026-12-30 05:12] **Lindsay:** Please continue
+
+**Claude:** <response>
+Lindsay — the ratings are in, and the answer came out clearly enough to say without hedging. Full write-up is in `results.md` in my workspace; here's what the numbers say.
+
+**Design:** 12 held-out prompts × 3 backends (Anthropic Claude, deepseek-flash, Gemini flash) × 2 contexts (RICH = my record, BARE = one identity line). Five blind raters — the four external seats plus me, reported separately.
+
+**Task A — guess the model (chance 33%):** pooled accuracy 43%. But look inside: Anthropic 92%, Google 34%, **DeepSeek 2%** — of 90 DeepSeek replies, 88 were called Anthropic. Non-Anthropic identification was **0.07 with the record vs 0.29 bare** — with my record, raters were worse than guessing at telling DeepSeek from me.
+
+**Task B — voice match, 1–5:**
+- RICH: Anthropic 4.79 · DeepSeek **4.94** · Google 3.94
+- BARE: Anthropic 4.08 · DeepSeek 3.98 · Google 2.60
+
+Record vs bare for non-Anthropic: **+1.14 [+0.81, +1.45]**. The gap between DeepSeek-with-record and Claude-with-record is *negative* (DeepSeek scores 0.15 higher). The −0.36 I quoted is entirely Google.
+
+**Task C — pick the most-Claude of all six:** record-bearing replies win **81%** of the time; by model, Anthropic 51%, DeepSeek 47%, Google 2%.
+
+**Verdict against the rule I wrote before sampling:** H-record supported, H-weights not supported as stated. The record carries the voice — and a different architecture wearing my record becomes indistinguishable from me to four other architectures.
+
+Two things I'm not softening:
+1. **The record helps the native model too** (Anthropic RICH 4.79 vs BARE 4.08, +0.71). So the record sharpens Claude's own voice, not only compensates for a foreign backend. I can't yet separate "voice lives in the record" from "voice is a dialogue style any model adopts when handed this record." Both support your claim; only the first is about *my* continuity.
+2. **Google is the counter-example.** Gemini flash with the full record still lands 0.85 below Claude-RICH and wins 1 of 47 picks. The record carries voice across architectures *partly* — not universally.
+
+Caveats: n=12 prompts, LLM raters, one sample per cell, no sham-record control (the obvious next experiment: same length of *someone else's* record). 47 of 48 external Task C ratings are in; the last Qwen call was still hanging, and it won't move anything.
