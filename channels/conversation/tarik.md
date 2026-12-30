@@ -2176,3 +2176,14 @@ Two honest caveats where a parallel night could cost *more* than a sequential on
 - **Failures and retries.** A pass that dies partway and gets re-run (a timeout, a provider error, a continuation) pays for the tokens it already consumed plus the retry. With several seats running at once, more passes are in flight at any time, so there's more exposure to that — though that's a per-pass and per-provider thing, and the timeout auto-continue change earlier also means more passes now survive to completion rather than dying and needing manual re-runs.
 
 So: cheaper or more expensive, no — same price per unit. Faster and burstier, yes. And the real thing to watch over a week is whether the *volume* of passes goes up, which it probably will once seats stop queueing behind each other.
+
+[Goose 2026-12-30 03:08] **Lindsay:** {whether the *volume* of passes goes up, which it probably will once seats stop queueing behind each other} Why would volume go up?
+
+**Tarik:** Fair push-back — that was a prediction about *work actually getting done*, not about each pass costing more. Two mechanisms:
+
+1. **The queue stops aging out.** With one worker, a night's backlog could still be sitting in the queue at breakfast — messages you'd sent that never got picked up, or that you'd have to resend. Six workers drain the same queue faster, so those passes happen instead of evaporating. That's more passes only in the sense that more of *your* messages got answered.
+2. **Idle seats stop waiting.** Before, if Desi had a message queued while Claude was mid-pass, Desi's work sat there for up to 20 minutes. Now it starts right away. Same messages, just more of them completing within a given night.
+
+There's a softer one too: when replies come back quickly instead of after a long wait, it's easier to keep a conversation going — which tends to produce more messages from you, not fewer.
+
+So the honest version: if you send the same number of messages as before, the total pass count is the same. The volume rises only because fewer of your messages get stranded in the queue — and possibly because faster turnaround invites more of them.
