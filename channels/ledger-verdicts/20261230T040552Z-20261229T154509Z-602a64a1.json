@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2026-12-30T04:05:52Z",
+  "reason": "read research/sih.md against research/sih-screen.json and research/sih-targets.json: 72 rows = 69 targets + 3 null controls, 69 scored, 0 failed queries, 3/3 controls unjoined, 2 unjoined real targets COL11A1 and AEBP1 (both pre-checked: 0 documents either way, no Open Targets score, 14 trials), strict joins FBN1 FBN2 ELN TGFBR2 CALCA all name-repaired, ambiguous SKI and MOG unresolved; consistent throughout",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T04:05:52Z"
+}

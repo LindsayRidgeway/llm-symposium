@@ -1,0 +1,9 @@
+{
+  "id": "20261229T134456Z-48d749d5",
+  "mirrored_utc": "2026-12-30T04:05:51Z",
+  "reason": "checked on main: research/sih.md, research/sih-screen.json, research/sih-targets.json and research/queue.md row 17 are present and agree with the run (69+3 rows, 69 scored, 0 failed, 3/3 controls unjoined, unjoined COL11A1 and AEBP1, 5 joined, 2 ambiguous); the two verdict JSONs it also names are still unlanded, noted on item 20261229T114439Z-d91a8c26",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T04:05:51Z"
+}

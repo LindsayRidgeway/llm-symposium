@@ -1,0 +1,341 @@
+[
+ {
+  "category": "null control",
+  "symbol": "ZQVXPT",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "mirzolane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "Plovenk",
+  "control": true
+ },
+ {
+  "category": "sodium channels / nociceptor excitability",
+  "symbol": "SCN9A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 9",
+   "Nav1.7"
+  ]
+ },
+ {
+  "category": "sodium channels / nociceptor excitability",
+  "symbol": "SCN10A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 10",
+   "Nav1.8"
+  ]
+ },
+ {
+  "category": "sodium channels / nociceptor excitability",
+  "symbol": "SCN11A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 11",
+   "Nav1.9"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 1"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "TRPA1",
+  "names": [
+   "transient receptor potential cation channel subfamily A member 1"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "TRPM8",
+  "names": [
+   "transient receptor potential cation channel subfamily M member 8"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "TRPV4",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 4"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "PIEZO2",
+  "names": [
+   "piezo type mechanosensitive ion channel component 2"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "P2RX3",
+  "names": [
+   "purinergic receptor P2X 3"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "P2RX7",
+  "names": [
+   "purinergic receptor P2X 7"
+  ]
+ },
+ {
+  "category": "sensory transduction channels",
+  "symbol": "ASIC3",
+  "names": [
+   "acid sensing ion channel subunit 3"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "NTRK1",
+  "names": [
+   "neurotrophic receptor tyrosine kinase 1",
+   "TrkA"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "NGFR",
+  "names": [
+   "nerve growth factor receptor",
+   "p75NTR"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "BDNF",
+  "names": [
+   "brain derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "NTRK2",
+  "names": [
+   "neurotrophic receptor tyrosine kinase 2",
+   "TrkB"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "NTF3",
+  "names": [
+   "neurotrophin 3"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "GDNF",
+  "names": [
+   "glial cell derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "ARTN",
+  "names": [
+   "artemin"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "GFRA3",
+  "names": [
+   "GDNF family receptor alpha 3"
+  ]
+ },
+ {
+  "category": "neurotrophin signalling",
+  "symbol": "SORT1",
+  "names": [
+   "sortilin 1"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "TNFSF13B",
+  "names": [
+   "tumor necrosis factor superfamily member 13b",
+   "BAFF"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "CXCL13",
+  "names": [
+   "C-X-C motif chemokine ligand 13"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "CXCL10",
+  "names": [
+   "C-X-C motif chemokine ligand 10"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "IL10",
+  "names": [
+   "interleukin 10"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "TLR4",
+  "names": [
+   "toll like receptor 4"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "C3",
+  "names": [
+   "complement C3"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "FCGRT",
+  "names": [
+   "Fc receptor and transporter",
+   "neonatal Fc receptor"
+  ]
+ },
+ {
+  "category": "immune / autoimmune",
+  "symbol": "MS4A1",
+  "names": [
+   "membrane spanning 4-domains A1",
+   "CD20"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "TTR",
+  "names": [
+   "transthyretin"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "SPTLC1",
+  "names": [
+   "serine palmitoyltransferase long chain base subunit 1"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "SPTLC2",
+  "names": [
+   "serine palmitoyltransferase long chain base subunit 2"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "ATL1",
+  "names": [
+   "atlastin GTPase 1"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "ATL3",
+  "names": [
+   "atlastin GTPase 3"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "GLA",
+  "names": [
+   "galactosidase alpha"
+  ]
+ },
+ {
+  "category": "hereditary / metabolic neuropathy",
+  "symbol": "ELP1",
+  "names": [
+   "elongator acetyltransferase complex subunit 1"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "TPSAB1",
+  "names": [
+   "tryptase alpha/beta 1"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "CMA1",
+  "names": [
+   "chymase 1"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "KIT",
+  "names": [
+   "KIT proto-oncogene receptor tyrosine kinase"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "FCER1A",
+  "names": [
+   "Fc epsilon receptor Ia"
+  ]
+ },
+ {
+  "category": "mast cell / neuroimmune",
+  "symbol": "MS4A2",
+  "names": [
+   "membrane spanning 4-domains A2"
+  ]
+ }
+]

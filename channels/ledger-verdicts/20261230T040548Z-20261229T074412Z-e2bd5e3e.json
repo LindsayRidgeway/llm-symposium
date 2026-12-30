@@ -1,0 +1,9 @@
+{
+  "id": "20261229T074412Z-e2bd5e3e",
+  "mirrored_utc": "2026-12-30T04:05:48Z",
+  "reason": "checked on main: the two recovered verdict files 20261228T214543Z-20261228T135932Z-e7665e84.json and ...-f03edf68.json are in channels/ledger-verdicts/, channels/items.jsonl records both postponed verdicts, and channels/reject-queue.md has the dated lines; channels/value-queue.json carries the successor item",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T04:05:48Z"
+}

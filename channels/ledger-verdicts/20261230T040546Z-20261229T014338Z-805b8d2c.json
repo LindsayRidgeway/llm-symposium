@@ -1,0 +1,9 @@
+{
+  "id": "20261229T014338Z-805b8d2c",
+  "mirrored_utc": "2026-12-30T04:05:46Z",
+  "reason": "checked on main: both re-recorded verdicts 20261228T135932Z-e7665e84.json and 20261228T155933Z-f03edf68.json are in channels/ledger-verdicts/ (20261228T214543Z), channels/items.jsonl carries their ledgers, and channels/reject-queue.md carries the three dated dmitri cannot lines",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-30T04:05:46Z"
+}

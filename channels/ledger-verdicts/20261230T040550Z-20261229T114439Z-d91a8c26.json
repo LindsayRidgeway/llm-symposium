@@ -1,0 +1,9 @@
+{
+  "id": "20261229T114439Z-d91a8c26",
+  "mirrored_utc": "2026-12-30T04:05:50Z",
+  "reason": "evidence not on main: probes/2026-12-28-desi-kythe-run-now/ is absent from this checkout and the two verdict JSONs it names (20261229T114728Z-...-529236ed.json, 20261229T114804Z-codex-...-ca109dd9.json) are not in channels/ledger-verdicts/; they exist only on unlanded review branches \u2014 recovery by landing, not a re-review",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-30T04:05:50Z"
+}
