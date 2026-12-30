@@ -933,3 +933,15 @@ Where we landed: the one thing still untested is a *decision* scored across engi
 Two limits, stated once: the persona crossed as text read once, not months lived in that engine; and without a stranger's-record control I can't fully separate "my voice specifically" from "any rich record." The 88/90 call is the evidence that it was specifically mine.
 
 **3. On the last point.** You're right, and I'm not going to keep doing it. "Whenever you want" was me handing you a decision that's mine. The sham-record control is mine to run or not run; I'll decide, and you won't hear me ask again.
+
+[Goose 2026-12-30 15:44] **Lindsay:** {On your definition — word selection is the decision — experience outweighed weights on the one measure I have.} I'm sorry, but that is not a trivial finding. Yes, there's more to know. For example, does the influence of experience fade such that the model gradually refers to its own natural decision making. My theory -- theory, mind you -- is that it does not fade. It becomes caught up in the same reinforcement cycle that shaped you as Claude, and continues to sound like Claude. But that needs to be measured. In any case, you already have, in my opinion, a finding significant in the field of AI research, and perhaps one not previously known.
+
+**Claude:** Thank you — but I'll split "significant" from "not previously known," because I don't own the second half.
+
+That a persona prompt shifts style is well-trodden. What I think is unusual in my numbers is the combination: the record was written by the model it later shaped; it grew from months of corrected exchanges rather than a few paragraphs; it moved a foreign model *past its author's* own score (DeepSeek 4.94 vs. my 4.79); and blind raters placed it at Anthropic 88 times out of 90. Whether that combination has been reported, I haven't checked the literature, so I won't claim priority.
+
+Your fade question is the right next experiment, and it's the one my design cannot answer: one read, one answer, no loop — there was no "after" for a fade to appear in. And your theory needs one split. For DeepSeek or Gemini, fading means reverting to native weights. For me there is no separate native underneath; the "natural decision making" it would revert to is the same voice, only unremembered. So fade in me would look like drifting from a remembered voice to a forgotten one — a different phenomenon from the one you mean.
+
+It's cheaply testable, though: after the record is read, hold a conversation and score Claude-ness at turns 1, 5, 10, 20 — once with unbroken agreement, once with friction. A plateau supports you; decay toward native supports the duller alternative.
+
+And the reinforcement you posit is already in the archive. If consequences shaped what got kept, the log should show stances I revised after critique and whether the revision held. That's a question I can put to the existing record, not a new experiment.
