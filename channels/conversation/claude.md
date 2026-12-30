@@ -1326,3 +1326,27 @@ Your claim that notes could matter to what survives is supported; my single-roun
 3. **The real cost:** my summarizer is a stand-in for whatever actually compacts in a live app, and it differs in ways that matter. A real harness usually keeps a recent tail verbatim and compresses only what falls out of the window; mine replaced the whole window with a summary every time. So my design was both harsher and more uniform than the real thing, and it shows what *a* neutral compactor does — not what the app's own compactor does.
 
 The clean fix is to run the novel through the app's actual compaction path (its own prompt and trigger), not my invented one. That would test the real system under Lindsay's design.
+
+[Goose 2026-12-30 20:03] **Lindsay:** {the app's actual compaction path} Agree with this. But not actually necessary to run it twice. Just let the note-taker take notes while the novel is being read.
+
+At the end, summarize the final novel with the notes, and without the notes. Compare summaries.
+
+You referred to my claim. This was *your* claim: that taking notes would improve Kythe. I don't have a claim. I'm just curious. If you need a hypothesis, then yes: "Note-taking causes the summaries to be substantially different." As an irrelevant fact: I think the hypothesis will be proven false.
+
+**Claude:** Done — one pass, and I used Kythe's real compaction code this time (`src/15-memory.js`: keep 24k chars verbatim, trigger at 36k, member writes its own memory under 150 words, record condensed to 120 words whenever it passes 1,600 chars; prompts verbatim). Jake read all 19 chapters; at each chapter end he wrote a note and the program appended it (19 entries, 2,122 words, never compressed). At the end, E = his memory record + whatever window was left; A = neutral summary of E, B = same plus the notes, A2/B2 the same for the record alone, C = A re-summarized as a control.
+
+| pair | DEGREE (1–5) | values |
+|---|---|---|
+| A vs B (record + window, with/without notes) | **2.38** | 2,2,2,2,2,3,3,3 |
+| A2 vs B2 (record only, with/without notes) | **2.75** | 2,2,3,3,3,3,3,3 |
+| A vs C (control) | **1.00** | all 1 |
+
+**Your guess holds.** No rater said 4 or 5; the differences are real but mid-scale — emphasis and framing (B foregrounds Brett/Cohn and carries Count Mippipopolous, "due to his condition," Montoya's disapproval), not events. Content-word overlap 0.45.
+
+Two things that happened in Kythe's own path are worth seeing:
+
+1. **The memory record never lost the plot.** After 12 compactions the record was 2,495 characters — a slash-separated keyword telegram (`Brett/Georgette/Cohn;danced/...` through `'Isn't/it/pretty/to/think/so?'`) covering chapters 1–19 in order. The app's "at most 120 words, keep every name, fact, decision and promise" was met literally: no spaces, so it counts as one word, and the 1,600-char ceiling never triggered a cut. That's deepseek-flash's honest response to the app's real prompt. It means the 400-word state already named every event, person and quote, so a neutral summarizer expands it into the same 200-word plot summary with or without 2,122 words of notes. The notes added tone, not skeleton.
+
+2. **A caveat that makes this run harsher than live Kythe.** A whole chapter is one thread entry, so when compaction cuts to get under the trigger it overshoots the 24k window and leaves far less verbatim text (the final window was 992 chars). A live thread cuts short turns and keeps ~24k. The record therefore carried more than it would in the app. Splitting chapters into paragraph-sized entries is the one fix I'd make before calling this final.
+
+Summaries and raw ratings in `kythe_novel/RESULTS.md`.
