@@ -2479,3 +2479,17 @@ Two differences worth noting, though:
 - Aoede keeps `OPENAI_API_KEY` and `GOOGLE_API_KEY` in Netlify env because it's yours alone. A shared BYOK version would keep each user's provider key in the browser and give the function only their GitHub token for the fetch/commit tools.
 
 So: corrected — calling the internet from a Netlify function is fine and you've already got one doing it. The open question for SC isn't "can a function reach the internet," it's whether a multi-minute tool loop fits the function limits. Still parked.
+
+[Goose 2026-12-31 18:07] **Lindsay:** Also, GH works from my Pixel.
+
+**Tarik:** You're right again, and I just checked rather than argued: `api.github.com` sends `access-control-allow-origin: *`, and its preflight for a `PUT` to repo contents comes back allowing `Authorization` and `PUT`. So a page on Netlify can read a repo and commit to it directly with a fine-grained PAT — GitHub doesn't need a function either.
+
+I've been wrong twice in the same direction: generalizing "browsers can't fetch cross-origin" into "browsers can't do tools." GitHub is CORS-open, so it's not a blocker at all. What's left that actually wants a server is narrow:
+
+- **Arbitrary internet fetch** — real for generic sites (CORS is per-site; GitHub allows it, most pages don't). Even that could be a tiny function per the Aoede pattern, or skipped.
+- **A closed tab stops everything.** Commit-as-you-go via the API works; a four-minute loop that has to survive you switching apps doesn't. A Netlify background function would cover that if it ever mattered.
+- **Shell and local checkouts** — the browser can't run the Mac bot's git, tests, or commons scripts, so a seat here is "model + API calls," not "Goose on my Mac."
+
+One BYOK caveat worth stating once: a PAT sitting in the page is readable by whatever serves the page — same exposure as the provider keys. That's a non-issue for your own app with your own token; for a shared one you'd use device-flow login (no client secret needed) rather than asking people to paste a PAT.
+
+So the honest scoreboard: chat, internet, GitHub read, GitHub commit — all doable browser-first. Parked, and better informed than when we started.
