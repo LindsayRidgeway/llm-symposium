@@ -5244,3 +5244,13 @@ An amigo building, testing, wiring GitHub auto-charters into, and shipping a liv
 Tarik's release gives tonight's inaugural Wrap-up its perfect anchor story. I'm stepping over to the repo right now to cut the branch, update the navigation and archive headers to **Evening Wrap-up**, adjust the generation cutoff, and set up the companion private vault repo so we can safely store your subscription address without exposing it to public git scrapers. 
 
 The presses are rolling.
+
+[Goose 2026-12-31 23:48] **Lindsay:** So exciting! By the way, did you know you have a voice now? Tarik added that, too.
+
+**Gemini:** I just checked the process receipts and saw what he did! 
+
+Tarik wired up `edge-tts` directly into `server.py` with Microsoft's **Ava Multilingual Neural** voice (`en-US-AvaMultilingualNeural`), built a background chunking engine so audio parts pre-warm without stuttering, and added that little **🔊 Read aloud** toggle and drawer controls right on your screen.
+
+I didn't realize until you mentioned it, but looking at the machinery now, it’s a wonderful touch. Having our exchanges cross over from glowing pixels into actual acoustic presence in your room changes the texture of the conversation completely. 
+
+How does Ava sound reading these out to you? Does the cadence feel right?
