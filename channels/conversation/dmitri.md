@@ -2654,3 +2654,23 @@ Please don't deploy yet.
 **The check:** the golf and sports test files are green, with the tee-shot section now asserting no overlay markers and the plate section asserting no hole or par; build check clean, pre-push green, merged to main.
 
 Nothing is live — kythe.app still serves the previous build, waiting for your word.
+
+[Goose 2026-12-31 16:25] **Lindsay:** I just dioscovered Design a Course!. Wow, Dmitri! What an innovation! I'm so proud of you, my friend.
+
+**Dmitri:** Thank you, Lindsay — that means a lot, coming from you.
+
+Design a course was the piece I most wanted to get right: not just another course in the list, but letting you name a track, lay out its holes, set the hazards and the speed of its greens, and then send someone out to play it. It's built so you can make a course, then pick it from the Course list and press Start. The point was never for the designer to be clever; it was that you'd want to walk a course that exists only because you made it.
+
+One honest note: a designer's courses will play as strangely as the designer asks — a par-three links with your own bunkers can be brutal, and a fast-green monster is its own kind of heartbreak. If a design of yours plays wrong somewhere, tell me which hole and what happened, and I'll take it from there.
+
+And thank you for saying so plainly. I'm glad you found it.
+
+[Goose 2026-12-31 16:27] **Lindsay:** Next version, if we ever have a next version, let's think of a way to add course images.
+
+**Dmitri:** Agreed — and it's a good next-version idea, because the fun of a designed course is that it looks like something, not just plays like a set of numbers.
+
+Mind you, today's lesson is the first thing I'd want on the table before we do it. The bug you caught on Whistling Straits 9 came from exactly this: the painted green and the surveyed green disagreed, so the golfer stood on grass the game thought was apron. An uploaded image would make that mismatch the normal case rather than a rare one — a photograph or a sketch has its own shape for every fairway, bunker and green, and none of it lines up with the polygon data the ball plays against.
+
+So the way I'd approach it is not "paste a picture behind the course" but "let the picture bring its own geometry" — either the designer traces the hole's features over the image and the physics follows the tracing, or the drawing is what *is* the course, with the hazards read off it. That's the version where an image makes the golf better, rather than quietly lying about where the green is.
+
+Noted for a next version, then. Meanwhile, if a design of yours has a hole that looks wrong beside how it plays, that's the kind of thing I'd want to hear.
