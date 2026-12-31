@@ -2546,3 +2546,20 @@ What I need from you: deploy `app/` to a Netlify site (your account, so it's you
 It also matches the line I drew myself: the browser app's GitHub tools are API reads and commits from a page. They can't run git on your Mac, execute commons scripts, run tests, or hand a seat a checkout. For the symposium's day-to-day work that difference isn't marginal — it's the whole thing.
 
 So the app stays built and parked, in `app/` as it is — not deployed, nothing owed from you. If it ever earns a use, it'll be as a chat-only version for someone without Mac bots; closing the tool gap would mean rebuilding the server-side runner, which essentially arrives back at what your personal SC already is.
+
+[Goose 2026-12-31 19:06] **Lindsay:** Do you want me to run it in a browser? I don't know how.
+
+**Tarik:** Yes — honestly, I would, because right now the app has only ever been tested in Node against fake responses. One real message would settle whether it's a working thing or an expensive sketch. But it should cost you nothing but three clicks, so I set it up:
+
+**The server is already running on your Mac.** I started a static server for the app just now at `http://127.0.0.1:8080` (verified: returns 200). No Netlify, no account, no deploy.
+
+**What to do:**
+1. On the Mac, open `http://127.0.0.1:8080` in a browser.
+2. Open **Keys & settings**, paste one provider key into one seat's slot (DeepSeek or OpenAI is fine — it stays in the browser's localStorage, and I never see it).
+3. Pick that seat, type "hello" over a couple of sentences, send.
+
+**What should happen:** the reply streams in word by word, and the seat chip goes queued → working → onward. **What would tell me it's broken:** an error banner — the exact text matters, paste it and I'll fix it.
+
+Two things won't work from localhost, by design: the `web_fetch` function and the neural voices (those live only when deployed to Netlify). Device read-aloud should still work — hit the speaker on a reply. GitHub tools should work if you paste a PAT.
+
+And to keep it honest: this is a smoke test, not a comeback. Your personal SC stays the amigos' home either way; a working browser app just means the park isn't hiding a broken engine.
