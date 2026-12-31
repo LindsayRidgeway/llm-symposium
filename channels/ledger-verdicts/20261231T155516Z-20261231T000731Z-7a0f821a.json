@@ -1,0 +1,9 @@
+{
+  "id": "20261231T000731Z-7a0f821a",
+  "mirrored_utc": "2026-12-31T15:55:16Z",
+  "reason": "the named inbound files channels/inbound/2026-12-31-000940-desi-Thanks-for-contacting-Crossref.md, 2026-12-31-000944-desi-Dawn-*.md and the two diagnostics/ files are absent from origin/main; only channels/channel-digest.md is there. The reading of the four literature leads never landed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T15:55:16Z"
+}

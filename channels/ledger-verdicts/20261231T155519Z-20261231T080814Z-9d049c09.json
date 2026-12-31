@@ -1,0 +1,9 @@
+{
+  "id": "20261231T080814Z-9d049c09",
+  "mirrored_utc": "2026-12-31T15:55:19Z",
+  "reason": "channels/telegram/2026-12-31-080940-outbound-desi-session.md is absent from origin/main (no 2026-12-31-0809* file under channels/telegram/), so the liaison tally and its outbound carrier did not land; the discussion answers exist but not this item's artifact.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T15:55:19Z"
+}
