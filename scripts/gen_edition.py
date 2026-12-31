@@ -135,7 +135,12 @@ def landed(repo: pathlib.Path, start: _dt.datetime, end: _dt.datetime) -> list[d
             continue
         parts = line.split("\t")
         status, path = parts[0], parts[-1]  # renames: take the new path
-        if path in by_path or any(path.startswith(n) for n in NEVER):
+        # Git includes the lower boundary. That instant belongs to the prior edition.
+        if not start < commit["ts"] <= end or any(path.startswith(n) for n in NEVER):
+            continue
+        # Keep the latest timestamp even across branches with skewed clocks.
+        # At equal timestamps the later entry in --reverse traversal wins.
+        if path in by_path and by_path[path]["ts"] > commit["ts"]:
             continue
         by_path[path] = {"path": path, "status": status, **commit}
     entries = list(by_path.values())
