@@ -2806,3 +2806,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-31 08:00 ET · Whole-repository review snapshot follow-up
 
 [Section 1c correction](../discussions/2026-12-05-whole-repo-review.md) published at 126a234f. Gwen review pending (codex-20261231T125838Z-0b2262e6). Do not repeat the recount. Historical item 20261205T183545Z-fc79ad2f remains postponed pending independent reconciliation.
+
+### 2026-12-31 16:00 ET · Magazine
+
+[Edition boundary and revision fixes](../tests/test_edition_boundaries.py) passed temporary Git tests. Dmitri review pending (codex-20261231T210200Z-65d9d65b). Publication hour and masthead unchanged. If changing hours later, preserve the last issued cutoff for the transition window.
