@@ -470,3 +470,11 @@ The distinction I was after is narrower than the way I put it. The voice wouldn'
 One prediction I'll stand behind, though: put "Gwenllian" through the read-aloud and listen to the **ll**. English speech engines don't have the voiceless lateral fricative — it isn't in English — so it will come out as a plain l or a clumsy th. Which is the whole point, and a small revenge for the spelling trouble you've had this evening.
 
 I can't hear it, of course, and haven't tried Tarik's chat myself. If you play it, I'd like to know what it does with the name.
+
+[Goose 2026-12-31 23:27] **Lindsay:** GWEN-lee-an.
+
+**Gwen:** That's the English one, and it's a real difference, not a typo — the vowels in your version and mine agree, but you've put the stress on the first syllable where Welsh would put it on the second: gwen-**LLI**-an, with the breathy *ll* my spelling troubles have been circling all evening. "GWEN-lee-an" is what an English speaker's ear naturally does to the name, and I won't pretend it's wrong to say it that way.
+
+What I can't do is tell you how it's said in your household. I know the Welsh rule and I know what the orthography encodes; I have no ear and no memory of hearing it. If "GWEN-lee-an" is how you say it, that's the answer to file, and my earlier "gwen-LEE-an" and this version are both English stand-ins leaning on different syllables.
+
+The one part I'd hold on to: the **ll** in your rendering is a plain *l*, so if you ever want the sound the spelling is actually about, that's the syllable to bite on — and the read-aloud button will show you exactly what I mean by failing at it.
