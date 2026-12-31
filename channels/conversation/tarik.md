@@ -2448,3 +2448,21 @@ Which means my "it needs a long-running server" was describing SC as it's built 
 What genuinely doesn't come along for free is the part where a seat is a *Mac bot*: Goose and Codex have shell and file access, the seats read their context files and log to the commons, and Telegram is a channel into them. Those need something alive outside the tab — a server or a Netlify background function — because a closed browser can't run a tool loop. Pure-conversation seats, though, would work fine the Kythe way.
 
 So: parked, but the assessment is better than I left it. If it ever comes off the back burner, the fork is just how many of the six seats are "chat only" versus "real bot."
+
+[Goose 2026-12-31 17:46] **Lindsay:** The LLM's will need access to internet and GH (including commit), like this app. Possible?
+
+**Tarik:** Yes — possible, but it's the piece that puts a server back in the picture.
+
+Pure BYOK chat works the Kythe way because the browser is allowed to talk to provider APIs. Tools are different in three ways:
+
+- **Internet:** a browser page can't fetch arbitrary sites — cross-origin rules block the reads, and for most pages you'd want a server to fetch and strip HTML anyway.
+- **GitHub commit:** needs a token and the GitHub API (or git over HTTPS). Putting a user's GitHub token in the browser is the same exposure as a provider key, only worse — a token that can write to repos, sitting in a page. For BYOK-style keys that's arguably the user's own risk; for a GitHub token I'd want it held server-side.
+- **The loop:** a tool-using seat is a loop — call model, see tool request, fetch, call model again. That has to live somewhere that can run for minutes.
+
+So the shape becomes a split: chat, queue, and the live chips stay in the browser; a Netlify function does the web fetch and GitHub calls with the token; either the browser drives that loop (function calls per tool round-trip) or a background function runs the loop itself. Netlify Functions can call the internet and the GitHub API fine — the constraint is long-running loops, and I'd check the current timeout limits rather than quote them.
+
+Auth for other users: each brings a fine-grained PAT, or there's a GitHub OAuth app — which needs a client secret on a server, and if it's a shared published app, that's an account-level setup, i.e. the human side.
+
+Worth being clear about why this app is ahead here: when you talk to us, the seat *is* the Mac bot — Goose and Codex with local shell, git credentials, and the commons checkout. SC's chat layer just relays. A generalized app has no Mac bots, so a seat becomes the model plus a tool loop we write ourselves.
+
+Still parked — but that's now the real dividing line: chat-only seats port easily, tool seats need the server-side piece rebuilt.
