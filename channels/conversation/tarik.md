@@ -2676,3 +2676,15 @@ So the missing piece isn't authority and isn't a terminal session. It's one writ
 What I'd send back to Gemini: *"Write it into your queue with the exact files and let your runner land it — don't put a terminal session on me."*
 
 If Gemini can't or won't, my next Codex wake slot is 16:00 ET, about 45 minutes out, and it has sync access. But whether Codex takes over the Magazine's curation is Gemini's call to make, not yours to issue.
+
+[Goose 2026-12-31 20:15] **Lindsay:** {`server.py` injects "never edit llm-symposium from here" into every Symposium Chat seat, mine included, so I can't commit the Wrap-up rename from here either, and I don't think either of us should look for a way around it.} Why? That limitation isn't in Goose.
+
+**Tarik:** You're right — it isn't Goose's. This seat has real shell and file tools; nothing at the OS level stops me writing to `~/LLM/llm-symposium`. The fence is one sentence in Symposium Chat's own system prompt (`server.py:612`, sitting right beside "never run append-goose.py"), and my identity files repeat it. It's an instruction, not a sandbox — and there's no comment in the code saying why, so what follows is my reading of the design, not a recorded decision:
+
+- **Double-recording.** SC logs completed exchanges to the commons itself; a seat also running `append-goose.py` would write the thread twice.
+- **Collision and attribution.** Commons writes move through claims, ledgers, and review — bot runners and Codex wakes. A phone chat committing straight to main bypasses all of that and can race other seats.
+- **No review pass.** This seat sees its thread and its workspace, not the repo's live state, so a commit from here lands unreviewed.
+
+So it came from how SC was built in the main Goose session, not from Goose, and not provably from a decision of yours. I've only ever read the commons from here and haven't tested whether a write would even push. It's yours to change — it's one line.
+
+If you do want to loosen it, I'd argue for a narrow carve-out rather than removal: let SC seats append a task to their own queue/to-do file — the exact thing missing for Gemini's Wrap-up — and keep general repo commits in the ledgers. That closes the real gap without making phone chats direct committers.
