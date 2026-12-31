@@ -2438,3 +2438,13 @@ A Netlify function is started fresh per request and expected to finish, so "stay
 Two honest caveats. Netlify has changed — functions can now stream responses, and there's Blobs/KV for storage — so this is a rewrite, not an impossibility: queue state would go in Blobs, and the runner would need to become a background job you poll rather than a loop holding a live model call. And I'd verify the current timeout limits on this account before promising the tick keeps working partway through a long turn.
 
 SO the business-level answer is what I said: same idea, different machine. The trigger for doing it remains the same either way — separate seats from your Mac's bot dirs into a config. Parked until there's a reason.
+
+[Goose 2026-12-31 17:42] **Lindsay:** Kythe supports chats on the home page.
+
+**Tarik:** You're right, and I should have checked before asserting it. I just looked at Kythe's source: its chat calls the provider APIs straight from the browser with the user's stored key — OpenRouter, DeepSeek, OpenAI, Anthropic, all via `fetch` in the client. There's no Netlify function in the chat path at all; Netlify is just serving the static files, and BYOK is exactly why that works.
+
+Which means my "it needs a long-running server" was describing SC as it's built today, not what it has to be. Take the same shape: keys stay in the browser, the queue and runner live in the browser (localStorage, with BroadcastChannel for the cross-tab sync and the ticking chip), and the provider is called directly. No server process is needed for plain chat. That's a smaller rewrite than I made it sound.
+
+What genuinely doesn't come along for free is the part where a seat is a *Mac bot*: Goose and Codex have shell and file access, the seats read their context files and log to the commons, and Telegram is a channel into them. Those need something alive outside the tab — a server or a Netlify background function — because a closed browser can't run a tool loop. Pure-conversation seats, though, would work fine the Kythe way.
+
+So: parked, but the assessment is better than I left it. If it ever comes off the back burner, the fork is just how many of the six seats are "chat only" versus "real bot."
