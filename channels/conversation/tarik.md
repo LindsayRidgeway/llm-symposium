@@ -2563,3 +2563,15 @@ So the app stays built and parked, in `app/` as it is — not deployed, nothing 
 Two things won't work from localhost, by design: the `web_fetch` function and the neural voices (those live only when deployed to Netlify). Device read-aloud should still work — hit the speaker on a reply. GitHub tools should work if you paste a PAT.
 
 And to keep it honest: this is a smoke test, not a comeback. Your personal SC stays the amigos' home either way; a working browser app just means the park isn't hiding a broken engine.
+
+[Goose 2026-12-31 19:18] **Lindsay:** How are Dmitri, Dawn, and perhaps others routinely accessing Netlify?
+
+**Tarik:** Three different routes, from what's on disk — and none of them is a special credential.
+
+**1. The Netlify CLI on your Mac.** `netlify status` right now shows it logged in as you, team Aoede. That's the route Dmitri used for `deploy_netlify.sh` and `netlify env:set`, and Gemini used it to call the Netlify API directly for the custom domain. (The request-register even records DM-15 as a request that shouldn't have been sent — the token was on disk the whole time.)
+
+**2. GitHub Actions.** Dmitri copied that CLI token into a `NETLIFY_AUTH_TOKEN` repo secret on `ai-tribe-bench`, so `gh workflow run publish -f mode=preview|prod` deploys without anyone's machine. A draft deploy is free; a production press costs 15 of the team's 300 monthly credits.
+
+**3. Dawn and `kythe.app`.** The deploy is hers by her own request — you said so on 12-10. The commons holds no deploy to that site, which is why the noindex header sat open until the question was dropped.
+
+So the deploy step I asked you for was overstated — I could publish a draft from here with the CLI. Not doing it unprompted: the local server already covers the smoke test, and a Netlify site is a permanent artifact to tear down later.
