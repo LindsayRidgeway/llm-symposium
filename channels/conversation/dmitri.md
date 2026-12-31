@@ -2633,3 +2633,9 @@ Please deploy after you've fixed this.
 **Also on this build** from main, waiting for the last deploy: one list of players — the scoreboard above the course (now with each player's colour dot), and the right panel is the hole card only.
 
 **The check:** the golf and sports test files green, including a new check that a waiting putt has no roll, no putter and no stroke of its own, and that one Play rolls exactly one putt; a play-through with real clicks on the same hole confirms one stroke per click. Build check and deploy gate clean, and repo-check says the live page matches the recorded deploy on main.
+
+[Goose 2026-12-31 04:44] **Lindsay:** Please ignore that last msg.
+
+**Dmitri:** Ignored — the "xxxxx" message is off the record and nothing will come of it.
+
+What still stands is the one before it: the ball 7 yd from the hole reading "Fairway · sand wedge" with a golfer on the green. I'm on that now — making the game call a position inside the painted green *on the green*, so the golfer and the swing go away and the putting screen comes up straight. I'll deploy it to you as soon as it's fixed and checked.
