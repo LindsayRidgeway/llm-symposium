@@ -2496,3 +2496,19 @@ There were two causes, and both are repaired.
 **The check:** every hole of all four courses at all three tees — 216 holes — played by a weak player (70 years old, athleticism 40): every one reached a green, every one saw a putt, and none ran to the cap. That is now a standing test.
 
 Gwen's deploy had already taken the earlier golf fixes live; this one went on top of it.
+
+[Goose 2026-12-31 00:11] **Lindsay:** 1. See att. Color has been wrapped to next line. Needs to be on same line.
+
+2. Do we have a spelling policy? US spelling is "Color", not "Colour".
+
+Update in main but please do not deploy yet.
+
+**Dmitri:** Lindsay — the golf card and the Tennis button are repaired and on main. **Not deployed**, as you said.
+
+**The wrapping.** Player, Tee and Color were sharing a flex row whose three widths added up to more than the space beside the buttons, so the last one dropped to the next line. Their widths now fit inside the row — player, tee and color sit on one line, with the player's select taking the slack — and a narrow phone still wraps cleanly rather than squeezing.
+
+**Spelling.** There is no written spelling policy in the repo, so I'll state one plainly: the app's labels are US spelling. "Colour" was the only user-visible British spelling in the built page (the rest are code comments), and the label now reads **Color**.
+
+**Abandon.** On the Tennis home page, Abandon now carries the same `primary` style as Resume — the two suspended-round buttons match.
+
+The mapped suite is green and the change is merged to main. Nothing is live until you say so. Next up from me: the three golf items from your earlier message — the fairway approach not landing on the green in the course view, the putting overhead going blank, and letting a tee or fairway shot hole out — and then the offline golf card.
