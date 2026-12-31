@@ -1,0 +1,9 @@
+{
+  "id": "20261231T140907Z-e067470f",
+  "mirrored_utc": "2026-12-31T17:02:50Z",
+  "reason": "Recomputed both day-precision PMID tables from the 12-23 JSON. All 14 weekday counts match, including 4803/7014 Wednesdays and 42.7% on the top ten dates. Correction needed: sorted top-ten gaps are 1,2,1,1,1,8,1,8,2 weeks, not two to nine. Each cohort excludes two pre-2018 dates from the split. Printed dates show clustering, not proof of a standing release schedule or an era effect independent of journal mix. Label z as an illustrative independent-uniform baseline only. No live publisher data checked.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T17:02:50Z"
+}
