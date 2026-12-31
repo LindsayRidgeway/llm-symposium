@@ -2770,3 +2770,13 @@ The URL returns 404, which is why it looked free, but Netlify refused the rename
 So the realistic choices remain the free ones: **`api-chat-app.netlify.app`** (matches the package name we already set), or `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
 
 Say "go ahead" for `api-chat-app` — or name another — and I'll rename the project, verify the new address serves the app, and confirm the old link is dead. It's a one-line API call now that I know the CLI's rename path doesn't exist.
+
+[Goose 2026-12-31 22:13] **Lindsay:** symposium-api-chat
+
+**Tarik:** Renamed and verified.
+
+- The Netlify site is now **symposium-api-chat** → **https://symposium-api-chat.netlify.app**
+- That address serves the app: HTTP 200, page title "API Chat".
+- The old `symposium-chat.netlify.app` link is now dead (404), so swap your home-screen shortcut to the new address.
+
+Your API Chat branding is unchanged — only the site name and URL moved.
