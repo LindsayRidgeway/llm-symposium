@@ -160,3 +160,19 @@ A reader can explicitly open both plans. Hiding text cannot erase a previously
 seen response. The test host supplies a synthetic permission flag. A real host
 must check authorization on each request independently of button visibility.
 No live authentication or Mac deployment is included.
+
+## Revocation during a read
+
+Run `python3 -B verify_access.py -v`. The offline ArchiveAccess adapter starts
+closed. Create one per authenticated session with a dedicated, fixed Thread.
+Only the trusted host may grant one root and latest revision pair or revoke it.
+Expose only read to the page. Each read checks the grant before querying and
+again before release. Regranting the same pair creates a new permission so
+a paused request cannot use it. A correction requires a fresh grant.
+
+The browser test separately delays a response after host release. The host
+must signal archive-revoked to each open page when access changes. The picker
+then clears the results and ignores old replies. Page hide also clears results.
+This cannot retract bytes already delivered. A single-process lock does not
+coordinate multiple workers. The fixture simulates host identity and event
+delivery. Live authentication and a reliable notification channel remain open.

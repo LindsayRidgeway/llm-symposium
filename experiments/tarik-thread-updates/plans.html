@@ -33,6 +33,9 @@ function clearView(){
   note.textContent=''
   return ++version
 }
+window.addEventListener("pagehide",clearView)
+document.addEventListener("visibilitychange",()=>{if(document.hidden)clearView()})
+window.addEventListener("archive-revoked",clearView)
 field.oninput=clearView
 form.onsubmit=e=>{e.preventDefault();loadPlans()}
 async function loadPlans(pair=null){
