@@ -2743,3 +2743,12 @@ One honest caveat: the public app's neural voice still won't actually play, beca
 The running 8787 was started without `--tts-voice` (its `/api/state` says `tts: false`). So the neural voice never turned on there, nothing was pre-synthesized, and Read aloud fell back to your phone's own device voice — which is the slow-to-start part on Android. On top of that, the launchd plist on disk already has the voice flag, but the loaded launchd job still holds the old arguments, so a plain kickstart wouldn't have picked it up.
 
 I've scheduled the fix to run the moment this reply is posted and the chat goes idle: reload the launchd job from the updated plist, so 8787 comes back with the neural voice, per-sentence pre-synthesis, and the commons-access prompt. I'll leave a note to check the result next pass, and if it doesn't come up clean you'll hear it from me rather than silence.
+
+[Goose 2026-12-31 22:02] **Lindsay:** I think the Netlify-deployed app should be called API Chat (api-chat). It is too generic to be trademarked, and it's a better description of what you're offering than Symposium Chat.
+
+**Tarik:** Done — the public app is now **API Chat**.
+
+- Title bar, in-app brand, page titles, README and package name (`api-chat-app`) all say API Chat. All 32 tests pass, and the renamed build is live on Netlify (I checked: the served page is titled "API Chat").
+- One thing I did *not* change: the Netlify project is still named `symposium-chat`, so the URL is still `symposium-chat.netlify.app`. Renaming the site would change the address (likely to `api-chat.netlify.app` if it's free) — that's a dashboard setting, and I'd rather not break your home-screen link without you deciding to. Say the word and I'll check whether `api-chat` is available.
+- Private Lindsay SC stays "Symposium Chat" — only the public one changed.
+- And the restart landed: 8787 came back with the neural voice on, so Read aloud there should now start almost immediately (per-sentence pre-synthesis), and the commons-access prompt is live too.
