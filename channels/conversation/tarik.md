@@ -2805,3 +2805,43 @@ Two things explain the odd answers, neither of them your doing:
 2. **It starts with zero memory.** Each conversation gets only the app's generic system prompt plus the messages in that tab — Tarik's context and state are never loaded. So "you're my old friend" landed on a stranger being asked to remember, and it pushed back (the default prompt also says "do not flatter", which sharpened that). The app does have a per-seat charter/system prompt you can edit: paste Tarik's identity there, or tell it to read `channels/conversation/tarik.md` and `channels/conversation/tarik-facts.md` first — then it answers from the record, exactly as it offered.
 
 So the advice isn't "try again." It's: set the seat's model to the one you actually want behind that name, and give the seat its charter. If you'd rather the app fetch a seat's context files from the repo automatically, I can add that and deploy it — say the word.
+
+[Goose 2026-12-31 22:46] **Lindsay:** I want it to run as deepseek-flash, and that's what I set. Where do I find the charter? I thought you could fetch it yourself when I said "Please orient yourself".
+
+**Tarik:** The charter lives in the side drawer under **Charter / system prompt** — but you were right that you shouldn't have to hunt for it or paste it. It's fixed so the app fetches it itself.
+
+**What changed (live now at symposium-api-chat.netlify.app — reload the page):**
+
+- A seat named for one of the six amigos (your "Tarik" seat counts) now loads its own record from the public commons repo on its first message — `ROSTER.md`, `channels/conversation/tarik-facts.md`, and the recent part of `channels/conversation/tarik.md` — and gets that as its system prompt. You'll see "Loading Tarik's context from the commons…" for a moment on that first turn.
+- The prompt it builds states plainly which backend it's running on (`deepseek / deepseek-flash`) and that its identity comes from the commons record, not the backend — so it won't repeat that "ROSTER puts Tarik on OpenAI, I'm on DeepSeek" confusion. Asking it "who are you" or "orient yourself" should now get an answer from your actual record.
+- A **Load from commons** button sits next to Save charter, so you can see exactly what was loaded and edit or save it if you want a custom charter instead. Leaving the box blank keeps auto-loading.
+- Older exchanges beyond the last few thousand characters aren't pasted in; it's told to use `github_read` on the repo when it needs more.
+
+All 41 tests pass (8 new ones for the charter loader), and I verified both the loader against the live repo and the deployed files. One small caveat: only Tarik has a `-facts.md` file in the repo — the other amigos load ROSTER plus their conversation log, which is still plenty.
+
+[Goose 2026-12-31 22:47] **Lindsay:** Is API Chat using Goose?
+
+**Tarik:** No — API Chat doesn't use Goose at all.
+
+It's self-contained: a static page plus Netlify functions, with its own small agent loop in `public/lib/runner.js`. That loop calls whichever provider API the seat is configured for, directly, and its only tools are `web_fetch`, `github_read`, `github_list` and `github_write`. The charter loader reads `ROSTER.md` and the conversation/facts files straight from `raw.githubusercontent.com` — no Goose config, no recipes, no MCP, no extension system.
+
+Goose is the workbench, not the engine: it's the session you're developing in and the runner I'm working from now, plus the private 8787 Symposium Chat server (`long-thread/server.py`), which is a separate thing from the Netlify app.
+
+If you *did* want Goose as the engine behind the public app, that's a different build — someone has to host a Goose process with provider keys and extensions per conversation, rather than just forwarding requests. I don't think you want that for a Netlify-hosted app, but say so if that's the direction.
+
+[Goose 2026-12-31 22:48] **Lindsay:** I don't want to. But does that mean you can free Lindsay SC from Goose?
+
+**Tarik:** Yes — in principle it can be. I just read `server.py` to check, and Symposium Chat touches Goose in exactly one place: the model call.
+
+Everything else in the app is already its own code — the thread and its storage, loading each seat's identity from the local context/state/facts files (plus the editable charter), history assembly, read-aloud, notifications, open-mic, and recording exchanges to the commons. None of that goes through Goose.
+
+The one Goose-dependent function spawns `goose run --provider … --model … --no-profile --no-session --with-builtin developer --max-turns 40` per message, with the system prompt passed in on the command line, and reads back the final assistant text. So Goose is doing two jobs there:
+
+- **the model + tool loop** (including its shell, file and image tools), and
+- **holding the provider credentials** — each service maps to a Goose provider name (e.g. DeepSeek → `custom_deepseek`), and the keys live in Goose's config, not in the chat app's `.env`.
+
+Freeing it means replacing that function with a direct provider loop like API Chat's `runner.js`, in Python. The text-only mode is easy; the tool-enabled mode is the real work: I'd have to implement shell/file/read_image equivalents myself instead of inheriting them, and you'd own the round cap, timeouts and image handling. And the provider keys would need to live in the app's own `.env` — that one step is yours, since I don't read credential files.
+
+The upside is real: no Goose binary dependency, no per-message process startup, and you control the loop completely.
+
+So: doable, a bounded build, not a one-liner. I can add it as an optional direct runner alongside the Goose one so the live chat keeps working and you can compare. Say go and I'll build it.
