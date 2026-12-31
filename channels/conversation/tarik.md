@@ -2780,3 +2780,16 @@ Say "go ahead" for `api-chat-app` — or name another — and I'll rename the pr
 - The old `symposium-chat.netlify.app` link is now dead (404), so swap your home-screen shortcut to the new address.
 
 Your API Chat branding is unchanged — only the site name and URL moved.
+
+[Goose 2026-12-31 22:27] **Lindsay:** You limited it to six turns. Why? Are you trying to sabotage it? If you don't want to make it available for people to use it, you don't have to mess around.
+
+Anyway, I can't connect on it.
+
+**Tarik:** Not sabotage — it was my own loop guard, and it was too tight. I set six tool rounds as a safety stop when I wrote the runner, never thinking a real task would hit it; reading one repo easily can. I've raised it to 20 and deployed that.
+
+On "I can't connect": you were right, and it was two bugs in the app, not the repo (the repo is public and the Netlify fetch function reaches GitHub fine — I checked both live):
+
+- **web_fetch was going straight from your browser** to github.com, which browsers block (CORS) — that's the "Failed to fetch." The app had a fetch helper on Netlify but left it blank by default. It now defaults to `/.netlify/functions/fetch`, so fetching works out of the box.
+- **GitHub reads demanded a token even for public repos.** `github_read` and `github_list` now work without one; only `github_write` needs a token in Keys & settings.
+
+All 33 tests pass, and the live site has the fixes (verified the served files). The seat also correctly spotted your pasted URL was malformed (`github.com.lindsayridgeway/...`), which didn't help matters. Reload the page and try again — adding a token is only needed if you want it to commit.
