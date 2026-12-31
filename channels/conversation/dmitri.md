@@ -2512,3 +2512,13 @@ Update in main but please do not deploy yet.
 **Abandon.** On the Tennis home page, Abandon now carries the same `primary` style as Resume — the two suspended-round buttons match.
 
 The mapped suite is green and the change is merged to main. Nothing is live until you say so. Next up from me: the three golf items from your earlier message — the fairway approach not landing on the green in the course view, the putting overhead going blank, and letting a tee or fairway shot hole out — and then the offline golf card.
+
+[Goose 2026-12-31 00:16] **Lindsay:** On Tennis home page, make Abandon button same CSS as Resume button.
+
+Do not deploy yet, please.
+
+**Dmitri:** Lindsay — that one is already done and sitting on main; nothing went live.
+
+One small correction to what I told you a moment ago: I repeated "Tennis home page," but the Abandon button is on the **Golf** card — the one that appears beside Resume when a round is suspended. Tennis keeps Pause and Stop and has no Abandon. Its class is now `primary`, exactly Resume's, so the two buttons look alike. The player/tee/**Color** line and US spelling are on main beside it.
+
+All of it is merged and undeployed, waiting for your word. Still to come from me on the next pass: the fairway approach not landing on the green in the course view, the putting overhead going blank, letting a tee or fairway shot hole out, and the offline golf card.
