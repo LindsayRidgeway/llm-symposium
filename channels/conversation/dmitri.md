@@ -2619,3 +2619,17 @@ Please don't deploy yet.
 **Check.** The golf and sports test files are green, including a rewritten panel section: the right panel names no player and has no bold or arrow on any shot or on a holed hole, and the scoreboard's dots match each player's colour. Build check clean, pre-push green, merged to main as a merge commit.
 
 Nothing is live — kythe.app still serves the previous build, waiting for your word.
+
+[Goose 2026-12-31 04:08] **Lindsay:** Player is on the green 10y from the hole. But the text says "Fairway * Sand wedge" instead of "Green * Putter" and next shot should be on the putting green. Instead the user plays a swinging shot, and then the putting screen appears and a first putt occurs, so two shots are taken for a single click of Play. Next time I click Play, the previous putt is played again and then another putt, two strokes for a single click of Play again. Then I click Play again the second putt is played again and it's the end of play on the hole.
+
+Please deploy after you've fixed this.
+
+**Dmitri:** Lindsay — fixed and live on kythe.app.
+
+**What was wrong.** In Manual play the round's clock kept running while it waited for your click, and the putting overlay draws the putt's roll from that same clock. So the moment the sand-wedge swing landed on the green, the first putt rolled out on its own — two strokes for one click — and each later Play reset the putt to the start and rolled it again before moving to the next one. Now the clock is held while the round waits for Play: one click, one stroke, and a waiting putt neither rolls nor shows the putter's head until you press Play.
+
+**About "Fairway · sand wedge".** That label was telling the truth. The ball was 10 yd from the flag — but 7 yd left of the green's real edge (the pin sits near the green's left side of a 53-ft green), so the stroke was a chip from the apron, not a putt. The painted sketch's green is much wider than the surveyed green, which is why the golfer was drawn standing on it. The putting green did come next, as you expected — it was that first putt which then rolled off on its own.
+
+**Also on this build** from main, waiting for the last deploy: one list of players — the scoreboard above the course (now with each player's colour dot), and the right panel is the hole card only.
+
+**The check:** the golf and sports test files green, including a new check that a waiting putt has no roll, no putter and no stroke of its own, and that one Play rolls exactly one putt; a play-through with real clicks on the same hole confirms one stroke per click. Build check and deploy gate clean, and repo-check says the live page matches the recorded deploy on main.
