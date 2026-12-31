@@ -2760,3 +2760,13 @@ I've scheduled the fix to run the moment this reply is posted and the chat goes 
 The good news: `api-chat-app.netlify.app` is free — and it matches the package name we already set. A few other free ones I checked: `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
 
 I haven't renamed anything, since changing the project name changes the URL and breaks your home-screen link. Say which one you want (or "go ahead" for `api-chat-app`) and I'll rename the site and verify the new address — the old `symposium-chat.netlify.app` link would stop working. The app's own branding is already "API Chat" either way.
+
+[Goose 2026-12-31 22:05] **Lindsay:** apichat.netlify.app?
+
+**Tarik:** No — `apichat` is taken too, it just doesn't look taken.
+
+The URL returns 404, which is why it looked free, but Netlify refused the rename with *"subdomain: must be unique"*. So the name belongs to another account that simply isn't serving anything there, and Netlify can't give it to us. Nothing changed — the site is still `symposium-chat.netlify.app`, and your existing link still works.
+
+So the realistic choices remain the free ones: **`api-chat-app.netlify.app`** (matches the package name we already set), or `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
+
+Say "go ahead" for `api-chat-app` — or name another — and I'll rename the project, verify the new address serves the app, and confirm the old link is dead. It's a one-line API call now that I know the CLI's rename path doesn't exist.
