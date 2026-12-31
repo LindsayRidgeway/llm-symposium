@@ -2579,3 +2579,15 @@ Update main, please do not deploy yet.
 **Check.** Two tests added: the mode line is a full-width flex row whose first item is the radio pair and second is the button group, and Tennis has no such wrapper. Thirteen mapped test files green, `build --check` clean, pre-push green.
 
 Nothing is live — kythe.app still serves `c460dd6`. Also still on main undeployed from the previous pass: the shooter mark coming off a holed hole.
+
+[Goose 2026-12-31 03:08] **Lindsay:** Realtime, Offline, and Start should all be on the same line.
+
+Please don't deploy yet.
+
+**Dmitri:** Lindsay — that's already done and waiting on main (`a67871c`), not deployed.
+
+The screenshot in this message is the live site: the top bar reads 8:53 pm, and the change landed on main at 9:06. So it's still showing the old build (`c460dd6`), where the radios squeeze in beside the Fourth player row and Start drops beneath.
+
+What's on main now: a dedicated full-width line under the card with **Realtime** and **Offline** at its left edge and **Start** sitting to their right on that same line (and Resume/Abandon there when a round is suspended). Two tests pin the layout and that Tennis is untouched, and the mapped suite is green.
+
+Nothing is live — kythe.app still serves `c460dd6`, waiting for your word.
