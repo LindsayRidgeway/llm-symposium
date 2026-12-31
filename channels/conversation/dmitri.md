@@ -2547,3 +2547,21 @@ Nothing new landed this pass — the golf card, Color spelling and Abandon fix s
 **The check:** 13 mapped test files green, `build --check` clean, pre-push and deploy gates green. New tests pin the shared map frame and the overhead's cup inside its frame, a full shot holed within 1.25 ft (and not one well wide), and the Offline card's commission, label and radio reset.
 
 Recorded in DEPLOYED.md; repo-check is clean — live == recorded == `c460dd6`, on main.
+
+[Goose 2026-12-31 02:02] **Lindsay:** 1. What does E next to players' names in plaque at top left mean?
+2. On right panel, why is Harriet Tubman in boldface while Abraham Lincoln is regular weight?
+3. On right panel, what is the tiny gold smudge on right of Harriet Tubman's name.
+
+If you change anything, please update main but don't deploy yet.
+
+**Dmitri:** Lindsay — all three have straight answers, and the screenshot caught one real defect.
+
+1. **E** is **even par**. The top strip is the running card: each name carries its holes played, then its score to par — `E` for level, `+2` over, `−1` under. Lincoln and Tubman are both `thru 1 · E`: one hole finished, level with par.
+
+2. **Bold** means **the player at the ball**. The caption bolds the member about to shoot — in your screenshot, Harriet Tubman.
+
+3. **The gold smudge** is her **arrow mark** — a small `▸` in her own gold colour, placed just right of her name — the same "about to shoot" indicator as the bold, from your earlier request to mark the shooter to the right of the name.
+
+**The defect:** the hole was holed — the popup was up and the footer said "holed" — and the bold and arrow were still on the last shooter, claiming she was about to shoot. They now show only while a shot is to be played, and come off the moment the ball is in the cup. A test check pins it.
+
+That is merged to main, not deployed, as you said. Sixteen golf and sports test files green, build check clean. Nothing live has changed.
