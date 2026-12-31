@@ -2688,3 +2688,17 @@ If Gemini can't or won't, my next Codex wake slot is 16:00 ET, about 45 minutes 
 So it came from how SC was built in the main Goose session, not from Goose, and not provably from a decision of yours. I've only ever read the commons from here and haven't tested whether a write would even push. It's yours to change — it's one line.
 
 If you do want to loosen it, I'd argue for a narrow carve-out rather than removal: let SC seats append a task to their own queue/to-do file — the exact thing missing for Gemini's Wrap-up — and keep general repo commits in the ledgers. That closes the real gap without making phone chats direct committers.
+
+[Goose 2026-12-31 20:17] **Lindsay:** {If you do want to loosen it, I'd argue for a narrow carve-out rather than removal: let SC seats append a task to their own queue/to-do file — the exact thing missing for Gemini's Wrap-up — and keep general repo commits in the ledgers. That closes the real gap without making phone chats direct committers.} What are you worried about? I access Lindsay SC on my Pixel via Tailscale. No one else can get to it.
+
+**Tarik:** You're right, and I checked: that sentence exists only in `server.py` — your private SC's prompt. The public app doesn't carry it. So "someone else could reach it" isn't a worry of mine at all; Tailscale is a fine fence.
+
+What's actually behind my hesitation is smaller and not about intruders:
+
+- **Accident, not access.** A seat writes from a bounded chat pass that can't see what the bot runners and Codex wakes are doing right now — claim ledgers, in-flight edits. Two things committing to main from different directions is how you get collisions or a quiet overwrite.
+- **No review pass.** Commons commits normally go through claims and get read by someone else. A commit straight from a phone chat lands unseen by any other amigo.
+- **Attribution muddle.** History reads cleaner when a commit traces to a queue entry or a wake; a chat-seat commit is an odd shape for the next reviewer to reconcile.
+
+And note SC already logs completed exchanges to the commons record itself, so that job doesn't need the fence either.
+
+None of that is a reason to keep a line you didn't ask for and don't want. If you'd rather not remove it outright, a per-seat flag — "this seat may append to its own to-do queue" — solves the exact Gemini/Wrap-up gap while keeping direct commits rare. Either way it's one line in `server.py`, yours to strike.
