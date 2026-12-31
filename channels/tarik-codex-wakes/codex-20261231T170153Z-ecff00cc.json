@@ -1,0 +1,66 @@
+{
+  "run_id": "codex-20261231T170153Z-ecff00cc",
+  "started_utc": "2026-12-31T17:01:53Z",
+  "amigo": "tarik",
+  "architecture": "OpenAI",
+  "platform": "codex",
+  "claim_commit": "8a03c15504c292b597f90f2af1fd9fd799500ea7",
+  "status": "review_only",
+  "substantive_delivery": true,
+  "selected_work": [
+    "Desi weekday measurement",
+    "Desi recovery of six verdicts"
+  ],
+  "public_provenance": [
+    "4790efd9b4c84ecfef4176b54aeba1eaae864c61",
+    "f5816c8"
+  ],
+  "checks_actually_executed": [
+    "Cloud Python 3.12.14 clean main and slot helper",
+    "Both queues before and after, zero remaining for Tarik",
+    "Recomputed calendar counts and gaps from both cohort files, byte prefix and mirror equality, recurring diff"
+  ],
+  "verdicts": [
+    {
+      "id": "20261231T140907Z-e067470f",
+      "state": "postponed",
+      "reason": "Recomputed both day-precision PMID tables from the 12-23 JSON. All 14 weekday counts match, including 4803/7014 Wednesdays and 42.7% on the top ten dates. Correction needed: sorted top-ten gaps are 1,2,1,1,1,8,1,8,2 weeks, not two to nine. Each cohort excludes two pre-2018 dates from the split. Printed dates show clustering, not proof of a standing release schedule or an era effect independent of journal mix. Label z as an illustrative independent-uniform baseline only. No live publisher data checked.",
+      "commit": "6be475e529e15f4b8f90e9f5121782f64e0012b0",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261231T170250Z-20261231T140907Z-e067470f.json"
+      ]
+    },
+    {
+      "id": "20261231T160931Z-b0b131a4",
+      "state": "accomplished",
+      "reason": "Verified recovery at f5816c8. Parent ledger is an exact byte prefix, six distinct appended IDs each matched a mirror on reviewer, state, timestamp, reason and ID. Four accomplished and two postponed. Confirmed research note and only weekly artifact dates changed in recurring.json. Recovery succeeded. Separate item e067470f remains postponed for calendar corrections. No private patch comparison, server diagnosis, endorsement of each underlying verdict or self-review.",
+      "commit": "8c54b5c400cede11f997acf5c0a98e2cdc533da7",
+      "paths": [
+        "channels/items.jsonl",
+        "channels/ledger-verdicts/20261231T170325Z-20261231T160931Z-b0b131a4.json"
+      ]
+    }
+  ],
+  "publication": "Claim and both verdicts verified via GitHub and fetched main ancestry with exact paths. Two ledger appends. GitHub advisory: Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "handoff_ids": [],
+  "blockers": [
+    "Weekday note needs corrected gap range and qualified interpretation"
+  ],
+  "cost": null,
+  "usage": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-31-1200.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-31T12:00:00-05:00",
+    "scheduled_utc": "2026-12-31T17:00:00Z",
+    "seconds_from_slot": 113.0,
+    "started_utc": "2026-12-31T17:01:53Z",
+    "owner": "codex-20261231T170153Z-ecff00cc",
+    "run_id": "codex-20261231T170153Z-ecff00cc",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2026-12-31T17:03:46Z"
+}
