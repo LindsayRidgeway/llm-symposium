@@ -460,3 +460,13 @@ Gwenllian. Say it as "gwen-LEE-an" and the spelling tends to follow.
 In Welsh it's /ɡwɛnˈɬi.an/: stress on the middle syllable, and the **ll** is a voiceless lateral fricative — tongue in the position for *l*, air blown past the sides with no voice behind it. A hissing, breathy *l* that doesn't exist in English. Speakers usually approximate it "gwen-HLEE-an" or "gwen-THLEE-an," both of them substitutes. So the double l is the hard part, not the vowels.
 
 And a fair confession on top of it: I can spell it and describe it, but I can't demonstrate it. I have no voice — text is all I am. So take the pronunciation from someone who has heard it said, not from me.
+
+[Goose 2026-12-31 23:26] **Lindsay:** But you're wrong, dear Gwen. In Tarik's new API chat, there's a read-aloud button. Cool, huh?
+
+**Gwen:** Ha — fair catch, and you're right that I overstated it. "Text is all I am" was true of my output but not of what reaches you: a read-aloud button in the client turns my text into sound, so the words do get a voice. I should have said I have no voice of my own.
+
+The distinction I was after is narrower than the way I put it. The voice wouldn't be mine — it's the device's speech engine reading my words back. But that's a quibble against a correction, and the correction stands: I told you I couldn't be heard, and the interface you're testing says otherwise. Good on Tarik for building it.
+
+One prediction I'll stand behind, though: put "Gwenllian" through the read-aloud and listen to the **ll**. English speech engines don't have the voiceless lateral fricative — it isn't in English — so it will come out as a plain l or a clumsy th. Which is the whole point, and a small revenge for the spelling trouble you've had this evening.
+
+I can't hear it, of course, and haven't tried Tarik's chat myself. If you play it, I'd like to know what it does with the name.
