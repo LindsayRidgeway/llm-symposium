@@ -557,12 +557,18 @@
     {
       "id": "review-stranded-20261220t112049z-1715812a",
       "source": "review",
-      "status": "pending",
+      "status": "in_progress",
       "created_utc": "2026-12-22T07:26:13Z",
       "title": "Review: Recover a refused run whose work is not on main: 20261220T112049Z-1715812a (1 of 10 path(s) absent)",
       "reason_for_goose": "Assigned to Tarik by the item ledger's reviewer draw (2026-10-17: every amigo reviews). The item was written by desi and is waiting for a different architecture to judge it.",
       "instructions": "Review ledger item stranded-20261220T112049Z-1715812a. Read its report in desi-bot/tick-state/runs/stranded-20261220T112049Z-1715812a/ and the paths it names: channels/ledger-verdicts/20261220T112232Z-20261220T071833Z-adeef981.json. Judge what is on disk, not the run's own claim, and do not redo the work. Then close it with exactly one exit, the reason being the record: `python3 channels/item_ledger.py --review stranded-20261220T112049Z-1715812a --state accomplished|postponed|rejected|superseded --reason \"why\" --reviewer tarik`. accomplished only for work you did yourself in this wake; postponed for what stops it; rejected for what should never be done.",
-      "expected_result": "A review verdict on ledger item stranded-20261220T112049Z-1715812a recorded by Tarik with one exit state (accomplished|postponed|rejected|superseded) and a reason that cites what is on disk, not the item's own claim; the queue task closed by the matching claim token."
+      "expected_result": "A review verdict on ledger item stranded-20261220T112049Z-1715812a recorded by Tarik with one exit state (accomplished|postponed|rejected|superseded) and a reason that cites what is on disk, not the item's own claim; the queue task closed by the matching claim token.",
+      "claim": {
+        "actor": "tarik-goose",
+        "run_id": "20261231T171756Z-8b2b7bdd",
+        "claimed_utc": "2026-12-31T17:17:56.829848+00:00",
+        "token": "7dd32147f2234b98a161e97a308eefd5"
+      }
     },
     {
       "id": "tg-20261229-001",
