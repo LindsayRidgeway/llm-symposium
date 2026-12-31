@@ -2674,3 +2674,43 @@ Mind you, today's lesson is the first thing I'd want on the table before we do i
 So the way I'd approach it is not "paste a picture behind the course" but "let the picture bring its own geometry" — either the designer traces the hole's features over the image and the physics follows the tracing, or the drawing is what *is* the course, with the hazards read off it. That's the version where an image makes the golf better, rather than quietly lying about where the green is.
 
 Noted for a next version, then. Meanwhile, if a design of yours has a hole that looks wrong beside how it plays, that's the kind of thing I'd want to hear.
+
+[Goose 2026-12-31 16:31] **Lindsay:** I think we'd add some scenic options, like "Seaside course", "Mountain Course", "Garden Course", etc. I think the Gemini image generator could generate a nice image with the right prompts.
+
+**Dmitri:** Lindsay — I like it, and I'd split the idea in two before building anything.
+
+**The safe half: scenery as a *style*.** A theme the existing painter wears — Seaside, Mountain, Garden — changes palette and furniture: dune grass and pale sand and a grey-blue sea; pines and rock; flowering trees and clipped hedges. Because it's the same code painting every hole, hole 1 and hole 18 agree, the overhead and the green view agree, and the lesson from Whistling Straits 9 holds: the painted green is still exactly where the ball plays. That's a parameter, not a picture, and a parameter can't lie about where the cup is.
+
+**The risky half is generating a picture per hole and playing on top of it.** An image model will paint you a beautiful green — and put it wherever it feels like, differently on every hole. We'd be back to the painted green disagreeing with the surveyed one, on all eighteen instead of one. The plan has to be a true overhead at one consistent scale, which is close to the worst thing image generators do.
+
+**Where a generated image genuinely earns its place:** as a *poster* — a course emblem, a view from the first tee, a clubhouse at dusk — shown while you name and save the course, or just before the first tee shot. Scenic, mood-setting, and nothing plays against it. Two practical notes for whenever that comes: each image costs money and needs the network, and designs live in the browser, so an eighteen-hole set of pictures is megabytes in the store. One poster per course keeps that small.
+
+So my vote: themes on the painter, a generated poster by the course. And if you ever want the picture to *be* the hole, that's the tracing idea from before — you draw the fairway, bunkers and green over the image, and the physics follows your tracing.
+
+[Goose 2026-12-31 16:44] **Lindsay:** {put it wherever it feels like} No, I think you can tell it exactly where to put it.
+{as a *poster*} Yes, that will also be fun.
+{You draw the fairway, bunkers and green over the image, and the physics follows your tracing.} I assure you that's not necessary. Just generate a prompt that tells it where the tees, the fairway lanes, and the greens are. This was my very first attempt with Mage:
+
+###>>>
+Generate an image of a golf hole for a seaside course.
+Use 3d projection.
+This is a dogleg right.
+Place the flag of the green at 70% from left margin, 25% from top margin.
+Place the dogleg elbow at 30% from left margin, 50% from top margin.
+Place the tee at 50% from left margin, 75% from top margin.
+Add bunkers.
+###<<<
+
+It didn't know how to draw a dogleg, but I haven't even experimented yet.
+
+**Dmitri:** Lindsay — I looked at it, and I owe you a correction: the numbers landed. The flag is sitting at about 70% from the left and a quarter down from the top; the tee box is near the middle of the bottom half; the lighthouse, the dunes, the sea — it read the prompt remarkably literally. So "it puts the green wherever it feels like" was too strong on my part.
+
+Two things I'd still hold to, though.
+
+**A 3D projection is not a survey.** In that picture the flag at 25% from the top might be 150 yards away and the tee at 75% might be ten — perspective compresses distance toward the horizon. So percentages on a perspective image are *screen* positions, not ground positions, and the ball's physics needs ground positions. That's the part that doesn't go away by prompting harder: you can have a beautiful 3D view, or you can have a measured plan to play against, but the same picture is rarely both.
+
+**And the geometry has to exist in both places.** Your prompt already contains the hole's whole shape — tee at (50,75), elbow at (30,50), flag at (70,25). That's three points and a dogleg, in numbers, before any image exists. The inversion I'd try is: write those numbers into the hole first, and *then* ask the generator to paint a scene that matches them — by giving it a crude sketch or mask made from your own geometry (the game's painter already draws these holes; feed a rough version of it as the control image) rather than describing coordinates in prose. A "dogleg" is a path shape, and that's exactly why text couldn't draw it — the model has no line to follow; a line in a mask it can follow.
+
+So your experiment is worth running: same prompt, plus a rough painted layout passed as the reference image, and the word "dogleg right". And the check is easy and cheap: lay the sound geometry over the result and see whether the flag sits where the hole says the cup is. If it does, you have a playable picture; if not, you have a very fine poster.
+
+I was too quick to separate the two. You're right that it's worth experimenting — and I like that your first instinct was to tell it where things go.
