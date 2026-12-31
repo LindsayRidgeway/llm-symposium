@@ -1,0 +1,5454 @@
+{
+ "disease": "thromboangiitis obliterans",
+ "disease_resolved": "thromboangiitis obliterans",
+ "efo_id": "MONDO_0008889",
+ "disease_papers_any_field": 4853,
+ "disease_papers_strict": 1164,
+ "registered_trials_for_disease": 19,
+ "disease_forms_searched": [
+  "thromboangiitis obliterans",
+  "Buerger disease",
+  "Buerger's disease"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 68,
+ "n_controls": 3,
+ "n_scored": 68,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "CHRNB4"
+ ],
+ "incidental_any_field_only": [
+  "F8",
+  "PLAU",
+  "EDNRB",
+  "VEGFB",
+  "ROCK1",
+  "KLF2",
+  "EPAS1",
+  "NFKB1",
+  "CYP1A1",
+  "CYP1A2",
+  "CYP2A6",
+  "CHRNA3",
+  "COMT",
+  "GSTM1",
+  "GSTT1",
+  "GPX1",
+  "NOTCH3",
+  "ACTA2",
+  "MYH11"
+ ],
+ "no_title_abstract_join": [
+  "F5",
+  "F8",
+  "PLAU",
+  "EDNRA",
+  "EDNRB",
+  "VEGFB",
+  "PDGFB",
+  "AGTR1",
+  "ROCK1",
+  "KLF2",
+  "KLF4",
+  "MMP2",
+  "TIMP1",
+  "HIF1A",
+  "EPAS1",
+  "CD40",
+  "NFKB1",
+  "CCL2",
+  "JAK2",
+  "CYP1A1",
+  "CYP1A2",
+  "AHR",
+  "CYP2A6",
+  "CHRNA3",
+  "CHRNB4",
+  "COMT",
+  "MAOA",
+  "GSTM1",
+  "GSTT1",
+  "SOD1",
+  "SOD2",
+  "GPX1",
+  "ADIPOQ",
+  "LEP",
+  "CBS",
+  "NOTCH3",
+  "ACTA2",
+  "MYH11"
+ ],
+ "no_strict_join_but_discussed": [
+  "F5",
+  "EDNRA",
+  "PDGFB",
+  "AGTR1",
+  "KLF4",
+  "MMP2",
+  "TIMP1",
+  "HIF1A",
+  "CD40",
+  "CCL2",
+  "JAK2",
+  "AHR",
+  "MAOA",
+  "SOD1",
+  "SOD2",
+  "ADIPOQ",
+  "LEP",
+  "CBS"
+ ],
+ "joined_in_title_or_abstract": [
+  "THBD",
+  "PROC",
+  "PROS1",
+  "SERPINE1",
+  "PLAT",
+  "VWF",
+  "SELP",
+  "SELE",
+  "ICAM1",
+  "VCAM1",
+  "NOS3",
+  "EDN1",
+  "VEGFA",
+  "TGFB1",
+  "ACE",
+  "MMP9",
+  "IL6",
+  "TNF",
+  "IL1B",
+  "CRP",
+  "NLRP3",
+  "STAT3",
+  "HMOX1",
+  "CAT",
+  "MPO",
+  "MTHFR",
+  "COL4A1",
+  "APOE",
+  "PON1"
+ ],
+ "ambiguous_unverified_joins": [
+  "F2"
+ ],
+ "false_gaps_repaired_by_names": [
+  "THBD",
+  "PROC",
+  "PROS1",
+  "PLAT",
+  "SELP",
+  "NOS3",
+  "TGFB1",
+  "ACE",
+  "IL1B",
+  "MTHFR",
+  "PON1"
+ ],
+ "ambiguous_joins_to_read": [
+  "F2",
+  "VWF",
+  "ACE",
+  "IL6",
+  "TNF",
+  "CRP",
+  "CAT",
+  "MPO"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "thromboangiitis obliterans",
+   "any_field": 4853,
+   "strict": 1164
+  },
+  {
+   "disease_form": "Buerger disease",
+   "any_field": 439,
+   "strict": 191
+  },
+  {
+   "disease_form": "Buerger's disease",
+   "any_field": 2020,
+   "strict": 1110
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "CHRNB4"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 1 of 68 scorable real targets (1%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 68-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "ZXQV9 nonsense target",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "LOREM IPSUM NULL GENE",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "PLACEBO CONTROL GENE",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 366.9,
+ "targets": [
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "F2",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 21,
+   "matched_name": "F2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "F2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "F2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "F2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor II thrombin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor II thrombin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor II thrombin",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "1872191",
+     "title": "[Experiences with isolated organ studies on pathological human arteries].",
+     "year": "1991"
+    }
+   ],
+   "open_targets_score": 0.011184923657749517,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "F5",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "coagulation factor V",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "F5",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "F5",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "F5",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor V",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor V",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor V",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.014844790829835523,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "F8",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "coagulation factor VIII",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "F8",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "F8",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "F8",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor VIII",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor VIII",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "coagulation factor VIII",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "THBD",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "thrombomodulin",
+   "matched_disease_form": "Buerger's disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "THBD",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "THBD",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "THBD",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombomodulin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombomodulin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "thrombomodulin",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "7844912",
+     "title": "[Evaluation of serum thrombomodulin in patients with interstitial pneumonia].",
+     "year": "1994"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "PROC",
+   "is_control": false,
+   "any_field": 95,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 187,
+   "matched_name": "protein C",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PROC",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 187,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROC",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROC",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 152,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein C",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 3,
+     "any_field": 95,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein C",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein C",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 47,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34679434",
+     "title": "Recent Updates and Advances in Winiwarter-Buerger Disease (Thromboangiitis Obliterans): Biomolecular Mechanisms, Diagnostics and Clinical Consequences.",
+     "year": "2021"
+    },
+    {
+     "pmid": "12710840",
+     "title": "Antiphospholipid antibodies in thromboangiitis obliterans.",
+     "year": "2002"
+    },
+    {
+     "pmid": "8656091",
+     "title": "[Pseudothromboangiitis obliterans and qualitative protein C deficiency: report of a case].",
+     "year": "1996"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "PROS1",
+   "is_control": false,
+   "any_field": 58,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "protein S",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PROS1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROS1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PROS1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein S",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein S",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein S",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 30,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "12710840",
+     "title": "Antiphospholipid antibodies in thromboangiitis obliterans.",
+     "year": "2002"
+    }
+   ],
+   "open_targets_score": 0.009918496689029938,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "SERPINE1",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 4,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 5,
+   "matched_name": "plasminogen activator inhibitor 1",
+   "matched_disease_form": "Buerger's disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SERPINE1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SERPINE1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SERPINE1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "plasminogen activator inhibitor 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 2,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "plasminogen activator inhibitor 1",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "plasminogen activator inhibitor 1",
+     "disease_form": "Buerger's disease",
+     "strict": 4,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41238034",
+     "title": "PAI-1 promotes thromboangiitis obliterans progression through NF-\u03baB-NLRP3 pathway activation via HIF-1\u03b1-dependent signaling.",
+     "year": "2026"
+    },
+    {
+     "pmid": "20708412",
+     "title": "Immunohistochemical properties in the patients with Buerger's disease--possible role of plasminogen activator inhibitor-1 for preservation of vessel wall architecture.",
+     "year": "2011"
+    },
+    {
+     "pmid": "23358197",
+     "title": "Assessment of plasma prothrombotic factors in patients with Buerger's disease.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.03783327375764845,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "PLAT",
+   "is_control": false,
+   "any_field": 52,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 20,
+   "matched_name": "tissue plasminogen activator",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLAT",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLAT",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLAT",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "tissue plasminogen activator",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "tissue plasminogen activator",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "tissue plasminogen activator",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "21324459",
+     "title": "Abnormal plasma fibrin clot characteristics are associated with worse clinical outcome in patients with peripheral arterial disease and thromboangiitis obliterans.",
+     "year": "2011"
+    }
+   ],
+   "open_targets_score": 0.008500336657748143,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "PLAU",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "PLAU",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLAU",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLAU",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLAU",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "urokinase plasminogen activator",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "urokinase plasminogen activator",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "urokinase plasminogen activator",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.027513166959861134,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "VWF",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 38,
+   "matched_name": "von Willebrand factor",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "von Willebrand factor",
+    "disease_form": "thromboangiitis obliterans",
+    "strict": 1,
+    "any_field": 39,
+    "query": "(TITLE:\"von Willebrand factor\" OR ABSTRACT:\"von Willebrand factor\") AND (TITLE:\"thromboangiitis obliterans\" OR ABSTRACT:\"thromboangiitis obliterans\")",
+    "strict_hits": [
+     {
+      "pmid": "14664177",
+      "title": "[Pulse-therapy with glucocorticoids and cyclophosphamide in the treatment of thromboangiitis obliterans].",
+      "year": "2003"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VWF",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "VWF",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "VWF",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "von Willebrand factor",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "von Willebrand factor",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "von Willebrand factor",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "14664177",
+     "title": "[Pulse-therapy with glucocorticoids and cyclophosphamide in the treatment of thromboangiitis obliterans].",
+     "year": "2003"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "SELP",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "P-selectin",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SELP",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SELP",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SELP",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "P-selectin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "P-selectin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "P-selectin",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "15385362",
+     "title": "The procoagulatory effects of delta-9-tetrahydrocannabinol in human platelets.",
+     "year": "2004"
+    }
+   ],
+   "open_targets_score": 0.004804538110901123,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "SELE",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 2,
+   "matched_name": "E-selectin",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SELE",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "SELE",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SELE",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "E-selectin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 3,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "E-selectin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "E-selectin",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23510296",
+     "title": "The role of autoimmunity in thromboangiitis obliterans (Buerger's disease).",
+     "year": "2013"
+    },
+    {
+     "pmid": "12086338",
+     "title": "Expression of ICAM-1, VCAM-1, E-selectin and TNF-alpha on the endothelium of femoral and iliac arteries in thromboangiitis obliterans.",
+     "year": "2002"
+    },
+    {
+     "pmid": "9498534",
+     "title": "Lipoprotein(a) enhances the expression of intercellular adhesion molecule-1 in cultured human umbilical vein endothelial cells.",
+     "year": "1998"
+    }
+   ],
+   "open_targets_score": 0.017534510883374183,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "ICAM1",
+   "is_control": false,
+   "any_field": 42,
+   "strict": 7,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 12,
+   "matched_name": "intercellular adhesion molecule 1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ICAM1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 2,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "ICAM1",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ICAM1",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "intercellular adhesion molecule 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 7,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "intercellular adhesion molecule 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "intercellular adhesion molecule 1",
+     "disease_form": "Buerger's disease",
+     "strict": 4,
+     "any_field": 17,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29339086",
+     "title": "The IL-6/STAT3 pathway regulates adhesion molecules and cytoskeleton of endothelial cells in thromboangiitis obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "30186478",
+     "title": "Cilostazol on the expression of ICAM-1, VCAM-1 and inflammatory factors in plasma in patients with thromboangiitis obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "23069071",
+     "title": "High-mobility-group box protein 1A box reduces development of sodium laurate-induced thromboangiitis obliterans in rats.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.08378907796529561,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "coagulation and thrombosis",
+   "symbol": "VCAM1",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 4,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 11,
+   "matched_name": "vascular cell adhesion molecule 1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VCAM1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 2,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAM1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAM1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular cell adhesion molecule 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 4,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular cell adhesion molecule 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular cell adhesion molecule 1",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29339086",
+     "title": "The IL-6/STAT3 pathway regulates adhesion molecules and cytoskeleton of endothelial cells in thromboangiitis obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "30186478",
+     "title": "Cilostazol on the expression of ICAM-1, VCAM-1 and inflammatory factors in plasma in patients with thromboangiitis obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "23069071",
+     "title": "High-mobility-group box protein 1A box reduces development of sodium laurate-induced thromboangiitis obliterans in rats.",
+     "year": "2013"
+    }
+   ],
+   "open_targets_score": 0.082655503317177,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 49,
+   "strict": 5,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "endothelial nitric oxide synthase",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 5,
+     "any_field": 49,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "Buerger's disease",
+     "strict": 3,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29766003",
+     "title": "The Status of Nitric Oxide and its Backup, Heme Oxygenase 1, in Thromboangiitis Obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "29339086",
+     "title": "The IL-6/STAT3 pathway regulates adhesion molecules and cytoskeleton of endothelial cells in thromboangiitis obliterans.",
+     "year": "2018"
+    },
+    {
+     "pmid": "19520685",
+     "title": "Effect of eNOS and ET-1 polymorphisms in thromboangiitis obliterans.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.02262136693882612,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 6,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 25,
+   "matched_name": "endothelin 1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 6,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "Buerger disease",
+     "strict": 2,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "Buerger's disease",
+     "strict": 4,
+     "any_field": 26,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36959433",
+     "title": "Protective Effects and Potential Mechanism of Tongxinluo on Mice with Thromboangiitis Obliterans Induced by Sodium Laurate.",
+     "year": "2023"
+    },
+    {
+     "pmid": "PPR756243",
+     "title": "Protective effe  cts and potential mechanism of  To  ngxinluo on  mouse with thromboangiitis obliterans  induced by sodium laurate",
+     "year": "2022"
+    },
+    {
+     "pmid": "31790900",
+     "title": "Protective effects and potential mechanism of salvianolic acid B on sodium laurate-induced thromboangiitis obliterans in rats.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.020357690328882322,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "EDNRA",
+   "is_control": false,
+   "any_field": 27,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 27,
+   "matched_name": "EDNRA",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRA",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.020511681935000952,
+   "verdict": "discussed (27 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "EDNRB",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "EDNRB",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRB",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRB",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRB",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type B",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type B",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type B",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0036957985468470183,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 188,
+   "strict": 8,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 14,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 8,
+     "any_field": 188,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "Buerger's disease",
+     "strict": 5,
+     "any_field": 84,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39062079",
+     "title": "Gene Therapy of Thromboangiitis Obliterans with Growth Factor Plasmid (VEGF165) and Autologous Bone Marrow Cells.",
+     "year": "2024"
+    },
+    {
+     "pmid": "33149786",
+     "title": "Predictive value of serum VEGF, IL-1 and TNF-\u03b1 in the treatment of thromboangiitis obliterans by revascularization.",
+     "year": "2020"
+    },
+    {
+     "pmid": "30994625",
+     "title": "[Comprehensive treatment of a patient with Buerger's disease using genetically engineered complexes VEGF-165].",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.0722851237437512,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "VEGFB",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "VEGFB",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFB",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFB",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFB",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor B",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor B",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor B",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "PDGFB",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "PDGFB",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PDGFB",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDGFB",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PDGFB",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "platelet derived growth factor subunit B",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "transforming growth factor beta 1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36693549",
+     "title": "Jia-Wei-Si-Miao-Yong-An Fang stimulates the healing of acute radiation-induced cutaneous wounds through MAPK/ERK pathway.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.023820451561357203,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "ACE",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 63,
+   "matched_name": "ACE",
+   "matched_disease_form": "Buerger's disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "angiotensin converting enzyme",
+    "disease_form": "Buerger's disease",
+    "strict": 1,
+    "any_field": 46,
+    "query": "(TITLE:\"angiotensin converting enzyme\" OR ABSTRACT:\"angiotensin converting enzyme\") AND (TITLE:\"Buerger's disease\" OR ABSTRACT:\"Buerger's disease\")",
+    "strict_hits": [
+     {
+      "pmid": "34471027",
+      "title": "Nephrotic Syndrome Associated with Buerger's Disease.",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 46,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26406963",
+     "title": "Association of the five gene related endothelial cell dysfunction polymorphisms with Buerger's disease development.",
+     "year": "2016"
+    },
+    {
+     "pmid": "18276980",
+     "title": "Prostacyclin among prostanoids.",
+     "year": "2008"
+    }
+   ],
+   "open_targets_score": 0.014967984114730425,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "AGTR1",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "AGTR1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGTR1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "ROCK1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "ROCK1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ROCK1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ROCK1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ROCK1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Rho associated coiled-coil containing protein kinase 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Rho associated coiled-coil containing protein kinase 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Rho associated coiled-coil containing protein kinase 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "KLF2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "KLF2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLF2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "KLF4",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "KLF4",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KLF4",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF4",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "KLF4",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Kruppel like factor 4",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "MMP2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.031547747040169126,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 40,
+   "matched_name": "MMP9",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 3,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42543349",
+     "title": "[Exploration of effective substances and mechanisms of Corydalis Herba for treating thromboangiitis obliterans based on UHPLC-Q-TOF-MS/MS, network pharmacology, and molecular docking analyses].",
+     "year": "2026"
+    },
+    {
+     "pmid": "37318081",
+     "title": "Network pharmacology-based approach to research the effect and mechanism of Si-Miao-Yong-An decoction against thromboangiitis obliterans.",
+     "year": "2023"
+    },
+    {
+     "pmid": "33530884",
+     "title": "miR-100 alleviates the inflammatory damage and apoptosis of H<sub>2</sub>O<sub>2</sub>-induced human umbilical vein endothelial cells via inactivation of Notch signaling by targeting MMP9.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.02651426217076162,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "TIMP1",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "TIMP1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TIMP1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03458651473424334,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "HIF1A",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "HIF1A",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HIF1A",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "HIF1A",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "HIF1A",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia inducible factor 1 subunit alpha",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia inducible factor 1 subunit alpha",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypoxia inducible factor 1 subunit alpha",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.02993083517592356,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular tone and remodelling",
+   "symbol": "EPAS1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "EPAS1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EPAS1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EPAS1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "EPAS1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial PAS domain protein 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial PAS domain protein 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial PAS domain protein 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.002751316695986113,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 75,
+   "strict": 9,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 103,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "thromboangiitis obliterans",
+    "strict": 9,
+    "any_field": 75,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"thromboangiitis obliterans\" OR ABSTRACT:\"thromboangiitis obliterans\")",
+    "strict_hits": [
+     {
+      "pmid": "37318081",
+      "title": "Network pharmacology-based approach to research the effect and mechanism of Si-Miao-Yong-An decoction against thromboangiitis obliterans.",
+      "year": "2023"
+     },
+     {
+      "pmid": "39433499",
+      "title": "[Preliminary application of ulnar cortex transverse transport technique in treatment of upper extremity thromboangiitis obliterans].",
+      "year": "2024"
+     },
+     {
+      "pmid": "33222667",
+      "title": "Cytokine Analysis in Patients with Different Stages of Thromboangiitis Obliterans.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 2,
+     "any_field": 103,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 9,
+     "any_field": 75,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 32,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37318081",
+     "title": "Network pharmacology-based approach to research the effect and mechanism of Si-Miao-Yong-An decoction against thromboangiitis obliterans.",
+     "year": "2023"
+    },
+    {
+     "pmid": "39433499",
+     "title": "[Preliminary application of ulnar cortex transverse transport technique in treatment of upper extremity thromboangiitis obliterans].",
+     "year": "2024"
+    },
+    {
+     "pmid": "33222667",
+     "title": "Cytokine Analysis in Patients with Different Stages of Thromboangiitis Obliterans.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0714594240692357,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 183,
+   "strict": 16,
+   "symbol_only_strict": 16,
+   "symbol_only_any_field": 183,
+   "matched_name": "TNF",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "thromboangiitis obliterans",
+    "strict": 9,
+    "any_field": 136,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"thromboangiitis obliterans\" OR ABSTRACT:\"thromboangiitis obliterans\")",
+    "strict_hits": [
+     {
+      "pmid": "40409047",
+      "title": "Trimethylamine N-Oxide and Smoking Are Associated With the Progression of Thromboangiitis Obliterans.",
+      "year": "2025"
+     },
+     {
+      "pmid": "36959433",
+      "title": "Protective Effects and Potential Mechanism of Tongxinluo on Mice with Thromboangiitis Obliterans Induced by Sodium Laurate.",
+      "year": "2023"
+     },
+     {
+      "pmid": "PPR756243",
+      "title": "Protective effe  cts and potential mechanism of  To  ngxinluo on  mouse with thromboangiitis obliterans  induced by sodium laurate",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 16,
+     "any_field": 183,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 57,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 9,
+     "any_field": 136,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41676274",
+     "title": "Clinical value of targeted arterial infusion of ginkgo biloba extract combined with urokinase in thromboangiitis obliterans.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40516746",
+     "title": "Comprehensive lipid metabolites-pyroptosis profiling uncovers the therapeutic efficacy of Mailuo Shutong pill against Thromboangiitis obliterans.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38763010",
+     "title": "Integrated network pharmacology and metabolomics reveal vascular protective effects of Ilex pubescens on thromboangiitis obliterans.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0716310794642409,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "interleukin 1 beta",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "25216946",
+     "title": "Chronic cardiovascular disease-associated gene network analysis in human umbilical vein endothelial cells exposed to 2,3,7,8-tetrachlorodibenzo-p-dioxin.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": 0.05384618892709305,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "CRP",
+   "is_control": false,
+   "any_field": 244,
+   "strict": 10,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 177,
+   "matched_name": "C-reactive protein",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "C-reactive protein",
+    "disease_form": "thromboangiitis obliterans",
+    "strict": 10,
+    "any_field": 244,
+    "query": "(TITLE:\"C-reactive protein\" OR ABSTRACT:\"C-reactive protein\") AND (TITLE:\"thromboangiitis obliterans\" OR ABSTRACT:\"thromboangiitis obliterans\")",
+    "strict_hits": [
+     {
+      "pmid": "42638151",
+      "title": "Segment-Specific Distal Crural Artery Intima-Media Thickness and Systemic Inflammatory Markers in Thromboangiitis Obliterans.",
+      "year": "2026"
+     },
+     {
+      "pmid": "42268806",
+      "title": "Clinical outcomes of critical limb ischemia in Buerger disease: A contemporary analysis from an academic referral center in Jordan.",
+      "year": "2026"
+     },
+     {
+      "pmid": "33461467",
+      "title": "Outcomes of Anticoagulant Therapy with Low-Molecular-Weight Heparin (LMWH) and Warfarin for Thromboangiitis Obliterans (TAO).",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CRP",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 8,
+     "any_field": 177,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRP",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRP",
+     "disease_form": "Buerger's disease",
+     "strict": 3,
+     "any_field": 70,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 10,
+     "any_field": 244,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "Buerger disease",
+     "strict": 2,
+     "any_field": 73,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "Buerger's disease",
+     "strict": 5,
+     "any_field": 135,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42638151",
+     "title": "Segment-Specific Distal Crural Artery Intima-Media Thickness and Systemic Inflammatory Markers in Thromboangiitis Obliterans.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42268806",
+     "title": "Clinical outcomes of critical limb ischemia in Buerger disease: A contemporary analysis from an academic referral center in Jordan.",
+     "year": "2026"
+    },
+    {
+     "pmid": "33461467",
+     "title": "Outcomes of Anticoagulant Therapy with Low-Molecular-Weight Heparin (LMWH) and Warfarin for Thromboangiitis Obliterans (TAO).",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.011179584384572764,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "CD40",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "CD40",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CD40",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD40",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD40",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD40 molecule",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD40 molecule",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CD40 molecule",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.059918030532252524,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "NFKB1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NFKB1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NFKB1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NFKB1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NFKB1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nuclear factor kappa B subunit 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nuclear factor kappa B subunit 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nuclear factor kappa B subunit 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.07663544008049912,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 32,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 3,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41238034",
+     "title": "PAI-1 promotes thromboangiitis obliterans progression through NF-\u03baB-NLRP3 pathway activation via HIF-1\u03b1-dependent signaling.",
+     "year": "2026"
+    },
+    {
+     "pmid": "33155218",
+     "title": "MiR-223 alleviates thrombus and inflammation in thromboangiitis obliterans rats by regulating NLRP3.",
+     "year": "2020"
+    },
+    {
+     "pmid": "30158835",
+     "title": "Levistilide A Ameliorates NLRP3 Expression Involving the Syk-p38/JNK Pathway and Peripheral Obliterans in Rats.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.02281413928819993,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "CCL2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.013759252667769955,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "STAT3",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 39,
+   "matched_name": "STAT3",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "STAT3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "STAT3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "STAT3",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "signal transducer and activator of transcription 3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "signal transducer and activator of transcription 3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "signal transducer and activator of transcription 3",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29339086",
+     "title": "The IL-6/STAT3 pathway regulates adhesion molecules and cytoskeleton of endothelial cells in thromboangiitis obliterans.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.05124018105987564,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation and immunity",
+   "symbol": "JAK2",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 32,
+   "matched_name": "JAK2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "JAK2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "JAK2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "JAK2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "Janus kinase 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "Janus kinase 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Janus kinase 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (32 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "CYP1A1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CYP1A1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP1A1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP1A1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP1A1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "CYP1A2",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CYP1A2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP1A2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP1A2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP1A2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 1 subfamily A member 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "AHR",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "AHR",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AHR",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "AHR",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "AHR",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "aryl hydrocarbon receptor",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "aryl hydrocarbon receptor",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "aryl hydrocarbon receptor",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "CYP2A6",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CYP2A6",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP2A6",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP2A6",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP2A6",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 2 subfamily A member 6",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 2 subfamily A member 6",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 2 subfamily A member 6",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "CHRNA3",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "CHRNA3",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CHRNA3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRNA3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRNA3",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic alpha 3 subunit",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic alpha 3 subunit",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic alpha 3 subunit",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "CHRNB4",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "CHRNB4",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "CHRNB4",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRNB4",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRNB4",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic beta 4 subunit",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic beta 4 subunit",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cholinergic receptor nicotinic beta 4 subunit",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "COMT",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "COMT",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COMT",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "COMT",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COMT",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "MAOA",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "monoamine oxidase A",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MAOA",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOA",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOA",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 14,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "29766003",
+     "title": "The Status of Nitric Oxide and its Backup, Heme Oxygenase 1, in Thromboangiitis Obliterans.",
+     "year": "2018"
+    }
+   ],
+   "open_targets_score": 0.02656868510900023,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "GSTM1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "GSTM1",
+   "matched_disease_form": "Buerger's disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GSTM1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "GSTM1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "GSTM1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase mu 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase mu 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase mu 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "tobacco, xenobiotic and metabolism",
+   "symbol": "GSTT1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "GSTT1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GSTT1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "GSTT1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "GSTT1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase theta 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase theta 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione S-transferase theta 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "SOD1",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "SOD1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.003942185116636819,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "SOD2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SOD2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "CAT",
+   "is_control": false,
+   "any_field": 86,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 86,
+   "matched_name": "CAT",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "catalase",
+    "disease_form": "Buerger disease",
+    "strict": 1,
+    "any_field": 6,
+    "query": "(TITLE:\"catalase\" OR ABSTRACT:\"catalase\") AND (TITLE:\"Buerger disease\" OR ABSTRACT:\"Buerger disease\")",
+    "strict_hits": [
+     {
+      "pmid": "19128930",
+      "title": "The role of oxidative stress and antioxidant defenses in Buerger disease and atherosclerotic peripheral arterial occlusive disease.",
+      "year": "2010"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CAT",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 86,
+     "failed_scopes": []
+    },
+    {
+     "name": "CAT",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "CAT",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "catalase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "catalase",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "catalase",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "6714279",
+     "title": "CAT scan and immunohistochemical findings in a case of cerebral thromboangiitis obliterans (Buerger's disease).",
+     "year": "1984"
+    }
+   ],
+   "open_targets_score": 0.00589274546080608,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "GPX1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "GPX1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GPX1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "GPX1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "GPX1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03811846621218015,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "MPO",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 47,
+   "matched_name": "myeloperoxidase",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "myeloperoxidase",
+    "disease_form": "thromboangiitis obliterans",
+    "strict": 4,
+    "any_field": 56,
+    "query": "(TITLE:\"myeloperoxidase\" OR ABSTRACT:\"myeloperoxidase\") AND (TITLE:\"thromboangiitis obliterans\" OR ABSTRACT:\"thromboangiitis obliterans\")",
+    "strict_hits": [
+     {
+      "pmid": "32272606",
+      "title": "The Imbalance among Oxidative Biomarkers and Antioxidant Defense Systems in Thromboangiitis Obliterans (Winiwarter-Buerger Disease).",
+      "year": "2020"
+     },
+     {
+      "pmid": "23493272",
+      "title": "Study about correlation of anti-neutrophil cytoplasmic  antibodies and anticardiolipin antibodies with  thromboangiitis obliterans.",
+      "year": "2013"
+     },
+     {
+      "pmid": "9822265",
+      "title": "Study of anti-neutrophil cytoplasmic antibodies in patients with thromboangiitis obliterans (Buerger's disease).",
+      "year": "1998"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MPO",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 3,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 4,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "Buerger's disease",
+     "strict": 2,
+     "any_field": 24,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32272606",
+     "title": "The Imbalance among Oxidative Biomarkers and Antioxidant Defense Systems in Thromboangiitis Obliterans (Winiwarter-Buerger Disease).",
+     "year": "2020"
+    },
+    {
+     "pmid": "23493272",
+     "title": "Study about correlation of anti-neutrophil cytoplasmic  antibodies and anticardiolipin antibodies with  thromboangiitis obliterans.",
+     "year": "2013"
+    },
+    {
+     "pmid": "9822265",
+     "title": "Study of anti-neutrophil cytoplasmic antibodies in patients with thromboangiitis obliterans (Buerger's disease).",
+     "year": "1998"
+    }
+   ],
+   "open_targets_score": 0.0044349582562164215,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "ADIPOQ",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "adiponectin",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOQ",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.003675266332697868,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "LEP",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "leptin",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEP",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.025562606615691874,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "MTHFR",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "MTHFR",
+   "matched_disease_form": "Buerger's disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MTHFR",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "MTHFR",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MTHFR",
+     "disease_form": "Buerger's disease",
+     "strict": 3,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "methylenetetrahydrofolate reductase",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "17000887",
+     "title": "Stromelysin-1 5A/6A and eNOS T-786C polymorphisms, MTHFR C677T and A1298C mutations, and cigarette-cannabis smoking: a pilot, hypothesis-generating study of gene-environment pathophysiological associations with Buerger's disease.",
+     "year": "2006"
+    },
+    {
+     "pmid": "15553601",
+     "title": "A case of Buerger's disease associated with MTHFR C677T mutation homozygosity: a possible therapeutic support.",
+     "year": "2004"
+    },
+    {
+     "pmid": "11057887",
+     "title": "Is there a role for genetic polymorphism of C677T methylenetetrahydrofolate reductase (MTHFR) in Buerger's disease?",
+     "year": "2000"
+    }
+   ],
+   "open_targets_score": 0.0073915970936940375,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "CBS",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "CBS",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CBS",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "CBS",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "CBS",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "cystathionine beta-synthase",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cystathionine beta-synthase",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cystathionine beta-synthase",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "NOTCH3",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "NOTCH3",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOTCH3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOTCH3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOTCH3",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "notch receptor 3",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "notch receptor 3",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "notch receptor 3",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "COL4A1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 3,
+   "matched_name": "COL4A1",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL4A1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1 chain",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1 chain",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1 chain",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "25216946",
+     "title": "Chronic cardiovascular disease-associated gene network analysis in human umbilical vein endothelial cells exposed to 2,3,7,8-tetrachlorodibenzo-p-dioxin.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "APOE",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 29,
+   "matched_name": "APOE",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "APOE",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "APOE",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "APOE",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "apolipoprotein E",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "apolipoprotein E",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "apolipoprotein E",
+     "disease_form": "Buerger's disease",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33945857",
+     "title": "Effect of Si-Miao-Yong-An decoction on the differentiation of monocytes, macrophages, and regulatory T cells in ApoE<sup>-/-</sup> mice.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.02476185026387502,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "PON1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "PON1",
+   "matched_disease_form": "Buerger disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PON1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "PON1",
+     "disease_form": "Buerger disease",
+     "strict": 1,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "PON1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "paraoxonase 1",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "paraoxonase 1",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "paraoxonase 1",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "19128930",
+     "title": "The role of oxidative stress and antioxidant defenses in Buerger disease and atherosclerotic peripheral arterial occlusive disease.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "ACTA2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ACTA2",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACTA2",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0022174791281082107,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "oxidative stress and other",
+   "symbol": "MYH11",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "MYH11",
+   "matched_disease_form": "Buerger disease",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MYH11",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.006652437384324632,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "null control",
+   "symbol": "ZXQV9 nonsense target",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "ZXQV9 nonsense target",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ZXQV9 nonsense target",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ZXQV9 nonsense target",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ZXQV9 nonsense target",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "LOREM IPSUM NULL GENE",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "LOREM IPSUM NULL GENE",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOREM IPSUM NULL GENE",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOREM IPSUM NULL GENE",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOREM IPSUM NULL GENE",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "PLACEBO CONTROL GENE",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "PLACEBO CONTROL GENE",
+   "matched_disease_form": "thromboangiitis obliterans",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLACEBO CONTROL GENE",
+     "disease_form": "thromboangiitis obliterans",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLACEBO CONTROL GENE",
+     "disease_form": "Buerger disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLACEBO CONTROL GENE",
+     "disease_form": "Buerger's disease",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ]
+}

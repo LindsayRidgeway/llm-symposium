@@ -1,0 +1,496 @@
+[
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "F2",
+  "names": [
+   "coagulation factor II thrombin"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "F5",
+  "names": [
+   "coagulation factor V"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "F8",
+  "names": [
+   "coagulation factor VIII"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "THBD",
+  "names": [
+   "thrombomodulin"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "PROC",
+  "names": [
+   "protein C"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "PROS1",
+  "names": [
+   "protein S"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "SERPINE1",
+  "names": [
+   "plasminogen activator inhibitor 1"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "PLAT",
+  "names": [
+   "tissue plasminogen activator"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "PLAU",
+  "names": [
+   "urokinase plasminogen activator"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "VWF",
+  "names": [
+   "von Willebrand factor"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "SELP",
+  "names": [
+   "P-selectin"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "SELE",
+  "names": [
+   "E-selectin"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "ICAM1",
+  "names": [
+   "intercellular adhesion molecule 1"
+  ]
+ },
+ {
+  "category": "coagulation and thrombosis",
+  "symbol": "VCAM1",
+  "names": [
+   "vascular cell adhesion molecule 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "NOS3",
+  "names": [
+   "endothelial nitric oxide synthase"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "EDN1",
+  "names": [
+   "endothelin 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "EDNRA",
+  "names": [
+   "endothelin receptor type A"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "EDNRB",
+  "names": [
+   "endothelin receptor type B"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "VEGFB",
+  "names": [
+   "vascular endothelial growth factor B"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "PDGFB",
+  "names": [
+   "platelet derived growth factor subunit B"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "TGFB1",
+  "names": [
+   "transforming growth factor beta 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "ACE",
+  "names": [
+   "angiotensin converting enzyme"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "AGTR1",
+  "names": [
+   "angiotensin II receptor type 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "ROCK1",
+  "names": [
+   "Rho associated coiled-coil containing protein kinase 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "KLF2",
+  "names": [
+   "Kruppel like factor 2"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "KLF4",
+  "names": [
+   "Kruppel like factor 4"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "MMP2",
+  "names": [
+   "matrix metallopeptidase 2"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "MMP9",
+  "names": [
+   "matrix metallopeptidase 9"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "TIMP1",
+  "names": [
+   "TIMP metallopeptidase inhibitor 1"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "HIF1A",
+  "names": [
+   "hypoxia inducible factor 1 subunit alpha"
+  ]
+ },
+ {
+  "category": "vascular tone and remodelling",
+  "symbol": "EPAS1",
+  "names": [
+   "endothelial PAS domain protein 1"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "CRP",
+  "names": [
+   "C-reactive protein"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "CD40",
+  "names": [
+   "CD40 molecule"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "NFKB1",
+  "names": [
+   "nuclear factor kappa B subunit 1"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "CCL2",
+  "names": [
+   "C-C motif chemokine ligand 2"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "STAT3",
+  "names": [
+   "signal transducer and activator of transcription 3"
+  ]
+ },
+ {
+  "category": "inflammation and immunity",
+  "symbol": "JAK2",
+  "names": [
+   "Janus kinase 2"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "CYP1A1",
+  "names": [
+   "cytochrome P450 family 1 subfamily A member 1"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "CYP1A2",
+  "names": [
+   "cytochrome P450 family 1 subfamily A member 2"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "AHR",
+  "names": [
+   "aryl hydrocarbon receptor"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "CYP2A6",
+  "names": [
+   "cytochrome P450 family 2 subfamily A member 6"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "CHRNA3",
+  "names": [
+   "cholinergic receptor nicotinic alpha 3 subunit"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "CHRNB4",
+  "names": [
+   "cholinergic receptor nicotinic beta 4 subunit"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "COMT",
+  "names": [
+   "catechol-O-methyltransferase"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "MAOA",
+  "names": [
+   "monoamine oxidase A"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase 1"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "GSTM1",
+  "names": [
+   "glutathione S-transferase mu 1"
+  ]
+ },
+ {
+  "category": "tobacco, xenobiotic and metabolism",
+  "symbol": "GSTT1",
+  "names": [
+   "glutathione S-transferase theta 1"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "SOD1",
+  "names": [
+   "superoxide dismutase 1"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "SOD2",
+  "names": [
+   "superoxide dismutase 2"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "CAT",
+  "names": [
+   "catalase"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "GPX1",
+  "names": [
+   "glutathione peroxidase 1"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "MPO",
+  "names": [
+   "myeloperoxidase"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "ADIPOQ",
+  "names": [
+   "adiponectin"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "LEP",
+  "names": [
+   "leptin"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "MTHFR",
+  "names": [
+   "methylenetetrahydrofolate reductase"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "CBS",
+  "names": [
+   "cystathionine beta-synthase"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "NOTCH3",
+  "names": [
+   "notch receptor 3"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "COL4A1",
+  "names": [
+   "collagen type IV alpha 1 chain"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "APOE",
+  "names": [
+   "apolipoprotein E"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "PON1",
+  "names": [
+   "paraoxonase 1"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "ACTA2",
+  "names": [
+   "actin alpha 2 smooth muscle"
+  ]
+ },
+ {
+  "category": "oxidative stress and other",
+  "symbol": "MYH11",
+  "names": [
+   "myosin heavy chain 11"
+  ]
+ },
+ {
+  "category": "null control",
+  "symbol": "ZXQV9 nonsense target",
+  "names": [],
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "LOREM IPSUM NULL GENE",
+  "names": [],
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "PLACEBO CONTROL GENE",
+  "names": [],
+  "control": true
+ }
+]

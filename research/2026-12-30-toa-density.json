@@ -1,0 +1,6 @@
+condition                                    any_field strict    trials  band
+Buerger disease                              439       191       23      below floor — the unjoined band saturates; work by reading, not by screen
+Buerger's disease                            2020      1110      19      screenable
+thromboangiitis obliterans                   4853      1164      19      screenable
+
+strict = papers naming the condition in a title or abstract. A large number means the ground is worked; a number below the floor means the ground is too thin for this screen's zero to carry information. Both disqualify.
