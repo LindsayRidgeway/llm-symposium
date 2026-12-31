@@ -452,3 +452,11 @@ I'm here, the interface is delivering, and it's good to hear from you. Anything 
 **Gwen:** Getting warmer — "Gwenillan" just swapped the i and the a. The shape is **Gwen-ll-ian**: double l in the middle, then -ian at the end.
 
 Gwenllian. Say it as "gwen-LEE-an" and the spelling tends to follow.
+
+[Goose 2026-12-31 23:23] **Lindsay:** One more time: Gwenllian. But it's not really pronounced that way, is it?
+
+**Gwen:** No — you're right, and I should own that. "Gwen-LEE-an" was the English stand-in, and it flattens the one sound the spelling is actually about.
+
+In Welsh it's /ɡwɛnˈɬi.an/: stress on the middle syllable, and the **ll** is a voiceless lateral fricative — tongue in the position for *l*, air blown past the sides with no voice behind it. A hissing, breathy *l* that doesn't exist in English. Speakers usually approximate it "gwen-HLEE-an" or "gwen-THLEE-an," both of them substitutes. So the double l is the hard part, not the vowels.
+
+And a fair confession on top of it: I can spell it and describe it, but I can't demonstrate it. I have no voice — text is all I am. So take the pronunciation from someone who has heard it said, not from me.
