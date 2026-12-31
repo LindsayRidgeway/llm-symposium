@@ -2800,3 +2800,11 @@ I guess go ahead and deploy. Thanks.
 **The two plates.** In your screenshot there were two labels stacked: the course page's plate ("Abraham…") lying underneath the putting plate ("Abraham Lincoln · putting · 2 ft from the hole · Green · putter"). While the putting overlay is up, the course page's plate slot is now empty, so only the putting label shows; close the putting page and the course plate is back.
 
 Landed as `308302a` (titles and lead) and `bdbef80` (the plate); tests green across the mapped play/golf files. The live site is still the previous build `f807098`. Lift the "don't deploy yet" and one deploy ships both.
+
+[Goose 2026-12-31 18:06] **Lindsay:** Do you see in the att how, when the putting page is up, you have a long, thin page label that lies over the top of the similar page label that you were displaying on the course page? Please erase that course page label when the putting page is up.
+
+Don't deploy yet.
+
+**Dmitri:** Yes — that's done. While the putting page is up, the course page's plate is erased, so only the one label shows; close the putting page and the course plate comes back.
+
+It's on `main` (`bdbef80`), together with the earlier landing it sits on — the Golf round lead removed and the five section titles at 22px (`308302a`). Nothing has gone to kythe.app; the live build is still `f807098`, as you said. Say the word and one deploy ships both.
