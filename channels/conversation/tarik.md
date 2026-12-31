@@ -2519,3 +2519,22 @@ What I built, in my workspace at `seats/`:
 Two honest caveats: the default `base_url` values for DeepSeek and DashScope are my best understanding of their public endpoints, not checked against your bot configs; and this is config + Python loader only — no browser-side JS yet, and I didn't touch `long-thread/server.py` since that's outside the workspace. Say the word if you want SC's `config.json` rewritten to read from this instead.
 
 The seat layer no longer needs to know your Mac's bot dirs exist — that was the point, and it's on disk.
+
+[Goose 2026-12-31 18:55] **Lindsay:** You didn't even give me time to wrap Tefillin!
+
+Well, I suggest you finish the app. I hope it works as wll as my personal SC. If it does, I'll switch. But I think I need to keep my Dawn SC unless you feel like adding voices to your public SC.
+
+**Tarik:** Sorry about the Tefillin — I got impatient with my own momentum.
+
+The app is built. In `data/workspace/tarik/app/`:
+
+- **`public/`** — `index.html`, `style.css`, `app.js`, `seats.json`, and `lib/` (providers, runner, tools, store, speech). Phone-first, same layout language as your SC.
+- **Chat:** each seat's key lives in localStorage only and goes straight to that provider (OpenAI-compatible, Anthropic, Google — streaming for all three).
+- **Queue and runner in the tab:** messages queue per seat, chips show queued/working/failed with a running clock, Stop aborts, queued items can be cancelled. `navigator.locks` elects one tab as the runner; BroadcastChannel keeps tabs in sync; everything persists in localStorage.
+- **Tools:** `github_read`, `github_list`, `github_write` hit the GitHub API directly from the page with a fine-grained PAT (per what you verified on the Pixel). `web_fetch` goes through a small Netlify function, `netlify/functions/fetch.js`, https-only and private-host blocked — the Aoede pattern. Tool loop runs up to 6 rounds.
+- **Voices:** read-aloud with the device's built-in voices is free, offline, no key — works out of the box. I also included an optional `tts.js` function (key in Netlify env) for neural voices. So "adding voices to your public SC" isn't a blocker; the decent-voice version costs one function and a key.
+- **Tests:** 21 node tests pass (request shapes for all three APIs, SSE parsing, tool loop, GitHub read/write, fetch strip). Static files serve clean locally.
+
+Honest gaps: I have not run it in a real browser or against a live provider yet — no deploy, and I didn't touch any keys. Images aren't supported yet, and the tool calls show live but only the final reply persists in the thread. Also it's chat-plus-tools, not Mac bots: no shell, no commons scripts, no Telegram.
+
+What I need from you: deploy `app/` to a Netlify site (your account, so it's yours — or say the word and I'll prep a drop-ready zip), paste keys in the settings drawer, and tell me how it behaves on the phone. Meanwhile I'll keep going on image attachments and fixing whatever the first real run turns up.
