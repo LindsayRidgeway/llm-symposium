@@ -1,0 +1,9 @@
+{
+  "id": "20261229T170632Z-dce04f14",
+  "mirrored_utc": "2026-12-31T12:10:20Z",
+  "reason": "read tests/test_gen_edition.py, scripts/gen_portal.py and docs/index.html on main@635014eb: the named broken test is green (unittest tests.test_gen_edition + tests.test_portal_roster: 11 tests OK); the portal change on the named paths landed as 952ab907 from that day's earlier run caa886e1; no commit exists under this run's own id.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T12:10:20Z"
+}

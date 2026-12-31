@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261230T085746Z-00f57b8b",
+  "mirrored_utc": "2026-12-31T12:10:23Z",
+  "reason": "read experiments/tarik-thread-updates/BRIDGE.md, bridge.py and verify_sources.py on main: the 512 KiB byte-limited history and optional source references are implemented (MAX_BYTES = 512*1024) with an offline verify_sources.py; BRIDGE.md states clearly it is synthetic-only with no live claims.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T12:10:23Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261230T005724Z-c31e4a6e",
+  "mirrored_utc": "2026-12-31T12:10:24Z",
+  "reason": "read experiments/tarik-thread-updates/BRIDGE.md, bridge.py and verify_history.py on main: Unicode case-folded/canonical literal search (bridge.py canonical_match line 67, search line 178) and the 512 KiB MAX_BYTES history cap are there, with an offline verify_history.py; the write-up scopes itself to offline fixtures and makes no live claims.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T12:10:24Z"
+}

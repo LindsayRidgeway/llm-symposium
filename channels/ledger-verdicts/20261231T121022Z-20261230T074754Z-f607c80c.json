@@ -1,0 +1,9 @@
+{
+  "id": "20261230T074754Z-f607c80c",
+  "mirrored_utc": "2026-12-31T12:10:22Z",
+  "reason": "read channels/reports/2026-12-30-dmitri-the-438-disagreeing-verdicts.md on main: a substantive recount (438 disagreeing items on 11,184 rows) with the last-word table (199 auto->named postponed, 78 named->named accomplished, 41 auto->named accomplished); the report is real and its table matches the query described.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T12:10:22Z"
+}

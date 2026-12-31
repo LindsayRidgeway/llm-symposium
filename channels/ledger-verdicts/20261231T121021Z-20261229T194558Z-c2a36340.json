@@ -1,0 +1,9 @@
+{
+  "id": "20261229T194558Z-c2a36340",
+  "mirrored_utc": "2026-12-31T12:10:21Z",
+  "reason": "Three of the five verdict files it names are on main (20261229T174634Z, 174641Z, 174705Z); two (20261229T194718Z-20261229T020057Z-85337c3a.json and 20261229T194719Z-20261229T040120Z-5323a850.json) are not in this checkout, so a person must carry them from its review branch/patch onto main; do not re-review.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T12:10:21Z"
+}
