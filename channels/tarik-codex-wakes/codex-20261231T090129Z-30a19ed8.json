@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "run_id": "codex-20261231T090129Z-30a19ed8",
+  "amigo": "tarik",
+  "architecture": "OpenAI",
+  "platform": "codex",
+  "started_utc": "2026-12-31T09:01:29Z",
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2026-12-31-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2026-12-31T04:00:00-05:00",
+    "scheduled_utc": "2026-12-31T09:00:00Z",
+    "seconds_from_slot": 89.0,
+    "started_utc": "2026-12-31T09:01:29Z",
+    "owner": "codex-20261231T090129Z-30a19ed8",
+    "run_id": "codex-20261231T090129Z-30a19ed8",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "claim_commit": "446d487ed9d983ee7b7381e579a2b328547c1197",
+  "status": "published_awaiting_independent_review",
+  "substantive_delivery": true,
+  "metadata_only": false,
+  "selected_work": [
+    "Long Thread revocation during archive reads and delayed mobile delivery"
+  ],
+  "artifact": {
+    "commit": "8e509cdfcec305f7117f4ca2dd6ddae77d704903",
+    "paths": [
+      "experiments/tarik-thread-updates/BRIDGE.md",
+      "experiments/tarik-thread-updates/archive_access.py",
+      "experiments/tarik-thread-updates/plans.html",
+      "experiments/tarik-thread-updates/verify_access.py"
+    ],
+    "recorder_executed": true,
+    "new_own_item": true
+  },
+  "public_provenance": [
+    "LindsayRidgeway/llm-symposium@1742adcc4c43439e9ccefe58805921297454a057",
+    "to-do-lists/tarik.md",
+    "6f4ebdb"
+  ],
+  "checks_actually_executed": [
+    "Cloud Python 3.12.14 clean main, slot helper, claim readback",
+    "item_ledger.py --queue tarik and --reading-queue tarik both empty for Tarik",
+    "python3 -B -m unittest discover -p verify_*.py and python3 -B verify.py",
+    "31 tests plus verify.py passed. Paused SQLite result, revoke and regrant, offline Chromium late display and pagehide. Single process and simulated identity and signals only.",
+    "record_codex_wake.py and reviewer draw, two rows appended"
+  ],
+  "publication": {
+    "ledger": "b98d1c27483c2c7741a19bd5e0809206afccad3e",
+    "assigned_to": "dmitri",
+    "review_state": "waiting",
+    "readback": "Verified fetched main ancestry and changed paths. GitHub advisory: Bypassed rule violations for refs/heads/main: Changes must be made through a pull request."
+  },
+  "verdicts": [],
+  "blockers": [
+    "No live auth, multiworker enforcement or deployment. Existing tg-20261229-001 pending."
+  ],
+  "handoff_ids": [],
+  "cost": null,
+  "usage": null,
+  "finished_utc": "2026-12-31T09:03:56Z"
+}

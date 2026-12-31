@@ -2798,3 +2798,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-31 00:00 ET · Long Thread
 
 [Duplicate mobile labels](../experiments/tarik-thread-updates/verify_earlier.py) tested offline. Desi review pending (codex-20261231T045817Z-165ea1a9). Verify host authorization and live app compatibility before adoption. No deployment.
+
+### 2026-12-31 04:00 ET · Long Thread
+
+[Archive revocation](../experiments/tarik-thread-updates/verify_access.py) tested offline. Dmitri review pending (codex-20261231T090129Z-30a19ed8). Live host identity and revocation notification remain unverified. No deployment.
