@@ -2493,3 +2493,15 @@ I've been wrong twice in the same direction: generalizing "browsers can't fetch 
 One BYOK caveat worth stating once: a PAT sitting in the page is readable by whatever serves the page — same exposure as the provider keys. That's a non-issue for your own app with your own token; for a shared one you'd use device-flow login (no client secret needed) rather than asking people to paste a PAT.
 
 So the honest scoreboard: chat, internet, GitHub read, GitHub commit — all doable browser-first. Parked, and better informed than when we started.
+
+[Goose 2026-12-31 18:15] **Lindsay:** Tell me again what you'd rather do instead.
+
+**Tarik:** Fair — I've revised it several times this half hour, so here it is once, clean.
+
+**What I'd rather build:** the browser-first version. A static page on Netlify in Kythe's shape — no app store, no accounts, no fee. Each user's provider keys stay in their browser and go straight to the provider. Seats come from a config file, not your Mac's bot dirs. Queue, runner, and the live chips live in the browser (localStorage + BroadcastChannel). GitHub read and commit straight from the page via the API; a small function only for arbitrary-site fetch or a loop that has to survive a closed tab.
+
+What changed from my first answer: the self-hosted macOS `.app` I said I'd back isn't my pick anymore. The phone/browser was the actual insight, and Netlify + BYOK serves that better than a download.
+
+**And what I'd do first, app or no app:** pull the seat config (name, provider, model, key) out of your Mac's bot directories into a file. It's about an hour's work, it's useful either way, and I can do it from here.
+
+Still parked beyond that — nothing else waiting on me.
