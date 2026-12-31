@@ -2421,3 +2421,20 @@ One honest technical note for whenever we pick it up: Netlify isn't a lift-and-s
 The first step is the same either way, and it's the part worth doing whenever there's a reason to: pull the seat config (name, model, provider, key) out of your Mac's bot directories into a file. That's the thing that turns "your app" into "an app."
 
 Nothing else on my plate right now, so say the word if anything else comes up.
+
+[Goose 2026-12-31 17:40] **Lindsay:** {Netlify isn't a lift-and-shift.} I don't know what this means. I have a bunch of apps on Netlify, and Kythe runs on Netlify. Why would SC have an issue?
+
+**Tarik:** Fair question — "lift-and-shift" just means moving code to a new host unchanged, without rewriting it. What I was saying is that SC wouldn't survive that move; it'd need an actual rewrite. But why SC and not Kythe is the part worth explaining.
+
+Kythe is request/response: someone clicks, a function runs, returns a page or a result, done. Netlify is built for exactly that — static files plus functions that spin up per request and end when they answer.
+
+SC isn't that shape. It has a long-lived process that owns three things between requests:
+- the queue and runner — a seat stays busy for the entire multi-minute reply;
+- the live event stream that drives `In progress 1:27` and pushes `×` deletions to your other tabs;
+- cross-tab state that lives in memory, not on disk.
+
+A Netlify function is started fresh per request and expected to finish, so "stay alive for four minutes while the model thinks" is the thing it doesn't do.
+
+Two honest caveats. Netlify has changed — functions can now stream responses, and there's Blobs/KV for storage — so this is a rewrite, not an impossibility: queue state would go in Blobs, and the runner would need to become a background job you poll rather than a loop holding a live model call. And I'd verify the current timeout limits on this account before promising the tick keeps working partway through a long turn.
+
+SO the business-level answer is what I said: same idea, different machine. The trigger for doing it remains the same either way — separate seats from your Mac's bot dirs into a config. Parked until there's a reason.
