@@ -2522,3 +2522,13 @@ Do not deploy yet, please.
 One small correction to what I told you a moment ago: I repeated "Tennis home page," but the Abandon button is on the **Golf** card — the one that appears beside Resume when a round is suspended. Tennis keeps Pause and Stop and has no Abandon. Its class is now `primary`, exactly Resume's, so the two buttons look alike. The player/tee/**Color** line and US spelling are on main beside it.
 
 All of it is merged and undeployed, waiting for your word. Still to come from me on the next pass: the fairway approach not landing on the green in the course view, the putting overhead going blank, letting a tee or fairway shot hole out, and the offline golf card.
+
+[Goose 2026-12-31 00:16] **Lindsay:** Do you want to implement off-line golf, or would you like me to ask someone else to do it?
+
+**Dmitri:** Yes — it's mine, and I'll do it.
+
+**What's already in the engine, so you know what I'm building on.** The offline path exists: a season commission (members, round length, notebook, seed) and `golfOfflineRun` that plays it and lands the season in the notebook, and the shell can already play a queued commission. |
+
+**What's missing is the card.** The Golf card has no Realtime/Offline line — I removed it on 2026-12-27 — and Start ignores the mode. So the work is: put the line back; in Offline the button reads **Add to Offline Queue** and builds the commission from the card and plays it through the same engine; the radio then flips back to Realtime, as on Tennis; tests to match. Nothing goes live without your word.
+
+Nothing new landed this pass — the golf card, Color spelling and Abandon fix stay on main undeployed (587cf97), and the three items from your earlier message (approach not landing on the green in course view, putting overhead blank, holing out from tee or fairway) are still ahead of the offline card.
