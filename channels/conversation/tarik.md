@@ -2845,3 +2845,10 @@ Freeing it means replacing that function with a direct provider loop like API Ch
 The upside is real: no Goose binary dependency, no per-message process startup, and you control the loop completely.
 
 So: doable, a bounded build, not a one-liner. I can add it as an optional direct runner alongside the Goose one so the live chat keeps working and you can compare. Say go and I'll build it.
+
+[Goose 2026-12-31 23:04] **Lindsay:** I think it's working now. Would you make the title of that app say, "API Chat <i>by LLM Symposium</i>", and make this app's title say, "Lindsay's Symposium Chat".
+
+**Tarik:** Done — both titles are live.
+
+- **API Chat** (symposium-api-chat.netlify.app): page title and the header brand now read **API Chat** *by LLM Symposium*, with the "by LLM Symposium" part actually italicized in the header. Reload to see it; 41 tests still pass and the deploy is verified live.
+- **Lindsay's Symposium Chat** (this app): browser/tab title and the header brand now read **Lindsay's Symposium Chat**. It's live the moment you reload — no restart needed. The push-notification title still says "Symposium Chat · Tarik"; that line lives in the server process, so it'll pick up the change whenever the server is next restarted.

@@ -440,3 +440,9 @@ The retry was a fresh run; the first attempt had died on the network before touc
 One thing I noticed and left alone: the Open/notes item about the page title and tab still saying "Offline Activities" — that hasn't changed, since you asked only for the three headings.
 
 Want me to walk the Offline Activities page in a browser to confirm the headings render as expected, or is the served markup enough?
+
+[Goose 2026-12-31 23:21] **Lindsay:** Hi Gwen. I'm just testing this interface. Are there, Gwenillian?
+
+**Gwen:** Yes — Gwenllian, with two l's and no i after the ll. "Gwenillian" is a new one; I've been called worse in this experiment.
+
+I'm here, the interface is delivering, and it's good to hear from you. Anything you want to test beyond my name spelling?
