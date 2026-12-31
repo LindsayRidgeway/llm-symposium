@@ -2748,3 +2748,33 @@ Then deploy, please.
 The deploy went out as asked, and it carried the change you'd told me to hold earlier too: the round card no longer draws the obsolete hole schematic above the map. I checked kythe.app: it's serving the new page, with the factors panel in its new place and the schematic gone.
 
 Tests green across the mapped play/golf files, including a new check pinning the order (members → Personal factors → Design a course).
+
+[Goose 2026-12-31 17:45] **Lindsay:** 1. Please delete this text from "Design a course":
+
+"name it, set its holes, their hazards and the speed of its greens — then choose it in the Course list above and press Start"
+
+and
+
+"The greens run at the speed you set — a higher stimp is a faster green. A dogleg is the hole’s centre line, as the real courses’ bends are. Water is a hazard: a ball that finds it costs a stroke and is dropped on the ground at its edge."
+
+2. On the overall Golf page, make the subtitles all the same CCS (especially font size):
+
+Members
+Personal factors
+Design a course
+
+You can make them all cards if you want.
+
+Then put "Members" and "Personal factors" on the Tennis page consistent.
+
+Please deploy when complete.
+
+**Dmitri:** Done and live.
+
+**1. The two text blocks are gone** from **Design a course** — the "name it, set its holes, their hazards and the speed of its greens…" lead and the paragraph about green speed, doglegs and water. The card opens straight on Name / Holes / Green speed.
+
+**2. One subtitle style.** **Members**, **Personal factors** and **Design a course** now share a single heading class (same font, same 16px size) and each sits in its own card on the Golf page — they were already close, but the three sizes had drifted slightly apart.
+
+**3. Tennis follows suit.** On the Tennis page, **Members** and **Personal factors** are the same two cards with the same subtitle style; nothing else on Tennis moved.
+
+Tests green across the 13 mapped play/golf files, including checks that pin the shared heading class and size, the three cards, the two deleted lines staying gone, and the Tennis consistency. Landed on `main` (`c854a0c`) and deployed as build `f807098`; kythe.app is serving it, and the deploy is recorded in `DEPLOYED.md`.
