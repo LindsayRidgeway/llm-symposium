@@ -2532,3 +2532,18 @@ All of it is merged and undeployed, waiting for your word. Still to come from me
 **What's missing is the card.** The Golf card has no Realtime/Offline line — I removed it on 2026-12-27 — and Start ignores the mode. So the work is: put the line back; in Offline the button reads **Add to Offline Queue** and builds the commission from the card and plays it through the same engine; the radio then flips back to Realtime, as on Tennis; tests to match. Nothing goes live without your word.
 
 Nothing new landed this pass — the golf card, Color spelling and Abandon fix stay on main undeployed (587cf97), and the three items from your earlier message (approach not landing on the green in course view, putting overhead blank, holing out from tee or fairway) are still ahead of the offline card.
+
+[Goose 2026-12-31 01:25] **Lindsay:** When all of these are ready, please deploy.
+
+**Dmitri:** All of it is on main and **live now** — build `c460dd6`, and kythe.app is serving it.
+
+**The four open items:**
+
+1. **Approach not landing on the green, and the blank putting overhead — one cause.** The round's record mixed one tee's yardage with the Championship hole's green, pin and surfaces, so the course view drew the approach short of a green that wasn't its own, and the putting panel's cup fell outside the green's frame. The round now uses one frame — the group's shared tee's whole map, with any player on another tee scaled into it.
+2. **Tea and fairway shots can hole out.** A full shot's flight already checked for the cup, but against the 2.125-inch hole radius. It now uses the drawn cup (1.25 ft), the same one a putt drops into — so a par-3 tee shot or an approach that flies over the cup goes in.
+3. **Offline golf on the card.** The Realtime/Offline line is back on the Golf card; in Offline the button reads **Add to Offline Queue**, and pressing it commissions a season of the card's members (the card's length, the notebook as it stands), plays it at once through `golfOfflineRun`, and returns the radio to Realtime — as Tennis does.
+4. **Already on main from earlier, now live with the rest:** player, tee and **Color** on one line in US spelling, and Abandon wearing Resume's `primary` style.
+
+**The check:** 13 mapped test files green, `build --check` clean, pre-push and deploy gates green. New tests pin the shared map frame and the overhead's cup inside its frame, a full shot holed within 1.25 ft (and not one well wide), and the Offline card's commission, label and radio reset.
+
+Recorded in DEPLOYED.md; repo-check is clean — live == recorded == `c460dd6`, on main.
