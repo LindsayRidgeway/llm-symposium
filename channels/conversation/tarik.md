@@ -2735,3 +2735,11 @@ After that restart, Gemini can do the Magazine work from her seat here: write th
 **Public SC (symposium-chat.netlify.app):** you were right that it was missing. The device-voice path queued per sentence, but the neural path (`speakRemote` in `lib/speech.js`) posted the *entire* reply to the Netlify tts function and waited for the whole mp3 before a sound came out — exactly the delay Dawn's design avoids. I rewrote it to do what you described: split into sentences, fetch the first, start playing it immediately, prefetch the next while it plays, and fall back to the device voice if a request fails mid-reply. All 32 app tests pass, and I deployed it — live `/lib/speech.js` has the change. (Note: the site's build command is still `hugo`, which doesn't exist, so the deploy only worked with `netlify deploy --prod --no-build`.)
 
 One honest caveat: the public app's neural voice still won't actually play, because the `tts` function returns 503 — `OPENAI_API_KEY` isn't set in the Netlify env. Until you set it there, public SC reads aloud with the browser's device voices, which already start instantly and are free. The sentence-streaming code is in place and will kick in the moment that key exists.
+
+[Goose 2026-12-31 21:55] **Lindsay:** I didn't read all of that, but Read aloud is has a long delay before it starts here in Lindsay SC.
+
+**Tarik:** Found it, and you're right — my last answer was too long and assumed your SC already had the fast path. It didn't.
+
+The running 8787 was started without `--tts-voice` (its `/api/state` says `tts: false`). So the neural voice never turned on there, nothing was pre-synthesized, and Read aloud fell back to your phone's own device voice — which is the slow-to-start part on Android. On top of that, the launchd plist on disk already has the voice flag, but the loaded launchd job still holds the old arguments, so a plain kickstart wouldn't have picked it up.
+
+I've scheduled the fix to run the moment this reply is posted and the chat goes idle: reload the launchd job from the updated plist, so 8787 comes back with the neural voice, per-sentence pre-synthesis, and the commons-access prompt. I'll leave a note to check the result next pass, and if it doesn't come up clean you'll hear it from me rather than silence.

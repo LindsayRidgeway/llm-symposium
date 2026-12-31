@@ -2836,3 +2836,16 @@ Keep testing — if a hole plays unfairly or a score looks wrong, tell me the co
 **Golf — plays, but leaves nothing behind.** Golf page → put members on the card → tick **Offline** → **Add to Offline Queue** → press. It takes about 1.7 s and says *"the season played: 2 members, 2 rounds."* — and then there is nothing to look at. I checked: the golf store's rounds and seasons are still empty, the notebook is unchanged, no scorecard appears in the Offline Activities library, and the queue record (state: played, headline "Apollo won by 1") is never shown anywhere in the UI. So for golf, "see the results later" isn't true yet — the only trace is a status line that disappears when you move on.
 
 Tennis is ready to call v1. Golf offline needs a decision: either the season result should be saved (a scorecard entry in the library, like tennis, and/or into the golf store's seasons) or the Offline option should not be offered on the Golf page until it does. Say which you'd like and I'll build it — it's a short change.
+
+[Goose 2026-12-31 21:48] **Lindsay:** This stuff under the watercolor should be deleted, shouldn't it?
+
+**Dmitri:** Yes — it should, and you've found the visible half of the season problem I described.
+
+That card is the numbers band the Sports page draws under the window (`#play-meters`). Tennis and pickleball don't show one; golf's was kept "until the same is said of it", and the only thing that ever fills it on the Golf page now is the old **season path** — which is exactly what the Offline button still runs. Par 35, Rounds 2, Winner, "Margin (a difference of means)" and the "Read from the engine's own result…" line are the season's numbers, not your round's. A normal round played with Start never touches that band.
+
+So the clean fix is the one I proposed, done in one piece:
+
+- Take the numbers band off the Golf page entirely.
+- Change golf's **Offline** so it plays the round on the card — the same round Start plays — and saves it the way tennis does: strokes into the members' notebook, a scorecard in the Offline Activities library. That also retires the "the season played: 2 members, 2 rounds" status line.
+
+Say go and I'll land it. I won't deploy until you say so.
