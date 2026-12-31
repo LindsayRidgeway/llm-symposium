@@ -2600,3 +2600,22 @@ Nothing is live — kythe.app still serves `c460dd6`, waiting for your word.
 - **The shooter mark on a finished hole:** the bold name and the small gold arrow now come off the moment the ball is in the cup, instead of lingering on the last shooter.
 
 The check: the gate's tests passed on the exact tree that was published, the build check is clean, and the page is serving what I recorded — the live page matches the last recorded deploy and that commit is on main. Give it a refresh and the card should read the new way.
+
+[Goose 2026-12-31 03:33] **Lindsay:** 1. This panel is on the right of the Golf page. The listed names should be in the same font.
+2. There should not be a gold smudge on the right side of Harriet Tubman's name.
+3. Why are the player two names listed both above the course, and again in the right-hand panel? If they are both a list of names, I suggest that you eliminate one of the lists.
+
+Please don't deploy yet.
+
+**Dmitri:** Lindsay — all three answered, and the change is on main, not deployed.
+
+**Why two lists.** They were doing different jobs: the strip above the course is the running scoreboard (names, holes through, score to par), and the right panel was a second list naming who was at the ball — bold on the shooter and the gold `▸` beside her name. Once the bold and the arrow go, that second list carries nothing the scoreboard doesn't, so I removed it.
+
+**What the page does now:**
+1. **One font.** The right panel no longer lists the players at all — it is the hole's card only: place, course, hole name, par and yards, the description, and the map credit.
+2. **No gold smudge.** The `▸` and the bold on the shooter are gone with that list. The plate over the course already names the player at the ball, in that player's colour.
+3. **One list of players.** The scoreboard above the course is the only list, and I moved the colour key onto it: each name now carries a small dot in that player's colour on the card (the same green and gold that mark the balls), so you can still tell who is who on the course. Before a round starts, the dimmed scoreboard shows the same dots on the seated players.
+
+**Check.** The golf and sports test files are green, including a rewritten panel section: the right panel names no player and has no bold or arrow on any shot or on a holed hole, and the scoreboard's dots match each player's colour. Build check clean, pre-push green, merged to main as a merge commit.
+
+Nothing is live — kythe.app still serves the previous build, waiting for your word.
