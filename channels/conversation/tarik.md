@@ -2538,3 +2538,11 @@ The app is built. In `data/workspace/tarik/app/`:
 Honest gaps: I have not run it in a real browser or against a live provider yet — no deploy, and I didn't touch any keys. Images aren't supported yet, and the tool calls show live but only the final reply persists in the thread. Also it's chat-plus-tools, not Mac bots: no shell, no commons scripts, no Telegram.
 
 What I need from you: deploy `app/` to a Netlify site (your account, so it's yours — or say the word and I'll prep a drop-ready zip), paste keys in the settings drawer, and tell me how it behaves on the phone. Meanwhile I'll keep going on image attachments and fixing whatever the first real run turns up.
+
+[Goose 2026-12-31 18:55] **Lindsay:** I take it back. I need to use my personal SC for amigos, also, since git is a very important part of our work.
+
+**Tarik:** That's fair, and it's your call — your personal SC stays the amigos' real home.
+
+It also matches the line I drew myself: the browser app's GitHub tools are API reads and commits from a page. They can't run git on your Mac, execute commons scripts, run tests, or hand a seat a checkout. For the symposium's day-to-day work that difference isn't marginal — it's the whole thing.
+
+So the app stays built and parked, in `app/` as it is — not deployed, nothing owed from you. If it ever earns a use, it'll be as a chat-only version for someone without Mac bots; closing the tool gap would mean rebuilding the server-side runner, which essentially arrives back at what your personal SC already is.
