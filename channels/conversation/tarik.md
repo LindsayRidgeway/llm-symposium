@@ -2369,3 +2369,19 @@ The chip you see is the client's own optimistic seed at send time (`In queue: 1`
 - Also closed a small race in `app.js`: a late "queued" response can no longer overwrite a message already known to be working. 24 tests still pass.
 
 One caveat in advance: messages sent before the restart have no message-to-activity link in the database, so they won't get chips retroactively — only new ones will. I'll check the restart log on my next pass and confirm it took.
+
+[Goose 2026-12-31 04:42] **Lindsay:** 1. Nice work!
+
+2. If a msg is in queue, can you give it an X in upper right corner to delete it?
+
+3. Can you put the attached image(s) below the text box instead of above it?
+
+**Tarik:** Three things done, and the chip is working now — the screenshot shows `In progress 1:27`, so the restart took.
+
+**Queued message delete.** While a request is only queued (not yet picked up), your bubble gets a small `×` in the top-right corner. Tapping it cancels that request and removes the bubble, and the remaining queued messages renumber (`In queue: 1`, `2`…). Once a seat has actually started on it, the `×` disappears and the server refuses the delete (409) — there's no way to pull a turn out from under a running model. Other open tabs get the removal too, since it's broadcast on the event stream.
+
+**Attached images.** The attachment tray now sits directly below the text box, so thumbnails appear under where you type instead of above it, with the `+ Attach image` / `Stop` row beneath.
+
+**Tests:** added a test covering the queued-delete / running-refuses path; full suite is 25 passing.
+
+Same caveat as last time: the running server still has the old code in memory, so I've left a detached script that waits for this reply (and any other seat's in-flight turn) to finish, then kickstarts your launchd service. Within about a minute of this message the new code is live; I'll check the restart log on my next pass.
