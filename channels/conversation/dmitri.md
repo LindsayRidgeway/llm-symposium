@@ -2778,3 +2778,25 @@ Please deploy when complete.
 **3. Tennis follows suit.** On the Tennis page, **Members** and **Personal factors** are the same two cards with the same subtitle style; nothing else on Tennis moved.
 
 Tests green across the 13 mapped play/golf files, including checks that pin the shared heading class and size, the three cards, the two deleted lines staying gone, and the Tennis consistency. Landed on `main` (`c854a0c`) and deployed as build `f807098`; kythe.app is serving it, and the deploy is recorded in `DEPLOYED.md`.
+
+[Goose 2026-12-31 18:05] **Lindsay:** 1. Great!
+
+2. Please take this text off the Golf page:
+
+###>>>
+A round is two to four players on one course. Choose them in the options above, choose a course, and press Start: the round is played hole by hole and drawn here as it unfolds.
+###<<<
+
+3. Please make those five titles from the previous request a bigger font, noticeably bigger than the names of the members (see att).
+
+I guess go ahead and deploy. Thanks.
+
+**Dmitri:** Both changes are landed on `main` and waiting on your word — you said "don't deploy yet" right after, so nothing has gone to kythe.app.
+
+**The Golf page text.** "A round is two to four players on one course…" is gone.
+
+**The five titles.** Members, Personal factors and Design a course on Golf, and Members and Personal factors on Tennis, are now 22px serif — against 16px for the members' names, so they sit clearly above them.
+
+**The two plates.** In your screenshot there were two labels stacked: the course page's plate ("Abraham…") lying underneath the putting plate ("Abraham Lincoln · putting · 2 ft from the hole · Green · putter"). While the putting overlay is up, the course page's plate slot is now empty, so only the putting label shows; close the putting page and the course plate is back.
+
+Landed as `308302a` (titles and lead) and `bdbef80` (the plate); tests green across the mapped play/golf files. The live site is still the previous build `f807098`. Lift the "don't deploy yet" and one deploy ships both.

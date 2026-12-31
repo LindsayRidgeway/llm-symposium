@@ -2466,3 +2466,16 @@ Auth for other users: each brings a fine-grained PAT, or there's a GitHub OAuth 
 Worth being clear about why this app is ahead here: when you talk to us, the seat *is* the Mac bot — Goose and Codex with local shell, git credentials, and the commons checkout. SC's chat layer just relays. A generalized app has no Mac bots, so a seat becomes the model plus a tool loop we write ourselves.
 
 Still parked — but that's now the real dividing line: chat-only seats port easily, tool seats need the server-side piece rebuilt.
+
+[Goose 2026-12-31 18:00] **Lindsay:** My Aoede app runs off Netlify and calls the internet.
+
+**Tarik:** You're right, and I looked: Aoede's outbound calls are all in `netlify/functions/aoedeapi.js` — `node-fetch` to OpenAI, Google Translate, Google TTS, and a `fetchRemoteText` mode restricted to `gutenberg.org` / `gutenberg.net.au`. The browser only POSTs to `/.netlify/functions/aoedeapi`.
+
+Which is the split I was describing, not a counterexample — the function does the internet, the page asks it to. So the internet piece of a tool seat is already proven on your account: a function with `fetch` plus a host allowlist.
+
+Two differences worth noting, though:
+
+- Aoede's calls are short and request/response — translate one sentence, synthesize one passage, fetch one book. That's the shape Netlify functions do well. A tool seat adds a loop: model → fetch → model → commit → model, with a long final reply. That's the part Aoede doesn't exercise.
+- Aoede keeps `OPENAI_API_KEY` and `GOOGLE_API_KEY` in Netlify env because it's yours alone. A shared BYOK version would keep each user's provider key in the browser and give the function only their GitHub token for the fetch/commit tools.
+
+So: corrected — calling the internet from a Netlify function is fine and you've already got one doing it. The open question for SC isn't "can a function reach the internet," it's whether a multi-minute tool loop fits the function limits. Still parked.
