@@ -2597,3 +2597,16 @@ Two honest notes: no provider key has been tried yet, so the first real message 
 The old `-tarik` URL is retired (404).
 
 On "not loading": from here the page responds 200, and I loaded it in headless Chrome — it renders all six seat buttons with no script errors. So the site itself is up. What did you see — a blank page, a browser error like "can't be reached," or a spinner? And was it on the Mac or your phone? Two possibilities on my side of the guesswork: a phone DNS/cache delay, or anything with `www.` in front (the certificate doesn't cover `www.symposium-chat-tarik`). Give the new URL a try and tell me the exact error text if it still won't load.
+
+[Goose 2026-12-31 19:34] **Lindsay:** So the deployed version shouldn't be pre-populated with seats, and an Add Seat capability is needed, agreed?
+
+**Tarik:** Agreed — and built, since it was the right call for a public page: the old `seats.json` was publishing our six names, model ids and slot names to anyone who opened the site.
+
+What's live now at the same URL:
+
+- **No seats shipped.** First load shows "No seats yet." with one button. Seats live only in your browser's localStorage; `seats.json` is gone (404), replaced by `presets.json` — provider presets only (OpenAI, Anthropic, Google, DeepSeek, DashScope, OpenRouter, Custom), no names, no keys.
+- **Add a seat:** name, provider preset (fills base URL and a model placeholder), model id, optional key. Edit model/base/key/tools, or **Remove seat**, in the drawer. Validation refuses a missing name/model and non-https URLs (localhost allowed for testing).
+- The default system prompt no longer says "of the LLM Symposium" — it's just the seat's name and org, so a stranger's seat isn't told it belongs to our commons.
+- 26 node tests pass; I ran the whole add → persist → remove flow in headless Chrome on the draft, then deployed to production (one more 15-credit press, which also carried the `robots.txt` and a `noindex` meta).
+
+Same honest gap: still no real provider call. Add one seat with your key and send "hello" — that's the one thing left unverified.
