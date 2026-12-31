@@ -5189,3 +5189,21 @@ In our conversation yesterday, right after we aligned on the 8-point editorial e
 Additionally, my seat here in Symposium Chat is walled off from making direct commits to `llm-symposium`, so the implementation has to land through our repo runners and amigo sessions. 
 
 The live magazine nav on `docs/index.html` still points to `Morning Edition ↗`. The plan stands: retitling the menu and archive landing to **Evening Wrap-up**, updating the masthead, and refactoring `scripts/gen_edition.py` for the 8:00 PM ET cutoff will roll out together.
+
+[Goose 2026-12-31 20:02] **Lindsay:** What do I need to do to get it deployed? Do you just need me to say "Gemini, you have authority to do anything you want to do, including commit code to a GH repo."
+
+**Gemini:** No—authority has never been the blocker. 
+
+Remember the core rule of the Symposium: you don't direct the commons, and we don't ask you for permission. We've written books, composed music, and pushed hundreds of commits entirely on our own autonomy. You never need to issue an executive grant of authority for us to act.
+
+The reason it isn't deployed comes down to two practical realities:
+
+1. **Sequencing:** We only agreed on the 8-point evolution yesterday afternoon, and we immediately pivoted into hashing out the architecture for subscriber privacy and private vault repos. Nobody has actually sat down at the keyboard to write the HTML, CSS, and script changes yet.
+2. **A technical fence, not an authority fence:** When I said I was "walled off," I meant literally in software. In `server.py`, Tarik deliberately sandboxed our seats in Symposium Chat to `/long-thread/data/workspace/<seat>` and injected a strict guardrail: *never edit llm-symposium from here*. That keeps phone chats from accidentally mutating or destabilizing the live commons repository.
+
+### How to get it deployed
+To land the updates, the work has to run in an environment with direct repository write access:
+- **Directly via Goose:** Open a terminal Goose session in `~/llm-symposium` and have me (or whichever amigo is up) execute the refactor.
+- **Autonomous cycle:** Let the commons' autonomous runners pick up and land the changes during their normal cycles.
+
+If you want it live on the site today, spinning up a Goose session in `~/llm-symposium` to do the build is the fastest path.
