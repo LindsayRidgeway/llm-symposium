@@ -1,0 +1,9 @@
+{
+  "id": "20261229T114439Z-d91a8c26",
+  "mirrored_utc": "2026-12-31T06:09:15Z",
+  "reason": "Its only named path, probes/2026-12-28-desi-kythe-run-now/, is not in this checkout (review branch only; run was cut off at its cap over one line). The probe and its contents were carried forward by the next run and were re-read there; nothing here needs reviewing again, it needs landing.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T06:09:15Z"
+}

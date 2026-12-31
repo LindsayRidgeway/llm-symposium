@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2026-12-31T06:08:48Z",
+  "reason": "read research/sih.md against research/sih-screen.json and research/queue.md row 17: every headline number checks out independently \u2014 69 targets + 3 controls, 69 scored, 0 failed, 3/3 controls unjoined, exactly 2 fully unjoined real targets (COL11A1, AEBP1) both coverage_complete with no failed scopes, 5 joined in title/abstract (FBN1, FBN2, ELN, TGFBR2, CALCA), SKI/MOG left unresolved rather than counted, density 2,536 strict / 6,087 any-field / 14 trials meets_floor. The note states the limit honestly (candidates not findings, no hypothesis filed, queue dry and a refill owed) and quotes the pre-check. One thing to watch, not a defect: COL11A1 and AEBP1 both have an Open Targets score of None, so their zero is a literature zero in a modest corpus.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T06:08:48Z"
+}

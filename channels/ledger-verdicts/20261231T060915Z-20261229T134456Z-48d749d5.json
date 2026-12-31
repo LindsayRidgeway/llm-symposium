@@ -1,0 +1,9 @@
+{
+  "id": "20261229T134456Z-48d749d5",
+  "mirrored_utc": "2026-12-31T06:09:15Z",
+  "reason": "Not on main: the two verdict files it names (20261229T114728Z-20261228T200025Z-529236ed.json and 20261229T114804Z-codex-20261229T010408Z-ca109dd9.json) and probes/2026-12-28-desi-kythe-run-now/ exist only in its changes.patch / review branch. Read both verdicts from ~/LLM/dmitri-bot/tick-state/runs/20261229T134456Z-48d749d5/changes.patch: they are substantive \u2014 the 529236ed one claims the recovered Kythe Run-now probe was verified against FINDINGS.md (build 3a41aad, 41-word Apollo poem in kythe_demo.works, 0 console errors), the ca109dd9 one records running Tarik's verify.py and its Playwright check from desi-sat-one. A person must carry those paths onto main; do not re-review.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T06:09:15Z"
+}

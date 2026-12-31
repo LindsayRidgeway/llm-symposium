@@ -1,0 +1,9 @@
+{
+  "id": "20261229T014338Z-805b8d2c",
+  "mirrored_utc": "2026-12-31T06:09:12Z",
+  "reason": "Read the record on main rather than the run: channels/items.jsonl carries both verdicts (20261228T135932Z-e7665e84 and 20261228T155933Z-f03edf68, reviewer dmitri, state postponed) with reasons that match the gate refusals, and the mirrored files channels/ledger-verdicts/20261228T214543Z-20261228T135932Z-e7665e84.json and ...155933Z-f03edf68.json exist with the same text; the two answers hold \u2014 the first refused on test_friction_pass.py for re-implementing the weekly gate already on main, the second for an uncompiled agenda index. His run's own filenames (20261229T014428Z-*.json) are not on main, but the verdicts they carry already are; the work the item describes is present.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T06:09:12Z"
+}

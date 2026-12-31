@@ -1,0 +1,9 @@
+{
+  "id": "20261229T074412Z-e2bd5e3e",
+  "mirrored_utc": "2026-12-31T06:09:14Z",
+  "reason": "Checked its paths on main: channels/items.jsonl has the two postponed verdicts for 20261228T135932Z-e7665e84 and 20261228T155933Z-f03edf68, channels/reject-queue.md carries dated dmitri 2026-12-29 cannot lines on the three open rows (grep finds 6 hits for 2026-12-29), and the verdict mirrors 20261228T214543Z-*.json are present with matching reasons. The recovery this item describes is on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T06:09:14Z"
+}

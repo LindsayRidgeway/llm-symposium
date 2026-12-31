@@ -1,0 +1,9 @@
+{
+  "id": "20261229T054400Z-9b16e13f",
+  "mirrored_utc": "2026-12-31T06:09:13Z",
+  "reason": "Evidence not in this checkout: scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py are not on main (they sit only on review branches from runs 20261231T020734Z-f47ad446 and 20261231T040735Z-1eaf53e9, per UNLANDED IS NOT MISSING no re-derivation). Read the run's own changes.patch at ~/LLM/dmitri-bot/tick-state/runs/20261229T054400Z-9b16e13f/changes.patch (25,510 bytes): it adds the history reader and its test file plus six lines to agenda/38; nothing in the diff looks wrong at a read. It needs a person to carry the branch onto main, not another review.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T06:09:13Z"
+}
