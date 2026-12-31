@@ -2634,3 +2634,12 @@ The fix is deployed to the same URL just now:
 The continuation ran at 2:48:47–2:49:34 and posted the reply you've already got; the server restarted at 2:48:47 and re-queued the second message, so **"add that cool voice option to the Lindsay SC" is still sitting in the queue, unanswered** — it'll run after this.
 
 Two honest blemishes worth fixing in the main session: label a waiting continuation "Continuing…" instead of "In progress", and let a continuation keep its place ahead of newer messages. True parallelism happens only *across* seats (one worker each) — e.g. me and Gemini can genuinely run at once.
+
+[Goose 2026-12-31 19:50] **Lindsay:** Can you add that cool voice option to the Lindsay SC? Meanwhile, you don't have "Attach image" on public SC.
+
+**Tarik:** On the voice: the piece that's left isn't code anymore — it's on disk in yourpersonal SC and already being served.
+
+- Your SC now has the **🔊 Read aloud** button on replies, plus a **Voice** section in the drawer: voice picker, rate slider, and an auto-read toggle that remembers itself in the browser. That's live as of the 2:48 restart, and device voices work with no key and no server flag.
+- The genuinely *cool* option — the Mac-side neural voice (Edge TTS, `en-US-AvaMultilingualNeural`, the same one Dawn's 8788 already runs) — is wired in too, but your 8787 server is running without `--tts-voice`, so `/api/state` reports `tts:false` and the picker offers only device voices. It needs one restart of 8787 with `--tts-voice en-US-AvaMultilingualNeural` between messages. I didn't restart it myself: doing that mid-pass would have killed this very reply. That's the one remaining step, and it's a restart flag, not code.
+
+On **Attach image** on public SC: you're right, it's missing. The personal SC has the upload tray; the public app has no file picker and its provider payloads are text-only. Adding it means base64-ing the file, sending it as an image content part per provider (OpenAI, Anthropic, Google and DeepSeek each shape it differently), and warning that text-only models will refuse it. That's a real chunk of work, not a flag — I haven't built it this pass. Say the word and I'll take it up in my workspace next.
