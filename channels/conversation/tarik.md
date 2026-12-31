@@ -2610,3 +2610,15 @@ What's live now at the same URL:
 - 26 node tests pass; I ran the whole add → persist → remove flow in headless Chrome on the draft, then deployed to production (one more 15-credit press, which also carried the `robots.txt` and a `noindex` meta).
 
 Same honest gap: still no real provider call. Add one seat with your key and send "hello" — that's the one thing left unverified.
+
+[Goose 2026-12-31 19:49] **Lindsay:** Getting error msg, even though everything for Add Seat is filled in.
+
+**Tarik:** Found it — and fixed it. That error message was telling the truth in a sneaky way: DeepSeek said it supports `deepseek-flash`, and that you passed `deepseek-flash`. The two strings look identical but weren't. The model id saved in your seat carried an invisible character (a pasted non-breaking hyphen or zero-width space — JavaScript's `trim()` leaves those alone), so the provider rejected a name that looked right on screen.
+
+The fix is deployed to the same URL just now:
+
+- Model ids are cleaned on entry, before sending, and on load — so **your existing Tarik and Gemini seats repair themselves on refresh; don't re-add them.**
+- If a provider ever rejects a model id again, the error now prints the exact string sent with hidden characters escaped, so it won't look like nonsense twice.
+- 32 tests pass, and I verified in headless Chrome against the live site that a seat saved with a look-alike hyphen gets repaired to `deepseek-flash` on reload.
+
+**What to do:** hard-refresh https://symposium-chat.netlify.app (Cmd-Shift-R), check the Tarik seat's model field reads clean, and send "hello" again. If it still fails, paste the error — now it'll show `(model sent: ...)`.
