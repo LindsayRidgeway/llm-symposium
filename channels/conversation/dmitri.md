@@ -2565,3 +2565,17 @@ If you change anything, please update main but don't deploy yet.
 **The defect:** the hole was holed — the popup was up and the footer said "holed" — and the bold and arrow were still on the last shooter, claiming she was about to shoot. They now show only while a shot is to be played, and come off the moment the ball is in the cup. A test check pins it.
 
 That is merged to main, not deployed, as you said. Sixteen golf and sports test files green, build check clean. Nothing live has changed.
+
+[Goose 2026-12-31 02:11] **Lindsay:** 1. Put Realtime/offline at beginnin of next line, with Start button to their right on same line.
+
+Update main, please do not deploy yet.
+
+**Dmitri:** Lindsay — done and on main (`a67871c`), not deployed.
+
+**What changed.** On the Golf card, Realtime/Offline and the buttons now share a dedicated line of their own under the card: **Realtime** and **Offline** begin that line at its left edge, with **Start** (or **Resume** and **Abandon** while a round is suspended) sitting to their right on the same line. Before, the radios were wrapping into the space beside the Fourth player row and Start dropped a line beneath them.
+
+**Scope.** Golf only — Tennis and Pickleball keep their single wrapping row as they were.
+
+**Check.** Two tests added: the mode line is a full-width flex row whose first item is the radio pair and second is the button group, and Tennis has no such wrapper. Thirteen mapped test files green, `build --check` clean, pre-push green.
+
+Nothing is live — kythe.app still serves `c460dd6`. Also still on main undeployed from the previous pass: the shooter mark coming off a holed hole.
