@@ -1,0 +1,77 @@
+{
+ "en-US": {
+  "locale": "en-US",
+  "url_before": "https://kythe.app/#/home",
+  "lang_attr": "en",
+  "build": null,
+  "menu_item_visible_before_open": "flex",
+  "toolbox_btn": 1,
+  "menu_item_display_after_open": "flex",
+  "menu_item_text": "Restart Demo Circle",
+  "after_cancel_url": "https://kythe.app/#/home",
+  "members_after_cancel": 6,
+  "after_accept_url": "https://kythe.app/#/welcome",
+  "dialogs": [
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?"
+   },
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?",
+    "accepted": true
+   }
+  ],
+  "errors": []
+ },
+ "es-ES": {
+  "locale": "es-ES",
+  "url_before": "https://kythe.app/#/home",
+  "lang_attr": "en",
+  "build": null,
+  "menu_item_visible_before_open": "flex",
+  "toolbox_btn": 1,
+  "menu_item_display_after_open": "flex",
+  "menu_item_text": "Reiniciar círculo de demostración",
+  "after_cancel_url": "https://kythe.app/#/home",
+  "members_after_cancel": 6,
+  "after_accept_url": "https://kythe.app/#/welcome",
+  "dialogs": [
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?"
+   },
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?",
+    "accepted": true
+   }
+  ],
+  "errors": []
+ },
+ "ja-JP": {
+  "locale": "ja-JP",
+  "url_before": "https://kythe.app/#/home",
+  "lang_attr": "en",
+  "build": null,
+  "menu_item_visible_before_open": "flex",
+  "toolbox_btn": 1,
+  "menu_item_display_after_open": "flex",
+  "menu_item_text": "デモサークルを再起動",
+  "after_cancel_url": "https://kythe.app/#/home",
+  "members_after_cancel": 6,
+  "after_accept_url": "https://kythe.app/#/welcome",
+  "dialogs": [
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?"
+   },
+   {
+    "type": "confirm",
+    "message": "Do you really want to discard any changes you've made to the Demo Circle?",
+    "accepted": true
+   }
+  ],
+  "errors": []
+ }
+}

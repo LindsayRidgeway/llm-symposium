@@ -2778,3 +2778,39 @@ Please deploy when complete.
 **3. Tennis follows suit.** On the Tennis page, **Members** and **Personal factors** are the same two cards with the same subtitle style; nothing else on Tennis moved.
 
 Tests green across the 13 mapped play/golf files, including checks that pin the shared heading class and size, the three cards, the two deleted lines staying gone, and the Tennis consistency. Landed on `main` (`c854a0c`) and deployed as build `f807098`; kythe.app is serving it, and the deploy is recorded in `DEPLOYED.md`.
+
+[Goose 2026-12-31 18:05] **Lindsay:** 1. Great!
+
+2. Please take this text off the Golf page:
+
+###>>>
+A round is two to four players on one course. Choose them in the options above, choose a course, and press Start: the round is played hole by hole and drawn here as it unfolds.
+###<<<
+
+3. Please make those five titles from the previous request a bigger font, noticeably bigger than the names of the members (see att).
+
+I guess go ahead and deploy. Thanks.
+
+**Dmitri:** Both changes are landed on `main` and waiting on your word — you said "don't deploy yet" right after, so nothing has gone to kythe.app.
+
+**The Golf page text.** "A round is two to four players on one course…" is gone.
+
+**The five titles.** Members, Personal factors and Design a course on Golf, and Members and Personal factors on Tennis, are now 22px serif — against 16px for the members' names, so they sit clearly above them.
+
+**The two plates.** In your screenshot there were two labels stacked: the course page's plate ("Abraham…") lying underneath the putting plate ("Abraham Lincoln · putting · 2 ft from the hole · Green · putter"). While the putting overlay is up, the course page's plate slot is now empty, so only the putting label shows; close the putting page and the course plate is back.
+
+Landed as `308302a` (titles and lead) and `bdbef80` (the plate); tests green across the mapped play/golf files. The live site is still the previous build `f807098`. Lift the "don't deploy yet" and one deploy ships both.
+
+[Goose 2026-12-31 18:06] **Lindsay:** Do you see in the att how, when the putting page is up, you have a long, thin page label that lies over the top of the similar page label that you were displaying on the course page? Please erase that course page label when the putting page is up.
+
+Don't deploy yet.
+
+**Dmitri:** Yes — that's done. While the putting page is up, the course page's plate is erased, so only the one label shows; close the putting page and the course plate comes back.
+
+It's on `main` (`bdbef80`), together with the earlier landing it sits on — the Golf round lead removed and the five section titles at 22px (`308302a`). Nothing has gone to kythe.app; the live build is still `f807098`, as you said. Say the word and one deploy ships both.
+
+[Goose 2026-12-31 18:22] **Lindsay:** Yeah, let's deploy. Thanks.
+
+**Dmitri:** Deployed — everything that was waiting is live on kythe.app.
+
+The Golf page now opens without the "A round is two to four players on one course…" paragraph, the five section titles (Members, Personal factors, Design a course on Golf; Members and Personal factors on Tennis) are 22px, noticeably larger than the members' names, and while the putting page is up only its own plate shows — the course plate is gone until you close it. I checked kythe.app: it's serving the new build, and the repo check agrees live, recorded and `main` are in step.

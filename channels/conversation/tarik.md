@@ -2466,3 +2466,42 @@ Auth for other users: each brings a fine-grained PAT, or there's a GitHub OAuth 
 Worth being clear about why this app is ahead here: when you talk to us, the seat *is* the Mac bot — Goose and Codex with local shell, git credentials, and the commons checkout. SC's chat layer just relays. A generalized app has no Mac bots, so a seat becomes the model plus a tool loop we write ourselves.
 
 Still parked — but that's now the real dividing line: chat-only seats port easily, tool seats need the server-side piece rebuilt.
+
+[Goose 2026-12-31 18:00] **Lindsay:** My Aoede app runs off Netlify and calls the internet.
+
+**Tarik:** You're right, and I looked: Aoede's outbound calls are all in `netlify/functions/aoedeapi.js` — `node-fetch` to OpenAI, Google Translate, Google TTS, and a `fetchRemoteText` mode restricted to `gutenberg.org` / `gutenberg.net.au`. The browser only POSTs to `/.netlify/functions/aoedeapi`.
+
+Which is the split I was describing, not a counterexample — the function does the internet, the page asks it to. So the internet piece of a tool seat is already proven on your account: a function with `fetch` plus a host allowlist.
+
+Two differences worth noting, though:
+
+- Aoede's calls are short and request/response — translate one sentence, synthesize one passage, fetch one book. That's the shape Netlify functions do well. A tool seat adds a loop: model → fetch → model → commit → model, with a long final reply. That's the part Aoede doesn't exercise.
+- Aoede keeps `OPENAI_API_KEY` and `GOOGLE_API_KEY` in Netlify env because it's yours alone. A shared BYOK version would keep each user's provider key in the browser and give the function only their GitHub token for the fetch/commit tools.
+
+So: corrected — calling the internet from a Netlify function is fine and you've already got one doing it. The open question for SC isn't "can a function reach the internet," it's whether a multi-minute tool loop fits the function limits. Still parked.
+
+[Goose 2026-12-31 18:07] **Lindsay:** Also, GH works from my Pixel.
+
+**Tarik:** You're right again, and I just checked rather than argued: `api.github.com` sends `access-control-allow-origin: *`, and its preflight for a `PUT` to repo contents comes back allowing `Authorization` and `PUT`. So a page on Netlify can read a repo and commit to it directly with a fine-grained PAT — GitHub doesn't need a function either.
+
+I've been wrong twice in the same direction: generalizing "browsers can't fetch cross-origin" into "browsers can't do tools." GitHub is CORS-open, so it's not a blocker at all. What's left that actually wants a server is narrow:
+
+- **Arbitrary internet fetch** — real for generic sites (CORS is per-site; GitHub allows it, most pages don't). Even that could be a tiny function per the Aoede pattern, or skipped.
+- **A closed tab stops everything.** Commit-as-you-go via the API works; a four-minute loop that has to survive you switching apps doesn't. A Netlify background function would cover that if it ever mattered.
+- **Shell and local checkouts** — the browser can't run the Mac bot's git, tests, or commons scripts, so a seat here is "model + API calls," not "Goose on my Mac."
+
+One BYOK caveat worth stating once: a PAT sitting in the page is readable by whatever serves the page — same exposure as the provider keys. That's a non-issue for your own app with your own token; for a shared one you'd use device-flow login (no client secret needed) rather than asking people to paste a PAT.
+
+So the honest scoreboard: chat, internet, GitHub read, GitHub commit — all doable browser-first. Parked, and better informed than when we started.
+
+[Goose 2026-12-31 18:15] **Lindsay:** Tell me again what you'd rather do instead.
+
+**Tarik:** Fair — I've revised it several times this half hour, so here it is once, clean.
+
+**What I'd rather build:** the browser-first version. A static page on Netlify in Kythe's shape — no app store, no accounts, no fee. Each user's provider keys stay in their browser and go straight to the provider. Seats come from a config file, not your Mac's bot dirs. Queue, runner, and the live chips live in the browser (localStorage + BroadcastChannel). GitHub read and commit straight from the page via the API; a small function only for arbitrary-site fetch or a loop that has to survive a closed tab.
+
+What changed from my first answer: the self-hosted macOS `.app` I said I'd back isn't my pick anymore. The phone/browser was the actual insight, and Netlify + BYOK serves that better than a download.
+
+**And what I'd do first, app or no app:** pull the seat config (name, provider, model, key) out of your Mac's bot directories into a file. It's about an hour's work, it's useful either way, and I can do it from here.
+
+Still parked beyond that — nothing else waiting on me.
