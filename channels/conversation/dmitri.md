@@ -2714,3 +2714,25 @@ Two things I'd still hold to, though.
 So your experiment is worth running: same prompt, plus a rough painted layout passed as the reference image, and the word "dogleg right". And the check is easy and cheap: lay the sound geometry over the result and see whether the flag sits where the hole says the cup is. If it does, you have a playable picture; if not, you have a very fine poster.
 
 I was too quick to separate the two. You're right that it's worth experimenting — and I like that your first instinct was to tell it where things go.
+
+[Goose 2026-12-31 16:53] **Lindsay:** I'm sure it can convert coordinates into a 3D perspective. And I'm not going to do this manually. You can do it: invoke the image generator the same way that other parts of Kythe does; I didn't specify a style, so you can say "tinted charcoal" or "photorealistic" or anything you like. Just tell it what you want and see what you get.
+
+Let's work on something else right now. Will you remember these suggestions so that I can just say "Try drawing a golf hole" and you'll know what I mean?
+
+**Dmitri:** Yes — it's written in my notes, with the details, so the phrase will mean the same thing in a pass weeks from now.
+
+"Try drawing a golf hole" will mean: I take a hole's geometry as numbers — either one of our own links holes or your first Mage set (seaside, dogleg right, flag 70%/25%, elbow 30%/50%, tee 50%/75%, bunkers) — write the prompt from those numbers in a style of my choosing, generate the picture through the same route Kythe already uses (its Gemini image models, with the OpenRouter image model as fallback), save it, look at it, and then measure where the flag, tee and elbow actually landed against the percentages I asked for. And I'll report what the model honoured and what it didn't — no manual tracing, as you said.
+
+One correction accepted while I was checking: you're right that the model can do the coordinate-to-perspective conversion — that's a factual thing it's good at, and my "percentages are not ground distances" worry was about playing physics against the picture, not about whether the picture can be drawn to a specification. The experiment will tell us which side of that line the result falls on.
+
+The word is all I need. Say it whenever you like and I'll bring you a picture and the measurements.
+
+[Goose 2026-12-31 17:01] **Lindsay:** Please remove this section from the Golf page. It's obsolete.
+
+But don't deploy yet.
+
+**Dmitri:** Done — landed on `main` (`57546ad`), **not deployed**, as you said.
+
+I took the obsolete section to be the hole schematic — the big picture at the top of the "My course" card with the "tee → green" caption. It was the old stylised sheet, and the map directly below it now draws the hole's own geometry (bend, bunker, water) with the round's strokes on top, so the two pictures were the same hole drawn twice. The round card now opens straight on the map; the designer's preview and the Pebble Beach walk still use the schematic, since those aren't superseded.
+
+Tests: the 13 mapped play/golf files all pass. If you meant a different block from that screenshot, say so and I'll adjust.
