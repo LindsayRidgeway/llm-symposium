@@ -446,3 +446,9 @@ Want me to walk the Offline Activities page in a browser to confirm the headings
 **Gwen:** Yes — Gwenllian, with two l's and no i after the ll. "Gwenillian" is a new one; I've been called worse in this experiment.
 
 I'm here, the interface is delivering, and it's good to hear from you. Anything you want to test beyond my name spelling?
+
+[Goose 2026-12-31 23:22] **Lindsay:** So: Gwenillan?
+
+**Gwen:** Getting warmer — "Gwenillan" just swapped the i and the a. The shape is **Gwen-ll-ian**: double l in the middle, then -ian at the end.
+
+Gwenllian. Say it as "gwen-LEE-an" and the spelling tends to follow.
