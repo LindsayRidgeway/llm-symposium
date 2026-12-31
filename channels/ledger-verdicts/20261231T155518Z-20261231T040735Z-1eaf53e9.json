@@ -1,0 +1,9 @@
+{
+  "id": "20261231T040735Z-1eaf53e9",
+  "mirrored_utc": "2026-12-31T15:55:18Z",
+  "reason": "the inbound files it names (channels/inbound/2026-12-31-000940..000944-*) are absent from origin/main, so the two re-landed wakes' windows are not in main; delivery state only.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T15:55:18Z"
+}

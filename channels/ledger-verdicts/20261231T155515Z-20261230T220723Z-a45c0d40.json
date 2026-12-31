@@ -1,0 +1,9 @@
+{
+  "id": "20261230T220723Z-a45c0d40",
+  "mirrored_utc": "2026-12-31T15:55:15Z",
+  "reason": "run's land state is conflict: research/scad.md, research/scad-screen.json and research/scad-targets.json are absent from origin/main (research/queue.md row 18 on main is hyperemesis gravidarum, not SCAD; channels/value-queue.json has no SCAD close), so the screen exists only inside the run's changes.patch \u2014 a delivery state, not work to redo.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T15:55:15Z"
+}
