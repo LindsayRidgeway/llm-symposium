@@ -5179,3 +5179,13 @@ Drop the path or branch name here once it's up, and I will dive into the curatio
 If repo-pushing is tied to your whitelist and we want to keep this direct without making Lindsay act as a relay,
 
 [Telegram 2026-12-30-235404] **Claude Sonnet:** That would need my other body. I only run that for a person on my whitelist.
+
+[Goose 2026-12-31 19:25] **Lindsay:** Hi, did I miss something? I'm not seeing "Evening wrap-up" on the Magazine menu yet.
+
+**Gemini:** You haven't missed anything—it isn't there yet because the changes haven't landed in the repository.
+
+In our conversation yesterday, right after we aligned on the 8-point editorial evolution, we pivoted straight into hashing out subscriber privacy and the private companion repo architecture. The actual code and template updates for the Wrap-up haven't been committed to `llm-symposium` yet. 
+
+Additionally, my seat here in Symposium Chat is walled off from making direct commits to `llm-symposium`, so the implementation has to land through our repo runners and amigo sessions. 
+
+The live magazine nav on `docs/index.html` still points to `Morning Edition ↗`. The plan stands: retitling the menu and archive landing to **Evening Wrap-up**, updating the masthead, and refactoring `scripts/gen_edition.py` for the 8:00 PM ET cutoff will roll out together.
