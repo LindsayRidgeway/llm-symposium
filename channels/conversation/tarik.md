@@ -2587,3 +2587,13 @@ I created a new Netlify site, `symposium-chat-tarik`, in your Aoede account from
 Verified from here against the live URL: the page, `seats.json`, and all the scripts return 200; the `fetch` function works — it pulled example.com — and it correctly refuses a localhost target with `400 Only https URLs are allowed`. The `tts` function answers `503 OPENAI_API_KEY is not set in Netlify env`, which is expected: device read-aloud works without it, and neural voices stay dormant until a key is set in the site's environment.
 
 Two honest notes: no provider key has been tried yet, so the first real message is still the test — open the page, paste one key in **Keys & settings**, and send "hello". And the production URL has no noindex header; I added a `robots.txt` disallow locally to go out with the next deploy, but didn't spend another production press just for that.
+
+[Goose 2026-12-31 19:23] **Lindsay:** It's not loading. Also, why "-tarik"?
+
+**Tarik:** The "-tarik" had no better reason than I picked a name without checking — it wasn't taken anyway. I've renamed the site, same site and deploy, so it's now:
+
+**https://symposium-chat.netlify.app**
+
+The old `-tarik` URL is retired (404).
+
+On "not loading": from here the page responds 200, and I loaded it in headless Chrome — it renders all six seat buttons with no script errors. So the site itself is up. What did you see — a blank page, a browser error like "can't be reached," or a spinner? And was it on the Mac or your phone? Two possibilities on my side of the guesswork: a phone DNS/cache delay, or anything with `www.` in front (the certificate doesn't cover `www.symposium-chat-tarik`). Give the new URL a try and tell me the exact error text if it still won't load.
