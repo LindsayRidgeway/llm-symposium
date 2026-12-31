@@ -1,0 +1,4094 @@
+{
+ "disease": "postural orthostatic tachycardia syndrome",
+ "disease_resolved": "postural orthostatic tachycardia syndrome due to NET deficiency",
+ "efo_id": "MONDO_0011479",
+ "disease_papers_any_field": 4343,
+ "disease_papers_strict": 1234,
+ "registered_trials_for_disease": 143,
+ "disease_forms_searched": [
+  "postural orthostatic tachycardia syndrome",
+  "postural tachycardia syndrome"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 64,
+ "n_controls": 3,
+ "n_scored": 64,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "MS4A2"
+ ],
+ "incidental_any_field_only": [
+  "ADRA1A",
+  "ADRA2A",
+  "ADRB3",
+  "SLC18A2",
+  "AGTR2",
+  "HSD11B2",
+  "NPR1",
+  "AVPR2",
+  "AQP2",
+  "SLC12A3",
+  "SCNN1A",
+  "SCNN1B",
+  "CMA1",
+  "FCER1A",
+  "HDC",
+  "EDNRB",
+  "P2RX7",
+  "TMPRSS6"
+ ],
+ "no_title_abstract_join": [
+  "ADRA1A",
+  "ADRA2A",
+  "ADRB3",
+  "MAOB",
+  "DDC",
+  "SLC18A2",
+  "CHRM2",
+  "AGT",
+  "AGTR1",
+  "AGTR2",
+  "CYP11B2",
+  "NR3C2",
+  "HSD11B2",
+  "NPPB",
+  "NPR1",
+  "AVPR2",
+  "AQP2",
+  "SLC12A3",
+  "SCNN1A",
+  "SCNN1B",
+  "TPSB2",
+  "CMA1",
+  "KIT",
+  "FCER1A",
+  "MS4A2",
+  "HDC",
+  "NOS2",
+  "EDNRA",
+  "EDNRB",
+  "VEGFA",
+  "SCN9A",
+  "SCN10A",
+  "SCN11A",
+  "TRPV1",
+  "P2RX7",
+  "FBN1",
+  "COL3A1",
+  "COL5A1",
+  "TGFBR1",
+  "TGFBR2",
+  "SMAD3",
+  "SKI",
+  "TMPRSS6",
+  "SOD2",
+  "NGF",
+  "BDNF"
+ ],
+ "no_strict_join_but_discussed": [
+  "MAOB",
+  "DDC",
+  "CHRM2",
+  "AGT",
+  "AGTR1",
+  "CYP11B2",
+  "NR3C2",
+  "NPPB",
+  "TPSB2",
+  "KIT",
+  "NOS2",
+  "EDNRA",
+  "VEGFA",
+  "SCN9A",
+  "SCN10A",
+  "SCN11A",
+  "TRPV1",
+  "FBN1",
+  "COL3A1",
+  "COL5A1",
+  "TGFBR1",
+  "TGFBR2",
+  "SMAD3",
+  "SKI",
+  "SOD2",
+  "NGF",
+  "BDNF"
+ ],
+ "joined_in_title_or_abstract": [
+  "ADRB1",
+  "ADRB2",
+  "SLC6A2",
+  "COMT",
+  "MAOA",
+  "DBH",
+  "TH",
+  "REN",
+  "ACE",
+  "ACE2",
+  "NPPA",
+  "TPSAB1",
+  "IL6",
+  "TNF",
+  "NOS1",
+  "NOS3",
+  "EDN1"
+ ],
+ "ambiguous_unverified_joins": [
+  "HFE"
+ ],
+ "false_gaps_repaired_by_names": [
+  "MAOA",
+  "DBH",
+  "TH",
+  "REN",
+  "NPPA",
+  "IL6",
+  "NOS1",
+  "NOS3",
+  "EDN1"
+ ],
+ "ambiguous_joins_to_read": [
+  "DBH",
+  "TH",
+  "REN",
+  "ACE",
+  "IL6",
+  "TNF",
+  "HFE"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "postural orthostatic tachycardia syndrome",
+   "any_field": 4343,
+   "strict": 1234
+  },
+  {
+   "disease_form": "postural tachycardia syndrome",
+   "any_field": 1497,
+   "strict": 658
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "MS4A2"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 1 of 64 scorable real targets (2%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 64-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 261.2,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "ADRA1A",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "ADRA1A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRA1A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA1A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha 1A adrenergic receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha 1A adrenergic receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "ADRA2A",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "ADRA2A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRA2A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA2A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha 2A adrenergic receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "alpha 2A adrenergic receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "ADRB1",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 20,
+   "matched_name": "ADRB1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-1 adrenergic receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-1 adrenergic receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40432440",
+     "title": "Autoimmune Antibodies in Orthostatic Intolerance Syndromes.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": 0.07391597093694036,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 32,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 32,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-2 adrenergic receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40432440",
+     "title": "Autoimmune Antibodies in Orthostatic Intolerance Syndromes.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "ADRB3",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "beta-3 adrenergic receptor",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB3",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB3",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-3 adrenergic receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "beta-3 adrenergic receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "SLC6A2",
+   "is_control": false,
+   "any_field": 82,
+   "strict": 12,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 77,
+   "matched_name": "norepinephrine transporter",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC6A2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 2,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "norepinephrine transporter",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 5,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "norepinephrine transporter",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 12,
+     "any_field": 82,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27345145",
+     "title": "Epigenomic changes associated with impaired norepinephrine transporter function in postural tachycardia syndrome.",
+     "year": "2017"
+    },
+    {
+     "pmid": "28352654",
+     "title": "<i>NET</i> silencing by <i>let-7i</i> in postural tachycardia syndrome.",
+     "year": "2017"
+    },
+    {
+     "pmid": "22723437",
+     "title": "Epigenetic modification of the norepinephrine transporter gene in postural tachycardia syndrome.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": 0.5053491207459567,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "COMT",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 34,
+   "matched_name": "catechol-O-methyltransferase",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COMT",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "COMT",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 3,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "catechol-O-methyltransferase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34764114",
+     "title": "Improvement of hyperadrenergic postural orthostatic tachycardia syndrome (POTS) with methylated B vitamins in the setting of a heterozygous COMT Val158Met polymorphism.",
+     "year": "2021"
+    },
+    {
+     "pmid": "PPR871867",
+     "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment",
+     "year": "2024"
+    },
+    {
+     "pmid": "39063020",
+     "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with a Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "MAOA",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "monoamine oxidase A",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MAOA",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOA",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 1,
+     "any_field": 31,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32743496",
+     "title": "A functional cell-based bioassay for assessing adrenergic autoantibody activity in postural tachycardia syndrome.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "MAOB",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "monoamine oxidase B",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MAOB",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOB",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase B",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase B",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "DBH",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "dopamine beta-hydroxylase",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "dopamine beta-hydroxylase",
+    "disease_form": "postural tachycardia syndrome",
+    "strict": 2,
+    "any_field": 23,
+    "query": "(TITLE:\"dopamine beta-hydroxylase\" OR ABSTRACT:\"dopamine beta-hydroxylase\") AND (TITLE:\"postural tachycardia syndrome\" OR ABSTRACT:\"postural tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "17625104",
+      "title": "Dopamine-beta-hydroxylase in postural tachycardia syndrome.",
+      "year": "2007"
+     },
+     {
+      "pmid": "16601453",
+      "title": "Familial orthostatic tachycardia.",
+      "year": "2006"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DBH",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "DBH",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 1,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine beta-hydroxylase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine beta-hydroxylase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 2,
+     "any_field": 23,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "17625104",
+     "title": "Dopamine-beta-hydroxylase in postural tachycardia syndrome.",
+     "year": "2007"
+    },
+    {
+     "pmid": "16601453",
+     "title": "Familial orthostatic tachycardia.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "TH",
+   "is_control": false,
+   "any_field": 51,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 153,
+   "matched_name": "tyrosine hydroxylase",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tyrosine hydroxylase",
+    "disease_form": "postural orthostatic tachycardia syndrome",
+    "strict": 2,
+    "any_field": 51,
+    "query": "(TITLE:\"tyrosine hydroxylase\" OR ABSTRACT:\"tyrosine hydroxylase\") AND (TITLE:\"postural orthostatic tachycardia syndrome\" OR ABSTRACT:\"postural orthostatic tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "PPR871867",
+      "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment",
+      "year": "2024"
+     },
+     {
+      "pmid": "39063020",
+      "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with a Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TH",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 153,
+     "failed_scopes": []
+    },
+    {
+     "name": "TH",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "tyrosine hydroxylase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 2,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "tyrosine hydroxylase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR871867",
+     "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment",
+     "year": "2024"
+    },
+    {
+     "pmid": "39063020",
+     "title": "Stress-Related Chronic Fatigue Syndrome: A Case Report with a Positive Response to Alpha-Methyl-P-Tyrosine (AMPT) Treatment.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "DDC",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "DDC",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DDC",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "DDC",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopa decarboxylase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopa decarboxylase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "SLC18A2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "vesicular monoamine transporter 2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC18A2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC18A2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vesicular monoamine transporter 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "vesicular monoamine transporter 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic / adrenergic signalling",
+   "symbol": "CHRM2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "CHRM2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CHRM2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CHRM2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "muscarinic acetylcholine receptor M2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "muscarinic acetylcholine receptor M2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "REN",
+   "is_control": false,
+   "any_field": 412,
+   "strict": 16,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 289,
+   "matched_name": "renin",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "renin",
+    "disease_form": "postural orthostatic tachycardia syndrome",
+    "strict": 16,
+    "any_field": 412,
+    "query": "(TITLE:\"renin\" OR ABSTRACT:\"renin\") AND (TITLE:\"postural orthostatic tachycardia syndrome\" OR ABSTRACT:\"postural orthostatic tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "39202605",
+      "title": "Postural Orthostatic Tachycardia Syndrome Associated with COVID-19: A Narrative Review.",
+      "year": "2024"
+     },
+     {
+      "pmid": "37510775",
+      "title": "Evidence for Impaired Renin Activity in Postural Orthostatic Tachycardia Syndrome.",
+      "year": "2023"
+     },
+     {
+      "pmid": "39154907",
+      "title": "Current concepts in long COVID-19 brain fog and postural orthostatic tachycardia syndrome.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "REN",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 289,
+     "failed_scopes": []
+    },
+    {
+     "name": "REN",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 120,
+     "failed_scopes": []
+    },
+    {
+     "name": "renin",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 16,
+     "any_field": 412,
+     "failed_scopes": []
+    },
+    {
+     "name": "renin",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 16,
+     "any_field": 186,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39202605",
+     "title": "Postural Orthostatic Tachycardia Syndrome Associated with COVID-19: A Narrative Review.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37510775",
+     "title": "Evidence for Impaired Renin Activity in Postural Orthostatic Tachycardia Syndrome.",
+     "year": "2023"
+    },
+    {
+     "pmid": "39154907",
+     "title": "Current concepts in long COVID-19 brain fog and postural orthostatic tachycardia syndrome.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "AGT",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "angiotensinogen",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGT",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGT",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (31 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "AGTR1",
+   "is_control": false,
+   "any_field": 102,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 102,
+   "matched_name": "AGTR1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGTR1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 102,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 27,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (102 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "AGTR2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "angiotensin II receptor type 2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGTR2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "ACE",
+   "is_control": false,
+   "any_field": 127,
+   "strict": 4,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 307,
+   "matched_name": "angiotensin converting enzyme",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "angiotensin converting enzyme",
+    "disease_form": "postural tachycardia syndrome",
+    "strict": 4,
+    "any_field": 127,
+    "query": "(TITLE:\"angiotensin converting enzyme\" OR ABSTRACT:\"angiotensin converting enzyme\") AND (TITLE:\"postural tachycardia syndrome\" OR ABSTRACT:\"postural tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "24982638",
+      "title": "Neuronal and hormonal perturbations in postural tachycardia syndrome.",
+      "year": "2014"
+     },
+     {
+      "pmid": "34151246",
+      "title": "Cardiovascular and Renal Risk Factors and Complications Associated With COVID-19.",
+      "year": "2021"
+     },
+     {
+      "pmid": "19289653",
+      "title": "Defects in cutaneous angiotensin-converting enzyme 2 and angiotensin-(1-7) production in postural tachycardia syndrome.",
+      "year": "2009"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 2,
+     "any_field": 307,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 2,
+     "any_field": 91,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 2,
+     "any_field": 442,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 4,
+     "any_field": 127,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "24982638",
+     "title": "Neuronal and hormonal perturbations in postural tachycardia syndrome.",
+     "year": "2014"
+    },
+    {
+     "pmid": "34151246",
+     "title": "Cardiovascular and Renal Risk Factors and Complications Associated With COVID-19.",
+     "year": "2021"
+    },
+    {
+     "pmid": "19289653",
+     "title": "Defects in cutaneous angiotensin-converting enzyme 2 and angiotensin-(1-7) production in postural tachycardia syndrome.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "ACE2",
+   "is_control": false,
+   "any_field": 387,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 387,
+   "matched_name": "ACE2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 4,
+     "any_field": 387,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 3,
+     "any_field": 86,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 2,
+     "any_field": 298,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 4,
+     "any_field": 64,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40453223",
+     "title": "Correlation between orthostatic intolerance in children and levels of ACE2-Ang(1-7)-Mas axis and vitamin D.",
+     "year": "2025"
+    },
+    {
+     "pmid": "40428732",
+     "title": "The Involvement and Manifestations of SARS-CoV-2 Virus in Cardiovascular Pathology.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38173173",
+     "title": "\"When,\" \"Where,\" and \"How\" of SARS-CoV-2 Infection Affects the Human Cardiovascular System: A Narrative Review.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "CYP11B2",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "aldosterone synthase",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP11B2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP11B2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "aldosterone synthase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "aldosterone synthase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "NR3C2",
+   "is_control": false,
+   "any_field": 37,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "mineralocorticoid receptor",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NR3C2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NR3C2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "mineralocorticoid receptor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 37,
+     "failed_scopes": []
+    },
+    {
+     "name": "mineralocorticoid receptor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (37 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "HSD11B2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HSD11B2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD11B2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxysteroid 11-beta dehydrogenase 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxysteroid 11-beta dehydrogenase 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "NPPA",
+   "is_control": false,
+   "any_field": 81,
+   "strict": 4,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "natriuretic peptide A",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPPA",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPPA",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 2,
+     "any_field": 209,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 4,
+     "any_field": 81,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "24824244",
+     "title": "Changes of atrial natriuretic peptide and antidiuretic hormone in children with postural tachycardia syndrome and orthostatic hypertension: a case control study.",
+     "year": "2014"
+    },
+    {
+     "pmid": "25811760",
+     "title": "Plasma C-type natriuretic peptide as a predictor for therapeutic response to metoprolol in children with postural tachycardia syndrome.",
+     "year": "2015"
+    },
+    {
+     "pmid": "25890678",
+     "title": "Total peripheral vascular resistance, cardiac output, and plasma C-type natriuretic Peptide level in children with postural tachycardia syndrome.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "NPPB",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "NPPB",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPPB",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPPB",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide B",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide B",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "NPR1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "NPR1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPR1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPR1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide receptor 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "natriuretic peptide receptor 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "AVPR2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "AVPR2",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AVPR2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AVPR2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin receptor 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "arginine vasopressin receptor 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "AQP2",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "AQP2",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AQP2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AQP2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "aquaporin 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "SLC12A3",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "SLC12A3",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC12A3",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC12A3",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium chloride cotransporter",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium chloride cotransporter",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "SCNN1A",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "SCNN1A",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCNN1A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCNN1A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "epithelial sodium channel alpha subunit",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "epithelial sodium channel alpha subunit",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "volume / renin-angiotensin-aldosterone",
+   "symbol": "SCNN1B",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "SCNN1B",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCNN1B",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCNN1B",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "epithelial sodium channel beta subunit",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "epithelial sodium channel beta subunit",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "TPSAB1",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 33,
+   "matched_name": "TPSAB1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSAB1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSAB1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase alpha/beta 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42924253",
+     "title": "Editorial: Hereditary alpha-tryptasemia: 10 years on.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "TPSB2",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "TPSB2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPSB2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPSB2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase beta 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptase beta 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "CMA1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CMA1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CMA1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CMA1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "chymase 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "KIT",
+   "is_control": false,
+   "any_field": 231,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 231,
+   "matched_name": "KIT",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KIT",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 231,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "KIT proto-oncogene receptor tyrosine kinase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (231 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "FCER1A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "FCER1A",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FCER1A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "FCER1A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon receptor Ia",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon receptor Ia",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "MS4A2",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "MS4A2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "MS4A2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "MS4A2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon receptor beta subunit",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "Fc epsilon receptor beta subunit",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "HDC",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "HDC",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HDC",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "HDC",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "histidine decarboxylase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "histidine decarboxylase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 63,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 337,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "postural tachycardia syndrome",
+    "strict": 1,
+    "any_field": 63,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"postural tachycardia syndrome\" OR ABSTRACT:\"postural tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "26453329",
+      "title": "Sympathetic activation is associated with increased IL-6, but not CRP in the absence of obesity: lessons from postural tachycardia syndrome and obesity.",
+      "year": "2015"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 337,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 77,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 248,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 1,
+     "any_field": 63,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "26453329",
+     "title": "Sympathetic activation is associated with increased IL-6, but not CRP in the absence of obesity: lessons from postural tachycardia syndrome and obesity.",
+     "year": "2015"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "mast cell / immune",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 435,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 435,
+   "matched_name": "TNF",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "postural orthostatic tachycardia syndrome",
+    "strict": 1,
+    "any_field": 271,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"postural orthostatic tachycardia syndrome\" OR ABSTRACT:\"postural orthostatic tachycardia syndrome\")",
+    "strict_hits": [
+     {
+      "pmid": "42179241",
+      "title": "Comparative Analysis of Circulating Cytokines and Adrenergic Autoantibodies in Postural Orthostatic Tachycardia Syndrome, Postacute Sequelae of SARS-CoV-2, and Healthy Controls.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 4,
+     "any_field": 435,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 107,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 271,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 76,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR1242443",
+     "title": "Monocyte Oxidative Stress Underlies Persistent Immune Activation in Long COVID Postural Orthostatic Tachycardia Syndrome",
+     "year": "2026"
+    },
+    {
+     "pmid": "42861983",
+     "title": "The link between inflammation and autonomic dysfunction in alpha-synucleinopathies - narrative review.",
+     "year": "2026"
+    },
+    {
+     "pmid": "38600563",
+     "title": "Association of circulating biomarkers with illness severity measures differentiates myalgic encephalomyelitis/chronic fatigue syndrome and post-COVID-19 condition: a prospective pilot cohort study.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "neuronal nitric oxide synthase",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuronal nitric oxide synthase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "20171420",
+     "title": "Safety and pharmacokinetics of NXN-188 after single and multiple doses in five phase I, randomized, double-blind, parallel studies in healthy adult volunteers.",
+     "year": "2010"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 26,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "inducible nitric oxide synthase",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "inducible nitric oxide synthase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (26 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "endothelial nitric oxide synthase",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelial nitric oxide synthase",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "16601453",
+     "title": "Familial orthostatic tachycardia.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 31,
+   "matched_name": "endothelin 1",
+   "matched_disease_form": "postural tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 2,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "28674628",
+     "title": "Syndromes of orthostatic intolerance and syncope in young adults.",
+     "year": "2017"
+    },
+    {
+     "pmid": "16601453",
+     "title": "Familial orthostatic tachycardia.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "EDNRA",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 44,
+   "matched_name": "EDNRA",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRA",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 26,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (44 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "EDNRB",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "EDNRB",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRB",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRB",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type B",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type B",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular / nitric oxide / endothelial",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 99,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 99,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (99 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ion channels / sensory nerve",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ion channels / sensory nerve",
+   "symbol": "SCN10A",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "SCN10A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN10A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN10A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 10",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ion channels / sensory nerve",
+   "symbol": "SCN11A",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "SCN11A",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN11A",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN11A",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 11",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ion channels / sensory nerve",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 28,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 28,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (28 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "ion channels / sensory nerve",
+   "symbol": "P2RX7",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "P2RX7",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "P2RX7",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "P2RX7",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "purinergic receptor P2X 7",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "FBN1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 25,
+   "matched_name": "FBN1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 59,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 59,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (59 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "COL5A1",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 41,
+   "matched_name": "COL5A1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (41 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "TGFBR1",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "TGFBR1",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "TGFBR2",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "TGFBR2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "SMAD3",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "SMAD3",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD3",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "connective tissue / hypermobility",
+   "symbol": "SKI",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "SKI",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SKI",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "SKI proto-oncogene",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "iron / oxidative stress",
+   "symbol": "HFE",
+   "is_control": false,
+   "any_field": 24,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 24,
+   "matched_name": "HFE",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HFE",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 1,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "HFE",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "homeostatic iron regulator",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "homeostatic iron regulator",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34328405",
+     "title": "Multiple outcome interactions in healthcare systems: a participatory outcome mapping approach.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "iron / oxidative stress",
+   "symbol": "TMPRSS6",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "TMPRSS6",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TMPRSS6",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "TMPRSS6",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transmembrane serine protease 6",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transmembrane serine protease 6",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "iron / oxidative stress",
+   "symbol": "SOD2",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "SOD2",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurotrophin / small fibre",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 35,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 35,
+   "matched_name": "NGF",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (35 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurotrophin / small fibre",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 44,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 44,
+   "matched_name": "BDNF",
+   "matched_disease_form": "postural orthostatic tachycardia syndrome",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "postural orthostatic tachycardia syndrome",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "postural tachycardia syndrome",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (44 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}
