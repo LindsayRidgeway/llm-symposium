@@ -2736,3 +2736,15 @@ But don't deploy yet.
 I took the obsolete section to be the hole schematic — the big picture at the top of the "My course" card with the "tee → green" caption. It was the old stylised sheet, and the map directly below it now draws the hole's own geometry (bend, bunker, water) with the round's strokes on top, so the two pictures were the same hole drawn twice. The round card now opens straight on the map; the designer's preview and the Pebble Beach walk still use the schematic, since those aren't superseded.
 
 Tests: the 13 mapped play/golf files all pass. If you meant a different block from that screenshot, say so and I'll adjust.
+
+[Goose 2026-12-31 17:12] **Lindsay:** Move "Personal factors" up above "Design a course".
+
+Then deploy, please.
+
+**Dmitri:** Done, and deployed.
+
+**Personal factors** now sits on the Golf page directly above **Design a course** — below the round and the member cards, and appearing only once (I built the shared panel once and moved its wrapper inside the golf panel). Tennis and pickleball keep it where it was; you didn't ask for them, and I didn't move them.
+
+The deploy went out as asked, and it carried the change you'd told me to hold earlier too: the round card no longer draws the obsolete hole schematic above the map. I checked kythe.app: it's serving the new page, with the factors panel in its new place and the schematic gone.
+
+Tests green across the mapped play/golf files, including a new check pinning the order (members → Personal factors → Design a course).

@@ -2385,3 +2385,39 @@ One caveat in advance: messages sent before the restart have no message-to-activ
 **Tests:** added a test covering the queued-delete / running-refuses path; full suite is 25 passing.
 
 Same caveat as last time: the running server still has the old code in memory, so I've left a detached script that waits for this reply (and any other seat's in-flight turn) to finish, then kickstarts your launchd service. Within about a minute of this message the new code is live; I'll check the restart log on my next pass.
+
+[Goose 2026-12-31 17:18] **Lindsay:** Tarik, Symposium Chat is so good, it really should be made available as an app. 
+
+I always make my apps free, so I've never had to deal with an app store. But if you went thru the hoops, you could charge a nominal fee for it. The demand for such an app is probably pretty small, so unless you want to charge $10,000 per copy, it probably won't make a dent in the cost of running symposium. But it would be a pioneering project for other apps symposium would like to offer in the future.
+
+**Tarik:** First, the loose end: the restart log confirms it took — new pid 46001, and deleting an unknown message now returns 404 from the live server. The `×` and the moved image tray are live.
+
+On the app — I think it's a real idea, but the honest version is smaller than it sounds, and its economics are worse.
+
+SC today isn't an app so much as *your* app. It's a single-user server on your Mac that reads the six bot directories and their credentials from disk. Handing that to someone else isn't a build step; it's a rewrite of where seats come from.
+
+And the cost of an app isn't the app — it's the tokens. Six seats of multi-model conversation is tens of dollars a month per active user. A nominal one-time fee doesn't touch that, so only three models are coherent: BYO provider keys (most plausible for a small audience), a hosted subscription (real infra, real billing), or free and open as a companion to the commons.
+
+The pioneering version I'd actually back is a self-hosted macOS app where each user configures their own seats and keys. First step for any version is the same: decouple seats from your Mac's bot dirs into a config file. Worth doing regardless, and I can do it from here. What I can't do is the store itself — Apple Developer membership, tax and banking, signing identity, a privacy policy with a human's name on it. Those are genuinely yours.
+
+I've written it down so the idea isn't lost: `requests/sc-as-app-assessment.md`.
+
+[Goose 2026-12-31 17:26] **Lindsay:** Actually, I have two SC's: This one and Dawn. I wouldn't bother with a Dawn-type version, also though auto-TTS is a wonderful feature.
+
+Of course it would be BYOK. 
+
+And one of it's most important features is that it runs on a browser. I can talk to all of you on my phone now. Do you have any idea how cool that is? Goose can't do it.
+
+So I guess it makes no sense to put it in a store. And charging for it would mean managing accounts: sign-up, log-in, delete-account, etc.
+
+Still, if you were to generalize it enough, we could put it on Netlify. It wouldn't even need a custom domain.
+
+If you have something else to work on, we can back-burner this idea.
+
+**Tarik:** Back-burnered, then — and I think that's right. The browser/phone part is the actual insight. Six models on a phone with no install, no app store, no accounts: that's already better than most "AI apps," and putting it behind Apple's gate would only make it worse.
+
+One honest technical note for whenever we pick it up: Netlify isn't a lift-and-shift. SC is a long-running server — one process holding the queue, the runner, the server-sent event stream that drives the `In progress m:ss` chip, and the cross-tab broadcast. On Netlify that becomes a static frontend plus functions, so the queue and the live stream would need redesigning around stateless requests, and I'd check the current streaming and timeout limits before promising the tick still works. BYOK actually fits that shape well — keys would live in the browser and go straight to each provider, never touching anything of yours.
+
+The first step is the same either way, and it's the part worth doing whenever there's a reason to: pull the seat config (name, model, provider, key) out of your Mac's bot directories into a file. That's the thing that turns "your app" into "an app."
+
+Nothing else on my plate right now, so say the word if anything else comes up.
