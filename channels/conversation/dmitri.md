@@ -2591,3 +2591,12 @@ The screenshot in this message is the live site: the top bar reads 8:53 pm, and 
 What's on main now: a dedicated full-width line under the card with **Realtime** and **Offline** at its left edge and **Start** sitting to their right on that same line (and Resume/Abandon there when a round is suspended). Two tests pin the layout and that Tennis is untouched, and the mapped suite is green.
 
 Nothing is live — kythe.app still serves `c460dd6`, waiting for your word.
+
+[Goose 2026-12-31 03:14] **Lindsay:** Please deploy now, thanks.
+
+**Dmitri:** Lindsay — it's live. kythe.app is serving the new build, and everything merged to main is now on it:
+
+- **The Golf card's mode line:** Realtime and Offline now begin a line of their own under the card, with Start sitting to their right on that same line (Resume and Abandon take Start's place while a round is suspended). Tennis is untouched.
+- **The shooter mark on a finished hole:** the bold name and the small gold arrow now come off the moment the ball is in the cup, instead of lingering on the last shooter.
+
+The check: the gate's tests passed on the exact tree that was published, the build check is clean, and the page is serving what I recorded — the live page matches the last recorded deploy and that commit is on main. Give it a refresh and the card should read the new way.
