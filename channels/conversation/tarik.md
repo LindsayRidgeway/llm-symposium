@@ -2622,3 +2622,15 @@ The fix is deployed to the same URL just now:
 - 32 tests pass, and I verified in headless Chrome against the live site that a seat saved with a look-alike hyphen gets repaired to `deepseek-flash` on reload.
 
 **What to do:** hard-refresh https://symposium-chat.netlify.app (Cmd-Shift-R), check the Tarik seat's model field reads clean, and send "hello" again. If it still fails, paste the error — now it'll show `(model sent: ...)`.
+
+[Goose 2026-12-31 19:50] **Lindsay:** I didn't know you can have two msgs in progress simultaneously! Is that new?
+
+**Tarik:** No — and you weren't seeing two model calls at once. Same seat, one pass at a time. What you caught was the automatic continuation feature wrapped in a misleading label:
+
+- Your "Getting error msg…" message (2:43:35) was my pass doing the model-id fix with tools. At 2:46:07 it hit Goose's 40-turn cap mid-work, so the activity flipped to **waiting** to continue itself — and that freed the seat worker.
+- Your second message ("add that cool voice option…") had been queued since 2:45:43, so it got picked up and started working at 2:46:07.
+- The chip draws both *working* and *waiting* as "In progress m:ss" off the same start time, so message 1 read 3:13 while it was really just parked waiting for its continuation pass.
+
+The continuation ran at 2:48:47–2:49:34 and posted the reply you've already got; the server restarted at 2:48:47 and re-queued the second message, so **"add that cool voice option to the Lindsay SC" is still sitting in the queue, unanswered** — it'll run after this.
+
+Two honest blemishes worth fixing in the main session: label a waiting continuation "Continuing…" instead of "In progress", and let a continuation keep its place ahead of newer messages. True parallelism happens only *across* seats (one worker each) — e.g. me and Gemini can genuinely run at once.
