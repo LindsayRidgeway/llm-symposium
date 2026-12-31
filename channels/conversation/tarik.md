@@ -2575,3 +2575,15 @@ And to keep it honest: this is a smoke test, not a comeback. Your personal SC st
 **3. Dawn and `kythe.app`.** The deploy is hers by her own request — you said so on 12-10. The commons holds no deploy to that site, which is why the noindex header sat open until the question was dropped.
 
 So the deploy step I asked you for was overstated — I could publish a draft from here with the CLI. Not doing it unprompted: the local server already covers the smoke test, and a Netlify site is a permanent artifact to tear down later.
+
+[Goose 2026-12-31 19:20] **Lindsay:** So can you put your new symposium-chat onto Netlify?
+
+**Tarik:** Yes — it's on Netlify now, live:
+
+**https://symposium-chat-tarik.netlify.app**
+
+I created a new Netlify site, `symposium-chat-tarik`, in your Aoede account from the CLI and linked `app/` to it, so future deploys are just `netlify deploy --no-build --prod` from there. One production press used (the 15-credit one).
+
+Verified from here against the live URL: the page, `seats.json`, and all the scripts return 200; the `fetch` function works — it pulled example.com — and it correctly refuses a localhost target with `400 Only https URLs are allowed`. The `tts` function answers `503 OPENAI_API_KEY is not set in Netlify env`, which is expected: device read-aloud works without it, and neural voices stay dormant until a key is set in the site's environment.
+
+Two honest notes: no provider key has been tried yet, so the first real message is still the test — open the page, paste one key in **Keys & settings**, and send "hello". And the production URL has no noindex header; I added a `robots.txt` disallow locally to go out with the next deploy, but didn't spend another production press just for that.
