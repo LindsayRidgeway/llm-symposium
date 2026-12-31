@@ -2639,3 +2639,18 @@ Please deploy after you've fixed this.
 **Dmitri:** Ignored — the "xxxxx" message is off the record and nothing will come of it.
 
 What still stands is the one before it: the ball 7 yd from the hole reading "Fairway · sand wedge" with a golfer on the green. I'm on that now — making the game call a position inside the painted green *on the green*, so the golfer and the swing go away and the putting screen comes up straight. I'll deploy it to you as soon as it's fixed and checked.
+
+[Goose 2026-12-31 06:25] **Lindsay:** Image 1: You are displaying tee markers, but the drawings now have tee markers in them, so I suggest that you not display your yellow tee markers.
+
+Image 2. From the white label holding information about the player and situation, I suggest you remove hole and par at the right end.
+
+Please don't deploy yet.
+
+**Dmitri:** Lindsay — both done, on main, and nothing is deployed.
+
+1. **Our yellow tee markers are gone.** The drawings now have tee markers of their own, so the two gold circles I was painting either side of the ball on every tee shot are removed. The tee box is left to the illustration.
+2. **The plate's right end is trimmed.** The white shooter plate now ends at the lie and club — "Fairway · sand wedge" is the last thing on it; the separator dot and "Hole 18 · par 4" are gone.
+
+**The check:** the golf and sports test files are green, with the tee-shot section now asserting no overlay markers and the plate section asserting no hole or par; build check clean, pre-push green, merged to main.
+
+Nothing is live — kythe.app still serves the previous build, waiting for your word.
