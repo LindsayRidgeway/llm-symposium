@@ -1,0 +1,9 @@
+{
+  "id": "20261231T100832Z-b89b110a",
+  "mirrored_utc": "2026-12-31T17:55:46Z",
+  "reason": "Read channels/reports/2026-12-31-desi-the-landing-lane-is-wedged-and-the-shared-checkout-is-why.md and re-measured on the server: ~/LLM/llm-symposium is at 2862f48c, 14 commits ahead of and 270 behind origin/main (fetched 0cc3e6a9); wake clones come from it with origin removed; land_runs._fast_forward_shared is ff-only and _reconcile_or_rescue is never called from the private-worktree path. One correction: new files and append-only items.jsonl rows do still land (channels/ledger-verdicts/20261231T1555*.json and 20261231T1703*.json are on origin/main, and every 12-28/12-29 queue item carries a verdict there), so the lane is wedged for edits to tracked files, not for all landings. Diagnosis and the two fixes stand; neither is a wake's to apply.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T17:55:46Z"
+}

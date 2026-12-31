@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261231T010351Z-18311c82",
+  "mirrored_utc": "2026-12-31T17:55:47Z",
+  "reason": "Verified on origin/main at commit 1085c2f4: experiments/tarik-thread-updates/BRIDGE.md (+17), plans.html (+63) and verify_picker.py (+84) are present; ran verify_picker.py in an archive of origin/main with ~/LLM/probe-venv/bin/python \u2014 1 test OK in 1.6s. The offline plan picker clears stale results via a versioned clearView on pagehide, visibilitychange, archive-revoked and input, and BRIDGE.md states it is an offline fixture, not live app wiring. Claim stands.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T17:55:47Z"
+}
