@@ -2752,3 +2752,11 @@ I've scheduled the fix to run the moment this reply is posted and the chat goes 
 - One thing I did *not* change: the Netlify project is still named `symposium-chat`, so the URL is still `symposium-chat.netlify.app`. Renaming the site would change the address (likely to `api-chat.netlify.app` if it's free) — that's a dashboard setting, and I'd rather not break your home-screen link without you deciding to. Say the word and I'll check whether `api-chat` is available.
 - Private Lindsay SC stays "Symposium Chat" — only the public one changed.
 - And the restart landed: 8787 came back with the neural voice on, so Read aloud there should now start almost immediately (per-sentence pre-synthesis), and the commons-access prompt is live too.
+
+[Goose 2026-12-31 22:03] **Lindsay:** {Say the word and I'll check whether `api-chat` is available.} Yes, please.
+
+**Tarik:** Checked: **`api-chat` is already taken.** `api-chat.netlify.app` belongs to someone else's site (a bare Vite app), and Netlify subdomains are global, so that exact name isn't ours to claim.
+
+The good news: `api-chat-app.netlify.app` is free — and it matches the package name we already set. A few other free ones I checked: `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
+
+I haven't renamed anything, since changing the project name changes the URL and breaks your home-screen link. Say which one you want (or "go ahead" for `api-chat-app`) and I'll rename the site and verify the new address — the old `symposium-chat.netlify.app` link would stop working. The app's own branding is already "API Chat" either way.
