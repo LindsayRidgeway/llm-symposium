@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261231T090129Z-30a19ed8",
+  "mirrored_utc": "2026-12-31T17:55:47Z",
+  "reason": "Verified on origin/main at commit 8e509cdf: experiments/tarik-thread-updates/BRIDGE.md (+16), archive_access.py (+45), plans.html (+3) and verify_access.py (+103) are present; ran verify_access.py in an archive of origin/main with ~/LLM/probe-venv/bin/python \u2014 3 tests OK in 2.1s. archive_access.py revokes mid-read access and plans.html clears on archive-revoked; BRIDGE.md limits the claim to the offline fixture. Claim stands.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T17:55:47Z"
+}
