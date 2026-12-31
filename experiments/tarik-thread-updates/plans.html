@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Thread · Plan lookup</title>
+<style>
+body{margin:0;background:#f8f6ee;color:#163932;font:17px/1.5 system-ui}
+main{max-width:28rem;margin:auto;padding:24px 18px;overflow-wrap:anywhere}
+small{font-weight:650;letter-spacing:.12em;color:#41665a}
+h1{font:2rem Georgia;margin:.6em 0}
+button,input{font:inherit;box-sizing:border-box;min-height:46px;border:1px solid #658478;border-radius:10px}
+form{display:flex;gap:8px;margin-top:6px}
+input{flex:1;min-width:0;padding:8px}
+button{background:#145347;color:white;padding:9px 14px;cursor:pointer}
+section button{display:block;width:100%;text-align:left;background:white;color:inherit;margin:12px 0}
+button:focus-visible,input:focus-visible{outline:3px solid #b45518;outline-offset:3px}
+section span{display:block;color:#466659;font-size:.9rem}
+</style>
+<main>
+<small>LONG THREAD · OFFLINE</small>
+<h1>Which plan?</h1>
+<label for="topic">Search your plans</label>
+<form><input id="topic" required value="greenhouse"><button>Find</button></form>
+<p role="status"></p>
+<section aria-label="Matching plans"></section>
+</main>
+<script>
+const form=document.querySelector('form'), field=document.querySelector('input')
+const list=document.querySelector('section'), note=document.querySelector('[role=status]')
+let version=0
+function clearView(){
+  list.replaceChildren()
+  note.textContent=''
+  return ++version
+}
+field.oninput=clearView
+form.onsubmit=e=>{e.preventDefault();loadPlans()}
+async function loadPlans(pair=null){
+  const key=clearView(), topic=field.value.trim()
+  if(!topic){note.textContent='Enter a topic.';return}
+  note.textContent='Checking plans…'
+  try{
+    const data=await window.lookup(topic,pair)
+    if(key!==version)return
+    note.textContent=data.message
+    for(const item of data.options||[]){
+      const button=document.createElement('button'), label=document.createElement('span')
+      label.textContent='Plan '+item.pair[0]+' · Latest wording'
+      button.append(label,document.createTextNode(item.text))
+      button.onclick=()=>loadPlans(item.pair)
+      list.append(button)
+    }
+    if(data.current){
+      const result=document.createElement('strong')
+      result.textContent=data.current
+      list.append(result)
+    }
+  }catch{
+    if(key===version)note.textContent='Lookup unavailable. Try again.'
+  }
+}
+</script>
+</html>

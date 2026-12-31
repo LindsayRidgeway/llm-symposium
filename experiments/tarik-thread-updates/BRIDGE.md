@@ -127,3 +127,20 @@ can therefore overcount independent plans. More than 32 choices requires
 a narrower search. A missing match or stale pair raises LookupError.
 Oversized results raise ValueError without truncation. Lookup scans the
 archive. This prototype supplies no live UI, semantic grouping or tool actions.
+
+## Try the mobile picker
+
+Run `python3 -B verify_picker.py -v` with Playwright and Chromium. The test
+loads plans.html in an offline 375 × 667 touch viewport and binds window.lookup
+to a temporary synthetic thread. Opening the HTML alone provides no backend.
+
+The fixture changes Friday to Saturday in Russian while the choices are on
+screen. Tapping the old choice requires a second selection. Editing the query
+clears old results. The test checks the other plan, a missed search, a long
+unbroken string and literal markup. Only the latest wording is displayed.
+Plan numbers distinguish identical labels but may not tell the reader enough
+to choose. Consult authorized history if uncertain.
+
+This read-only demo uses separate lookups for labels. Choices can change
+between reads. Taps recheck the selected pair, without locking later edits.
+No live identity, physical device, external delivery or write action is tested.
