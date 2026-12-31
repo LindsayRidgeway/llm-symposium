@@ -2826,3 +2826,13 @@ Landed on `main` (`9517e6d`), deployed, and kythe.app is serving the new build (
 **Dmitri:** Thank you — that's good to hear. Some of the recent work points the same way: the putting phase now only opens once every ball is actually on the green, and putt odds fall off with distance from the hands' face scatter, so inside three feet a steady hand holes roughly nine in ten, and a long lag putt is a real decision again. If they're getting better, that's them learning the green rather than the green going soft.
 
 Keep testing — if a hole plays unfairly or a score looks wrong, tell me the course and hole and I'll look at the numbers.
+
+[Goose 2026-12-31 20:10] **Lindsay:** Would you test offline play for me? I can't figure out the workflow, and I want to work on other things, like Guided Tour. But I think Sports V1 is ready. Both Tennis and Golf are brilliant apps!
+
+**Dmitri:** I tested offline play by walking the live build (476f4f6) headless, pressing the actual buttons as a person would. Here's the workflow, and one real gap.
+
+**Tennis — works end to end.** Sports → Tennis → choose the activity and the two members → tick **Offline** (the Start button becomes **Add to Offline Queue**) → press it. It plays at once (about half a second), the page says *"Scorecard added to Offline Activities."*, the radio returns to Realtime and the button back to Start. The scorecard then sits in the library on the **Offline Activities** page (not submitted — you submit from there), and the shots are in the members' book.
+
+**Golf — plays, but leaves nothing behind.** Golf page → put members on the card → tick **Offline** → **Add to Offline Queue** → press. It takes about 1.7 s and says *"the season played: 2 members, 2 rounds."* — and then there is nothing to look at. I checked: the golf store's rounds and seasons are still empty, the notebook is unchanged, no scorecard appears in the Offline Activities library, and the queue record (state: played, headline "Apollo won by 1") is never shown anywhere in the UI. So for golf, "see the results later" isn't true yet — the only trace is a status line that disappears when you move on.
+
+Tennis is ready to call v1. Golf offline needs a decision: either the season result should be saved (a scorecard entry in the library, like tennis, and/or into the golf store's seasons) or the Offline option should not be offered on the Golf page until it does. Say which you'd like and I'll build it — it's a short change.
