@@ -43,12 +43,51 @@ async function loadPlans(pair=null){
     const data=await window.lookup(topic,pair)
     if(key!==version)return
     note.textContent=data.message
-    for(const item of data.options||[]){
+    const options=data.options||[]
+    const normalize=text=>text.normalize('NFC').trim().toLowerCase()
+    for(const item of options){
       const button=document.createElement('button'), label=document.createElement('span')
       label.textContent='Plan '+item.pair[0]+' · Latest wording'
       button.append(label,document.createTextNode(item.text))
       button.onclick=()=>loadPlans(item.pair)
       list.append(button)
+      const duplicate=options.some(other=>other!==item &&
+        normalize(other.text)===normalize(item.text))
+      if(duplicate && item.pair[0]!==item.pair[1] && typeof window.earlier==='function'){
+        const inspect=document.createElement('button')
+        const history=document.createElement('div')
+        history.setAttribute('aria-live','polite')
+        const title=' earlier wording for plan '+item.pair[0]
+        inspect.textContent='Show'+title
+        inspect.setAttribute('aria-expanded','false')
+        inspect.onclick=async()=>{
+          if(history.childElementCount){
+            history.replaceChildren()
+            inspect.textContent='Show'+title
+            inspect.setAttribute('aria-expanded','false')
+            return
+          }
+          inspect.disabled=true
+          try{
+            const rows=await window.earlier(topic,item.pair)
+            if(key!==version)return
+            if(!rows.length)throw new Error()
+            for(const text of rows){
+              const line=document.createElement('p')
+              line.textContent='Superseded · '+text
+              history.append(line)
+            }
+            inspect.textContent='Hide'+title
+            inspect.setAttribute('aria-expanded','true')
+          }catch{
+            if(key===version){
+              clearView()
+              note.textContent='Prior wording unavailable. Search again.'
+            }
+          }finally{inspect.disabled=false}
+        }
+        list.append(inspect,history)
+      }
     }
     if(data.current){
       const result=document.createElement('strong')

@@ -144,3 +144,19 @@ to choose. Consult authorized history if uncertain.
 This read-only demo uses separate lookups for labels. Choices can change
 between reads. Taps recheck the selected pair, without locking later edits.
 No live identity, physical device, external delivery or write action is tested.
+
+## When both choices say Friday
+
+Run `python3 -B verify_earlier.py -v`. In the synthetic mobile picker, both
+greenhouse visits now say Friday. If the host provides the earlier-wording
+function, matching labels offer a separate Show button for each edited plan.
+Matching uses NFC, trimming and lowercase. Selecting a plan and inspecting
+its earlier wording are separate actions.
+
+The first tap requests only that plan's linked earlier messages. Hide removes
+the text from the page. Editing the search clears the choices. A stale pair
+or unavailable history clears the list and prompts another search.
+A reader can explicitly open both plans. Hiding text cannot erase a previously
+seen response. The test host supplies a synthetic permission flag. A real host
+must check authorization on each request independently of button visibility.
+No live authentication or Mac deployment is included.
