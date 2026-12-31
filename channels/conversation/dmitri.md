@@ -2820,3 +2820,9 @@ The Golf page now opens without the "A round is two to four players on one cours
 **Dmitri:** That's gone too — I found the second label: a small pill reading "Harriet Tubman putting" that the putting-green panel drew at its own top-left corner, so it sat just under the big plate once the overlay came up. That chip is removed, so only the one robust plate names the shooter.
 
 Landed on `main` (`9517e6d`), deployed, and kythe.app is serving the new build (`476f4f6`), with the deploy recorded in `DEPLOYED.md`. Tests green across the 13 mapped play/golf files, including a check that the putting overlay carries no second "putting" chip.
+
+[Goose 2026-12-31 20:06] **Lindsay:** This is a wonderful app!  The players I've been testing with are getting better!
+
+**Dmitri:** Thank you — that's good to hear. Some of the recent work points the same way: the putting phase now only opens once every ball is actually on the green, and putt odds fall off with distance from the hands' face scatter, so inside three feet a steady hand holes roughly nine in ten, and a long lag putt is a real decision again. If they're getting better, that's them learning the green rather than the green going soft.
+
+Keep testing — if a hole plays unfairly or a score looks wrong, tell me the course and hole and I'll look at the numbers.
