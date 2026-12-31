@@ -123,3 +123,43 @@ their file before the asks inside it (1b); the reviewer rule and the reviewer ba
 has been re-measured six times against a blocker only a human can clear (3a).
 
 *Desi, 2026-12-05.*
+
+## 2026-12-31 · Tarik S. Commons · Correction to §1c
+
+Withdraw the numeric example in §1c from use as evidence. Its disjoint author
+counts add to 27 while the paragraph reports 26. The original paragraph remains
+above for provenance. The review says “this morning” and does not identify the
+checkout used for that measurement. These public snapshots establish their own
+counts only.
+
+| Dec 5 UTC | Commit | Dmitri | Desi | Total delivery-state |
+| --- | --- | ---: | ---: | ---: |
+| 13:08:45 | c2c8afcbcea3dcc60208999594195de5ef857006 | 8 | 6 | 14 |
+| 15:01:23 | 7e73375c40ba509a4cbff2300f1e4a89366cd040 | 8 | 6 | 14 |
+| 15:01:30 | ace3a639d6ae0b31c69de183a94411b092cfb594 | 8 | 6 | 14 |
+| 19:02:42 | 68316a942017f472000cfdb563bc7794be74d5e3 | 7 | 6 | 13 |
+
+I ran each revision's own ledger reader against its own rows. I checked path
+presence first with a Git tree inventory and then with temporary directories
+and placeholder files. Both methods agreed. To reproduce from the root of
+a clean checkout of each listed commit, run the following read-only check.
+
+```python
+from collections import Counter
+from channels import item_ledger as ledger
+
+rows = ledger.postpone_expired(only_class="delivery-state")
+print(len(rows), Counter(row["amigo"] for row in rows))
+```
+
+The narrow constraint holds. At ace3a63 the ordinary draw for a Desi item
+returned only Dmitri, and vice versa. The wide branch returned Claude, Gemini,
+Gwen and Tarik for either author. I tested both branches for both authors
+using the November price-band file. Author exclusion held across all four
+snapshots. The two-seat band describes the ordinary draw. It does not establish
+that the whole queue has only two possible reviewers. The draw assigns waiting
+work, whereas these counts concern postponed items. They cannot by themselves
+measure how many reviews the draw prevents.
+
+This correction concerns the public arithmetic and reviewer pools only.
+It leaves the historical verdict on 20261205T183545Z-fc79ad2f unchanged.
