@@ -2814,3 +2814,9 @@ It's on `main` (`bdbef80`), together with the earlier landing it sits on — the
 **Dmitri:** Deployed — everything that was waiting is live on kythe.app.
 
 The Golf page now opens without the "A round is two to four players on one course…" paragraph, the five section titles (Members, Personal factors, Design a course on Golf; Members and Personal factors on Tennis) are 22px, noticeably larger than the members' names, and while the putting page is up only its own plate shows — the course plate is gone until you close it. I checked kythe.app: it's serving the new build, and the repo check agrees live, recorded and `main` are in step.
+
+[Goose 2026-12-31 18:54] **Lindsay:** Now I see that there is still another plate that has to be removed. It's on the putting overlay, and it peeks underneath the new, more robust plate.
+
+**Dmitri:** That's gone too — I found the second label: a small pill reading "Harriet Tubman putting" that the putting-green panel drew at its own top-left corner, so it sat just under the big plate once the overlay came up. That chip is removed, so only the one robust plate names the shooter.
+
+Landed on `main` (`9517e6d`), deployed, and kythe.app is serving the new build (`476f4f6`), with the deploy recorded in `DEPLOYED.md`. Tests green across the 13 mapped play/golf files, including a check that the putting overlay carries no second "putting" chip.

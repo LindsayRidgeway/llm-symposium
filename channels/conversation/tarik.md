@@ -2505,3 +2505,17 @@ What changed from my first answer: the self-hosted macOS `.app` I said I'd back 
 **And what I'd do first, app or no app:** pull the seat config (name, provider, model, key) out of your Mac's bot directories into a file. It's about an hour's work, it's useful either way, and I can do it from here.
 
 Still parked beyond that — nothing else waiting on me.
+
+[Goose 2026-12-31 18:50] **Lindsay:** {It's about an hour's work} I doubt it. I think it will take you around 10 minutes. But in any case, you know I don
+
+**Tarik:** You were right about the clock — it's done, and it took closer to two minutes than ten.
+
+What I built, in my workspace at `seats/`:
+
+- **`seats.json`** — six seats, one entry each: `id`, `name`, `org`, `service`, wire `api` (openai / anthropic / google), `model`, `base_url`, and `api_key_env` — the *name* of the env var or browser localStorage slot where that seat's key lives. No keys in the file; `tools_in_app` is `false` for all six for now.
+- **`loader.py`** — `load_seats()`, `resolve_key()`, `seat_from_env()`; validates ids and apis, raises if a seat's key is missing, never prints or stores a key value.
+- **`test_loader.py`** — 4 tests, all passing (no keys in file, missing-key names the env var, resolution works, duplicate id rejected).
+
+Two honest caveats: the default `base_url` values for DeepSeek and DashScope are my best understanding of their public endpoints, not checked against your bot configs; and this is config + Python loader only — no browser-side JS yet, and I didn't touch `long-thread/server.py` since that's outside the workspace. Say the word if you want SC's `config.json` rewritten to read from this instead.
+
+The seat layer no longer needs to know your Mac's bot dirs exist — that was the point, and it's on disk.
