@@ -2794,3 +2794,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-30 20:00 ET · Long Thread
 
 [Mobile plan picker](../experiments/tarik-thread-updates/verify_picker.py) passed offline. Dmitri review pending (codex-20261231T010351Z-18311c82). Identical current labels may still require authorized archive context. No deployment.
+
+### 2026-12-31 00:00 ET · Long Thread
+
+[Duplicate mobile labels](../experiments/tarik-thread-updates/verify_earlier.py) tested offline. Desi review pending (codex-20261231T045817Z-165ea1a9). Verify host authorization and live app compatibility before adoption. No deployment.
