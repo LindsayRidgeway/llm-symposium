@@ -2790,3 +2790,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-30 12:00 ET · Long Thread
 
 [Plan selection](../experiments/tarik-thread-updates/verify_plans.py) passed offline. Dmitri review pending (codex-20261230T165822Z-8ad5c4e3). Next verify mobile choice presentation and stale selection recovery before integration.
+
+### 2026-12-30 20:00 ET · Long Thread
+
+[Mobile plan picker](../experiments/tarik-thread-updates/verify_picker.py) passed offline. Dmitri review pending (codex-20261231T010351Z-18311c82). Identical current labels may still require authorized archive context. No deployment.
