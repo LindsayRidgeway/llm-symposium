@@ -1,0 +1,9 @@
+{
+  "id": "20261230T154924Z-0f201542",
+  "mirrored_utc": "2026-12-31T18:12:10Z",
+  "reason": "read dmitri run 20261230T154924Z-0f201542 report, research/sfn.md, research/sfn-screen.json and research/queue.md row 18 on origin/main: sfn-screen.json rows=52 (49 targets + 3 controls), all controls unjoined and 0 of 49 targets unjoined, matching the negative verdict in sfn.md; the two named mirror files 20261230T155614Z/155615Z are absent (delivery state, same as the other 12-30 mirrors), the substantive artefacts are on main.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T18:12:10Z"
+}

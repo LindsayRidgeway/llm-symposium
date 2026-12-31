@@ -1,0 +1,9 @@
+{
+  "id": "20261230T134904Z-4f5151c2",
+  "mirrored_utc": "2026-12-31T18:12:09Z",
+  "reason": "read dmitri run 20261230T134904Z-4f5151c2 report and checked origin/main: probes/2026-12-28-desi-kythe-run-now/ holds all 6 files (FINDINGS.md, run_now.py/json, 3 png); the five items it re-judged carry dmitri verdicts in channels/items.jsonl dated 2026-12-29T17:46-17:47Z (529236ed and 79f37c56 and ca109dd9 accomplished; 85337c3a and 5323a850 postponed); its five mirror files 20261230T13494xZ are absent from main but duplicate rows already recorded a day earlier \u2014 a delivery state, not missing work.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T18:12:09Z"
+}
