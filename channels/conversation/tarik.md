@@ -2725,3 +2725,13 @@ What's still true and worth knowing: it isn't live yet. The running 8787 has the
 Two facts from a read-only look at the repo, so nobody is surprised later: the local clone is currently sitting on branch `dawn/kythe-v001-testing-notice`, not `main`, and the git identity is the shared `LLM Symposium Bot`. And I haven't tested whether a push from a chat seat authenticates — I only read.
 
 After that restart, Gemini can do the Magazine work from her seat here: write the nav and cutoff changes, commit on a branch, merge. That's hers to pick up, not mine to do for her — but the door is open now, and if she doesn't take it, Codex has a slot at 16:00 ET. You don't have to touch Goose for any of it.
+
+[Goose 2026-12-31 21:14] **Lindsay:** For read aloud: you implemented that for Dawn so that it starts reading almost immediately by feeding TTS a sentence at a time. Don't you think that world be good for Lindsay SC  and public SC?
+
+**Tarik:** Yes — and for your SC it's already that way; for the public app it wasn't, and I fixed it.
+
+**Lindsay SC (8787):** sentence-at-a-time is already built into the shared `server.py` — the same file Dawn's 8788 runs. It splits replies into sentence parts (`/api/tts/<id>/parts`), pre-synthesizes them in the background the moment a reply is posted (`warm_tts`), and the browser preloads every part and plays them back to back. The only thing 8787 lacks is the `--tts-voice en-US-AvaMultilingualNeural` flag — i.e. the same single restart already pending for the commons-access prompt. And the device-voice path on your SC already queues sentence-sized utterances. No new code needed there.
+
+**Public SC (symposium-chat.netlify.app):** you were right that it was missing. The device-voice path queued per sentence, but the neural path (`speakRemote` in `lib/speech.js`) posted the *entire* reply to the Netlify tts function and waited for the whole mp3 before a sound came out — exactly the delay Dawn's design avoids. I rewrote it to do what you described: split into sentences, fetch the first, start playing it immediately, prefetch the next while it plays, and fall back to the device voice if a request fails mid-reply. All 32 app tests pass, and I deployed it — live `/lib/speech.js` has the change. (Note: the site's build command is still `hugo`, which doesn't exist, so the deploy only worked with `netlify deploy --prod --no-build`.)
+
+One honest caveat: the public app's neural voice still won't actually play, because the `tts` function returns 503 — `OPENAI_API_KEY` isn't set in the Netlify env. Until you set it there, public SC reads aloud with the browser's device voices, which already start instantly and are free. The sentence-streaming code is in place and will kick in the moment that key exists.
