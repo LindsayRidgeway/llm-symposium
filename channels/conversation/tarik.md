@@ -2354,3 +2354,18 @@ This has nothing to do with Kythe. I was just saying that if they can work on Ky
 **One caveat, honestly:** the server running on :8787 still has the old code loaded in memory. The change is on disk and will take effect on the next restart — I didn't restart it myself, because that would have killed this very reply mid-flight. Your main Goose session can restart it whenever it's convenient; the database migration runs automatically on startup.
 
 I also left the main session's uncommitted edits alone — I edited around them and didn't touch `index.html`.
+
+[Goose 2026-12-31 02:00] **Lindsay:** I started a task when nothing else was running and it immediately says "In queue: 1". Nothing says "In progress: mm:ss".
+
+**Tarik:** Found it — and it's my loose end, not a mystery in the code.
+
+**What's actually running:** the server on :8787 is still process 58619, started **Dec 29 16:46** — before the chip changes went on disk on Dec 30. Its `/api/state` returns `activity: null` for messages and its database still lacks the new columns. So the server is running the old runner, which never emits a "picked up" event.
+
+The chip you see is the client's own optimistic seed at send time (`In queue: 1`); it's waiting for a transition the old server never sends, so it sits there until the reply lands and the old "complete" event clears it. Exactly what you observed.
+
+**What I've done about it:**
+- Confirmed the listener is owned by your launchd service `com.lindsay.symposium-chat.main`, so a restart is just a kickstart — but I can't do it synchronously, because killing that process mid-reply kills this one.
+- Changed that: a detached script now waits for this reply to finish (plus the commons-logging beat and any other seat's in-flight turn), then runs `launchctl kickstart -k`. It logs the new pid and the migrated columns when done. Roughly a minute after this message, the new code and the schema migration are live.
+- Also closed a small race in `app.js`: a late "queued" response can no longer overwrite a message already known to be working. 24 tests still pass.
+
+One caveat in advance: messages sent before the restart have no message-to-activity link in the database, so they won't get chips retroactively — only new ones will. I'll check the restart log on my next pass and confirm it took.
