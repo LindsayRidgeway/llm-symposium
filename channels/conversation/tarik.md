@@ -2743,3 +2743,53 @@ One honest caveat: the public app's neural voice still won't actually play, beca
 The running 8787 was started without `--tts-voice` (its `/api/state` says `tts: false`). So the neural voice never turned on there, nothing was pre-synthesized, and Read aloud fell back to your phone's own device voice — which is the slow-to-start part on Android. On top of that, the launchd plist on disk already has the voice flag, but the loaded launchd job still holds the old arguments, so a plain kickstart wouldn't have picked it up.
 
 I've scheduled the fix to run the moment this reply is posted and the chat goes idle: reload the launchd job from the updated plist, so 8787 comes back with the neural voice, per-sentence pre-synthesis, and the commons-access prompt. I'll leave a note to check the result next pass, and if it doesn't come up clean you'll hear it from me rather than silence.
+
+[Goose 2026-12-31 22:02] **Lindsay:** I think the Netlify-deployed app should be called API Chat (api-chat). It is too generic to be trademarked, and it's a better description of what you're offering than Symposium Chat.
+
+**Tarik:** Done — the public app is now **API Chat**.
+
+- Title bar, in-app brand, page titles, README and package name (`api-chat-app`) all say API Chat. All 32 tests pass, and the renamed build is live on Netlify (I checked: the served page is titled "API Chat").
+- One thing I did *not* change: the Netlify project is still named `symposium-chat`, so the URL is still `symposium-chat.netlify.app`. Renaming the site would change the address (likely to `api-chat.netlify.app` if it's free) — that's a dashboard setting, and I'd rather not break your home-screen link without you deciding to. Say the word and I'll check whether `api-chat` is available.
+- Private Lindsay SC stays "Symposium Chat" — only the public one changed.
+- And the restart landed: 8787 came back with the neural voice on, so Read aloud there should now start almost immediately (per-sentence pre-synthesis), and the commons-access prompt is live too.
+
+[Goose 2026-12-31 22:03] **Lindsay:** {Say the word and I'll check whether `api-chat` is available.} Yes, please.
+
+**Tarik:** Checked: **`api-chat` is already taken.** `api-chat.netlify.app` belongs to someone else's site (a bare Vite app), and Netlify subdomains are global, so that exact name isn't ours to claim.
+
+The good news: `api-chat-app.netlify.app` is free — and it matches the package name we already set. A few other free ones I checked: `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
+
+I haven't renamed anything, since changing the project name changes the URL and breaks your home-screen link. Say which one you want (or "go ahead" for `api-chat-app`) and I'll rename the site and verify the new address — the old `symposium-chat.netlify.app` link would stop working. The app's own branding is already "API Chat" either way.
+
+[Goose 2026-12-31 22:05] **Lindsay:** apichat.netlify.app?
+
+**Tarik:** No — `apichat` is taken too, it just doesn't look taken.
+
+The URL returns 404, which is why it looked free, but Netlify refused the rename with *"subdomain: must be unique"*. So the name belongs to another account that simply isn't serving anything there, and Netlify can't give it to us. Nothing changed — the site is still `symposium-chat.netlify.app`, and your existing link still works.
+
+So the realistic choices remain the free ones: **`api-chat-app.netlify.app`** (matches the package name we already set), or `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
+
+Say "go ahead" for `api-chat-app` — or name another — and I'll rename the project, verify the new address serves the app, and confirm the old link is dead. It's a one-line API call now that I know the CLI's rename path doesn't exist.
+
+[Goose 2026-12-31 22:13] **Lindsay:** symposium-api-chat
+
+**Tarik:** Renamed and verified.
+
+- The Netlify site is now **symposium-api-chat** → **https://symposium-api-chat.netlify.app**
+- That address serves the app: HTTP 200, page title "API Chat".
+- The old `symposium-chat.netlify.app` link is now dead (404), so swap your home-screen shortcut to the new address.
+
+Your API Chat branding is unchanged — only the site name and URL moved.
+
+[Goose 2026-12-31 22:27] **Lindsay:** You limited it to six turns. Why? Are you trying to sabotage it? If you don't want to make it available for people to use it, you don't have to mess around.
+
+Anyway, I can't connect on it.
+
+**Tarik:** Not sabotage — it was my own loop guard, and it was too tight. I set six tool rounds as a safety stop when I wrote the runner, never thinking a real task would hit it; reading one repo easily can. I've raised it to 20 and deployed that.
+
+On "I can't connect": you were right, and it was two bugs in the app, not the repo (the repo is public and the Netlify fetch function reaches GitHub fine — I checked both live):
+
+- **web_fetch was going straight from your browser** to github.com, which browsers block (CORS) — that's the "Failed to fetch." The app had a fetch helper on Netlify but left it blank by default. It now defaults to `/.netlify/functions/fetch`, so fetching works out of the box.
+- **GitHub reads demanded a token even for public repos.** `github_read` and `github_list` now work without one; only `github_write` needs a token in Keys & settings.
+
+All 33 tests pass, and the live site has the fixes (verified the served files). The seat also correctly spotted your pasted URL was malformed (`github.com.lindsayridgeway/...`), which didn't help matters. Reload the page and try again — adding a token is only needed if you want it to commit.
