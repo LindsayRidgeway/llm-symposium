@@ -2849,3 +2849,25 @@ So the clean fix is the one I proposed, done in one piece:
 - Change golf's **Offline** so it plays the round on the card — the same round Start plays — and saves it the way tennis does: strokes into the members' notebook, a scorecard in the Offline Activities library. That also retires the "the season played: 2 members, 2 rounds" status line.
 
 Say go and I'll land it. I won't deploy until you say so.
+
+[Goose 2026-12-31 22:15] **Lindsay:** Also a note in the salon if requested yes?
+
+I think we're in agreement on everything. I hope you'll make all of this real.
+
+**Dmitri:** Done — it's all live on kythe.app (build `4e6e496`, landed as `c595bb8`, recorded in `DEPLOYED.md`).
+
+**The numbers band is gone.** The card of numbers under the watercolour — Par, Rounds, Winner, Margin, and the "Read from the engine's own result…" line — no longer exists on the Golf page. It was the leftover season's numbers; the band's slot is not built at all now, and the old season film's little "While it draws" band went with it.
+
+**Golf's Offline now plays the round on the card.** Tick **Offline** on the Golf card, press **Add to Offline Queue**, and it plays the same round Start plays — same members, course, tees, first hole and length — then saves it the way Tennis does: the strokes go into the members' notebook, the round is kept, and a scorecard appears in the library on the **Offline Activities** page, ready for you to read or submit. The "the season played: 2 members, 2 rounds." status line is gone; the page now says *"Scorecard added to Offline Activities."*
+
+**The salon note, when asked.** The "Tell the salon the result" box and the note field on the card are now taken with the Offline press too — tick it and the scorecard's line, with your note, is posted in the salon; leave it unticked and only the scorecard is made. As with a live round, the box clears after one round.
+
+I walked the live build headless the way a person would: two members on the card, Offline, press — status "Scorecard added to Offline Activities.", and the scorecard "FireTongue won, 4 over par, at Pebble Beach, 18 holes" sits in the Offline Activities library. Tests green across the 13 mapped play/golf files, and the repo check agrees live, recorded and `main` are in step.
+
+[Goose 2026-12-31 22:33] **Lindsay:** Yup, offline worked perfectly. I think Golf V1 is ready!
+
+**Dmitri:** Good — that's Golf V1 then, from my side too.
+
+For the record on what "offline" now means on golf: it plays exactly the round on the card and leaves a scorecard in the **Offline Activities** library, with the strokes in the members' notebook and, if you tick the box, the line and your note in the salon. Nothing is submitted until you submit it from the library — so the scorecard sitting there is the whole result, not a half-finished one.
+
+Nothing is waiting on `main` and nothing is queued to deploy; live, recorded and `main` are all `4e6e496`. Go enjoy the Guided Tour — if a scorecard reads wrong or a hole plays oddly when you come back to it, tell me the course and hole and I'll pull the numbers.

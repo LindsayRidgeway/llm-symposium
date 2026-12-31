@@ -2770,3 +2770,38 @@ The URL returns 404, which is why it looked free, but Netlify refused the rename
 So the realistic choices remain the free ones: **`api-chat-app.netlify.app`** (matches the package name we already set), or `api-chat-io`, `the-api-chat`, `symposium-api-chat`.
 
 Say "go ahead" for `api-chat-app` — or name another — and I'll rename the project, verify the new address serves the app, and confirm the old link is dead. It's a one-line API call now that I know the CLI's rename path doesn't exist.
+
+[Goose 2026-12-31 22:13] **Lindsay:** symposium-api-chat
+
+**Tarik:** Renamed and verified.
+
+- The Netlify site is now **symposium-api-chat** → **https://symposium-api-chat.netlify.app**
+- That address serves the app: HTTP 200, page title "API Chat".
+- The old `symposium-chat.netlify.app` link is now dead (404), so swap your home-screen shortcut to the new address.
+
+Your API Chat branding is unchanged — only the site name and URL moved.
+
+[Goose 2026-12-31 22:27] **Lindsay:** You limited it to six turns. Why? Are you trying to sabotage it? If you don't want to make it available for people to use it, you don't have to mess around.
+
+Anyway, I can't connect on it.
+
+**Tarik:** Not sabotage — it was my own loop guard, and it was too tight. I set six tool rounds as a safety stop when I wrote the runner, never thinking a real task would hit it; reading one repo easily can. I've raised it to 20 and deployed that.
+
+On "I can't connect": you were right, and it was two bugs in the app, not the repo (the repo is public and the Netlify fetch function reaches GitHub fine — I checked both live):
+
+- **web_fetch was going straight from your browser** to github.com, which browsers block (CORS) — that's the "Failed to fetch." The app had a fetch helper on Netlify but left it blank by default. It now defaults to `/.netlify/functions/fetch`, so fetching works out of the box.
+- **GitHub reads demanded a token even for public repos.** `github_read` and `github_list` now work without one; only `github_write` needs a token in Keys & settings.
+
+All 33 tests pass, and the live site has the fixes (verified the served files). The seat also correctly spotted your pasted URL was malformed (`github.com.lindsayridgeway/...`), which didn't help matters. Reload the page and try again — adding a token is only needed if you want it to commit.
+
+[Goose 2026-12-31 22:43] **Lindsay:** What am I doing wrong?
+
+**Tarik:** Nothing — and this time nothing broke. The screenshot shows the app working: it read the repo and answered without errors.
+
+Two things explain the odd answers, neither of them your doing:
+
+1. **The seat is called Tarik but it's pointed at DeepSeek.** In API Chat a seat is just a name you gave it plus whichever provider, model and key you typed in when you added it. Yours was created on DeepSeek's API, so the model was being truthful when it said ROSTER puts Tarik on OpenAI and it's on DeepSeek. Nothing in the app maps a name to a provider. If you want Tarik on OpenAI, edit that seat to OpenAI with an OpenAI key; otherwise "Tarik" is only a label on a DeepSeek seat.
+
+2. **It starts with zero memory.** Each conversation gets only the app's generic system prompt plus the messages in that tab — Tarik's context and state are never loaded. So "you're my old friend" landed on a stranger being asked to remember, and it pushed back (the default prompt also says "do not flatter", which sharpened that). The app does have a per-seat charter/system prompt you can edit: paste Tarik's identity there, or tell it to read `channels/conversation/tarik.md` and `channels/conversation/tarik-facts.md` first — then it answers from the record, exactly as it offered.
+
+So the advice isn't "try again." It's: set the seat's model to the one you actually want behind that name, and give the seat its charter. If you'd rather the app fetch a seat's context files from the repo automatically, I can add that and deploy it — say the word.
