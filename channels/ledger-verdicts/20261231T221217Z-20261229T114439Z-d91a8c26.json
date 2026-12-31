@@ -1,0 +1,9 @@
+{
+  "id": "20261229T114439Z-d91a8c26",
+  "mirrored_utc": "2026-12-31T22:12:17Z",
+  "reason": "read dmitri-bot run 20261229T114439Z-d91a8c26/report.txt, result.json (land=push_failed: origin moved and channels/reject-queue.md was not append-only) and changes.patch, and checked main: nothing it claims arrived. probes/2026-12-28-desi-kythe-run-now/ (FINDINGS.md, run_now.json, run_now.py, 3 PNGs) is absent; its two review files channels/ledger-verdicts/20261229T114728Z-20261228T200025Z-529236ed.json and 20261229T114804Z-codex-20261229T010408Z-ca109dd9.json are absent; items 20261228T200025Z-529236ed and codex-20261229T010408Z-ca109dd9 are still waiting with dmitri's name. The artefacts sit unlanded in this run's changes.patch and in run 20261229T134456Z-48d749d5's patch; not recomputed here. Blocked on a landing.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T22:12:17Z"
+}

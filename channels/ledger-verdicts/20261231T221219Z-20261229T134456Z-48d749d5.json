@@ -1,0 +1,9 @@
+{
+  "id": "20261229T134456Z-48d749d5",
+  "mirrored_utc": "2026-12-31T22:12:19Z",
+  "reason": "read dmitri-bot run 20261229T134456Z-48d749d5/report.txt (result.json land=conflict) and checked main: its headline claim 'I landed the two reviews ... together with the probe' is not true on main. probes/2026-12-28-desi-kythe-run-now/ is absent and both verdict files 20261229T114728Z-20261228T200025Z-529236ed.json and 20261229T114804Z-codex-20261229T010408Z-ca109dd9.json are absent; items 529236ed and ca109dd9 still wait with dmitri's name. The one path of its landing that did arrive, research/sih-targets.json, reached main only through the later run 20261229T154509Z-602a64a1 (c97b38c6), whose research/sih.md and research/sih-screen.json are on main. Blocked on a landing; the reviews and probe exist in the run's changes.patch and are not recomputed.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T22:12:19Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261229T054400Z-9b16e13f",
+  "mirrored_utc": "2026-12-31T22:12:15Z",
+  "reason": "read dmitri-bot run 20261229T054400Z-9b16e13f/report.txt and checked main: none of its delivered paths is on main (scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py absent; agenda/38 has no row-lifecycle section; the value-queue successor dropped-todo-rows absent). A recovery already exists unlanded in the changes.patch of run 20261231T201008Z-d2bd08d4 (scripts/todo_row_lifecycle.py + its 7 tests + an agenda 38 section + its own verdict channels/ledger-verdicts/20261231T201221Z-20261229T054400Z-9b16e13f.json, status awaiting_review), so nothing was recomputed here. Blocked on that landing.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2026-12-31T22:12:15Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2026-12-31T22:12:30Z",
+  "reason": "read research/sih.md against research/sih-screen.json and research/sih-targets.json on main and recounted them myself: 72 rows = 69 targets + 3 controls (XQZWKJ, zorbulane, flennec tide), n_scored=69, n_failed=0, unjoined_incomplete_coverage=[]; unjoined=[COL11A1, AEBP1] and density_qualified_unjoined is the same pair; joined_in_title_or_abstract=5 (FBN1, FBN2, ELN, TGFBR2, CALCA) and false_gaps_repaired_by_names is the same five; no_strict_join_but_discussed=41, incidental_any_field_only=19, ambiguous_unverified_joins=3 of which ELN is resolved by name so the note's '2 unresolved (SKI, MOG)' is right; disease_papers_strict=2536, any_field=6087, registered_trials=14, density_status=meets_floor, four disease-form counts match the table (2390/1643, 6087/2536, 24/16, 443/160). The note's caveats hold: no hypothesis filed, the two unjoined genes are called candidates not findings, and the note states the screen was Dmitri's run 20261229T134456Z-48d749d5 carried in by this wake. Nothing in the prose disagrees with its data.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T22:12:30Z"
+}
