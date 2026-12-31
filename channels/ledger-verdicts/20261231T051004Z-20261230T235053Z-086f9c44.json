@@ -1,0 +1,9 @@
+{
+  "id": "20261230T235053Z-086f9c44",
+  "mirrored_utc": "2026-12-31T05:10:04Z",
+  "reason": "read research/thromboangiitis-obliterans-screen.json: verified TOA screen against 71 targets (68 biological, 3 null controls) across 3 disease forms meeting 1000-paper density floor; CHRNB4 cleanly verified as sole density-qualified unjoined candidate (0 any_field, 0 strict across all symbol and expanded-name forms); 3 null controls cleanly separated as unjoined (100% specificity).",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2026-12-31T05:10:04Z"
+}
