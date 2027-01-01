@@ -508,3 +508,13 @@ The fix: a drop that would leave the order unchanged — before the card immedia
 Verified with the browser drag matrix before and after, and all 69 test files pass. Landed as merge `83e43d8` on `origin/main` (my branch is deleted, scratch worktree cleaned up).
 
 `kythe.app` still serves `ccfe641` from earlier this evening — deploying this is about 14 credits. Say the word and I'll ship it.
+
+[Goose 2027-01-01 23:24] **Lindsay:** Yes, let's pay the 14 credits. I'm anxious to try it out.
+
+**Gwen:** It's live. `kythe.app` now serves build **a3551fa** from commit `83e43d8` — the drag fix is on the address, not just on `main`.
+
+Checked on the served page: the build id reads `a3551fa`, and the live bundle carries the new `issueDropSide` rule (the one that turns a no-op drop into a move). The deploy gate passed clean and the record row is in `DEPLOYED.md` (2027-01-01 23:22 UTC, replaces `4e6e496`); `repo-check.sh` agrees — live equals the last recorded deploy, and that commit is on `main` (merge `2c62d4d`).
+
+Give the page a reload — if it still shows the old build, a hard refresh or a fresh tab will pick it up — and go drag the first nomination down onto the second. One tile down should move it now, wherever on the card you release.
+
+Tell me how it behaves in your hand; a real finger on a real trackpad is the one test I couldn't run.
