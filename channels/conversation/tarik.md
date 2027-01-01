@@ -2860,3 +2860,15 @@ So: doable, a bounded build, not a one-liner. I can add it as an optional direct
 In each one, the **Voice** dropdown in the side drawer now has a small 🔊 button on the same line, right next to it. Tap it and the voice reads a short sample — "Hello! This is a sample of how this voice sounds." — at your current rate, using whichever voice is selected (the neural server voice in Symposium Chat, or a device voice in either app). While it's playing the button turns into ⏹, and tapping again stops it; it also stops if you send a message, close the drawer, or change voices.
 
 Both Symposium Chat servers (yours and Dawn's) were restarted with the new `/api/tts/sample` endpoint, and the API Chat change is deployed to the live site. Just reload the page to see the button. All tests pass — 25 on the chat server, 41 on API Chat.
+
+[Goose 2027-01-01 20:37] **Lindsay:** Right now, everyone has the same list of voices, and they vary only by language. Can you give everyone Edge voice list instead?
+
+**Tarik:** Done — in **both Symposium Chat instances** (yours and Dawn's; they share the same code), the Voice dropdown now lists the full Edge neural voice catalog instead of browser voices:
+
+- **309 Edge neural voices**, grouped by language with English first, each shown by its name and gender — e.g. *English (United States) → Ava (Female), Andrew (Male), Brian (Male), Emma (Female)…* — covering English (US/UK/AU/CA/IE/IN/NZ/ZA/HK), Spanish, French, German, Japanese, Chinese, and dozens more.
+- Picking one sets it for read-aloud **and** the 🔊 preview button; the choice is remembered per browser, the server caches audio per voice so switching doesn't re-synthesize, and any voice name it doesn't recognize falls back to Ava rather than erroring.
+- The old browser voices are still there under a **"This device (offline)"** group at the bottom, so the offline fallback is unchanged.
+
+Verified live on both 8787 and 8788 (all 309 voices served, picker served), and all 26 server tests pass, including a new one for the catalog and per-voice synthesis.
+
+One honest limit: **API Chat** stays on browser voices. It's a static Netlify page with no server behind it to run Edge TTS — its optional TTS function is an OpenAI voice endpoint that needs a key in Netlify env, not Edge. If you want neural voices there too, that's a separate piece of work (a hosted TTS endpoint), and I'd tell you the tradeoff before building it.
