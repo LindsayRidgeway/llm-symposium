@@ -108,11 +108,30 @@ def previous_edition(out_dir: pathlib.Path, date_str: str) -> str | None:
     return dates[-1] if dates else None
 
 
+def issued_cutoff(page: pathlib.Path) -> _dt.datetime:
+    """Read the frozen header without applying today's closing hour retroactively."""
+    header = page.read_text(encoding="utf-8").partition("</header>")[0]
+    if "(cut-off" not in header:
+        if "guide-dek" in header:
+            raise ValueError(f"missing cutoff in {page.name}")
+        # Legacy undated headers predate any change to the original 06:00 policy.
+        return cutoff_for(page.stem).replace(hour=6)
+    stamps = re.findall(
+        r"\(cut-off (\d{4}-\d{2}-\d{2}) (\d{2}):(\d{2}), America/New_York\)", header)
+    if len(stamps) != 1 or header.count("(cut-off") != 1 or stamps[0][0] != page.stem:
+        raise ValueError(f"invalid or conflicting cutoff in {page.name}")
+    day, hour, minute = stamps[0]
+    instant = cutoff_for(day).replace(hour=int(hour), minute=int(minute))
+    if instant.utcoffset() != instant.replace(fold=1).utcoffset():
+        raise ValueError(f"ambiguous or nonexistent local cutoff in {page.name}")
+    return instant
+
+
 def window_for(date_str: str, out_dir: pathlib.Path) -> tuple[_dt.datetime, _dt.datetime]:
     """(start, end): the previous edition's cut-off (or 24h before) to this edition's cut-off."""
     end = cutoff_for(date_str)
     prev = previous_edition(out_dir, date_str)
-    start = cutoff_for(prev) if prev else end - _dt.timedelta(hours=24)
+    start = issued_cutoff(out_dir / f"{prev}.html") if prev else end - _dt.timedelta(hours=24)
     return start, end
 
 
