@@ -176,3 +176,16 @@ then clears the results and ignores old replies. Page hide also clears results.
 This cannot retract bytes already delivered. A single-process lock does not
 coordinate multiple workers. The fixture simulates host identity and event
 delivery. Live authentication and a reliable notification channel remain open.
+
+### Browsing the audit trail while updates arrive
+
+The offline host can call `rows, before = thread.search_page("Москва", limit=20)`.
+For older matches, repeat with the same term and `before=before`. Stop when
+the returned boundary is None. Start again without a boundary to refresh
+or change the term. Each page starts with its newest match. Later appends
+appear on refresh and leave the older pages in place.
+
+This returns historical text including superseded messages. Use the existing
+plan and correction checks for current decisions. The bound is 1–50 rows per
+page, not a byte budget. Rare terms can still require a full scan. The method
+runs on the bound host only. No browser endpoint or deployment is included.

@@ -182,6 +182,25 @@ class Thread:
             return db.execute("SELECT seq,author,model,body,png IS NOT NULL FROM events "
                               "WHERE instr(folded(body),?)>0 ORDER BY seq", (folded(term),)).fetchall()
 
+    def search_page(self, term="", *, before=None, limit=20):
+        """Newest audit matches first. Reset before when changing the query."""
+        if type(limit) is not int or not 1 <= limit <= 50:
+            raise ValueError("expected 1 to 50 rows")
+        if before is not None and (type(before) is not int or not 1 <= before < 2**63):
+            raise ValueError("invalid sequence boundary")
+        # Use an indexed range instead of an offset. Later appends cannot
+        # shift a result across the boundary while someone browses backward.
+        boundary = "" if before is None else "seq < ? AND "
+        args = [] if before is None else [before]
+        with closing(sqlite3.connect(self.path)) as db:
+            self._check(db)
+            db.create_function("folded", 1, folded)
+            rows = db.execute(
+                "SELECT seq,author,model,body,png IS NOT NULL FROM events WHERE "
+                + boundary + "instr(folded(body),?)>0 ORDER BY seq DESC LIMIT ?",
+                (*args, folded(term), limit + 1)).fetchall()
+        return rows[:limit], rows[limit - 1][0] if len(rows) > limit else None
+
     def context(self, keep=4):
         """Bounded extractive preview. Never mutate audit rows or replay old images."""
         if keep < 1:

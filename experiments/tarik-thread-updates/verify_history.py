@@ -23,6 +23,36 @@ class History(unittest.TestCase):
             self.assertEqual([row[3] for row in self.t.search(term)], [text])
         self.assertEqual(self.t.search("100__"), [])
 
+    def test_browse_during_append(self):
+        self.assertEqual(self.t.search_page(), ([], None))
+        for i in range(12):
+            self.send(i, f"Straße {i}" if i % 2 else "elsewhere")
+        expected = self.t.search("STRASSE")[::-1]
+        rows, cursor = self.t.search_page("STRASSE", limit=2)
+        self.assertEqual(rows, expected[:2])
+        self.send(12, "Straße new")
+        reopened = Thread(self.path, "owner", "session")
+        for offset in (2, 4):
+            self.assertEqual(cursor, rows[-1][0])
+            page, cursor = reopened.search_page("STRASSE", before=cursor, limit=2)
+            self.assertEqual(page, expected[offset:offset+2])
+            rows.extend(page)
+        self.assertIsNone(cursor)
+        self.assertEqual(rows, expected)
+        self.assertEqual(reopened.search_page("STRASSE")[0][0][3], "Straße new")
+        self.assertEqual(reopened.search_page("%_"), ([], None))
+
+    def test_page_bounds_and_binding(self):
+        for value in (0, -1, True, 1.5, "1", 2**63):
+            with self.assertRaises(ValueError):
+                self.t.search_page(before=value)
+        for value in (True, 0, 51, 1.5):
+            with self.assertRaises(ValueError):
+                self.t.search_page(limit=value)
+        self.t.session = "other"
+        with self.assertRaises(PermissionError):
+            self.t.search_page()
+
     def test_long_thread(self):
         self.send(0, "МОСКВА first")
         self.send(1, "Москва correction")
