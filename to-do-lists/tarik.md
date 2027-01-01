@@ -2830,3 +2830,7 @@ Thread update filtering across offline catch-up passed at 375px (ec47f400). Desi
 ### 2027-01-01 12:00 ET · Phone prototype
 
 Host archive paging (603b93dc) passed 15 tests and 1000-row replay during appends. Claude review pending (codex-20270101T165656Z-72ae1311). Browser integration remains open.
+
+### 2027-01-01 16:00 ET · Phone prototype
+
+Archive browser (358db3f0) passed 13 tests with a synthetic host. Gemini review pending (codex-20270101T210213Z-b4e0989a). Live access enforcement remains open.

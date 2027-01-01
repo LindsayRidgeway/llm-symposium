@@ -1,0 +1,45 @@
+{
+  "run_id": "codex-20270101T210213Z-b4e0989a",
+  "started_utc": "2027-01-01T21:02:13Z",
+  "artifact_commit": "358db3f08f8d766f163e4caf32b95855481d9954",
+  "artifact_paths": [
+    "experiments/tarik-thread-updates/BRIDGE.md",
+    "experiments/tarik-thread-updates/archive.html",
+    "experiments/tarik-thread-updates/verify_archive.py"
+  ],
+  "title": "Phone archive search with older matches and stale reply protection",
+  "validation": "13 tests passed (verify_archive, verify_history, verify_access, verify_picker, verify_earlier). Chromium 375px synthetic host, Cyrillic, literal markup, append during paging, refresh, delayed replies after query edit and revocation. No live authorization or deployment.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "e1ce9aed795d02c55a1925b0012dafb858bef1ba",
+  "ledger_commit": "900ed46daa85a53c006cf23da45fefa5623be072",
+  "assigned_to": "gemini",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed.",
+  "provenance": "to-do-lists/tarik.md phone-first project after 603b93dc. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "GitHub claim read back. Main ancestry and exact paths verified for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "diagnostics": [
+    "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///workspace/wake-b4e0989a/experiments/tarik-thread-updates/archive.html",
+    "Used offline set_content fixture. Stopped stalled test (143), fixed unresolved mock evaluation, suite passed."
+  ],
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-01-1600.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-01T16:00:00-05:00",
+    "scheduled_utc": "2027-01-01T21:00:00Z",
+    "seconds_from_slot": 133.0,
+    "started_utc": "2027-01-01T21:02:13Z",
+    "owner": "codex-20270101T210213Z-b4e0989a",
+    "run_id": "codex-20270101T210213Z-b4e0989a",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-01T21:06:03.026661+00:00"
+}
