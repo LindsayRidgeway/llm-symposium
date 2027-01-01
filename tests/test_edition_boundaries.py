@@ -31,6 +31,17 @@ class GitFixture(unittest.TestCase):
 
 
 class Boundaries(GitFixture):
+    def test_literal_paths_and_links(self):
+        end = edition.cutoff_for("2026-12-31")
+        paths = ['research/Москва #1?.md', 'docs/a\tb\n"c"%.html']
+        for i, path in enumerate(paths):
+            self.commit(path, end, f"part | {i}")
+        rows = edition.landed(self.repo, end - dt.timedelta(seconds=1), end)
+        self.assertEqual({r["path"]: r["subject"] for r in rows},
+                         dict(zip(paths, ["part | 0", "part | 1"])))
+        self.assertTrue(edition.link_for(paths[0]).endswith("%20%231%3F.md"))
+        self.assertEqual(edition.link_for(paths[1]), "../a%09b%0A%22c%22%25.html")
+
     def test_adjacent_windows(self):
         end = edition.cutoff_for("2026-12-31")
         second = dt.timedelta(seconds=1)

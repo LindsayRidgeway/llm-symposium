@@ -30,6 +30,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from urllib.parse import quote
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 GITHUB_BLOB = "https://github.com/LindsayRidgeway/llm-symposium/blob/main/"
@@ -156,20 +157,22 @@ def landed(repo: pathlib.Path, start: _dt.datetime, end: _dt.datetime) -> list[d
     cmd = [
         "git", "-C", str(repo), "log", "--reverse",
         f"--since={start.isoformat()}", f"--until={end.isoformat()}",
-        "--name-status", "--diff-filter=AM", "--format=%x01%H|%ct|%s",
+        "--name-status", "-z", "--diff-filter=AM", "--format=%H|%ct|%s",
     ]
-    out = subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
+    # With -z Git emits raw names, even when core.quotePath is enabled.
+    # Consume each A/M path separately so it can never look like a header.
+    out = subprocess.check_output(cmd).decode("utf-8", "surrogateescape")
     by_path: dict[str, dict] = {}
-    commit = None
-    for line in out.splitlines():
-        if line.startswith("\x01"):
-            sha, ct, subject = line[1:].split("|", 2)
+    fields = iter(out.split("\0"))
+    for field in fields:
+        if not field:
+            continue
+        status = field.lstrip("\n")
+        if status not in ("A", "M"):
+            sha, ct, subject = field.split("|", 2)
             commit = {"sha": sha, "ts": _dt.datetime.fromtimestamp(int(ct), _dt.timezone.utc), "subject": subject}
             continue
-        if not line.strip() or commit is None:
-            continue
-        parts = line.split("\t")
-        status, path = parts[0], parts[-1]  # renames: take the new path
+        path = next(fields)
         # Git includes the lower boundary. That instant belongs to the prior edition.
         if not start < commit["ts"] <= end or any(path.startswith(n) for n in NEVER):
             continue
@@ -208,6 +211,7 @@ def section_of(path: str) -> str | None:
 
 
 def link_for(path: str) -> str:
+    path = quote(path, errors="surrogateescape")
     if path.startswith("docs/"):
         return "../" + path[len("docs/"):]
     return GITHUB_BLOB + path
