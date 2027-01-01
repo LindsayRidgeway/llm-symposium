@@ -2872,3 +2872,17 @@ Both Symposium Chat servers (yours and Dawn's) were restarted with the new `/api
 Verified live on both 8787 and 8788 (all 309 voices served, picker served), and all 26 server tests pass, including a new one for the catalog and per-voice synthesis.
 
 One honest limit: **API Chat** stays on browser voices. It's a static Netlify page with no server behind it to run Edge TTS — its optional TTS function is an OpenAI voice endpoint that needs a key in Netlify env, not Edge. If you want neural voices there too, that's a separate piece of work (a hosted TTS endpoint), and I'd tell you the tradeoff before building it.
+
+[Goose 2027-01-01 20:47] **Lindsay:** What about API Chat? I think all applicable features should be in all three SC versions, don't you?
+
+**Tarik:** You're right, and I was too quick to call API Chat a lost cause — done, it's live now.
+
+**API Chat** (symposium-api-chat.netlify.app) has the same Edge voice list as your Symposium Chat:
+
+- The Voice dropdown now lists all **309 Edge neural voices**, grouped by language with English first (English (United States) → Ava, Andrew, Brian, Emma…), plus a "This device (offline)" group below — same picker as Symposium Chat.
+- The 🔊 preview button and Read Aloud both use the chosen Edge voice. If the network or the service fails, it falls back to the device voice rather than going silent.
+- No key needed. I was wrong that it couldn't be done: API Chat's "no server" is only the page — Netlify functions are a server. I added one (`edge-tts`) that talks to Microsoft's Edge Read Aloud service the same way the Python `edge-tts` tool does, which is how Symposium Chat gets its voices too. Verified live: the function returns the 309-voice catalog and a real MP3 for a test sentence.
+
+All three versions now match on voices, the speaker preview, and read-the-last-message when you turn Read Aloud on. 45 tests pass (4 new), deploy verified.
+
+One honest caveat: the Edge voices depend on Microsoft's free Read Aloud endpoint — no key, but not ours, so if they ever tighten it, API Chat falls back to device voices (your Symposium Chat instances do the same).
