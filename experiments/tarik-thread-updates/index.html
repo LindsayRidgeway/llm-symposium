@@ -9,6 +9,7 @@ small{letter-spacing:.12em} button,a{display:inline-block;padding:.8rem;border:1
 button:first-of-type{background:#145b50;color:white}button:disabled{opacity:.48}
 li{background:white;padding:.8rem;margin:.7rem 0;border-left:4px solid #c57637}
 ol{padding-left:1.6rem}h1{margin:.6rem 0}
+input{display:block;box-sizing:border-box;width:100%;padding:.65rem;font:inherit;border:1px solid #48635b;border-radius:.5rem}
 </style>
 <small>LOCAL DEMO · SYNTHETIC DATA</small>
 <h1></h1>
@@ -18,13 +19,31 @@ ol{padding-left:1.6rem}h1{margin:.6rem 0}
 <button data-action="cancel" disabled>Cancel</button>
 <button data-action="revoke" disabled>Revoke</button>
 <p role="status">Connecting…</p>
-<ol></ol>
+<label>Filter this thread’s updates
+  <input type="search" autocomplete="off" aria-controls="updates">
+</label>
+<p id="matches" aria-live="polite"></p>
+<ol id="updates"></ol>
 <script>
 const room = location.hash === '#B' ? 'B' : 'A';
 onhashchange = () => location.reload();
 document.querySelector('h1').textContent = 'Thread ' + room;
 const statusLine = document.querySelector('[role=status]');
 const buttons = document.querySelectorAll('button');
+const search = document.querySelector('input');
+const matches = document.querySelector('#matches');
+const list = document.querySelector('#updates');
+function filterUpdates() {
+  const query = search.value.trim().normalize().toLowerCase();
+  let count = 0;
+  for (const item of list.children) {
+    item.hidden = !item.textContent.normalize().toLowerCase().includes(query);
+    if (!item.hidden) count++;
+  }
+  const summary = query ? count + ' of ' + list.children.length + ' updates match' : '';
+  if (matches.textContent !== summary) matches.textContent = summary;
+}
+search.addEventListener('input', filterUpdates);
 let generation = 0, timer;
 async function sync(action='read') {
   const ticket = ++generation;
@@ -35,13 +54,15 @@ async function sync(action='read') {
     const rows = await response.json();
     if (ticket !== generation) return;
     const state = rows.length ? rows[0][0] : 'idle';
-    statusLine.textContent = state;
+    if (statusLine.textContent !== state) statusLine.textContent = state;
     for (const b of buttons) b.disabled = b.dataset.action==='start' ? state!=='idle' : state!=='active';
-    document.querySelector('ol').replaceChildren(...rows.filter(r=>r[1]).map(r=>{
+    list.replaceChildren(...rows.filter(r=>r[1]).map(r=>{
       const item = document.createElement('li');
+      item.value = r[1];
       item.textContent = r[2];
       return item;
     }));
+    filterUpdates();
   } catch {
     if (ticket===generation) statusLine.textContent = 'Offline · action unconfirmed. Retry when connected.';
   } finally {
