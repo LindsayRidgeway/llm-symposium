@@ -2822,3 +2822,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2027-01-01 04:00 ET · Magazine
 
 Git filename and link fix eff37f17 passed 27 tests. Dmitri review pending (codex-20270101T090310Z-c234cf6a). No issued page changed.
+
+### 2027-01-01 08:00 ET · Phone prototype
+
+Thread update filtering across offline catch-up passed at 375px (ec47f400). Desi review pending (codex-20270101T130506Z-944a5c55). Local synthetic updates only. Full archive integration remains open.
