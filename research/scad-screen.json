@@ -1,0 +1,6892 @@
+{
+ "disease": "spontaneous coronary artery dissection",
+ "disease_resolved": "spontaneous coronary artery dissection",
+ "efo_id": "EFO_0010820",
+ "disease_papers_any_field": 6791,
+ "disease_papers_strict": 2305,
+ "registered_trials_for_disease": 29,
+ "disease_forms_searched": [
+  "spontaneous coronary artery dissection",
+  "SCAD",
+  "spontaneous coronary dissection"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 86,
+ "n_controls": 3,
+ "n_scored": 86,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [],
+ "incidental_any_field_only": [
+  "FBLN5",
+  "LMOD1",
+  "ADRA1A",
+  "KCNJ8",
+  "RYR3",
+  "HSD11B1",
+  "CALCA",
+  "CALCB",
+  "TAC1",
+  "TACR1"
+ ],
+ "no_title_abstract_join": [
+  "COL11A1",
+  "FBN2",
+  "DCN",
+  "BGN",
+  "VCAN",
+  "TNXB",
+  "AEBP1",
+  "FBLN5",
+  "EFEMP2",
+  "PLOD1",
+  "ADAMTS2",
+  "SLC2A10",
+  "ACTA2",
+  "LMOD1",
+  "MMP9",
+  "TIMP1",
+  "NOS3",
+  "EDNRA",
+  "ADRA1A",
+  "ADRB2",
+  "ABCC9",
+  "KCNJ8",
+  "RYR3",
+  "ATP2B1",
+  "ESR1",
+  "ESR2",
+  "PRL",
+  "CYP19A1",
+  "HSD11B1",
+  "OXT",
+  "OXTR",
+  "ADIPOQ",
+  "LEP",
+  "RBP4",
+  "IL10",
+  "IL17A",
+  "CCL2",
+  "CXCL8",
+  "PTGS2",
+  "CALCA",
+  "CALCB",
+  "TAC1",
+  "TACR1",
+  "SST",
+  "SSTR2",
+  "NGF",
+  "TRPV1",
+  "SCN9A"
+ ],
+ "no_strict_join_but_discussed": [
+  "COL11A1",
+  "FBN2",
+  "DCN",
+  "BGN",
+  "VCAN",
+  "TNXB",
+  "AEBP1",
+  "EFEMP2",
+  "PLOD1",
+  "ADAMTS2",
+  "SLC2A10",
+  "ACTA2",
+  "MMP9",
+  "TIMP1",
+  "NOS3",
+  "EDNRA",
+  "ADRB2",
+  "ABCC9",
+  "ATP2B1",
+  "ESR1",
+  "ESR2",
+  "PRL",
+  "CYP19A1",
+  "OXT",
+  "OXTR",
+  "ADIPOQ",
+  "LEP",
+  "RBP4",
+  "IL10",
+  "IL17A",
+  "CCL2",
+  "CXCL8",
+  "PTGS2",
+  "SST",
+  "SSTR2",
+  "NGF",
+  "TRPV1",
+  "SCN9A"
+ ],
+ "joined_in_title_or_abstract": [
+  "COL1A1",
+  "COL1A2",
+  "COL3A1",
+  "COL4A1",
+  "COL4A2",
+  "COL5A1",
+  "COL5A2",
+  "ELN",
+  "FBN1",
+  "LOX",
+  "LOXL1",
+  "MYH11",
+  "MMP2",
+  "TGFB1",
+  "TGFB2",
+  "TGFBR1",
+  "TGFBR2",
+  "SMAD2",
+  "SMAD3",
+  "EDN1",
+  "VEGFA",
+  "ACE",
+  "AGT",
+  "AGTR1",
+  "MYLK",
+  "PRKG1",
+  "AR",
+  "PGR",
+  "IL1B",
+  "IL6",
+  "TNF",
+  "TLR4",
+  "NLRP3",
+  "MPO",
+  "CRP",
+  "BDNF"
+ ],
+ "ambiguous_unverified_joins": [
+  "KDR",
+  "NPY"
+ ],
+ "false_gaps_repaired_by_names": [
+  "ELN",
+  "LOXL1",
+  "MYH11",
+  "AGT",
+  "AGTR1",
+  "PGR",
+  "IL6",
+  "TNF",
+  "TLR4",
+  "MPO",
+  "BDNF"
+ ],
+ "ambiguous_joins_to_read": [
+  "ELN",
+  "LOX",
+  "KDR",
+  "ACE",
+  "AGT",
+  "AR",
+  "PGR",
+  "IL6",
+  "TNF",
+  "MPO",
+  "CRP",
+  "NPY"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "spontaneous coronary artery dissection",
+   "any_field": 5389,
+   "strict": 2294
+  },
+  {
+   "disease_form": "SCAD",
+   "any_field": 6791,
+   "strict": 2305
+  },
+  {
+   "disease_form": "spontaneous coronary dissection",
+   "any_field": 554,
+   "strict": 216
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and no scorable real target did \u2014 here the band separates a gene from a string that names nothing.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 500.2,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL1A1",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 32,
+   "matched_name": "COL1A1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35234813",
+     "title": "Fibrillar Collagen Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL1A2",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 3,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 43,
+   "matched_name": "COL1A2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL1A2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A2",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL1A2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type I alpha 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39654947",
+     "title": "Genetics architecture of spontaneous coronary artery dissection in an Italian cohort.",
+     "year": "2024"
+    },
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35234813",
+     "title": "Fibrillar Collagen Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.009609076221802246,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL3A1",
+   "is_control": false,
+   "any_field": 120,
+   "strict": 15,
+   "symbol_only_strict": 15,
+   "symbol_only_any_field": 120,
+   "matched_name": "COL3A1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL3A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 15,
+     "any_field": 120,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "SCAD",
+     "strict": 14,
+     "any_field": 115,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL3A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 1,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type III alpha 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42677491",
+     "title": "Pathology of Genetic Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41845085",
+     "title": "Spontaneous coronary artery dissection and vascular Ehlers-Danlos syndrome: a systematic review and case series.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42250864",
+     "title": "Genomic and proteogenomic insights into Spontaneous Coronary Artery Dissection (SCAD): A systematic review of emerging multi-omic evidence.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.024198815282219018,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL4A1",
+   "is_control": false,
+   "any_field": 47,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 42,
+   "matched_name": "COL4A1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL4A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 47,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42250864",
+     "title": "Genomic and proteogenomic insights into Spontaneous Coronary Artery Dissection (SCAD): A systematic review of emerging multi-omic evidence.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR514331",
+     "title": "Genome-wide association meta-analysis of spontaneous coronary artery dissection reveals common variants and genes related to artery integrity and tissue-mediated coagulation",
+     "year": "2022"
+    },
+    {
+     "pmid": "35234813",
+     "title": "Fibrillar Collagen Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.39605485699936765,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL4A2",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 28,
+   "matched_name": "COL4A2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL4A2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A2",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL4A2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type IV alpha 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37754822",
+     "title": "Identification of Rare Genetic Variants in Familial Spontaneous Coronary Artery Dissection and Evidence for Shared Biological Pathways.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35425820",
+     "title": "Association of Circulating Cathepsin B Levels With Blood Pressure and Aortic Dilation.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.2855754917730539,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL5A1",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 51,
+   "matched_name": "COL5A1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35234813",
+     "title": "Fibrillar Collagen Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2022"
+    },
+    {
+     "pmid": "10471441",
+     "title": "Mutations in the COL5A1 coding sequence are not common in patients with spontaneous cervical artery dissections.",
+     "year": "1999"
+    }
+   ],
+   "open_targets_score": 0.0018478992734235094,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL5A2",
+   "is_control": false,
+   "any_field": 34,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 29,
+   "matched_name": "COL5A2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL5A2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A2",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL5A2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type V alpha 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35234813",
+     "title": "Fibrillar Collagen Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2022"
+    },
+    {
+     "pmid": "11940702",
+     "title": "Sequence analysis of the COL5A2 gene in patients with spontaneous cervical artery dissections.",
+     "year": "2002"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "COL11A1",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "COL11A1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "COL11A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "COL11A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "collagen type XI alpha 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "ELN",
+   "is_control": false,
+   "any_field": 138,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "elastin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "elastin",
+    "disease_form": "SCAD",
+    "strict": 2,
+    "any_field": 138,
+    "query": "(TITLE:\"elastin\" OR ABSTRACT:\"elastin\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "37945800",
+      "title": "Long-Term Course of Circulating Elastin, Collagen Type I, and Collagen Type III in Patients with Spontaneous Cervical Artery Dissection: a Prospective Multicenter Study.",
+      "year": "2025"
+     },
+     {
+      "pmid": "37591066",
+      "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ELN",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "ELN",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 123,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 138,
+     "failed_scopes": []
+    },
+    {
+     "name": "elastin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37945800",
+     "title": "Long-Term Course of Circulating Elastin, Collagen Type I, and Collagen Type III in Patients with Spontaneous Cervical Artery Dissection: a Prospective Multicenter Study.",
+     "year": "2025"
+    },
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.057848486754522956,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "FBN1",
+   "is_control": false,
+   "any_field": 99,
+   "strict": 9,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 114,
+   "matched_name": "FBN1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 8,
+     "any_field": 114,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "SCAD",
+     "strict": 9,
+     "any_field": 99,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 68,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43190466",
+     "title": "ADAMTSL4 deficiency disrupts vascular smooth muscle matricellular integrity and predisposes to spontaneous coronary artery dissection.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42250864",
+     "title": "Genomic and proteogenomic insights into Spontaneous Coronary Artery Dissection (SCAD): A systematic review of emerging multi-omic evidence.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42677491",
+     "title": "Pathology of Genetic Variants in Spontaneous Coronary Artery Dissection.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.40363661435129355,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "FBN2",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 21,
+   "matched_name": "FBN2",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBN2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBN2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibrillin 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (21 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "DCN",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "decorin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DCN",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "DCN",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "DCN",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "decorin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "BGN",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 12,
+   "matched_name": "BGN",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BGN",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "BGN",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "BGN",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "biglycan",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "VCAN",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "versican",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VCAN",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAN",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "VCAN",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "versican",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "TNXB",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "TNXB",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNXB",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNXB",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNXB",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "tenascin XB",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "AEBP1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "AEBP1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AEBP1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "AEBP1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "AEBP1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "AE binding protein 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "FBLN5",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "FBLN5",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "FBLN5",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBLN5",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "FBLN5",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "fibulin 5",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.03486616349095477,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "EFEMP2",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "EFEMP2",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EFEMP2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "EFEMP2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "EFEMP2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGF containing fibulin extracellular matrix protein 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGF containing fibulin extracellular matrix protein 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "EGF containing fibulin extracellular matrix protein 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.06887952146722458,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "LOX",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 60,
+   "matched_name": "LOX",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "lysyl oxidase",
+    "disease_form": "spontaneous coronary artery dissection",
+    "strict": 3,
+    "any_field": 25,
+    "query": "(TITLE:\"lysyl oxidase\" OR ABSTRACT:\"lysyl oxidase\") AND (TITLE:\"spontaneous coronary artery dissection\" OR ABSTRACT:\"spontaneous coronary artery dissection\")",
+    "strict_hits": [
+     {
+      "pmid": "43190466",
+      "title": "ADAMTSL4 deficiency disrupts vascular smooth muscle matricellular integrity and predisposes to spontaneous coronary artery dissection.",
+      "year": "2026"
+     },
+     {
+      "pmid": "34281165",
+      "title": "Novel <i>LOX</i> Variants in Five Families with Aortic/Arterial Aneurysm and Dissection with Variable Connective Tissue Findings.",
+      "year": "2021"
+     },
+     {
+      "pmid": "15831618",
+      "title": "Lysyl oxidase deficiency: a new cause of human arterial dissection.",
+      "year": "2005"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOX",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 73,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOX",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 24,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34281165",
+     "title": "Novel <i>LOX</i> Variants in Five Families with Aortic/Arterial Aneurysm and Dissection with Variable Connective Tissue Findings.",
+     "year": "2021"
+    },
+    {
+     "pmid": "33125268",
+     "title": "Spontaneous Coronary Artery Dissection: Insights on Rare Genetic Variation From Genome Sequencing.",
+     "year": "2020"
+    },
+    {
+     "pmid": "15831618",
+     "title": "Lysyl oxidase deficiency: a new cause of human arterial dissection.",
+     "year": "2005"
+    }
+   ],
+   "open_targets_score": 0.0464783625251481,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "LOXL1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "LOXL1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LOXL1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOXL1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "LOXL1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase like 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase like 1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "lysyl oxidase like 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "17690546",
+     "title": "Association between single nucleotide polymorphisms in the lysyl oxidase-like 1 gene and spontaneous cervical artery dissection.",
+     "year": "2007"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "PLOD1",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 15,
+   "matched_name": "PLOD1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PLOD1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLOD1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "PLOD1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (15 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "ADAMTS2",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "ADAMTS2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADAMTS2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAMTS2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAMTS2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM metallopeptidase with thrombospondin type 1 motif 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM metallopeptidase with thrombospondin type 1 motif 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADAM metallopeptidase with thrombospondin type 1 motif 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "SLC2A10",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 22,
+   "matched_name": "SLC2A10",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC2A10",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC2A10",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC2A10",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 2 member 10",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.0464783625251481,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "MYH11",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "MYH11",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MYH11",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYH11",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin heavy chain 11",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "ACTA2",
+   "is_control": false,
+   "any_field": 45,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 45,
+   "matched_name": "ACTA2",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACTA2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACTA2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "actin alpha 2 smooth muscle",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (45 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "LMOD1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "LMOD1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LMOD1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "LMOD1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "LMOD1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "leiomodin 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "leiomodin 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "leiomodin 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "MMP2",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 25,
+   "matched_name": "MMP2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33866193",
+     "title": "Differential miRNAs in acute spontaneous coronary artery dissection: Pathophysiological insights from a potential biomarker.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.0051741179655858255,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "MMP9",
+   "is_control": false,
+   "any_field": 71,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 50,
+   "matched_name": "MMP9",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MMP9",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 71,
+     "failed_scopes": []
+    },
+    {
+     "name": "MMP9",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "matrix metallopeptidase 9",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (71 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "extracellular matrix / arterial wall integrity",
+   "symbol": "TIMP1",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "TIMP1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TIMP1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TIMP metallopeptidase inhibitor 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "TGFB1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 15,
+   "matched_name": "TGFB1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "33866193",
+     "title": "Differential miRNAs in acute spontaneous coronary artery dissection: Pathophysiological insights from a potential biomarker.",
+     "year": "2021"
+    },
+    {
+     "pmid": "28811677",
+     "title": "The Relationship between <i>VEGFA</i> and <i>TGFB1</i> Polymorphisms and Target Lesion Revascularization after Elective Percutaneous Coronary Intervention.",
+     "year": "2017"
+    },
+    {
+     "pmid": "26930482",
+     "title": "The Relationships between Polymorphisms in Genes Encoding the Growth Factors TGF-\u03b21, PDGFB, EGF, bFGF and VEGF-A and the Restenosis Process in Patients with Stable Coronary Artery Disease Treated with Bare Metal Stent.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": 0.007740644734229588,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "TGFB2",
+   "is_control": false,
+   "any_field": 51,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 45,
+   "matched_name": "TGFB2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFB2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB2",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 51,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFB2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "33125268",
+     "title": "Spontaneous Coronary Artery Dissection: Insights on Rare Genetic Variation From Genome Sequencing.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.054346717631385405,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "TGFBR1",
+   "is_control": false,
+   "any_field": 68,
+   "strict": 4,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 69,
+   "matched_name": "TGFBR1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "SCAD",
+     "strict": 4,
+     "any_field": 68,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35092149",
+     "title": "Spontaneous coronary artery dissection is infrequent in individuals with heritable thoracic aortic disease despite partially shared genetic susceptibility.",
+     "year": "2022"
+    },
+    {
+     "pmid": "33866193",
+     "title": "Differential miRNAs in acute spontaneous coronary artery dissection: Pathophysiological insights from a potential biomarker.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.04123813083000201,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "TGFBR2",
+   "is_control": false,
+   "any_field": 59,
+   "strict": 4,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 58,
+   "matched_name": "TGFBR2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TGFBR2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 58,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "SCAD",
+     "strict": 4,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "TGFBR2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transforming growth factor beta receptor 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "35092149",
+     "title": "Spontaneous coronary artery dissection is infrequent in individuals with heritable thoracic aortic disease despite partially shared genetic susceptibility.",
+     "year": "2022"
+    },
+    {
+     "pmid": "36103205",
+     "title": "Burden of Rare Genetic Variants in Spontaneous Coronary Artery Dissection With High-risk Features.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": 0.04871062484744369,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "SMAD2",
+   "is_control": false,
+   "any_field": 60,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 60,
+   "matched_name": "SMAD2",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 60,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 75,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39355906",
+     "title": "&lt;i&gt;LRP1&lt;/i&gt; Repression by SNAIL Results in ECM Remodeling in Genetic Risk for Vascular Diseases.",
+     "year": "2024"
+    },
+    {
+     "pmid": "30448172",
+     "title": "Spontaneous Coronary Artery Dissection in a Man With a Novel Missense Mutation in SMAD2 Treated by Optical Coherence Tomography-Guided Percutaneous Coronary Intervention.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.003490476405355517,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TGF-beta signalling",
+   "symbol": "SMAD3",
+   "is_control": false,
+   "any_field": 104,
+   "strict": 9,
+   "symbol_only_strict": 7,
+   "symbol_only_any_field": 86,
+   "matched_name": "SMAD3",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SMAD3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 7,
+     "any_field": 86,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "SCAD",
+     "strict": 9,
+     "any_field": 104,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SMAD family member 3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42250864",
+     "title": "Genomic and proteogenomic insights into Spontaneous Coronary Artery Dissection (SCAD): A systematic review of emerging multi-omic evidence.",
+     "year": "2026"
+    },
+    {
+     "pmid": "40194966",
+     "title": "Spontaneous Coronary Artery Dissection and a Family History of Aortic Dissection: A\u00a0Genetic Association Study.",
+     "year": "2025"
+    },
+    {
+     "pmid": "39654947",
+     "title": "Genetics architecture of spontaneous coronary artery dissection in an Italian cohort.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.010051327543831583,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "NOS3",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 126,
+   "strict": 4,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 105,
+   "matched_name": "endothelin 1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 105,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 4,
+     "any_field": 126,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "SCAD",
+     "strict": 4,
+     "any_field": 110,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37389577",
+     "title": "Spontaneous coronary artery dissection in women with acute myocardial infarction: is there a new role for autoimmunity?",
+     "year": "2023"
+    },
+    {
+     "pmid": "33866193",
+     "title": "Differential miRNAs in acute spontaneous coronary artery dissection: Pathophysiological insights from a potential biomarker.",
+     "year": "2021"
+    },
+    {
+     "pmid": "30621952",
+     "title": "Association of the PHACTR1/EDN1 Genetic Locus With Spontaneous Coronary Artery Dissection.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": 0.0503126532716434,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "EDNRA",
+   "is_control": false,
+   "any_field": 247,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 247,
+   "matched_name": "EDNRA",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDNRA",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 247,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 181,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDNRA",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin receptor type A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (247 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 147,
+   "strict": 3,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 23,
+   "matched_name": "vascular endothelial growth factor A",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 112,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 147,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39507264",
+     "title": "Guanxinning for Residual Inflammation of Stable Coronary Artery Disease: A Pilot Randomized Controlled Trial.",
+     "year": "2024"
+    },
+    {
+     "pmid": "28811677",
+     "title": "The Relationship between <i>VEGFA</i> and <i>TGFB1</i> Polymorphisms and Target Lesion Revascularization after Elective Percutaneous Coronary Intervention.",
+     "year": "2017"
+    },
+    {
+     "pmid": "19293668",
+     "title": "Increased circulating placental growth factor during percutaneous coronary intervention is associated with applied radiocontrast agent.",
+     "year": "2009"
+    }
+   ],
+   "open_targets_score": 0.05558850594312599,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "KDR",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "KDR",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KDR",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "KDR",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "KDR",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "kinase insert domain receptor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "kinase insert domain receptor",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "kinase insert domain receptor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "23062532",
+     "title": "Role of circulating osteogenic progenitor cells in calcific aortic stenosis.",
+     "year": "2012"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "ACE",
+   "is_control": false,
+   "any_field": 586,
+   "strict": 10,
+   "symbol_only_strict": 8,
+   "symbol_only_any_field": 463,
+   "matched_name": "angiotensin converting enzyme",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "angiotensin converting enzyme",
+    "disease_form": "SCAD",
+    "strict": 10,
+    "any_field": 586,
+    "query": "(TITLE:\"angiotensin converting enzyme\" OR ABSTRACT:\"angiotensin converting enzyme\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "42270785",
+      "title": "Reduced circulating 20-hydroxyeicosatetraenoic acid and ACE2 in acute coronary syndrome with exploratory cell-based observations.",
+      "year": "2026"
+     },
+     {
+      "pmid": "41377623",
+      "title": "Nationwide Analysis of Spontaneous Coronary Artery Dissection-Related Acute Myocardial Infarction in Japanese Patients Aged \u226460 Years Using the Administrative JROAD-DPC Database.",
+      "year": "2025"
+     },
+     {
+      "pmid": "38028484",
+      "title": "Drugs for spontaneous coronary dissection: a few untrusted options.",
+      "year": "2023"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 8,
+     "any_field": 463,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "SCAD",
+     "strict": 10,
+     "any_field": 452,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 2,
+     "any_field": 73,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 8,
+     "any_field": 730,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "SCAD",
+     "strict": 10,
+     "any_field": 586,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 2,
+     "any_field": 97,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42270785",
+     "title": "Reduced circulating 20-hydroxyeicosatetraenoic acid and ACE2 in acute coronary syndrome with exploratory cell-based observations.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41377623",
+     "title": "Nationwide Analysis of Spontaneous Coronary Artery Dissection-Related Acute Myocardial Infarction in Japanese Patients Aged \u226460 Years Using the Administrative JROAD-DPC Database.",
+     "year": "2025"
+    },
+    {
+     "pmid": "38028484",
+     "title": "Drugs for spontaneous coronary dissection: a few untrusted options.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.009777158850121441,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "AGT",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "AGT",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "angiotensinogen",
+    "disease_form": "SCAD",
+    "strict": 1,
+    "any_field": 20,
+    "query": "(TITLE:\"angiotensinogen\" OR ABSTRACT:\"angiotensinogen\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "27162064",
+      "title": "Relationship of the rs1799752 polymorphism of the angiotensin-converting enzyme gene and the rs699 polymorphism of the angiotensinogen gene to the process of in-stent restenosis in a population of Polish patients with stable coronary artery disease.",
+      "year": "2016"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGT",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGT",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGT",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensinogen",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "27162064",
+     "title": "Relationship of the rs1799752 polymorphism of the angiotensin-converting enzyme gene and the rs699 polymorphism of the angiotensinogen gene to the process of in-stent restenosis in a population of Polish patients with stable coronary artery disease.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "AGTR1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 79,
+   "matched_name": "angiotensin II receptor type 1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGTR1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 79,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 64,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37389577",
+     "title": "Spontaneous coronary artery dissection in women with acute myocardial infarction: is there a new role for autoimmunity?",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": 0.0014783194187388072,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "ADRA1A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "adrenoceptor alpha 1A",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRA1A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA1A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRA1A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor alpha 1A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor alpha 1A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor alpha 1A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "MYLK",
+   "is_control": false,
+   "any_field": 36,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 40,
+   "matched_name": "MYLK",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MYLK",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYLK",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "MYLK",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "myosin light chain kinase",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37591066",
+     "title": "Genetic Overlap of Spontaneous Dissection of Either the Thoracic Aorta or the Coronary Arteries.",
+     "year": "2023"
+    },
+    {
+     "pmid": "33125268",
+     "title": "Spontaneous Coronary Artery Dissection: Insights on Rare Genetic Variation From Genome Sequencing.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": 0.004804538110901123,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "PRKG1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 25,
+   "matched_name": "PRKG1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PRKG1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "PRKG1",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "PRKG1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein kinase cGMP-dependent 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein kinase cGMP-dependent 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "protein kinase cGMP-dependent 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35092149",
+     "title": "Spontaneous coronary artery dissection is infrequent in individuals with heritable thoracic aortic disease despite partially shared genetic susceptibility.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "ABCC9",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "ABCC9",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ABCC9",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ABCC9",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "ABCC9",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP binding cassette subfamily C member 9",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP binding cassette subfamily C member 9",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP binding cassette subfamily C member 9",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "KCNJ8",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "KCNJ8",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KCNJ8",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNJ8",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNJ8",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly rectifying channel subfamily J member 8",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly rectifying channel subfamily J member 8",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium inwardly rectifying channel subfamily J member 8",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "RYR3",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "RYR3",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RYR3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "RYR3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "RYR3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ryanodine receptor 3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ryanodine receptor 3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ryanodine receptor 3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vascular smooth muscle / endothelial tone",
+   "symbol": "ATP2B1",
+   "is_control": false,
+   "any_field": 13,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 13,
+   "matched_name": "ATP2B1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP2B1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP2B1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 13,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP2B1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase plasma membrane Ca2+ transporting 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase plasma membrane Ca2+ transporting 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase plasma membrane Ca2+ transporting 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.18795895063650686,
+   "verdict": "discussed (13 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 30,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "ESR1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 30,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (30 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "ESR2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 463,
+   "strict": 6,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 288,
+   "matched_name": "AR",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "androgen receptor",
+    "disease_form": "SCAD",
+    "strict": 1,
+    "any_field": 62,
+    "query": "(TITLE:\"androgen receptor\" OR ABSTRACT:\"androgen receptor\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "12047400",
+      "title": "The regulation of HSL and LPL expression by DHT and flutamide in human subcutaneous adipose tissue.",
+      "year": "2002"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 2,
+     "any_field": 288,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "SCAD",
+     "strict": 6,
+     "any_field": 463,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 62,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "PPR950806",
+     "title": "Spontaneous Coronary Artery Dissection Involving the Left Main with Extension to Left Anterior Descending Artery and Left Circumflex Artery: Diagnostic and Management Challenges",
+     "year": "2024"
+    },
+    {
+     "pmid": "28150519",
+     "title": "Ticagrelor pharmacokinetics and pharmacodynamics in patients with NSTEMI after a 180-mg loading dose.",
+     "year": "2017"
+    },
+    {
+     "pmid": "26849123",
+     "title": "An Adaptive Ridge Procedure for L0 Regularization.",
+     "year": "2016"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "PGR",
+   "is_control": false,
+   "any_field": 50,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "progesterone receptor",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "progesterone receptor",
+    "disease_form": "SCAD",
+    "strict": 1,
+    "any_field": 50,
+    "query": "(TITLE:\"progesterone receptor\" OR ABSTRACT:\"progesterone receptor\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "36224558",
+      "title": "Development and validation of an extended Cox prognostic model for patients with ER/PR+ and HER2- breast cancer: a retrospective cohort study.",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGR",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGR",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGR",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 35,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36224558",
+     "title": "Development and validation of an extended Cox prognostic model for patients with ER/PR+ and HER2- breast cancer: a retrospective cohort study.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "PRL",
+   "is_control": false,
+   "any_field": 90,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 18,
+   "matched_name": "prolactin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PRL",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "PRL",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 59,
+     "failed_scopes": []
+    },
+    {
+     "name": "PRL",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "prolactin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "prolactin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 90,
+     "failed_scopes": []
+    },
+    {
+     "name": "prolactin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (90 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "CYP19A1",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 8,
+   "matched_name": "CYP19A1",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP19A1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 19 subfamily A member 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 19 subfamily A member 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 19 subfamily A member 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "HSD11B1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "HSD11B1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HSD11B1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "HSD11B1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxysteroid 11-beta dehydrogenase 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxysteroid 11-beta dehydrogenase 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hydroxysteroid 11-beta dehydrogenase 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "OXT",
+   "is_control": false,
+   "any_field": 57,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "oxytocin",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXT",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXT",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXT",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 57,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 44,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (57 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "OXTR",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "OXTR",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXTR",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXTR",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXTR",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin receptor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "ADIPOQ",
+   "is_control": false,
+   "any_field": 95,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "adiponectin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADIPOQ",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADIPOQ",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 95,
+     "failed_scopes": []
+    },
+    {
+     "name": "adiponectin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (95 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "LEP",
+   "is_control": false,
+   "any_field": 109,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 31,
+   "matched_name": "leptin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "LEP",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "LEP",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 38,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 109,
+     "failed_scopes": []
+    },
+    {
+     "name": "leptin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (109 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "hormonal / pregnancy / metabolic",
+   "symbol": "RBP4",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "RBP4",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RBP4",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "RBP4",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "RBP4",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "retinol binding protein 4",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 39,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 21,
+   "matched_name": "IL1B",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 28,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "35571188",
+     "title": "Genome-Wide Identification of Associations of Circulating Molecules With Spontaneous Coronary Artery Dissection and Aortic Aneurysm and Dissection.",
+     "year": "2022"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 209,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 188,
+   "matched_name": "interleukin 6",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "SCAD",
+    "strict": 2,
+    "any_field": 209,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "37138333",
+      "title": "Elevated postprandial triglyceride-rich lipoproteins in patients with diabetes and stable coronary artery disease correlated with early renal damage and systemic inflammation.",
+      "year": "2023"
+     },
+     {
+      "pmid": "37961756",
+      "title": "Oral intake of collagen hydrolysate from mackerel scad (<i>Decapterus macarellus</i>) attenuates skin photoaging by suppressing the UVB-induced expression of MMP-1 and IL-6.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 188,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 252,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 181,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 209,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "37138333",
+     "title": "Elevated postprandial triglyceride-rich lipoproteins in patients with diabetes and stable coronary artery disease correlated with early renal damage and systemic inflammation.",
+     "year": "2023"
+    },
+    {
+     "pmid": "37961756",
+     "title": "Oral intake of collagen hydrolysate from mackerel scad (<i>Decapterus macarellus</i>) attenuates skin photoaging by suppressing the UVB-induced expression of MMP-1 and IL-6.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": 0.0029566388374776143,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "IL10",
+   "is_control": false,
+   "any_field": 80,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "IL10",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL10",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL10",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 10",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (80 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "IL17A",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "IL17A",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL17A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL17A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 17A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 391,
+   "strict": 15,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 248,
+   "matched_name": "TNF",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "SCAD",
+    "strict": 6,
+    "any_field": 267,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "41838378",
+      "title": "Effect of Taoren Honghua Jian Granule on NLRP3 Inflammasome Expression in Patients with Stable Coronary Artery Disease: A Multi-Center, Double-blind, Randomized Controlled Trial.",
+      "year": "2026"
+     },
+     {
+      "pmid": "37373082",
+      "title": "Do Colonic Mucosal Tumor Necrosis Factor Alpha Levels Play a Role in Diverticular Disease? A Systematic Review and Meta-Analysis.",
+      "year": "2023"
+     },
+     {
+      "pmid": "39507264",
+      "title": "Guanxinning for Residual Inflammation of Stable Coronary Artery Disease: A Pilot Randomized Controlled Trial.",
+      "year": "2024"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 248,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "SCAD",
+     "strict": 15,
+     "any_field": 391,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 193,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "SCAD",
+     "strict": 6,
+     "any_field": 267,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42064046",
+     "title": "Case Report: Successful anti-TNF antibody therapy in steroid-dependent segmental colitis associated with diverticulosis and concomitant ulcerative colitis.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41838378",
+     "title": "Effect of Taoren Honghua Jian Granule on NLRP3 Inflammasome Expression in Patients with Stable Coronary Artery Disease: A Multi-Center, Double-blind, Randomized Controlled Trial.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39507264",
+     "title": "Guanxinning for Residual Inflammation of Stable Coronary Artery Disease: A Pilot Randomized Controlled Trial.",
+     "year": "2024"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 67,
+   "strict": 2,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 29,
+   "matched_name": "TLR4",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 67,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 36,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40043451",
+     "title": "Dietary oxidized lipids in redox biology: Oxidized olive oil disrupts lipid metabolism and induces intestinal and hepatic inflammation in C57BL/6J mice.",
+     "year": "2025"
+    },
+    {
+     "pmid": "33506919",
+     "title": "Uncovering the differentially expressed genes and pathways involved in the progression of stable coronary artery disease to acute myocardial infarction using bioinformatics analysis.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": 0.04934630219750139,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 84,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 54,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 1,
+     "any_field": 54,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 84,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41838378",
+     "title": "Effect of Taoren Honghua Jian Granule on NLRP3 Inflammasome Expression in Patients with Stable Coronary Artery Disease: A Multi-Center, Double-blind, Randomized Controlled Trial.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41614676",
+     "title": "Premature coronary artery disease in women: sex-specific risk factors, pathogenetic mechanisms and clinical implications.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 57,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 32,
+   "matched_name": "CCL2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 57,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (57 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "CXCL8",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 8",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 8",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 8",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": 0.005913277674955229,
+   "verdict": "discussed (20 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "PTGS2",
+   "is_control": false,
+   "any_field": 29,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 14,
+   "matched_name": "PTGS2",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PTGS2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 29,
+     "failed_scopes": []
+    },
+    {
+     "name": "PTGS2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "prostaglandin-endoperoxide synthase 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (29 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "MPO",
+   "is_control": false,
+   "any_field": 89,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 63,
+   "matched_name": "myeloperoxidase",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "myeloperoxidase",
+    "disease_form": "SCAD",
+    "strict": 3,
+    "any_field": 89,
+    "query": "(TITLE:\"myeloperoxidase\" OR ABSTRACT:\"myeloperoxidase\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "32031967",
+      "title": "Development, optimization and validation of an absolute specific assay for active myeloperoxidase (MPO) and its application in a clinical context: role of MPO specific activity in coronary artery disease.",
+      "year": "2020"
+     },
+     {
+      "pmid": "29618370",
+      "title": "Myeloperoxidase level and inflammatory markers and lipid and lipoprotein parameters in stable coronary artery disease.",
+      "year": "2018"
+     },
+     {
+      "pmid": "28293424",
+      "title": "Application of penalized linear regression methods to the selection of environmental enteropathy biomarkers.",
+      "year": "2017"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MPO",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 63,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "MPO",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 78,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 89,
+     "failed_scopes": []
+    },
+    {
+     "name": "myeloperoxidase",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "32031967",
+     "title": "Development, optimization and validation of an absolute specific assay for active myeloperoxidase (MPO) and its application in a clinical context: role of MPO specific activity in coronary artery disease.",
+     "year": "2020"
+    },
+    {
+     "pmid": "29618370",
+     "title": "Myeloperoxidase level and inflammatory markers and lipid and lipoprotein parameters in stable coronary artery disease.",
+     "year": "2018"
+    },
+    {
+     "pmid": "28293424",
+     "title": "Application of penalized linear regression methods to the selection of environmental enteropathy biomarkers.",
+     "year": "2017"
+    }
+   ],
+   "open_targets_score": 0.04980458121731041,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "inflammation / immunity",
+   "symbol": "CRP",
+   "is_control": false,
+   "any_field": 556,
+   "strict": 25,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 453,
+   "matched_name": "C-reactive protein",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "C-reactive protein",
+    "disease_form": "SCAD",
+    "strict": 25,
+    "any_field": 556,
+    "query": "(TITLE:\"C-reactive protein\" OR ABSTRACT:\"C-reactive protein\") AND (TITLE:\"SCAD\" OR ABSTRACT:\"SCAD\")",
+    "strict_hits": [
+     {
+      "pmid": "40821280",
+      "title": "Spontaneous Celiac Artery Dissection With Severe Pain Disproportionate to Lack of Prominent Tenderness and Limited Diagnostic Value of D-dimer and C-reactive Protein: A Case Report and Literature Review.",
+      "year": "2025"
+     },
+     {
+      "pmid": "PPR1115210",
+      "title": "Analysis of the Prognostic Value of C-Reactive Protein to Hemoglobin Ratio in Patients with Stable Coronary Artery Disease after Percutaneous Coronary Intervention: A Secondary Analysis of a Retrospective Cohort Study",
+      "year": "2025"
+     },
+     {
+      "pmid": "41838378",
+      "title": "Effect of Taoren Honghua Jian Granule on NLRP3 Inflammasome Expression in Patients with Stable Coronary Artery Disease: A Multi-Center, Double-blind, Randomized Controlled Trial.",
+      "year": "2026"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CRP",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 453,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRP",
+     "disease_form": "SCAD",
+     "strict": 21,
+     "any_field": 433,
+     "failed_scopes": []
+    },
+    {
+     "name": "CRP",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 3,
+     "any_field": 655,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "SCAD",
+     "strict": 25,
+     "any_field": 556,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-reactive protein",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 60,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40821280",
+     "title": "Spontaneous Celiac Artery Dissection With Severe Pain Disproportionate to Lack of Prominent Tenderness and Limited Diagnostic Value of D-dimer and C-reactive Protein: A Case Report and Literature Review.",
+     "year": "2025"
+    },
+    {
+     "pmid": "PPR1115210",
+     "title": "Analysis of the Prognostic Value of C-Reactive Protein to Hemoglobin Ratio in Patients with Stable Coronary Artery Disease after Percutaneous Coronary Intervention: A Secondary Analysis of a Retrospective Cohort Study",
+     "year": "2025"
+    },
+    {
+     "pmid": "41838378",
+     "title": "Effect of Taoren Honghua Jian Granule on NLRP3 Inflammasome Expression in Patients with Stable Coronary Artery Disease: A Multi-Center, Double-blind, Randomized Controlled Trial.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": 0.008295014516256641,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "CALCA",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide alpha",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide alpha",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide alpha",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "CALCB",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "CALCB",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCB",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "TAC1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "TACR1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "TACR1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TACR1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "SST",
+   "is_control": false,
+   "any_field": 56,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "somatostatin",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SST",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 45,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 32,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 56,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (56 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "SSTR2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SSTR2",
+   "matched_disease_form": "spontaneous coronary artery dissection",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SSTR2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SSTR2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SSTR2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin receptor 2",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "NPY",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "SCAD",
+     "strict": 1,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42387537",
+     "title": "Improved prognostic survival models for pediatric medulloblastoma using high dimensional gene expression data.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 41,
+   "strict": 3,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 23,
+   "matched_name": "brain derived neurotrophic factor",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "SCAD",
+     "strict": 2,
+     "any_field": 52,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "SCAD",
+     "strict": 3,
+     "any_field": 41,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39025271",
+     "title": "The predictive value of mBDNF for major adverse cardiovascular events in stable coronary artery disease patients with depressive symptoms: A single-center, 5-year follow-up study.",
+     "year": "2024"
+    },
+    {
+     "pmid": "33584362",
+     "title": "Serum Levels of FGF21, \u03b2-Klotho, and BDNF in Stable Coronary Artery Disease Patients With Depressive Symptoms: A Cross-Sectional Single-Center Study.",
+     "year": "2020"
+    },
+    {
+     "pmid": "31691688",
+     "title": "The memory improving effects of round scad (Decapterus maruadsi) hydrolysates on sleep deprivation-induced memory deficits in rats via antioxidant and neurotrophic pathways.",
+     "year": "2019"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "nerve growth factor",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (25 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neurovascular / autonomic / migraine",
+   "symbol": "SCN9A",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "SCN9A",
+   "matched_disease_form": "SCAD",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN9A",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN9A",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "spontaneous coronary artery dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "SCAD",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 9",
+     "disease_form": "spontaneous coronary dissection",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (8 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  }
+ ]
+}

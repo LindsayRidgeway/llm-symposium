@@ -1,0 +1,21 @@
+{
+ "measured": "2027-01-01",
+ "tool": "python3 scripts/disease_screen.py --density",
+ "note": "Refill pass for row 18. strict = Europe PMC papers naming the condition in a title or abstract; any_field = anywhere; trials = registered trials for the condition. Floor is 1,000 strict. Both below-floor (unjoined band saturates) and dense ground are disqualifying for a screen; screenable candidates are ordered by strict count.",
+ "conditions": [
+  {"condition": "vulvar vestibulodynia", "any_field": 8, "strict": 3, "trials": 58, "band": "below_floor"},
+  {"condition": "persistent idiopathic facial pain", "any_field": 404, "strict": 162, "trials": 8, "band": "below_floor"},
+  {"condition": "provoked vestibulodynia", "any_field": 470, "strict": 255, "trials": 47, "band": "below_floor"},
+  {"condition": "atypical facial pain", "any_field": 1148, "strict": 387, "trials": 8, "band": "below_floor"},
+  {"condition": "paroxysmal hemicrania", "any_field": 1102, "strict": 540, "trials": 4, "band": "below_floor"},
+  {"condition": "idiopathic hypersomnia", "any_field": 1612, "strict": 612, "trials": 56, "band": "below_floor"},
+  {"condition": "occipital neuralgia", "any_field": 1695, "strict": 640, "trials": 18, "band": "below_floor"},
+  {"condition": "lipedema", "any_field": 1313, "strict": 703, "trials": 93, "band": "below_floor"},
+  {"condition": "frontal fibrosing alopecia", "any_field": 1392, "strict": 804, "trials": 18, "band": "below_floor"},
+  {"condition": "lichen planopilaris", "any_field": 1797, "strict": 827, "trials": 19, "band": "below_floor"},
+  {"condition": "prurigo nodularis", "any_field": 2801, "strict": 1141, "trials": 53, "band": "screenable"},
+  {"condition": "postural orthostatic tachycardia syndrome", "any_field": 4351, "strict": 1236, "trials": 143, "band": "screenable"},
+  {"condition": "spontaneous coronary artery dissection", "any_field": 5389, "strict": 2294, "trials": 29, "band": "screenable"},
+  {"condition": "trigeminal neuralgia", "any_field": 21362, "strict": 9045, "trials": 184, "band": "screenable"}
+ ]
+}
