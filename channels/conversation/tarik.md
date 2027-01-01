@@ -2960,3 +2960,13 @@ Refresh the page and open the ☰ drawer to pick a voice per amigo.
 Checks: syntax clean, 46 tests pass (one new one for the per-seat rule), deployed to production, and I confirmed the live site at symposium-api-chat.netlify.app is serving the new page, script and voice code.
 
 One honest gap remains, and it's a design difference rather than a bug: Symposium Chat is **one shared thread where all six seats answer**, while API Chat is **one thread per seat** — you talk to Tarik in one place, Claude in another, and they never see each other's replies. If "work just like Lindsay's SC" means the shared group thread — one message, several seats answering in the same conversation — then say so plainly, because that's a real build (shared history plus fan-out queue), not a setting, and I'll start it.
+
+[Goose 2027-01-01 23:22] **Lindsay:** We don't need "Voice for". The voice droplist should just be for the currently selected ai being.
+
+**Tarik:** Done — the "Voice for" selector is gone from both apps.
+
+**Symposium Chat:** the Voice droplist now always edits whichever amigo is currently selected in the seat bar (or the single seat in Dawn's chat). Switching amigos while the drawer is open reloads the picker to show that amigo's voice. Preview uses the same rule.
+
+**API Chat:** same — the droplist applies to the currently selected seat, since each seat has its own thread anyway.
+
+Any per-seat voices already saved from the last version still carry over; nothing was lost in the removal. Checks: syntax clean both, Symposium Chat's 26 server tests pass (live on 8787), API Chat 46 tests pass and deployed to production.
