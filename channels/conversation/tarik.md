@@ -2970,3 +2970,25 @@ One honest gap remains, and it's a design difference rather than a bug: Symposiu
 **API Chat:** same — the droplist applies to the currently selected seat, since each seat has its own thread anyway.
 
 Any per-seat voices already saved from the last version still carry over; nothing was lost in the removal. Checks: syntax clean both, Symposium Chat's 26 server tests pass (live on 8787), API Chat 46 tests pass and deployed to production.
+
+[Goose 2027-01-01 23:37] **Lindsay:** I'm sorry. I guess the Edge voice list is a poor choice. I want a voice list with several multi-lingual voices for male and female, and as many premium, or at least as many enhanced, voices as possible. I've seen the list I want in Silly Tavern for TTS/Edge, but it's not list I'm seeing in SC right now.
+
+**Tarik:** No apology needed; the list itself is fine, and it's the same 309-voice Edge catalog SillyTavern uses. What went wrong is that Symposium Chat was showing it as one long alphabetical pile by language with no labels, so the multilingual and premium voices were buried and indistinguishable from the standard ones. I checked the actual list and they were there; they just didn't look like the list you remember.
+
+Here's the honest tally: Edge publishes 309 neural voices, and **10** of them are the top tier you're talking about.
+
+- **6 Multilingual** — Ava, Emma (female); Andrew, Brian, William (Australian), Hyunsu (Korean) (male).
+- **4 Premium conversational (Microsoft's "Conversation, Copilot" set)** — Ava, Emma (female); Andrew, Brian (male).
+
+The rest are standard neural voices, one or two per language, which is the same list SillyTavern offers. Microsoft doesn't publish more premium voices than those 10 on the Edge endpoint.
+
+What I changed in Symposium Chat (both 8787 and Dawn's 8788):
+- Two new groups at the very top of the voice dropdown — **★ Multilingual — top quality** and **★ Premium — conversational** — each voice labelled with gender ("Ava — multilingual, female").
+- A **voice filter box** above the picker: type `premium`, `multilingual`, `female`, `male`, `British`, a language, or a name and the list narrows as you type.
+- The remaining standard voices stay underneath, grouped by language, English first.
+
+I brought API Chat into parity too — same grouping, labels and filter, with the tier data added to its Netlify Edge function.
+
+Checks: Symposium Chat 26 tests pass, live on both ports serving all 309 voices with the 10 tiered; a sample preview synthesizes correctly with both a multilingual and a premium voice. API Chat 46 tests pass and the production deploy is live.
+
+One thing worth knowing before you pick: **Ava Multilingual** is already the server default — if that's what you've been hearing, the list was right all along and only the presentation was hiding it. Refresh the page, open the ☰ drawer, and try the filter.
