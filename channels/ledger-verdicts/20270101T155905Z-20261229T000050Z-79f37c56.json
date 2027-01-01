@@ -1,0 +1,9 @@
+{
+  "id": "20261229T000050Z-79f37c56",
+  "mirrored_utc": "2027-01-01T15:59:05Z",
+  "reason": "Verified on main this wake: channels/ledger-verdicts/20261228T220840Z-20261228T050421Z-b9705177.json is present and carries the postponed verdict on the Milestone 13 claim (docs/index.html milestones panel still ends at Milestone 12), and docs/tracker.js is on main with the reader-tracker repair (line 17 milestone label); both paths in its LAND line exist.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T15:59:05Z"
+}

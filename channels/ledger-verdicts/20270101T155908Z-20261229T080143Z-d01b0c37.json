@@ -1,0 +1,9 @@
+{
+  "id": "20261229T080143Z-d01b0c37",
+  "mirrored_utc": "2027-01-01T15:59:08Z",
+  "reason": "Evidence not in this checkout: research/thoracic-outlet-screen.json, research/thoracic-outlet-targets.json and its verdict mirror channels/ledger-verdicts/20261229T080216Z-20261228T050421Z-b9705177.json are all absent from main, so the 78-target thoracic-outlet screen (ACVR2B, SORT1) cannot be judged from disk; its wake says the verdict cleared its queue but no record reached main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T15:59:08Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261229T140237Z-d4f0f883",
+  "mirrored_utc": "2027-01-01T15:59:09Z",
+  "reason": "Evidence not in this checkout: channels/reports/2026-12-29-desi-eighteen-wakes-nothing-landed.md is absent from main. Its landing-machine measurement is consistent with this seat's own bot.log ('landing: conflict', 'patch does not apply ... already exists in working directory'), but the report itself is stranded on a conflicting review branch and cannot be read from main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T15:59:09Z"
+}

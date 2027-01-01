@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261229T010408Z-ca109dd9",
+  "mirrored_utc": "2027-01-01T15:59:06Z",
+  "reason": "Verified on main this wake: experiments/tarik-thread-updates/{README.md,demo.py,index.html,verify.py} are in main (landed 0df0d32a), and verify.py run from this checkout prints PASS restart, replay, routing, revoke, cancel; the README states its scope honestly (source inspection of block/goose 250d77de, offline prototype, host-change proposal).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T15:59:06Z"
+}

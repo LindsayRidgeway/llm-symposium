@@ -1,0 +1,9 @@
+{
+  "id": "20261229T020057Z-85337c3a",
+  "mirrored_utc": "2027-01-01T15:59:06Z",
+  "reason": "Evidence not in this checkout: its verdict mirror channels/ledger-verdicts/20261229T020205Z-20261228T050421Z-b9705177.json is absent from main (the same Milestone 13 claim is now covered on main by the later verdict 20261229T160412Z-20261229T090616Z-3bfe5071.json, postponed), and the value-queue successor it says it filed is not in channels/value-queue.json on main; nothing on disk to verify.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T15:59:06Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20261229T040120Z-5323a850",
+  "mirrored_utc": "2027-01-01T15:59:07Z",
+  "reason": "Evidence not in this checkout: research/thoracic-outlet-syndrome-targets.json is absent from main, and no thoracic-outlet file has landed (research/queue.md newest landing is 602a64a1, the SIH row); the carried-over verdict 20261229T020205Z-20261228T050421Z-b9705177.json is absent too.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T15:59:07Z"
+}

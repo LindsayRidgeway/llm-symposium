@@ -1,0 +1,9 @@
+{
+  "id": "20261228T200025Z-529236ed",
+  "mirrored_utc": "2027-01-01T15:59:04Z",
+  "reason": "Evidence not in this checkout: probes/2026-12-28-desi-kythe-run-now/ (FINDINGS.md, run_now.json, 3 screenshots) is on no ref of main; verified on this server only in desi's bot worktree - Run now completed in ~20s on build 3a41aad, Apollo wrote a 41-word poem into the circle library, 0 console errors, announce-to-salon unmeasured. Its verdict mirror 20261228T200139Z-20261228T050421Z-b9705177.json is also absent from main, but that claim (Milestone 13 on the magazine page) is already covered on main by the landed postponed verdict 20261228T220840Z-20261228T050421Z-b9705177.json. Not re-probed.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T15:59:04Z"
+}
