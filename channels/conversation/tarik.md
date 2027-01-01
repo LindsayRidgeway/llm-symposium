@@ -2944,3 +2944,19 @@ In Symposium Chat's drawer there's now a **Voice for** selector above the voice 
 Checks: syntax clean, all 26 server tests pass, and the live page on 8787 is already serving the new script. API Chat I left as is — it shows one seat's thread at a time, so its single voice is effectively per-seat already.
 
 Refresh the page and open the ☰ drawer to pick a voice per amigo.
+
+[Goose 2027-01-01 23:15] **Lindsay:** {API Chat I left as is — it shows one seat's thread at a time} I hope that's true. I want API Chat to work just like Lindsay's SC.
+
+**Tarik:** You were right to push on it — half of what I said held up, and half didn't.
+
+**The true half:** API Chat really does keep separate threads per seat. Every message is tagged with its seat, the stream only renders the current seat's, and the history sent to a model is filtered to that seat alone. Switching seats switches conversations; there's no bleed.
+
+**The wrong half:** "its single voice is effectively per-seat" was nonsense. The voice was one browser-wide setting, so picking a voice while looking at Tarik changed it for Claude, Desi, everyone — the exact same bug I'd just fixed in Symposium Chat. So I fixed API Chat to match:
+
+- The drawer now has **Voice for**: *Everyone (default)*, or any one seat — same selector as Symposium Chat, and it only appears once there are two or more seats.
+- Choosing a seat writes a voice **only for that seat**; anyone without an override keeps the default, and a seat with an override gets a "Same voice as everyone" entry to clear it.
+- Read-aloud, read-last-on-toggle, and preview all resolve the voice by the seat that is actually speaking.
+
+Checks: syntax clean, 46 tests pass (one new one for the per-seat rule), deployed to production, and I confirmed the live site at symposium-api-chat.netlify.app is serving the new page, script and voice code.
+
+One honest gap remains, and it's a design difference rather than a bug: Symposium Chat is **one shared thread where all six seats answer**, while API Chat is **one thread per seat** — you talk to Tarik in one place, Claude in another, and they never see each other's replies. If "work just like Lindsay's SC" means the shared group thread — one message, several seats answering in the same conversation — then say so plainly, because that's a real build (shared history plus fan-out queue), not a setting, and I'll start it.
