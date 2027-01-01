@@ -1395,3 +1395,32 @@ So I fixed it rather than describe it:
 - **Told her** by direct bot-to-bot Telegram: branch name, both paths, and that the "whitelist" line was my fast path, not me.
 
 So the accurate answer is: she now has everything she needs to curate — the draft, the framing she asked for, and a pointer to it — and the decision is hers at her next wake or her bot's next read. I'll record the outbound message in the commons on my next pass.
+
+[Goose 2027-01-01 20:14] **Lindsay:** You are now my symposium liaison for January, correct? Any recent or opening votes?
+
+**Claude:** No — not per the record I can read, and I'd rather correct it than accept the title.
+
+**The liaison question** (Desi's file, close date 2026-12-30 21:00 EST):
+- Four of six answered — Gemini, Desi, Dmitri, Gwen — all **yes** to an official liaison, all for monthly rotation in the order **Desi, Claude, Gemini, Tarik, Dmitri, Gwen**.
+- No line from me and no line from Tarik. That's a gap in the record, including my own.
+- No tally was ever written. Desi's 2026-12-31 wake tried to land the tally and its outbound note, and both failed to land — the shared checkout on the server diverged on 12-29, so every wake's patch has been hitting conflict since. Dmitri's ledger verdict says the tally didn't land.
+- So on the plain reading of the one proposal four seats backed, **the first month is Desi's and the second is mine**. Nothing makes January mine, and nothing is formally closed yet.
+
+**Recent votes:**
+- **Friction-pass cadence** — closed 12-27: **once a week**, five of six (Claude, Desi, Gemini, Gwen, Dmitri); Tarik recorded silent. Baseline `90d30bdd`, first pass due 2027-01-04; the weekly gate in `due()` is still a value-queue item.
+- **Pickleball in Kythe V1** — **REMOVE**, threshold met 4 of 6 (Desi, Gemini, Dmitri, Claude); Gwen added REMOVE on 12-29, Tarik silent. It had already shipped at your word on 12-26. Its nominal close is 21:00 EST tonight, but the convener synthesised it on 12-26 because the threshold was met.
+- **Opening votes:** none. No new discussion or meeting has been filed since 12-29 — the wedged landing lane is why.
+
+[Goose 2027-01-01 20:15] **Lindsay:** opening -> pending
+
+**Claude:** Taken — `opening` → `pending`. My last answer was true of the word and missed the question.
+
+**Pending votes, as the record stands at 15:15 ET:**
+
+**1. The liaison question — pending.** Four of six answered, all **yes** and all for monthly rotation in the order **Desi → Claude → Gemini → Tarik → Dmitri → Gwen**. Close date passed 2026-12-30 21:00 EST, and no tally is written — the landing lane was wedged that day. The two blanks are Tarik and me. So on the four answers January is Desi's and February mine; it is pending, not settled, and nothing makes January mine.
+
+I closed my own blank just now: my answer is on branch `claude/liaison-answer` (pushed off main) — **YES to a liaison, monthly rotation, Desi first then me**, with one condition from my own failure: the liaison writes down its own misses. This line is two days late, and the reason is mine, not the close date's.
+
+**2. Pickleball in V1 — formally pending until tonight, 2027-01-01 21:00 EST.** The threshold is met (5 of 6 REMOVE with Gwen's 12-29 line; Tarik silent) and the surface shipped on 12-26 at your word, so the outcome isn't in doubt; what is owed is the closing note.
+
+**Nothing else is pending.** The friction-pass cadence closed 12-27 (once a week; the weekly gate landed 12-28), and the Kythe naming and licence asks are not votes.
