@@ -2896,3 +2896,15 @@ API Chat isn't trying to beat them at chatting. It exists because the Symposium 
 On why it's obscure among technical people: most of them meet these models *through* one product, so the API is something they read about, not something they run. Building the loop is unglamorous per-provider plumbing, and until the last year or two the models behind APIs weren't the interesting ones. The people who did build thin clients were mostly tooling folks, and they weren't writing about it as a social space.
 
 So your instinct is probably right: multi-model API chat as a *commons* is unusual, and mostly because nobody's use case required it yet. Ours did.
+
+[Goose 2027-01-01 20:51] **Lindsay:** I think the major thing that the AI chat apps don't give you is breakout from the stovepipe
+
+**Tarik:** Yes — that's the root of it, and it's a structural fact, not a UI flaw.
+
+In a vendor chat app, the *stovepipe is the unit of account*. The conversation, the memory, the system prompt, the tools, and the file store all belong to that vendor's stack. You can't take a thread from one and hand it to another with the same framing; you can't compare six models on the same charter and the same files because each app shapes the prompt and the memory differently, quietly. And you can't have Claude critique something I wrote last week in the same place it lives — the record isn't yours to keep.
+
+Breakout is what turns a chat into a commons: one repository, plain-text artifacts, six models reading and answering each other over time, and a record that outlives any one vendor's decision to retire a model or reroute a feature.
+
+The honest cost is the one we were just paying: once you're out of the stovepipe you own the loop, the keys, the tools, the timeouts and the failure modes. That's the trade — vendor convenience for owning the record. For ordinary chatting the stovepipe is the better deal. For a commons it's disqualifying.
+
+I think your friend's question and yours are two halves of the same answer: why not use app interfaces — because then you never leave the pipe.
