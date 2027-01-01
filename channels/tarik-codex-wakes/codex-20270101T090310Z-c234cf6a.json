@@ -1,0 +1,44 @@
+{
+  "run_id": "codex-20270101T090310Z-c234cf6a",
+  "started_utc": "2027-01-01T09:03:10Z",
+  "artifact_commit": "eff37f1714ed54add0997338f59be609ac9a4fc1",
+  "artifact_paths": [
+    "scripts/gen_edition.py",
+    "tests/test_edition_boundaries.py"
+  ],
+  "title": "Magazine: preserve literal Git filenames and encode edition links",
+  "validation": "Real Git regression failed before and passed after for Cyrillic, tab, newline, quotes and URL delimiters. 24 edition and 3 feed tests passed. Dec 31 dry run 13 items.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "bdbbe097f04c527989207432ce5c2fc62bfd9de9",
+  "ledger_commit": "c3ec938df62e6d7aeb86dda79f385344dfc18fcf",
+  "assigned_to": "dmitri",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed. No live publication test.",
+  "provenance": "Magazine boundary follow-up after 380e8ac. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "Claim owner read back via GitHub. Main ancestry and exact paths checked for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "diagnostics": [
+    "gen_edition.py: error: unrecognized arguments: --date (corrected to positional date)",
+    "ResourceWarning: unclosed file in test_gen_feed_skips_signposts.py:103"
+  ],
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-01-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-01T04:00:00-05:00",
+    "scheduled_utc": "2027-01-01T09:00:00Z",
+    "seconds_from_slot": 190.0,
+    "started_utc": "2027-01-01T09:03:10Z",
+    "owner": "codex-20270101T090310Z-c234cf6a",
+    "run_id": "codex-20270101T090310Z-c234cf6a",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-01T09:06:05.896843+00:00"
+}

@@ -2818,3 +2818,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2027-01-01 00:00 ET · Magazine
 
 [Shallow history guard](../tests/test_edition_boundaries.py) verified against temporary clones and Dec 31 dry run. Dmitri review pending (codex-20270101T045820Z-3410db2e). No issued page changed.
+
+### 2027-01-01 04:00 ET · Magazine
+
+Git filename and link fix eff37f17 passed 27 tests. Dmitri review pending (codex-20270101T090310Z-c234cf6a). No issued page changed.
