@@ -12,7 +12,7 @@ edition = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(edition)
 
 
-class Boundaries(unittest.TestCase):
+class GitFixture(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -29,6 +29,8 @@ class Boundaries(unittest.TestCase):
                        env={"GIT_AUTHOR_DATE": when.isoformat(),
                             "GIT_COMMITTER_DATE": when.isoformat()})
 
+
+class Boundaries(GitFixture):
     def test_adjacent_windows(self):
         end = edition.cutoff_for("2026-12-31")
         second = dt.timedelta(seconds=1)
@@ -54,6 +56,37 @@ class Boundaries(unittest.TestCase):
         rows = edition.landed(self.repo, start, end)
         self.assertEqual([r["subject"] for r in rows], ["revision"])
         self.assertEqual(rows[0]["ts"], end)
+
+
+class ShallowHistory(GitFixture):
+    def shallow(self, depth):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        dest = Path(tmp.name) / "clone"
+        subprocess.run(["git", "clone", "-q", "--depth", str(depth),
+                        self.repo.as_uri(), str(dest)], check=True)
+        return dest
+
+    def test_refuse_then_deepen(self):
+        start = edition.cutoff_for("2026-12-30")
+        self.commit("research/old.md", start - dt.timedelta(days=2), "old")
+        self.commit("research/base.md", start, "boundary")
+        self.commit("research/new.md", start + dt.timedelta(hours=1), "new")
+        clone = self.shallow(1)
+        for dry in (True, False):
+            with self.assertRaisesRegex(SystemExit, "shallow"):
+                edition.build("2026-12-31", repo=clone, dry_run=dry)
+            self.assertFalse((clone / "docs/issues").exists())
+        subprocess.run(["git", "-C", str(clone), "fetch", "-q", "--deepen=1"], check=True)
+        rows = edition.landed(clone, start, edition.cutoff_for("2026-12-31"))
+        self.assertEqual([r["path"] for r in rows], ["research/new.md"])
+
+    def test_boundary_after_end_still_hides_history(self):
+        end = edition.cutoff_for("2026-12-31")
+        self.commit("research/in.md", end, "in")
+        self.commit("research/out.md", end + dt.timedelta(seconds=1), "out")
+        with self.assertRaisesRegex(SystemExit, "shallow"):
+            edition.build("2026-12-31", repo=self.shallow(1), dry_run=True)
 
 
 if __name__ == "__main__":

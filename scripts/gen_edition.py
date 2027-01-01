@@ -137,6 +137,22 @@ def window_for(date_str: str, out_dir: pathlib.Path) -> tuple[_dt.datetime, _dt.
 
 def landed(repo: pathlib.Path, start: _dt.datetime, end: _dt.datetime) -> list[dict]:
     """Every path added or modified by a commit in (start, end], one entry per path, last commit wins."""
+    # A shallow root looks like a commit adding the entire tree. A cutoff
+    # before that root can instead yield a deceptively empty edition.
+    git = ["git", "-C", str(repo)]
+    shallow = subprocess.check_output(
+        git + ["rev-parse", "--git-path", "shallow"], text=True).rstrip("\n")
+    boundary = repo / shallow
+    if boundary.is_file():
+        truncated = set(boundary.read_text(encoding="ascii").splitlines())
+        roots = subprocess.check_output(
+            git + ["rev-list", "--timestamp", "--max-parents=0", "HEAD"], text=True)
+        for line in roots.splitlines():
+            timestamp, sha = line.split()
+            if sha in truncated and int(timestamp) > start.timestamp():
+                raise SystemExit(
+                    "gen_edition: shallow history does not cover the edition window. "
+                    "Deepen the checkout and retry.")
     cmd = [
         "git", "-C", str(repo), "log", "--reverse",
         f"--since={start.isoformat()}", f"--until={end.isoformat()}",
