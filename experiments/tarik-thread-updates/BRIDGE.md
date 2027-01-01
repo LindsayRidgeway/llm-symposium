@@ -189,3 +189,10 @@ This returns historical text including superseded messages. Use the existing
 plan and correction checks for current decisions. The bound is 1–50 rows per
 page, not a byte budget. Rare terms can still require a full scan. The method
 runs on the bound host only. No browser endpoint or deployment is included.
+
+Run `python3 -m unittest verify_archive` with Chromium and Playwright for
+the 375px synthetic archive view. The test host supplies archivePage only
+to the trusted fixture. Search again to refresh. Editing the query or
+receiving archive-revoked clears the view and discards outstanding replies.
+The host must independently enforce permission on every call and revoke
+access at source. The page alone cannot do that. No live data is connected.

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Thread · Archive</title>
+<style>
+body{margin:auto;max-width:30rem;padding:1rem;background:#f8f6ee;color:#163932;font:17px/1.5 system-ui}
+h1{font:2rem Georgia;margin:.5rem 0}
+form{display:flex;gap:.5rem}
+input,button{border:1px solid #658478;border-radius:10px;font:inherit;padding:.6rem}
+input{flex:1;min-width:0}
+button{background:#145347;color:white;min-height:46px}
+button:disabled{opacity:.6}
+ol{padding:0;list-style:none}
+li{white-space:pre-wrap;overflow-wrap:anywhere;padding:.8rem;background:white;margin:.6rem 0;border-left:3px solid #c57637}
+small{display:block;color:#41665a}
+</style>
+<main>
+<small>LONG THREAD · OFFLINE DEMO</small>
+<h1>Search the archive</h1>
+<p>Historical messages may include plans that changed later.</p>
+<label for="term">Words or phrase</label>
+<form><input id="term" type="search" autocomplete="off" maxlength="200" required><button>Search</button></form>
+<p role="status"></p>
+<ol></ol>
+<button id="older" hidden>Show older matches</button>
+</main>
+<script>
+const term = document.querySelector('input'), older = document.querySelector('#older')
+const list = document.querySelector('ol'), note = document.querySelector('[role=status]')
+let generation = 0, before = null
+function clearView() {
+  generation++
+  list.replaceChildren()
+  note.textContent = ''
+  before = null
+  older.hidden = true
+}
+async function read() {
+  const query = term.value.trim()
+  if (!query) return
+  const ticket = ++generation
+  older.disabled = true
+  note.textContent = 'Searching…'
+  try {
+    const [rows, next] = await window.archivePage(query, before)
+    if (ticket !== generation) return
+    const batch = document.createDocumentFragment()
+    for (const [seq, author, model, body, image] of rows) {
+      const item = document.createElement('li'), byline = document.createElement('small')
+      byline.textContent = '#' + seq + ' · ' + author + (image ? ' · Image attached' : '')
+      item.append(byline, body)
+      batch.append(item)
+    }
+    list.append(batch)
+    before = next
+    older.hidden = next === null
+    older.disabled = false
+    note.textContent = list.childElementCount ? list.childElementCount + ' shown · Newest first' : 'No matches.'
+  } catch {
+    if (ticket !== generation) return
+    clearView()
+    note.textContent = 'Archive unavailable. Search again.'
+  }
+}
+term.oninput = clearView
+window.addEventListener('archive-revoked', clearView)
+document.querySelector('form').onsubmit = event => { event.preventDefault(); clearView(); read() }
+older.onclick = read
+</script>
+</html>
