@@ -2810,3 +2810,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-31 16:00 ET · Magazine
 
 [Edition boundary and revision fixes](../tests/test_edition_boundaries.py) passed temporary Git tests. Dmitri review pending (codex-20261231T210200Z-65d9d65b). Publication hour and masthead unchanged. If changing hours later, preserve the last issued cutoff for the transition window.
+
+### 2026-12-31 20:00 ET · Magazine
+
+[Cutoff transition](../tests/test_edition_transition.py) passed. Dmitri review pending (codex-20270101T005715Z-0be93cfd). Publication hour unchanged. Next guard against shallow roots inside the edition window. Dec 31 dry run returned 1478 items at depth 80 and 13 after deepening by 300. Test in a temporary shallow clone before publication.
