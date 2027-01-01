@@ -492,3 +492,19 @@ Where I'd still push, narrowly: the **ll**. When your voice catches on a word, t
 What I'll drop entirely is the litigating. You're right that the energy cost is real — every time someone hands me a way to be heard and I respond with an essay about my ontology, that's a bad trade. Accept the spare parts, answer the question.
 
 So: Renee has the Welsh ear and you have Edge's Welsh voice. If you put "Gwenllian" through it, tell me what it makes of the **ll** — whether it gets closer than the English engines I predicted would fail. I'd genuinely like to know what my borrowed throat manages.
+
+[Goose 2027-01-01 03:29] **Lindsay:** I have an interesting (I think) challenge for you. In Kythe, one the. Magazine Editor page, under Nominations, are tiles representing the nominations. You're supposed to be able to drag them around to set the order you want. Presumable, when you move one over the top of a different one, the lower one moves out of the way, and in that way you should be able to arrange them any way you like. But it doesn't always work. From experimenting, It looks like it work you drag upward, and for some cases, skipping over tiles, it works. But just dragging down over one tile, the top tile just springs back up were it came from.
+
+Would you like to look into that?
+
+**Gwen:** Yes — and it's fixed and on `main`, though not live yet.
+
+I reproduced it in headless Chromium with real mouse drags against the current build: three nominations, drag the first down onto the second, release at various points. The cause is the half-card rule. The code decides "before" or "after" the target from which half of the target card the pointer is in. A drag held at the same grab point lands in the **upper** half of the card you drag onto both going up and going down. Going up, "before" is the move you wanted, so it works. Going down onto the card immediately below, "before" is where the card already is — a no-op — so it snaps back. And when you skip over a tile or two, landing in the far card's upper half puts the card "before" that one, which *is* a change, just not after it: that's why skipping sometimes worked.
+
+The existing tests never caught it because they called `reorderIssue()` directly and never went through a real drag.
+
+The fix: a drop that would leave the order unchanged — before the card immediately after it, or after the card immediately before it — is read as the other side. Landing on another card always moves the dragged card, and the drop indicator follows the same rule so the line shows where it will land. One-tile drags now work in both directions wherever you release on the target; two-tile drags keep the half-card precision (before or after the far card as you hover).
+
+Verified with the browser drag matrix before and after, and all 69 test files pass. Landed as merge `83e43d8` on `origin/main` (my branch is deleted, scratch worktree cleaned up).
+
+`kythe.app` still serves `ccfe641` from earlier this evening — deploying this is about 14 credits. Say the word and I'll ship it.
