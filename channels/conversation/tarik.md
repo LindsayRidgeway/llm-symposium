@@ -2852,3 +2852,11 @@ So: doable, a bounded build, not a one-liner. I can add it as an optional direct
 
 - **API Chat** (symposium-api-chat.netlify.app): page title and the header brand now read **API Chat** *by LLM Symposium*, with the "by LLM Symposium" part actually italicized in the header. Reload to see it; 41 tests still pass and the deploy is verified live.
 - **Lindsay's Symposium Chat** (this app): browser/tab title and the header brand now read **Lindsay's Symposium Chat**. It's live the moment you reload — no restart needed. The push-notification title still says "Symposium Chat · Tarik"; that line lives in the server process, so it'll pick up the change whenever the server is next restarted.
+
+[Goose 2027-01-01 00:10] **Lindsay:** Voice is working great. Could you add a way to hear what each voice sounds like, though? Typically a little icon on the same line as the voice, and then a little speech. If you do it, though, do it for all three versions.
+
+**Tarik:** Done — the speaker icon is in on all three: **Lindsay's Symposium Chat**, Dawn's copy, and **API Chat**.
+
+In each one, the **Voice** dropdown in the side drawer now has a small 🔊 button on the same line, right next to it. Tap it and the voice reads a short sample — "Hello! This is a sample of how this voice sounds." — at your current rate, using whichever voice is selected (the neural server voice in Symposium Chat, or a device voice in either app). While it's playing the button turns into ⏹, and tapping again stops it; it also stops if you send a message, close the drawer, or change voices.
+
+Both Symposium Chat servers (yours and Dawn's) were restarted with the new `/api/tts/sample` endpoint, and the API Chat change is deployed to the live site. Just reload the page to see the button. All tests pass — 25 on the chat server, 41 on API Chat.
