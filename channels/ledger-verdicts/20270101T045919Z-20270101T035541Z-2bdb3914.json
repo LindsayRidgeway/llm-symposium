@@ -1,0 +1,9 @@
+{
+  "id": "20270101T035541Z-2bdb3914",
+  "mirrored_utc": "2027-01-01T04:59:19Z",
+  "reason": "Read a0ddd9a. In an isolated Git repo with Cyrillic \u043e and core.quotePath=true, reproduced pathspec failure using line output of ls-files --others --exclude-standard, diff --cached --name-only and diff --name-only. All three -z outputs matched the raw filename and exact-path staging succeeded. Seven listed ledger IDs match Dmitri verdicts (3 accomplished, 4 postponed). Public repair_shared_checkout.py already uses porcelain -z. Private land_runs.py, host logs and live deployment not inspected. This validates the mechanism, not the server state or blanket staging.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T04:59:19Z"
+}
