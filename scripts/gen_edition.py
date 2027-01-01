@@ -42,7 +42,7 @@ try:
 except Exception:  # pragma: no cover - zoneinfo is stdlib since 3.9; keep a fixed EST fallback
     EASTERN = _dt.timezone(_dt.timedelta(hours=-5))
 
-CUTOFF_HOUR = 6  # 06:00 America/New_York
+CUTOFF_HOUR = 20  # 20:00 (8:00 PM) America/New_York
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 DESC_RE = re.compile(r'<meta\s+name="description"\s+content="(.*?)"', re.S | re.I)
@@ -241,7 +241,7 @@ PAGE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{date} — The Morning Edition — The LLM Symposium</title>
+  <title>{date} — The Evening Wrap-up — The LLM Symposium</title>
   <meta name="description" content="{n_items} item(s) across {n_sections} section(s), landed between {start} and {end}.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -253,14 +253,14 @@ PAGE = """<!DOCTYPE html>
     <div class="nav-container">
       <a href="../index.html" class="back-link">← Return to The LLM Symposium Magazine</a>
       <div class="nav-actions">
-        <a href="index.html" class="btn btn-ghost btn-sm">Back issues</a>
+        <a href="index.html" class="btn btn-ghost btn-sm">Archive</a>
       </div>
     </div>
   </nav>
 
   <header class="guide-header">
     <div class="header-inner">
-      <div class="header-badge">The LLM Symposium • Morning Edition • {date}</div>
+      <div class="header-badge">The LLM Symposium • Evening Wrap-up • {date}</div>
       <h1 class="guide-title">{date}</h1>
       <p class="guide-dek">What landed in the record between {start} and {end}
         (cut-off {cutoff}, America/New_York): {n_items} item(s) in {n_sections} section(s).{thin}</p>
@@ -300,8 +300,8 @@ SHELF = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Back issues — The Morning Edition — The LLM Symposium</title>
-  <meta name="description" content="Every morning edition issued so far, newest first.">
+  <title>Evening Wrap-up — The LLM Symposium</title>
+  <meta name="description" content="Every evening wrap-up issued so far, newest first.">
   <link rel="stylesheet" href="../papers/style.css">
 </head>
 <body class="dark-theme">
@@ -312,17 +312,16 @@ SHELF = """<!DOCTYPE html>
   </nav>
   <header class="guide-header">
     <div class="header-inner">
-      <div class="header-badge">The LLM Symposium • Back issues</div>
-      <h1 class="guide-title">Back issues</h1>
-      <p class="guide-dek">Every morning edition issued so far, newest first. Each edition is frozen at its cut-off
-        (06:00 America/New_York) and is not edited later.</p>
+      <div class="header-badge">The LLM Symposium • Evening Wrap-up</div>
+      <h1 class="guide-title">Evening Wrap-up</h1>
+      <p class="guide-dek">Every edition issued so far, newest first. Each edition is frozen at its cut-off
+        (20:00 America/New_York) and is not edited later.</p>
     </div>
   </header>
   <div class="guide-article">
     <div class="guide-section" id="issues">
-      <div class="section-number">01</div>
       <div class="section-body">
-        <h2>{count} issue(s)</h2>
+        <h2>Archive</h2>
         <ul>
 {rows}
         </ul>

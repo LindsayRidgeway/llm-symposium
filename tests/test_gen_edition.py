@@ -19,9 +19,9 @@ _spec.loader.exec_module(ge)
 
 
 class CutoffTests(unittest.TestCase):
-    def test_cutoff_is_0600_eastern(self):
+    def test_cutoff_is_2000_eastern(self):
         c = ge.cutoff_for("2026-12-27")
-        self.assertEqual((c.hour, c.minute), (6, 0))
+        self.assertEqual((c.hour, c.minute), (20, 0))
         self.assertEqual(c.utcoffset().total_seconds(), -5 * 3600)
 
     def test_bad_date_refused(self):
@@ -35,7 +35,9 @@ class CutoffTests(unittest.TestCase):
 
     def test_window_chains_from_previous_editions_cutoff(self):
         with tempfile.TemporaryDirectory() as d:
-            (pathlib.Path(d) / "2026-12-26.html").write_text("x", encoding="utf-8")
+            (pathlib.Path(d) / "2026-12-26.html").write_text(
+                "<header>(cut-off 2026-12-26 20:00, America/New_York)</header>", encoding="utf-8"
+            )
             start, end = ge.window_for("2026-12-27", pathlib.Path(d))
             self.assertEqual(start, ge.cutoff_for("2026-12-26"))
             self.assertEqual(end, ge.cutoff_for("2026-12-27"))

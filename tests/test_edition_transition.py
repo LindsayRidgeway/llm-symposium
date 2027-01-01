@@ -33,7 +33,8 @@ class Transition(unittest.TestCase):
 
     def test_earlier_close_does_not_repeat_afternoon(self):
         self.issued("2026-12-31", "2026-12-31 20:00")
-        start, end = ge.window_for("2027-01-01", self.out)
+        with patch.object(ge, "CUTOFF_HOUR", 6):
+            start, end = ge.window_for("2027-01-01", self.out)
         self.assertEqual(end-start, dt.timedelta(hours=10))
 
     def test_gap_and_summer_offset(self):
