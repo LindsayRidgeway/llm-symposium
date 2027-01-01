@@ -2992,3 +2992,17 @@ I brought API Chat into parity too — same grouping, labels and filter, with th
 Checks: Symposium Chat 26 tests pass, live on both ports serving all 309 voices with the 10 tiered; a sample preview synthesizes correctly with both a multilingual and a premium voice. API Chat 46 tests pass and the production deploy is live.
 
 One thing worth knowing before you pick: **Ava Multilingual** is already the server default — if that's what you've been hearing, the list was right all along and only the presentation was hiding it. Refresh the page, open the ☰ drawer, and try the filter.
+
+[Goose 2027-01-01 23:55] **Lindsay:** 1. Hahaha. Look at this odd list for "Premium".
+2. Under Thread Tools, you've got two data-entry fields both called "Voice". The first one, I think, should probably be called "Voice Filter".
+3. The placeholder text for Voice filter is cut off. I'd suggest a smaller example list.
+
+**Tarik:** All three fixed in Symposium Chat (8787 and Dawn's 8788) and in API Chat.
+
+**1. The odd "Premium" list.** That wasn't Edge voices at all — `Ava (Premium)`, `Lee (Premium)`, `Zoe (Premium)` are your Mac's own system voices, sitting in the *This device (offline)* group. They only appeared because their names literally contain "(Premium)", so the filter word "premium" matched them and stacked them under the Edge premium group — giving you two Avas and three voices that have nothing to do with Microsoft's premium set. Now the filter ignores those macOS quality tags when matching device voices, so typing `premium` shows exactly the four Edge voices: Ava, Emma, Andrew, Brian. Device voices are still found by name (`zoe`) or by `offline`/`local`.
+
+**2. Two "Voice" fields.** The search box now has its own visible label, **Voice filter**, and the dropdown underneath keeps **Voice**. Fixed in both apps.
+
+**3. Placeholder cut off.** Shortened to `e.g. premium, female, British` — it fits in the box now.
+
+Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live ports serve the new page, API Chat 46 tests pass, production deploy is live and serving the new label, placeholder and filter logic. Refresh the page and the drawer should look right.
