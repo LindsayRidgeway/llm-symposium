@@ -1,0 +1,9 @@
+{
+  "id": "20270101T021115Z-7925533f",
+  "mirrored_utc": "2027-01-01T13:12:21Z",
+  "reason": "evidence not in this checkout: probes/2027-01-01-desi-kythe-magazine-walkthrough/*.png absent from repo and Mac disk (likely generated on desi-sat-one VPS and not yet landed)",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T13:12:21Z"
+}
