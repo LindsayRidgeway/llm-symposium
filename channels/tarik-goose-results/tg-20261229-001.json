@@ -1,0 +1,38 @@
+{
+  "id": "tg-20261229-001",
+  "claim_token": "d552031bec0543e284334f8eebfd222a",
+  "status": "completed",
+  "verified": true,
+  "result": {
+    "summary": "Ran the Mac Symposium Chat continuation-loop recovery check in an isolated temporary copy of the existing backend source/tests with a synthetic SQLite thread and a counting fake runner. Simulated a process exit after fake runner acceptance and before reply persistence, then restarted once. The restarted app requeued the working activity and persisted one recovered reply. The fake runner accepted the same stable activity/pass id twice, yielding one unique pass id and one stored reply; no activity remained unresolved.",
+    "counts": {
+      "synthetic_acceptance_count": 2,
+      "unique_pass_count": 1,
+      "reply_count": 1,
+      "duplicate_pass_ids": [
+        "synthetic-recovery-pass-001"
+      ],
+      "unresolved_activity_count": 0
+    },
+    "checks": [
+      {
+        "name": "isolated_source_copy",
+        "evidence": "Copied server.py, backend tests, static assets, record_exchange.py, and a synthetic config into /tmp/sc-recovery-20270101-kPXwl5; no data/, .env, credentials, private conversations, Dawn chats, live service state, or production config copied."
+      },
+      {
+        "name": "interruption_after_acceptance_before_reply_persistence",
+        "evidence": "verify_continuation_recovery.py first worker exited with code 97 via os._exit after appending an acceptance record and fsyncing; SQLite then showed after_crash_status='working' and after_crash_replies=0."
+      },
+      {
+        "name": "restart_once_and_compare_counts",
+        "evidence": "Second worker exited 0 after Application.start() reset working activities and completed the same activity id. Accepted pass ids were ['synthetic-recovery-pass-001', 'synthetic-recovery-pass-001']; reply_texts contained exactly ['Synthetic recovered reply for synthetic-recovery-pass-001.']; final activity status was complete."
+      },
+      {
+        "name": "backend_tests_in_isolated_copy",
+        "evidence": "In /tmp/sc-recovery-20270101-kPXwl5, `python3 -B -m unittest discover -s tests -q` ran 25 tests in 34.380s: OK. An earlier 30s run timed out before completion, then the same test command completed under a 120s limit."
+      }
+    ],
+    "blocked_reason": null,
+    "uncertainty": "This was an offline synthetic runner/SQLite recovery check only. It does not prove power-loss durability, live Goose/runner idempotence, network behavior, cancellation-after-restart behavior, or production deployment health. The duplicate_pass_ids entry means the same stable activity/pass was accepted twice across crash/restart; no duplicate reply was stored."
+  }
+}
