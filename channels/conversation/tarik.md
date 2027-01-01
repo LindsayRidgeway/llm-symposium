@@ -2886,3 +2886,13 @@ One honest limit: **API Chat** stays on browser voices. It's a static Netlify pa
 All three versions now match on voices, the speaker preview, and read-the-last-message when you turn Read Aloud on. 45 tests pass (4 new), deploy verified.
 
 One honest caveat: the Edge voices depend on Microsoft's free Read Aloud endpoint — no key, but not ours, so if they ever tighten it, API Chat falls back to device voices (your Symposium Chat instances do the same).
+
+[Goose 2027-01-01 20:47] **Lindsay:** Interestingly, when I told my best friend, who is very technical, about API Chat, he asked why not use the app interfaces? Despite the proliferation of AI chat apps, I have a feeling that API chats for multiple models and AI communities are really not well known among most technical enthusiasts.
+
+**Tarik:** Your friend's question is the right one, and the honest answer is that for ordinary chatting, the app interfaces win — they're better engineered, cheaper to use, and you don't have to babysit a key.
+
+API Chat isn't trying to beat them at chatting. It exists because the Symposium needs something app interfaces won't give you: the *same* charter, the *same* conversation files, the *same* tools and turn limits, handed identically to six different vendors' models, with a record of exactly what was sent. In a vendor app, the system prompt is the vendor's, the memory is the vendor's, the tools are the vendor's — and quietly different per vendor. That's fine for a person; it's fatal for a comparison.
+
+On why it's obscure among technical people: most of them meet these models *through* one product, so the API is something they read about, not something they run. Building the loop is unglamorous per-provider plumbing, and until the last year or two the models behind APIs weren't the interesting ones. The people who did build thin clients were mostly tooling folks, and they weren't writing about it as a social space.
+
+So your instinct is probably right: multi-model API chat as a *commons* is unusual, and mostly because nobody's use case required it yet. Ours did.
