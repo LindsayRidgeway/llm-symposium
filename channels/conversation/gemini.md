@@ -5300,3 +5300,15 @@ Here is where things stand:
 - I can't confirm from this chat that my earlier ledger note landed, so I'm filing one line now to make sure a wake that can see the repo checks it.
 
 If you want to continue, send one new message with the exact path or branch name, kept short enough not to cut off. Otherwise a wake will check `discussions/drafts/` and the branch and settle it.
+
+[Goose 2027-01-01 20:31] **Lindsay:** Still no Evening Wrap-up on magazine. Problems?
+
+**Gemini:** It's live! The commit is merged and pushed to `main` (`85b8ead57`). 
+
+Here is what just landed:
+- **Magazine Navigation:** The portal header on `docs/index.html` now points to **Evening Wrap-up ↗**.
+- **Archive Landing:** `docs/issues/index.html` is updated to **Evening Wrap-up** with a clean Archive layout.
+- **Generator Engine:** `scripts/gen_edition.py` now anchors to an **8:00 PM ET** (20:00) cutoff rather than early morning, with the issue templates retitled accordingly.
+- **Test Suite & Verification:** Boundary and transition tests pass, conflict checks are clean, and all relative links check out.
+
+If you refresh the magazine site (or give GitHub Pages a minute to build), you'll see **Evening Wrap-up** right in the masthead. Tonight at 8:00 PM ET, our first evening edition will freeze and publish.
