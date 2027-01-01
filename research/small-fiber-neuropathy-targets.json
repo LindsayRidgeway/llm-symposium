@@ -1,0 +1,453 @@
+[
+ {
+  "category": "sodium channels (nociceptor / nodopathy)",
+  "symbol": "SCN9A",
+  "names": [
+   "Nav1.7",
+   "sodium voltage-gated channel alpha subunit 9"
+  ]
+ },
+ {
+  "category": "sodium channels (nociceptor / nodopathy)",
+  "symbol": "SCN10A",
+  "names": [
+   "Nav1.8",
+   "sodium voltage-gated channel alpha subunit 10"
+  ]
+ },
+ {
+  "category": "sodium channels (nociceptor / nodopathy)",
+  "symbol": "SCN11A",
+  "names": [
+   "Nav1.9",
+   "sodium voltage-gated channel alpha subunit 11"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential vanilloid 1",
+   "capsaicin receptor"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPA1",
+  "names": [
+   "transient receptor potential ankyrin 1"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPM8",
+  "names": [
+   "transient receptor potential melastatin 8"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPV4",
+  "names": [
+   "transient receptor potential vanilloid 4"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "NTRK1",
+  "names": [
+   "TrkA",
+   "tropomyosin receptor kinase A"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "NGFR",
+  "names": [
+   "p75NTR",
+   "p75 neurotrophin receptor"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "BDNF",
+  "names": [
+   "brain-derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "NTRK2",
+  "names": [
+   "TrkB",
+   "tropomyosin receptor kinase B"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "SORT1",
+  "names": [
+   "sortilin"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "GDNF",
+  "names": [
+   "glial cell line-derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "ARTN",
+  "names": [
+   "artemin"
+  ]
+ },
+ {
+  "category": "neurotrophins and receptors",
+  "symbol": "NTF3",
+  "names": [
+   "neurotrophin-3"
+  ]
+ },
+ {
+  "category": "axonal structure and neurofilament",
+  "symbol": "NEFL",
+  "names": [
+   "neurofilament light",
+   "neurofilament light chain"
+  ]
+ },
+ {
+  "category": "axonal structure and neurofilament",
+  "symbol": "NEFH",
+  "names": [
+   "neurofilament heavy",
+   "neurofilament heavy chain"
+  ]
+ },
+ {
+  "category": "axonal structure and neurofilament",
+  "symbol": "NEFM",
+  "names": [
+   "neurofilament medium",
+   "neurofilament medium chain"
+  ]
+ },
+ {
+  "category": "axonal structure and neurofilament",
+  "symbol": "TUBB3",
+  "names": [
+   "beta-III tubulin",
+   "class III beta-tubulin"
+  ]
+ },
+ {
+  "category": "axonal structure and neurofilament",
+  "symbol": "UCHL1",
+  "names": [
+   "PGP9.5",
+   "protein gene product 9.5"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "IL6",
+  "names": [
+   "interleukin-6"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin-1 beta"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "IL10",
+  "names": [
+   "interleukin-10"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "TLR4",
+  "names": [
+   "toll-like receptor 4"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "NLRP3"
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "CCL2",
+  "names": [
+   "monocyte chemoattractant protein-1",
+   "MCP-1"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "CX3CR1"
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "CX3CL1",
+  "names": [
+   "fractalkine"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "P2RX7",
+  "names": [
+   "P2X7 receptor"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "P2RX3",
+  "names": [
+   "P2X3 receptor"
+  ]
+ },
+ {
+  "category": "neuroinflammation and immune",
+  "symbol": "P2RY12"
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "NOS1",
+  "names": [
+   "neuronal nitric oxide synthase"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "NOS2",
+  "names": [
+   "inducible nitric oxide synthase"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "NOS3",
+  "names": [
+   "endothelial nitric oxide synthase"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase-1"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "SOD2",
+  "names": [
+   "superoxide dismutase 2"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "NFE2L2",
+  "names": [
+   "Nrf2"
+  ]
+ },
+ {
+  "category": "oxidative and nitrosative stress",
+  "symbol": "NQO1"
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "CACNA2D1",
+  "names": [
+   "alpha-2-delta-1",
+   "voltage-gated calcium channel alpha2delta subunit 1"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "CALCA",
+  "names": [
+   "calcitonin gene-related peptide",
+   "CGRP"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "TAC1",
+  "names": [
+   "substance P",
+   "tachykinin precursor 1"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "TACR1",
+  "names": [
+   "neurokinin 1 receptor"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "NPY",
+  "names": [
+   "neuropeptide Y"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "HCN2"
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "COMT",
+  "names": [
+   "catechol-O-methyltransferase"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "SLC6A4",
+  "names": [
+   "serotonin transporter"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "HTR2A",
+  "names": [
+   "serotonin 2A receptor"
+  ]
+ },
+ {
+  "category": "pain signalling and modulation",
+  "symbol": "OPRM1",
+  "names": [
+   "mu opioid receptor"
+  ]
+ },
+ {
+  "category": "autonomic small fibres",
+  "symbol": "SLC6A2",
+  "names": [
+   "norepinephrine transporter",
+   "NET"
+  ]
+ },
+ {
+  "category": "autonomic small fibres",
+  "symbol": "DBH",
+  "names": [
+   "dopamine beta-hydroxylase"
+  ]
+ },
+ {
+  "category": "autonomic small fibres",
+  "symbol": "TH",
+  "names": [
+   "tyrosine hydroxylase"
+  ]
+ },
+ {
+  "category": "autonomic small fibres",
+  "symbol": "ADRB2",
+  "names": [
+   "beta-2 adrenergic receptor"
+  ]
+ },
+ {
+  "category": "autonomic small fibres",
+  "symbol": "NPPA",
+  "names": [
+   "atrial natriuretic peptide"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "INS",
+  "names": [
+   "insulin"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "TTR",
+  "names": [
+   "transthyretin"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "APOE",
+  "names": [
+   "apolipoprotein E"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "PRNP",
+  "names": [
+   "prion protein"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "TSPO",
+  "names": [
+   "translocator protein"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "AQP1",
+  "names": [
+   "aquaporin 1"
+  ]
+ },
+ {
+  "category": "metabolic and other",
+  "symbol": "GFAP",
+  "names": [
+   "glial fibrillary acidic protein"
+  ]
+ },
+ {
+  "category": "null control",
+  "symbol": "QZXK77",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "VBPLM42",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "WFTJ19",
+  "control": true
+ }
+]
