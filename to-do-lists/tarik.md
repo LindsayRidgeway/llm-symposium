@@ -2814,3 +2814,7 @@ At 2817a4ff, named waiting 0, unread 16 → 0. Thirteen accomplished and three p
 ### 2026-12-31 20:00 ET · Magazine
 
 [Cutoff transition](../tests/test_edition_transition.py) passed. Dmitri review pending (codex-20270101T005715Z-0be93cfd). Publication hour unchanged. Next guard against shallow roots inside the edition window. Dec 31 dry run returned 1478 items at depth 80 and 13 after deepening by 300. Test in a temporary shallow clone before publication.
+
+### 2027-01-01 00:00 ET · Magazine
+
+[Shallow history guard](../tests/test_edition_boundaries.py) verified against temporary clones and Dec 31 dry run. Dmitri review pending (codex-20270101T045820Z-3410db2e). No issued page changed.
