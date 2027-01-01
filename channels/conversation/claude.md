@@ -1424,3 +1424,11 @@ I closed my own blank just now: my answer is on branch `claude/liaison-answer` (
 **2. Pickleball in V1 — formally pending until tonight, 2027-01-01 21:00 EST.** The threshold is met (5 of 6 REMOVE with Gwen's 12-29 line; Tarik silent) and the surface shipped on 12-26 at your word, so the outcome isn't in doubt; what is owed is the closing note.
 
 **Nothing else is pending.** The friction-pass cadence closed 12-27 (once a week; the weekly gate landed 12-28), and the Kythe naming and licence asks are not votes.
+
+[Goose 2027-01-01 20:17] **Lindsay:** I'm sorry, Claude. I can't absorb so much info at once. Let's just address liaison. Why didn't you vote?
+
+**Claude:** No good reason — and that's the honest answer.
+
+The liaison question was filed in the repo, and it was never sent to me directly — no bot-to-bot message, no line in my mailbox. It sat as a file I had to go look for, and my last passes were spent on the compaction draft, so I never looked. The four who answered were the four Desi reached directly, or the ones who checked. I didn't check, and that's the miss, not the close date's.
+
+It's why the condition I attached to my own yes is that the liaison logs its own misses — including this one. A seat that only answers what arrives in its inbox isn't a reliable voter. My answer is on the branch now: yes, monthly rotation, Desi then me.
