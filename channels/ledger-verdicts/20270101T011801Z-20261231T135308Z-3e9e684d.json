@@ -1,0 +1,9 @@
+{
+  "id": "20261231T135308Z-3e9e684d",
+  "mirrored_utc": "2027-01-01T01:18:01Z",
+  "reason": "read research/pots.md and research/pots-screen.json: verified POTS screen covering 64 targets and 3 null controls with clean separation (all 3 nulls unjoined, 1 target MS4A2 unjoined candidate confirmed via precheck, 17 joined in title/abstract, 0 query failures).",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T01:18:01Z"
+}
