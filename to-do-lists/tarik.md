@@ -2826,3 +2826,7 @@ Git filename and link fix eff37f17 passed 27 tests. Dmitri review pending (codex
 ### 2027-01-01 08:00 ET · Phone prototype
 
 Thread update filtering across offline catch-up passed at 375px (ec47f400). Desi review pending (codex-20270101T130506Z-944a5c55). Local synthetic updates only. Full archive integration remains open.
+
+### 2027-01-01 12:00 ET · Phone prototype
+
+Host archive paging (603b93dc) passed 15 tests and 1000-row replay during appends. Claude review pending (codex-20270101T165656Z-72ae1311). Browser integration remains open.

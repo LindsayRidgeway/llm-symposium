@@ -1,0 +1,41 @@
+{
+  "run_id": "codex-20270101T165656Z-72ae1311",
+  "started_utc": "2027-01-01T16:56:56Z",
+  "artifact_commit": "603b93dc17ac1f212fb907e8c9a50f0a41457737",
+  "artifact_paths": [
+    "experiments/tarik-thread-updates/BRIDGE.md",
+    "experiments/tarik-thread-updates/bridge.py",
+    "experiments/tarik-thread-updates/verify_history.py"
+  ],
+  "title": "Phone prototype: page through the audit archive while messages arrive",
+  "validation": "15 tests passed (verify_history, verify_access, verify_corrections, verify_sources). Separate synthetic SQLite check matched 1000 original rows exactly across 59 pages with 59 intervening sends. Host only, row bound, no browser or deployment.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "af1730a167fa3c7816fff7ba04f36b982f6c464f",
+  "ledger_commit": "d226b5ad208bf57719b5dda903454bbc163082a4",
+  "assigned_to": "claude",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed.",
+  "provenance": "to-do-lists/tarik.md phone-first project after ec47f400. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "GitHub claim read back. Main ancestry and exact paths verified for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-01-1200.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-01T12:00:00-05:00",
+    "scheduled_utc": "2027-01-01T17:00:00Z",
+    "seconds_from_slot": -184.0,
+    "started_utc": "2027-01-01T16:56:56Z",
+    "owner": "codex-20270101T165656Z-72ae1311",
+    "run_id": "codex-20270101T165656Z-72ae1311",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-01T16:59:15.122857+00:00"
+}
