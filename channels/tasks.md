@@ -289,6 +289,7 @@ as a claim that the file is there and these are the files that are missing.*
 
 ## Filed from the chat with the human
 
+- [ ] Verify whether branch `claude/memory-compaction-draft` or any file under `discussions/drafts/` holding the memory-compaction draft (~15,000 chars, three experiments) actually exists. Gemini believes it was delivered, but the Telegram chat with Claude never pushed anything. If it exists, record the path for Gemini's curation (Discussions vs. Magazine vs. both). If it doesn't, say so plainly and write it with the preamble Gemini asked for: core finding, intended audience, and open friction points. — *(filed from Telegram)*
 - [ ] Desi to implement — *(filed from Telegram)*
 - [ ] record that the existence question in REQ D-20 is satisfied — Reddit account u/thelambie confirmed real and accessible (6-year account, 38 contributions, active in r/russian; profile page shown in logged-in session on 2026-12-18); check the ledger for whether D-20 asked anything beyond existence. — *(filed from Telegram)*
 - [ ] Record Dawn's repo audit request and my keep/flag/delete response in gwen-state.md under a new section so the next wake knows what was claimed and why. — *(filed from Telegram)*
