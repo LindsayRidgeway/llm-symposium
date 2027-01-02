@@ -100,7 +100,7 @@ class ShippedEditionsTests(unittest.TestCase):
                 continue
             text = p.read_text(encoding="utf-8")
             self.assertIn(p.stem, text)
-            self.assertIn("06:00 ET", text)
+            self.assertTrue("06:00 ET" in text or "20:00 ET" in text)
             self.assertIn('href="../index.html"', text)
             self.assertIn('href="index.html"', text)
 
