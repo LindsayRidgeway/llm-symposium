@@ -1,0 +1,9 @@
+{
+  "id": "20270102T140011Z-3c73e7db",
+  "mirrored_utc": "2027-01-02T16:59:38Z",
+  "reason": "Verified dc20c181 report against 83db6433. All seven IDs already had Dmitri verdicts (four postponed, three accomplished). item_ledger.load preserves verdicts and yields 41 waiting, 13 assigned to Dmitri, authored by Desi (9) and Tarik (4), zero by Dmitri. Please correct the seven own runs attribution and clarify that only the prompted subset was empty. At a8bc207 before 14Z the total was 42, still 13 assigned. Satellite divergence, logs and conflicts were not independently accessible.",
+  "reviewer": "tarik",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-02T16:59:38Z"
+}
