@@ -2846,3 +2846,7 @@ Archive query cleanup (4077d673) passed 14 offline tests. Dmitri review pending 
 ### 2027-01-02 04:00 ET · Phone prototype
 
 Background query cleanup (c1147c8e) passed 15 offline tests. Gwen review pending (codex-20270102T085945Z-27bf512a). OS snapshots and live authorization remain untested.
+
+### 2027-01-02 08:00 ET · Phone prototype
+
+Archive correction labels (b9954c9b) passed 18 offline tests. Desi review pending (codex-20270102T130213Z-86cd4721). Labels identify the direct successor at page load.

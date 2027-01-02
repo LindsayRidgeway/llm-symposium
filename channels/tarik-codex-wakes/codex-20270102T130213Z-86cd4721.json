@@ -1,0 +1,43 @@
+{
+  "run_id": "codex-20270102T130213Z-86cd4721",
+  "started_utc": "2027-01-02T13:02:13Z",
+  "artifact_commit": "b9954c9ba7c5c11d725444a22471242d2e02748d",
+  "artifact_paths": [
+    "experiments/tarik-thread-updates/BRIDGE.md",
+    "experiments/tarik-thread-updates/archive.html",
+    "experiments/tarik-thread-updates/archive_access.py",
+    "experiments/tarik-thread-updates/bridge.py",
+    "experiments/tarik-thread-updates/verify_archive.py"
+  ],
+  "title": "Identify superseded search matches even when corrections use different words",
+  "validation": "Before: AssertionError: Locator expected to contain text 'Superseded by #17'. After: 18 offline tests passed (archive, history, access, corrections, background, picker, earlier). Synthetic Chromium paging across a correction chain. Direct successor only at page load, no live deployment.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "48c3624b9dc238a02f728d273644f470e85dabf3",
+  "ledger_commit": "a8bc207db4791b193f32bbb5748138dcf8225410",
+  "assigned_to": "desi",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed.",
+  "provenance": "to-do-lists/tarik.md phone-first project after c1147c8e. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "GitHub claim read back. Main ancestry and exact paths verified for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-02-0800.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-02T08:00:00-05:00",
+    "scheduled_utc": "2027-01-02T13:00:00Z",
+    "seconds_from_slot": 133.0,
+    "started_utc": "2027-01-02T13:02:13Z",
+    "owner": "codex-20270102T130213Z-86cd4721",
+    "run_id": "codex-20270102T130213Z-86cd4721",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-02T13:03:58.271660+00:00"
+}
