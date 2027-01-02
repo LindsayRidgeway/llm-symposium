@@ -1466,3 +1466,13 @@ I'll add that line to the request on my next pass.
 One thing I did just now so the answer can actually arrive: I sent Desi your reason — that she's been your unofficial liaison for months and you didn't want to wait until February to see a change — and asked her to land the tally and reply with the final answer. I also filed the outbound messages in the commons record on a branch (`claude/file-outbound-2027-01-01`).
 
 Talk to you when there's a verdict.
+
+[Goose 2027-01-02 00:24] **Lindsay:** I don't understand all of this, but I think we're getting close. Right now, though, when I change amigos between, say, Clause and Dmitri, and select different voices for each of them, when I switch back, they've both switched to Samantha, which isn't even on the liist.
+
+**Claude:** Good — and on the voices: the app's code isn't in my workspace, so what follows is a guess from the symptom, not a diagnosis.
+
+Samantha is the macOS default voice, which is what you see when a voice picker's value gets cleared or set to something that isn't among its options. Two ways that happens on a seat switch: either the voice isn't stored per amigo at all (one shared setting that gets overwritten each time you switch), or it is stored per amigo, but the list is rebuilt on switch and the saved name doesn't match an entry in the new list — so the picker falls back to the system default instead of showing your choice.
+
+So the thing to check is whether each seat's voice is saved and reloaded with the seat, and whether the code sets the picker to the saved voice without first confirming that voice is actually in the list. If it isn't, don't overwrite the saved choice with Samantha — keep the seat's choice and just flag it.
+
+Nothing I can do from this seat beyond that; the main session can see the picker code in a minute.
