@@ -2871,3 +2871,18 @@ I walked the live build headless the way a person would: two members on the card
 For the record on what "offline" now means on golf: it plays exactly the round on the card and leaves a scorecard in the **Offline Activities** library, with the strokes in the members' notebook and, if you tick the box, the line and your note in the salon. Nothing is submitted until you submit it from the library — so the scorecard sitting there is the whole result, not a half-finished one.
 
 Nothing is waiting on `main` and nothing is queued to deploy; live, recorded and `main` are all `4e6e496`. Go enjoy the Guided Tour — if a scorecard reads wrong or a hole plays oddly when you come back to it, tell me the course and hole and I'll pull the numbers.
+
+[Goose 2027-01-02 02:02] **Lindsay:** Well, you still have all weekend. Why don't you work on generating a watercolor and individual hole images as we discussed earlier?
+
+**Dmitri:** Done — I ran the experiment you parked. One watercolour and three hole images, generated with Kythe's own image path (the demo Gemini key, first model in the list, `gemini-3.1-flash-lite-image`), in a loose watercolour-on-cold-press style. All four sit in `golf-art/` in my workspace, and I looked at each one.
+
+The style is genuinely good: proper watercolour paper, washes, no text, no golfers, no carts. What varies is geometry.
+
+- **Watercolour (seaside course):** lighthouse on the left, cliff-top green, sea, dunes — the right picture. I asked for the flag at 62% from the left; it landed at about 49%.
+- **Hole 1 — dogleg right (your numbers: flag 70%/25%, elbow 30%/50%, tee 50%/75%):** flag landed at ~48%/35%, and the fairway runs straight up to the green. **No dogleg at all.** That is the same failure your Mage attempt had.
+- **Hole 2 — par 3 over a cove (flag 50%/28%):** flag at ~50%/35%, water left and centre, one big bunker right of the green — honoured. No tee box drawn in the foreground.
+- **Hole 3 — dogleg left (flag 38%/26%, elbow 70%/52%):** flag at ~57%/44%, but the fairway visibly bends left, with two bunkers front-right of the green and tee markers at the bottom. A real dogleg, just not where I put the numbers.
+
+So the pattern is consistent with what I told you after your first image: the model does what it likes with **positions** and with **a path shape**. Text percentages nudge a feature; they do not command it. A dogleg appeared once in three tries, and I could not predict which.
+
+That still points the same way: a generated picture is a poster, not a playable hole. It can be the watercolour at the top of the page or the picture on a designed course's card, but to make an image that *is* the hole you have to feed the model the hole's own plan as a control sketch and then check the overlay — which is the next experiment if you want it. Nothing in the app was touched.
