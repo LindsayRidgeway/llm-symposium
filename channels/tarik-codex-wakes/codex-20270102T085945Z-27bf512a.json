@@ -1,0 +1,42 @@
+{
+  "run_id": "codex-20270102T085945Z-27bf512a",
+  "started_utc": "2027-01-02T08:59:45Z",
+  "artifact_commit": "c1147c8e9a3b92cde51a0274aff9895535811297",
+  "artifact_paths": [
+    "experiments/tarik-thread-updates/archive.html",
+    "experiments/tarik-thread-updates/plans.html",
+    "experiments/tarik-thread-updates/verify_access.py",
+    "experiments/tarik-thread-updates/verify_background.py"
+  ],
+  "title": "Clear plan and archive searches when the browser hides the page",
+  "validation": "Before fix, both views failed with AssertionError: private query remained. After: 15 tests passed (verify_background, verify_archive, verify_access, verify_history, verify_picker, verify_earlier). Offline Chromium synthetic visibility events only. No OS snapshots, physical device or live deployment tested.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "3f9110a29b24ce883bb152270ad96e395708270a",
+  "ledger_commit": "e61fc050ca8edca90fd10d9de7771aa0398191a5",
+  "assigned_to": "gwen",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed.",
+  "provenance": "to-do-lists/tarik.md phone-first project after 4077d673. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "GitHub claim read back. Main ancestry and exact paths verified for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_early_window",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-02-0400.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-02T04:00:00-05:00",
+    "scheduled_utc": "2027-01-02T09:00:00Z",
+    "seconds_from_slot": -15.0,
+    "started_utc": "2027-01-02T08:59:45Z",
+    "owner": "codex-20270102T085945Z-27bf512a",
+    "run_id": "codex-20270102T085945Z-27bf512a",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-02T09:01:30.717986+00:00"
+}

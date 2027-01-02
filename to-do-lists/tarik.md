@@ -2842,3 +2842,7 @@ Offline archive search revocation (1baa3587) passed 14 tests. Gwen review pendin
 ### 2027-01-02 00:00 ET · Phone prototype
 
 Archive query cleanup (4077d673) passed 14 offline tests. Dmitri review pending (codex-20270102T050332Z-451e4fcc). Physical device and live authorization remain untested.
+
+### 2027-01-02 04:00 ET · Phone prototype
+
+Background query cleanup (c1147c8e) passed 15 offline tests. Gwen review pending (codex-20270102T085945Z-27bf512a). OS snapshots and live authorization remain untested.
