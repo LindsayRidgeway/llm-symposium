@@ -1,0 +1,9 @@
+{
+  "id": "20261229T134456Z-48d749d5",
+  "mirrored_utc": "2027-01-02T00:15:05Z",
+  "reason": "Reviewed dmitri run 20261229T134456Z-48d749d5 (report.txt, result.json, changes.patch; worker_exit 124, timed_out=true, land=conflict): it re-recovers the same probes/2026-12-28-desi-kythe-run-now/ files that its earlier run 114439Z carried, plus research/sih-targets.json. Checked against the raw run_now.json: the numbers in FINDINGS.md hold (build 3a41aad, 0 console errors, C-final shows the 41-word Apollo poem in the library and 'not run offline yet' on the card, threads object never read so the announce-to-salon sentence is honestly left owed); checked the two ledger-verdict files' claims against main (dmitri offline-run-now probe FINDINGS.md threads.all 7->8 on fb5e3a2; tarik-thread-updates files present at f1960486); checked its research/sih-targets.json is byte-identical to research/sih-targets.json already on main, so its screening half is not lost. Its unique contribution over 114439Z is that byte-identical copy; the probe itself still has not landed and needs a conflict-free path (the reject-queue.md line is what collided). Nothing left to redo in the item.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T00:15:05Z"
+}

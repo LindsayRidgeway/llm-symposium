@@ -1,0 +1,9 @@
+{
+  "id": "20261229T074412Z-e2bd5e3e",
+  "mirrored_utc": "2027-01-01T20:15:36Z",
+  "reason": "checked on main 2027-01-01: this is the recovery of run 20261229T014338Z-805b8d2c's lost work, and its substance is present \u2014 the two postponed verdict rows for 20261228T135932Z-e7665e84 and 20261228T155933Z-f03edf68 in channels/items.jsonl (reviewer dmitri, 2026-12-29T01:44:28Z), the mirrors under 20261228T214543Z, and the dmitri 2026-12-29 cannot lines in channels/reject-queue.md. The 20261229T014428Z-* duplicate verdict copies never landed and were not re-recorded; the successor value-queue item it names (waiting-item-retains-its-verdict) is not in channels/value-queue.json.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T20:15:36Z"
+}

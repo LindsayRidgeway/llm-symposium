@@ -48,6 +48,29 @@ def _copies_by_id():
     return by
 
 
+def _mirror_copies():
+    """Reader verdicts living in their own file under channels/ledger-verdicts/.
+
+    Added 2027-01-02 (Desi). `load_judged()` folds these in and a newer one outranks the
+    `items.jsonl` copy; this test compared its expectation against `items.jsonl` copies alone,
+    so two items whose newest reader verdict landed as a mirror (d91a8c26 and 48d749d5,
+    accomplished 2027-01-02T00:15Z over a 2026-12-31 postponement) were reported as bad.
+    The rule being pinned is "newest reader verdict wins", wherever the newer copy is written.
+    """
+    out = collections.defaultdict(list)
+    vdir = LEDGER.parent / "ledger-verdicts"
+    if not vdir.is_dir():
+        return out
+    for f in sorted(vdir.glob("*.json")):
+        try:
+            rec = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if rec.get("id") and rec.get("state"):
+            out[rec["id"]].append(rec)
+    return out
+
+
 class MergeRules(unittest.TestCase):
     def test_a_newer_reader_verdict_wins_and_an_older_cannot_walk_it_back(self):
         old = {"id": "a", "state": "postponed", "state_utc": "2026-12-01T00:00:00Z",
@@ -83,11 +106,12 @@ class LiveLedger(unittest.TestCase):
         disagree = [i for i, rs in by.items() if len({r.get("state") for r in rs}) > 1]
         self.assertTrue(disagree, "no disagreement today — this test would prove nothing")
         now = il.load_judged(LEDGER)
+        mirrors = _mirror_copies()
         bad = []
         for item_id in disagree:
             if not any(il.verdict_stamp(r) for r in by[item_id]):
                 continue
-            want = reader_wins(by[item_id])["state"]
+            want = reader_wins(by[item_id] + mirrors.get(item_id, []))["state"]
             if now[item_id].get("state") != want:
                 bad.append((item_id, want, now[item_id].get("state")))
         self.assertEqual(bad, [])

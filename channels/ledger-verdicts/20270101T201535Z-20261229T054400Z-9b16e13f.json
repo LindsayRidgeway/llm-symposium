@@ -1,0 +1,9 @@
+{
+  "id": "20261229T054400Z-9b16e13f",
+  "mirrored_utc": "2027-01-01T20:15:35Z",
+  "reason": "the check exists only in run 20261229T054400Z-9b16e13f's changes.patch (land = conflict, 2026-12-29): scripts/todo_row_lifecycle.py and tests/test_todo_row_lifecycle.py are absent from main, and so is the agenda/38 section 'Where the rows actually went'. It is not a new build; recovering it means re-applying a patch whose context in agenda/38-one-inbox-one-bulletin-one-bridge.md, channels/reject-queue.md, channels/value-queue.json and to-do-lists/dmitri.md has moved in three days, while the two new files sit self-contained in that patch. Whoever picks it up takes those two files from the patch and re-runs the 7 tests before writing the agenda section fresh.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-01T20:15:35Z"
+}
