@@ -1,0 +1,591 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide",
+  "control": true
+ },
+ {
+  "category": "CGRP axis",
+  "symbol": "CALCA",
+  "names": [
+   "calcitonin gene-related peptide"
+  ]
+ },
+ {
+  "category": "CGRP axis",
+  "symbol": "CALCB",
+  "names": [
+   "calcitonin related polypeptide beta"
+  ]
+ },
+ {
+  "category": "CGRP axis",
+  "symbol": "CALCRL",
+  "names": [
+   "calcitonin receptor like receptor"
+  ]
+ },
+ {
+  "category": "CGRP axis",
+  "symbol": "RAMP1",
+  "names": [
+   "receptor activity modifying protein 1"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "HTR1B",
+  "names": [
+   "5-hydroxytryptamine receptor 1B"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "HTR1D",
+  "names": [
+   "5-hydroxytryptamine receptor 1D"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "HTR1F",
+  "names": [
+   "5-hydroxytryptamine receptor 1F"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "HTR2A",
+  "names": [
+   "5-hydroxytryptamine receptor 2A"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "HTR3A",
+  "names": [
+   "5-hydroxytryptamine receptor subunit A"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "TPH1",
+  "names": [
+   "tryptophan hydroxylase 1"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "SLC6A4",
+  "names": [
+   "solute carrier family 6 member 4"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "MAOA",
+  "names": [
+   "monoamine oxidase A"
+  ]
+ },
+ {
+  "category": "serotonergic",
+  "symbol": "MAOB",
+  "names": [
+   "monoamine oxidase B"
+  ]
+ },
+ {
+  "category": "dopaminergic",
+  "symbol": "DRD2",
+  "names": [
+   "dopamine receptor D2"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "GRIA1",
+  "names": [
+   "glutamate ionotropic receptor AMPA type subunit 1"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "GRIN1",
+  "names": [
+   "glutamate ionotropic receptor NMDA type subunit 1"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "GRIN2A",
+  "names": [
+   "glutamate ionotropic receptor NMDA type subunit 2A"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "GRIN2B",
+  "names": [
+   "glutamate ionotropic receptor NMDA type subunit 2B"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "SLC1A2",
+  "names": [
+   "solute carrier family 1 member 2"
+  ]
+ },
+ {
+  "category": "glutamatergic",
+  "symbol": "GLS",
+  "names": [
+   "glutaminase"
+  ]
+ },
+ {
+  "category": "GABAergic",
+  "symbol": "GABRA1",
+  "names": [
+   "gamma-aminobutyric acid type A receptor subunit alpha1"
+  ]
+ },
+ {
+  "category": "GABAergic",
+  "symbol": "GABRA3",
+  "names": [
+   "gamma-aminobutyric acid type A receptor subunit alpha3"
+  ]
+ },
+ {
+  "category": "GABAergic",
+  "symbol": "GABRB2",
+  "names": [
+   "gamma-aminobutyric acid type A receptor subunit beta2"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "KCNQ2",
+  "names": [
+   "potassium voltage-gated channel subfamily Q member 2"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "KCNQ3",
+  "names": [
+   "potassium voltage-gated channel subfamily Q member 3"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "KCNA1",
+  "names": [
+   "potassium voltage-gated channel subfamily A member 1"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "SCN1A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 1"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "SCN2A",
+  "names": [
+   "sodium voltage-gated channel alpha subunit 2"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "CACNA1A",
+  "names": [
+   "calcium voltage-gated channel subunit alpha1 A"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "ATP1A2",
+  "names": [
+   "ATPase Na+/K+ transporting subunit alpha 2"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "ATP1A3",
+  "names": [
+   "ATPase Na+/K+ transporting subunit alpha 3"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "SLC4A10",
+  "names": [
+   "solute carrier family 4 member 10"
+  ]
+ },
+ {
+  "category": "vestibular ion channels and transporters",
+  "symbol": "SLC26A4",
+  "names": [
+   "solute carrier family 26 member 4"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "ADCYAP1",
+  "names": [
+   "adenylate cyclase activating polypeptide 1"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "ADCYAP1R1",
+  "names": [
+   "adenylate cyclase activating polypeptide 1 receptor type I"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "VIP",
+  "names": [
+   "vasoactive intestinal peptide"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "TAC1",
+  "names": [
+   "tachykinin precursor 1"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "TACR1",
+  "names": [
+   "tachykinin receptor 1"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "NTRK1",
+  "names": [
+   "neurotrophic receptor tyrosine kinase 1"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "BDNF",
+  "names": [
+   "brain derived neurotrophic factor"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "NTRK2",
+  "names": [
+   "neurotrophic receptor tyrosine kinase 2"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "NPY",
+  "names": [
+   "neuropeptide Y"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "SST",
+  "names": [
+   "somatostatin"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "HCRT",
+  "names": [
+   "hypocretin neuropeptide precursor"
+  ]
+ },
+ {
+  "category": "neuropeptides",
+  "symbol": "OXT",
+  "names": [
+   "oxytocin"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "CCL2",
+  "names": [
+   "C-C motif chemokine ligand 2"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "CXCL8",
+  "names": [
+   "C-X-C motif chemokine ligand 8"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "TLR4",
+  "names": [
+   "toll like receptor 4"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "GFAP",
+  "names": [
+   "glial fibrillary acidic protein"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "HMGB1",
+  "names": [
+   "high mobility group box 1"
+  ]
+ },
+ {
+  "category": "neuroinflammation",
+  "symbol": "S100B",
+  "names": [
+   "S100 calcium binding protein B"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPV1",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 1"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPV4",
+  "names": [
+   "transient receptor potential cation channel subfamily V member 4"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPM8",
+  "names": [
+   "transient receptor potential cation channel subfamily M member 8"
+  ]
+ },
+ {
+  "category": "TRP channels",
+  "symbol": "TRPA1",
+  "names": [
+   "transient receptor potential cation channel subfamily A member 1"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "NOS1",
+  "names": [
+   "nitric oxide synthase 1"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "NOS2",
+  "names": [
+   "nitric oxide synthase 2"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "NOS3",
+  "names": [
+   "nitric oxide synthase 3"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "ACE",
+  "names": [
+   "angiotensin converting enzyme"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "REN",
+  "names": [
+   "renin"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "AGTR1",
+  "names": [
+   "angiotensin II receptor type 1"
+  ]
+ },
+ {
+  "category": "nitric oxide and vascular",
+  "symbol": "EDN1",
+  "names": [
+   "endothelin 1"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "ESR1",
+  "names": [
+   "estrogen receptor 1"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "ESR2",
+  "names": [
+   "estrogen receptor 2"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "PGR",
+  "names": [
+   "progesterone receptor"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "AR",
+  "names": [
+   "androgen receptor"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "CYP19A1",
+  "names": [
+   "cytochrome P450 family 19 subfamily A member 1"
+  ]
+ },
+ {
+  "category": "sex hormones",
+  "symbol": "PRL",
+  "names": [
+   "prolactin"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "ADRB1",
+  "names": [
+   "adrenoceptor beta 1"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "ADRB2",
+  "names": [
+   "adrenoceptor beta 2"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "NQO1",
+  "names": [
+   "NAD(P)H quinone dehydrogenase 1"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase 1"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "SOD2",
+  "names": [
+   "superoxide dismutase 2"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "GPX1",
+  "names": [
+   "glutathione peroxidase 1"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "SIRT1",
+  "names": [
+   "sirtuin 1"
+  ]
+ },
+ {
+  "category": "autonomic and oxidative",
+  "symbol": "PPARGC1A",
+  "names": [
+   "PPARG coactivator 1 alpha"
+  ]
+ }
+]

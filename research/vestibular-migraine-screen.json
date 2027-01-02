@@ -1,0 +1,5060 @@
+{
+ "disease": "vestibular migraine",
+ "disease_resolved": null,
+ "efo_id": null,
+ "disease_papers_any_field": 3058,
+ "disease_papers_strict": 1224,
+ "registered_trials_for_disease": 53,
+ "disease_forms_searched": [
+  "vestibular migraine",
+  "migrainous vertigo"
+ ],
+ "note": "any_field = Europe PMC hitCount for \"SYMBOL\" AND (\"disease\") \u2014 counts mentions, not studies. strict = SYMBOL and disease both in a TITLE or ABSTRACT \u2014 the number that decides novelty. Counts move with spelling; these are small numbers, not exact ones. A zero records no matches in the supplied query scope; it does not mean the link is true, untested, or valuable. Where a target carries `names`, any_field/strict are the maximum over the symbol and every name, so a raw 'unjoined' records zero counts from the selected successful query; failed alternate spellings can leave coverage incomplete. Every strict join carries its `strict_hits` \u2014 open them; the count cannot tell a paper about the pair from a coincidence of English. A row marked `\"control\": true` is a string that names nothing: it is scored, kept out of every count and band, and reported in `controls` with a `control_check` line, so the reader can see whether the unjoined band separates a gene from noise. `strict` or `any_field` of -1 means that query FAILED: the row is not a zero, is excluded from every band, and is listed in `failed_queries`; compare `n_scored` with `n_targets` before calling a band complete. A positive short symbol without successful positive expanded-name counts is unresolved, not joined or unjoined; see `ambiguous_unverified_joins`. `name_confirmation` keeps its own query/counts/hits; supplied aliases are not biological proof. `unjoined` preserves raw 0/0 observations; only `density_qualified_unjoined` meets the necessary corpus-density floor AND answered every supplied spelling. Each row carries `spellings` \u2014 every (name, disease form) pair queried with its counts and `failed_scopes` \u2014 so a zero taken from one spelling while another failed is visible instead of certified; such rows are listed in `unjoined_incomplete_coverage` and set `coverage_complete` false. A failed expanded-name query is recorded in `expanded_name_failed` and is not the same fact as no name having been supplied. Density qualification never certifies a scientific hypothesis, controls or complete target-name coverage.",
+ "n_targets": 82,
+ "n_controls": 3,
+ "n_scored": 82,
+ "n_failed": 0,
+ "failed_queries": [],
+ "failed_queries_note": null,
+ "unjoined": [
+  "GABRA3",
+  "GABRB2",
+  "KCNQ3",
+  "TACR1",
+  "ADRB1",
+  "PPARGC1A"
+ ],
+ "incidental_any_field_only": [
+  "CALCB",
+  "HTR1B",
+  "HTR1D",
+  "HTR1F",
+  "HTR2A",
+  "HTR3A",
+  "TPH1",
+  "GRIA1",
+  "GRIN1",
+  "GRIN2A",
+  "GRIN2B",
+  "SLC1A2",
+  "GLS",
+  "GABRA1",
+  "SCN2A",
+  "SLC4A10",
+  "ADCYAP1",
+  "ADCYAP1R1",
+  "TAC1",
+  "NTRK1",
+  "NTRK2",
+  "HCRT",
+  "NOS1",
+  "NOS3",
+  "AGTR1",
+  "ESR2",
+  "CYP19A1",
+  "ADRB2",
+  "NQO1",
+  "HMOX1",
+  "GPX1"
+ ],
+ "no_title_abstract_join": [
+  "CALCB",
+  "CALCRL",
+  "HTR1B",
+  "HTR1D",
+  "HTR1F",
+  "HTR2A",
+  "HTR3A",
+  "TPH1",
+  "SLC6A4",
+  "MAOA",
+  "MAOB",
+  "GRIA1",
+  "GRIN1",
+  "GRIN2A",
+  "GRIN2B",
+  "SLC1A2",
+  "GLS",
+  "GABRA1",
+  "GABRA3",
+  "GABRB2",
+  "KCNQ2",
+  "KCNQ3",
+  "SCN2A",
+  "ATP1A3",
+  "SLC4A10",
+  "SLC26A4",
+  "ADCYAP1",
+  "ADCYAP1R1",
+  "TAC1",
+  "TACR1",
+  "NGF",
+  "NTRK1",
+  "BDNF",
+  "NTRK2",
+  "NPY",
+  "SST",
+  "HCRT",
+  "OXT",
+  "CCL2",
+  "GFAP",
+  "HMGB1",
+  "S100B",
+  "TRPV4",
+  "NOS1",
+  "NOS2",
+  "NOS3",
+  "REN",
+  "AGTR1",
+  "EDN1",
+  "ESR2",
+  "PGR",
+  "CYP19A1",
+  "ADRB1",
+  "ADRB2",
+  "NQO1",
+  "HMOX1",
+  "SOD2",
+  "GPX1",
+  "SIRT1",
+  "PPARGC1A"
+ ],
+ "no_strict_join_but_discussed": [
+  "CALCRL",
+  "SLC6A4",
+  "MAOA",
+  "MAOB",
+  "KCNQ2",
+  "ATP1A3",
+  "SLC26A4",
+  "NGF",
+  "BDNF",
+  "NPY",
+  "SST",
+  "OXT",
+  "CCL2",
+  "GFAP",
+  "HMGB1",
+  "S100B",
+  "TRPV4",
+  "NOS2",
+  "REN",
+  "EDN1",
+  "PGR",
+  "SOD2",
+  "SIRT1"
+ ],
+ "joined_in_title_or_abstract": [
+  "CALCA",
+  "RAMP1",
+  "DRD2",
+  "KCNA1",
+  "SCN1A",
+  "CACNA1A",
+  "ATP1A2",
+  "TNF",
+  "IL6",
+  "IL1B",
+  "CXCL8",
+  "NLRP3",
+  "TLR4",
+  "TRPV1",
+  "TRPM8",
+  "TRPA1",
+  "VEGFA",
+  "ESR1",
+  "PRL"
+ ],
+ "ambiguous_unverified_joins": [
+  "VIP",
+  "ACE",
+  "AR"
+ ],
+ "false_gaps_repaired_by_names": [
+  "CALCA",
+  "SCN1A",
+  "ATP1A2",
+  "IL1B",
+  "PRL"
+ ],
+ "ambiguous_joins_to_read": [
+  "VIP",
+  "TNF",
+  "IL6",
+  "ACE",
+  "AR",
+  "PRL"
+ ],
+ "density_floor": 1000,
+ "density_measure": "maximum observed per-form strict count; not a union count",
+ "density_status": "meets_floor",
+ "density_qualified": true,
+ "density_queries": [
+  {
+   "disease_form": "vestibular migraine",
+   "any_field": 3058,
+   "strict": 1224
+  },
+  {
+   "disease_form": "migrainous vertigo",
+   "any_field": 246,
+   "strict": 101
+  }
+ ],
+ "density_strict_queries_complete": true,
+ "density_qualified_unjoined": [
+  "GABRA3",
+  "GABRB2",
+  "KCNQ3",
+  "TACR1",
+  "ADRB1",
+  "PPARGC1A"
+ ],
+ "unjoined_incomplete_coverage": [],
+ "n_rows_incomplete_coverage": 0,
+ "incomplete_coverage_note": null,
+ "candidates_certified": false,
+ "candidate_certification_note": "No scientific certification is performed. Density qualification is only a corpus threshold; aliases, controls and papers still require review.",
+ "density_warning": null,
+ "control_check": "3 of 3 strings that name nothing scored 'unjoined', and so did 6 of 82 scorable real targets (7%). That is a co-mention rate for the terms searched, not a measurement of error: 3 null strings cannot calibrate a 82-target screen, and this repository holds no known-truth set that would. Read every row before treating a zero as a gap.",
+ "controls": [
+  {
+   "symbol": "XQZWKJ",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "zorbulane",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "symbol": "flennec tide",
+   "any_field": 0,
+   "strict": 0,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  }
+ ],
+ "seconds": 398.1,
+ "targets": [
+  {
+   "category": "null control",
+   "symbol": "XQZWKJ",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "XQZWKJ",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "XQZWKJ",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "XQZWKJ",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "zorbulane",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "zorbulane",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "zorbulane",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "zorbulane",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "null control",
+   "symbol": "flennec tide",
+   "is_control": true,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "flennec tide",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "flennec tide",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "flennec tide",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "null control \u2014 a string that names nothing; it is here to be scored and is excluded from every count"
+  },
+  {
+   "category": "CGRP axis",
+   "symbol": "CALCA",
+   "is_control": false,
+   "any_field": 291,
+   "strict": 48,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "calcitonin gene-related peptide",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCA",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCA",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "vestibular migraine",
+     "strict": 48,
+     "any_field": 291,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin gene-related peptide",
+     "disease_form": "migrainous vertigo",
+     "strict": 2,
+     "any_field": 35,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43010986",
+     "title": "Contemporary diagnosis and management of vestibular migraine: a systematic review of conventional and CGRP-targeted therapies.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42643076",
+     "title": "Vestibular Migraine: A Systematic Literature Search and Narrative Review of Diagnostic Criteria, Pathophysiology, Differential Diagnosis, and Treatment Approaches.",
+     "year": "2026"
+    },
+    {
+     "pmid": "42396702",
+     "title": "CGRP-Targeted Therapy in Vestibular Migraine-How Strong Is the Evidence?",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "CGRP axis",
+   "symbol": "CALCB",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "CALCB",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCB",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCB",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin related polypeptide beta",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "CGRP axis",
+   "symbol": "CALCRL",
+   "is_control": false,
+   "any_field": 14,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "calcitonin receptor like receptor",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CALCRL",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "CALCRL",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor like receptor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcitonin receptor like receptor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (14 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "CGRP axis",
+   "symbol": "RAMP1",
+   "is_control": false,
+   "any_field": 21,
+   "strict": 3,
+   "symbol_only_strict": 3,
+   "symbol_only_any_field": 21,
+   "matched_name": "RAMP1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "RAMP1",
+     "disease_form": "vestibular migraine",
+     "strict": 3,
+     "any_field": 21,
+     "failed_scopes": []
+    },
+    {
+     "name": "RAMP1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "receptor activity modifying protein 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "receptor activity modifying protein 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39652533",
+     "title": "Human RAMP1 overexpressing mice are resistant to migraine therapies for motion sensitivity.",
+     "year": "2024"
+    },
+    {
+     "pmid": "42278498",
+     "title": "Calcitonin Gene-Related Peptide (CGRP): Biology, Signaling, Pathophysiological Roles, and Therapeutic Applications.",
+     "year": "2026"
+    },
+    {
+     "pmid": "PPR749108",
+     "title": "Human RAMP1 overexpressing mice are resistant to migraine therapies for motion sensitivity",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "HTR1B",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HTR1B",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR1B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR1B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "HTR1D",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "HTR1D",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR1D",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR1D",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1D",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1D",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "HTR1F",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HTR1F",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR1F",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR1F",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1F",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 1F",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "HTR2A",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "HTR2A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR2A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR2A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 2A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor 2A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "HTR3A",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "HTR3A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HTR3A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "HTR3A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor subunit A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "5-hydroxytryptamine receptor subunit A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "TPH1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "TPH1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TPH1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "TPH1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptophan hydroxylase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tryptophan hydroxylase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "SLC6A4",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SLC6A4",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC6A4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC6A4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 6 member 4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "MAOA",
+   "is_control": false,
+   "any_field": 22,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "monoamine oxidase A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MAOA",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOA",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 22,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (22 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "serotonergic",
+   "symbol": "MAOB",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "monoamine oxidase B",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "MAOB",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "MAOB",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "monoamine oxidase B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "dopaminergic",
+   "symbol": "DRD2",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 16,
+   "matched_name": "DRD2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "DRD2",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "DRD2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "dopamine receptor D2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42144207",
+     "title": "Intranasal Da Chuanxiong formula alleviates vestibular migraine-like phenotypes via modulation of DRD2/TRPV1-associated signaling.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "GRIA1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "GRIA1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GRIA1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "GRIA1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor AMPA type subunit 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor AMPA type subunit 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "GRIN1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "GRIN1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GRIN1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "GRIN1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "GRIN2A",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "GRIN2A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GRIN2A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "GRIN2A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 2A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 2A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "GRIN2B",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "GRIN2B",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GRIN2B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "GRIN2B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 2B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutamate ionotropic receptor NMDA type subunit 2B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "SLC1A2",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "SLC1A2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC1A2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC1A2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 1 member 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 1 member 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "glutamatergic",
+   "symbol": "GLS",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "GLS",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GLS",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "GLS",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutaminase",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutaminase",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "GABAergic",
+   "symbol": "GABRA1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "GABRA1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GABRA1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "GABRA1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit alpha1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit alpha1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "GABAergic",
+   "symbol": "GABRA3",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "GABRA3",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "GABRA3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "GABRA3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit alpha3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit alpha3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "GABAergic",
+   "symbol": "GABRB2",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "GABRB2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "GABRB2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "GABRB2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit beta2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "gamma-aminobutyric acid type A receptor subunit beta2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "KCNQ2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "KCNQ2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KCNQ2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNQ2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "KCNQ3",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "KCNQ3",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "KCNQ3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNQ3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily Q member 3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "KCNA1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 2,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 17,
+   "matched_name": "KCNA1",
+   "matched_disease_form": "migrainous vertigo",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "KCNA1",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "KCNA1",
+     "disease_form": "migrainous vertigo",
+     "strict": 2,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily A member 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "potassium voltage-gated channel subfamily A member 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "19645908",
+     "title": "Familial episodic ataxia: a model for migrainous vertigo.",
+     "year": "2009"
+    },
+    {
+     "pmid": "22379397",
+     "title": "Genetics of recurrent vertigo and vestibular disorders.",
+     "year": "2011"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "SCN1A",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 39,
+   "matched_name": "SCN1A",
+   "matched_disease_form": "migrainous vertigo",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN1A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 39,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN1A",
+     "disease_form": "migrainous vertigo",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "16866717",
+     "title": "Migrainous vertigo: mutation analysis of the candidate genes CACNA1A, ATP1A2, SCN1A, and CACNB4.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "SCN2A",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "SCN2A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SCN2A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "SCN2A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sodium voltage-gated channel alpha subunit 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "CACNA1A",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 3,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 85,
+   "matched_name": "CACNA1A",
+   "matched_disease_form": "migrainous vertigo",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CACNA1A",
+     "disease_form": "vestibular migraine",
+     "strict": 2,
+     "any_field": 85,
+     "failed_scopes": []
+    },
+    {
+     "name": "CACNA1A",
+     "disease_form": "migrainous vertigo",
+     "strict": 3,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium voltage-gated channel subunit alpha1 A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "calcium voltage-gated channel subunit alpha1 A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "19645908",
+     "title": "Familial episodic ataxia: a model for migrainous vertigo.",
+     "year": "2009"
+    },
+    {
+     "pmid": "16866717",
+     "title": "Migrainous vertigo: mutation analysis of the candidate genes CACNA1A, ATP1A2, SCN1A, and CACNB4.",
+     "year": "2006"
+    },
+    {
+     "pmid": "22379397",
+     "title": "Genetics of recurrent vertigo and vestibular disorders.",
+     "year": "2011"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "ATP1A2",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 43,
+   "matched_name": "ATP1A2",
+   "matched_disease_form": "migrainous vertigo",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP1A2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 43,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP1A2",
+     "disease_form": "migrainous vertigo",
+     "strict": 1,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase Na+/K+ transporting subunit alpha 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase Na+/K+ transporting subunit alpha 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "16866717",
+     "title": "Migrainous vertigo: mutation analysis of the candidate genes CACNA1A, ATP1A2, SCN1A, and CACNB4.",
+     "year": "2006"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "ATP1A3",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 6,
+   "matched_name": "ATP1A3",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ATP1A3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATP1A3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase Na+/K+ transporting subunit alpha 3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ATPase Na+/K+ transporting subunit alpha 3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (6 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "SLC4A10",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "SLC4A10",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC4A10",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC4A10",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 4 member 10",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 4 member 10",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "vestibular ion channels and transporters",
+   "symbol": "SLC26A4",
+   "is_control": false,
+   "any_field": 19,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 19,
+   "matched_name": "SLC26A4",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SLC26A4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 19,
+     "failed_scopes": []
+    },
+    {
+     "name": "SLC26A4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 26 member 4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "solute carrier family 26 member 4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (19 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "ADCYAP1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ADCYAP1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADCYAP1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADCYAP1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adenylate cyclase activating polypeptide 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adenylate cyclase activating polypeptide 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "ADCYAP1R1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "ADCYAP1R1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADCYAP1R1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADCYAP1R1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adenylate cyclase activating polypeptide 1 receptor type I",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adenylate cyclase activating polypeptide 1 receptor type I",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "VIP",
+   "is_control": false,
+   "any_field": 108,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 108,
+   "matched_name": "VIP",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VIP",
+     "disease_form": "vestibular migraine",
+     "strict": 4,
+     "any_field": 108,
+     "failed_scopes": []
+    },
+    {
+     "name": "VIP",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "vasoactive intestinal peptide",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "36863125",
+     "title": "Oral traditional Chinese medicine for vestibular Migraine: A systematic review and meta-analysis.",
+     "year": "2023"
+    },
+    {
+     "pmid": "33371076",
+     "title": "Is acupuncture effective and safe for prophylaxis of vestibular migraine?: A protocol for systematic review and meta analysis.",
+     "year": "2020"
+    },
+    {
+     "pmid": "36937528",
+     "title": "Etiological classification and management of dizziness in children: A systematic review and meta-analysis.",
+     "year": "2023"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "TAC1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "TAC1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TAC1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "TAC1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin precursor 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "TACR1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "TACR1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "TACR1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "TACR1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "tachykinin receptor 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "NGF",
+   "is_control": false,
+   "any_field": 11,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 11,
+   "matched_name": "NGF",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NGF",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "NGF",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "nerve growth factor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (11 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "NTRK1",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NTRK1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "BDNF",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 40,
+   "matched_name": "BDNF",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "BDNF",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "BDNF",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "brain derived neurotrophic factor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (40 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "NTRK2",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NTRK2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NTRK2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NTRK2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "neurotrophic receptor tyrosine kinase 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "NPY",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "neuropeptide Y",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NPY",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "NPY",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "neuropeptide Y",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "SST",
+   "is_control": false,
+   "any_field": 12,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 5,
+   "matched_name": "somatostatin",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SST",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "SST",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 12,
+     "failed_scopes": []
+    },
+    {
+     "name": "somatostatin",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (12 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "HCRT",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "HCRT",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HCRT",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "HCRT",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin neuropeptide precursor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "hypocretin neuropeptide precursor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "neuropeptides",
+   "symbol": "OXT",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "oxytocin",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "OXT",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "OXT",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "oxytocin",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (18 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "TNF",
+   "is_control": false,
+   "any_field": 116,
+   "strict": 5,
+   "symbol_only_strict": 5,
+   "symbol_only_any_field": 116,
+   "matched_name": "TNF",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "tumor necrosis factor",
+    "disease_form": "vestibular migraine",
+    "strict": 4,
+    "any_field": 73,
+    "query": "(TITLE:\"tumor necrosis factor\" OR ABSTRACT:\"tumor necrosis factor\") AND (TITLE:\"vestibular migraine\" OR ABSTRACT:\"vestibular migraine\")",
+    "strict_hits": [
+     {
+      "pmid": "41249857",
+      "title": "CXCL10 Involvement in Vestibular Migraine via the PI3K/AKT Signaling Pathway.",
+      "year": "2025"
+     },
+     {
+      "pmid": "34598780",
+      "title": "Resistance exercise relieves symptoms of vestibular migraine patients with MRI diagnosis: A randomized parallel-controlled single-blind clinical trial.",
+      "year": "2022"
+     },
+     {
+      "pmid": "35124944",
+      "title": "Cytokines and Inflammation in Meniere Disease.",
+      "year": "2022"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TNF",
+     "disease_form": "vestibular migraine",
+     "strict": 5,
+     "any_field": 116,
+     "failed_scopes": []
+    },
+    {
+     "name": "TNF",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "vestibular migraine",
+     "strict": 4,
+     "any_field": 73,
+     "failed_scopes": []
+    },
+    {
+     "name": "tumor necrosis factor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42363060",
+     "title": "CXCL10 knockdown attenuates vestibular migraine in rats by inhibiting PI3K-mediated neuroinflammation and central sensitization.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39627868",
+     "title": "Proinflammatory Cytokine Profiles in Meni\u00e8re's Disease and Vestibular Migraine.",
+     "year": "2025"
+    },
+    {
+     "pmid": "42487568",
+     "title": "Cochlear Functional Changes and CGRP Modulation in a Chronic Nitroglycerin Migraine-Like Rat Model.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "IL6",
+   "is_control": false,
+   "any_field": 80,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 80,
+   "matched_name": "IL6",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "interleukin 6",
+    "disease_form": "vestibular migraine",
+    "strict": 1,
+    "any_field": 42,
+    "query": "(TITLE:\"interleukin 6\" OR ABSTRACT:\"interleukin 6\") AND (TITLE:\"vestibular migraine\" OR ABSTRACT:\"vestibular migraine\")",
+    "strict_hits": [
+     {
+      "pmid": "41249857",
+      "title": "CXCL10 Involvement in Vestibular Migraine via the PI3K/AKT Signaling Pathway.",
+      "year": "2025"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL6",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 80,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL6",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 42,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 6",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34754315",
+     "title": "Study on Mechanism of Jiawei Chaiqin Wendan Decoction in Treatment of Vestibular Migraine Based on Network Pharmacology and Molecular Docking Technology.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "IL1B",
+   "is_control": false,
+   "any_field": 18,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "interleukin 1 beta",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "IL1B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "IL1B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 18,
+     "failed_scopes": []
+    },
+    {
+     "name": "interleukin 1 beta",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42816771",
+     "title": "Distinguishing Meniere's disease from vestibular migraine: A comprehensive review of symptoms and diagnostic insights.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "CCL2",
+   "is_control": false,
+   "any_field": 16,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 16,
+   "matched_name": "CCL2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CCL2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 16,
+     "failed_scopes": []
+    },
+    {
+     "name": "CCL2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-C motif chemokine ligand 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (16 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "CXCL8",
+   "is_control": false,
+   "any_field": 8,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 8,
+   "matched_name": "CXCL8",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CXCL8",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 8,
+     "failed_scopes": []
+    },
+    {
+     "name": "CXCL8",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 8",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "C-X-C motif chemokine ligand 8",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41382196",
+     "title": "Vestibular migraine vs. migraine only: integrated transcriptome-clinical profiling reveals shared inflammation and divergent metabolic pathways for targeted therapy.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "NLRP3",
+   "is_control": false,
+   "any_field": 31,
+   "strict": 4,
+   "symbol_only_strict": 4,
+   "symbol_only_any_field": 31,
+   "matched_name": "NLRP3",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NLRP3",
+     "disease_form": "vestibular migraine",
+     "strict": 4,
+     "any_field": 31,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLRP3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "NLR family pyrin domain containing 3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "40980934",
+     "title": "Microglial TRPV2-mediated neuroinflammation promotes central sensitization through microglial polarization in a vestibular migraine mouse model.",
+     "year": "2025"
+    },
+    {
+     "pmid": "41888656",
+     "title": "TREM2 contributes to central sensitization through PI3K/Akt/mTOR-mediated autophagic dysfunction in a rat model of vestibular migraine.",
+     "year": "2026"
+    },
+    {
+     "pmid": "43080985",
+     "title": "Neuroinflammation in central vestibular compensation and in the pathogenesis of vestibular disorders: preclinical evidence, mechanistic bridges, and a causal research agenda.",
+     "year": "2026"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "TLR4",
+   "is_control": false,
+   "any_field": 20,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 20,
+   "matched_name": "TLR4",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TLR4",
+     "disease_form": "vestibular migraine",
+     "strict": 2,
+     "any_field": 20,
+     "failed_scopes": []
+    },
+    {
+     "name": "TLR4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "toll like receptor 4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "43080985",
+     "title": "Neuroinflammation in central vestibular compensation and in the pathogenesis of vestibular disorders: preclinical evidence, mechanistic bridges, and a causal research agenda.",
+     "year": "2026"
+    },
+    {
+     "pmid": "39675041",
+     "title": "Dissecting the Circadian Clock and Toll-like Receptor Gene Alterations in Meniere's Disease and Vestibular Migraine.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "GFAP",
+   "is_control": false,
+   "any_field": 33,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 33,
+   "matched_name": "GFAP",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GFAP",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 33,
+     "failed_scopes": []
+    },
+    {
+     "name": "GFAP",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "glial fibrillary acidic protein",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (33 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "HMGB1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "HMGB1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMGB1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMGB1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "high mobility group box 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "high mobility group box 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "neuroinflammation",
+   "symbol": "S100B",
+   "is_control": false,
+   "any_field": 17,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 17,
+   "matched_name": "S100B",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "S100B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 17,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium binding protein B",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "S100 calcium binding protein B",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (17 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TRP channels",
+   "symbol": "TRPV1",
+   "is_control": false,
+   "any_field": 40,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 40,
+   "matched_name": "TRPV1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV1",
+     "disease_form": "vestibular migraine",
+     "strict": 2,
+     "any_field": 40,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV1",
+     "disease_form": "migrainous vertigo",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "42144207",
+     "title": "Intranasal Da Chuanxiong formula alleviates vestibular migraine-like phenotypes via modulation of DRD2/TRPV1-associated signaling.",
+     "year": "2026"
+    },
+    {
+     "pmid": "41146061",
+     "title": "Dysregulated autophagy, neural signaling pathways and gut-brain axis in a novel vestibular migraine-like rat model: implications for pathogenesis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TRP channels",
+   "symbol": "TRPV4",
+   "is_control": false,
+   "any_field": 9,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 9,
+   "matched_name": "TRPV4",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPV4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPV4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 4",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily V member 4",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (9 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "TRP channels",
+   "symbol": "TRPM8",
+   "is_control": false,
+   "any_field": 15,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 15,
+   "matched_name": "TRPM8",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPM8",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 15,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPM8",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily M member 8",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily M member 8",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41146061",
+     "title": "Dysregulated autophagy, neural signaling pathways and gut-brain axis in a novel vestibular migraine-like rat model: implications for pathogenesis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "TRP channels",
+   "symbol": "TRPA1",
+   "is_control": false,
+   "any_field": 25,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 25,
+   "matched_name": "TRPA1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "TRPA1",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 25,
+     "failed_scopes": []
+    },
+    {
+     "name": "TRPA1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "transient receptor potential cation channel subfamily A member 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "41146061",
+     "title": "Dysregulated autophagy, neural signaling pathways and gut-brain axis in a novel vestibular migraine-like rat model: implications for pathogenesis.",
+     "year": "2025"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "NOS1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "NOS1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "NOS2",
+   "is_control": false,
+   "any_field": 10,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 10,
+   "matched_name": "NOS2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 10,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (10 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "NOS3",
+   "is_control": false,
+   "any_field": 2,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 2,
+   "matched_name": "NOS3",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NOS3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "NOS3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "nitric oxide synthase 3",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (2) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "VEGFA",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 3,
+   "matched_name": "VEGFA",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "VEGFA",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "VEGFA",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 11,
+     "failed_scopes": []
+    },
+    {
+     "name": "vascular endothelial growth factor A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34754315",
+     "title": "Study on Mechanism of Jiawei Chaiqin Wendan Decoction in Treatment of Vestibular Migraine Based on Network Pharmacology and Molecular Docking Technology.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "ACE",
+   "is_control": false,
+   "any_field": 50,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 50,
+   "matched_name": "ACE",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ACE",
+     "disease_form": "vestibular migraine",
+     "strict": 2,
+     "any_field": 50,
+     "failed_scopes": []
+    },
+    {
+     "name": "ACE",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 34,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin converting enzyme",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "39764359",
+     "title": "A preliminary clinical study related to vestibular migraine and cognitive dysfunction.",
+     "year": "2024"
+    },
+    {
+     "pmid": "32265817",
+     "title": "Research on the Relationship Between Vestibular Migraine With/Without Cognitive Impairment and Brainstem Auditory Evoked Potential.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "REN",
+   "is_control": false,
+   "any_field": 69,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 69,
+   "matched_name": "REN",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "REN",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 69,
+     "failed_scopes": []
+    },
+    {
+     "name": "REN",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "renin",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 14,
+     "failed_scopes": []
+    },
+    {
+     "name": "renin",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (69 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "AGTR1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "AGTR1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AGTR1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "AGTR1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "angiotensin II receptor type 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "nitric oxide and vascular",
+   "symbol": "EDN1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "endothelin 1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "EDN1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "EDN1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "endothelin 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "ESR1",
+   "is_control": false,
+   "any_field": 6,
+   "strict": 1,
+   "symbol_only_strict": 1,
+   "symbol_only_any_field": 6,
+   "matched_name": "ESR1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR1",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 6,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34754315",
+     "title": "Study on Mechanism of Jiawei Chaiqin Wendan Decoction in Treatment of Vestibular Migraine Based on Network Pharmacology and Molecular Docking Technology.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "already published together (title/abstract) \u2014 prior work, cite it"
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "ESR2",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "ESR2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ESR2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "ESR2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "estrogen receptor 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "PGR",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "progesterone receptor",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PGR",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "PGR",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "progesterone receptor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "AR",
+   "is_control": false,
+   "any_field": 137,
+   "strict": 2,
+   "symbol_only_strict": 2,
+   "symbol_only_any_field": 137,
+   "matched_name": "AR",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": true,
+   "name_confirmation": null,
+   "unresolved_ambiguity": true,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "AR",
+     "disease_form": "vestibular migraine",
+     "strict": 2,
+     "any_field": 137,
+     "failed_scopes": []
+    },
+    {
+     "name": "AR",
+     "disease_form": "migrainous vertigo",
+     "strict": 1,
+     "any_field": 9,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 2,
+     "failed_scopes": []
+    },
+    {
+     "name": "androgen receptor",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "38660093",
+     "title": "Prognostic significance vestibular examination results in patients with vestibular migraine.",
+     "year": "2024"
+    },
+    {
+     "pmid": "32494851",
+     "title": "Vestibular evoked myogenic potentials in vestibular migraine and Meni\u00e8re's disease: cVEMPs make the difference.",
+     "year": "2020"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "UNRESOLVED AMBIGUOUS MATCH \u2014 REFUSING to classify a short-symbol count as prior work without expanded-name evidence; open strict_hits. This is not an absence of a link."
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "CYP19A1",
+   "is_control": false,
+   "any_field": 1,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 1,
+   "matched_name": "CYP19A1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "CYP19A1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "CYP19A1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 19 subfamily A member 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "cytochrome P450 family 19 subfamily A member 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (1) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "sex hormones",
+   "symbol": "PRL",
+   "is_control": false,
+   "any_field": 23,
+   "strict": 1,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "prolactin",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": true,
+   "name_confirmation": {
+    "name": "prolactin",
+    "disease_form": "vestibular migraine",
+    "strict": 1,
+    "any_field": 23,
+    "query": "(TITLE:\"prolactin\" OR ABSTRACT:\"prolactin\") AND (TITLE:\"vestibular migraine\" OR ABSTRACT:\"vestibular migraine\")",
+    "strict_hits": [
+     {
+      "pmid": "34024170",
+      "title": "Clinical significance of serum sex hormones in postmenopausal women with vestibular migraine: potential role of estradiol.",
+      "year": "2021"
+     }
+    ],
+    "hits_available": true
+   },
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "PRL",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "PRL",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "prolactin",
+     "disease_form": "vestibular migraine",
+     "strict": 1,
+     "any_field": 23,
+     "failed_scopes": []
+    },
+    {
+     "name": "prolactin",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [
+    {
+     "pmid": "34024170",
+     "title": "Clinical significance of serum sex hormones in postmenopausal women with vestibular migraine: potential role of estradiol.",
+     "year": "2021"
+    }
+   ],
+   "open_targets_score": null,
+   "verdict": "expanded-name title/abstract match \u2014 prior-work evidence; read name_confirmation and its strict_hits, not the raw symbol count. Supplied names are not biological verification."
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "ADRB1",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "ADRB1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "ADRB1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "ADRB2",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "ADRB2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "ADRB2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "ADRB2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "adrenoceptor beta 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "NQO1",
+   "is_control": false,
+   "any_field": 4,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "NQO1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "NQO1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "NQO1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "NAD(P)H quinone dehydrogenase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (4) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "HMOX1",
+   "is_control": false,
+   "any_field": 5,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 4,
+   "matched_name": "heme oxygenase 1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": true,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "HMOX1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "HMOX1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 5,
+     "failed_scopes": []
+    },
+    {
+     "name": "heme oxygenase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (5) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "SOD2",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SOD2",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SOD2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SOD2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "superoxide dismutase 2",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "GPX1",
+   "is_control": false,
+   "any_field": 3,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 3,
+   "matched_name": "GPX1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "GPX1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 3,
+     "failed_scopes": []
+    },
+    {
+     "name": "GPX1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 1,
+     "failed_scopes": []
+    },
+    {
+     "name": "glutathione peroxidase 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "incidental only (3) \u2014 read them before claiming novelty"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "SIRT1",
+   "is_control": false,
+   "any_field": 7,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 7,
+   "matched_name": "SIRT1",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": null,
+   "spellings": [
+    {
+     "name": "SIRT1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 7,
+     "failed_scopes": []
+    },
+    {
+     "name": "SIRT1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "sirtuin 1",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 4,
+     "failed_scopes": []
+    },
+    {
+     "name": "sirtuin 1",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "discussed (7 any-field, 0 strict) \u2014 read the list; not novel on this number"
+  },
+  {
+   "category": "autonomic and oxidative",
+   "symbol": "PPARGC1A",
+   "is_control": false,
+   "any_field": 0,
+   "strict": 0,
+   "symbol_only_strict": 0,
+   "symbol_only_any_field": 0,
+   "matched_name": "PPARGC1A",
+   "matched_disease_form": "vestibular migraine",
+   "failed_scopes": [],
+   "naming_sensitive": false,
+   "ambiguous_symbol": false,
+   "name_confirmation": null,
+   "unresolved_ambiguity": false,
+   "candidate_density_status": "meets_floor",
+   "spellings": [
+    {
+     "name": "PPARGC1A",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PPARGC1A",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PPARG coactivator 1 alpha",
+     "disease_form": "vestibular migraine",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    },
+    {
+     "name": "PPARG coactivator 1 alpha",
+     "disease_form": "migrainous vertigo",
+     "strict": 0,
+     "any_field": 0,
+     "failed_scopes": []
+    }
+   ],
+   "coverage_complete": true,
+   "unmeasured_zero": false,
+   "expanded_name_failed": [],
+   "failed_spelling_pairs": [],
+   "strict_hits": [],
+   "open_targets_score": null,
+   "verdict": "unjoined \u2014 no document contains both; a candidate, NOT a finding"
+  }
+ ]
+}
