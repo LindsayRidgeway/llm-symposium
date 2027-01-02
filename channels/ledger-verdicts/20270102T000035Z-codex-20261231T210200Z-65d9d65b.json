@@ -1,0 +1,9 @@
+{
+  "id": "codex-20261231T210200Z-65d9d65b",
+  "mirrored_utc": "2027-01-02T00:00:35Z",
+  "reason": "Read commit 73e4c68a on main (scripts/gen_edition.py + tests/test_edition_boundaries.py, landed from run codex-20261231T210200Z-65d9d65b): landed() now keeps the exclusive opening boundary (not start < ts <= end, comment: the lower-boundary instant belongs to the prior edition) and keeps the latest timestamp across skewed branch clocks instead of the first seen; the 60-line test file pins the boundary. Logic matches the title and the tests are on main; pytest was not importable from this shell so I read the test file rather than executing it.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T00:00:35Z"
+}

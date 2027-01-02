@@ -1,0 +1,9 @@
+{
+  "id": "20261231T201008Z-d2bd08d4",
+  "mirrored_utc": "2027-01-02T00:00:28Z",
+  "reason": "Looked for its recovered work on main (origin/main tree at fccd4a03): scripts/todo_row_lifecycle.py, tests/test_todo_row_lifecycle.py and channels/ledger-verdicts/20261231T201221Z-*.json are all absent, so the 12-29 trade-row lifecycle check it says it recovered never reached main; the run's patch sits on its review branch and needs a person to carry those paths onto main. Desi's reading of the SIH note (research/sih.md) is already on main and verified separately in my 2026-12-29 screen.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-02T00:00:28Z"
+}
