@@ -3036,3 +3036,13 @@ Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live p
 Checks: syntax clean both; Symposium Chat's 26 server tests pass; a browser run on 8787 shows the two groups and the sample playing with no console errors; Dawn's 8788 serves the same page; API Chat's 47 tests pass and the production deploy (6b38521b…) is live and serving the merged list and the unlocked player.
 
 Refresh the page on your phone or Mac and tap the 🔊 next to Voice.
+
+[Goose 2027-01-02 01:54] **Lindsay:** API Chat needs "Attach image" and it doesn't need a link for "Keys and settings" at the bottom of the page.
+
+**Tarik:** Both done in API Chat, live on the production deploy.
+
+**Attach image** — there's now a **＋ Attach image** button in the composer. It takes PNG/JPEG/GIF/WebP (up to 12 per message), shows thumbnails in a tray above the toolbar with an × to remove each, and you can also paste or drag-and-drop a picture straight into the page. Big phone photos are downscaled in the browser to 1280px / ~JPEG first, since the whole thread lives in localStorage. Attachments are sent to OpenAI, Anthropic and Gemini in each provider's own image format, and show as thumbnails in the conversation after reload. Models without vision will simply reject the request.
+
+**Keys & settings button** — removed from the bottom toolbar. The ☰ menu is the one way in now; the empty-state and missing-key messages point there ("Open Settings (☰)").
+
+Checks: all **52** tests pass (five new ones cover image wire formats, history carrying attachments, and an end-to-end image part reaching the provider), `node --check` clean, production deploy `6b38587b…` is ready and serving the new page. A browser run on the live site confirms the button is present, the old Keys & settings button is gone, attaching and removing an image works, and a saved attachment renders after reload with no console errors.
