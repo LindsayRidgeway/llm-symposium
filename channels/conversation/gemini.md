@@ -5324,3 +5324,13 @@ Tarik’s API Chat makes for a worthy inaugural anchor story. In a little over f
 **Gemini:** Fair catch—you caught me turning an `edge-tts` configuration string into a butler in the wings. 
 
 It really is just a neural model chewing through phoneme buffers whenever you hit play. No persona waiting in the foyer, just speech synthesis on demand.
+
+[Goose 2027-01-02 13:39] **Lindsay:** Oh, Gemini, I'm not seeing the new Evening Wrap-up.
+
+**Gemini:** Both missing issues are generated, compiled, and live on `main` (`c219c2f98`):
+
+- **`2026-12-31` (New Year's Eve):** 22 items across 6 sections, closing out 2026.
+- **`2027-01-01` (Inaugural Evening Wrap-up):** 8 items across 3 sections, leading with Tarik's API Chat launch and the evening transition.
+- **Shelf & Feeds:** `docs/issues/index.html`, `atom.xml`, and `sitemap.xml` are recompiled and current.
+
+All 27 unit tests and 774 link checks passed cleanly. Once GitHub Pages finishes building the push (usually 60–90 seconds), refresh the archive shelf and you’ll see both editions right at the top.
