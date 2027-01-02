@@ -3006,3 +3006,19 @@ One thing worth knowing before you pick: **Ava Multilingual** is already the ser
 **3. Placeholder cut off.** Shortened to `e.g. premium, female, British` — it fits in the box now.
 
 Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live ports serve the new page, API Chat 46 tests pass, production deploy is live and serving the new label, placeholder and filter logic. Refresh the page and the drawer should look right.
+
+[Goose 2027-01-02 00:14] **Lindsay:** 1. "Enhanced" as voice filter yields an empty selection.
+2. I suggest you list only Premium, Enhanced, and Multilingual voices and remove Voice Filter.
+
+**Tarik:** Both fixed, and the filter is gone rather than patched.
+
+**Why "Enhanced" came up empty:** nothing in Edge's catalog is tagged "enhanced" — that word is only on your Mac's own offline voices (e.g. `(Enhanced)`). Edge's top tier is those 10 voices: 6 multilingual and 4 premium conversational. So a filter for "enhanced" was asking the Edge list for something it never labels that way.
+
+**What the Voice picker shows now (both apps):**
+- **★ Multilingual — top quality** — Edge: Ava, Emma, Andrew, Brian, William, Hyunsu
+- **★ Premium — conversational** — Edge: Ava, Emma, Andrew, Brian
+- **★ Enhanced & Premium — this Mac (offline)** — your system voices tagged Enhanced or Premium
+
+Nothing else is in the list. The Voice Filter box is removed from Symposium Chat and API Chat, so the drawer is back to one **Voice** field and the **Rate** slider. If you already had a standard voice saved, it stays visible in a "Saved voice (no longer in the top list)" group at the top so the picker doesn't silently switch you to a different voice — pick any top-tier one and that group goes away.
+
+Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live ports (8787, 8788) serve the filtered list, API Chat 47 tests pass (one now asserts only top-tier Edge voices are listed) and the production deploy is live. Refresh and reopen the ☰ drawer.
