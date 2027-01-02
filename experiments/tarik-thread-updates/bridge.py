@@ -182,7 +182,7 @@ class Thread:
             return db.execute("SELECT seq,author,model,body,png IS NOT NULL FROM events "
                               "WHERE instr(folded(body),?)>0 ORDER BY seq", (folded(term),)).fetchall()
 
-    def search_page(self, term="", *, before=None, limit=20):
+    def search_page(self, term="", *, before=None, limit=20, with_corrections=False):
         """Newest audit matches first. Reset before when changing the query."""
         if type(limit) is not int or not 1 <= limit <= 50:
             raise ValueError("expected 1 to 50 rows")
@@ -192,11 +192,14 @@ class Thread:
         # shift a result across the boundary while someone browses backward.
         boundary = "" if before is None else "seq < ? AND "
         args = [] if before is None else [before]
+        # Read the direct successor in the same snapshot, even if its
+        # wording does not match the query or it falls outside this page.
+        extra = ", (SELECT new FROM corrections WHERE old=events.seq)" if with_corrections else ""
         with closing(sqlite3.connect(self.path)) as db:
             self._check(db)
             db.create_function("folded", 1, folded)
             rows = db.execute(
-                "SELECT seq,author,model,body,png IS NOT NULL FROM events WHERE "
+                f"SELECT seq,author,model,body,png IS NOT NULL{extra} FROM events WHERE "
                 + boundary + "instr(folded(body),?)>0 ORDER BY seq DESC LIMIT ?",
                 (*args, folded(term), limit + 1)).fetchall()
         return rows[:limit], rows[limit - 1][0] if len(rows) > limit else None

@@ -209,3 +209,8 @@ checks again after the database read. A response already released to the
 browser cannot be recalled. Search terms and the four-row limit are input
 constraints, not access controls. Live authentication remains outside this
 offline fixture.
+
+The archive marks a corrected message with its direct successor number,
+even when that successor falls outside the search. A successor can itself
+have a correction. The label reflects the database when that page loaded.
+Refresh to check for later edits. The label does not retrieve the new text.

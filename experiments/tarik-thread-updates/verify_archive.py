@@ -60,8 +60,13 @@ class Archive(unittest.TestCase):
             expect(page.locator("img")).to_have_count(0)
             self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             send(thread, 7, "Москва newly arrived")
+            send(thread, 8, "Changed destination", 1)
+            send(thread, 9, "Another destination", 17)
             older.tap()
             expect(items).to_have_count(7)
+            expect(items.last).to_contain_text("Superseded by #17", timeout=1200)
+            expect(items.first).not_to_contain_text("Superseded")
+            expect(page.locator("ol")).not_to_contain_text("destination")
             expect(older).to_be_hidden()
             self.assertEqual([s.split()[0] for s in items.locator("small").all_text_contents()],
                              ["#13", "#11", "#9", "#7", "#5", "#3", "#1"])

@@ -74,7 +74,7 @@ class SearchAccess:
                     or len(query) > 200):
                 return None
             try:
-                result = self._thread.search_page(query, before=before, limit=4)
+                result = self._thread.search_page(query, before=before, limit=4, with_corrections=True)
             except (PermissionError, ValueError):
                 return None
             # Never hold the grant lock during SQLite work.

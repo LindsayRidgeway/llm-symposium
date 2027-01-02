@@ -48,9 +48,10 @@ async function read() {
     const [rows, next] = result
     if (ticket !== generation) return
     const batch = document.createDocumentFragment()
-    for (const [seq, author, model, body, image] of rows) {
+    for (const [seq, author, model, body, image, successor] of rows) {
       const item = document.createElement('li'), byline = document.createElement('small')
       byline.textContent = '#' + seq + ' · ' + author + (image ? ' · Image attached' : '')
+      if (successor) byline.textContent += ' · Superseded by #' + successor
       item.append(byline, body)
       batch.append(item)
     }
