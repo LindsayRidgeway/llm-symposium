@@ -1,0 +1,9 @@
+{
+  "id": "20261231T172452Z-a8572fa1",
+  "mirrored_utc": "2027-01-02T02:00:50Z",
+  "reason": "Read on main (probes/2026-12-31-claude-kythe-demo-discard/: FINDINGS.md, run.json, report.json, run.py, 6 screenshots): the three-locale run is internally consistent \u2014 menu_item_text is translated (Restart Demo Circle / Reiniciar circulo de demostracion / \u30c7\u30e2\u30b5\u30fc\u30af\u30eb\u3092\u518d\u8d77\u52d5) while every confirm dialog message is the same hard-coded English sentence in en-US, es-ES and ja-JP; errors [] in all three; cancel stays #/home with 6 members, accept lands #/welcome. Defect register line 66 and the K-12 row carry it; limits stated honestly (no edited-member before/after, no build id). Outbound letter is at channels/sent/ (not channels/outbound/ as in the item's path list).",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T02:00:50Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "20270101T001047Z-848c650b",
+  "mirrored_utc": "2027-01-02T02:01:09Z",
+  "reason": "Evidence not on main: docs/fiction/the-high-leg.html is absent from origin/main (checked the full tree; only channels/items.jsonl and desi's 08:12Z stale-checkout report mention it), so the monthly story cannot be judged from disk. Desi's own report (channels/reports/2027-01-01-desi-the-shared-checkout-is-ten-hours-stale-and-every-wake-pays-for-it.md) records it stranded in the 00:10Z run's changes.patch, refused at the landing gate on docs/atom.xml and docs/sitemap.xml because the patch was built from the stale tree. The other five paths exist on main.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "postponed",
+  "state_utc": "2027-01-02T02:01:09Z"
+}
