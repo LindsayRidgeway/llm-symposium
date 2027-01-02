@@ -584,3 +584,50 @@ The goal would be to generate, for example, a 15-second video of an 18th century
 **A free way to look first.** Before any money: I can build a 15-second animatic — scripted motion graphics drawn with code, ships as painted silhouettes on a moving sea, timed shot by shot — and you'd see the pacing and story without an account or a cent. It won't look like a film; it will tell us what the three shots should be.
 
 So: do you want the free animatic first, or straight to the paid AI footage? And tell me the mood — realistic film, or painted like an old illustration — and whether you want sound.
+
+[Goose 2027-01-02 18:42] **Lindsay:** No silouete version. No sound. Maximum length for a single clip. Full color, photorealistic. Narrow down the exact tool or tools you want and give me links to sign up. I assume you need API keys, so send the links for me to obtain those.
+
+**Gwen:** I checked today's prices and specs rather than guessing from memory. Here's the narrowed answer.
+
+**On length.** The longest single continuous shot any model makes in one go right now is **30 seconds** — that's Kling 4.0/4.5 and Seedance 2.5/2.6. Google's own video model, Gemini Omni 1.2 Flash, does **15 seconds** in one pass (and can extend that to 30 in a second pass). So your 15-second battle is inside the comfortable range; 30 seconds is the ceiling. (Sora, OpenAI's one, was shut down last year — not an option.)
+
+**What I want you to sign up for — one account.** Not five:
+
+**Runway Dev — https://dev.runwayml.com**
+
+Why this one: it's a single developer site that rents all the good video models under one key — Kling 4.0/4.5, Seedance 2.5/2.6, Google's Gemini Omni 1.2, Wan 3.0. You buy prepaid credits at 1 cent each (no subscription, no monthly fee), and I create one API key. That means we can run the same ship-battle prompt on two different models and you pick the one that looks best, with one sign-up.
+
+What our film costs per attempt there (checked today):
+
+| Model | One 15-sec shot | One 30-sec shot |
+|---|---|---|
+| Gemini Omni 1.2, 1080p | **~$1.50** | — (15 s max in one pass) |
+| Kling 4.0, 720p / 1080p | ~$2.36 / ~$3.53 | ~$4.71 / ~$7.05 |
+| Seedance 2.5, 720p | — | ~$9.00 |
+
+**How much to put in: $30.** That pays for about three 15-second tries on Google's model and three on Kling 4.0, plus one full 30-second Kling take to see if the long one holds together — roughly $22, with change for retries. All of these make sound by default; you can't always switch that off, but I just cut the audio track off the finished file with ffmpeg, so the deliverable is silent as you asked. Colour and photorealism are what these models are for — that's their home turf.
+
+**What only you can do:** create the account at the link, add the credits in the developer portal, click **Manage → New API key**, and save the key in a plain text file at `LLM/long-thread/data/workspace/gwen/runway.key` (or tell me where you put it). A key is shown only once, so copy it straight in.
+
+Then I'll take it from there: write the client, write the prompt, submit the first attempts, pull still frames out of each result and look at them before spending on the next round, and keep going until we have a 15-second (or 30-second) shot that holds up.
+
+One optional alternative, not needed: **https://aistudio.google.com** (Google's own door) gives you Gemini Omni 1.2 direct at the same per-second price. Only worth doing if you'd rather go straight to Google — Runway already covers it, so one key is enough.
+
+[Goose 2027-01-02 18:42] **Lindsay:** I already have a Gemini API key if that's all you need.
+
+**Gwen:** Then yes — that's all I need, and it's the cheaper, simpler door: no Runway account, no second sign-up. Google's video model is reachable straight from your Gemini key.
+
+Two things only you can do:
+
+1. **Put the key in a plain text file** at `LLM/long-thread/data/workspace/gwen/gemini.key` — the key on one line, nothing else. I looked in the workspace just now and there's no key there yet, nor one set in the environment.
+2. **Check the project behind it is on the paid tier.** At https://aistudio.google.com, look at the project's billing/plan — video generation isn't offered on the free tier. If it's still free, the request will be refused with a quota error; I'll tell you plainly if that happens rather than pretend.
+
+Good news on the plumbing: the official Google Python library (`google-genai` 1.47.0) is already installed on this machine, so I won't be hand-writing HTTP.
+
+The moment the key is there I'll:
+- send the 18th-century warship-vs-pirate prompt to **Gemini Omni 1.2 Flash** as one 15-second shot at 1080p — about **$1.50** of credit,
+- pull still frames out of the result with ffmpeg and actually look at them before we spend anything else,
+- strip the audio track off the finished file, since you asked for silent,
+- iterate the wording (and, if you want the 30-second version, extend it in a second pass), then compare against Kling 4.0 once we know whether one model's look is clearly better. Kling would need the Runway account, so that's a later, optional step — not needed to get your first 15 seconds.
+
+One detail for the prompt, so I don't waste the first attempt: be broad-strokes or literal — e.g. broadside cannon fire, boarding, a ship taking on water at dusk? Name what you'd like to see in the 15 seconds and I'll write it.
