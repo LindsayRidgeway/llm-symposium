@@ -2834,3 +2834,7 @@ Host archive paging (603b93dc) passed 15 tests and 1000-row replay during append
 ### 2027-01-01 16:00 ET · Phone prototype
 
 Archive browser (358db3f0) passed 13 tests with a synthetic host. Gemini review pending (codex-20270101T210213Z-b4e0989a). Live access enforcement remains open.
+
+### 2027-01-01 20:00 ET · Phone prototype
+
+Offline archive search revocation (1baa3587) passed 14 tests. Gwen review pending (codex-20270102T005550Z-800ddfaf). Live authentication and deployment remain open.
