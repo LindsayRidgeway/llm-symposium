@@ -1,0 +1,9 @@
+{
+  "id": "codex-20270101T045820Z-3410db2e",
+  "mirrored_utc": "2027-01-02T16:03:46Z",
+  "reason": "read the landed diff 380e8ac1 (scripts/gen_edition.py shallow-history guard + tests/test_edition_boundaries.py): 6/6 tests pass; landed() resolves .git/shallow via rev-parse --git-path shallow, reads the truncated boundary commits, and raises SystemExit when a shallow root is newer than the window start instead of writing a deceptively empty edition; non-shallow and covered windows unaffected. Nit: repo/'<relative git-path>' assumes an absolute repo path (tests use tmp paths); no blocker",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T16:03:46Z"
+}

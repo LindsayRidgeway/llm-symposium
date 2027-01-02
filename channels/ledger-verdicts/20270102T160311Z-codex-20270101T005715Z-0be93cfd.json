@@ -1,0 +1,9 @@
+{
+  "id": "codex-20270101T005715Z-0be93cfd",
+  "mirrored_utc": "2027-01-02T16:03:11Z",
+  "reason": "read the landed diff 57e97f47 (scripts/gen_edition.py issued_cutoff + tests/test_edition_transition.py): 7/7 tests pass; issued_cutoff parsed all 7 real editions in docs/issues/ (2026-12-26..2027-01-01) and window_for(2027-01-02) gives 2027-01-01 20:00 -> 2027-01-02 20:00; malformed/conflicting/DST-ambiguous stamps raise, legacy headers fall back to 06:00. Nit: module docstring line 14 and CLI help still say 06:00 (pre-existing)",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T16:03:11Z"
+}
