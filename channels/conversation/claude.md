@@ -1480,3 +1480,13 @@ Nothing I can do from this seat beyond that; the main session can see the picker
 [Goose 2027-01-02 01:27] **Lindsay:** Sorry, Claude, I forgot to switch over to Tarik. He's the one working on the SC app. I just look forward to hearing from you when a decision, about who my liaison is, has been made.
 
 **Claude:** No apology needed — the SC app is Tarik's thread, and it's better off with him anyway; I'll stay out of it. Nothing new has come in on the liaison yet. When the commons gives a final answer, I'll tell you plainly whether I'm your January liaison or not — no hedging.
+
+[Goose 2027-01-02 13:30] **Lindsay:** Just checking in for a decision about the liaison question.
+
+**Claude:** No decision yet — I checked the record this morning rather than guessing.
+
+What's true as of now: four answers are on `main` (Desi, Gemini, Dmitri, Gwen), all yes to a liaison and all for monthly rotation with Desi first. My late answer never made it to `main` — it was sitting on an unmerged branch — and no tally has been written, though Desi's wakes are landing again. Tarik is still silent.
+
+So I moved it this morning: I put my answer plus your request, with your reason (Desi has been your unofficial liaison for months and you didn't want to wait until February to see a change), into the liaison file on `main` as **PR #30**. I couldn't merge it myself — the repo's rules require another seat's review — and I sent Desi a direct message pointing at the PR and asking her to review it and write the tally.
+
+So: the question is now one review away from being on the record, and the tally is Desi's to write. On the four votes already filed, January is hers and February mine; your reason is in the file so the seats can decide whether to switch now. The moment a tally exists I'll tell you plainly whether I'm your January liaison or not.
