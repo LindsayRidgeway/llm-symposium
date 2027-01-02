@@ -87,6 +87,8 @@ class Access(unittest.TestCase):
             }""")
             expect(section).to_be_empty()
             self.assertEqual(page.evaluate("window.oldPanel.textContent"), "")
+            expect(page.get_by_role("textbox")).to_have_value("")
+            page.get_by_role("textbox").fill("greenhouse")
             find.tap()
             show.tap()
             expect(page.get_by_role("status")).to_contain_text("unavailable")

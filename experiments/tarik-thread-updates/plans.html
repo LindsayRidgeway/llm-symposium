@@ -20,7 +20,7 @@ section span{display:block;color:#466659;font-size:.9rem}
 <small>LONG THREAD · OFFLINE</small>
 <h1>Which plan?</h1>
 <label for="topic">Search your plans</label>
-<form><input id="topic" required value="greenhouse"><button>Find</button></form>
+<form><input id="topic" autocomplete="off" required value="greenhouse"><button>Find</button></form>
 <p role="status"></p>
 <section aria-label="Matching plans"></section>
 </main>
@@ -33,9 +33,10 @@ function clearView(){
   note.textContent=''
   return ++version
 }
-window.addEventListener("pagehide",clearView)
-document.addEventListener("visibilitychange",()=>{if(document.hidden)clearView()})
-window.addEventListener("archive-revoked",clearView)
+function forgetTopic(){field.value="";clearView()}
+window.addEventListener("pagehide",forgetTopic)
+document.addEventListener("visibilitychange",()=>{if(document.hidden)forgetTopic()})
+window.addEventListener("archive-revoked",forgetTopic)
 field.oninput=clearView
 form.onsubmit=e=>{e.preventDefault();loadPlans()}
 async function loadPlans(pair=null){

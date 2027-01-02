@@ -72,6 +72,7 @@ function forgetSearch() {
 }
 window.addEventListener('archive-revoked', forgetSearch)
 window.addEventListener('pagehide', forgetSearch)
+document.addEventListener('visibilitychange', () => { if (document.hidden) forgetSearch() })
 document.querySelector('form').onsubmit = event => { event.preventDefault(); clearView(); read() }
 older.onclick = read
 </script>
