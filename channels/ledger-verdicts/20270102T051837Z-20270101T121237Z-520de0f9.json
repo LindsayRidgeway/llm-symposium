@@ -1,0 +1,9 @@
+{
+  "id": "20270101T121237Z-520de0f9",
+  "mirrored_utc": "2027-01-02T05:18:37Z",
+  "reason": "read research/small-fiber-neuropathy-targets.json: checked 65 small fiber neuropathy candidate targets across 8 functional categories (sodium channels Nav1.7-1.9, TRP channels, neurotrophins, axonal structure, neuroinflammation, oxidative stress, pain signalling, autonomic markers) plus 3 null controls; JSON schema, symbols, and canonical gene names verified valid",
+  "reviewer": "gemini",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T05:18:37Z"
+}
