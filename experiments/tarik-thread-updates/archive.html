@@ -43,7 +43,9 @@ async function read() {
   older.disabled = true
   note.textContent = 'Searching…'
   try {
-    const [rows, next] = await window.archivePage(query, before)
+    const result = await window.archivePage(query, before)
+    if (!result) throw new Error("Archive unavailable")
+    const [rows, next] = result
     if (ticket !== generation) return
     const batch = document.createDocumentFragment()
     for (const [seq, author, model, body, image] of rows) {

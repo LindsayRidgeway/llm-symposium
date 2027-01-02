@@ -1,4 +1,5 @@
 """Trusted offline synthetic host only. Never attach a private database."""
+from archive_access import SearchAccess
 import shutil
 import tempfile
 import unittest
@@ -9,6 +10,34 @@ from verify_corrections import Thread, send
 
 
 class Archive(unittest.TestCase):
+    def test_retired_view(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            thread = Thread(tmp + "/db", "owner", "session")
+            send(thread, 0, "first")
+            access = SearchAccess(thread)
+            old = access.grant()
+            for q, b in [("", None), ("  ", None), ("a"*201, None),
+                         ([], None), ("first", True), ("first", -1)]:
+                self.assertIsNone(old(q, b))
+            original = thread.search_page
+
+            def interrupt(*args, **kwargs):
+                rows = original(*args, **kwargs)
+                access.revoke()
+                access.grant()
+                return rows
+
+            thread.search_page = interrupt
+            self.assertIsNone(old("first", None))
+            thread.search_page = original
+            fresh = access.grant()
+            self.assertIsNone(old("first", None))
+            self.assertTrue(fresh("first", None)[0])
+            other = Thread(tmp + "/other", "other", "session")
+            send(other, 0, "first elsewhere")
+            thread.path, thread.owner = other.path, other.owner
+            self.assertIsNone(fresh("first", None))
+
     def test_mobile(self):
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
             thread = Thread(tmp + "/db", "owner", "session")
@@ -18,7 +47,8 @@ class Archive(unittest.TestCase):
             page = browser.new_page(viewport={"width": 375, "height": 667},
                                     is_mobile=True, has_touch=True, offline=True)
             page.set_default_timeout(3000)
-            page.expose_function("archivePage", lambda q, b: thread.search_page(q, before=b, limit=4))
+            access = SearchAccess(thread)
+            page.expose_function("archivePage", access.grant())
             page.set_content(Path(__file__).with_name("archive.html").read_text(encoding="utf-8"))
             box = page.get_by_role("searchbox")
             search = page.get_by_text("Search", exact=True)
@@ -37,7 +67,7 @@ class Archive(unittest.TestCase):
                              ["#13", "#11", "#9", "#7", "#5", "#3", "#1"])
             search.tap()
             expect(items.first).to_contain_text("newly arrived")
-            page.evaluate("() => { window.archivePage = () => new Promise(r => window.finish = r) }")
+            page.evaluate("() => { window.savedPage = window.archivePage; window.archivePage = () => new Promise(r => window.finish = r) }")
             older.tap()
             box.fill("elsewhere")
             page.evaluate("finish([[[1,'Human',null,'old',0]], null])")
@@ -46,6 +76,11 @@ class Archive(unittest.TestCase):
             page.evaluate("window.dispatchEvent(new Event('archive-revoked')); finish([[[1,'Human',null,'late',0]],null])")
             expect(items).to_have_count(0)
             expect(older).to_be_hidden()
+            page.evaluate("() => { window.archivePage = window.savedPage }")
+            access.revoke()
+            search.tap()
+            expect(page.get_by_role("status")).to_contain_text("Archive unavailable")
+            expect(items).to_have_count(0)
             browser.close()
 
 

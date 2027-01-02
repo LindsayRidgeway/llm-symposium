@@ -196,3 +196,16 @@ to the trusted fixture. Search again to refresh. Editing the query or
 receiving archive-revoked clears the view and discards outstanding replies.
 The host must independently enforce permission on every call and revoke
 access at source. The page alone cannot do that. No live data is connected.
+
+### Retiring an offline archive view
+
+The synthetic host now keeps one `SearchAccess` per bound thread. Only the
+callback returned by `grant()` goes to the trusted view. This permission
+covers the entire audit archive, including superseded messages. Never infer
+it from permission to read one correction pair. Each new grant replaces
+the prior callback. Call `revoke()` before signalling `archive-revoked` to
+the page. A retired callback returns null even after a new grant. The host
+checks again after the database read. A response already released to the
+browser cannot be recalled. Search terms and the four-row limit are input
+constraints, not access controls. Live authentication remains outside this
+offline fixture.

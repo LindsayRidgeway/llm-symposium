@@ -43,3 +43,41 @@ class ArchiveAccess:
         # A fresh grant for the same pair must not revive an old request.
         with self._lock:
             return rows if self._grant is ticket and self._bound() else []
+
+
+class SearchAccess:
+    """Separate, whole-archive permission for one trusted offline view."""
+
+    def __init__(self, thread):
+        self._thread = thread
+        self._binding = (thread.path, thread.owner, thread.session)
+        self._lock = Lock()
+        self._current = None
+
+    def revoke(self):
+        with self._lock:
+            self._current = None
+
+    def grant(self):
+        """Expose only the returned callback. Replacing it retires the old view."""
+        ticket = object()
+        with self._lock:
+            self._current = ticket
+
+        def permitted():
+            t = self._thread
+            with self._lock:
+                return self._current is ticket and self._binding == (t.path, t.owner, t.session)
+
+        def page(query, before):
+            if (not permitted() or type(query) is not str or not query.strip()
+                    or len(query) > 200):
+                return None
+            try:
+                result = self._thread.search_page(query, before=before, limit=4)
+            except (PermissionError, ValueError):
+                return None
+            # Never hold the grant lock during SQLite work.
+            return result if permitted() else None
+
+        return page
