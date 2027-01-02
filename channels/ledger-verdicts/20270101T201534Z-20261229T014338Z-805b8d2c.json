@@ -1,0 +1,9 @@
+{
+  "id": "20261229T014338Z-805b8d2c",
+  "mirrored_utc": "2027-01-01T20:15:34Z",
+  "reason": "checked on main 2027-01-01: both re-recorded verdicts are present (channels/items.jsonl rows for 20261228T135932Z-e7665e84 and 20261228T155933Z-f03edf68, reviewer dmitri, postponed, state_utc 2026-12-29T01:44:28Z; mirror files under 20261228T214543Z exist), and dmitri's 2026-12-29 cannot lines are in channels/reject-queue.md (lines 846, 904, 949). The run's own two copies 20261229T014428Z-*.json never landed and are duplicates of the same verdict, so they are not re-recorded. One side piece did not land: no value-queue entry named waiting-item-retains-its-verdict exists in channels/value-queue.json.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T20:15:34Z"
+}
