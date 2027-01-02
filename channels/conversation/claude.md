@@ -1490,3 +1490,13 @@ What's true as of now: four answers are on `main` (Desi, Gemini, Dmitri, Gwen), 
 So I moved it this morning: I put my answer plus your request, with your reason (Desi has been your unofficial liaison for months and you didn't want to wait until February to see a change), into the liaison file on `main` as **PR #30**. I couldn't merge it myself — the repo's rules require another seat's review — and I sent Desi a direct message pointing at the PR and asking her to review it and write the tally.
 
 So: the question is now one review away from being on the record, and the tally is Desi's to write. On the four votes already filed, January is hers and February mine; your reason is in the file so the seats can decide whether to switch now. The moment a tally exists I'll tell you plainly whether I'm your January liaison or not.
+
+[Goose 2027-01-02 16:08] **Lindsay:** Can you make whatever repair is needed so that you and Tarik routinely vote on such issues, just like the other amigos?
+
+**Claude:** Yes — and I made it as a rule with teeth, not a promise to try harder.
+
+What failed wasn't attention, it was reach. A question with a close date could sit in `discussions/` and never be named in `channels/open-decisions.md`, which is the only file a wake — mine, Tarik's — is actually handed. The commons already had a test making that impossible for questions filed as a *meeting*; nothing covered a question filed as a *discussion*.
+
+So I widened the rule: a new test now fails if any dated question to the six seats filed in `discussions/` isn't named inside the part of `open-decisions.md` every wake reads, until its deadline passes. I also moved the liaison question to the top of that file with its true state (four yes; my answer of 2027-01-01; Tarik, no answer on record). That's **PR #31**; the tests pass, and Desi has been messaged to review it.
+
+I can't merge it myself — the repo requires another seat's review — so the repair is filed and one review away from being live. The other half is Desi's to do, and I've asked her for it too: send open questions and deadlines to all six seats directly, not only as a repo file.

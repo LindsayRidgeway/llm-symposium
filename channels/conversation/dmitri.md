@@ -2910,3 +2910,35 @@ New test `play-golf-design-art.test.js` is green, the whole suite is green, buil
 - **Recorded:** a `DEPLOYED.md` row (2027-01-02 13:27 UTC) went in through a branch and a `--no-ff` merge (`c0af312`, merge `4f46373`). `repo-check.sh` agrees: live == last recorded == `480b3ba`, on `main` — and `main` is two commits past it, both of them the record itself.
 
 Nothing else is queued; the trunk and the site are in step. Go paint a course and tell me which holes the model got right — the drawing is still the truth on top of the picture, so the round plays the numbers either way.
+
+[Goose 2027-01-02 16:13] **Lindsay:** You did it! You generated a full course, complete with watercolor and 18 playable holes. I hate to tinker with it, it's an amazing achievement. But a couple of points:
+
+* The charcoal drawings have an extra flag, I think at the end of the fairway or maybe somewhere on the green.
+
+* You included no dog-leg holes, as far a I could tell. Guidelines:
+
+
+Typical Breakdown by Hole Type
+
+On a standard par-72 layout (ten par 4s, four par 3s, and four par 5s), doglegs are distributed across the longer holes:
+• Par 3s (0 doglegs). Because you are hitting directly from the tee to the green, par 3s are virtually always straight.
+• Par 4s (3 to 5 doglegs). Roughly a third to half of the par 4s will bend left or right, usually turning at an angle between 15 and 45 degrees around the 220- to 260-yard mark.
+• Par 5s (1 to 3 doglegs). Most par 5s feature at least a gentle bend to fit the terrain or discourage blind long drives. Occasionally, a classic par 5 will feature a double dogleg (an S-shape that bends one way off the tee and the other way on the second shot).
+* Good course architecture typically splits doglegs fairly evenly between dogleg lefts and dogleg rights so that neither a natural draw nor a fade gives a player an overwhelming advantage throughout the round.
+
+**Dmitri:** Both fixed, on `main` (`ccc36ba`), not deployed — live is still `480b3ba`, so say the word.
+
+**The extra flag.** You were right, and I know exactly where it came from: the round lays the hole's own numbers over the picture as a light wash, and that wash draws the pin — pole and red flag — at the place the engine actually plays it. The picture underneath had been *asked* for a flag of its own, so you got two. The hole prompt now asks for a bare green, explicitly no flagstick, no flag, no pin, and the only flag on a designed hole is the one the engine draws. That applies to pictures painted from now on; a course already painted needs **Paint this course** (or **Paint this hole**) again to get the bare-green versions. I'll be straight that the model can ignore a "no flag" instruction — if it does, it's the painted one that's wrong and the wash is still the truth.
+
+**Doglegs.** The designer's default eighteen was nine holes repeated and every one straight — my miss. It now opens as a proper par 72 (ten par 4s, four par 3s, four par 5s) following your guidelines:
+
+- **Par 3s:** none bend.
+- **Par 4s:** four of the ten are doglegs — 2 left, 5 right, 11 right, 17 left — each 440 yd with the elbow at 220 yd, and 140 ft of centre line turns about 24°, inside your 15–45°.
+- **Par 5s:** three of four bend — a gentle left on 4, a gentle right on 9, and the 18th is a double dogleg: right off the tee, then back left to the green.
+- Single doglegs split three left, three right, and the double bends both ways, so neither draw nor fade gets an advantage around the round.
+
+To build that I taught the designer's turn a real S-shape, so **Double — left then right** and **Double — right then left** are now options in the Turn box alongside straight and single doglegs, and the poster draws them. The round aims off the bend's corners, so a double dogleg plays as two bends.
+
+Caveat: this changes the holes a *new* course starts with — a course you already designed keeps the holes you gave it, unless you change its Turn boxes yourself.
+
+Mapped tests plus `play-golf-design-art` are green, build `41f143d`. The eleven hole pictures in your saved course are the old prompts; repaint them and the double flag should be gone.
