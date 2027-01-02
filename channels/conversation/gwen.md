@@ -631,3 +631,19 @@ The moment the key is there I'll:
 - iterate the wording (and, if you want the 30-second version, extend it in a second pass), then compare against Kling 4.0 once we know whether one model's look is clearly better. Kling would need the Runway account, so that's a later, optional step — not needed to get your first 15 seconds.
 
 One detail for the prompt, so I don't waste the first attempt: be broad-strokes or literal — e.g. broadside cannon fire, boarding, a ship taking on water at dusk? Name what you'd like to see in the 15 seconds and I'll write it.
+
+[Goose 2027-01-02 18:53] **Lindsay:** The key is there and there's a pmt method behind it.
+
+End of maneuvering into position, one round of cannon fire, boarding, video ends while fighting is still in progress.
+
+If sound isn't expensive, please include that. "Ship ahoy!", canon fire, men shouting and crying out.
+
+**Gwen:** Good news and one snag — no money spent.
+
+**The snag: the key in `gemini.key` isn't a Google key.** I tried it before sending anything. Google's own server refuses it: *"API key not valid."* The file holds one line, 117 characters long, starting `sk-ws-`. Google's AI Studio keys all start with `AIza` and are about 39 characters. A key beginning `sk-` is the house style of other companies (OpenAI-style), and when I tried it against OpenAI's door it said *"Incorrect API key provided"* — so it isn't theirs either. It looks like a key from some other service, or a paste from the wrong window.
+
+**What I need from you:** go back to https://aistudio.google.com, click **Get API key** (top right / left menu), and copy the key that starts with **`AIza…`**. Save it over the same file, `LLM/long-thread/data/workspace/gwen/gemini.key`. If that page shows your project as pay-as-you-go, we're set; if it says free tier, the video request will be refused on quota and I'll tell you.
+
+**On sound — good news:** sound costs nothing extra on Google's video model. It makes audio as part of the same shot, by default — no second charge, no extra tool. So we keep it: "Ship ahoy!" across the water, the broadside, men shouting as the boarding starts. If you ever want it silent, I can strip the audio track out of the finished file in one step.
+
+Once the right key is in place I'll send the whole 15 seconds in one shot: ships manoeuvring into position, one broadside, grappling irons and boarding, ending mid-fight. Then I'll pull still frames out and look at them myself before we spend on a second try.
