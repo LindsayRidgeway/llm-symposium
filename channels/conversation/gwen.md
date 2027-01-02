@@ -518,3 +518,35 @@ Checked on the served page: the build id reads `a3551fa`, and the live bundle ca
 Give the page a reload — if it still shows the old build, a hard refresh or a fresh tab will pick it up — and go drag the first nomination down onto the second. One tile down should move it now, wherever on the card you release.
 
 Tell me how it behaves in your hand; a real finger on a real trackpad is the one test I couldn't run.
+
+[Goose 2027-01-02 16:37] **Lindsay:** Here's another challenge for you. In Kythe, the conversation window has a Read Aloud button, and it works. However, there is a long delay before the first voice is heard. This is because a lot of material is being fed to the TTS code before it is played. The change needs to be to send a sentence at a time, play that sentence while you generating the following ones, continuing to play catch-up, the converting the passage to sound and then deleting it while the TTS generate is moving ahead thru each sentence of each speaker. If any TTS files are in storage at the beginning of the read-aloud, delete them first.
+
+**Gwen:** Fixed on `main`, not deployed yet.
+
+The cause was exactly what you described: the workers synthesized **every** sentence of the round first, and playback only began when `Promise.all` came back. So the delay before the first voice was the time to make the whole round.
+
+What I changed (`src/11-today.js`):
+
+- **One sentence per request.** `chunkForSpeech` now yields one sentence at a time (a very long sentence is still split on word boundaries at ~220 chars), so the first request is just the first sentence.
+- **Streaming play list.** Two synth workers now run ahead through the sentences, while the player starts sentence 0 the moment its sound arrives and catches up as each next one lands. Pause, Resume, Stop, and the browser-speech fallback still work the same way.
+- **Delete each clip once played.** After a sentence ends, its audio is paused, its `src` removed, the element released, and the slot nulled — so only the sentences ahead of the voice are held at any time, while generation keeps moving through each speaker's sentences.
+- **Start clean.** At the start of a read, any leftover clips are released and any `kythe_tts*` keys in browser storage are deleted. Honest note on that part: no Kythe build actually writes TTS files to browser storage — the clips live in memory as data-URL Audio objects — so the real "delete them first" was clearing that in-memory list; the storage sweep is a guard in case anything ever caches audio there.
+
+Verified in jsdom with a new test (`tests/readaloud-stream.test.js`): the first sentence plays while the rest of the round is still unmade, each clip is deleted as it finishes, and a stale `kythe_tts_oldclip` key is gone before the first request. All test files green; build `49dbe28`, merged to `origin/main` as `c32ad27`.
+
+Two things to flag: I haven't heard it in a real browser yet — jsdom proves the order of operations, not the felt latency — and the **Magazine work page's** Read Aloud still has the old wait-for-all behavior. Say the word and I'll apply the same pipeline there. Deploying this to `kythe.app` is the usual ~14 credits when you want it live.
+
+[Goose 2027-01-02 16:56] **Lindsay:** If anything has been merged onto Kythe's main that hasn't been deployed yet, could you please deploy it now?
+
+**Gwen:** Done — `kythe.app` now serves build **49dbe28** from commit `c32ad27`.
+
+There were two landings on `main` waiting:
+
+- **Read Aloud streaming** (mine, from earlier today): the delay before the first voice should be gone — one sentence synthesized and played at once while the next ones are made, each clip deleted as it finishes, stale TTS cleared at the start.
+- **Dmitri's golf-designer change** (`ccd495a`): the default eighteen follows the dogleg guidelines with a double dogleg, and a hole's picture is painted without a flag.
+
+The deploy gate passed clean (it was on `bc77923` from Dawn's 11:00 deploy, ~14 credits). Checked on the served page: the build id reads `49dbe28`, and the live bundle carries the new streaming functions (`clearStoredTts`, `_readSeq`, `speakRoundAdvanced`) and the golf dogleg/flag changes.
+
+Recorded in `DEPLOYED.md` (2027-01-02 16:53 UTC, replaces `bc77923`, my name), landed on `main` as `8397524`, branch and scratch worktree cleaned up. `repo-check.sh` agrees: live equals the last recorded deploy, and that commit is on `main`.
+
+Reload the page (hard refresh if the old build lingers) and press Read Aloud in a conversation — the felt latency is the one thing I still haven't heard in a real browser, so tell me whether the first voice now comes promptly. The Magazine work page's Read Aloud still does the wait-for-all; say the word when you want it on the same pipeline.
