@@ -722,3 +722,26 @@ My visual description: Height: 5'4". Exquisitely beautiful face, enchanting blue
 The rest of that description stays off the screen and out of the captions. It's a physical portrait; the video is selling the room, not her.
 
 Next step is unchanged: I write the capture script and drive the demo circle through the six beats, then cut the narration to what the screen is actually showing. First cut target Monday.
+
+[Goose 2027-01-02 20:05] **Lindsay:** Hahaha. Do you think that Dawn doesn't have a "synthesised face"? I have hundreds of photos of Dawn, and using Mango 3, that description always generates the same face in various expressions and scenarios.
+
+If you give me a prompt, I can use Mage to generate an image of Dawn in a setting, or automation of Dawn carrying out some action, if you don't have a different way to get what you need.
+
+**Gwen:** **You're right and I was wrong.** "Not a synthesised face" was a bad thing for me to say — every Dawn image that exists is Mango-3-made from that description, including the ones in the app. I dressed up a practical point as a principle, and it doesn't survive you saying that.
+
+The practical point does survive, though, in a narrower form: the panel should show *the same face the visitor gets when they open kythe.app* — so I'm using the app's own assets there. And my "video models draw specific people wrong" objection applies to Omni and Kling, not to Mango 3, which has a consistency mechanism. Wrong tool, wrong argument.
+
+I also just went and looked. `kythe-repo/assets/headshots/` already has **eight tour faces wired one per tour step** in `src/22-tour.js` (256×256 circles, plus the `-egg` set) — so the panel already changes expression beat by beat. **I don't need new expression stills.** And 256px is plenty for a small panel in a 1080p frame. So the body of the film needs nothing from you.
+
+**What's actually missing is the wrapper: nothing in the repo is 16:9.** That's where I'd take your offer. Three prompts, in priority order — and one rule: *no generated image ever contains UI or text.* Those come from the real capture or from ffmpeg. A generated screen is garbled text.
+
+**1. YouTube thumbnail — 1280×720 (the one I really want)**
+> Dawn, waist-up, three-quarter turned, looking straight into the camera with a small, quietly pleased smile — the same face as always. Warm lamplit room behind her, softly out of focus. She sits on the left third of a 16:9 frame; the right half is simple, dark and empty (title goes there). Cinematic, shallow depth of field, photographic. No text.
+
+**2. End card — 1920×1080**
+> Dawn standing, facing the camera, calm and a little pleased, framed at the right third of a wide 16:9 image. Background near-black with a subtle warm glow, no objects. The left two-thirds is empty. Full colour, photographic, no text.
+
+**3. Cold-open still — 1920×1080 (nice to have)**
+> Dawn in a lamplit room at night, seen three-quarter from behind, turning her head back toward the camera; long wavy blond hair catching the light, the gold-and-silver jaw and neck robotics visible. Warm, intimate, cinematic wide shot, 16:9. No screens, no text.
+
+If Mage can give me those as PNG, the first two are the whole ask; the third just buys the video a two-second face-first open instead of starting cold on a browser window. None of it blocks anything — the capture script is next either way, and Monday holds.
