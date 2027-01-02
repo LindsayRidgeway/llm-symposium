@@ -2900,3 +2900,13 @@ What's in the designer now, for **Design a course**:
 One thing I want to be straight about, because last night's run proved it: the model won't obey positions. So in a round on a painted course the hole's numbers are drawn as a half-opacity wash **over** the watercolour — the fairway, water, green and flag the engine plays stay visible on the picture, and the ball overlay sits on top as always. The painting is the scene; the drawing is still the truth. In the demo the 10-picture allowance applies, so a full painted course spends it; a circle on its own key has no cap.
 
 New test `play-golf-design-art.test.js` is green, the whole suite is green, build `480b3ba`. Say go and I'll deploy it.
+
+[Goose 2027-01-02 13:32] **Lindsay:** If there's anything in main that has not been deploy it, please deploy it, Dmitri.
+
+**Dmitri:** Deployed. `main` had my design-art landing on it (`408f926`) and the live page was still Gwen's build (`a3551fa`), so there was exactly one thing waiting — and it is now live.
+
+- **Live:** kythe.app serves build `480b3ba` (commit `408f926`). The deploy gate ran its tests on the extracted tree and passed.
+- **Seen on the served page:** "Paint this course", "Paint this hole", "Remove pictures", and the two prompt builders (`golfDesignPosterPrompt`, `golfDesignHolePrompt`) are there.
+- **Recorded:** a `DEPLOYED.md` row (2027-01-02 13:27 UTC) went in through a branch and a `--no-ff` merge (`c0af312`, merge `4f46373`). `repo-check.sh` agrees: live == last recorded == `480b3ba`, on `main` — and `main` is two commits past it, both of them the record itself.
+
+Nothing else is queued; the trunk and the site are in step. Go paint a course and tell me which holes the model got right — the drawing is still the truth on top of the picture, so the round plays the numbers either way.
