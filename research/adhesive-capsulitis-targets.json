@@ -1,0 +1,651 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ"
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane"
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TGFB1",
+  "names": [
+   "transforming growth factor beta 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TGFB2",
+  "names": [
+   "transforming growth factor beta 2"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TGFB3",
+  "names": [
+   "transforming growth factor beta 3"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TGFBR1",
+  "names": [
+   "TGF-beta receptor type 1",
+   "transforming growth factor beta receptor 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TGFBR2",
+  "names": [
+   "TGF-beta receptor type 2",
+   "transforming growth factor beta receptor 2"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "SMAD2"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "SMAD3"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "SMAD7"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "CCN2",
+  "names": [
+   "cellular communication network factor 2",
+   "connective tissue growth factor"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "PDGFA"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "PDGFB",
+  "names": [
+   "platelet derived growth factor subunit B"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "PDGFRA"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "PDGFRB"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "COL1A1",
+  "names": [
+   "collagen type I alpha 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "COL1A2",
+  "names": [
+   "collagen type I alpha 2"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "COL3A1",
+  "names": [
+   "collagen type III alpha 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "COL5A1",
+  "names": [
+   "collagen type V alpha 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "FN1",
+  "names": [
+   "fibronectin 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "ACTA2",
+  "names": [
+   "actin alpha 2 smooth muscle",
+   "smooth muscle alpha-actin"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "POSTN",
+  "names": [
+   "periostin"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "FAP",
+  "names": [
+   "fibroblast activation protein"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "LOX",
+  "names": [
+   "lysyl oxidase"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "LOXL2"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "MMP1"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "MMP2"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "MMP3"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "MMP9"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "MMP13"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TIMP1"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TIMP2"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "TIMP3"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "ADAMTS4"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "ADAMTS5"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "CTSD"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "CTSS"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "THBS1"
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "EDN1",
+  "names": [
+   "endothelin 1"
+  ]
+ },
+ {
+  "category": "fibrosis / ECM / myofibroblast",
+  "symbol": "SERPINE1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL1R1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL1RN"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL6R"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL10"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL17A"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IL23A"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "IFNG"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CCL2"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CCR2"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CXCL8"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CXCR1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CXCR2"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "NFKB1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "NLRP3"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CASP1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "PTGS2",
+  "names": [
+   "prostaglandin-endoperoxide synthase 2",
+   "COX-2"
+  ]
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "TLR4"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "TLR2"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "MYD88"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "S100A8"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "S100A9"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "HMGB1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "C5AR1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "C3",
+  "names": [
+   "complement C3"
+  ]
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CD68"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CSF1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CSF1R"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CX3CL1"
+ },
+ {
+  "category": "inflammation / innate immune",
+  "symbol": "CX3CR1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "KDR"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "FLT1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "ANGPT1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "ANGPT2"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "HGF",
+  "names": [
+   "hepatocyte growth factor"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "MET",
+  "names": [
+   "MET receptor tyrosine kinase",
+   "hepatocyte growth factor receptor"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "HIF1A"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NGF",
+  "names": [
+   "nerve growth factor"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NGFR"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NTRK1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "BDNF"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "GDNF"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "CALCA",
+  "names": [
+   "calcitonin gene-related peptide",
+   "CGRP"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "TAC1",
+  "names": [
+   "tachykinin precursor 1",
+   "substance P"
+  ]
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "TACR1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NPY"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "SCN9A"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "TRPV1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "TRPA1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NOS1"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NOS2"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "NOS3"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "ADRB2"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "COMT"
+ },
+ {
+  "category": "angiogenesis / neurovascular / pain",
+  "symbol": "OPRM1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "LEP",
+  "names": [
+   "leptin"
+  ]
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "LEPR"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "ADIPOQ"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "ADIPOR1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "ADIPOR2"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "PPARG"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "ESR1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "ESR2"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "AR",
+  "names": [
+   "androgen receptor"
+  ]
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "CYP19A1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "HSD11B1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "GC",
+  "names": [
+   "vitamin D binding protein",
+   "group specific component"
+  ]
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "VDR"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "INS",
+  "names": [
+   "insulin"
+  ]
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "INSR"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "IGF1"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "IGF1R"
+ },
+ {
+  "category": "metabolic / endocrine / adipocyte",
+  "symbol": "DIO2"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "CTNNB1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "WNT3A"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "LRP5"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "DKK1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "SFRP1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "NOTCH1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "JAG1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "SHH"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "PTCH1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "FGF2"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "FGFR1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "EGFR"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "PIK3CA"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "AKT1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "MTOR"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "MAPK1"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "MAPK3"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "JAK2"
+ },
+ {
+  "category": "fibroblast signalling / other",
+  "symbol": "STAT3"
+ }
+]
