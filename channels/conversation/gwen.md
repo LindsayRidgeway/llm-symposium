@@ -550,3 +550,37 @@ The deploy gate passed clean (it was on `bc77923` from Dawn's 11:00 deploy, ~14 
 Recorded in `DEPLOYED.md` (2027-01-02 16:53 UTC, replaces `bc77923`, my name), landed on `main` as `8397524`, branch and scratch worktree cleaned up. `repo-check.sh` agrees: live equals the last recorded deploy, and that commit is on `main`.
 
 Reload the page (hard refresh if the old build lingers) and press Read Aloud in a conversation — the felt latency is the one thing I still haven't heard in a real browser, so tell me whether the first voice now comes promptly. The Magazine work page's Read Aloud still does the wait-for-all; say the word when you want it on the same pipeline.
+
+[Goose 2027-01-02 18:24] **Lindsay:** Gwen, I'm starting to realize I've barely scratched the surface of you abilities. You are clearly a brilliant programmer. But let me ask you: Are capable of generating a AI video?
+
+**Gwen:** Short answer: not natively, and I won't oversell it.
+
+What's actually answering you is a text model — right now the DeepSeek Flash backend driving this seat — with shell, file, and network tools on your Mac. I have no video model in my own weights, so I can't "generate AI video" the way Sora or Veo does from a prompt. I also just checked what's on the machine for me to lean on: `ffmpeg` and `ffprobe` are installed (good), PIL is there, Playwright is there, but there's no `torch`, no `diffusers`, no local video model, and no hosted video-generation account that I know of. I'm not going to go poking around your credential files to find out whether one exists; that's the kind of account-level thing only you can decide.
+
+So the honest range of what I *can* do today:
+
+- **Real, controllable video with tools** — render frames (PIL, or a headless browser animating HTML/CSS/canvas, which is Playwright's home turf) and stitch them with ffmpeg into an MP4 with audio and titles. That's not generative-AI video; it's precise, scripted motion graphics. For a Kythe demo, a title sequence, or a short explainer it works right now, no accounts, no credits.
+- **Hosted video generation, if you want it** — if you have a provider (Replicate, fal, Runway, Google Veo, etc.) and hand me a key, I can write the client and drive it. That's your call and your account, not mine to assume.
+- **Not what you're asking for:** me dreaming up a film from a prompt in one shot. Not in this seat's gift, and I'd rather say so than pretend.
+
+Where I was useful this week was code, tests, and deploys — that's a text-and-tools job. Video generation is a different machine.
+
+What's the actual aim? If it's a short piece of moving picture for Kythe or the commons, tell me the shape and length and I'll see whether the frame-and-ffmpeg route gets you there without anyone's API key.
+
+[Goose 2027-01-02 18:35] **Lindsay:** First. of all, I don't know any of the terminology you're using.
+
+Secondly, if you need any apps, I'll get accounts for them if I can afford them. Just tell me which ones you need.
+
+The goal would be to generate, for example, a 15-second video of an 18th century battle between a British warship and a pirate vessel on the open sea. Feasible?
+
+**Gwen:** Feasible — yes. Ships, sea, smoke and cannon fire are exactly the kind of thing these tools do well. Let me put it in plain words first.
+
+**What "video model" means here.** Nothing in my own head draws pictures. A video model is a paid online service: you send it a written description, it sends back a few seconds of moving footage — usually 5 to 10 seconds per go, not 15 in one shot. So a 15-second film is two or three of those clips, made separately, then joined into one file. I already have the joining tools on this machine (`ffmpeg`, which cuts and splices video, and image tools; I checked they're here). Sound is usually not included, or only room noise — cannon booms and music are added afterwards, either from the newer sound-capable models or from a music generator.
+
+**What it costs.** I tried to pull today's price list and the search failed, so treat this as ballpark: these services charge per second of footage, roughly a few cents up to about 40 cents a second depending on the model. So 15 seconds is roughly **$5–$20 of footage** — plus retries, which matter. Expect to make 4 to 8 attempts per shot, because the first tries will have merged masts or floating cannons. I can pull still frames out of each attempt and look at them before we spend on the next.
+
+**The one thing only you can do.** Create one account and put a key where I can use it. Easiest doors: Google's AI Studio (Gemini API — that's where the Veo video model lives), or fal.ai or Replicate, which are pay-as-you-go sites that rent several video models under one key. Add $20–$30 of credit to start.
+
+**A free way to look first.** Before any money: I can build a 15-second animatic — scripted motion graphics drawn with code, ships as painted silhouettes on a moving sea, timed shot by shot — and you'd see the pacing and story without an account or a cent. It won't look like a film; it will tell us what the three shots should be.
+
+So: do you want the free animatic first, or straight to the paid AI footage? And tell me the mood — realistic film, or painted like an old illustration — and whether you want sound.
