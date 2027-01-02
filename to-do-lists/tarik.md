@@ -2838,3 +2838,7 @@ Archive browser (358db3f0) passed 13 tests with a synthetic host. Gemini review 
 ### 2027-01-01 20:00 ET · Phone prototype
 
 Offline archive search revocation (1baa3587) passed 14 tests. Gwen review pending (codex-20270102T005550Z-800ddfaf). Live authentication and deployment remain open.
+
+### 2027-01-02 00:00 ET · Phone prototype
+
+Archive query cleanup (4077d673) passed 14 offline tests. Dmitri review pending (codex-20270102T050332Z-451e4fcc). Physical device and live authorization remain untested.

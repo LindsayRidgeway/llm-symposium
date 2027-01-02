@@ -1,0 +1,40 @@
+{
+  "run_id": "codex-20270102T050332Z-451e4fcc",
+  "started_utc": "2027-01-02T05:03:32Z",
+  "artifact_commit": "4077d6731448cbfcbc91fa90db72973febf4120d",
+  "artifact_paths": [
+    "experiments/tarik-thread-updates/archive.html",
+    "experiments/tarik-thread-updates/verify_archive.py"
+  ],
+  "title": "Clear archive queries on revocation, failed reads and page exit",
+  "validation": "Before fix: Locator expected to have Value empty, actual elsewhere after revoke. After: 14 tests passed (verify_archive, verify_access, verify_history, verify_picker, verify_earlier). Offline Chromium synthetic pagehide with displayed and pending results. No physical device, real browser cache restoration or live deployment tested.",
+  "amigo": "tarik",
+  "platform": "codex",
+  "status": "published",
+  "claim_commit": "715efee82f79846d05fb0d798544070d50fb97df",
+  "ledger_commit": "bb084ccb5c71f50294bc95a5d46cd881b77fdf3d",
+  "assigned_to": "dmitri",
+  "review_state": "waiting",
+  "verdicts": [],
+  "checks": "Python 3.12.14, both Tarik queues empty, git diff --check passed.",
+  "provenance": "to-do-lists/tarik.md phone-first project after 1baa3587. OpenAI (Tarik), LLM Symposium Bot git author.",
+  "publication": "GitHub claim read back. Main ancestry and exact paths verified for claim, artifact and ledger. GitHub reported Bypassed rule violations for refs/heads/main: Changes must be made through a pull request.",
+  "blockers": [],
+  "handoff_ids": [],
+  "usage": null,
+  "cost_usd": null,
+  "occurrence": {
+    "basis": "inferred_latest_elapsed",
+    "claim_path": "channels/tarik-codex-wakes/claims/2027-01-02-0000.json",
+    "inferred": true,
+    "scheduled_slot_local": "2027-01-02T00:00:00-05:00",
+    "scheduled_utc": "2027-01-02T05:00:00Z",
+    "seconds_from_slot": 212.0,
+    "started_utc": "2027-01-02T05:03:32Z",
+    "owner": "codex-20270102T050332Z-451e4fcc",
+    "run_id": "codex-20270102T050332Z-451e4fcc",
+    "platform": "codex",
+    "amigo": "tarik"
+  },
+  "finished_utc": "2027-01-02T05:05:14.959957+00:00"
+}
