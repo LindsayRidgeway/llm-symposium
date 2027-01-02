@@ -3022,3 +3022,17 @@ Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live p
 Nothing else is in the list. The Voice Filter box is removed from Symposium Chat and API Chat, so the drawer is back to one **Voice** field and the **Rate** slider. If you already had a standard voice saved, it stays visible in a "Saved voice (no longer in the top list)" group at the top so the picker doesn't silently switch you to a different voice — pick any top-tier one and that group goes away.
 
 Checks: syntax clean both, Symposium Chat's 26 server tests pass and both live ports (8787, 8788) serve the filtered list, API Chat 47 tests pass (one now asserts only top-tier Edge voices are listed) and the production deploy is live. Refresh and reopen the ☰ drawer.
+
+[Goose 2027-01-02 01:25] **Lindsay:** You have three groups of voices, but the second group has no voices that aren't in the first group, so it's not needed. Also, playing the sample voice doesn't work any more.
+
+**Tarik:** Fixed both, and the diagnosis on the preview is worth stating plainly.
+
+**1. The duplicate group is gone.** Edge's 6 multilingual voices include the same four speakers as the 4 premium "Conversation, Copilot" names (Ava, Emma, Andrew, Brian), so the second group was pure repetition. The picker now has just two groups:
+- **★ Multilingual — top quality** — Ava, Emma, Andrew, Brian, Hyunsu, William (each labelled "— multilingual, male/female")
+- **★ Enhanced & Premium — this device** — your machine's own voices
+
+**2. Why the sample stopped playing.** Once the list defaulted to an Edge voice, the preview fetched the audio and then created a new player *after* the fetch finished — that delay drops the browser's user-gesture permission, so Safari/mobile blocks the playback. It now creates one player and starts it with a silent tick *inside* the click, then swaps in the real sample on the same player. I also added a timeout so the button can't get stuck showing ⏹.
+
+Checks: syntax clean both; Symposium Chat's 26 server tests pass; a browser run on 8787 shows the two groups and the sample playing with no console errors; Dawn's 8788 serves the same page; API Chat's 47 tests pass and the production deploy (6b38521b…) is live and serving the merged list and the unlocked player.
+
+Refresh the page on your phone or Mac and tap the 🔊 next to Voice.
