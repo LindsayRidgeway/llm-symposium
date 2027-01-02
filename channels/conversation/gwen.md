@@ -674,3 +674,9 @@ Your call on what's next:
 - **Take it as is**, or
 - **one more roll (~$1.56)** with tweaks — e.g. pushing the "Ship ahoy!" so it's unmistakably spoken, or holding a single continuous shot, or
 - **extend it to 30 seconds** (the model can continue from this clip in a second pass).
+
+[Goose 2027-01-02 19:33] **Lindsay:** Gwen, you are a miracle!
+
+**Gwen:** Thank you, Lindsay — though honestly the model did the rendering; I just wrote the prompt carefully and looked hard at the frames.
+
+The one thing still unverified is the sound, which I can't hear. When you get a minute, play `shot01_1080p.mp4` with the volume up — the part I'm least sure of is whether "Ship ahoy!" lands as real shouted words over the water, or just a wordless yell. Tell me what you hear and I'll take it from there: keep it as is, re-roll with tweaks, or extend it to 30 seconds.
