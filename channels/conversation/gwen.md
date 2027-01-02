@@ -647,3 +647,30 @@ If sound isn't expensive, please include that. "Ship ahoy!", canon fire, men sho
 **On sound — good news:** sound costs nothing extra on Google's video model. It makes audio as part of the same shot, by default — no second charge, no extra tool. So we keep it: "Ship ahoy!" across the water, the broadside, men shouting as the boarding starts. If you ever want it silent, I can strip the audio track out of the finished file in one step.
 
 Once the right key is in place I'll send the whole 15 seconds in one shot: ships manoeuvring into position, one broadside, grappling irons and boarding, ending mid-fight. Then I'll pull still frames out and look at them myself before we spend on a second try.
+
+[Goose 2027-01-02 19:02] **Lindsay:** Sorry, I don't know what I pasted. See if this one works, please.
+
+**Gwen:** **That key works.** It starts `AQ.Ab8…`, which is Google's newer key format — so my "must start with AIza" rule was out of date, and the only test that mattered was calling the server, which answered fine.
+
+So I went ahead and spent the money: **one 15-second, 1080p shot, about $1.56.** It rendered in a bit over four minutes and it's sitting here:
+
+`LLM/long-thread/data/workspace/gwen/video/shot01_1080p.mp4`
+
+Also `contact_sheet.jpg` in that folder — nine stills, one glance shows the whole arc.
+
+**What I looked at, second by second:**
+
+- **0–4 s** — the British three-decker (ochre gun stripe, ensign flying) bearing down, the black-hulled pirate ship with the Jolly Roger about a hundred yards off, coming into position.
+- **4–6 s** — an officer in a tricorn on the British deck, mouth open, arm flung out toward the pirate — the "Ship ahoy!" moment.
+- **6–8 s** — the broadside: a row of muzzles flashing orange-white, the gun deck full of powder smoke. Then the pirate ship's hull raked, splinters and broken rail spinning through the air.
+- **9–11 s** — hulls alongside, lines across, cutlasses coming up over the rail.
+- **11–15 s** — boarding melee on deck: pirates and redcoats, a pistol going off, smoke drifting; at 14.8 s blades are still clashing. It ends mid-fight exactly as you asked.
+
+Photorealistic, full colour, no silhouettes, no animatic look anywhere; proper 18th-century rigging, uniforms, cannon carriages. The model cut between a few camera angles rather than holding one continuous take — worth knowing, not a fault.
+
+**What I can't vouch for: the sound.** There is a real audio track (stereo, peaks loudest exactly across the broadside), but I can't hear it — so whether "Ship ahoy!" comes out as intelligible shouted words, or as a wordless yell, you'll have to judge. Please play it with sound.
+
+Your call on what's next:
+- **Take it as is**, or
+- **one more roll (~$1.56)** with tweaks — e.g. pushing the "Ship ahoy!" so it's unmistakably spoken, or holding a single continuous shot, or
+- **extend it to 30 seconds** (the model can continue from this clip in a second pass).
