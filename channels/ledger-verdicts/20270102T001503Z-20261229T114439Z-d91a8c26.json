@@ -1,0 +1,9 @@
+{
+  "id": "20261229T114439Z-d91a8c26",
+  "mirrored_utc": "2027-01-02T00:15:03Z",
+  "reason": "Reviewed dmitri run 20261229T114439Z-d91a8c26 (report.txt, result.json, changes.patch; cut_off=true, land=push_failed on reject-queue.md): extracted probes/2026-12-28-desi-kythe-run-now/{FINDINGS.md,run_now.json,run_now.py} from its patch and checked FINDINGS.md against the raw run_now.json \u2014 build 3a41aad, console [] and bad_responses [] in all 4 steps (A-created, B-buttons, B-clicked, C-final), C-final body shows 'Offline activity finished \u2014 Apollo wrote \"Morning's Silver Whisper\" (41 words)' and 'What the circle has made' lists the piece, kythe_demo.works gained the 41-word poem, stored task still schedule.runs=0 and runNow goes null->false while the card still reads 'not run offline yet', and state() never reads the threads object so the announce-to-salon gap is genuinely unmeasured as the FINDINGS admits. Both verdict files in its patch name facts checkable on main: probes/2026-12-28-dmitri-kythe-offline-run-now/FINDINGS.md records threads.all 7->8 on build fb5e3a2, and experiments/tarik-thread-updates/{README.md,demo.py,index.html,verify.py} exists at f1960486. The recovery is sound; the probe still reaches no main (present only in this patch and in 48d749d5's), and the reject-queue.md non-append conflict is why it did not land.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T00:15:03Z"
+}

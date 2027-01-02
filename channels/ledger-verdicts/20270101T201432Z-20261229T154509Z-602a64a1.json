@@ -1,0 +1,9 @@
+{
+  "id": "20261229T154509Z-602a64a1",
+  "mirrored_utc": "2027-01-01T20:14:32Z",
+  "reason": "read research/sih.md, research/sih-screen.json and research/sih-targets.json, and re-ran the Europe PMC queries by hand (2027-01-01): the JSON's own rows carry 72 targets/3 null controls, 69 scored, 0 failed, 8 spelling pairs each for COL11A1 and AEBP1 all 0/0 with coverage_complete true; live Europe PMC gives 6,098 any-field for 'intracranial hypotension' (6,087 at screening, corpus grew) and 2,394 for the SIH form (2,390), and still 0 for COL11A1, 'collagen type XI alpha 1', AEBP1, 'AE binding protein 1', ACLP and 'aortic carboxypeptidase-like protein' with the condition. Widening past the four searched forms ('CSF leak') returns 4 COL11A1 and 1 AEBP1 hits, all incidental co-mentions inside reviews or conference-abstract collections, none a study of SIH. The note is honest about what it is: two candidates, no hypothesis filed, controls separate, density qualified. Holds up as written.",
+  "reviewer": "desi",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-01T20:14:32Z"
+}
