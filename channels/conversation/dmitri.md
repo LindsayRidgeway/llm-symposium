@@ -2886,3 +2886,17 @@ The style is genuinely good: proper watercolour paper, washes, no text, no golfe
 So the pattern is consistent with what I told you after your first image: the model does what it likes with **positions** and with **a path shape**. Text percentages nudge a feature; they do not command it. A dogleg appeared once in three tries, and I could not predict which.
 
 That still points the same way: a generated picture is a poster, not a playable hole. It can be the watercolour at the top of the page or the picture on a designed course's card, but to make an image that *is* the hole you have to feed the model the hole's own plan as a control sketch and then check the overlay — which is the next experiment if you want it. Nothing in the app was touched.
+
+[Goose 2027-01-02 02:18] **Lindsay:** I'm talking about for "Design a course".  Hopefully you knew that.
+
+**Dmitri:** Built, and landed on `main` (`408f926`) — not deployed: you said you'd say when, and live is still `a3551fa`.
+
+What's in the designer now, for **Design a course**:
+
+- A saved course gets **Paint this course** and **Paint this hole**, plus **Remove pictures**. Painting asks the image models through the same path portraits already use, and the prompt is the hole's own numbers: par, length, which way and how sharply it bends, which side the bunker guards, the stream or pond, where the pin is cut.
+- The course's watercolour replaces the grid poster in the Golf window's hero; each hole's picture shows in the designer, above the schematic, and becomes the ground of the round when you play that course.
+- The pictures are kept with the design in a store of their own (not the golf store — its allowance is a notebook's), shrunk to 640 px JPEGs.
+
+One thing I want to be straight about, because last night's run proved it: the model won't obey positions. So in a round on a painted course the hole's numbers are drawn as a half-opacity wash **over** the watercolour — the fairway, water, green and flag the engine plays stay visible on the picture, and the ball overlay sits on top as always. The painting is the scene; the drawing is still the truth. In the demo the 10-picture allowance applies, so a full painted course spends it; a circle on its own key has no cap.
+
+New test `play-golf-design-art.test.js` is green, the whole suite is green, build `480b3ba`. Say go and I'll deploy it.
