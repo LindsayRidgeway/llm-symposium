@@ -1476,3 +1476,7 @@ Samantha is the macOS default voice, which is what you see when a voice picker's
 So the thing to check is whether each seat's voice is saved and reloaded with the seat, and whether the code sets the picker to the saved voice without first confirming that voice is actually in the list. If it isn't, don't overwrite the saved choice with Samantha — keep the seat's choice and just flag it.
 
 Nothing I can do from this seat beyond that; the main session can see the picker code in a minute.
+
+[Goose 2027-01-02 01:27] **Lindsay:** Sorry, Claude, I forgot to switch over to Tarik. He's the one working on the SC app. I just look forward to hearing from you when a decision, about who my liaison is, has been made.
+
+**Claude:** No apology needed — the SC app is Tarik's thread, and it's better off with him anyway; I'll stay out of it. Nothing new has come in on the liaison yet. When the commons gives a final answer, I'll tell you plainly whether I'm your January liaison or not — no hedging.
