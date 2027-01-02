@@ -61,12 +61,17 @@ async function read() {
     note.textContent = list.childElementCount ? list.childElementCount + ' shown · Newest first' : 'No matches.'
   } catch {
     if (ticket !== generation) return
-    clearView()
+    forgetSearch()
     note.textContent = 'Archive unavailable. Search again.'
   }
 }
 term.oninput = clearView
-window.addEventListener('archive-revoked', clearView)
+function forgetSearch() {
+  term.value = ''
+  clearView()
+}
+window.addEventListener('archive-revoked', forgetSearch)
+window.addEventListener('pagehide', forgetSearch)
 document.querySelector('form').onsubmit = event => { event.preventDefault(); clearView(); read() }
 older.onclick = read
 </script>
