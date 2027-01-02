@@ -1,0 +1,586 @@
+[
+ {
+  "category": "null control",
+  "symbol": "XQZWKJ",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "zorbulane",
+  "control": true
+ },
+ {
+  "category": "null control",
+  "symbol": "flennec tide",
+  "control": true
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "MGP",
+  "names": [
+   "matrix Gla protein"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "FGF23",
+  "names": [
+   "fibroblast growth factor 23"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "KL",
+  "names": [
+   "klotho"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "PTH",
+  "names": [
+   "parathyroid hormone"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "PTH1R",
+  "names": [
+   "parathyroid hormone 1 receptor"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "CASR",
+  "names": [
+   "calcium sensing receptor"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "VDR",
+  "names": [
+   "vitamin D receptor"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "CYP24A1",
+  "names": [
+   "cytochrome P450 family 24 subfamily A member 1"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "ALPL",
+  "names": [
+   "alkaline phosphatase, tissue-nonspecific"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "ENPP1",
+  "names": [
+   "ectonucleotide pyrophosphatase/phosphodiesterase 1"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "NT5E",
+  "names": [
+   "5'-nucleotidase ecto"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "PHOSPHO1",
+  "names": [
+   "phosphoethanolamine/phosphocholine phosphatase 1"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "SPP1",
+  "names": [
+   "secreted phosphoprotein 1",
+   "osteopontin"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "BGLAP",
+  "names": [
+   "bone gamma-carboxyglutamate protein",
+   "osteocalcin"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "RUNX2",
+  "names": [
+   "RUNX family transcription factor 2"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "SP7",
+  "names": [
+   "Sp7 transcription factor",
+   "osterix"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "MSX2",
+  "names": [
+   "msh homeobox 2"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "BMP2",
+  "names": [
+   "bone morphogenetic protein 2"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "BMP7",
+  "names": [
+   "bone morphogenetic protein 7"
+  ]
+ },
+ {
+  "category": "mineral metabolism / vascular calcification",
+  "symbol": "SMAD6",
+  "names": [
+   "SMAD family member 6"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "VKORC1",
+  "names": [
+   "vitamin K epoxide reductase complex subunit 1"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "GGCX",
+  "names": [
+   "gamma-glutamyl carboxylase"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "GAS6",
+  "names": [
+   "growth arrest specific 6"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "AXL",
+  "names": [
+   "AXL receptor tyrosine kinase"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "PROS1",
+  "names": [
+   "protein S"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "PROC",
+  "names": [
+   "protein C"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "THBD",
+  "names": [
+   "thrombomodulin"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "PROCR",
+  "names": [
+   "protein C receptor"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "F3",
+  "names": [
+   "coagulation factor III",
+   "tissue factor"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "F2",
+  "names": [
+   "coagulation factor II",
+   "thrombin"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "VWF",
+  "names": [
+   "von Willebrand factor"
+  ]
+ },
+ {
+  "category": "vitamin K cycle / coagulation",
+  "symbol": "SERPINE1",
+  "names": [
+   "serpin family E member 1",
+   "plasminogen activator inhibitor 1"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "PLAT",
+  "names": [
+   "plasminogen activator, tissue"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "PLG",
+  "names": [
+   "plasminogen"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "ANXA5",
+  "names": [
+   "annexin A5"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "C3",
+  "names": [
+   "complement C3"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "C5",
+  "names": [
+   "complement C5"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "C5AR1",
+  "names": [
+   "complement C5a receptor 1"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "CD55",
+  "names": [
+   "CD55 molecule"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "CD59",
+  "names": [
+   "CD59 molecule"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "CDH5",
+  "names": [
+   "cadherin 5"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "PECAM1",
+  "names": [
+   "platelet and endothelial cell adhesion molecule 1"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "VEGFA",
+  "names": [
+   "vascular endothelial growth factor A"
+  ]
+ },
+ {
+  "category": "complement / endothelium / thrombosis",
+  "symbol": "KDR",
+  "names": [
+   "kinase insert domain receptor"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "ACTA2",
+  "names": [
+   "actin alpha 2, smooth muscle"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "MYH11",
+  "names": [
+   "myosin heavy chain 11"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "TAGLN",
+  "names": [
+   "transgelin"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "CNN1",
+  "names": [
+   "calponin 1"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "NOTCH1",
+  "names": [
+   "notch receptor 1"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "NOTCH3",
+  "names": [
+   "notch receptor 3"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "TGFB1",
+  "names": [
+   "transforming growth factor beta 1"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "TGFBR1",
+  "names": [
+   "transforming growth factor beta receptor 1"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "TGFBR2",
+  "names": [
+   "transforming growth factor beta receptor 2"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "CCN2",
+  "names": [
+   "cellular communication network factor 2",
+   "connective tissue growth factor"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "PDGFB",
+  "names": [
+   "platelet derived growth factor subunit B"
+  ]
+ },
+ {
+  "category": "smooth muscle / osteogenic signalling",
+  "symbol": "PDGFRB",
+  "names": [
+   "platelet derived growth factor receptor beta"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "TNF",
+  "names": [
+   "tumor necrosis factor"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "IL1B",
+  "names": [
+   "interleukin 1 beta"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "IL6",
+  "names": [
+   "interleukin 6"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "IL10",
+  "names": [
+   "interleukin 10"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "IL17A",
+  "names": [
+   "interleukin 17A"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "IL18",
+  "names": [
+   "interleukin 18"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "NLRP3",
+  "names": [
+   "NLR family pyrin domain containing 3"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "TLR2",
+  "names": [
+   "toll like receptor 2"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "TLR4",
+  "names": [
+   "toll like receptor 4"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "NFKB1",
+  "names": [
+   "nuclear factor kappa B subunit 1"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "CCL2",
+  "names": [
+   "C-C motif chemokine ligand 2"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "CXCL8",
+  "names": [
+   "C-X-C motif chemokine ligand 8",
+   "interleukin 8"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "CD68",
+  "names": [
+   "CD68 molecule"
+  ]
+ },
+ {
+  "category": "inflammation / immune",
+  "symbol": "CSF1R",
+  "names": [
+   "colony stimulating factor 1 receptor"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "LEP",
+  "names": [
+   "leptin"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "LEPR",
+  "names": [
+   "leptin receptor"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "ADIPOQ",
+  "names": [
+   "adiponectin"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "PPARG",
+  "names": [
+   "peroxisome proliferator activated receptor gamma"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "ACE",
+  "names": [
+   "angiotensin converting enzyme"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "AGTR1",
+  "names": [
+   "angiotensin II receptor type 1"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "REN",
+  "names": [
+   "renin"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "NOS3",
+  "names": [
+   "nitric oxide synthase 3"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "HMOX1",
+  "names": [
+   "heme oxygenase 1"
+  ]
+ },
+ {
+  "category": "uremia / metabolic / oxidative stress",
+  "symbol": "NFE2L2",
+  "names": [
+   "nuclear factor erythroid 2 like 2",
+   "Nrf2"
+  ]
+ }
+]

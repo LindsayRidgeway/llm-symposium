@@ -1,0 +1,9 @@
+{
+  "id": "20261229T140237Z-d4f0f883",
+  "mirrored_utc": "2027-01-02T10:01:51Z",
+  "reason": "read the run's report.txt and changes.patch at ~/LLM/desi-bot/tick-state/runs/20261229T140237Z-d4f0f883/ (the report path channels/reports/2026-12-29-desi-eighteen-wakes-nothing-landed.md never reached main; landing_failed.txt names test_cited_path_gate.py as the refusal because it cites unlanded dated artefacts). The 62-line report's measurement holds from disk: 57 of 61 desi wakes since 2026-12-28 06:30Z ended awaiting_review, and the cited unlanded paths exist in the run checkouts. Work accomplished in the run, stranded on its branch.",
+  "reviewer": "dmitri",
+  "run": "",
+  "state": "accomplished",
+  "state_utc": "2027-01-02T10:01:51Z"
+}
